@@ -1,6 +1,7 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
+import { PLDC_CHAPTERS, getPldcChapter } from '../lib/subjects.mjs';
 
 export const root = fileURLToPath(new URL('../', import.meta.url));
 export const pldcSourceDir = process.env.PLDC_SOURCE_DIR || 'F:\\repo\\uni\\plqc';
@@ -9,6 +10,8 @@ export const pldcSources = [
   path.join(pldcSourceDir, 'ngan-hang-cau-hoi-phap-luat-dai-cuong.md'),
 ];
 export const pldcOutputPath = path.join(root, 'data/pldc-bank.json');
+export const pldcArchivePath = path.join(root, 'data/pldc-archive.json');
+export const pldcSeedPath = path.join(root, 'supabase/seed-pldc.sql');
 
 export const PLDC_EXCLUDED_IDS = new Set([
   'pldc-005', // Lỗi OCR cắt chữ […] ở phương án A, D và sai chính tả "từ bình"
@@ -168,6 +171,100 @@ export const PLDC_ANSWER_OVERRIDES = {
   },
 };
 
+function expandRange(prefix, start, end) {
+  const result = [];
+  for (let n = start; n <= end; n++) {
+    result.push(`${prefix}-${String(n).padStart(3, '0')}`);
+  }
+  return result;
+}
+
+const CHAPTER_GROUPS = {
+  'nha-nuoc': [
+    ...expandRange('pldc', 1, 4),
+    ...expandRange('pldc', 7, 9),
+    'pldc-011',
+    ...expandRange('pldc', 13, 27),
+    ...expandRange('pldc', 30, 38),
+    ...expandRange('pldc', 40, 53),
+    'pldc-080',
+    ...expandRange('pldc', 177, 216),
+    ...expandRange('pldc', 274, 278),
+    'pldc-281', 'pldc-282', 'pldc-283',
+  ],
+  'phap-luat': [
+    'pldc-028', 'pldc-029', 'pldc-039', 'pldc-057', 'pldc-058', 'pldc-060',
+    'pldc-062', 'pldc-063', 'pldc-066', 'pldc-067',
+    ...expandRange('pldc', 69, 72),
+    ...expandRange('pldc', 74, 79),
+    'pldc-081',
+    ...expandRange('pldc', 217, 237),
+    'pldc-239', 'pldc-240', 'pldc-261',
+  ],
+  'quan-he-phap-luat': [
+    'pldc-061', 'pldc-131', 'pldc-155', 'pldc-284', 'pldc-313', 'pldc-330',
+  ],
+  'vi-pham-phap-luat': [
+    'pldc-010', 'pldc-012',
+    ...expandRange('pldc', 82, 119),
+    'pldc-145',
+    ...expandRange('pldc', 247, 260),
+    ...expandRange('pldc', 285, 291),
+  ],
+  'he-thong-phap-luat': [
+    'pldc-054', 'pldc-055', 'pldc-056', 'pldc-064', 'pldc-065', 'pldc-068', 'pldc-073',
+    'pldc-133', 'pldc-144', 'pldc-156', 'pldc-164',
+    ...expandRange('pldc', 241, 245),
+    ...expandRange('pldc', 262, 273),
+    'pldc-279', 'pldc-280', 'pldc-292', 'pldc-295', 'pldc-296', 'pldc-305', 'pldc-324',
+  ],
+};
+
+const ARCHIVE_GROUPS = {
+  'luat-lao-dong-chi-tiet': [
+    ...expandRange('pldc', 120, 125),
+    ...expandRange('pldc', 127, 130),
+    'pldc-132', 'pldc-134', 'pldc-135',
+    ...expandRange('pldc', 137, 143),
+    'pldc-163', 'pldc-165', 'pldc-167',
+    ...expandRange('pldc', 169, 172),
+    'pldc-174',
+    'pldc-293', 'pldc-294',
+    ...expandRange('pldc', 297, 301),
+    'pldc-303', 'pldc-304', 'pldc-306',
+    ...expandRange('pldc', 308, 311),
+  ],
+  'luat-dan-su-chi-tiet': [
+    ...expandRange('pldc', 146, 154),
+    ...expandRange('pldc', 157, 161),
+    'pldc-168', 'pldc-173', 'pldc-175', 'pldc-176',
+    'pldc-312',
+    ...expandRange('pldc', 314, 322),
+    'pldc-325', 'pldc-326', 'pldc-331', 'pldc-332', 'pldc-333',
+  ],
+  'luat-hon-nhan-gia-dinh': [
+    'pldc-327', 'pldc-328', 'pldc-329',
+  ],
+};
+
+export const PLDC_CHAPTER_BY_ID = new Map();
+for (const [chapterId, ids] of Object.entries(CHAPTER_GROUPS)) {
+  for (const id of ids) {
+    if (PLDC_CHAPTER_BY_ID.has(id)) throw new Error(`Trùng phân loại chương cho ${id}`);
+    PLDC_CHAPTER_BY_ID.set(id, chapterId);
+  }
+}
+
+export const PLDC_ARCHIVE_BY_ID = new Map();
+for (const [category, ids] of Object.entries(ARCHIVE_GROUPS)) {
+  for (const id of ids) {
+    if (PLDC_ARCHIVE_BY_ID.has(id) || PLDC_CHAPTER_BY_ID.has(id)) {
+      throw new Error(`Trùng phân loại archive cho ${id}`);
+    }
+    PLDC_ARCHIVE_BY_ID.set(id, category);
+  }
+}
+
 export function parsePldcMarkdown(markdown) {
   const lines = markdown.split(/\r?\n/);
   const parsed = [];
@@ -232,10 +329,11 @@ function isValidParsedQuestion(question) {
   return question.options.filter((option) => option.isCorrect).length === 1;
 }
 
-export function buildPldcBank(markdownList) {
+export function buildPldcDatasets(markdownList) {
   const normalizePrompt = (text) => text.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
   const seen = new Set();
   const bank = [];
+  const archived = [];
   let rawIndex = 0;
 
   for (const markdown of markdownList) {
@@ -262,30 +360,99 @@ export function buildPldcBank(markdownList) {
           ? `${item.notes.join(' ')}${item.section ? ` (${item.section})` : ''}`
           : `${item.section ? `${item.section}. ` : ''}Đáp án đúng: ${defaultCorrect.key}. ${defaultCorrect.text}`;
 
-      bank.push({
-        id,
-        sourceNumber: item.sourceNumber,
-        prompt: item.prompt,
-        options: item.options.map(({ key: optionKey, text }) => ({ key: optionKey, text })),
-        correctKey,
-        explanation,
-        active: true,
-        exclusionReason: null,
-      });
+      const chapterId = PLDC_CHAPTER_BY_ID.get(id);
+      if (chapterId) {
+        const chapter = getPldcChapter(chapterId);
+        if (!chapter) throw new Error(`Không tìm thấy chương ${chapterId} cho ${id}`);
+        bank.push({
+          id,
+          sourceNumber: item.sourceNumber,
+          chapterId: chapter.id,
+          chapterName: chapter.name,
+          prompt: item.prompt,
+          options: item.options.map(({ key: optionKey, text }) => ({ key: optionKey, text })),
+          correctKey,
+          explanation,
+          active: true,
+          exclusionReason: null,
+        });
+        continue;
+      }
+
+      const archiveCategory = PLDC_ARCHIVE_BY_ID.get(id);
+      if (archiveCategory) {
+        archived.push({
+          id,
+          sourceNumber: item.sourceNumber,
+          subject: 'pldc',
+          archived: true,
+          archiveCategory,
+          archiveReason: 'Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.',
+          prompt: item.prompt,
+          options: item.options.map(({ key: optionKey, text }) => ({ key: optionKey, text })),
+          correctKey,
+          explanation,
+        });
+        continue;
+      }
+
+      throw new Error(`Câu ${id} chưa được phân loại chương hoặc archive.`);
     }
   }
-  return bank;
+  return { bank, archived };
+}
+
+export function buildPldcBank(markdownList) {
+  return buildPldcDatasets(markdownList).bank;
+}
+
+export function createPldcSeed({ bank, archived }) {
+  const quoteText = (value) => `'${String(value).replaceAll("'", "''")}'`;
+  const quoteJson = (value) => `'${JSON.stringify(value).replaceAll("'", "''")}'::jsonb`;
+
+  const bankSql = bank.map((question) => {
+    const publicData = {
+      sourceNumber: question.sourceNumber,
+      subject: 'pldc',
+      chapterId: question.chapterId,
+      chapterName: question.chapterName,
+      prompt: question.prompt,
+      options: question.options,
+    };
+    return [
+      `insert into public.questions (id, data, active, exclusion_reason) values (${quoteText(question.id)}, ${quoteJson(publicData)}, ${question.active}, null) on conflict (id) do update set data = excluded.data, active = excluded.active, exclusion_reason = excluded.exclusion_reason;`,
+      `insert into public.question_answer_keys (question_id, correct_key, explanation) values (${quoteText(question.id)}, ${quoteText(question.correctKey)}, ${quoteText(question.explanation)}) on conflict (question_id) do update set correct_key = excluded.correct_key, explanation = excluded.explanation;`,
+    ].join('\n');
+  });
+
+  const archiveSql = archived.map((item) => {
+    const data = {
+      sourceNumber: item.sourceNumber,
+      prompt: item.prompt,
+      options: item.options,
+    };
+    return [
+      `delete from public.questions where id = ${quoteText(item.id)};`,
+      `insert into public.archived_questions (id, subject, archive_category, archive_reason, data, correct_key, explanation) values (${quoteText(item.id)}, ${quoteText(item.subject)}, ${quoteText(item.archiveCategory)}, ${quoteText(item.archiveReason)}, ${quoteJson(data)}, ${quoteText(item.correctKey)}, ${quoteText(item.explanation)}) on conflict (id) do update set subject = excluded.subject, archive_category = excluded.archive_category, archive_reason = excluded.archive_reason, data = excluded.data, correct_key = excluded.correct_key, explanation = excluded.explanation;`,
+    ].join('\n');
+  });
+
+  return `-- Generated by npm run import:pldc. Do not edit.\nbegin;\n${[...bankSql, ...archiveSql].join('\n')}\ncommit;\n`;
 }
 
 async function main() {
   const markdownList = await Promise.all(pldcSources.map((sourcePath) => readFile(sourcePath, 'utf8')));
-  const bank = buildPldcBank(markdownList);
+  const { bank, archived } = buildPldcDatasets(markdownList);
   if (bank.length < 30) throw new Error('Ngân hàng Pháp luật đại cương phải có ít nhất 30 câu hợp lệ.');
   if (!process.argv.includes('--check')) {
     await mkdir(path.dirname(pldcOutputPath), { recursive: true });
+    await mkdir(path.dirname(pldcSeedPath), { recursive: true });
     await writeFile(pldcOutputPath, `${JSON.stringify(bank, null, 2)}\n`, 'utf8');
+    await writeFile(pldcArchivePath, `${JSON.stringify(archived, null, 2)}\n`, 'utf8');
+    await writeFile(pldcSeedPath, createPldcSeed({ bank, archived }), 'utf8');
   }
-  console.log(`Pháp luật đại cương: ${bank.length} câu hợp lệ (đã lọc trùng, gỡ câu lỗi OCR/hỏng đề và chuẩn hóa đáp án).`);
+  const byChapter = PLDC_CHAPTERS.map((chapter) => `${chapter.shortName}: ${bank.filter((q) => q.chapterId === chapter.id).length}`).join(' | ');
+  console.log(`PLDC Phenikaa: ${bank.length} câu trong 5 chương (${byChapter}); ${archived.length} câu ngoài phạm vi chuyển sang archive.`);
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {

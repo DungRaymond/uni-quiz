@@ -2,7 +2,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { parseQuestions, createSeed, source } from '../scripts/import-questions.mjs';
-import { buildPldcBank, pldcOutputPath, pldcSources } from '../scripts/import-pldc.mjs';
+import { buildPldcBank, buildPldcDatasets, createPldcSeed, pldcArchivePath, pldcOutputPath, pldcSources } from '../scripts/import-pldc.mjs';
+import { PLDC_CHAPTERS } from '../lib/subjects.mjs';
 import { validateBank, sampleQuestions, publicQuestion, bankVersion, signAttempt, verifyAttempt, signBankVersion, verifyCachedAttempt, gradeQuestions, TOKEN_TTL } from '../lib/quiz-core.mjs';
 
 const markdown = await readFile(source, 'utf8');
@@ -120,20 +121,35 @@ test('accepts 2, 3, and 5-option questions and rejects out-of-range correctKey',
   assert.throws(() => gradeQuestions([twoOpt], { [twoOpt.id]: 'D' }), /không hợp lệ/);
 });
 
-test('PLDC bank JSON matches both source markdown files and passes validation', async () => {
+test('PLDC bank JSON and archive JSON match both source markdown files and Phenikaa chapters', async () => {
   const pldcJson = JSON.parse(await readFile(pldcOutputPath, 'utf8'));
-  assert.equal(pldcJson.length, 321);
+  const archiveJson = JSON.parse(await readFile(pldcArchivePath, 'utf8'));
+  assert.equal(pldcJson.length + archiveJson.length, 321);
+  assert.equal(pldcJson.length, 243);
+  assert.equal(archiveJson.length, 78);
   assert.equal(validateBank(pldcJson), pldcJson);
-  assert.ok(pldcJson.every((q) => q.id.startsWith('pldc-') && q.active && q.options.length >= 2 && q.options.length <= 5));
+  const validChapterIds = new Set(PLDC_CHAPTERS.map((c) => c.id));
+  assert.ok(pldcJson.every((q) => q.id.startsWith('pldc-') && q.active && validChapterIds.has(q.chapterId) && q.chapterName && q.options.length >= 2 && q.options.length <= 5));
+  for (const chapter of PLDC_CHAPTERS) {
+    assert.ok(pldcJson.some((q) => q.chapterId === chapter.id), `Missing questions for chapter ${chapter.id}`);
+  }
+  const bankIds = new Set(pldcJson.map((q) => q.id));
+  assert.ok(archiveJson.every((q) => q.archived === true && !bankIds.has(q.id) && q.archiveCategory && q.archiveReason));
   for (const removedId of ['pldc-005', 'pldc-006', 'pldc-162', 'pldc-246']) {
     assert.equal(pldcJson.some((q) => q.id === removedId), false);
+    assert.equal(archiveJson.some((q) => q.id === removedId), false);
   }
   assert.equal(pldcJson.find((q) => q.id === 'pldc-007')?.correctKey, 'D');
   assert.equal(pldcJson.find((q) => q.id === 'pldc-181')?.correctKey, 'B');
   assert.equal(pldcJson.find((q) => q.id === 'pldc-270')?.correctKey, 'D');
-  assert.equal(pldcJson.find((q) => q.id === 'pldc-298')?.correctKey, 'A');
-  assert.equal(pldcJson.find((q) => q.id === 'pldc-326')?.correctKey, 'D');
+  assert.equal(pldcJson.find((q) => q.id === 'pldc-326'), undefined);
+  assert.equal(archiveJson.find((q) => q.id === 'pldc-326')?.correctKey, 'D');
   assert.equal(sampleQuestions(pldcJson).length, 30);
   const markdowns = await Promise.all(pldcSources.map((file) => readFile(file, 'utf8')));
+  const datasets = buildPldcDatasets(markdowns);
   assert.deepEqual(pldcJson, buildPldcBank(markdowns));
+  assert.deepEqual(archiveJson, datasets.archived);
+  const seedSql = createPldcSeed(datasets);
+  assert.ok(seedSql.includes('public.archived_questions'));
+  assert.ok(seedSql.includes('public.questions'));
 });

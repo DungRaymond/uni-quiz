@@ -4,7 +4,7 @@ import type { Attempt, OptionKey } from '../lib/types';
 import RichText from './rich-text';
 import Home from './home';
 import { readCache, readSeenIds, refreshCache, sampleUnseenQuestions, type CachedBank } from '../lib/question-cache.mjs';
-import { DEFAULT_SUBJECT, SUBJECTS, getSubject, isValidSubject, type SubjectId } from '../lib/subjects.mjs';
+import { DEFAULT_SUBJECT, PLDC_CHAPTERS, SUBJECTS, getPldcChapter, getSubject, isValidSubject, type SubjectId } from '../lib/subjects.mjs';
 
 function createMemoryStorage(): Storage {
   const map = new Map<string, string>();
@@ -30,6 +30,7 @@ function countValidSeen(bank: CachedBank | undefined, storage: Storage, subject:
 
 export default function Quiz() {
   const [subject, setSubject] = useState<SubjectId>(DEFAULT_SUBJECT);
+  const [chapter, setChapter] = useState<string>('all');
   const [banks, setBanks] = useState<Partial<Record<SubjectId, CachedBank>>>({});
   const [seenCounts, setSeenCounts] = useState<Partial<Record<SubjectId, number>>>({});
   const [errors, setErrors] = useState<Partial<Record<SubjectId, string>>>({});
@@ -49,14 +50,22 @@ export default function Quiz() {
   const error = actionError || (activeBank ? '' : (errors[subject] ?? ''));
   const answered = Object.keys(answers).length;
   const question = attempt?.questions[index];
+  const attemptSize = attempt?.questions.length ?? 0;
   const counts: Partial<Record<SubjectId, number>> = {
     'ly-duoc': banks['ly-duoc']?.questions.length ?? 0,
     pldc: banks.pldc?.questions.length ?? 0,
   };
+  const chapterCounts: Record<string, number> = {};
+  for (const item of banks.pldc?.questions ?? []) {
+    if (item.chapterId) chapterCounts[item.chapterId] = (chapterCounts[item.chapterId] ?? 0) + 1;
+  }
 
   useEffect(() => {
-    const param = new URLSearchParams(window.location.search).get('subject');
+    const params = new URLSearchParams(window.location.search);
+    const param = params.get('subject');
     if (isValidSubject(param)) setSubject(param);
+    const chapterParam = params.get('chapter');
+    if (chapterParam && getPldcChapter(chapterParam)) setChapter(chapterParam);
 
     let mounted = true;
     let storage: Storage;
@@ -124,6 +133,17 @@ export default function Quiz() {
     const url = new URL(window.location.href);
     if (next === DEFAULT_SUBJECT) url.searchParams.delete('subject');
     else url.searchParams.set('subject', next);
+    if (next !== 'pldc' || chapter === 'all') url.searchParams.delete('chapter');
+    else url.searchParams.set('chapter', chapter);
+    window.history.replaceState(null, '', url.pathname + url.search);
+  }
+
+  function selectChapter(nextChapter: string) {
+    setChapter(nextChapter);
+    setActionError('');
+    const url = new URL(window.location.href);
+    if (nextChapter === 'all') url.searchParams.delete('chapter');
+    else url.searchParams.set('chapter', nextChapter);
     window.history.replaceState(null, '', url.pathname + url.search);
   }
 
@@ -134,8 +154,12 @@ export default function Quiz() {
       if (!activeBank) throw new Error(errorsRef.current[subject] || 'Ngân hàng câu hỏi đang tải. Hãy thử lại.');
       const storage = storageRef.current ?? createMemoryStorage();
       storageRef.current = storage;
-      const { questions, seenCount } = sampleUnseenQuestions(activeBank, storage, subject);
-      setSeenCounts((prev) => ({ ...prev, [subject]: seenCount }));
+      const scopeKey = subject === 'pldc' && chapter !== 'all' ? chapter : '';
+      const pool = scopeKey
+        ? activeBank.questions.filter((item) => item.chapterId === scopeKey)
+        : activeBank.questions;
+      const { questions, seenCount } = sampleUnseenQuestions({ questions: pool }, storage, subject, 30, scopeKey);
+      if (!scopeKey) setSeenCounts((prev) => ({ ...prev, [subject]: seenCount }));
       const next: Attempt = { token: crypto.randomUUID(), questions };
       setAttempt(next); setAnswers({}); setIndex(0); setScreen('exam');
       window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -145,6 +169,7 @@ export default function Quiz() {
 
   const changeQuestion = (next: number) => { setIndex(next); window.scrollTo({ top: 0, behavior: 'smooth' }); };
   const selectedIsWrong = Boolean(question && answers[question.id] && answers[question.id] !== question.correctKey);
+  const activeChapterInfo = subject === 'pldc' && chapter !== 'all' ? getPldcChapter(chapter) : null;
 
   return <>
     <a href="#main" className="skip-link">Đến nội dung chính</a>
@@ -166,6 +191,10 @@ export default function Quiz() {
           onSelectSubject={selectSubject}
           counts={counts}
           seenCounts={seenCounts}
+          chapters={PLDC_CHAPTERS}
+          selectedChapter={chapter}
+          onSelectChapter={selectChapter}
+          chapterCounts={chapterCounts}
           busy={busy}
           start={start}
         />
@@ -174,14 +203,17 @@ export default function Quiz() {
       {screen === 'exam' && question && <>
         <div className="page-heading">
           <div>
-            <p className="eyebrow">{activeSubject.name.toUpperCase()}</p>
+            <p className="eyebrow">{activeSubject.name.toUpperCase()}{activeChapterInfo ? ` · ${activeChapterInfo.shortName.toUpperCase()}` : ''}</p>
             <h1>Tự chọn đáp án, xem giải thích ngay.</h1>
           </div>
-          <span className="quiet-badge">30 câu · Không giới hạn giờ</span>
+          <span className="quiet-badge">{attemptSize} câu · Không giới hạn giờ</span>
         </div>
         <div className="exam-layout">
           <section className="card question-card" aria-labelledby="question-title">
-            <div className="question-meta"><span>CÂU {String(index + 1).padStart(2, '0')} / 30</span><span>Một đáp án đúng</span></div>
+            <div className="question-meta">
+              <span>CÂU {String(index + 1).padStart(2, '0')} / {String(attemptSize).padStart(2, '0')}</span>
+              <span>{question.chapterName ?? 'Một đáp án đúng'}</span>
+            </div>
             <h2 id="question-title" ref={heading} tabIndex={-1}><RichText text={question.prompt} /></h2>
             <fieldset className="options" disabled={busy}>
               <legend className="sr-only">Chọn một đáp án</legend>
@@ -199,13 +231,13 @@ export default function Quiz() {
             <div className="question-bottom">
               <button className="button secondary" disabled={index === 0 || busy} onClick={() => changeQuestion(index - 1)}>Câu trước</button>
               <span className="muted small">Bạn có thể đổi đáp án bất cứ lúc nào</span>
-              <button className="button primary" disabled={busy} onClick={() => changeQuestion((index + 1) % 30)}>Câu {index === 29 ? 'đầu' : 'tiếp'} <span aria-hidden="true">→</span></button>
+              <button className="button primary" disabled={busy} onClick={() => changeQuestion((index + 1) % attemptSize)}>Câu {index === attemptSize - 1 ? 'đầu' : 'tiếp'} <span aria-hidden="true">→</span></button>
             </div>
           </section>
           <aside className="card navigator">
             <h2>Tiến độ</h2>
-            <div className="progress-copy"><span role="status" aria-live="polite">Đã thử <strong>{answered}</strong></span><span>/ 30 câu</span></div>
-            <progress value={answered} max={30} aria-label="Số câu đã thử" />
+            <div className="progress-copy"><span role="status" aria-live="polite">Đã thử <strong>{answered}</strong></span><span>/ {attemptSize} câu</span></div>
+            <progress value={answered} max={attemptSize} aria-label="Số câu đã thử" />
             <div className="question-grid">
               {attempt!.questions.map((item, position) => <button key={item.id} disabled={busy} className={`${answers[item.id] ? 'answered' : ''} ${position === index ? 'current' : ''}`} onClick={() => changeQuestion(position)} aria-label={`Câu ${position + 1}, ${answers[item.id] ? 'đã thử' : 'chưa thử'}`} aria-current={position === index ? 'step' : undefined}>{position + 1}</button>)}
             </div>

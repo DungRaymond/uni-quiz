@@ -1,4 +1,4 @@
-import type { SubjectId, SubjectInfo } from '../lib/subjects.mjs';
+import type { PldcChapterInfo, SubjectId, SubjectInfo } from '../lib/subjects.mjs';
 
 type Props = {
   subjects: SubjectInfo[];
@@ -6,12 +6,34 @@ type Props = {
   onSelectSubject: (id: SubjectId) => void;
   counts: Partial<Record<SubjectId, number>>;
   seenCounts?: Partial<Record<SubjectId, number>>;
+  chapters?: PldcChapterInfo[];
+  selectedChapter?: string;
+  onSelectChapter?: (chapterId: string) => void;
+  chapterCounts?: Record<string, number>;
   busy: boolean;
   start: () => void;
 };
 
-export default function Home({ subjects, selectedSubject, onSelectSubject, counts, seenCounts = {}, busy, start }: Props) {
-  const bankSize = counts[selectedSubject] ?? 0;
+export default function Home({
+  subjects,
+  selectedSubject,
+  onSelectSubject,
+  counts,
+  seenCounts = {},
+  chapters = [],
+  selectedChapter = 'all',
+  onSelectChapter,
+  chapterCounts = {},
+  busy,
+  start,
+}: Props) {
+  const totalBankSize = counts[selectedSubject] ?? 0;
+  const activePoolSize = selectedSubject === 'pldc' && selectedChapter !== 'all'
+    ? (chapterCounts[selectedChapter] ?? 0)
+    : totalBankSize;
+  const drawSize = Math.min(30, activePoolSize);
+  const canStart = selectedSubject === 'pldc' ? activePoolSize > 0 : activePoolSize >= 30;
+
   return <section className="home-simple" aria-labelledby="home-title">
     <h1 id="home-title">Chọn môn luyện tập</h1>
     <div className="subject-picker" role="radiogroup" aria-label="Môn học">
@@ -32,8 +54,39 @@ export default function Home({ subjects, selectedSubject, onSelectSubject, count
         </button>;
       })}
     </div>
-    <p className="home-simple-count">{bankSize ? `${bankSize} câu trong ngân hàng` : 'Đang tải câu hỏi…'} · Mỗi lượt 30 câu ngẫu nhiên</p>
-    <button className="button primary" onClick={start} disabled={busy || bankSize < 30}>
+    {selectedSubject === 'pldc' && chapters.length > 0 && onSelectChapter && (
+      <div className="chapter-picker" role="radiogroup" aria-label="Chủ đề chương Pháp luật đại cương">
+        <button
+          type="button"
+          role="radio"
+          aria-checked={selectedChapter === 'all'}
+          className={`chapter-pill${selectedChapter === 'all' ? ' active' : ''}`}
+          onClick={() => onSelectChapter('all')}
+        >
+          Tất cả ({totalBankSize})
+        </button>
+        {chapters.map((chapter) => {
+          const count = chapterCounts[chapter.id] ?? 0;
+          const active = selectedChapter === chapter.id;
+          return <button
+            key={chapter.id}
+            type="button"
+            role="radio"
+            aria-checked={active}
+            className={`chapter-pill${active ? ' active' : ''}`}
+            onClick={() => onSelectChapter(chapter.id)}
+            title={chapter.name}
+          >
+            {chapter.shortName} ({count})
+          </button>;
+        })}
+      </div>
+    )}
+    <p className="home-simple-count">
+      {activePoolSize ? `${activePoolSize} câu trong phần đã chọn` : 'Đang tải câu hỏi…'}
+      {drawSize > 0 ? ` · Mỗi lượt ${drawSize} câu ngẫu nhiên` : ''}
+    </p>
+    <button className="button primary" onClick={start} disabled={busy || !canStart}>
       {busy ? 'Đang chuẩn bị…' : 'Bắt đầu luyện'} <span aria-hidden="true">→</span>
     </button>
   </section>;

@@ -7,11 +7,12 @@ export function readCache(storage: Pick<Storage, 'getItem'>, subject?: SubjectId
 export function writeCache(storage: Pick<Storage, 'setItem'>, bank: CachedBank, subject?: SubjectId): void;
 export function refreshCache(current: CachedBank | null, storage: Pick<Storage, 'setItem'>, fetcher?: typeof fetch, subject?: SubjectId): Promise<CachedBank>;
 export function sampleCachedQuestions(bank: CachedBank): Question[];
-export function readSeenIds(storage: Pick<Storage, 'getItem'>, subject?: SubjectId): Set<string>;
-export function writeSeenIds(storage: Pick<Storage, 'setItem'>, ids: Iterable<string>, subject?: SubjectId): void;
+export function readSeenIds(storage: Pick<Storage, 'getItem'>, subject?: SubjectId, scopeKey?: string): Set<string>;
+export function writeSeenIds(storage: Pick<Storage, 'setItem'>, ids: Iterable<string>, subject?: SubjectId, scopeKey?: string): void;
 export function sampleUnseenQuestions(
-  bank: CachedBank,
+  bank: { questions: Question[] },
   storage: Pick<Storage, 'getItem' | 'setItem'>,
   subject?: SubjectId,
   count?: number,
+  scopeKey?: string,
 ): { questions: Question[]; seenCount: number; cycled: boolean };

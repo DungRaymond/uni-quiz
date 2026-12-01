@@ -2,6 +2,8 @@ export type OptionKey = 'A' | 'B' | 'C' | 'D' | 'E';
 export type Question = {
   id: string;
   sourceNumber: number;
+  chapterId?: string;
+  chapterName?: string;
   prompt: string;
   options: { key: OptionKey; text: string }[];
   correctKey: OptionKey;

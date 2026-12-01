@@ -144,3 +144,16 @@ test('sampleUnseenQuestions handles exact multiple of 30, per-subject isolation,
   assert.equal(p1.questions.length, 30);
   assert.equal(readSeenIds(multiStorage, 'pldc').size, 30);
 });
+
+test('sampleUnseenQuestions handles small chapter pool (< 30) with scopeKey', () => {
+  const disk = new Map();
+  const multiStorage = {
+    getItem: (key) => disk.get(key) ?? null,
+    setItem: (key, value) => disk.set(key, value),
+  };
+  const smallPool = { questions: questions.slice(0, 6) };
+  const res = sampleUnseenQuestions(smallPool, multiStorage, 'pldc', 30, 'quan-he-phap-luat');
+  assert.equal(res.questions.length, 6);
+  assert.equal(res.seenCount, 6);
+  assert.ok(disk.has('uni-quiz-seen-v1:pldc:quan-he-phap-luat'));
+});

@@ -48,8 +48,9 @@ try {
   const pldcResponse = await fetch(base + '/api/quiz/bank?subject=pldc');
   assert.equal(pldcResponse.status, 200);
   const pldcPayload = await pldcResponse.json();
-  assert.ok(pldcPayload.questions.length >= 300);
+  assert.ok(pldcPayload.questions.length >= 200);
   assert.equal(pldcPayload.answerKeys.length, pldcPayload.questions.length);
+  assert.ok(pldcPayload.questions.every((q) => q.chapterId && q.chapterName));
   const cachedPldc = validateCache({ ...pldcPayload, questions: pldcPayload.questions.map((question) => ({ ...question, ...pldcPayload.answerKeys.find((item) => item.id === question.id) })) });
   assert.equal(sampleCachedQuestions(cachedPldc).length, 30);
   assert.equal((await fetch(base + '/api/quiz/bank?subject=invalid')).status, 400);
