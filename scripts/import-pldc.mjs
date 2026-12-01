@@ -1,3 +1,4 @@
+import { existsSync, readFileSync } from 'node:fs';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
@@ -8,7 +9,16 @@ export const pldcSourceDir = process.env.PLDC_SOURCE_DIR || 'F:\\repo\\uni\\plqc
 export const pldcSources = [
   path.join(pldcSourceDir, 'de-cuong-phap-luat-dai-cuong.md'),
   path.join(pldcSourceDir, 'ngan-hang-cau-hoi-phap-luat-dai-cuong.md'),
+  path.join(pldcSourceDir, 'cau-hoi-trac-nghiem-phap-luat-dai-cuong-700.md'),
 ];
+export const pldcCurationPath = path.join(root, 'scripts/pldc-700-curation.json');
+export const pldcExplanationsPath = path.join(root, 'scripts/pldc-explanations.json');
+export const PLDC_700_CURATION = existsSync(pldcCurationPath)
+  ? JSON.parse(readFileSync(pldcCurationPath, 'utf8'))
+  : {};
+export const PLDC_EXPLANATIONS = existsSync(pldcExplanationsPath)
+  ? JSON.parse(readFileSync(pldcExplanationsPath, 'utf8'))
+  : {};
 export const pldcOutputPath = path.join(root, 'data/pldc-bank.json');
 export const pldcArchivePath = path.join(root, 'data/pldc-archive.json');
 export const pldcSeedPath = path.join(root, 'supabase/seed-pldc.sql');
@@ -284,7 +294,7 @@ export function parsePldcMarkdown(markdown) {
       section = line.replace(/^##\s+/, '').trim();
       continue;
     }
-    const questionMatch = line.match(/^\*\*(\d+)\.\*\*\s*(.*)$/);
+    const questionMatch = line.match(/^\*\*(?:Câu\s+)?(\d+)\.\*\*\s*(.*)$/);
     if (questionMatch) {
       flush();
       current = {
@@ -319,13 +329,18 @@ export function parsePldcMarkdown(markdown) {
   return parsed;
 }
 
-function isValidParsedQuestion(question) {
+function isStructurallyValidQuestion(question) {
   if (!question.prompt || !Number.isInteger(question.sourceNumber) || question.sourceNumber < 1) return false;
   const count = question.options.length;
   if (count < 2 || count > 5) return false;
   const expectedKeys = 'ABCDE'.slice(0, count);
   if (question.options.map((option) => option.key).join('') !== expectedKeys) return false;
   if (question.options.some((option) => !option.text)) return false;
+  return true;
+}
+
+function isValidParsedQuestion(question) {
+  if (!isStructurallyValidQuestion(question)) return false;
   return question.options.filter((option) => option.isCorrect).length === 1;
 }
 
@@ -338,29 +353,37 @@ export function buildPldcDatasets(markdownList) {
 
   for (const markdown of markdownList) {
     for (const item of parsePldcMarkdown(markdown)) {
-      if (!isValidParsedQuestion(item)) continue;
+      if (!isStructurallyValidQuestion(item)) continue;
+      const markedCorrectCount = item.options.filter((option) => option.isCorrect).length;
+      const nextId = `pldc-${String(rawIndex + 1).padStart(3, '0')}`;
+      const curated = PLDC_700_CURATION[nextId];
+      if (!curated && markedCorrectCount !== 1) continue;
+
       const key = normalizePrompt(item.prompt);
       if (seen.has(key)) continue;
       seen.add(key);
 
       rawIndex += 1;
       const id = `pldc-${String(rawIndex).padStart(3, '0')}`;
-      if (PLDC_EXCLUDED_IDS.has(id)) continue;
+      const curation = PLDC_700_CURATION[id];
+      if (PLDC_EXCLUDED_IDS.has(id) || curation?.action === 'exclude') continue;
 
       const override = PLDC_ANSWER_OVERRIDES[id];
       const defaultCorrect = item.options.find((option) => option.isCorrect);
-      const correctKey = override ? override.correctKey : defaultCorrect.key;
-      if (!item.options.some((option) => option.key === correctKey)) {
-        throw new Error(`Override đáp án không hợp lệ cho ${id}: ${correctKey}`);
+      const correctKey = curation?.correctKey ?? (override ? override.correctKey : defaultCorrect?.key);
+      if (!correctKey || !item.options.some((option) => option.key === correctKey)) {
+        throw new Error(`Đáp án không hợp lệ cho ${id}: ${correctKey}`);
       }
+      const chosenOption = item.options.find((option) => option.key === correctKey);
 
-      const explanation = override
+      const defaultExplanation = override
         ? override.explanation
         : item.notes.length > 0
           ? `${item.notes.join(' ')}${item.section ? ` (${item.section})` : ''}`
-          : `${item.section ? `${item.section}. ` : ''}Đáp án đúng: ${defaultCorrect.key}. ${defaultCorrect.text}`;
+          : `${item.section ? `${item.section}. ` : ''}Đáp án đúng: ${chosenOption.key}. ${chosenOption.text}`;
+      const explanation = PLDC_EXPLANATIONS[id] || defaultExplanation;
 
-      const chapterId = PLDC_CHAPTER_BY_ID.get(id);
+      const chapterId = curation?.action === 'bank' ? curation.chapterId : PLDC_CHAPTER_BY_ID.get(id);
       if (chapterId) {
         const chapter = getPldcChapter(chapterId);
         if (!chapter) throw new Error(`Không tìm thấy chương ${chapterId} cho ${id}`);
@@ -379,7 +402,7 @@ export function buildPldcDatasets(markdownList) {
         continue;
       }
 
-      const archiveCategory = PLDC_ARCHIVE_BY_ID.get(id);
+      const archiveCategory = curation?.action === 'archive' ? curation.archiveCategory : PLDC_ARCHIVE_BY_ID.get(id);
       if (archiveCategory) {
         archived.push({
           id,

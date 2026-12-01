@@ -121,15 +121,16 @@ test('accepts 2, 3, and 5-option questions and rejects out-of-range correctKey',
   assert.throws(() => gradeQuestions([twoOpt], { [twoOpt.id]: 'D' }), /không hợp lệ/);
 });
 
-test('PLDC bank JSON and archive JSON match both source markdown files and Phenikaa chapters', async () => {
+test('PLDC bank JSON and archive JSON match all source markdown files and Phenikaa chapters', async () => {
   const pldcJson = JSON.parse(await readFile(pldcOutputPath, 'utf8'));
   const archiveJson = JSON.parse(await readFile(pldcArchivePath, 'utf8'));
-  assert.equal(pldcJson.length + archiveJson.length, 321);
-  assert.equal(pldcJson.length, 243);
-  assert.equal(archiveJson.length, 78);
+  assert.equal(pldcJson.length + archiveJson.length, 741);
+  assert.equal(pldcJson.length, 570);
+  assert.equal(archiveJson.length, 171);
   assert.equal(validateBank(pldcJson), pldcJson);
   const validChapterIds = new Set(PLDC_CHAPTERS.map((c) => c.id));
   assert.ok(pldcJson.every((q) => q.id.startsWith('pldc-') && q.active && validChapterIds.has(q.chapterId) && q.chapterName && q.options.length >= 2 && q.options.length <= 5));
+  assert.ok(pldcJson.every((q) => q.explanation.length >= 25 && !q.explanation.includes('Đáp án đúng:')));
   for (const chapter of PLDC_CHAPTERS) {
     assert.ok(pldcJson.some((q) => q.chapterId === chapter.id), `Missing questions for chapter ${chapter.id}`);
   }

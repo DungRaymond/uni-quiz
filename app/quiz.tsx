@@ -44,6 +44,7 @@ export default function Quiz() {
   const storageRef = useRef<Storage | null>(null);
   const lock = useRef(false);
   const heading = useRef<HTMLHeadingElement>(null);
+  const questionCardRef = useRef<HTMLElement>(null);
 
   const activeSubject = getSubject(subject) ?? SUBJECTS[0];
   const activeBank = banks[subject] ?? null;
@@ -119,7 +120,7 @@ export default function Quiz() {
     return () => { mounted = false; window.clearInterval(interval); window.removeEventListener('online', refreshAll); };
   }, []);
 
-  useEffect(() => { heading.current?.focus(); }, [screen, index]);
+  useEffect(() => { heading.current?.focus({ preventScroll: true }); }, [screen, index]);
   useEffect(() => {
     if (screen !== 'exam') return;
     const warn = (event: BeforeUnloadEvent) => { event.preventDefault(); };
@@ -162,12 +163,22 @@ export default function Quiz() {
       if (!scopeKey) setSeenCounts((prev) => ({ ...prev, [subject]: seenCount }));
       const next: Attempt = { token: crypto.randomUUID(), questions };
       setAttempt(next); setAnswers({}); setIndex(0); setScreen('exam');
-      window.scrollTo({ top: 0, behavior: 'smooth' });
+      scrollToQuestionCard();
     } catch (err) { setActionError(err instanceof Error ? err.message : 'Không tạo được đề.'); }
     finally { lock.current = false; setBusy(false); }
   }
 
-  const changeQuestion = (next: number) => { setIndex(next); window.scrollTo({ top: 0, behavior: 'smooth' }); };
+  function scrollToQuestionCard() {
+    window.requestAnimationFrame(() => {
+      if (window.matchMedia('(max-width: 680px)').matches && questionCardRef.current) {
+        questionCardRef.current.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      } else {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+    });
+  }
+
+  const changeQuestion = (next: number) => { setIndex(next); scrollToQuestionCard(); };
   const selectedIsWrong = Boolean(question && answers[question.id] && answers[question.id] !== question.correctKey);
   const activeChapterInfo = subject === 'pldc' && chapter !== 'all' ? getPldcChapter(chapter) : null;
 
@@ -209,7 +220,7 @@ export default function Quiz() {
           <span className="quiet-badge">{attemptSize} câu · Không giới hạn giờ</span>
         </div>
         <div className="exam-layout">
-          <section className="card question-card" aria-labelledby="question-title">
+          <section className="card question-card" ref={questionCardRef} aria-labelledby="question-title">
             <div className="question-meta">
               <span>CÂU {String(index + 1).padStart(2, '0')} / {String(attemptSize).padStart(2, '0')}</span>
               <span>{question.chapterName ?? 'Một đáp án đúng'}</span>

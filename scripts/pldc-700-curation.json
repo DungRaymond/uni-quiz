@@ -1,0 +1,2294 @@
+{
+  "pldc-334": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-335": {
+    "action": "exclude",
+    "reason": "Phương án D bị lỗi cắt chữ OCR ([…]au)"
+  },
+  "pldc-336": {
+    "action": "exclude",
+    "reason": "Câu hỏi và các phương án bị lỗi cắt chữ OCR ([…])"
+  },
+  "pldc-337": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-338": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-339": {
+    "action": "exclude",
+    "reason": "Kiến thức lỗi thời (hỏi số lượng tỉnh, thành phố trực thuộc trung ương 'hiện nay' với đáp án 63 không còn đúng)"
+  },
+  "pldc-340": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-341": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-342": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-343": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-344": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-345": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-346": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-347": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-348": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-349": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-350": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-351": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-352": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-353": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-354": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-355": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-356": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "phap-luat"
+  },
+  "pldc-357": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "phap-luat"
+  },
+  "pldc-358": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-359": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-360": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-361": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "phap-luat"
+  },
+  "pldc-362": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-363": {
+    "action": "exclude",
+    "reason": "Kiến thức lỗi thời (hỏi số cơ quan thuộc Chính phủ 'hiện nay' với các phương án 8–11 không còn đúng sau sắp xếp bộ máy năm 2025)"
+  },
+  "pldc-364": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-365": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-366": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-367": {
+    "action": "exclude",
+    "reason": "Không có phương án đúng (HĐND là cơ quan quyền lực nhà nước ở địa phương, không phải lập pháp/hành pháp/tư pháp)"
+  },
+  "pldc-368": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-369": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-370": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-371": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-372": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-373": {
+    "action": "exclude",
+    "reason": "Kiến thức lỗi thời theo Luật Doanh nghiệp hiện hành và có lỗi chính tả (thẻ -> thể)"
+  },
+  "pldc-374": {
+    "action": "archive",
+    "correctKey": "C",
+    "archiveCategory": "luat-khac"
+  },
+  "pldc-375": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "phap-luat"
+  },
+  "pldc-376": {
+    "action": "archive",
+    "correctKey": "B",
+    "archiveCategory": "luat-lao-dong-chi-tiet"
+  },
+  "pldc-377": {
+    "action": "exclude",
+    "reason": "Số liệu đơn vị hành chính cấp tỉnh 'hiện nay' trong các phương án (62, 63, 64, 65) đã lỗi thời so với thực tế sau khi sắp xếp lại đơn vị hành chính cấp tỉnh."
+  },
+  "pldc-378": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "phap-luat"
+  },
+  "pldc-379": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "phap-luat"
+  },
+  "pldc-380": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "quan-he-phap-luat"
+  },
+  "pldc-381": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "quan-he-phap-luat"
+  },
+  "pldc-382": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "phap-luat"
+  },
+  "pldc-383": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "phap-luat"
+  },
+  "pldc-384": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "phap-luat"
+  },
+  "pldc-385": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "quan-he-phap-luat"
+  },
+  "pldc-386": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-387": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-388": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "phap-luat"
+  },
+  "pldc-389": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "phap-luat"
+  },
+  "pldc-390": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "vi-pham-phap-luat"
+  },
+  "pldc-391": {
+    "action": "exclude",
+    "reason": "Sai trích dẫn văn bản luật (thẩm quyền xét xử quy định tại BLTTHS, không phải Điều 271 BLHS 1999)"
+  },
+  "pldc-392": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "quan-he-phap-luat"
+  },
+  "pldc-393": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "phap-luat"
+  },
+  "pldc-394": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-395": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "phap-luat"
+  },
+  "pldc-396": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-397": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-398": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "phap-luat"
+  },
+  "pldc-399": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "vi-pham-phap-luat"
+  },
+  "pldc-400": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "phap-luat"
+  },
+  "pldc-401": {
+    "action": "exclude",
+    "reason": "Số lượng cơ quan thuộc Chính phủ 'hiện nay' trong các phương án (8, 9, 10, 11) không còn phù hợp sau khi sắp xếp, tinh gọn bộ máy Chính phủ."
+  },
+  "pldc-402": {
+    "action": "archive",
+    "correctKey": "B",
+    "archiveCategory": "luat-khac"
+  },
+  "pldc-403": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "phap-luat"
+  },
+  "pldc-404": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "phap-luat"
+  },
+  "pldc-405": {
+    "action": "exclude",
+    "reason": "Các phương án đều sai vì Hội đồng nhân dân là cơ quan quyền lực nhà nước ở địa phương, không phải cơ quan lập pháp, hành pháp hay tư pháp."
+  },
+  "pldc-406": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-407": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-408": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-409": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-410": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-411": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-412": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-413": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-414": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "phap-luat"
+  },
+  "pldc-415": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "quan-he-phap-luat"
+  },
+  "pldc-416": {
+    "action": "exclude",
+    "reason": "Câu hỏi có nhiều đáp án đúng (cả TAND cấp huyện và cấp tỉnh đều có thẩm quyền xét xử sơ thẩm, TAND tối cao không xét xử sơ thẩm) nên không có phương án duy nhất đúng."
+  },
+  "pldc-417": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "phap-luat"
+  },
+  "pldc-418": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "phap-luat"
+  },
+  "pldc-419": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-420": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-421": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-422": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-423": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-424": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-425": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "phap-luat"
+  },
+  "pldc-426": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "vi-pham-phap-luat"
+  },
+  "pldc-427": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "vi-pham-phap-luat"
+  },
+  "pldc-428": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-429": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-430": {
+    "action": "exclude",
+    "reason": "Kiến thức lỗi thời: từ năm 2025 Việt Nam bỏ cấp huyện, tổ chức chính quyền địa phương 2 cấp (tỉnh, xã), không còn phương án nào đúng."
+  },
+  "pldc-431": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-432": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-433": {
+    "action": "exclude",
+    "reason": "Kiến thức lỗi thời (sau sáp nhập tỉnh năm 2025 không còn 55-58 tỉnh) và có lỗi chính tả OCR ('các tính')."
+  },
+  "pldc-434": {
+    "action": "exclude",
+    "reason": "Phương án B bị lỗi nội dung ('Cả B và C đều đúng' tự tham chiếu chính nó do đảo đáp án)."
+  },
+  "pldc-435": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-436": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-437": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-438": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-439": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-440": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-441": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-442": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-443": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-444": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-445": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-446": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-447": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "phap-luat"
+  },
+  "pldc-448": {
+    "action": "exclude",
+    "reason": "Kiến thức lỗi thời: từ năm 2025 Chính phủ Việt Nam có 14 Bộ (và 3 cơ quan ngang bộ), không còn phương án nào đúng."
+  },
+  "pldc-449": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-450": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "phap-luat"
+  },
+  "pldc-451": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-452": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-453": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-454": {
+    "action": "exclude",
+    "reason": "Kiến thức mang tính thời điểm và đã lỗi thời (năm 2026 đã là Ban Chấp hành Trung ương khóa XIV, không có đáp án đúng)."
+  },
+  "pldc-455": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-456": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-457": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-458": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "phap-luat"
+  },
+  "pldc-459": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-460": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "phap-luat"
+  },
+  "pldc-461": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "phap-luat"
+  },
+  "pldc-462": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "phap-luat"
+  },
+  "pldc-463": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "phap-luat"
+  },
+  "pldc-464": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-465": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-466": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "quan-he-phap-luat"
+  },
+  "pldc-467": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "quan-he-phap-luat"
+  },
+  "pldc-468": {
+    "action": "exclude",
+    "reason": "Kiến thức lỗi thời theo Luật Ban hành VBQPPL hiện hành (cả 4 tổ chức nêu ra đều không có thẩm quyền ban hành VBQPPL độc lập)."
+  },
+  "pldc-469": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "quan-he-phap-luat"
+  },
+  "pldc-470": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "quan-he-phap-luat"
+  },
+  "pldc-471": {
+    "action": "exclude",
+    "reason": "Số liệu số tỉnh 'hiện nay' trong các phương án (55, 56, 57, 58) đã lỗi thời so với thực tế sau khi sắp xếp đơn vị hành chính cấp tỉnh."
+  },
+  "pldc-472": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "phap-luat"
+  },
+  "pldc-473": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "quan-he-phap-luat"
+  },
+  "pldc-474": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "phap-luat"
+  },
+  "pldc-475": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "phap-luat"
+  },
+  "pldc-476": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "phap-luat"
+  },
+  "pldc-477": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "phap-luat"
+  },
+  "pldc-478": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "phap-luat"
+  },
+  "pldc-479": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-480": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "phap-luat"
+  },
+  "pldc-481": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "vi-pham-phap-luat"
+  },
+  "pldc-482": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-483": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-484": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-485": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-486": {
+    "action": "exclude",
+    "reason": "Số lượng Bộ 'hiện nay' trong các phương án (16, 17, 18, 19 Bộ) đã lỗi thời so với cơ cấu Chính phủ sau tinh gọn bộ máy (14 Bộ, 3 cơ quan ngang Bộ)."
+  },
+  "pldc-487": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-488": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-489": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-490": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "phap-luat"
+  },
+  "pldc-491": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-492": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-493": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-494": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-495": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-496": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-497": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "phap-luat"
+  },
+  "pldc-498": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-499": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-500": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-501": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-502": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-503": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-504": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-505": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-506": {
+    "action": "exclude",
+    "reason": "Nhiều tổ chức trong các phương án (ĐCSVN, Hội LHPN, Đoàn TNCS, Tổng LĐLĐVN) đều không có thẩm quyền tự ban hành VBQPPL theo Luật Ban hành VBQPPL hiện hành, câu hỏi không có đáp án đúng duy nhất."
+  },
+  "pldc-507": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-508": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "vi-pham-phap-luat"
+  },
+  "pldc-509": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-510": {
+    "action": "exclude",
+    "reason": "Câu hỏi lỗi thời (hiện tại là Quốc hội khóa XV/XVI, không có đáp án đúng trong các lựa chọn)"
+  },
+  "pldc-511": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-512": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-513": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-514": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-515": {
+    "action": "exclude",
+    "reason": "Lỗi thời theo Luật Tổ chức TAND 2014/2024 (tên gọi và danh sách tòa chuyên trách đã thay đổi)"
+  },
+  "pldc-516": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "phap-luat"
+  },
+  "pldc-517": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-518": {
+    "action": "archive",
+    "correctKey": "B",
+    "archiveCategory": "luat-khac"
+  },
+  "pldc-519": {
+    "action": "archive",
+    "correctKey": "A",
+    "archiveCategory": "luat-khac"
+  },
+  "pldc-520": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "quan-he-phap-luat"
+  },
+  "pldc-521": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-522": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "phap-luat"
+  },
+  "pldc-523": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "quan-he-phap-luat"
+  },
+  "pldc-524": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-525": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "phap-luat"
+  },
+  "pldc-526": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "quan-he-phap-luat"
+  },
+  "pldc-527": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "quan-he-phap-luat"
+  },
+  "pldc-528": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-529": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "phap-luat"
+  },
+  "pldc-530": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "quan-he-phap-luat"
+  },
+  "pldc-531": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "phap-luat"
+  },
+  "pldc-532": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-533": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "phap-luat"
+  },
+  "pldc-534": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "phap-luat"
+  },
+  "pldc-535": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "vi-pham-phap-luat"
+  },
+  "pldc-536": {
+    "action": "exclude",
+    "reason": "Sai tên văn bản và điều luật (thẩm quyền xét xử của TAND thuộc BLTTHS, không phải Khoản 1 Điều 271 BLHS 1999)"
+  },
+  "pldc-537": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "phap-luat"
+  },
+  "pldc-538": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "phap-luat"
+  },
+  "pldc-539": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-540": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "phap-luat"
+  },
+  "pldc-541": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "phap-luat"
+  },
+  "pldc-542": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "vi-pham-phap-luat"
+  },
+  "pldc-543": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "phap-luat"
+  },
+  "pldc-544": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-545": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-546": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-547": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-548": {
+    "action": "exclude",
+    "reason": "Các phương án (Khóa 10, 11, 12, 13) đều đã lỗi thời vì hiện nay Quốc hội Việt Nam đang ở khóa XV."
+  },
+  "pldc-549": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-550": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-551": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-552": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "phap-luat"
+  },
+  "pldc-553": {
+    "action": "exclude",
+    "reason": "Theo Luật Tổ chức TAND hiện hành, có 6 tòa chuyên trách gồm Hình sự, Dân sự, Hành chính, Kinh tế, Lao động, Gia đình và người chưa thành niên; không có phương án nào liệt kê chính xác tên gọi này."
+  },
+  "pldc-554": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-555": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-556": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-557": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-558": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "phap-luat"
+  },
+  "pldc-559": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "phap-luat"
+  },
+  "pldc-560": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-561": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "phap-luat"
+  },
+  "pldc-562": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-563": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-564": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-565": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-566": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-567": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-568": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-569": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "phap-luat"
+  },
+  "pldc-570": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-571": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-572": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-573": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "phap-luat"
+  },
+  "pldc-574": {
+    "action": "exclude",
+    "reason": "Câu hỏi dựa trên Hiến pháp 1992 đã hết hiệu lực, không còn phù hợp với cơ cấu TAND hiện hành"
+  },
+  "pldc-575": {
+    "action": "exclude",
+    "reason": "Câu hỏi có hai phương án đúng (B và C) nhưng không có lựa chọn cả B và C đều đúng"
+  },
+  "pldc-576": {
+    "action": "exclude",
+    "reason": "Câu hỏi không nêu rõ cấp Tòa án và số lượng tòa chuyên trách thay đổi theo Luật Tổ chức TAND qua các thời kỳ"
+  },
+  "pldc-577": {
+    "action": "exclude",
+    "reason": "Theo Luật Cán bộ, công chức và Luật Phòng, chống tham nhũng hiện hành, công chức không được tham gia quản lý cả 4 loại hình trên"
+  },
+  "pldc-578": {
+    "action": "archive",
+    "correctKey": "C",
+    "archiveCategory": "luat-khac"
+  },
+  "pldc-579": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "quan-he-phap-luat"
+  },
+  "pldc-580": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "quan-he-phap-luat"
+  },
+  "pldc-581": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "phap-luat"
+  },
+  "pldc-582": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "phap-luat"
+  },
+  "pldc-583": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "phap-luat"
+  },
+  "pldc-584": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "phap-luat"
+  },
+  "pldc-585": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "quan-he-phap-luat"
+  },
+  "pldc-586": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "phap-luat"
+  },
+  "pldc-587": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-588": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "phap-luat"
+  },
+  "pldc-589": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-590": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "phap-luat"
+  },
+  "pldc-591": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "phap-luat"
+  },
+  "pldc-592": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "quan-he-phap-luat"
+  },
+  "pldc-593": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "phap-luat"
+  },
+  "pldc-594": {
+    "action": "exclude",
+    "reason": "Phương án D diễn đạt mập mờ ('Cả A và B hoặc A hoặc B') và gây trùng lặp với phương án A"
+  },
+  "pldc-595": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-596": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "phap-luat"
+  },
+  "pldc-597": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "phap-luat"
+  },
+  "pldc-598": {
+    "action": "archive",
+    "correctKey": "C",
+    "archiveCategory": "luat-hanh-chinh-chi-tiet"
+  },
+  "pldc-599": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-600": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-601": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "vi-pham-phap-luat"
+  },
+  "pldc-602": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "phap-luat"
+  },
+  "pldc-603": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "phap-luat"
+  },
+  "pldc-604": {
+    "action": "exclude",
+    "reason": "Không có đáp án chính xác theo pháp luật tố tụng hiện hành (thời hạn kháng nghị của VKS cấp trên là 30 ngày và Tòa án không có quyền kháng nghị phúc thẩm)"
+  },
+  "pldc-605": {
+    "action": "archive",
+    "correctKey": "A",
+    "archiveCategory": "luat-khac"
+  },
+  "pldc-606": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-607": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-608": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-609": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-610": {
+    "action": "exclude",
+    "reason": "Chế định hòa giải mang tính đa ngành (có trong Luật HNGĐ, Luật Lao động và Luật Tố tụng dân sự) nên câu hỏi mơ hồ"
+  },
+  "pldc-611": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-612": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-613": {
+    "action": "exclude",
+    "reason": "Cả B (tập trung dân chủ) và C (quyền lực nhà nước thống nhất, có phân công, phối hợp) đều là nguyên tắc cơ bản của bộ máy Nhà nước CHXHCN Việt Nam theo Hiến pháp 2013, không có phương án gộp B và C."
+  },
+  "pldc-614": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-615": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-616": {
+    "action": "archive",
+    "correctKey": "B",
+    "archiveCategory": "luat-dan-su-chi-tiet"
+  },
+  "pldc-617": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-618": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-619": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-620": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-621": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "phap-luat"
+  },
+  "pldc-622": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "phap-luat"
+  },
+  "pldc-623": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-624": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-625": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-626": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-627": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-628": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-629": {
+    "action": "exclude",
+    "reason": "Lỗi OCR: phương án A lặp chữ và phương án B bị cắt cụt câu"
+  },
+  "pldc-630": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-631": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-632": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-633": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-634": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-635": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-636": {
+    "action": "exclude",
+    "reason": "Lỗi thời: Hiến pháp đang có hiệu lực là Hiến pháp năm 2013, không có phương án nào đúng"
+  },
+  "pldc-637": {
+    "action": "archive",
+    "correctKey": "B",
+    "archiveCategory": "luat-lao-dong-chi-tiet"
+  },
+  "pldc-638": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-639": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-640": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-641": {
+    "action": "exclude",
+    "reason": "Lỗi OCR: phương án C và D bị xáo trộn, cắt chữ ('Xét xử đều sai')"
+  },
+  "pldc-642": {
+    "action": "archive",
+    "correctKey": "D",
+    "archiveCategory": "luat-khac"
+  },
+  "pldc-643": {
+    "action": "archive",
+    "correctKey": "C",
+    "archiveCategory": "luat-khac"
+  },
+  "pldc-644": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "vi-pham-phap-luat"
+  },
+  "pldc-645": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "phap-luat"
+  },
+  "pldc-646": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "quan-he-phap-luat"
+  },
+  "pldc-647": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "phap-luat"
+  },
+  "pldc-648": {
+    "action": "exclude",
+    "reason": "Câu hỏi bị khuyết nội dung ([…]) do lỗi OCR."
+  },
+  "pldc-649": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-650": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "quan-he-phap-luat"
+  },
+  "pldc-651": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "phap-luat"
+  },
+  "pldc-652": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "quan-he-phap-luat"
+  },
+  "pldc-653": {
+    "action": "exclude",
+    "reason": "Câu hỏi phủ định tìm đặc trưng không phải của cơ quan nhà nước nhưng cả A và B đều là đặc trưng đúng, còn C và D là lựa chọn tổng hợp nên không có phương án phù hợp."
+  },
+  "pldc-654": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "vi-pham-phap-luat"
+  },
+  "pldc-655": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "vi-pham-phap-luat"
+  },
+  "pldc-656": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-657": {
+    "action": "archive",
+    "correctKey": "C",
+    "archiveCategory": "luat-khac"
+  },
+  "pldc-658": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-659": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-660": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-661": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-662": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-663": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-664": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-665": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-666": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "phap-luat"
+  },
+  "pldc-667": {
+    "action": "exclude",
+    "reason": "Phương án A và B bị lỗi cắt ghép câu chữ không hoàn chỉnh nên không có đáp án đúng rõ ràng."
+  },
+  "pldc-668": {
+    "action": "archive",
+    "correctKey": "B",
+    "archiveCategory": "luat-khac"
+  },
+  "pldc-669": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "phap-luat"
+  },
+  "pldc-670": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-671": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-672": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-673": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-674": {
+    "action": "exclude",
+    "reason": "Bản Hiến pháp đang có hiệu lực hiện nay của Việt Nam là Hiến pháp 2013, không có trong các phương án lựa chọn."
+  },
+  "pldc-675": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "phap-luat"
+  },
+  "pldc-676": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "phap-luat"
+  },
+  "pldc-677": {
+    "action": "archive",
+    "correctKey": "D",
+    "archiveCategory": "luat-hanh-chinh-chi-tiet"
+  },
+  "pldc-678": {
+    "action": "archive",
+    "correctKey": "D",
+    "archiveCategory": "luat-hanh-chinh-chi-tiet"
+  },
+  "pldc-679": {
+    "action": "archive",
+    "correctKey": "C",
+    "archiveCategory": "luat-hanh-chinh-chi-tiet"
+  },
+  "pldc-680": {
+    "action": "archive",
+    "correctKey": "B",
+    "archiveCategory": "luat-hanh-chinh-chi-tiet"
+  },
+  "pldc-681": {
+    "action": "archive",
+    "correctKey": "B",
+    "archiveCategory": "luat-hinh-su-chi-tiet"
+  },
+  "pldc-682": {
+    "action": "archive",
+    "correctKey": "D",
+    "archiveCategory": "luat-hinh-su-chi-tiet"
+  },
+  "pldc-683": {
+    "action": "archive",
+    "correctKey": "C",
+    "archiveCategory": "luat-hinh-su-chi-tiet"
+  },
+  "pldc-684": {
+    "action": "archive",
+    "correctKey": "C",
+    "archiveCategory": "luat-hinh-su-chi-tiet"
+  },
+  "pldc-685": {
+    "action": "archive",
+    "correctKey": "B",
+    "archiveCategory": "luat-hinh-su-chi-tiet"
+  },
+  "pldc-686": {
+    "action": "archive",
+    "correctKey": "B",
+    "archiveCategory": "luat-hinh-su-chi-tiet"
+  },
+  "pldc-687": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-688": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-689": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-690": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-691": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-692": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-693": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-694": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-695": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-696": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-697": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-698": {
+    "action": "archive",
+    "correctKey": "B",
+    "archiveCategory": "luat-khac"
+  },
+  "pldc-699": {
+    "action": "archive",
+    "correctKey": "B",
+    "archiveCategory": "luat-khac"
+  },
+  "pldc-700": {
+    "action": "exclude",
+    "reason": "Quy định cũ đã hết hiệu lực (Luật Thi hành án dân sự hiện hành quy định thời hiệu yêu cầu thi hành án là 5 năm, không có đáp án đúng)."
+  },
+  "pldc-701": {
+    "action": "exclude",
+    "reason": "Quy định cũ đã hết hiệu lực (Luật Thi hành án dân sự hiện hành quy định thời hiệu yêu cầu thi hành án là 5 năm, không có đáp án đúng)."
+  },
+  "pldc-702": {
+    "action": "archive",
+    "correctKey": "B",
+    "archiveCategory": "luat-khac"
+  },
+  "pldc-703": {
+    "action": "archive",
+    "correctKey": "A",
+    "archiveCategory": "luat-khac"
+  },
+  "pldc-704": {
+    "action": "archive",
+    "correctKey": "C",
+    "archiveCategory": "luat-khac"
+  },
+  "pldc-705": {
+    "action": "archive",
+    "correctKey": "C",
+    "archiveCategory": "luat-khac"
+  },
+  "pldc-706": {
+    "action": "archive",
+    "correctKey": "A",
+    "archiveCategory": "luat-khac"
+  },
+  "pldc-707": {
+    "action": "archive",
+    "correctKey": "A",
+    "archiveCategory": "luat-khac"
+  },
+  "pldc-708": {
+    "action": "archive",
+    "correctKey": "A",
+    "archiveCategory": "luat-khac"
+  },
+  "pldc-709": {
+    "action": "archive",
+    "correctKey": "A",
+    "archiveCategory": "luat-khac"
+  },
+  "pldc-710": {
+    "action": "archive",
+    "correctKey": "A",
+    "archiveCategory": "luat-khac"
+  },
+  "pldc-711": {
+    "action": "archive",
+    "correctKey": "A",
+    "archiveCategory": "luat-khac"
+  },
+  "pldc-712": {
+    "action": "archive",
+    "correctKey": "C",
+    "archiveCategory": "luat-khac"
+  },
+  "pldc-713": {
+    "action": "archive",
+    "correctKey": "C",
+    "archiveCategory": "luat-khac"
+  },
+  "pldc-714": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-715": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-716": {
+    "action": "archive",
+    "correctKey": "C",
+    "archiveCategory": "luat-khac"
+  },
+  "pldc-717": {
+    "action": "archive",
+    "correctKey": "D",
+    "archiveCategory": "luat-khac"
+  },
+  "pldc-718": {
+    "action": "archive",
+    "correctKey": "D",
+    "archiveCategory": "luat-khac"
+  },
+  "pldc-719": {
+    "action": "archive",
+    "correctKey": "B",
+    "archiveCategory": "luat-khac"
+  },
+  "pldc-720": {
+    "action": "archive",
+    "correctKey": "D",
+    "archiveCategory": "luat-khac"
+  },
+  "pldc-721": {
+    "action": "exclude",
+    "reason": "Phương án C và D trùng lặp nhau ('Cả A và B đều sai')."
+  },
+  "pldc-722": {
+    "action": "archive",
+    "correctKey": "B",
+    "archiveCategory": "luat-khac"
+  },
+  "pldc-723": {
+    "action": "archive",
+    "correctKey": "D",
+    "archiveCategory": "luat-khac"
+  },
+  "pldc-724": {
+    "action": "archive",
+    "correctKey": "C",
+    "archiveCategory": "luat-dan-su-chi-tiet"
+  },
+  "pldc-725": {
+    "action": "archive",
+    "correctKey": "A",
+    "archiveCategory": "luat-dan-su-chi-tiet"
+  },
+  "pldc-726": {
+    "action": "archive",
+    "correctKey": "C",
+    "archiveCategory": "luat-dan-su-chi-tiet"
+  },
+  "pldc-727": {
+    "action": "archive",
+    "correctKey": "A",
+    "archiveCategory": "luat-dan-su-chi-tiet"
+  },
+  "pldc-728": {
+    "action": "archive",
+    "correctKey": "C",
+    "archiveCategory": "luat-dan-su-chi-tiet"
+  },
+  "pldc-729": {
+    "action": "archive",
+    "correctKey": "D",
+    "archiveCategory": "luat-dan-su-chi-tiet"
+  },
+  "pldc-730": {
+    "action": "archive",
+    "correctKey": "A",
+    "archiveCategory": "luat-dan-su-chi-tiet"
+  },
+  "pldc-731": {
+    "action": "archive",
+    "correctKey": "A",
+    "archiveCategory": "luat-dan-su-chi-tiet"
+  },
+  "pldc-732": {
+    "action": "archive",
+    "correctKey": "A",
+    "archiveCategory": "luat-dan-su-chi-tiet"
+  },
+  "pldc-733": {
+    "action": "exclude",
+    "reason": "Lỗi pháp lý trong tất cả các phương án: phúc thẩm xét xử bản án, quyết định chưa có hiệu lực pháp luật, không phải đã có hiệu lực pháp luật."
+  },
+  "pldc-734": {
+    "action": "archive",
+    "correctKey": "A",
+    "archiveCategory": "luat-dan-su-chi-tiet"
+  },
+  "pldc-735": {
+    "action": "exclude",
+    "reason": "Đề bài sai về mặt pháp lý (nhầm lẫn giữa bản án đã có hiệu lực pháp luật với thủ tục phúc thẩm)."
+  },
+  "pldc-736": {
+    "action": "archive",
+    "correctKey": "A",
+    "archiveCategory": "luat-dan-su-chi-tiet"
+  },
+  "pldc-737": {
+    "action": "archive",
+    "correctKey": "C",
+    "archiveCategory": "luat-dan-su-chi-tiet"
+  },
+  "pldc-738": {
+    "action": "archive",
+    "correctKey": "A",
+    "archiveCategory": "luat-dan-su-chi-tiet"
+  },
+  "pldc-739": {
+    "action": "archive",
+    "correctKey": "B",
+    "archiveCategory": "luat-dan-su-chi-tiet"
+  },
+  "pldc-740": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-741": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-742": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-743": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-744": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-745": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-746": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-747": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-748": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-749": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-750": {
+    "action": "archive",
+    "correctKey": "A",
+    "archiveCategory": "luat-hanh-chinh-chi-tiet"
+  },
+  "pldc-751": {
+    "action": "archive",
+    "correctKey": "C",
+    "archiveCategory": "luat-hanh-chinh-chi-tiet"
+  },
+  "pldc-752": {
+    "action": "archive",
+    "correctKey": "D",
+    "archiveCategory": "luat-hanh-chinh-chi-tiet"
+  },
+  "pldc-753": {
+    "action": "archive",
+    "correctKey": "C",
+    "archiveCategory": "luat-hanh-chinh-chi-tiet"
+  },
+  "pldc-754": {
+    "action": "archive",
+    "correctKey": "C",
+    "archiveCategory": "luat-hanh-chinh-chi-tiet"
+  },
+  "pldc-755": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-756": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-757": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-758": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-759": {
+    "action": "archive",
+    "correctKey": "C",
+    "archiveCategory": "luat-hinh-su-chi-tiet"
+  },
+  "pldc-760": {
+    "action": "archive",
+    "correctKey": "B",
+    "archiveCategory": "luat-hinh-su-chi-tiet"
+  },
+  "pldc-761": {
+    "action": "archive",
+    "correctKey": "A",
+    "archiveCategory": "luat-hinh-su-chi-tiet"
+  },
+  "pldc-762": {
+    "action": "archive",
+    "correctKey": "C",
+    "archiveCategory": "luat-hinh-su-chi-tiet"
+  },
+  "pldc-763": {
+    "action": "archive",
+    "correctKey": "A",
+    "archiveCategory": "luat-hinh-su-chi-tiet"
+  },
+  "pldc-764": {
+    "action": "archive",
+    "correctKey": "A",
+    "archiveCategory": "luat-hinh-su-chi-tiet"
+  },
+  "pldc-765": {
+    "action": "archive",
+    "correctKey": "C",
+    "archiveCategory": "luat-hinh-su-chi-tiet"
+  },
+  "pldc-766": {
+    "action": "archive",
+    "correctKey": "C",
+    "archiveCategory": "luat-hinh-su-chi-tiet"
+  },
+  "pldc-767": {
+    "action": "archive",
+    "correctKey": "B",
+    "archiveCategory": "luat-hinh-su-chi-tiet"
+  },
+  "pldc-768": {
+    "action": "exclude",
+    "reason": "Phương án A và B trùng lặp hoàn toàn."
+  },
+  "pldc-769": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-770": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-771": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-772": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "he-thong-phap-luat"
+  },
+  "pldc-773": {
+    "action": "archive",
+    "correctKey": "D",
+    "archiveCategory": "luat-hinh-su-chi-tiet"
+  },
+  "pldc-774": {
+    "action": "archive",
+    "correctKey": "A",
+    "archiveCategory": "luat-hinh-su-chi-tiet"
+  },
+  "pldc-775": {
+    "action": "archive",
+    "correctKey": "B",
+    "archiveCategory": "luat-hinh-su-chi-tiet"
+  },
+  "pldc-776": {
+    "action": "archive",
+    "correctKey": "C",
+    "archiveCategory": "luat-hinh-su-chi-tiet"
+  },
+  "pldc-777": {
+    "action": "archive",
+    "correctKey": "D",
+    "archiveCategory": "luat-hinh-su-chi-tiet"
+  },
+  "pldc-778": {
+    "action": "archive",
+    "correctKey": "D",
+    "archiveCategory": "luat-hinh-su-chi-tiet"
+  },
+  "pldc-779": {
+    "action": "archive",
+    "correctKey": "A",
+    "archiveCategory": "luat-hinh-su-chi-tiet"
+  },
+  "pldc-780": {
+    "action": "archive",
+    "correctKey": "B",
+    "archiveCategory": "luat-hinh-su-chi-tiet"
+  },
+  "pldc-781": {
+    "action": "archive",
+    "correctKey": "B",
+    "archiveCategory": "luat-hinh-su-chi-tiet"
+  },
+  "pldc-782": {
+    "action": "archive",
+    "correctKey": "A",
+    "archiveCategory": "luat-hinh-su-chi-tiet"
+  },
+  "pldc-783": {
+    "action": "archive",
+    "correctKey": "A",
+    "archiveCategory": "luat-hinh-su-chi-tiet"
+  },
+  "pldc-784": {
+    "action": "archive",
+    "correctKey": "C",
+    "archiveCategory": "luat-hinh-su-chi-tiet"
+  },
+  "pldc-785": {
+    "action": "archive",
+    "correctKey": "A",
+    "archiveCategory": "luat-hinh-su-chi-tiet"
+  },
+  "pldc-786": {
+    "action": "archive",
+    "correctKey": "C",
+    "archiveCategory": "luat-hinh-su-chi-tiet"
+  },
+  "pldc-787": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-788": {
+    "action": "exclude",
+    "reason": "Câu hỏi bị cắt cụt giữa chừng do lỗi OCR."
+  },
+  "pldc-789": {
+    "action": "exclude",
+    "reason": "Câu hỏi bị cắt cụt giữa chừng do lỗi OCR."
+  },
+  "pldc-790": {
+    "action": "bank",
+    "correctKey": "D",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-791": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "nha-nuoc"
+  },
+  "pldc-792": {
+    "action": "archive",
+    "correctKey": "A",
+    "archiveCategory": "luat-dan-su-chi-tiet"
+  },
+  "pldc-793": {
+    "action": "archive",
+    "correctKey": "A",
+    "archiveCategory": "luat-dan-su-chi-tiet"
+  },
+  "pldc-794": {
+    "action": "archive",
+    "correctKey": "B",
+    "archiveCategory": "luat-khac"
+  },
+  "pldc-795": {
+    "action": "archive",
+    "correctKey": "B",
+    "archiveCategory": "luat-khac"
+  },
+  "pldc-796": {
+    "action": "bank",
+    "correctKey": "A",
+    "chapterId": "phap-luat"
+  },
+  "pldc-797": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "phap-luat"
+  },
+  "pldc-798": {
+    "action": "bank",
+    "correctKey": "B",
+    "chapterId": "phap-luat"
+  },
+  "pldc-799": {
+    "action": "archive",
+    "correctKey": "B",
+    "archiveCategory": "luat-hinh-su-chi-tiet"
+  },
+  "pldc-800": {
+    "action": "bank",
+    "correctKey": "C",
+    "chapterId": "phap-luat"
+  },
+  "pldc-801": {
+    "action": "archive",
+    "correctKey": "A",
+    "archiveCategory": "luat-dan-su-chi-tiet"
+  }
+}
