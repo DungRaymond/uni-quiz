@@ -23,7 +23,12 @@ export async function GET(request: Request) {
         prompt: question.prompt,
         options: question.options,
       })),
-      answerKeys: active.map((question) => ({ id: question.id, correctKey: question.correctKey, explanation: question.explanation })) }, { headers });
+      answerKeys: active.map((question) => ({
+        id: question.id,
+        correctKey: question.correctKey,
+        explanation: question.explanation,
+        ...(question.optionExplanations ? { optionExplanations: question.optionExplanations } : {}),
+      })) }, { headers });
   } catch (error) {
     console.error('Refresh question cache:', error);
     return NextResponse.json({ error: 'Không tải được ngân hàng câu hỏi. Hãy thử lại.' }, { status: 503 });

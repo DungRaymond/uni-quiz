@@ -36,7 +36,7 @@ export default function Quiz() {
   const [errors, setErrors] = useState<Partial<Record<SubjectId, string>>>({});
   const [screen, setScreen] = useState<'home' | 'exam'>('home');
   const [attempt, setAttempt] = useState<Attempt | null>(null);
-  const [answers, setAnswers] = useState<Record<string, OptionKey>>({});
+  const [picks, setPicks] = useState<Record<string, OptionKey[]>>({});
   const [index, setIndex] = useState(0);
   const [busy, setBusy] = useState(false);
   const [actionError, setActionError] = useState('');
@@ -49,7 +49,7 @@ export default function Quiz() {
   const activeSubject = getSubject(subject) ?? SUBJECTS[0];
   const activeBank = banks[subject] ?? null;
   const error = actionError || (activeBank ? '' : (errors[subject] ?? ''));
-  const answered = Object.keys(answers).length;
+  const answered = Object.keys(picks).length;
   const question = attempt?.questions[index];
   const attemptSize = attempt?.questions.length ?? 0;
   const counts: Partial<Record<SubjectId, number>> = {
@@ -162,7 +162,7 @@ export default function Quiz() {
       const { questions, seenCount } = sampleUnseenQuestions({ questions: pool }, storage, subject, 30, scopeKey);
       if (!scopeKey) setSeenCounts((prev) => ({ ...prev, [subject]: seenCount }));
       const next: Attempt = { token: crypto.randomUUID(), questions };
-      setAttempt(next); setAnswers({}); setIndex(0); setScreen('exam');
+      setAttempt(next); setPicks({}); setIndex(0); setScreen('exam');
       scrollToQuestionCard();
     } catch (err) { setActionError(err instanceof Error ? err.message : 'Không tạo được đề.'); }
     finally { lock.current = false; setBusy(false); }
@@ -179,8 +179,19 @@ export default function Quiz() {
   }
 
   const changeQuestion = (next: number) => { setIndex(next); scrollToQuestionCard(); };
-  const selectedIsWrong = Boolean(question && answers[question.id] && answers[question.id] !== question.correctKey);
+  const questionPicks = question ? (picks[question.id] ?? []) : [];
+  const lastPick = questionPicks.at(-1) ?? null;
+  const isSolved = Boolean(question && lastPick === question.correctKey);
+  const wrongCount = question ? questionPicks.filter((key) => key !== question.correctKey).length : 0;
+  const isExhausted = Boolean(question && !isSolved && wrongCount >= 2);
+  const isLocked = isSolved || isExhausted;
+  const wrongExplanation = question && lastPick && !isSolved ? question.optionExplanations?.[lastPick] : undefined;
   const activeChapterInfo = subject === 'pldc' && chapter !== 'all' ? getPldcChapter(chapter) : null;
+
+  function selectOption(key: OptionKey) {
+    if (!question || busy || isLocked || questionPicks.includes(key)) return;
+    setPicks((current) => ({ ...current, [question.id]: [...(current[question.id] ?? []), key] }));
+  }
 
   return <>
     <a href="#main" className="skip-link">Đến nội dung chính</a>
@@ -226,22 +237,48 @@ export default function Quiz() {
               <span>{question.chapterName ?? 'Một đáp án đúng'}</span>
             </div>
             <h2 id="question-title" ref={heading} tabIndex={-1}><RichText text={question.prompt} /></h2>
-            <fieldset className="options" disabled={busy}>
+            <fieldset className="options" disabled={busy || isLocked}>
               <legend className="sr-only">Chọn một đáp án</legend>
-              {question.options.map((option) => <label key={option.key} className={`option ${answers[question.id] === option.key ? 'selected' : ''} ${answers[question.id] === option.key ? (option.key === question.correctKey ? 'correct-option' : 'wrong-option') : ''}`}>
-                <input type="radio" name={question.id} value={option.key} checked={answers[question.id] === option.key} onChange={() => setAnswers((current) => ({ ...current, [question.id]: option.key }))} />
-                <span className="option-key">{option.key}</span>
-                <span className="option-text"><RichText text={option.text} /></span>
-                <span className="option-check" aria-hidden="true">{answers[question.id] === option.key ? (option.key === question.correctKey ? '✓' : '×') : ''}</span>
-              </label>)}
+              {question.options.map((option) => {
+                const wasPicked = questionPicks.includes(option.key);
+                const isOptionCorrect = wasPicked && option.key === question.correctKey;
+                const isOptionWrong = wasPicked && option.key !== question.correctKey;
+                const isLatest = lastPick === option.key;
+                const optionDisabled = busy || isLocked || isOptionWrong;
+                return <label key={option.key} className={`option ${isLatest ? 'selected' : ''} ${isOptionCorrect ? 'correct-option' : ''} ${isOptionWrong ? 'wrong-option' : ''} ${isOptionWrong && !isLocked ? 'option-tried' : ''}`}>
+                  <input type="radio" name={question.id} value={option.key} checked={isLatest} disabled={optionDisabled} onChange={() => selectOption(option.key)} />
+                  <span className="option-key">{option.key}</span>
+                  <span className="option-text"><RichText text={option.text} /></span>
+                  <span className="option-check" aria-hidden="true">{isOptionCorrect ? '✓' : isOptionWrong ? '×' : ''}</span>
+                </label>;
+              })}
             </fieldset>
-            {answers[question.id] && <div className={`explanation ${selectedIsWrong ? 'explanation-wrong' : 'explanation-correct'}`} role="status">
-              <strong>{selectedIsWrong ? `CHƯA ĐÚNG · ĐÁP ÁN ${question.correctKey}` : 'CHÍNH XÁC'}</strong>
-              <p><RichText text={question.explanation} /></p>
+            {lastPick && <div className={`explanation ${isSolved ? 'explanation-correct' : 'explanation-wrong'}`} role="status">
+              <strong>
+                {isSolved
+                  ? 'CHÍNH XÁC'
+                  : isExhausted
+                    ? 'CHƯA ĐÚNG · ĐÃ HẾT LƯỢT CHỌN'
+                    : 'CHƯA ĐÚNG · CÒN 1 LẦN CHỌN LẠI'}
+              </strong>
+              {isSolved ? (
+                <p><RichText text={question.explanation} /></p>
+              ) : (
+                <>
+                  <p>
+                    {wrongExplanation
+                      ? <RichText text={wrongExplanation} />
+                      : isExhausted
+                        ? `Phương án ${lastPick} vẫn chưa chính xác.`
+                        : `Phương án ${lastPick} chưa chính xác. Hãy xem lại câu hỏi và chọn lại (bạn còn 1 lần thử).`}
+                  </p>
+                  {isExhausted && <p className="small">Bạn đã hết lượt chọn cho câu này, hãy chuyển sang câu tiếp theo.</p>}
+                </>
+              )}
             </div>}
             <div className="question-bottom">
               <button className="button secondary" disabled={index === 0 || busy} onClick={() => changeQuestion(index - 1)}>Câu trước</button>
-              <span className="muted small">Bạn có thể đổi đáp án bất cứ lúc nào</span>
+              <span className="muted small">Sai được chọn lại tối đa 1 lần</span>
               <button className="button primary" disabled={busy} onClick={() => changeQuestion((index + 1) % attemptSize)}>Câu {index === attemptSize - 1 ? 'đầu' : 'tiếp'} <span aria-hidden="true">→</span></button>
             </div>
           </section>
@@ -250,14 +287,17 @@ export default function Quiz() {
             <div className="progress-copy"><span role="status" aria-live="polite">Đã thử <strong>{answered}</strong></span><span>/ {attemptSize} câu</span></div>
             <progress value={answered} max={attemptSize} aria-label="Số câu đã thử" />
             <div className="question-grid">
-              {attempt!.questions.map((item, position) => <button key={item.id} disabled={busy} className={`${answers[item.id] ? 'answered' : ''} ${position === index ? 'current' : ''}`} onClick={() => changeQuestion(position)} aria-label={`Câu ${position + 1}, ${answers[item.id] ? 'đã thử' : 'chưa thử'}`} aria-current={position === index ? 'step' : undefined}>{position + 1}</button>)}
+              {attempt!.questions.map((item, position) => {
+                const hasPicked = (picks[item.id]?.length ?? 0) > 0;
+                return <button key={item.id} disabled={busy} className={`${hasPicked ? 'answered' : ''} ${position === index ? 'current' : ''}`} onClick={() => changeQuestion(position)} aria-label={`Câu ${position + 1}, ${hasPicked ? 'đã thử' : 'chưa thử'}`} aria-current={position === index ? 'step' : undefined}>{position + 1}</button>;
+              })}
             </div>
             <div className="grid-legend"><span><i className="filled" />Đã thử</span><span><i />Chưa thử</span></div>
             <div className="navigator-actions">
               <button className="button secondary full" onClick={start} disabled={busy}>Đề mới</button>
               <button className="button secondary full" onClick={() => { setScreen('home'); setActionError(''); }} disabled={busy}>Đổi môn</button>
             </div>
-            <p className="muted small navigator-note">Không giới hạn giờ. Bạn có thể đổi câu trả lời.</p>
+            <p className="muted small navigator-note">Không giới hạn giờ. Chọn sai được thử lại tối đa 1 lần mỗi câu.</p>
           </aside>
         </div>
       </>}

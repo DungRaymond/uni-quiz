@@ -157,3 +157,15 @@ test('sampleUnseenQuestions handles small chapter pool (< 30) with scopeKey', ()
   assert.equal(res.seenCount, 6);
   assert.ok(disk.has('uni-quiz-seen-v1:pldc:quan-he-phap-luat'));
 });
+
+test('validateCache preserves optionExplanations and rejects malformed ones', () => {
+  const withOpt = validateCache({
+    ...bank,
+    questions: questions.map((q, idx) => (idx === 0 ? { ...q, optionExplanations: { B: 'Sai vì...' } } : q)),
+  });
+  assert.equal(withOpt.questions[0].optionExplanations?.B, 'Sai vì...');
+  assert.throws(() => validateCache({
+    ...bank,
+    questions: questions.map((q, idx) => (idx === 0 ? { ...q, optionExplanations: { Z: 'bad' } } : q)),
+  }), /không hợp lệ/);
+});

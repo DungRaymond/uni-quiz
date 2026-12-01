@@ -25,6 +25,11 @@
     ],
     "correctKey": "A",
     "explanation": "Theo quan điểm Mác-Lênin, nhà nước là hiện tượng xã hội mang tính lịch sử, chỉ ra đời khi xuất hiện tư hữu và mâu thuẫn giai cấp đối kháng không thể điều hòa (thời kỳ chiếm hữu nô lệ). Do đó, khẳng định nhà nước tồn tại trong xã hội chưa có giai cấp là sai.",
+    "optionExplanations": {
+      "B": "Nhận định này đúng theo quan điểm Mác-Lênin vì nhà nước chỉ ra đời khi xã hội phân hóa giai cấp và xuất hiện mâu thuẫn giai cấp không thể điều hòa, nên đây không phải khẳng định sai.",
+      "C": "Nhận định này đúng vì khi chế độ công xã nguyên thủy tan rã, xã hội chuyển sang chế độ chiếm hữu nô lệ với sự phân chia giai cấp rõ rệt, dẫn đến sự ra đời của nhà nước đầu tiên.",
+      "D": "Nhận định này đúng vì nhà nước có quá trình phát sinh, phát triển và sẽ tiêu vong khi những điều kiện kinh tế - xã hội khách quan làm nó tồn tại không còn nữa."
+    },
     "active": true,
     "exclusionReason": null
   },
@@ -170,6 +175,11 @@
     ],
     "correctKey": "C",
     "explanation": "Theo Hiến pháp 2013, Hội đồng nhân dân là cơ quan quyền lực nhà nước ở địa phương, do nhân dân địa phương trực tiếp bầu ra. Ngược lại, UBND do HĐND cùng cấp bầu, quyền giám sát tối cao thuộc Quốc hội và Quốc hội không nắm cả ba quyền.",
+    "optionExplanations": {
+      "A": "Nhận định này sai vì Chính phủ là cơ quan hành chính nhà nước cao nhất, cơ quan chấp hành của Quốc hội, chứ không có quyền giám sát tối cao toàn bộ hoạt động của nhà nước.",
+      "B": "Nhận định này sai vì ở Việt Nam quyền lực nhà nước là thống nhất nhưng có sự phân công rành mạch: Quốc hội thực hiện quyền lập pháp, Chính phủ thực hiện quyền hành pháp và Tòa án nhân dân thực hiện quyền tư pháp.",
+      "D": "Nhận định này sai vì Ủy ban nhân dân do Hội đồng nhân dân cùng cấp bầu ra, là cơ quan chấp hành của Hội đồng nhân dân, chứ không phải do nhân dân trực tiếp bầu."
+    },
     "active": true,
     "exclusionReason": null
   },
@@ -1090,6 +1100,11 @@
     ],
     "correctKey": "C",
     "explanation": "Theo Điều 69 Hiến pháp 2013, Quốc hội là cơ quan đại biểu cao nhất của Nhân dân, cơ quan quyền lực nhà nước cao nhất và thực hiện quyền giám sát tối cao. Quốc hội không nằm trong hệ thống cơ quan tư pháp (quyền tư pháp thuộc Tòa án nhân dân).",
+    "optionExplanations": {
+      "A": "Nhận định này đúng với Hiến pháp Việt Nam vì Quốc hội do cử tri cả nước trực tiếp bầu ra để đại diện cho ý chí và nguyện vọng của Nhân dân.",
+      "B": "Nhận định này đúng vì theo Hiến pháp, Quốc hội giữ vị trí trung tâm và là cơ quan quyền lực nhà nước cao nhất của nước Cộng hòa xã hội chủ nghĩa Việt Nam.",
+      "D": "Nhận định này đúng vì Hiến pháp quy định Quốc hội thực hiện quyền giám sát tối cao đối với toàn bộ hoạt động của Nhà nước."
+    },
     "active": true,
     "exclusionReason": null
   },
@@ -2243,6 +2258,11 @@
     ],
     "correctKey": "D",
     "explanation": "Khẳng định sai là D: không phải mọi vi phạm pháp luật đều bị áp dụng trách nhiệm pháp lý (có trường hợp hết thời hiệu truy cứu, được miễn trách nhiệm pháp lý hoặc đại xá).",
+    "optionExplanations": {
+      "A": "Nhận định này đúng vì về nguyên tắc, chỉ khi có hành vi vi phạm pháp luật xảy ra thì mới đặt ra vấn đề truy cứu trách nhiệm pháp lý.",
+      "B": "Nhận định này đúng vì việc áp dụng trách nhiệm pháp lý nhằm trừng phạt, giáo dục người vi phạm và răn đe, phòng ngừa chung cho xã hội.",
+      "C": "Nhận định này đúng vì hành vi vi phạm pháp luật là tiền đề, điều kiện cần để cơ quan nhà nước có thẩm quyền truy cứu trách nhiệm pháp lý."
+    },
     "active": true,
     "exclusionReason": null
   },
@@ -2736,6 +2756,11 @@
     ],
     "correctKey": "C",
     "explanation": "Pháp luật chỉ điều chỉnh những hành vi biểu hiện ra bên ngoài thế giới khách quan (hành động hoặc không hành động). Những ý nghĩ, suy tư trong đầu chưa bộc lộ thành hành vi thực tế thì không bao giờ bị xem là vi phạm pháp luật.",
+    "optionExplanations": {
+      "A": "Nhận định này đúng vì tính trái pháp luật là dấu hiệu bắt buộc đầu tiên để xác định một hành vi có phải là vi phạm pháp luật hay không.",
+      "B": "Nhận định này đúng vì yếu tố lỗi (cố ý hoặc vô ý) là dấu hiệu bắt buộc thuộc mặt chủ quan của vi phạm pháp luật.",
+      "D": "Nhận định này đúng vì ngoài tính trái pháp luật, hành vi chỉ trở thành vi phạm pháp luật khi người thực hiện có lỗi và có đầy đủ năng lực trách nhiệm pháp lý."
+    },
     "active": true,
     "exclusionReason": null
   },
@@ -2960,6 +2985,11 @@
     ],
     "correctKey": "C",
     "explanation": "Hành vi trái pháp luật chỉ trở thành vi phạm pháp luật khi hội đủ 4 dấu hiệu: trái pháp luật, có lỗi, do chủ thể có năng lực trách nhiệm pháp lý thực hiện và xâm hại quan hệ xã hội được bảo vệ. Vì vậy, người mất năng lực hành vi hoặc không có lỗi (phòng vệ chính đáng, sự kiện bất ngờ) dù làm trái luật vẫn không bị coi là vi phạm pháp luật.",
+    "optionExplanations": {
+      "A": "Nhận định này sai vì một hành vi trái pháp luật nhưng do người không có năng lực trách nhiệm pháp lý thực hiện hoặc không có lỗi thì không bị coi là vi phạm pháp luật.",
+      "B": "Nhận định này sai vì tính trái pháp luật là dấu hiệu bắt buộc; không có hành vi vi phạm pháp luật nào mà lại phù hợp với quy định pháp luật.",
+      "D": "Nhận định này sai vì không phải tất cả các phương án nêu trên đều chính xác theo lý luận về dấu hiệu của vi phạm pháp luật."
+    },
     "active": true,
     "exclusionReason": null
   },
@@ -3587,6 +3617,11 @@
     ],
     "correctKey": "C",
     "explanation": "Thị tộc vừa là tổ chức xã hội theo huyết thống vừa là đơn vị kinh tế đầu tiên của xã hội cộng sản nguyên thủy, gắn với nền kinh tế tự nhiên (săn bắt, hái lượm), sở hữu chung và chưa có gia đình cá thể hay phân công lao động chuyên môn hóa cao.",
+    "optionExplanations": {
+      "A": "Nhận định này sai vì thị tộc là một tập hợp cộng đồng nhiều người có cùng huyết thống liên kết với nhau, chứ không đồng nhất với khái niệm gia đình đơn lẻ.",
+      "B": "Nhận định này sai vì trong tổ chức thị tộc, sự phân công lao động mới chỉ diễn ra một cách tự nhiên dựa trên giới tính và lứa tuổi, chưa có chuyên môn hóa ngành nghề.",
+      "D": "Nhận định này sai vì thị tộc tồn tại gắn liền với nền kinh tế tự nhiên, chủ yếu dựa vào săn bắt và hái lượm chứ chưa phải nền kinh tế sản xuất phát triển."
+    },
     "active": true,
     "exclusionReason": null
   },
@@ -3703,6 +3738,11 @@
     ],
     "correctKey": "C",
     "explanation": "Xã hội cộng sản nguyên thủy với tế bào thị tộc tồn tại chế độ công hữu về tư liệu sản xuất và sản phẩm lao động, mọi người đều bình đẳng nên chưa hề hình thành các giai cấp đối kháng. Chỉ đến giai đoạn tan rã của thị tộc mới xuất hiện tư hữu và giai cấp.",
+    "optionExplanations": {
+      "A": "Nhận định này đúng vì trong xã hội cộng sản nguyên thủy, các thành viên trong thị tộc cùng lao động chung và hưởng thụ chung thành quả, tạo thành đơn vị kinh tế cơ bản đầu tiên.",
+      "B": "Nhận định này đúng vì hội đồng thị tộc là tổ chức quyền lực cao nhất do toàn thể thành viên trưởng thành của thị tộc tham gia để quyết định các vấn đề chung.",
+      "D": "Nhận định này đúng vì phương thức kiếm sống chủ yếu của thị tộc là hái lượm, săn bắt và phụ thuộc trực tiếp vào tự nhiên."
+    },
     "active": true,
     "exclusionReason": null
   },
@@ -3819,6 +3859,11 @@
     ],
     "correctKey": "B",
     "explanation": "Lần phân công lao động thứ hai là sự kiện thủ công nghiệp tách khỏi nông nghiệp (không phải trồng trọt mới ra đời, vì trồng trọt đã có từ trước và gắn với lần 1 khi chăn nuôi tách khỏi trồng trọt). Lần thứ ba mới làm xuất hiện thương nghiệp và đẩy nhanh phân hóa giàu nghèo.",
+    "optionExplanations": {
+      "A": "Nhận định này đúng vì trong lịch sử phát triển xã hội nguyên thủy, lần phân công lao động xã hội lớn thứ nhất đánh dấu việc ngành chăn nuôi tách ra khỏi trồng trọt.",
+      "C": "Nhận định này đúng vì lần phân công lao động xã hội lớn thứ ba đã làm xuất hiện tầng lớp thương nhân chuyên làm nhiệm vụ trao đổi hàng hóa, hình thành ngành thương nghiệp.",
+      "D": "Nhận định này đúng vì sự phát triển của thương nghiệp và chế độ tư hữu sau lần phân công lao động thứ ba đã đẩy nhanh quá trình phân hóa giàu nghèo và mâu thuẫn giai cấp."
+    },
     "active": true,
     "exclusionReason": null
   },
@@ -3848,6 +3893,11 @@
     ],
     "correctKey": "C",
     "explanation": "Xã hội cộng sản nguyên thủy chưa có giai cấp và tư hữu nên tuyệt đối chưa tồn tại quyền lực Nhà nước. Quyền lực khi đó là quyền lực xã hội thuần túy do toàn thể thành viên thị tộc bầu ra thông qua Hội đồng thị tộc và phục vụ lợi ích chung của cộng đồng.",
+    "optionExplanations": {
+      "A": "Nhận định này đúng vì mọi công việc quan trọng của thị tộc đều do hội đồng thị tộc gồm các thành viên trưởng thành bàn bạc và quyết định.",
+      "B": "Nhận định này đúng vì trong xã hội cộng sản nguyên thủy chưa có chế độ tư hữu, mọi tư liệu và sản phẩm làm ra đều thuộc sở hữu chung của cộng đồng.",
+      "D": "Nhận định này đúng vì xã hội cộng sản nguyên thủy chưa phân chia giai cấp, quyền lực phục vụ lợi ích chung của cả cộng đồng chứ không phải công cụ thống trị giai cấp."
+    },
     "active": true,
     "exclusionReason": null
   },
@@ -3935,6 +3985,11 @@
     ],
     "correctKey": "C",
     "explanation": "Khẳng định sai là C: Nhà nước không tồn tại cùng lịch sử xã hội loài người vì trong chế độ cộng sản nguyên thủy chưa có Nhà nước.",
+    "optionExplanations": {
+      "A": "Nhận định này đúng theo học thuyết Mác-Lênin vì nhà nước xuất hiện khi xã hội có sự phân hóa giai cấp và mâu thuẫn giai cấp phát triển đến mức không thể điều hòa.",
+      "B": "Nhận định này đúng vì chế độ cộng sản nguyên thủy chưa có tư hữu và chưa có giai cấp đối kháng nên chưa có cơ sở cho sự ra đời của nhà nước.",
+      "D": "Nhận định này đúng vì nhà nước chỉ xuất hiện ở một giai đoạn phát triển nhất định của xã hội loài người và sẽ mất đi khi các điều kiện tồn tại của nó không còn."
+    },
     "active": true,
     "exclusionReason": null
   },
@@ -3964,6 +4019,11 @@
     ],
     "correctKey": "D",
     "explanation": "Bản chất của bất kỳ Nhà nước nào cũng là sự thống nhất giữa hai thuộc tính: tính giai cấp (là công cụ thống trị của giai cấp cầm quyền) và tính xã hội (tổ chức, quản lý các công việc chung vì sự tồn tại và phát triển của toàn xã hội).",
+    "optionExplanations": {
+      "A": "Nhận định này sai vì ngoài bản chất xã hội, mọi nhà nước đều mang bản chất giai cấp, thể hiện ý chí và bảo vệ lợi ích của giai cấp thống trị.",
+      "B": "Nhận định này sai vì cách diễn đạt này phiến diện, bỏ qua bản chất xã hội của nhà nước trong việc tổ chức quản lý các công việc chung của cộng đồng và chưa phản ánh đúng đặc thù nhà nước xã hội chủ nghĩa.",
+      "C": "Nhận định này sai vì mức độ thể hiện giữa bản chất giai cấp và bản chất xã hội phụ thuộc vào từng kiểu nhà nước cụ thể, không phải nhà nước nào cũng có bản chất xã hội nổi trội hơn."
+    },
     "active": true,
     "exclusionReason": null
   },
@@ -4167,6 +4227,11 @@
     ],
     "correctKey": "A",
     "explanation": "Chức năng đối nội và đối ngoại có mối quan hệ biện chứng, tác động qua lại mật thiết với nhau chứ không tách rời: đối nội giữ vai trò nền tảng quyết định đối ngoại, còn kết quả đối ngoại lại tạo điều kiện hoặc tác động ngược trở lại việc thực hiện chức năng đối nội.",
+    "optionExplanations": {
+      "B": "Nhận định này đúng vì tình hình ổn định và sức mạnh bên trong quốc gia do chức năng đối nội tạo ra sẽ quyết định vị thế và hiệu quả hoạt động đối ngoại.",
+      "C": "Nhận định này đúng vì hoạt động đối ngoại thuận lợi hay khó khăn sẽ ảnh hưởng trực tiếp đến nguồn lực, an ninh và sự phát triển trong nước.",
+      "D": "Nhận định này đúng vì chức năng đối nội giữ vai trò chủ yếu, quyết định sự tồn tại và phát triển của nhà nước, làm nền tảng cho chức năng đối ngoại."
+    },
     "active": true,
     "exclusionReason": null
   },
@@ -4312,6 +4377,11 @@
     ],
     "correctKey": "A",
     "explanation": "Không phải mỗi hình thái kinh tế - xã hội đều có một kiểu Nhà nước, vì hình thái kinh tế - xã hội Cộng sản nguyên thủy không hề tồn tại Nhà nước (và theo lý luận Mác - Lênin, xã hội Cộng sản chủ nghĩa tương lai cũng không còn Nhà nước). Lịch sử chỉ có 4 kiểu Nhà nước.",
+    "optionExplanations": {
+      "B": "Nhận định này đúng vì mỗi kiểu nhà nước gắn liền với một cơ sở kinh tế và kết cấu giai cấp đặc trưng của hình thái kinh tế - xã hội có giai cấp tương ứng.",
+      "C": "Nhận định này đúng vì khi phương thức sản xuất và hình thái kinh tế - xã hội cũ bị thay thế bởi hình thái mới thông qua cách mạng xã hội thì kiểu nhà nước cũng thay đổi theo.",
+      "D": "Nhận định này đúng vì sự phát triển kế tiếp nhau của các kiểu nhà nước phản ánh xu hướng vận động đi lên của lịch sử xã hội loài người."
+    },
     "active": true,
     "exclusionReason": null
   },
@@ -4747,6 +4817,11 @@
     ],
     "correctKey": "C",
     "explanation": "Pháp luật hình thành bằng hai con đường chính: giai cấp thống trị thông qua Nhà nước chọn lọc, thừa nhận những tập quán, quy phạm xã hội cũ phù hợp với lợi ích của mình và ban hành thêm các quy phạm mới để áp dụng bắt buộc chung.",
+    "optionExplanations": {
+      "A": "Nhận định này sai vì đây là đặc điểm của tập quán, đạo đức chứ không phải toàn bộ pháp luật; pháp luật do nhà nước ban hành hoặc thừa nhận và bảo đảm thực hiện bằng quyền lực nhà nước.",
+      "B": "Nhận định này sai vì nhận định này chưa đầy đủ, bởi nhà nước không chỉ thừa nhận các tập quán phù hợp mà còn trực tiếp ban hành các quy phạm pháp luật mới.",
+      "D": "Nhận định này sai vì pháp luật không đơn thuần là kết quả tranh giành tự phát mà là công cụ do giai cấp thống trị thông qua nhà nước đặt ra hoặc thừa nhận để điều chỉnh các quan hệ xã hội."
+    },
     "active": true,
     "exclusionReason": null
   },
@@ -4805,6 +4880,11 @@
     ],
     "correctKey": "B",
     "explanation": "Theo quan điểm Mác-xít, pháp luật không tự nhiên sinh ra nếu thiếu Nhà nước và cũng không phải thỏa hiệp ý chí của mọi người, mà là sản phẩm tất yếu của xã hội có giai cấp và đấu tranh giai cấp, thể hiện ý chí của giai cấp thống trị được đề lên thành luật.",
+    "optionExplanations": {
+      "A": "Nhận định này sai vì pháp luật gắn liền với nhà nước, do nhà nước ban hành hoặc thừa nhận và bảo đảm thực hiện bằng sức mạnh cưỡng chế của nhà nước.",
+      "C": "Nhận định này sai vì nội dung pháp luật tuy thể hiện ý chí của giai cấp thống trị thông qua nhà nước nhưng không phải ý chí chủ quan tùy tiện mà bị quy định bởi các điều kiện kinh tế - xã hội khách quan.",
+      "D": "Nhận định này sai vì trong xã hội có giai cấp đối kháng, pháp luật trước hết thể hiện ý chí của giai cấp thống trị chứ không phải sự thỏa hiệp ngang bằng của tất cả mọi người."
+    },
     "active": true,
     "exclusionReason": null
   },
@@ -4863,6 +4943,11 @@
     ],
     "correctKey": "A",
     "explanation": "Cũng như Nhà nước, pháp luật luôn mang hai bản chất song hành là bản chất giai cấp và bản chất xã hội. Pháp luật không chỉ phản ánh ý chí giai cấp thống trị mà còn phải đáp ứng nhu cầu quản lý trật tự chung; trong các nhà nước bóc lột, pháp luật không bảo vệ lợi ích của nhân dân lao động.",
+    "optionExplanations": {
+      "B": "Nhận định này sai vì ngoài việc phản ánh ý chí của giai cấp thống trị, pháp luật còn có tính xã hội, ghi nhận và bảo vệ ở mức độ nhất định lợi ích chung của các tầng lớp khác.",
+      "C": "Nhận định này sai vì trong các kiểu nhà nước bóc lột (chiếm hữu nô lệ, phong kiến, tư sản), pháp luật chủ yếu bảo vệ quyền lợi của giai cấp thống trị chứ không phải toàn thể nhân dân.",
+      "D": "Nhận định này sai vì cả bản chất giai cấp và bản chất xã hội đều là hai thuộc tính cơ bản song hành của pháp luật, mức độ thể hiện tùy thuộc vào từng kiểu pháp luật và điều kiện lịch sử cụ thể."
+    },
     "active": true,
     "exclusionReason": null
   },
@@ -4892,6 +4977,11 @@
     ],
     "correctKey": "C",
     "explanation": "Nhận định này sai vì trong các chế độ xã hội có đối kháng giai cấp (chủ nô, phong kiến, tư sản), pháp luật trước hết là công cụ bảo vệ địa vị và lợi ích của giai cấp thống trị thiểu số chứ không phải của đông đảo nhân dân lao động; chỉ ở nhà nước XHCN mới bảo vệ lợi ích nhân dân.",
+    "optionExplanations": {
+      "A": "Nhận định này đúng vì theo lý luận nhà nước và pháp luật, đây là hai thuộc tính bản chất luôn tồn tại thống nhất trong mọi kiểu pháp luật.",
+      "B": "Nhận định này đúng vì pháp luật là công cụ do nhà nước ban hành nhằm thể chế hóa ý chí của giai cấp cầm quyền và bảo vệ trật tự, lợi ích của nhà nước đó.",
+      "D": "Nhận định này đúng vì trong từng giai đoạn lịch sử và kiểu nhà nước khác nhau, tỷ trọng thể hiện giữa tính giai cấp và tính xã hội của pháp luật có sự khác biệt."
+    },
     "active": true,
     "exclusionReason": null
   },
@@ -4979,6 +5069,11 @@
     ],
     "correctKey": "C",
     "explanation": "Nhận định này sai vì trong Nhà nước pháp quyền, dù Nhà nước ban hành ra pháp luật nhưng chính Nhà nước và các cơ quan nhà nước cũng phải tuân thủ nghiêm chỉnh pháp luật, chịu sự ràng buộc của Hiến pháp và pháp luật chứ không được đứng trên pháp luật.",
+    "optionExplanations": {
+      "A": "Nhận định này đúng vì theo chủ nghĩa duy vật lịch sử, cả nhà nước và pháp luật đều hình thành trên cơ sở hạ tầng kinh tế và thuộc kiến trúc thượng tầng của xã hội.",
+      "B": "Nhận định này đúng vì nhà nước ban hành và bảo đảm thực hiện pháp luật, đồng thời pháp luật là cơ sở pháp lý để tổ chức và giới hạn quyền lực nhà nước.",
+      "D": "Nhận định này đúng vì nhà nước sử dụng pháp luật để quy định cơ cấu bộ máy, thẩm quyền của các cơ quan và quản lý mọi mặt đời sống xã hội."
+    },
     "active": true,
     "exclusionReason": null
   },
@@ -5037,6 +5132,11 @@
     ],
     "correctKey": "A",
     "explanation": "Nhận định này sai vì dùng sai thuật ngữ kinh điển của chủ nghĩa Mác - Lênin: kinh tế thuộc 'cơ sở hạ tầng' (giữ vai trò quyết định), còn pháp luật thuộc 'kiến trúc thượng tầng' (có tính độc lập tương đối và tác động trở lại), chứ không phải 'cơ sở thượng tầng và hạ tầng kiến trúc'.",
+    "optionExplanations": {
+      "B": "Nhận định này đúng vì nếu pháp luật phù hợp với quy luật kinh tế khách quan thì sẽ thúc đẩy kinh tế phát triển, ngược lại sẽ kìm hãm sự phát triển kinh tế.",
+      "C": "Nhận định này đúng vì cơ sở kinh tế (cơ sở hạ tầng) quyết định nội dung, tính chất và sự thay đổi của pháp luật (thuộc kiến trúc thượng tầng).",
+      "D": "Nhận định này đúng vì tuy chịu sự quyết định của kinh tế nhưng pháp luật vẫn có tính độc lập tương đối, có thể tác động trở lại một cách mạnh mẽ đối với quá trình phát triển kinh tế."
+    },
     "active": true,
     "exclusionReason": null
   },
@@ -5298,6 +5398,11 @@
     ],
     "correctKey": "C",
     "explanation": "Không phải mọi tập quán đều trở thành pháp luật; Nhà nước chỉ chọn lọc và thừa nhận những tập quán phù hợp với ý chí giai cấp thống trị, tiến bộ và không trái đạo đức xã hội để nâng lên thành tập quán pháp.",
+    "optionExplanations": {
+      "A": "Nhận định này đúng vì phản ánh chính xác bản chất của tập quán pháp: Nhà nước thừa nhận một số tập quán phù hợp, nâng lên thành quy tắc xử sự chung và bảo đảm thực hiện.",
+      "B": "Nhận định này đúng vì trong lịch sử, tập quán pháp là hình thức pháp luật ra đời sớm nhất, hình thành từ các tập quán sẵn có khi nhà nước mới xuất hiện.",
+      "D": "Nhận định này đúng vì trong hệ thống pháp luật hiện đại, văn bản quy phạm pháp luật chiếm ưu thế nên tập quán pháp chỉ được sử dụng hạn chế ở một số quốc gia."
+    },
     "active": true,
     "exclusionReason": null
   },
@@ -5675,6 +5780,11 @@
     ],
     "correctKey": "B",
     "explanation": "Nhận định này sai vì không phải mọi trường hợp trách nhiệm pháp lý đều gắn với cưỡng chế nhà nước; chẳng hạn trong trách nhiệm dân sự hoặc kỷ luật, chủ thể có thể tự nguyện khắc phục hậu quả, bồi thường thiệt hại hoặc được miễn trách nhiệm mà không cần cưỡng chế.",
+    "optionExplanations": {
+      "A": "Khẳng định này đúng vì trách nhiệm pháp lý chỉ phát sinh khi có hành vi vi phạm pháp luật làm căn cứ thực tế và pháp lý để truy cứu.",
+      "C": "Khẳng định này đúng vì chỉ cơ quan nhà nước hoặc nhà chức trách có thẩm quyền theo luật định mới được nhân danh Nhà nước áp dụng trách nhiệm pháp lý.",
+      "D": "Khẳng định này đúng vì việc truy cứu trách nhiệm pháp lý đòi hỏi nhiều bước như xác minh hành vi, đánh giá chứng cứ và ra quyết định áp dụng pháp luật."
+    },
     "active": true,
     "exclusionReason": null
   },
@@ -5878,6 +5988,11 @@
     ],
     "correctKey": "C",
     "explanation": "Nhận định này sai vì pháp chế (sự tôn trọng và thực hiện nghiêm chỉnh, thống nhất pháp luật của mọi chủ thể) rộng hơn và khác bản chất với cưỡng chế. Cưỡng chế chỉ là một trong những biện pháp bảo đảm thực hiện pháp luật khi có vi phạm, không phải đồng nghĩa với pháp chế.",
+    "optionExplanations": {
+      "A": "Nhận định này đúng vì pháp luật và pháp chế gắn bó hữu cơ, trong đó pháp luật là cơ sở của pháp chế còn pháp chế bảo đảm hiệu lực của pháp luật.",
+      "B": "Nhận định này đúng vì phải có hệ thống pháp luật thì mới có cơ sở để yêu cầu các chủ thể tuân thủ nghiêm chỉnh và thống nhất pháp chế.",
+      "D": "Nhận định này đúng vì bảo đảm tính tối cao của Hiến pháp và pháp luật là nguyên tắc cốt lõi của pháp chế xã hội chủ nghĩa."
+    },
     "active": true,
     "exclusionReason": null
   },
@@ -6400,6 +6515,11 @@
     ],
     "correctKey": "B",
     "explanation": "Quan hệ pháp luật hành chính mang tính bất bình đẳng về ý chí (quyền lực – phục tùng), trong đó một bên nhân danh Nhà nước ra mệnh lệnh đơn phương. Địa vị pháp lý ngang nhau là đặc trưng của Luật Dân sự, nên nhận định B là sai.",
+    "optionExplanations": {
+      "A": "Nhận định này đúng vì quan hệ pháp luật hành chính mang tính chất quyền lực – phục tùng, thể hiện sự bất bình đẳng về ý chí giữa cơ quan quản lý và đối tượng bị quản lý.",
+      "C": "Nhận định này đúng vì trong quan hệ quản lý hành chính, một bên nhân danh Nhà nước sử dụng quyền lực công nên ý chí giữa các bên không ngang bằng.",
+      "D": "Nhận định này đúng vì đây là biểu hiện đặc trưng của phương pháp điều chỉnh mệnh lệnh đơn phương trong Luật Hành chính."
+    },
     "active": true,
     "exclusionReason": null
   },
@@ -6458,6 +6578,11 @@
     ],
     "correctKey": "B",
     "explanation": "Trong hệ thống cơ quan hành chính nhà nước ở trung ương gồm Chính phủ, các Bộ và cơ quan ngang Bộ (thực hiện chức năng quản lý nhà nước); còn 'cơ quan thuộc Chính phủ' là các đơn vị sự nghiệp hoặc cơ quan chuyên môn không có thẩm quyền quản lý hành chính nhà nước chung như Bộ.",
+    "optionExplanations": {
+      "A": "Nhận định này đúng vì Chính phủ là cơ quan hành chính nhà nước cao nhất của nước Cộng hòa xã hội chủ nghĩa Việt Nam ở Trung ương.",
+      "C": "Nhận định này đúng vì cơ quan ngang Bộ là một bộ phận cấu thành của Chính phủ và thuộc hệ thống cơ quan hành chính nhà nước ở Trung ương.",
+      "D": "Nhận định này đúng vì các Bộ là cơ quan của Chính phủ, thực hiện chức năng quản lý nhà nước đối với ngành, lĩnh vực trên phạm vi cả nước."
+    },
     "active": true,
     "exclusionReason": null
   },
@@ -6545,6 +6670,11 @@
     ],
     "correctKey": "C",
     "explanation": "Đặc trưng bắt buộc của quan hệ pháp luật hành chính là ít nhất một bên tham gia phải là chủ thể sử dụng quyền lực nhà nước để quản lý. Không nhất thiết cả hai bên đều dùng quyền lực nhà nước hay phải lệ thuộc nhau về mặt tổ chức.",
+    "optionExplanations": {
+      "A": "Nhận định này sai vì nhiều quan hệ pháp luật hành chính phát sinh giữa cơ quan nhà nước với công dân hoặc tổ chức không có sự lệ thuộc về mặt tổ chức.",
+      "B": "Nhận định này sai vì bên còn lại trong quan hệ pháp luật hành chính có thể là cá nhân, tổ chức bình thường không mang quyền lực nhà nước.",
+      "D": "Nhận định này sai vì quan hệ pháp luật hành chính luôn gắn với hoạt động quản lý nhà nước nên bắt buộc phải có ít nhất một bên sử dụng quyền lực nhà nước."
+    },
     "active": true,
     "exclusionReason": null
   },
@@ -6632,6 +6762,11 @@
     ],
     "correctKey": "D",
     "explanation": "Theo Điều 21 Luật Xử lý vi phạm hành chính 2012, cảnh cáo và phạt tiền là hai hình thức xử phạt chính phổ biến nhất (bên cạnh tước quyền sử dụng giấy phép, tịch thu tang vật, trục xuất). 'Khiển trách' là hình thức kỷ luật, không phải xử phạt hành chính.",
+    "optionExplanations": {
+      "A": "Nhận định này sai vì khiển trách là hình thức xử lý kỷ luật đối với cán bộ, công chức, viên chức hoặc người lao động, không phải hình thức xử phạt vi phạm hành chính.",
+      "B": "Nhận định này chưa đầy đủ vì theo Luật Xử lý vi phạm hành chính, phạt tiền chỉ là một trong các hình thức xử phạt chính chứ không phải hình thức duy nhất.",
+      "C": "Nhận định này chưa đầy đủ vì cảnh cáo chỉ là một trong các hình thức xử phạt chính đối với vi phạm hành chính theo quy định của pháp luật."
+    },
     "active": true,
     "exclusionReason": null
   },
@@ -6719,6 +6854,11 @@
     ],
     "correctKey": "A",
     "explanation": "Điều 5 Luật Xử lý vi phạm hành chính 2012 phân hóa trách nhiệm theo hai mốc tuổi: từ đủ 14 đến dưới 16 tuổi chỉ chịu trách nhiệm với lỗi cố ý; từ đủ 16 tuổi trở lên phải chịu trách nhiệm hành chính về mọi vi phạm (cả cố ý và vô ý).",
+    "optionExplanations": {
+      "B": "Nhận định này sai vì người chưa thành niên từ đủ 14 tuổi trở lên vẫn phải chịu trách nhiệm hành chính theo quy định chứ không được miễn hoàn toàn.",
+      "C": "Nhận định này sai vì người dưới 14 tuổi không bị xử phạt vi phạm hành chính, còn người từ đủ 14 đến dưới 16 tuổi chỉ bị xử phạt khi có lỗi cố ý.",
+      "D": "Nhận định này sai vì người từ đủ 14 tuổi đến dưới 16 tuổi đã phải chịu trách nhiệm hành chính nếu thực hiện hành vi vi phạm do lỗi cố ý."
+    },
     "active": true,
     "exclusionReason": null
   },
@@ -6748,6 +6888,11 @@
     ],
     "correctKey": "B",
     "explanation": "Theo Điều 134 Luật Xử lý vi phạm hành chính 2012, người từ đủ 16 đến dưới 18 tuổi (như T 17 tuổi) bị phạt tiền không quá 1/2 mức phạt của người thành niên; nếu không có tiền nộp phạt thì cha mẹ hoặc người giám hộ phải nộp thay.",
+    "optionExplanations": {
+      "A": "Nhận định này sai vì đối với người từ đủ 16 đến dưới 18 tuổi bị phạt tiền, mức tiền phạt không được quá 1/2 mức phạt áp dụng cho người thành niên.",
+      "C": "Nhận định này sai vì cha mẹ hoặc người giám hộ chỉ phải nộp tiền phạt thay khi người chưa thành niên không có tiền nộp, không phải trong mọi trường hợp.",
+      "D": "Nhận định này sai vì nếu người chưa thành niên bị phạt tiền mà không có tiền nộp thì cha mẹ hoặc người giám hộ phải nộp thay chứ không chuyển sang phạt cảnh cáo."
+    },
     "active": true,
     "exclusionReason": null
   },
@@ -7415,6 +7560,11 @@
     ],
     "correctKey": "C",
     "explanation": "Thực hiện tội phạm trong trạng thái tinh thần bị kích động mạnh chỉ là tình tiết giảm nhẹ trách nhiệm hình sự hoặc cấu thành tội danh riêng (Điều 51, 125 BLHS 2015), không phải trường hợp loại trừ trách nhiệm hình sự như sự kiện bất ngờ, phòng vệ chính đáng hay tình thế cấp thiết.",
+    "optionExplanations": {
+      "A": "Nhận định này đúng vì theo Bộ luật Hình sự, người gây thiệt hại trong sự kiện bất ngờ không thể thấy trước hậu quả thì được loại trừ trách nhiệm hình sự.",
+      "B": "Nhận định này đúng vì phòng vệ chính đáng là hành vi chống trả cần thiết người đang xâm phạm lợi ích hợp pháp nên được loại trừ trách nhiệm hình sự.",
+      "D": "Nhận định này đúng vì hành vi gây thiệt hại nhỏ hơn để ngăn ngừa nguy cơ gây thiệt hại lớn hơn trong tình thế cấp thiết được loại trừ trách nhiệm hình sự."
+    },
     "active": true,
     "exclusionReason": null
   },
@@ -7966,6 +8116,11 @@
     ],
     "correctKey": "B",
     "explanation": "Điều 15 Hiến pháp 1992 (sửa đổi, bổ sung năm 2001) chính thức ghi nhận cụm từ 'nền kinh tế thị trường định hướng xã hội chủ nghĩa', thay cho cách diễn đạt 'kinh tế hàng hóa nhiều thành phần' trước đó và bỏ cụm 'có sự quản lý của nhà nước' trong tên gọi này.",
+    "optionExplanations": {
+      "A": "Nhận định này sai vì Điều 15 Hiến pháp năm 1992 (sửa đổi, bổ sung) không dùng cụm từ \"có sự quản lý của nhà nước\" mà xác định trực tiếp mô hình kinh tế thị trường định hướng xã hội chủ nghĩa.",
+      "C": "Nhận định này sai vì Hiến pháp năm 1992 (sửa đổi, bổ sung) không sử dụng thuật ngữ \"kinh tế thị trường tự do cạnh tranh\" trong quy định tại Điều 15.",
+      "D": "Nhận định này sai vì quy định chính thức tại Điều 15 Hiến pháp năm 1992 (sửa đổi, bổ sung) không diễn đạt theo công thức \"kết hợp với kế hoạch phát triển kinh tế của nhà nước\"."
+    },
     "active": true,
     "exclusionReason": null
   },
@@ -9909,6 +10064,11 @@
     ],
     "correctKey": "D",
     "explanation": "Sự kiện pháp lý là những sự kiện thực tế xảy ra gắn với phần giả định của quy phạm pháp luật, làm phát sinh, thay đổi hoặc chấm dứt quan hệ pháp luật, qua đó cụ thể hóa cả quy định và chế tài vào đời sống thực tiễn nên phương án D bao hàm đầy đủ nhất.",
+    "optionExplanations": {
+      "A": "Nhận định này chưa đầy đủ vì sự kiện pháp lý không chỉ cụ thể hóa phần giả định mà còn gắn với việc làm phát sinh, thay đổi hay chấm dứt phần quy định và chế tài trong thực tiễn.",
+      "B": "Nhận định này chưa đầy đủ vì bên cạnh phần giả định và quy định, sự kiện pháp lý còn liên quan đến việc cụ thể hóa phần chế tài khi có vi phạm xảy ra.",
+      "C": "Nhận định này chưa bao quát hết các trường hợp sự kiện pháp lý chỉ cụ thể hóa riêng phần giả định hoặc kết hợp giả định với quy định của quy phạm pháp luật."
+    },
     "active": true,
     "exclusionReason": null
   },
@@ -10257,6 +10417,11 @@
     ],
     "correctKey": "A",
     "explanation": "Nhận định A là không đúng vì theo học thuyết Mác – Lênin, chỉ Nhà nước Aten xuất hiện thuần túy từ mâu thuẫn giai cấp gay gắt không thể điều hòa; còn Nhà nước Giéc-manh hình thành từ chiến tranh xâm lược, các nhà nước phương Đông cổ đại còn gắn với nhu cầu trị thủy và chống ngoại xâm.",
+    "optionExplanations": {
+      "B": "Nhận định này đúng theo quan điểm của chủ nghĩa Mác – Lênin vì các nhà nước này hình thành trực tiếp từ chiến tranh chinh phục, cải cách hoặc nhu cầu trị thủy chứ không thuần túy từ mâu thuẫn giai cấp trực tiếp.",
+      "C": "Nhận định này đúng vì Nhà nước Aten được xem là hình thức xuất hiện điển hình nhất, nảy sinh trực tiếp từ sự đối kháng giai cấp gay gắt trong xã hội thị tộc.",
+      "D": "Nhận định này đúng vì dù hình thức ra đời trực tiếp khác nhau, xét đến cùng mâu thuẫn giai cấp vẫn là nguyên nhân sâu xa, trực tiếp hoặc gián tiếp dẫn đến sự ra đời của nhà nước."
+    },
     "active": true,
     "exclusionReason": null
   },
@@ -10808,6 +10973,11 @@
     ],
     "correctKey": "B",
     "explanation": "Theo quy luật phát triển lịch sử của chủ nghĩa Mác - Lênin, kiểu pháp luật sau ra đời trên cơ sở phương thức sản xuất tiến bộ hơn nên luôn tiến bộ hơn kiểu pháp luật trước (đồng thời có sự kế thừa nhất định các giá trị pháp lý hợp lý).",
+    "optionExplanations": {
+      "A": "Nhận định này sai vì không phải mọi kiểu pháp luật sau đều kế thừa kiểu pháp luật trước một cách tuyệt đối, chẳng hạn pháp luật xã hội chủ nghĩa phủ định bản chất bóc lột của pháp luật cũ.",
+      "C": "Nhận định này sai vì sự phát triển của các kiểu pháp luật vẫn có tính kế thừa những giá trị kỹ thuật lập pháp và quy phạm tiến bộ của lịch sử chứ không phủ nhận hoàn toàn.",
+      "D": "Nhận định này sai vì khẳng định kiểu pháp luật sau bao giờ cũng kế thừa kiểu pháp luật trước là không chính xác trong mọi trường hợp."
+    },
     "active": true,
     "exclusionReason": null
   },
@@ -10895,6 +11065,11 @@
     ],
     "correctKey": "B",
     "explanation": "Giữa nhiệm vụ và chức năng có mối quan hệ biện chứng: nhiệm vụ cơ bản phản ánh mục tiêu đặt ra cho nhà nước, từ đó làm cơ sở xác định số lượng, nội dung và hình thức thực hiện các chức năng tương ứng của nhà nước.",
+    "optionExplanations": {
+      "A": "Nhận định này sai vì bản chất nhà nước quyết định trực tiếp đến chức năng, còn nhiệm vụ của nhà nước được xác định dựa trên điều kiện kinh tế – xã hội và bối cảnh lịch sử cụ thể.",
+      "C": "Nhận định này sai vì chức năng nhà nước là những phương diện hoạt động chủ yếu của nhà nước chứ không đơn thuần được định nghĩa là phương tiện thực hiện nhiệm vụ.",
+      "D": "Nhận định này sai vì không phải tất cả các nhận định nêu trên đều chính xác về mối quan hệ giữa bản chất, nhiệm vụ và chức năng của nhà nước."
+    },
     "active": true,
     "exclusionReason": null
   },
@@ -11591,6 +11766,11 @@
     ],
     "correctKey": "A",
     "explanation": "Ngành luật là đơn vị cấu trúc của hệ thống pháp luật được phân định dựa trên hai tiêu chí cơ bản là đối tượng điều chỉnh (nhóm QHXH đặc thù) và phương pháp điều chỉnh (cách thức tác động), khác với đạo luật là một văn bản cụ thể.",
+    "optionExplanations": {
+      "B": "Nhận định này sai vì đối tượng điều chỉnh và phương pháp điều chỉnh là tiêu chí phân định các ngành luật, không phải tiêu chí bắt buộc đối với từng đạo luật riêng lẻ.",
+      "C": "Nhận định này sai vì một đạo luật cụ thể không nhất thiết phải có đối tượng và phương pháp điều chỉnh độc lập như một ngành luật.",
+      "D": "Nhận định này sai vì tiêu chí xác định ngành luật dựa trên đối tượng điều chỉnh và phương pháp điều chỉnh là hoàn toàn chính xác."
+    },
     "active": true,
     "exclusionReason": null
   },
@@ -14056,6 +14236,11 @@
     ],
     "correctKey": "A",
     "explanation": "Hệ thống pháp luật châu Âu lục địa (Civil Law) phân chia rõ công pháp và tư pháp: công pháp điều chỉnh các quan hệ xã hội gắn với lợi ích công cộng và quyền lực nhà nước, còn tư pháp điều chỉnh lợi ích giữa các cá nhân, tổ chức bình đẳng.",
+    "optionExplanations": {
+      "B": "Nhận định này sai vì trong hệ thống pháp luật châu Âu lục địa, các quan hệ xã hội liên quan đến lợi ích riêng của cá nhân, tổ chức thuộc phạm vi điều chỉnh của tư pháp chứ không thuộc công pháp.",
+      "C": "Nhận định này sai vì hai nội dung này mâu thuẫn nhau về phạm vi của công pháp khi một bên giới hạn ở lợi ích công còn bên kia gộp cả lợi ích cá nhân, tổ chức.",
+      "D": "Nhận định này sai vì định nghĩa công pháp gắn với các quan hệ xã hội bảo vệ lợi ích công cộng và lợi ích nhà nước là đúng với hệ thống pháp luật châu Âu lục địa."
+    },
     "active": true,
     "exclusionReason": null
   },
@@ -14491,6 +14676,11 @@
     ],
     "correctKey": "D",
     "explanation": "Theo Bộ luật Hình sự 2015, cả A (hình phạt chia thành hình phạt chính và hình phạt bổ sung) và B (phạt tiền, trục xuất vừa là hình phạt chính vừa là hình phạt bổ sung) đều đúng; do đó khẳng định \"Cả A và B đều sai\" là không đúng.",
+    "optionExplanations": {
+      "A": "Khẳng định này đúng vì theo Bộ luật Hình sự, hệ thống hình phạt được phân chia thành hai nhóm là hình phạt chính và hình phạt bổ sung.",
+      "B": "Khẳng định này đúng vì theo quy định của Bộ luật Hình sự, phạt tiền và trục xuất có thể được áp dụng với tư cách là hình phạt chính hoặc hình phạt bổ sung.",
+      "C": "Khẳng định này đúng vì cả hai nội dung về phân loại hệ thống hình phạt và vai trò kép của phạt tiền, trục xuất đều phù hợp với Bộ luật Hình sự."
+    },
     "active": true,
     "exclusionReason": null
   },
@@ -14839,6 +15029,11 @@
     ],
     "correctKey": "A",
     "explanation": "Hệ thống pháp luật là cơ cấu bên trong của pháp luật gồm các ngành luật, chế định pháp luật; còn hình thức biểu hiện bên ngoài phản ánh nguồn của pháp luật là hệ thống văn bản quy phạm pháp luật.",
+    "optionExplanations": {
+      "B": "Nhận định này sai vì mô tả về hình thức biểu hiện bên ngoài và nguồn của pháp luật là đặc điểm của hệ thống văn bản pháp luật, không phải hệ thống pháp luật.",
+      "C": "Nhận định này sai vì hai khái niệm hệ thống pháp luật (cơ cấu bên trong) và hệ thống văn bản pháp luật (hình thức bên ngoài) bị đánh đồng trong nhận định thứ hai.",
+      "D": "Nhận định này sai vì việc xác định hệ thống pháp luật là cơ cấu bên trong gồm các ngành luật, phân ngành luật và chế định pháp luật là chính xác."
+    },
     "active": true,
     "exclusionReason": null
   },
@@ -15448,6 +15643,11 @@
     ],
     "correctKey": "B",
     "explanation": "Năng lực pháp luật thể hiện ý chí của nhà nước nên luôn mang tính giai cấp, trong khi năng lực hành vi gắn với độ tuổi và khả năng nhận thức tự nhiên của cá nhân nên không mang tính giai cấp trực tiếp như năng lực pháp luật.",
+    "optionExplanations": {
+      "A": "Nhận định này sai vì năng lực pháp luật của chủ thể mang tính xã hội – pháp lý do Nhà nước quy định, không phải luôn mang tính giai cấp như bản chất của pháp luật.",
+      "C": "Nhận định này sai vì nhận định cho rằng năng lực pháp luật luôn mang tính giai cấp là không chính xác.",
+      "D": "Nhận định này sai vì năng lực hành vi phụ thuộc vào độ tuổi và khả năng nhận thức, điều khiển hành vi của cá nhân nên không mang tính giai cấp."
+    },
     "active": true,
     "exclusionReason": null
   },

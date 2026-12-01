@@ -118,6 +118,8 @@ test('accepts 2, 3, and 5-option questions and rejects out-of-range correctKey',
   };
   assert.equal(validateBank([twoOpt, fiveOpt]).length, 2);
   assert.throws(() => validateBank([{ ...twoOpt, correctKey: 'D' }]), /sai định dạng/);
+  assert.throws(() => validateBank([{ ...twoOpt, optionExplanations: { D: 'bad key' } }]), /sai định dạng/);
+  assert.equal(validateBank([{ ...twoOpt, optionExplanations: { A: 'Lý do sai' } }]).length, 1);
   assert.throws(() => gradeQuestions([twoOpt], { [twoOpt.id]: 'D' }), /không hợp lệ/);
 });
 
@@ -131,6 +133,19 @@ test('PLDC bank JSON and archive JSON match all source markdown files and Phenik
   const validChapterIds = new Set(PLDC_CHAPTERS.map((c) => c.id));
   assert.ok(pldcJson.every((q) => q.id.startsWith('pldc-') && q.active && validChapterIds.has(q.chapterId) && q.chapterName && q.options.length >= 2 && q.options.length <= 5));
   assert.ok(pldcJson.every((q) => q.explanation.length >= 25 && !q.explanation.includes('Đáp án đúng:')));
+  const stmtRe = /(phát biểu|nhận định|khẳng định|câu nào|mệnh đề|ý kiến|quan điểm|luận điểm|điều nào|phương án nào|đáp án nào|nội dung nào).*(đúng|sai|không đúng|chính xác|không chính xác)|^(câu|nhận định|khẳng định|phát biểu)\s+nào|^tìm đáp án (đúng|sai) trong (các )?nhận định sau/i;
+  const stmtQuestions = pldcJson.filter((q) => !/chỗ trống|điền vào/i.test(q.prompt) && stmtRe.test(q.prompt));
+  assert.equal(stmtQuestions.length, 40);
+  for (const q of stmtQuestions) {
+    assert.ok(q.optionExplanations, `Missing optionExplanations for ${q.id}`);
+    for (const opt of q.options) {
+      if (opt.key !== q.correctKey) {
+        const wrongExp = q.optionExplanations[opt.key];
+        assert.ok(wrongExp && wrongExp.length >= 20, `Missing wrong explanation for ${q.id}.${opt.key}`);
+        assert.equal(/đáp án đúng là|phương án đúng là|chọn đáp án [A-E]/i.test(wrongExp), false);
+      }
+    }
+  }
   for (const chapter of PLDC_CHAPTERS) {
     assert.ok(pldcJson.some((q) => q.chapterId === chapter.id), `Missing questions for chapter ${chapter.id}`);
   }

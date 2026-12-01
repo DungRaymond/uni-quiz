@@ -111,3 +111,5 @@ body{font-size:16px;line-height:1.75}
 .chapter-pill:hover{background:#f0f4e9}
 .chapter-pill.active{border-color:var(--green);background:var(--green);color:#fff}
 .question-card{scroll-margin-top:12px}
+.option-tried{opacity:.75;cursor:not-allowed}
+.explanation .small{margin-top:8px}

@@ -8,6 +8,7 @@ export type Question = {
   options: { key: OptionKey; text: string }[];
   correctKey: OptionKey;
   explanation: string;
+  optionExplanations?: Partial<Record<OptionKey, string>>;
 };
 export type BankQuestion = Omit<Question, 'correctKey' | 'explanation'> & {
   correctKey: OptionKey;

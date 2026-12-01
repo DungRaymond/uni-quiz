@@ -13,11 +13,15 @@ export const pldcSources = [
 ];
 export const pldcCurationPath = path.join(root, 'scripts/pldc-700-curation.json');
 export const pldcExplanationsPath = path.join(root, 'scripts/pldc-explanations.json');
+export const pldcOptionExplanationsPath = path.join(root, 'scripts/pldc-option-explanations.json');
 export const PLDC_700_CURATION = existsSync(pldcCurationPath)
   ? JSON.parse(readFileSync(pldcCurationPath, 'utf8'))
   : {};
 export const PLDC_EXPLANATIONS = existsSync(pldcExplanationsPath)
   ? JSON.parse(readFileSync(pldcExplanationsPath, 'utf8'))
+  : {};
+export const PLDC_OPTION_EXPLANATIONS = existsSync(pldcOptionExplanationsPath)
+  ? JSON.parse(readFileSync(pldcOptionExplanationsPath, 'utf8'))
   : {};
 export const pldcOutputPath = path.join(root, 'data/pldc-bank.json');
 export const pldcArchivePath = path.join(root, 'data/pldc-archive.json');
@@ -396,6 +400,7 @@ export function buildPldcDatasets(markdownList) {
           options: item.options.map(({ key: optionKey, text }) => ({ key: optionKey, text })),
           correctKey,
           explanation,
+          ...(PLDC_OPTION_EXPLANATIONS[id] ? { optionExplanations: PLDC_OPTION_EXPLANATIONS[id] } : {}),
           active: true,
           exclusionReason: null,
         });
