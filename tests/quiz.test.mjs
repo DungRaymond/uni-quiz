@@ -122,9 +122,17 @@ test('accepts 2, 3, and 5-option questions and rejects out-of-range correctKey',
 
 test('PLDC bank JSON matches both source markdown files and passes validation', async () => {
   const pldcJson = JSON.parse(await readFile(pldcOutputPath, 'utf8'));
-  assert.ok(pldcJson.length >= 300);
+  assert.equal(pldcJson.length, 321);
   assert.equal(validateBank(pldcJson), pldcJson);
   assert.ok(pldcJson.every((q) => q.id.startsWith('pldc-') && q.active && q.options.length >= 2 && q.options.length <= 5));
+  for (const removedId of ['pldc-005', 'pldc-006', 'pldc-162', 'pldc-246']) {
+    assert.equal(pldcJson.some((q) => q.id === removedId), false);
+  }
+  assert.equal(pldcJson.find((q) => q.id === 'pldc-007')?.correctKey, 'D');
+  assert.equal(pldcJson.find((q) => q.id === 'pldc-181')?.correctKey, 'B');
+  assert.equal(pldcJson.find((q) => q.id === 'pldc-270')?.correctKey, 'D');
+  assert.equal(pldcJson.find((q) => q.id === 'pldc-298')?.correctKey, 'A');
+  assert.equal(pldcJson.find((q) => q.id === 'pldc-326')?.correctKey, 'D');
   assert.equal(sampleQuestions(pldcJson).length, 30);
   const markdowns = await Promise.all(pldcSources.map((file) => readFile(file, 'utf8')));
   assert.deepEqual(pldcJson, buildPldcBank(markdowns));
