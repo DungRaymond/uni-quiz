@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { parseQuestions, source } from '../scripts/import-questions.mjs';
-import { CACHE_KEY, validateCache, readCache, writeCache, refreshCache, sampleCachedQuestions } from '../lib/question-cache.mjs';
+import { CACHE_KEY, validateCache, readCache, writeCache, refreshCache, sampleCachedQuestions, readSeenIds, writeSeenIds, sampleUnseenQuestions } from '../lib/question-cache.mjs';
 const questions = parseQuestions(await readFile(source, 'utf8'));
 const bank = { version: 'a'.repeat(64), excluded: 0, questions };
 function storage() {
@@ -89,4 +89,58 @@ test('supports per-subject cache keys, API paths, and 2-to-5 options for pldc', 
   assert.equal(readCache(multiStorage, 'pldc').version, pldcBank.version);
   assert.equal(readCache(multiStorage, 'ly-duoc'), null);
   assert.ok(disk.has('uni-quiz-bank-v2:pldc'));
+});
+
+test('sampleUnseenQuestions avoids repeating until entire 71-question bank is exhausted', () => {
+  const disk = new Map();
+  const multiStorage = {
+    getItem: (key) => disk.get(key) ?? null,
+    setItem: (key, value) => disk.set(key, value),
+  };
+  const cache = validateCache(bank);
+  const first = sampleUnseenQuestions(cache, multiStorage, 'ly-duoc');
+  const second = sampleUnseenQuestions(cache, multiStorage, 'ly-duoc');
+  assert.equal(first.questions.length, 30);
+  assert.equal(second.questions.length, 30);
+  const firstIds = new Set(first.questions.map((q) => q.id));
+  const secondIds = new Set(second.questions.map((q) => q.id));
+  assert.equal([...secondIds].some((id) => firstIds.has(id)), false);
+  assert.equal(first.cycled, false);
+  assert.equal(second.cycled, false);
+
+  const third = sampleUnseenQuestions(cache, multiStorage, 'ly-duoc');
+  assert.equal(third.questions.length, 30);
+  assert.equal(third.cycled, true);
+  const covered = new Set([...firstIds, ...secondIds, ...third.questions.map((q) => q.id)]);
+  assert.equal(covered.size, 71);
+
+  const fourth = sampleUnseenQuestions(cache, multiStorage, 'ly-duoc');
+  const thirdIds = new Set(third.questions.map((q) => q.id));
+  assert.equal(fourth.questions.some((q) => thirdIds.has(q.id)), false);
+});
+
+test('sampleUnseenQuestions handles exact multiple of 30, per-subject isolation, and corrupt storage', () => {
+  const disk = new Map([['uni-quiz-seen-v1:pldc', '{broken-json']]);
+  const multiStorage = {
+    getItem: (key) => disk.get(key) ?? null,
+    setItem: (key, value) => disk.set(key, value),
+  };
+  const sixtyBank = validateCache({ ...bank, questions: questions.slice(0, 60) });
+  writeSeenIds(multiStorage, ['stale-id-not-in-bank'], 'ly-duoc');
+
+  const a1 = sampleUnseenQuestions(sixtyBank, multiStorage, 'ly-duoc');
+  const a2 = sampleUnseenQuestions(sixtyBank, multiStorage, 'ly-duoc');
+  const ids1 = new Set(a1.questions.map((q) => q.id));
+  const ids2 = new Set(a2.questions.map((q) => q.id));
+  assert.equal(new Set([...ids1, ...ids2]).size, 60);
+
+  const a3 = sampleUnseenQuestions(sixtyBank, multiStorage, 'ly-duoc');
+  assert.equal(a3.cycled, true);
+  assert.equal(a3.seenCount, 30);
+
+  // Corrupt JSON on pldc recovers gracefully without affecting ly-duoc
+  assert.equal(readSeenIds(multiStorage, 'pldc').size, 0);
+  const p1 = sampleUnseenQuestions(sixtyBank, multiStorage, 'pldc');
+  assert.equal(p1.questions.length, 30);
+  assert.equal(readSeenIds(multiStorage, 'pldc').size, 30);
 });

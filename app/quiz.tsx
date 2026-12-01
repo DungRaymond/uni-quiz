@@ -3,12 +3,35 @@ import { useEffect, useRef, useState } from 'react';
 import type { Attempt, OptionKey } from '../lib/types';
 import RichText from './rich-text';
 import Home from './home';
-import { readCache, refreshCache, sampleCachedQuestions, type CachedBank } from '../lib/question-cache.mjs';
+import { readCache, readSeenIds, refreshCache, sampleUnseenQuestions, type CachedBank } from '../lib/question-cache.mjs';
 import { DEFAULT_SUBJECT, SUBJECTS, getSubject, isValidSubject, type SubjectId } from '../lib/subjects.mjs';
+
+function createMemoryStorage(): Storage {
+  const map = new Map<string, string>();
+  return {
+    get length() { return map.size; },
+    clear() { map.clear(); },
+    key(index: number) { return [...map.keys()][index] ?? null; },
+    removeItem(key: string) { map.delete(key); },
+    getItem(key: string) { return map.get(key) ?? null; },
+    setItem(key: string, value: string) { map.set(key, value); },
+  };
+}
+
+function countValidSeen(bank: CachedBank | undefined, storage: Storage, subject: SubjectId): number {
+  if (!bank) return 0;
+  const ids = new Set(bank.questions.map((question) => question.id));
+  let total = 0;
+  for (const id of readSeenIds(storage, subject)) {
+    if (ids.has(id)) total++;
+  }
+  return total;
+}
 
 export default function Quiz() {
   const [subject, setSubject] = useState<SubjectId>(DEFAULT_SUBJECT);
   const [banks, setBanks] = useState<Partial<Record<SubjectId, CachedBank>>>({});
+  const [seenCounts, setSeenCounts] = useState<Partial<Record<SubjectId, number>>>({});
   const [errors, setErrors] = useState<Partial<Record<SubjectId, string>>>({});
   const [screen, setScreen] = useState<'home' | 'exam'>('home');
   const [attempt, setAttempt] = useState<Attempt | null>(null);
@@ -17,6 +40,7 @@ export default function Quiz() {
   const [busy, setBusy] = useState(false);
   const [actionError, setActionError] = useState('');
   const errorsRef = useRef<Partial<Record<SubjectId, string>>>({});
+  const storageRef = useRef<Storage | null>(null);
   const lock = useRef(false);
   const heading = useRef<HTMLHeadingElement>(null);
 
@@ -37,14 +61,22 @@ export default function Quiz() {
     let mounted = true;
     let storage: Storage;
     try { storage = window.localStorage; }
-    catch { storage = { getItem: () => null, setItem: () => {} } as unknown as Storage; }
+    catch { storage = createMemoryStorage(); }
+    storageRef.current = storage;
 
     const currentBanks: Partial<Record<SubjectId, CachedBank>> = {};
+    const initialSeen: Partial<Record<SubjectId, number>> = {};
     for (const item of SUBJECTS) {
       const cached = readCache(storage, item.id);
-      if (cached) currentBanks[item.id] = cached;
+      if (cached) {
+        currentBanks[item.id] = cached;
+        initialSeen[item.id] = countValidSeen(cached, storage, item.id);
+      }
     }
-    if (Object.keys(currentBanks).length > 0) setBanks({ ...currentBanks });
+    if (Object.keys(currentBanks).length > 0) {
+      setBanks({ ...currentBanks });
+      setSeenCounts({ ...initialSeen });
+    }
 
     let refreshing = false;
     const refreshAll = async () => {
@@ -57,6 +89,7 @@ export default function Quiz() {
             currentBanks[item.id] = updated;
             if (mounted) {
               setBanks((prev) => ({ ...prev, [item.id]: updated }));
+              setSeenCounts((prev) => ({ ...prev, [item.id]: countValidSeen(updated, storage, item.id) }));
               errorsRef.current[item.id] = '';
               setErrors((prev) => ({ ...prev, [item.id]: '' }));
             }
@@ -99,7 +132,11 @@ export default function Quiz() {
     lock.current = true; setBusy(true); setActionError('');
     try {
       if (!activeBank) throw new Error(errorsRef.current[subject] || 'Ngân hàng câu hỏi đang tải. Hãy thử lại.');
-      const next: Attempt = { token: crypto.randomUUID(), questions: sampleCachedQuestions(activeBank) };
+      const storage = storageRef.current ?? createMemoryStorage();
+      storageRef.current = storage;
+      const { questions, seenCount } = sampleUnseenQuestions(activeBank, storage, subject);
+      setSeenCounts((prev) => ({ ...prev, [subject]: seenCount }));
+      const next: Attempt = { token: crypto.randomUUID(), questions };
       setAttempt(next); setAnswers({}); setIndex(0); setScreen('exam');
       window.scrollTo({ top: 0, behavior: 'smooth' });
     } catch (err) { setActionError(err instanceof Error ? err.message : 'Không tạo được đề.'); }
@@ -128,6 +165,7 @@ export default function Quiz() {
           selectedSubject={subject}
           onSelectSubject={selectSubject}
           counts={counts}
+          seenCounts={seenCounts}
           busy={busy}
           start={start}
         />

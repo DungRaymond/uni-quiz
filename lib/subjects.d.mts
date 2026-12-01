@@ -4,6 +4,7 @@ export type SubjectInfo = {
   id: SubjectId;
   name: string;
   storageKey: string;
+  seenKey: string;
   apiPath: string;
 };
 
