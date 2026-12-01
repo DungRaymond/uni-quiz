@@ -1,4 +1,4 @@
-export type OptionKey = 'A' | 'B' | 'C' | 'D';
+export type OptionKey = 'A' | 'B' | 'C' | 'D' | 'E';
 export type Question = {
   id: string;
   sourceNumber: number;

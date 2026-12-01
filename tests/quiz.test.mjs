@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { parseQuestions, createSeed, source } from '../scripts/import-questions.mjs';
+import { buildPldcBank, pldcOutputPath, pldcSources } from '../scripts/import-pldc.mjs';
 import { validateBank, sampleQuestions, publicQuestion, bankVersion, signAttempt, verifyAttempt, signBankVersion, verifyCachedAttempt, gradeQuestions, TOKEN_TTL } from '../lib/quiz-core.mjs';
 
 const markdown = await readFile(source, 'utf8');
@@ -96,4 +97,35 @@ test('grades right, wrong, skipped; rejects unknown questions and invalid option
   assert.throws(() => gradeQuestions(questions, { outside: 'A' }), /ngoài đề/);
   assert.throws(() => gradeQuestions(questions, { [questions[0].id]: 'E' }), /không hợp lệ/);
   assert.throws(() => gradeQuestions(questions, []), /không hợp lệ/);
+});
+
+test('accepts 2, 3, and 5-option questions and rejects out-of-range correctKey', () => {
+  const twoOpt = {
+    ...bank[0],
+    id: 'pldc-test-2',
+    options: [{ key: 'A', text: 'Đúng' }, { key: 'B', text: 'Sai' }],
+    correctKey: 'B',
+  };
+  const fiveOpt = {
+    ...bank[0],
+    id: 'pldc-test-5',
+    options: [
+      { key: 'A', text: 'A' }, { key: 'B', text: 'B' }, { key: 'C', text: 'C' },
+      { key: 'D', text: 'D' }, { key: 'E', text: 'E' },
+    ],
+    correctKey: 'E',
+  };
+  assert.equal(validateBank([twoOpt, fiveOpt]).length, 2);
+  assert.throws(() => validateBank([{ ...twoOpt, correctKey: 'D' }]), /sai định dạng/);
+  assert.throws(() => gradeQuestions([twoOpt], { [twoOpt.id]: 'D' }), /không hợp lệ/);
+});
+
+test('PLDC bank JSON matches both source markdown files and passes validation', async () => {
+  const pldcJson = JSON.parse(await readFile(pldcOutputPath, 'utf8'));
+  assert.ok(pldcJson.length >= 300);
+  assert.equal(validateBank(pldcJson), pldcJson);
+  assert.ok(pldcJson.every((q) => q.id.startsWith('pldc-') && q.active && q.options.length >= 2 && q.options.length <= 5));
+  assert.equal(sampleQuestions(pldcJson).length, 30);
+  const markdowns = await Promise.all(pldcSources.map((file) => readFile(file, 'utf8')));
+  assert.deepEqual(pldcJson, buildPldcBank(markdowns));
 });

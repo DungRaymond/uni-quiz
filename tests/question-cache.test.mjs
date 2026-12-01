@@ -63,3 +63,30 @@ test('local sampling makes no requests and returns 30 unique questions each atte
   assert.ok(new Set(samples.map((sample) => sample.map((q) => q.id).join(','))).size > 1);
   assert.equal(JSON.stringify(cache), before);
 });
+
+test('supports per-subject cache keys, API paths, and 2-to-5 options for pldc', async () => {
+  const disk = new Map();
+  const multiStorage = {
+    getItem: (key) => disk.get(key) ?? null,
+    setItem: (key, value) => disk.set(key, value),
+  };
+  const pldcQuestions = questions.slice(0, 30).map((q, idx) => (
+    idx === 0
+      ? { ...q, id: 'pldc-001', options: [{ key: 'A', text: 'Đúng' }, { key: 'B', text: 'Sai' }], correctKey: 'A' }
+      : { ...q, id: `pldc-${String(idx + 1).padStart(3, '0')}` }
+  ));
+  const pldcBank = { version: 'b'.repeat(64), excluded: 0, questions: pldcQuestions };
+  const updated = await refreshCache(null, multiStorage, async (url) => {
+    assert.equal(url, '/api/quiz/bank?subject=pldc');
+    return Response.json({
+      version: pldcBank.version,
+      excluded: 0,
+      questions: pldcQuestions.map(({ correctKey, explanation, ...item }) => item),
+      answerKeys: pldcQuestions.map((item) => ({ id: item.id, correctKey: item.correctKey, explanation: item.explanation })),
+    });
+  }, 'pldc');
+  assert.equal(updated.questions.length, 30);
+  assert.equal(readCache(multiStorage, 'pldc').version, pldcBank.version);
+  assert.equal(readCache(multiStorage, 'ly-duoc'), null);
+  assert.ok(disk.has('uni-quiz-bank-v2:pldc'));
+});

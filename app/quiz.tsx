@@ -4,45 +4,79 @@ import type { Attempt, OptionKey } from '../lib/types';
 import RichText from './rich-text';
 import Home from './home';
 import { readCache, refreshCache, sampleCachedQuestions, type CachedBank } from '../lib/question-cache.mjs';
+import { DEFAULT_SUBJECT, SUBJECTS, getSubject, isValidSubject, type SubjectId } from '../lib/subjects.mjs';
 
 export default function Quiz() {
-  const [bank, setBank] = useState<CachedBank | null>(null);
-  const bankSize = bank?.questions.length ?? 0;
+  const [subject, setSubject] = useState<SubjectId>(DEFAULT_SUBJECT);
+  const [banks, setBanks] = useState<Partial<Record<SubjectId, CachedBank>>>({});
+  const [errors, setErrors] = useState<Partial<Record<SubjectId, string>>>({});
   const [screen, setScreen] = useState<'home' | 'exam'>('home');
   const [attempt, setAttempt] = useState<Attempt | null>(null);
   const [answers, setAnswers] = useState<Record<string, OptionKey>>({});
   const [index, setIndex] = useState(0);
   const [busy, setBusy] = useState(false);
-  const [error, setError] = useState('');
-  const errorRef = useRef('');
+  const [actionError, setActionError] = useState('');
+  const errorsRef = useRef<Partial<Record<SubjectId, string>>>({});
   const lock = useRef(false);
   const heading = useRef<HTMLHeadingElement>(null);
+
+  const activeSubject = getSubject(subject) ?? SUBJECTS[0];
+  const activeBank = banks[subject] ?? null;
+  const error = actionError || (activeBank ? '' : (errors[subject] ?? ''));
   const answered = Object.keys(answers).length;
   const question = attempt?.questions[index];
+  const counts: Partial<Record<SubjectId, number>> = {
+    'ly-duoc': banks['ly-duoc']?.questions.length ?? 0,
+    pldc: banks.pldc?.questions.length ?? 0,
+  };
+
   useEffect(() => {
+    const param = new URLSearchParams(window.location.search).get('subject');
+    if (isValidSubject(param)) setSubject(param);
+
     let mounted = true;
     let storage: Storage;
     try { storage = window.localStorage; }
     catch { storage = { getItem: () => null, setItem: () => {} } as unknown as Storage; }
-    let current = readCache(storage);
-    if (current) { setBank(current); setError(''); }
+
+    const currentBanks: Partial<Record<SubjectId, CachedBank>> = {};
+    for (const item of SUBJECTS) {
+      const cached = readCache(storage, item.id);
+      if (cached) currentBanks[item.id] = cached;
+    }
+    if (Object.keys(currentBanks).length > 0) setBanks({ ...currentBanks });
+
     let refreshing = false;
-    const refresh = async () => {
+    const refreshAll = async () => {
       if (refreshing) return;
       refreshing = true;
       try {
-        const updated = await refreshCache(current, storage);
-        current = updated;
-        if (mounted) { setBank(updated); setError(''); errorRef.current = ''; }
-      } catch (error) {
-        if (mounted && !current) { const message = error instanceof Error ? error.message : 'Không tải được ngân hàng câu hỏi.'; setError(message); errorRef.current = message; }
+        await Promise.all(SUBJECTS.map(async (item) => {
+          try {
+            const updated = await refreshCache(currentBanks[item.id] ?? null, storage, fetch, item.id);
+            currentBanks[item.id] = updated;
+            if (mounted) {
+              setBanks((prev) => ({ ...prev, [item.id]: updated }));
+              errorsRef.current[item.id] = '';
+              setErrors((prev) => ({ ...prev, [item.id]: '' }));
+            }
+          } catch (err) {
+            if (mounted && !currentBanks[item.id]) {
+              const message = err instanceof Error ? err.message : 'Không tải được ngân hàng câu hỏi.';
+              errorsRef.current[item.id] = message;
+              setErrors((prev) => ({ ...prev, [item.id]: message }));
+            }
+          }
+        }));
       } finally { refreshing = false; }
     };
-    void refresh();
-    const interval = window.setInterval(() => { if (document.visibilityState === 'visible') void refresh(); }, 5 * 60 * 1000);
-    window.addEventListener('online', refresh);
-    return () => { mounted = false; window.clearInterval(interval); window.removeEventListener('online', refresh); };
+
+    void refreshAll();
+    const interval = window.setInterval(() => { if (document.visibilityState === 'visible') void refreshAll(); }, 5 * 60 * 1000);
+    window.addEventListener('online', refreshAll);
+    return () => { mounted = false; window.clearInterval(interval); window.removeEventListener('online', refreshAll); };
   }, []);
+
   useEffect(() => { heading.current?.focus(); }, [screen, index]);
   useEffect(() => {
     if (screen !== 'exam') return;
@@ -50,31 +84,103 @@ export default function Quiz() {
     window.addEventListener('beforeunload', warn);
     return () => window.removeEventListener('beforeunload', warn);
   }, [screen]);
+
+  function selectSubject(next: SubjectId) {
+    setSubject(next);
+    setActionError('');
+    const url = new URL(window.location.href);
+    if (next === DEFAULT_SUBJECT) url.searchParams.delete('subject');
+    else url.searchParams.set('subject', next);
+    window.history.replaceState(null, '', url.pathname + url.search);
+  }
+
   async function start() {
     if (lock.current) return;
-    lock.current = true; setBusy(true); setError('');
+    lock.current = true; setBusy(true); setActionError('');
     try {
-      if (!bank) throw new Error(errorRef.current || 'Ngân hàng câu hỏi đang tải. Hãy thử lại.');
-      const next: Attempt = { token: crypto.randomUUID(), questions: sampleCachedQuestions(bank) };
+      if (!activeBank) throw new Error(errorsRef.current[subject] || 'Ngân hàng câu hỏi đang tải. Hãy thử lại.');
+      const next: Attempt = { token: crypto.randomUUID(), questions: sampleCachedQuestions(activeBank) };
       setAttempt(next); setAnswers({}); setIndex(0); setScreen('exam');
       window.scrollTo({ top: 0, behavior: 'smooth' });
-    } catch (error) { setError(error instanceof Error ? error.message : 'Không tạo được đề.'); }
+    } catch (err) { setActionError(err instanceof Error ? err.message : 'Không tạo được đề.'); }
     finally { lock.current = false; setBusy(false); }
   }
+
   const changeQuestion = (next: number) => { setIndex(next); window.scrollTo({ top: 0, behavior: 'smooth' }); };
   const selectedIsWrong = Boolean(question && answers[question.id] && answers[question.id] !== question.correctKey);
+
   return <>
     <a href="#main" className="skip-link">Đến nội dung chính</a>
-    <header className="header container"><a className="brand" href="/" aria-label="Uni, trang chủ"><span className="brand-mark">u<span>.</span></span><span className="brand-name">uni<span>Lý – Dược</span></span></a></header>
-    <main id="main" className="container"><div className="error-box" role="alert" hidden={!error}>{error}</div><span className="sr-only" role="status">{busy ? 'Đang xử lý, vui lòng chờ.' : ''}</span>
-      {screen === 'home' && <><Home bankSize={bankSize} busy={busy} start={start} />{error && <p className="error-message" role="alert">{error}</p>}</>}
+    <header className="header container">
+      <a className="brand" href="/" aria-label="Uni, trang chủ" onClick={(event) => {
+        if (screen === 'exam') { event.preventDefault(); setScreen('home'); setActionError(''); }
+      }}>
+        <span className="brand-mark">u<span>.</span></span>
+        <span className="brand-name">uni<span>{activeSubject.name}</span></span>
+      </a>
+    </header>
+    <main id="main" className="container">
+      <div className="error-box" role="alert" hidden={!error}>{error}</div>
+      <span className="sr-only" role="status">{busy ? 'Đang xử lý, vui lòng chờ.' : ''}</span>
+      {screen === 'home' && <>
+        <Home
+          subjects={SUBJECTS}
+          selectedSubject={subject}
+          onSelectSubject={selectSubject}
+          counts={counts}
+          busy={busy}
+          start={start}
+        />
+        {error && <p className="error-message" role="alert">{error}</p>}
+      </>}
       {screen === 'exam' && question && <>
-        <div className="page-heading"><div><p className="eyebrow">LUYỆN TẬP</p><h1>Tự chọn đáp án, xem giải thích ngay.</h1></div><span className="quiet-badge">30 câu · Không giới hạn giờ</span></div>
-        <div className="exam-layout"><section className="card question-card" aria-labelledby="question-title"><div className="question-meta"><span>CÂU {String(index + 1).padStart(2, '0')} / 30</span><span>Một đáp án đúng</span></div><h2 id="question-title" ref={heading} tabIndex={-1}><RichText text={question.prompt} /></h2><fieldset className="options" disabled={busy}><legend className="sr-only">Chọn một đáp án</legend>{question.options.map((option) => <label key={option.key} className={`option ${answers[question.id] === option.key ? 'selected' : ''} ${answers[question.id] === option.key ? (option.key === question.correctKey ? 'correct-option' : 'wrong-option') : ''}`}><input type="radio" name={question.id} value={option.key} checked={answers[question.id] === option.key} onChange={() => setAnswers((current) => ({ ...current, [question.id]: option.key }))} /><span className="option-key">{option.key}</span><span className="option-text"><RichText text={option.text} /></span><span className="option-check" aria-hidden="true">{answers[question.id] === option.key ? (option.key === question.correctKey ? '✓' : '×') : ''}</span></label>)}</fieldset>{answers[question.id] && <div className={`explanation ${selectedIsWrong ? 'explanation-wrong' : 'explanation-correct'}`} role="status"><strong>{selectedIsWrong ? `CHƯA ĐÚNG · ĐÁP ÁN ${question.correctKey}` : 'CHÍNH XÁC'}</strong><p><RichText text={question.explanation} /></p></div>}<div className="question-bottom"><button className="button secondary" disabled={index === 0 || busy} onClick={() => changeQuestion(index - 1)}>Câu trước</button><span className="muted small">Bạn có thể đổi đáp án bất cứ lúc nào</span><button className="button primary" disabled={busy} onClick={() => changeQuestion((index + 1) % 30)}>Câu {index === 29 ? 'đầu' : 'tiếp'} <span aria-hidden="true">→</span></button></div></section>
-          <aside className="card navigator"><h2>Tiến độ</h2><div className="progress-copy"><span role="status" aria-live="polite">Đã thử <strong>{answered}</strong></span><span>/ 30 câu</span></div><progress value={answered} max={30} aria-label="Số câu đã thử" /><div className="question-grid">{attempt!.questions.map((item, position) => <button key={item.id} disabled={busy} className={`${answers[item.id] ? 'answered' : ''} ${position === index ? 'current' : ''}`} onClick={() => changeQuestion(position)} aria-label={`Câu ${position + 1}, ${answers[item.id] ? 'đã thử' : 'chưa thử'}`} aria-current={position === index ? 'step' : undefined}>{position + 1}</button>)}</div><div className="grid-legend"><span><i className="filled" />Đã thử</span><span><i />Chưa thử</span></div><button className="button secondary full" onClick={start} disabled={busy}>Đề mới</button><p className="muted small navigator-note">Không giới hạn giờ. Bạn có thể đổi câu trả lời.</p></aside>
+        <div className="page-heading">
+          <div>
+            <p className="eyebrow">{activeSubject.name.toUpperCase()}</p>
+            <h1>Tự chọn đáp án, xem giải thích ngay.</h1>
+          </div>
+          <span className="quiet-badge">30 câu · Không giới hạn giờ</span>
+        </div>
+        <div className="exam-layout">
+          <section className="card question-card" aria-labelledby="question-title">
+            <div className="question-meta"><span>CÂU {String(index + 1).padStart(2, '0')} / 30</span><span>Một đáp án đúng</span></div>
+            <h2 id="question-title" ref={heading} tabIndex={-1}><RichText text={question.prompt} /></h2>
+            <fieldset className="options" disabled={busy}>
+              <legend className="sr-only">Chọn một đáp án</legend>
+              {question.options.map((option) => <label key={option.key} className={`option ${answers[question.id] === option.key ? 'selected' : ''} ${answers[question.id] === option.key ? (option.key === question.correctKey ? 'correct-option' : 'wrong-option') : ''}`}>
+                <input type="radio" name={question.id} value={option.key} checked={answers[question.id] === option.key} onChange={() => setAnswers((current) => ({ ...current, [question.id]: option.key }))} />
+                <span className="option-key">{option.key}</span>
+                <span className="option-text"><RichText text={option.text} /></span>
+                <span className="option-check" aria-hidden="true">{answers[question.id] === option.key ? (option.key === question.correctKey ? '✓' : '×') : ''}</span>
+              </label>)}
+            </fieldset>
+            {answers[question.id] && <div className={`explanation ${selectedIsWrong ? 'explanation-wrong' : 'explanation-correct'}`} role="status">
+              <strong>{selectedIsWrong ? `CHƯA ĐÚNG · ĐÁP ÁN ${question.correctKey}` : 'CHÍNH XÁC'}</strong>
+              <p><RichText text={question.explanation} /></p>
+            </div>}
+            <div className="question-bottom">
+              <button className="button secondary" disabled={index === 0 || busy} onClick={() => changeQuestion(index - 1)}>Câu trước</button>
+              <span className="muted small">Bạn có thể đổi đáp án bất cứ lúc nào</span>
+              <button className="button primary" disabled={busy} onClick={() => changeQuestion((index + 1) % 30)}>Câu {index === 29 ? 'đầu' : 'tiếp'} <span aria-hidden="true">→</span></button>
+            </div>
+          </section>
+          <aside className="card navigator">
+            <h2>Tiến độ</h2>
+            <div className="progress-copy"><span role="status" aria-live="polite">Đã thử <strong>{answered}</strong></span><span>/ 30 câu</span></div>
+            <progress value={answered} max={30} aria-label="Số câu đã thử" />
+            <div className="question-grid">
+              {attempt!.questions.map((item, position) => <button key={item.id} disabled={busy} className={`${answers[item.id] ? 'answered' : ''} ${position === index ? 'current' : ''}`} onClick={() => changeQuestion(position)} aria-label={`Câu ${position + 1}, ${answers[item.id] ? 'đã thử' : 'chưa thử'}`} aria-current={position === index ? 'step' : undefined}>{position + 1}</button>)}
+            </div>
+            <div className="grid-legend"><span><i className="filled" />Đã thử</span><span><i />Chưa thử</span></div>
+            <div className="navigator-actions">
+              <button className="button secondary full" onClick={start} disabled={busy}>Đề mới</button>
+              <button className="button secondary full" onClick={() => { setScreen('home'); setActionError(''); }} disabled={busy}>Đổi môn</button>
+            </div>
+            <p className="muted small navigator-note">Không giới hạn giờ. Bạn có thể đổi câu trả lời.</p>
+          </aside>
         </div>
       </>}
     </main>
-    <footer className="container footer"><span>Uni · Lý – Dược</span></footer>
+    <footer className="container footer"><span>Uni · {activeSubject.name}</span></footer>
   </>;
 }

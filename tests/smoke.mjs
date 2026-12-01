@@ -31,6 +31,7 @@ try {
   assert.ok(ready, `Production server failed to start: ${logs}`);
   const html = await (await fetch(base)).text();
   assert.ok(html.includes('Bắt đầu luyện'));
+  assert.ok(html.includes('Pháp luật đại cương'));
   const bankResponse = await fetch(base + '/api/quiz/bank');
   assert.equal(bankResponse.status, 200);
   const bankPayload = await bankResponse.json();
@@ -42,7 +43,19 @@ try {
   assert.equal(cachedBank.excluded, 0);
   assert.ok(cachedBank.questions.every((q) => q.correctKey && q.explanation));
   const cachedQuestions = sampleCachedQuestions(cachedBank);
+  assert.equal(cachedQuestions.length, 30);
+
+  const pldcResponse = await fetch(base + '/api/quiz/bank?subject=pldc');
+  assert.equal(pldcResponse.status, 200);
+  const pldcPayload = await pldcResponse.json();
+  assert.ok(pldcPayload.questions.length >= 300);
+  assert.equal(pldcPayload.answerKeys.length, pldcPayload.questions.length);
+  const cachedPldc = validateCache({ ...pldcPayload, questions: pldcPayload.questions.map((question) => ({ ...question, ...pldcPayload.answerKeys.find((item) => item.id === question.id) })) });
+  assert.equal(sampleCachedQuestions(cachedPldc).length, 30);
+  assert.equal((await fetch(base + '/api/quiz/bank?subject=invalid')).status, 400);
+
   assert.ok(!html.includes(bank[0].explanation), 'SSR must not expose cached bank contents.');
+  assert.ok(!html.includes(pldcPayload.questions[0].prompt), 'SSR must not expose PLDC questions.');
   assert.equal((await fetch(base + '/api/quiz', { method: 'POST' })).status, 404);
   assert.equal((await fetch(base + '/api/quiz/submit', { method: 'POST', body: '{}' })).status, 404);
   // Check bundled client code, not only API responses, for accidental bank imports.
@@ -51,6 +64,7 @@ try {
   for (const name of files.filter((name) => name.endsWith('.js'))) {
     const code = await readFile(path.join(staticDir, name), 'utf8');
     assert.ok(!code.includes(bank[0].explanation), `Answer bank leaked into client bundle: ${name}`);
+    assert.ok(!code.includes(pldcPayload.questions[0].prompt), `PLDC bank leaked into client bundle: ${name}`);
   }
   for (const question of bank) {
     const texts = [question.prompt, question.explanation, ...question.options.map((option) => option.text)];
