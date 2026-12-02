@@ -241,7 +241,7 @@ export default function Quiz() {
               <legend className="sr-only">Chọn một đáp án</legend>
               {question.options.map((option) => {
                 const wasPicked = questionPicks.includes(option.key);
-                const isOptionCorrect = wasPicked && option.key === question.correctKey;
+                const isOptionCorrect = (wasPicked || isExhausted) && option.key === question.correctKey;
                 const isOptionWrong = wasPicked && option.key !== question.correctKey;
                 const isLatest = lastPick === option.key;
                 const optionDisabled = busy || isLocked || isOptionWrong;
@@ -258,22 +258,22 @@ export default function Quiz() {
                 {isSolved
                   ? 'CHÍNH XÁC'
                   : isExhausted
-                    ? 'CHƯA ĐÚNG · ĐÃ HẾT LƯỢT CHỌN'
+                    ? `CHƯA ĐÚNG · ĐÁP ÁN ${question.correctKey}`
                     : 'CHƯA ĐÚNG · CÒN 1 LẦN CHỌN LẠI'}
               </strong>
               {isSolved ? (
                 <p><RichText text={question.explanation} /></p>
-              ) : (
+              ) : isExhausted ? (
                 <>
-                  <p>
-                    {wrongExplanation
-                      ? <RichText text={wrongExplanation} />
-                      : isExhausted
-                        ? `Phương án ${lastPick} vẫn chưa chính xác.`
-                        : `Phương án ${lastPick} chưa chính xác. Hãy xem lại câu hỏi và chọn lại (bạn còn 1 lần thử).`}
-                  </p>
-                  {isExhausted && <p className="small">Bạn đã hết lượt chọn cho câu này, hãy chuyển sang câu tiếp theo.</p>}
+                  {wrongExplanation && <p><RichText text={wrongExplanation} /></p>}
+                  <p><RichText text={question.explanation} /></p>
                 </>
+              ) : (
+                <p>
+                  {wrongExplanation
+                    ? <RichText text={wrongExplanation} />
+                    : `Phương án ${lastPick} chưa chính xác. Hãy xem lại câu hỏi và chọn lại (bạn còn 1 lần thử).`}
+                </p>
               )}
             </div>}
             <div className="question-bottom">
