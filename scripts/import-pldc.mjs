@@ -348,6 +348,73 @@ function isValidParsedQuestion(question) {
   return question.options.filter((option) => option.isCorrect).length === 1;
 }
 
+const PLDC_ABBREVIATIONS = [
+  ['NNCHXHCN', 'Nhà nước Cộng hòa xã hội chủ nghĩa'],
+  ['CHXHCN', 'Cộng hòa xã hội chủ nghĩa'],
+  ['CHXNCN', 'Cộng hòa xã hội chủ nghĩa'],
+  ['XHCN', 'xã hội chủ nghĩa'],
+  ['CNXH', 'chủ nghĩa xã hội'],
+  ['UBTVQH', 'Ủy ban Thường vụ Quốc hội'],
+  ['TANDTC', 'Tòa án nhân dân tối cao'],
+  ['VKSNDTC', 'Viện kiểm sát nhân dân tối cao'],
+  ['TAND', 'Tòa án nhân dân'],
+  ['VKSND', 'Viện kiểm sát nhân dân'],
+  ['UBND', 'Ủy ban nhân dân'],
+  ['HĐND', 'Hội đồng nhân dân'],
+  ['VBQPPL', 'văn bản quy phạm pháp luật'],
+  ['VBPL', 'văn bản pháp luật'],
+  ['QPPL', 'quy phạm pháp luật'],
+  ['HTPL', 'hệ thống pháp luật'],
+  ['QHXH', 'quan hệ xã hội'],
+  ['QHPL', 'quan hệ pháp luật'],
+  ['VPPL', 'vi phạm pháp luật'],
+  ['TNPL', 'trách nhiệm pháp lý'],
+  ['ADPL', 'áp dụng pháp luật'],
+  ['SKPL', 'sự kiện pháp lý'],
+  ['NLHVDS', 'năng lực hành vi dân sự'],
+  ['NLHV', 'năng lực hành vi'],
+  ['NLPL', 'năng lực pháp luật'],
+  ['CQNN', 'cơ quan nhà nước'],
+  ['TCXH', 'tổ chức xã hội'],
+  ['CXNT', 'công xã nguyên thủy'],
+  ['KT - XH', 'kinh tế - xã hội'],
+  ['KT-XH', 'kinh tế - xã hội'],
+  ['ĐCSVN', 'Đảng Cộng sản Việt Nam'],
+  ['ĐCS', 'Đảng Cộng sản'],
+  ['BLDS', 'Bộ luật Dân sự'],
+  ['BLHS', 'Bộ luật Hình sự'],
+  ['BLLĐ', 'Bộ luật Lao động'],
+  ['BLTTHS', 'Bộ luật Tố tụng hình sự'],
+  ['BLTTDS', 'Bộ luật Tố tụng dân sự'],
+  ['HNGĐ', 'Hôn nhân và gia đình'],
+  ['XLVPHC', 'Xử lý vi phạm hành chính'],
+  ['PLĐC', 'Pháp luật đại cương'],
+  ['TNHH', 'trách nhiệm hữu hạn'],
+  ['TNCS', 'Thanh niên Cộng sản'],
+  ['TP.HCM', 'Thành phố Hồ Chí Minh'],
+  ['TP HCM', 'Thành phố Hồ Chí Minh'],
+  ['VN', 'Việt Nam'],
+  ['nhà nc', 'nhà nước'],
+];
+
+export function expandPldcAbbreviations(text) {
+  if (typeof text !== 'string' || !text) return text;
+  let result = text;
+  for (const [abbr, full] of PLDC_ABBREVIATIONS) {
+    const escaped = abbr.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const regex = new RegExp(`(?<![\\p{L}\\p{N}])${escaped}(?![\\p{L}\\p{N}])`, 'g');
+    result = result.replace(regex, (match, offset, str) => {
+      const before = str.slice(0, offset);
+      const atSentenceStart = offset === 0 || /(?:^|[.?!:;(\["“]\s*)$/.test(before);
+      if (atSentenceStart && full[0] === full[0].toLowerCase()) {
+        return full[0].toUpperCase() + full.slice(1);
+      }
+      return full;
+    });
+  }
+  return result;
+}
+
 export function buildPldcDatasets(markdownList) {
   const normalizePrompt = (text) => text.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
   const seen = new Set();
@@ -390,6 +457,11 @@ export function buildPldcDatasets(markdownList) {
           : `${item.section ? `${item.section}. ` : ''}Đáp án đúng: ${chosenOption.key}. ${chosenOption.text}`;
       const explanation = PLDC_EXPLANATIONS[id] || defaultExplanation;
 
+      const rawOptExp = PLDC_OPTION_EXPLANATIONS[id];
+      const expandedOptExp = rawOptExp
+        ? Object.fromEntries(Object.entries(rawOptExp).map(([optKey, val]) => [optKey, expandPldcAbbreviations(val)]))
+        : undefined;
+
       const chapterId = curation?.action === 'bank' ? curation.chapterId : PLDC_CHAPTER_BY_ID.get(id);
       if (chapterId) {
         const chapter = getPldcChapter(chapterId);
@@ -399,11 +471,11 @@ export function buildPldcDatasets(markdownList) {
           sourceNumber: item.sourceNumber,
           chapterId: chapter.id,
           chapterName: chapter.name,
-          prompt: item.prompt,
-          options: item.options.map(({ key: optionKey, text }) => ({ key: optionKey, text })),
+          prompt: expandPldcAbbreviations(item.prompt),
+          options: item.options.map(({ key: optionKey, text }) => ({ key: optionKey, text: expandPldcAbbreviations(text) })),
           correctKey,
-          explanation,
-          ...(PLDC_OPTION_EXPLANATIONS[id] ? { optionExplanations: PLDC_OPTION_EXPLANATIONS[id] } : {}),
+          explanation: expandPldcAbbreviations(explanation),
+          ...(expandedOptExp ? { optionExplanations: expandedOptExp } : {}),
           active: true,
           exclusionReason: null,
         });
@@ -419,10 +491,10 @@ export function buildPldcDatasets(markdownList) {
           archived: true,
           archiveCategory,
           archiveReason: 'Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.',
-          prompt: item.prompt,
-          options: item.options.map(({ key: optionKey, text }) => ({ key: optionKey, text })),
+          prompt: expandPldcAbbreviations(item.prompt),
+          options: item.options.map(({ key: optionKey, text }) => ({ key: optionKey, text: expandPldcAbbreviations(text) })),
           correctKey,
-          explanation,
+          explanation: expandPldcAbbreviations(explanation),
         });
         continue;
       }

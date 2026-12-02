@@ -88,7 +88,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Theo khoản 1 Điều 162 BLLĐ 2019 (trước đây là Điều 180 BLLĐ 2012), hợp đồng lao động đối với người giúp việc gia đình bắt buộc phải giao kết bằng văn bản."
+    "explanation": "Theo khoản 1 Điều 162 Bộ luật Lao động 2019 (trước đây là Điều 180 Bộ luật Lao động 2012), hợp đồng lao động đối với người giúp việc gia đình bắt buộc phải giao kết bằng văn bản."
   },
   {
     "id": "pldc-123",
@@ -869,7 +869,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Sai. Theo Điều 613 BLDS 2015, người thừa kế theo di chúc không chỉ là cá nhân mà còn có thể là tổ chức/pháp nhân tồn tại vào thời điểm mở thừa kế."
+    "explanation": "Sai. Theo Điều 613 Bộ luật Dân sự 2015, người thừa kế theo di chúc không chỉ là cá nhân mà còn có thể là tổ chức/pháp nhân tồn tại vào thời điểm mở thừa kế."
   },
   {
     "id": "pldc-160",
@@ -927,7 +927,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Diện thừa kế theo pháp luật gồm quan hệ hôn nhân, huyết thống và nuôi dưỡng (hiện quy định tại Điều 651 BLDS 2015, trước đây là Điều 676 BLDS 2005), không chỉ giới hạn ở quan hệ huyết thống."
+    "explanation": "Diện thừa kế theo pháp luật gồm quan hệ hôn nhân, huyết thống và nuôi dưỡng (hiện quy định tại Điều 651 Bộ luật Dân sự 2015, trước đây là Điều 676 Bộ luật Dân sự 2005), không chỉ giới hạn ở quan hệ huyết thống."
   },
   {
     "id": "pldc-163",
@@ -977,7 +977,7 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Cả hành vi ngược đãi/sỉ nhục NLĐ (Điều 8 BLLĐ 2019) và thỏa thuận cấm lao động nữ sinh con (Điều 137 BLLĐ 2019) đều trái quy định pháp luật."
+    "explanation": "Cả hành vi ngược đãi/sỉ nhục NLĐ (Điều 8 Bộ luật Lao động 2019) và thỏa thuận cấm lao động nữ sinh con (Điều 137 Bộ luật Lao động 2019) đều trái quy định pháp luật."
   },
   {
     "id": "pldc-167",
@@ -986,7 +986,7 @@
     "archived": true,
     "archiveCategory": "luat-lao-dong-chi-tiet",
     "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
-    "prompt": "Ông Tuấn là nhân viên của công ty TNHH Khôi Nguyên từ tháng 6/2008 đến tháng 6/2009. Do công ty giải thể một bộ phận của công ty nơi ông Tuấn là nhân viên nên ông bị mất việc làm. Vậy hỏi trong trường hợp này ông Tuấn được trả tiền trợ cấp mất việc làm như thế nào?",
+    "prompt": "Ông Tuấn là nhân viên của công ty trách nhiệm hữu hạn Khôi Nguyên từ tháng 6/2008 đến tháng 6/2009. Do công ty giải thể một bộ phận của công ty nơi ông Tuấn là nhân viên nên ông bị mất việc làm. Vậy hỏi trong trường hợp này ông Tuấn được trả tiền trợ cấp mất việc làm như thế nào?",
     "options": [
       {
         "key": "A",
@@ -1367,7 +1367,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Theo Điều 20 BLLĐ 2019 (hiệu lực từ 01/01/2021), hợp đồng lao động chỉ còn 2 loại: không xác định thời hạn và xác định thời hạn (đã bỏ loại mùa vụ)."
+    "explanation": "Theo Điều 20 Bộ luật Lao động 2019 (hiệu lực từ 01/01/2021), hợp đồng lao động chỉ còn 2 loại: không xác định thời hạn và xác định thời hạn (đã bỏ loại mùa vụ)."
   },
   {
     "id": "pldc-299",
@@ -1425,7 +1425,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Theo Điều 14 BLLĐ 2019, hợp đồng lao động có 2 hình thức giao kết: bằng văn bản (gồm thông điệp dữ liệu điện tử) và bằng lời nói (với HĐLĐ dưới 1 tháng)."
+    "explanation": "Theo Điều 14 Bộ luật Lao động 2019, hợp đồng lao động có 2 hình thức giao kết: bằng văn bản (gồm thông điệp dữ liệu điện tử) và bằng lời nói (với HĐLĐ dưới 1 tháng)."
   },
   {
     "id": "pldc-301",
@@ -1860,7 +1860,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Theo Điều 180–181 BLDS 2015, người chiếm hữu không biết nhưng thuộc trường hợp phải biết mình không có quyền vẫn là chiếm hữu không ngay tình, nên có thể là ngay tình hoặc không ngay tình."
+    "explanation": "Theo Điều 180–181 Bộ luật Dân sự 2015, người chiếm hữu không biết nhưng thuộc trường hợp phải biết mình không có quyền vẫn là chiếm hữu không ngay tình, nên có thể là ngay tình hoặc không ngay tình."
   },
   {
     "id": "pldc-320",
@@ -1918,7 +1918,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Theo Điều 195 BLDS 2015, người không phải là chủ sở hữu vẫn có quyền định đoạt tài sản theo ủy quyền của chủ sở hữu."
+    "explanation": "Theo Điều 195 Bộ luật Dân sự 2015, người không phải là chủ sở hữu vẫn có quyền định đoạt tài sản theo ủy quyền của chủ sở hữu."
   },
   {
     "id": "pldc-322",
@@ -2005,7 +2005,7 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Theo Điều 3 BLDS 2015, nguyên tắc giao kết hợp đồng dân sự gồm cả tự do không trái pháp luật/đạo đức xã hội (A) và tự nguyện, bình đẳng (B)."
+    "explanation": "Theo Điều 3 Bộ luật Dân sự 2015, nguyên tắc giao kết hợp đồng dân sự gồm cả tự do không trái pháp luật/đạo đức xã hội (A) và tự nguyện, bình đẳng (B)."
   },
   {
     "id": "pldc-327",
@@ -2519,7 +2519,7 @@
       },
       {
         "key": "C",
-        "text": "Theo sự lựa chọn của người đầu tư trên lãnh thổ VN"
+        "text": "Theo sự lựa chọn của người đầu tư trên lãnh thổ Việt Nam"
       },
       {
         "key": "D",
@@ -2527,7 +2527,7 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Đáp án đúng: C. Theo sự lựa chọn của người đầu tư trên lãnh thổ VN"
+    "explanation": "Đáp án đúng: C. Theo sự lựa chọn của người đầu tư trên lãnh thổ Việt Nam"
   },
   {
     "id": "pldc-657",
@@ -3008,7 +3008,7 @@
       },
       {
         "key": "B",
-        "text": "Có vi phạm nghiêm trọng thủ tục tố tụng; Có sai lầm nghiêm trọng trong việc ADPL"
+        "text": "Có vi phạm nghiêm trọng thủ tục tố tụng; Có sai lầm nghiêm trọng trong việc áp dụng pháp luật"
       },
       {
         "key": "C",
@@ -3903,11 +3903,11 @@
     "options": [
       {
         "key": "A",
-        "text": "Mọi CQNN, những người có chức vụ cũng như mọi cán bộ, công chức, viên chức"
+        "text": "Mọi cơ quan nhà nước, những người có chức vụ cũng như mọi cán bộ, công chức, viên chức"
       },
       {
         "key": "B",
-        "text": "TCXH, cơ quan xã hội"
+        "text": "Tổ chức xã hội, cơ quan xã hội"
       },
       {
         "key": "C",
@@ -3919,7 +3919,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Đáp án đúng: A. Mọi CQNN, những người có chức vụ cũng như mọi cán bộ, công chức, viên chức"
+    "explanation": "Đáp án đúng: A. Mọi cơ quan nhà nước, những người có chức vụ cũng như mọi cán bộ, công chức, viên chức"
   },
   {
     "id": "pldc-751",

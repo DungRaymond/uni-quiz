@@ -58,7 +58,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Xuất hiện đầu tiên ở thời kì chiếm hữu nô lệ (BÀI 1: NHÀ NƯỚC)",
+    "explanation": "Theo học thuyết Mác - Lênin, kiểu nhà nước đầu tiên xuất hiện trong lịch sử là nhà nước chủ nô gắn với chế độ chiếm hữu nô lệ, khi xã hội phân hóa giai cấp đối kháng.",
     "optionExplanations": {
       "A": "Trong xã hội cộng sản nguyên thủy chưa có chế độ tư hữu và phân chia giai cấp đối kháng nên chưa xuất hiện nhà nước.",
       "C": "Thời kỳ tư bản chủ nghĩa xuất hiện rất muộn sau khi nhiều kiểu nhà nước khác đã tồn tại từ lâu trong lịch sử.",
@@ -126,7 +126,7 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "tư hữu -> xuất hiện phân chia giai cấp -> xung đột -> nhà nc ra đời (BÀI 1: NHÀ NƯỚC)",
+    "explanation": "Theo học thuyết Mác - Lênin, tiền đề kinh tế trực tiếp làm tan rã xã hội cộng sản nguyên thủy và dẫn đến sự ra đời của nhà nước là sự xuất hiện chế độ tư hữu về tư liệu sản xuất.",
     "optionExplanations": {
       "A": "Khái niệm kinh tế phát triển quá chung chung, chưa chỉ ra yếu tố trực tiếp làm tan rã chế độ công xã nguyên thủy.",
       "B": "Sản phẩm dư thừa chỉ là điều kiện ban đầu tạo khả năng chiếm đoạt, chưa trực tiếp dẫn đến sự ra đời của nhà nước.",
@@ -140,11 +140,11 @@
     "sourceNumber": 7,
     "chapterId": "nha-nuoc",
     "chapterName": "Những vấn đề cơ bản về Nhà nước và Nhà nước CHXHCN Việt Nam",
-    "prompt": "Bộ máy nhà nước CHXHCN Việt Nam được tổ chức theo nguyên tắc nào?",
+    "prompt": "Bộ máy nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam được tổ chức theo nguyên tắc nào?",
     "options": [
       {
         "key": "A",
-        "text": "Tập trung dân chủ; Pháp chế XHCN, Đảm bảo sự lãnh đạo của Đảng"
+        "text": "Tập trung dân chủ; Pháp chế xã hội chủ nghĩa, Đảm bảo sự lãnh đạo của Đảng"
       },
       {
         "key": "B",
@@ -160,7 +160,7 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Cả 3 phương án A, B, C đều là nguyên tắc tổ chức và hoạt động cơ bản của bộ máy nhà nước CHXHCN Việt Nam (Hiến pháp 2013; Giáo trình PLĐC).",
+    "explanation": "Cả 3 phương án A, B, C đều là nguyên tắc tổ chức và hoạt động cơ bản của bộ máy nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam (Hiến pháp 2013; Giáo trình Pháp luật đại cương).",
     "optionExplanations": {
       "A": "Phương án này chỉ nêu được một phần các nguyên tắc tổ chức và hoạt động của bộ máy nhà nước, chưa đầy đủ.",
       "B": "Đây chỉ là một trong các nguyên tắc hiến định về tổ chức quyền lực, không phản ánh trọn vẹn toàn bộ hệ thống nguyên tắc.",
@@ -194,7 +194,7 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Theo Hiến pháp 2013, Hội đồng nhân dân là cơ quan quyền lực nhà nước ở địa phương, do nhân dân địa phương trực tiếp bầu ra. Ngược lại, UBND do HĐND cùng cấp bầu, quyền giám sát tối cao thuộc Quốc hội và Quốc hội không nắm cả ba quyền.",
+    "explanation": "Theo Hiến pháp 2013, Hội đồng nhân dân là cơ quan quyền lực nhà nước ở địa phương, do nhân dân địa phương trực tiếp bầu ra. Ngược lại, Ủy ban nhân dân do Hội đồng nhân dân cùng cấp bầu, quyền giám sát tối cao thuộc Quốc hội và Quốc hội không nắm cả ba quyền.",
     "optionExplanations": {
       "A": "Nhận định này sai vì Chính phủ là cơ quan hành chính nhà nước cao nhất, cơ quan chấp hành của Quốc hội, chứ không có quyền giám sát tối cao toàn bộ hoạt động của nhà nước.",
       "B": "Nhận định này sai vì ở Việt Nam quyền lực nhà nước là thống nhất nhưng có sự phân công rành mạch: Quốc hội thực hiện quyền lập pháp, Chính phủ thực hiện quyền hành pháp và Tòa án nhân dân thực hiện quyền tư pháp.",
@@ -228,7 +228,7 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Theo Điều 94 Hiến pháp 2013, Chính phủ là cơ quan hành chính nhà nước cao nhất và là cơ quan chấp hành của Quốc hội. Quốc hội mới là cơ quan quyền lực nhà nước cao nhất (chỉ ban hành Hiến pháp, luật, nghị quyết), còn HĐND là cơ quan quyền lực ở địa phương.",
+    "explanation": "Theo Điều 94 Hiến pháp 2013, Chính phủ là cơ quan hành chính nhà nước cao nhất và là cơ quan chấp hành của Quốc hội. Quốc hội mới là cơ quan quyền lực nhà nước cao nhất (chỉ ban hành Hiến pháp, luật, nghị quyết), còn Hội đồng nhân dân là cơ quan quyền lực ở địa phương.",
     "optionExplanations": {
       "A": "Quốc hội chỉ ban hành Hiến pháp, luật, nghị quyết của Quốc hội chứ không ban hành các văn bản dưới luật thuộc thẩm quyền cơ quan khác.",
       "B": "Chính phủ là cơ quan hành chính nhà nước cao nhất, không phải cơ quan quyền lực nhà nước cao nhất.",
@@ -296,7 +296,7 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Theo Giáo trình PLĐC và Hiến pháp 2013, bộ máy nhà nước CHXHCN Việt Nam gồm 4 hệ thống cơ quan: cơ quan quyền lực (Quốc hội, HĐND), cơ quan quản lý nhà nước (Chính phủ, UBND), cơ quan xét xử (TAND) và cơ quan kiểm sát (VKSND), không tổ chức theo mô hình tam quyền phân lập.",
+    "explanation": "Theo Giáo trình Pháp luật đại cương và Hiến pháp 2013, bộ máy nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam gồm 4 hệ thống cơ quan: cơ quan quyền lực (Quốc hội, Hội đồng nhân dân), cơ quan quản lý nhà nước (Chính phủ, Ủy ban nhân dân), cơ quan xét xử (Tòa án nhân dân) và cơ quan kiểm sát (Viện kiểm sát nhân dân), không tổ chức theo mô hình tam quyền phân lập.",
     "optionExplanations": {
       "A": "Cách phân chia này phản ánh mô hình tam quyền phân lập thuần túy, chưa thể hiện đầy đủ hệ thống cơ quan kiểm sát độc lập ở Việt Nam.",
       "B": "Cách liệt kê này thiếu hệ thống cơ quan kiểm sát và chưa khái quát đúng tên gọi các nhóm cơ quan trong bộ máy nhà nước.",
@@ -344,7 +344,7 @@
     "sourceNumber": 13,
     "chapterId": "nha-nuoc",
     "chapterName": "Những vấn đề cơ bản về Nhà nước và Nhà nước CHXHCN Việt Nam",
-    "prompt": "Nhà nước CHXHCN Việt Nam gia nhập tổ chức Thương mại thế giới (WTO) là thực hiện chức năng gì của nhà nước?",
+    "prompt": "Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam gia nhập tổ chức Thương mại thế giới (WTO) là thực hiện chức năng gì của nhà nước?",
     "options": [
       {
         "key": "A",
@@ -364,7 +364,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Gia nhập Tổ chức Thương mại Thế giới (WTO) là hoạt động mở rộng hợp tác quốc tế, thể hiện rõ chức năng đối ngoại của Nhà nước CHXHCN Việt Nam. Chức năng đối nội tập trung quản lý các vấn đề kinh tế, văn hóa, an ninh trật tự trong phạm vi lãnh thổ.",
+    "explanation": "Gia nhập Tổ chức Thương mại Thế giới (WTO) là hoạt động mở rộng hợp tác quốc tế, thể hiện rõ chức năng đối ngoại của Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam. Chức năng đối nội tập trung quản lý các vấn đề kinh tế, văn hóa, an ninh trật tự trong phạm vi lãnh thổ.",
     "optionExplanations": {
       "A": "Chức năng đối nội chỉ giải quyết các công việc bên trong lãnh thổ quốc gia, không bao gồm việc gia nhập tổ chức quốc tế.",
       "C": "Việc gia nhập WTO là hoạt động quan hệ quốc tế thuần túy của nhà nước nên không đồng thời là chức năng đối nội.",
@@ -500,7 +500,7 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Theo Luật Tổ chức Tòa án nhân dân, hệ thống TAND gồm 4 cấp: TAND tối cao, TAND cấp cao, TAND cấp tỉnh và TAND cấp huyện (cùng Tòa án quân sự). Pháp luật Việt Nam không tổ chức Tòa án nhân dân ở cấp xã, phường.",
+    "explanation": "Theo Luật Tổ chức Tòa án nhân dân, hệ thống Tòa án nhân dân gồm 4 cấp: Tòa án nhân dân tối cao, Tòa án nhân dân cấp cao, Tòa án nhân dân cấp tỉnh và Tòa án nhân dân cấp huyện (cùng Tòa án quân sự). Pháp luật Việt Nam không tổ chức Tòa án nhân dân ở cấp xã, phường.",
     "optionExplanations": {
       "A": "Hệ thống Tòa án nhân dân ở Việt Nam không được tổ chức ở cấp xã, phường.",
       "B": "Không tồn tại thiết chế Tòa án nhân dân xã, phường nên không thể xếp cơ quan này vào cấp huyện.",
@@ -602,7 +602,7 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Theo học thuyết Mác-Lênin về hình thái kinh tế - xã hội, kiểu bộ máy nhà nước đầu tiên trong lịch sử loài người là nhà nước chủ nô (thời kỳ chiếm hữu nô lệ). Tiếp theo sau mới lần lượt xuất hiện các kiểu nhà nước phong kiến, tư sản và XHCN.",
+    "explanation": "Theo học thuyết Mác-Lênin về hình thái kinh tế - xã hội, kiểu bộ máy nhà nước đầu tiên trong lịch sử loài người là nhà nước chủ nô (thời kỳ chiếm hữu nô lệ). Tiếp theo sau mới lần lượt xuất hiện các kiểu nhà nước phong kiến, tư sản và xã hội chủ nghĩa.",
     "optionExplanations": {
       "A": "Nhà nước phong kiến ra đời sau khi chế độ chiếm hữu nô lệ tan rã, không phải kiểu đầu tiên.",
       "B": "Nhà nước tư sản xuất hiện muộn hơn nhiều, sau sự sụp đổ của chế độ phong kiến.",
@@ -662,7 +662,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Nhà nước pháp quyền không phải là một kiểu nhà nước (chủ nô, phong kiến, tư sản, XHCN), mà là phương thức tổ chức và vận hành quyền lực nhà nước dựa trên nguyên tắc thượng tôn pháp luật và bảo vệ quyền con người.",
+    "explanation": "Nhà nước pháp quyền không phải là một kiểu nhà nước (chủ nô, phong kiến, tư sản, xã hội chủ nghĩa), mà là phương thức tổ chức và vận hành quyền lực nhà nước dựa trên nguyên tắc thượng tôn pháp luật và bảo vệ quyền con người.",
     "optionExplanations": {
       "A": "Nhà nước pháp quyền là phương thức tổ chức và vận hành quyền lực dựa trên thượng tôn pháp luật, không phải một kiểu nhà nước riêng biệt theo phân loại hình thái kinh tế - xã hội."
     },
@@ -728,7 +728,7 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Trong bộ máy nhà nước CHXHCN Việt Nam theo Hiến pháp 2013, Viện kiểm sát nhân dân hợp thành hệ thống cơ quan kiểm sát độc lập. Hệ thống này tách biệt với cơ quan xét xử (Tòa án), cơ quan quyền lực (Quốc hội, HĐND) và cơ quan hành chính (Chính phủ, UBND).",
+    "explanation": "Trong bộ máy nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam theo Hiến pháp 2013, Viện kiểm sát nhân dân hợp thành hệ thống cơ quan kiểm sát độc lập. Hệ thống này tách biệt với cơ quan xét xử (Tòa án), cơ quan quyền lực (Quốc hội, Hội đồng nhân dân) và cơ quan hành chính (Chính phủ, Ủy ban nhân dân).",
     "optionExplanations": {
       "A": "Chức năng xét xử thuộc về Tòa án nhân dân, không phải của Viện kiểm sát nhân dân.",
       "B": "Cơ quan quyền lực nhà nước gồm Quốc hội và Hội đồng nhân dân, không bao gồm Viện kiểm sát nhân dân.",
@@ -796,7 +796,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Trong bộ máy nhà nước Việt Nam, cơ quan quyền lực nhà nước gồm Quốc hội (cấp trung ương, cao nhất) và Hội đồng nhân dân (cấp địa phương). Chính phủ và UBND là cơ quan hành chính, còn Chủ tịch nước là người đứng đầu Nhà nước.",
+    "explanation": "Trong bộ máy nhà nước Việt Nam, cơ quan quyền lực nhà nước gồm Quốc hội (cấp trung ương, cao nhất) và Hội đồng nhân dân (cấp địa phương). Chính phủ và Ủy ban nhân dân là cơ quan hành chính, còn Chủ tịch nước là người đứng đầu Nhà nước.",
     "optionExplanations": {
       "A": "Chính phủ là cơ quan hành chính nhà nước cao nhất và là cơ quan chấp hành của Quốc hội, không phải cơ quan quyền lực nhà nước.",
       "C": "Chủ tịch nước là nguyên thủ quốc gia, thay mặt nước về đối nội và đối ngoại chứ không phải cơ quan quyền lực nhà nước.",
@@ -826,11 +826,11 @@
       },
       {
         "key": "D",
-        "text": "Chủ tịch UBND cấp tỉnh"
+        "text": "Chủ tịch Ủy ban nhân dân cấp tỉnh"
       }
     ],
     "correctKey": "B",
-    "explanation": "Theo Điều 98 Hiến pháp 2013, Thủ tướng Chính phủ do Quốc hội bầu trong số các đại biểu Quốc hội nên bắt buộc phải là đại biểu Quốc hội. Phó Thủ tướng, Bộ trưởng hay Chủ tịch UBND cấp tỉnh không có quy định bắt buộc này.",
+    "explanation": "Theo Điều 98 Hiến pháp 2013, Thủ tướng Chính phủ do Quốc hội bầu trong số các đại biểu Quốc hội nên bắt buộc phải là đại biểu Quốc hội. Phó Thủ tướng, Bộ trưởng hay Chủ tịch Ủy ban nhân dân cấp tỉnh không có quy định bắt buộc này.",
     "optionExplanations": {
       "A": "Theo Hiến pháp, Phó Thủ tướng Chính phủ không bắt buộc phải là đại biểu Quốc hội.",
       "C": "Bộ trưởng và Thủ trưởng cơ quan ngang bộ không bắt buộc phải là đại biểu Quốc hội.",
@@ -966,7 +966,7 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Bộ Tư pháp là cơ quan của Chính phủ thực hiện chức năng quản lý nhà nước về xây dựng và thi hành pháp luật, nên thuộc hệ thống cơ quan hành chính nhà nước. TAND là cơ quan xét xử, VKSND là cơ quan kiểm sát, còn HĐND là cơ quan quyền lực địa phương.",
+    "explanation": "Bộ Tư pháp là cơ quan của Chính phủ thực hiện chức năng quản lý nhà nước về xây dựng và thi hành pháp luật, nên thuộc hệ thống cơ quan hành chính nhà nước. Tòa án nhân dân là cơ quan xét xử, Viện kiểm sát nhân dân là cơ quan kiểm sát, còn Hội đồng nhân dân là cơ quan quyền lực địa phương.",
     "optionExplanations": {
       "A": "Tòa án nhân dân là cơ quan xét xử, thực hiện quyền tư pháp chứ không phải cơ quan hành chính nhà nước.",
       "B": "Viện kiểm sát nhân dân là cơ quan thực hành quyền công tố và kiểm sát hoạt động tư pháp, không thuộc hệ thống hành chính.",
@@ -1034,7 +1034,7 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Theo Điều 86 Hiến pháp 2013, Chủ tịch nước là người đứng đầu Nhà nước, thay mặt nước CHXHCN Việt Nam về đối nội và đối ngoại. Người đứng đầu Chính phủ là Thủ tướng, còn người đứng đầu Quốc hội là Chủ tịch Quốc hội.",
+    "explanation": "Theo Điều 86 Hiến pháp 2013, Chủ tịch nước là người đứng đầu Nhà nước, thay mặt nước Cộng hòa xã hội chủ nghĩa Việt Nam về đối nội và đối ngoại. Người đứng đầu Chính phủ là Thủ tướng, còn người đứng đầu Quốc hội là Chủ tịch Quốc hội.",
     "optionExplanations": {
       "A": "Người đứng đầu Chính phủ là Thủ tướng Chính phủ, không phải Chủ tịch nước.",
       "B": "Người đứng đầu Quốc hội là Chủ tịch Quốc hội, không phải Chủ tịch nước.",
@@ -1068,7 +1068,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Theo Khoản 1 Điều 102 Hiến pháp 2013, Tòa án nhân dân là cơ quan xét xử của nước CHXHCN Việt Nam, thực hiện quyền tư pháp. VKSND thực hành quyền công tố và kiểm sát, HĐND là cơ quan quyền lực địa phương, còn giám định pháp y chỉ hỗ trợ chuyên môn.",
+    "explanation": "Theo Khoản 1 Điều 102 Hiến pháp 2013, Tòa án nhân dân là cơ quan xét xử của nước Cộng hòa xã hội chủ nghĩa Việt Nam, thực hiện quyền tư pháp. Viện kiểm sát nhân dân thực hành quyền công tố và kiểm sát, Hội đồng nhân dân là cơ quan quyền lực địa phương, còn giám định pháp y chỉ hỗ trợ chuyên môn.",
     "optionExplanations": {
       "B": "Cơ quan này chỉ thực hiện công tác chuyên môn giám định phục vụ điều tra, xét xử chứ không có quyền xét xử.",
       "C": "Viện kiểm sát thực hành quyền công tố và kiểm sát hoạt động tư pháp, không trực tiếp xét xử vụ án.",
@@ -1102,7 +1102,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Theo Giáo trình PLĐC, nhà nước có hai thuộc tính bản chất là tính giai cấp và tính xã hội, trong đó tính giai cấp là bản chất cốt lõi nhất vì nhà nước ra đời từ mâu thuẫn giai cấp và là công cụ thống trị của giai cấp cầm quyền.",
+    "explanation": "Theo Giáo trình Pháp luật đại cương, nhà nước có hai thuộc tính bản chất là tính giai cấp và tính xã hội, trong đó tính giai cấp là bản chất cốt lõi nhất vì nhà nước ra đời từ mâu thuẫn giai cấp và là công cụ thống trị của giai cấp cầm quyền.",
     "optionExplanations": {
       "B": "Nếu chỉ nêu tính xã hội thì chưa đầy đủ theo cách tiếp cận nhấn mạnh thuộc tính cốt lõi gắn với quyền lực thống trị trong câu hỏi này.",
       "C": "Tính dân tộc không được xem là thuộc tính bản chất cơ bản nhất của nhà nước trong lý luận chung về nhà nước và pháp luật.",
@@ -1150,7 +1150,7 @@
     "sourceNumber": 37,
     "chapterId": "nha-nuoc",
     "chapterName": "Những vấn đề cơ bản về Nhà nước và Nhà nước CHXHCN Việt Nam",
-    "prompt": "Cơ quan nào là cơ quan hành chính nhà nước cao nhất của nước CHXHCN Việt Nam",
+    "prompt": "Cơ quan nào là cơ quan hành chính nhà nước cao nhất của nước Cộng hòa xã hội chủ nghĩa Việt Nam",
     "options": [
       {
         "key": "A",
@@ -1170,7 +1170,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Theo Điều 94 Hiến pháp 2013, Chính phủ là cơ quan hành chính nhà nước cao nhất của nước CHXHCN Việt Nam, thực hiện quyền hành pháp. Quốc hội là cơ quan quyền lực nhà nước cao nhất, Chủ tịch nước là nguyên thủ quốc gia.",
+    "explanation": "Theo Điều 94 Hiến pháp 2013, Chính phủ là cơ quan hành chính nhà nước cao nhất của nước Cộng hòa xã hội chủ nghĩa Việt Nam, thực hiện quyền hành pháp. Quốc hội là cơ quan quyền lực nhà nước cao nhất, Chủ tịch nước là nguyên thủ quốc gia.",
     "optionExplanations": {
       "A": "Chủ tịch nước là người đứng đầu Nhà nước, không phải cơ quan hành chính nhà nước cao nhất.",
       "C": "Quốc hội là cơ quan đại biểu cao nhất của nhân dân và cơ quan quyền lực nhà nước cao nhất, không phải cơ quan hành chính.",
@@ -1408,7 +1408,7 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Theo Điều 114 Hiến pháp 2013, Ủy ban nhân dân các cấp do Hội đồng nhân dân cùng cấp bầu ra là cơ quan chấp hành của HĐND và là cơ quan hành chính nhà nước ở địa phương. Chính phủ là cơ quan hành chính cao nhất ở trung ương.",
+    "explanation": "Theo Điều 114 Hiến pháp 2013, Ủy ban nhân dân các cấp do Hội đồng nhân dân cùng cấp bầu ra là cơ quan chấp hành của Hội đồng nhân dân và là cơ quan hành chính nhà nước ở địa phương. Chính phủ là cơ quan hành chính cao nhất ở trung ương.",
     "optionExplanations": {
       "A": "Chính phủ là cơ quan hành chính nhà nước cao nhất ở trung ương, không phải ở địa phương.",
       "B": "Quốc hội là cơ quan quyền lực nhà nước cao nhất ở trung ương, không thực hiện chức năng hành chính địa phương.",
@@ -1426,23 +1426,23 @@
     "options": [
       {
         "key": "A",
-        "text": "4 - chủ nô – phong kiến – tư hữu – XHCN"
+        "text": "4 - chủ nô – phong kiến – tư hữu – xã hội chủ nghĩa"
       },
       {
         "key": "B",
-        "text": "4 - chủ nô – phong kiến – tư sản – XHCN"
+        "text": "4 - chủ nô – phong kiến – tư sản – xã hội chủ nghĩa"
       },
       {
         "key": "C",
-        "text": "4 - chủ nô – chiếm hữu nô lệ – tư bản – XHCN"
+        "text": "4 - chủ nô – chiếm hữu nô lệ – tư bản – xã hội chủ nghĩa"
       },
       {
         "key": "D",
-        "text": "4 – địa chủ – nông nô, phong kiến – tư bản – XHCN"
+        "text": "4 – địa chủ – nông nô, phong kiến – tư bản – xã hội chủ nghĩa"
       }
     ],
     "correctKey": "B",
-    "explanation": "Theo học thuyết Mác-Lênin, lịch sử xã hội loài người đã trải qua 4 kiểu nhà nước gắn với các hình thái kinh tế - xã hội có giai cấp: chủ nô – phong kiến – tư sản – xã hội chủ nghĩa (XHCN). Các tên gọi như \"tư hữu\" hay \"địa chủ – nông nô\" không phải tên chuẩn của kiểu nhà nước.",
+    "explanation": "Theo học thuyết Mác-Lênin, lịch sử xã hội loài người đã trải qua 4 kiểu nhà nước gắn với các hình thái kinh tế - xã hội có giai cấp: chủ nô – phong kiến – tư sản – xã hội chủ nghĩa (Xã hội chủ nghĩa). Các tên gọi như \"tư hữu\" hay \"địa chủ – nông nô\" không phải tên chuẩn của kiểu nhà nước.",
     "optionExplanations": {
       "A": "Trong lịch sử không có kiểu nhà nước nào gọi là nhà nước tư hữu.",
       "C": "Chủ nô và chiếm hữu nô lệ thực chất là một kiểu nhà nước, đồng thời phương án này lại bỏ sót kiểu nhà nước phong kiến.",
@@ -1558,7 +1558,7 @@
     "sourceNumber": 51,
     "chapterId": "nha-nuoc",
     "chapterName": "Những vấn đề cơ bản về Nhà nước và Nhà nước CHXHCN Việt Nam",
-    "prompt": "Chủ tịch nước CHXHCN Việt Nam có quyền",
+    "prompt": "Chủ tịch nước Cộng hòa xã hội chủ nghĩa Việt Nam có quyền",
     "options": [
       {
         "key": "A",
@@ -1566,11 +1566,11 @@
       },
       {
         "key": "B",
-        "text": "Bầu, miễn nhiệm, bãi nhiệm Chánh án TAND tối cao"
+        "text": "Bầu, miễn nhiệm, bãi nhiệm Chánh án Tòa án nhân dân tối cao"
       },
       {
         "key": "C",
-        "text": "Bầu, miễn nhiệm, bãi nhiệm Viện trưởng VKSND tối cao"
+        "text": "Bầu, miễn nhiệm, bãi nhiệm Viện trưởng Viện kiểm sát nhân dân tối cao"
       },
       {
         "key": "D",
@@ -1578,7 +1578,7 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Theo Điều 88 Hiến pháp 2013, Chủ tịch nước căn cứ vào nghị quyết của Quốc hội để bổ nhiệm, miễn nhiệm, cách chức Phó Thủ tướng, Bộ trưởng và thành viên khác của Chính phủ. Còn thẩm quyền bầu, miễn nhiệm Thủ tướng, Chánh án TAND tối cao và Viện trưởng VKSND tối cao thuộc về Quốc hội.",
+    "explanation": "Theo Điều 88 Hiến pháp 2013, Chủ tịch nước căn cứ vào nghị quyết của Quốc hội để bổ nhiệm, miễn nhiệm, cách chức Phó Thủ tướng, Bộ trưởng và thành viên khác của Chính phủ. Còn thẩm quyền bầu, miễn nhiệm Thủ tướng, Chánh án Tòa án nhân dân tối cao và Viện trưởng Viện kiểm sát nhân dân tối cao thuộc về Quốc hội.",
     "optionExplanations": {
       "A": "Thẩm quyền bầu, miễn nhiệm, bãi nhiệm Thủ tướng Chính phủ thuộc về Quốc hội, không phải Chủ tịch nước.",
       "B": "Việc bầu, miễn nhiệm, bãi nhiệm Chánh án Tòa án nhân dân tối cao thuộc thẩm quyền của Quốc hội.",
@@ -1646,7 +1646,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Quyền công tố trước tòa là quyền nhân danh Nhà nước thực hiện việc buộc tội, truy tố cá nhân hoặc tổ chức phạm tội ra trước Tòa án (do VKSND thực hành). Việc phán quyết xác định có tội thuộc Tòa án, còn khiếu nại tố cáo là quyền của công dân.",
+    "explanation": "Quyền công tố trước tòa là quyền nhân danh Nhà nước thực hiện việc buộc tội, truy tố cá nhân hoặc tổ chức phạm tội ra trước Tòa án (do Viện kiểm sát nhân dân thực hành). Việc phán quyết xác định có tội thuộc Tòa án, còn khiếu nại tố cáo là quyền của công dân.",
     "optionExplanations": {
       "B": "Đây là quyền cơ bản của công dân trước cơ quan nhà nước, không phải quyền công tố trước tòa.",
       "C": "Việc xác định một người có tội hay không thuộc quyền xét xử của Tòa án thông qua bản án có hiệu lực pháp luật.",
@@ -1694,7 +1694,7 @@
     "sourceNumber": 55,
     "chapterId": "nha-nuoc",
     "chapterName": "Những vấn đề cơ bản về Nhà nước và Nhà nước CHXHCN Việt Nam",
-    "prompt": "Quốc hội nước CHXHCN Việt Nam có nhiệm kỳ mấy năm",
+    "prompt": "Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam có nhiệm kỳ mấy năm",
     "options": [
       {
         "key": "A",
@@ -1714,9 +1714,9 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Theo Điều 71 Hiến pháp 2013, nhiệm kỳ của mỗi khóa Quốc hội nước CHXHCN Việt Nam là 5 năm (đồng bộ với nhiệm kỳ Chủ tịch nước, Chính phủ và HĐND). Quốc hội chỉ rút ngắn hoặc kéo dài nhiệm kỳ trong trường hợp đặc biệt khi có ít nhất 2/3 đại biểu tán thành.",
+    "explanation": "Theo Điều 71 Hiến pháp 2013, nhiệm kỳ của mỗi khóa Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam là 5 năm (đồng bộ với nhiệm kỳ Chủ tịch nước, Chính phủ và Hội đồng nhân dân). Quốc hội chỉ rút ngắn hoặc kéo dài nhiệm kỳ trong trường hợp đặc biệt khi có ít nhất 2/3 đại biểu tán thành.",
     "optionExplanations": {
-      "A": "Theo Hiến pháp nước CHXHCN Việt Nam, nhiệm kỳ của mỗi khóa Quốc hội không phải là 4 năm.",
+      "A": "Theo Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam, nhiệm kỳ của mỗi khóa Quốc hội không phải là 4 năm.",
       "C": "Hiến pháp quy định nhiệm kỳ Quốc hội ngắn hơn 6 năm, con số này không chính xác.",
       "D": "Trong các phương án đưa ra đã có số năm đúng theo quy định của Hiến pháp nên nhận định này không chính xác."
     },
@@ -1782,7 +1782,7 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Theo Điều 88 Hiến pháp 2013 và Luật Ban hành VBQPPL, Chủ tịch nước ban hành hai loại văn bản quy phạm pháp luật là Lệnh và Quyết định. Nghị định thuộc Chính phủ, Thông tư thuộc Bộ trưởng, còn Chỉ thị không còn là VBQPPL.",
+    "explanation": "Theo Điều 88 Hiến pháp 2013 và Luật Ban hành văn bản quy phạm pháp luật, Chủ tịch nước ban hành hai loại văn bản quy phạm pháp luật là Lệnh và Quyết định. Nghị định thuộc Chính phủ, Thông tư thuộc Bộ trưởng, còn Chỉ thị không còn là văn bản quy phạm pháp luật.",
     "optionExplanations": {
       "A": "Chỉ thị không phải là hình thức văn bản quy phạm pháp luật thuộc thẩm quyền ban hành của Chủ tịch nước.",
       "B": "Nghị định do Chính phủ ban hành, còn Thông tư do Bộ trưởng hoặc Thủ trưởng cơ quan ngang bộ ban hành.",
@@ -1816,7 +1816,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Theo Hiến pháp 2013, Quốc hội là cơ quan duy nhất có quyền lập hiến và lập pháp, do đó chỉ Quốc hội mới có thẩm quyền ban hành Bộ luật và Luật. Chính phủ, Chủ tịch nước và HĐND cấp tỉnh chỉ ban hành văn bản dưới luật.",
+    "explanation": "Theo Hiến pháp 2013, Quốc hội là cơ quan duy nhất có quyền lập hiến và lập pháp, do đó chỉ Quốc hội mới có thẩm quyền ban hành Bộ luật và Luật. Chính phủ, Chủ tịch nước và Hội đồng nhân dân cấp tỉnh chỉ ban hành văn bản dưới luật.",
     "optionExplanations": {
       "B": "Chính phủ chỉ có quyền ban hành Nghị định và trình dự án luật, không có thẩm quyền ban hành Luật, Bộ luật.",
       "C": "Chủ tịch nước có quyền công bố Luật, Bộ luật chứ không phải cơ quan ban hành các văn bản này.",
@@ -1918,7 +1918,7 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Điều lệ Đoàn TNCS Hồ Chí Minh chỉ là quy phạm xã hội áp dụng nội bộ cho đoàn viên, không có tính cưỡng chế nhà nước. Ngược lại, pháp luật khác biệt hoàn toàn nhờ hội tụ cả tính phổ biến rộng khắp, tính bắt buộc chung với mọi người và tính xác định chặt chẽ về hình thức.",
+    "explanation": "Điều lệ Đoàn Thanh niên Cộng sản Hồ Chí Minh chỉ là quy phạm xã hội áp dụng nội bộ cho đoàn viên, không có tính cưỡng chế nhà nước. Ngược lại, pháp luật khác biệt hoàn toàn nhờ hội tụ cả tính phổ biến rộng khắp, tính bắt buộc chung với mọi người và tính xác định chặt chẽ về hình thức.",
     "optionExplanations": {
       "A": "Phương án này chỉ nêu được một điểm khác biệt mà bỏ sót tính xác định chặt chẽ về hình thức và tính bắt buộc chung.",
       "B": "Nếu chỉ chọn riêng đặc điểm này thì chưa phản ánh hết những điểm khác biệt cơ bản giữa pháp luật và điều lệ tổ chức xã hội.",
@@ -2088,7 +2088,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Theo thứ bậc hiệu lực trong Luật Ban hành VBQPPL, sau Hiến pháp thì Bộ luật và Luật của Quốc hội có hiệu lực cao nhất, đứng trên Pháp lệnh (UBTVQH), Lệnh (Chủ tịch nước) và Nghị định (Chính phủ).",
+    "explanation": "Theo thứ bậc hiệu lực trong Luật Ban hành văn bản quy phạm pháp luật, sau Hiến pháp thì Bộ luật và Luật của Quốc hội có hiệu lực cao nhất, đứng trên Pháp lệnh (Ủy ban Thường vụ Quốc hội), Lệnh (Chủ tịch nước) và Nghị định (Chính phủ).",
     "optionExplanations": {
       "B": "Pháp lệnh do Ủy ban Thường vụ Quốc hội ban hành, có hiệu lực pháp lý thấp hơn văn bản do Quốc hội trực tiếp ban hành.",
       "C": "Nghị định là văn bản dưới luật do Chính phủ ban hành để hướng dẫn thi hành luật nên có hiệu lực thấp hơn.",
@@ -2118,7 +2118,7 @@
       },
       {
         "key": "D",
-        "text": "Nhà nước XHCN"
+        "text": "Nhà nước xã hội chủ nghĩa"
       }
     ],
     "correctKey": "B",
@@ -2345,7 +2345,7 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Hệ thống VBQPPL chia làm hai nhóm: văn bản luật (Hiến pháp, Bộ luật, Luật, Nghị quyết của Quốc hội) và văn bản dưới luật (Pháp lệnh, Lệnh, Nghị định, Quyết định...). Vì văn bản do Quốc hội ban hành nên đáp án chính xác là văn bản luật.",
+    "explanation": "Hệ thống văn bản quy phạm pháp luật chia làm hai nhóm: văn bản luật (Hiến pháp, Bộ luật, Luật, Nghị quyết của Quốc hội) và văn bản dưới luật (Pháp lệnh, Lệnh, Nghị định, Quyết định...). Vì văn bản do Quốc hội ban hành nên đáp án chính xác là văn bản luật.",
     "optionExplanations": {
       "A": "Pháp lệnh do Ủy ban Thường vụ Quốc hội ban hành, không phải do Quốc hội ban hành.",
       "B": "Quyết định là văn bản dưới luật do Chủ tịch nước, Thủ tướng hoặc cơ quan hành chính ban hành, không phải của Quốc hội.",
@@ -2563,7 +2563,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Theo Khoản 3 Điều 88 Hiến pháp 2013 và Luật Đặc xá, thẩm quyền quyết định đặc xá (tha tù trước thời hạn cho người bị kết án) thuộc về Chủ tịch nước. Chủ tịch Quốc hội, Thủ tướng hay Chánh án TAND tối cao không có thẩm quyền này.",
+    "explanation": "Theo Khoản 3 Điều 88 Hiến pháp 2013 và Luật Đặc xá, thẩm quyền quyết định đặc xá (tha tù trước thời hạn cho người bị kết án) thuộc về Chủ tịch nước. Chủ tịch Quốc hội, Thủ tướng hay Chánh án Tòa án nhân dân tối cao không có thẩm quyền này.",
     "optionExplanations": {
       "B": "Chủ tịch Quốc hội điều hành hoạt động của Quốc hội, không có thẩm quyền quyết định đặc xá.",
       "C": "Thủ tướng Chính phủ đứng đầu cơ quan hành pháp, không có quyền quyết định đặc xá cho người bị kết án.",
@@ -2791,7 +2791,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Áp dụng pháp luật là hình thức thực hiện pháp luật mang tính quyền lực nhà nước, chỉ do cơ quan có thẩm quyền thực hiện để ban hành quyết định cá biệt (như UBND tỉnh ra quyết định xử phạt công ty Vedan). Các hình thức tuân thủ, thi hành, sử dụng dành cho mọi chủ thể.",
+    "explanation": "Áp dụng pháp luật là hình thức thực hiện pháp luật mang tính quyền lực nhà nước, chỉ do cơ quan có thẩm quyền thực hiện để ban hành quyết định cá biệt (như Ủy ban nhân dân tỉnh ra quyết định xử phạt công ty Vedan). Các hình thức tuân thủ, thi hành, sử dụng dành cho mọi chủ thể.",
     "optionExplanations": {
       "B": "Thi hành pháp luật là việc chủ thể thực hiện nghĩa vụ pháp lý bằng hành động tích cực, không phải hoạt động ra quyết định xử phạt của cơ quan có thẩm quyền.",
       "C": "Sử dụng pháp luật là việc chủ thể thực hiện các quyền mà pháp luật cho phép, không mang tính quyền lực nhà nước như xử phạt vi phạm.",
@@ -3157,7 +3157,7 @@
       },
       {
         "key": "C",
-        "text": "Công ty TNHH"
+        "text": "Công ty trách nhiệm hữu hạn"
       },
       {
         "key": "D",
@@ -3165,10 +3165,10 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Áp dụng pháp luật đòi hỏi chủ thể phải mang quyền lực công để ra quyết định cá biệt bắt buộc thi hành, do đó chỉ cơ quan nhà nước có thẩm quyền như Cơ quan thuế mới thực hiện được. Các doanh nghiệp (Công ty TNHH, Công ty Cổ phần) không có thẩm quyền này.",
+    "explanation": "Áp dụng pháp luật đòi hỏi chủ thể phải mang quyền lực công để ra quyết định cá biệt bắt buộc thi hành, do đó chỉ cơ quan nhà nước có thẩm quyền như Cơ quan thuế mới thực hiện được. Các doanh nghiệp (Công ty trách nhiệm hữu hạn, Công ty Cổ phần) không có thẩm quyền này.",
     "optionExplanations": {
       "A": "Doanh nghiệp là tổ chức kinh tế, không có quyền lực nhà nước nên không có thẩm quyền áp dụng pháp luật.",
-      "C": "Công ty TNHH là một loại hình doanh nghiệp tư nhân, không phải cơ quan nhà nước có thẩm quyền áp dụng pháp luật.",
+      "C": "Công ty trách nhiệm hữu hạn là một loại hình doanh nghiệp tư nhân, không phải cơ quan nhà nước có thẩm quyền áp dụng pháp luật.",
       "D": "Công ty Cổ phần chỉ là chủ thể tham gia quan hệ pháp luật chứ không có thẩm quyền nhân danh nhà nước để áp dụng pháp luật."
     },
     "active": true,
@@ -3427,7 +3427,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Trách nhiệm hình sự là loại trách nhiệm nghiêm khắc nhất vì chỉ áp dụng đối với tội phạm theo BLHS 2015, đi kèm các hình phạt tước tự do hoặc tước quyền sống (tù có thời hạn, chung thân, tử hình) và để lại án tích, nặng hơn hẳn phạt tiền hành chính, bồi thường dân sự hay xử lý kỷ luật.",
+    "explanation": "Trách nhiệm hình sự là loại trách nhiệm nghiêm khắc nhất vì chỉ áp dụng đối với tội phạm theo Bộ luật Hình sự 2015, đi kèm các hình phạt tước tự do hoặc tước quyền sống (tù có thời hạn, chung thân, tử hình) và để lại án tích, nặng hơn hẳn phạt tiền hành chính, bồi thường dân sự hay xử lý kỷ luật.",
     "optionExplanations": {
       "A": "Trách nhiệm hành chính chủ yếu áp dụng các biện pháp xử phạt hành chính đối với vi phạm trật tự quản lý, mức độ nghiêm khắc thấp hơn nhiều so với trách nhiệm đối với tội phạm.",
       "C": "Trách nhiệm dân sự chủ yếu mang tính bồi thường thiệt hại vật chất hoặc khôi phục quyền lợi, không có các hình phạt tước tự do hay tước quyền công dân nghiêm khắc nhất.",
@@ -3521,7 +3521,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Nhận định này sai vì trong khoa học pháp lý vẫn tồn tại lỗi vô ý do cẩu thả: chủ thể không thấy trước hành vi của mình có thể gây hậu quả nguy hiểm cho xã hội, mặc dù phải thấy trước và có thể thấy trước hậu quả đó (BLHS 2015).",
+    "explanation": "Nhận định này sai vì trong khoa học pháp lý vẫn tồn tại lỗi vô ý do cẩu thả: chủ thể không thấy trước hành vi của mình có thể gây hậu quả nguy hiểm cho xã hội, mặc dù phải thấy trước và có thể thấy trước hậu quả đó (Bộ luật Hình sự 2015).",
     "optionExplanations": {
       "A": "Nhận định này sai vì trong trường hợp lỗi vô ý do cẩu thả, dù chủ thể không thấy trước hành vi của mình nguy hiểm cho xã hội nhưng theo quy định phải thấy trước và có thể thấy trước thì vẫn bị xem là có lỗi."
     },
@@ -3853,7 +3853,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Theo Điều 21 BLDS 2015, người từ đủ 6 tuổi đến chưa đủ 18 tuổi có năng lực hành vi dân sự nhưng chưa đầy đủ (cần người đại diện đồng ý khi xác lập giao dịch, trừ giao dịch phục vụ sinh hoạt hàng ngày). Người dưới 6 tuổi chưa có năng lực hành vi dân sự, còn từ đủ 18 tuổi trở lên có năng lực đầy đủ.",
+    "explanation": "Theo Điều 21 Bộ luật Dân sự 2015, người từ đủ 6 tuổi đến chưa đủ 18 tuổi có năng lực hành vi dân sự nhưng chưa đầy đủ (cần người đại diện đồng ý khi xác lập giao dịch, trừ giao dịch phục vụ sinh hoạt hàng ngày). Người dưới 6 tuổi chưa có năng lực hành vi dân sự, còn từ đủ 18 tuổi trở lên có năng lực đầy đủ.",
     "optionExplanations": {
       "B": "Người từ đủ 18 tuổi trở lên (và không bị mất hoặc hạn chế năng lực hành vi) là người có năng lực hành vi dân sự đầy đủ, không phải chưa đầy đủ.",
       "C": "Khoảng tuổi từ đủ 15 đến dưới 18 tuổi chỉ là một giai đoạn hẹp trong nhóm người có năng lực hành vi dân sự một phần, bỏ sót lứa tuổi từ 6 đến dưới 15 tuổi.",
@@ -3887,7 +3887,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Theo Điều 1 BLLĐ 2019, đối tượng điều chỉnh của Luật Lao động là quan hệ lao động cá nhân, tập thể và các quan hệ xã hội liên quan trực tiếp đến quan hệ lao động (như việc làm, bảo hiểm xã hội, công đoàn, giải quyết tranh chấp lao động). Quan hệ góp vốn doanh nghiệp thuộc Luật Doanh nghiệp.",
+    "explanation": "Theo Điều 1 Bộ luật Lao động 2019, đối tượng điều chỉnh của Luật Lao động là quan hệ lao động cá nhân, tập thể và các quan hệ xã hội liên quan trực tiếp đến quan hệ lao động (như việc làm, bảo hiểm xã hội, công đoàn, giải quyết tranh chấp lao động). Quan hệ góp vốn doanh nghiệp thuộc Luật Doanh nghiệp.",
     "optionExplanations": {
       "B": "Quan hệ giữa các thành viên góp vốn trong doanh nghiệp thuộc đối tượng điều chỉnh của Luật Doanh nghiệp (Luật Thương mại/Kinh tế), không phải Luật Lao động.",
       "C": "Quan hệ về tài sản thuần túy không phản ánh đúng bản chất của quan hệ lao động vốn gắn liền với sức lao động và sự quản lý, điều hành.",
@@ -5265,7 +5265,7 @@
     "options": [
       {
         "key": "A",
-        "text": "3 - hình thức chính thể, hình thức cấu trúc Nhà nước và chế độ KT - XH"
+        "text": "3 - hình thức chính thể, hình thức cấu trúc Nhà nước và chế độ kinh tế - xã hội"
       },
       {
         "key": "B",
@@ -5273,7 +5273,7 @@
       },
       {
         "key": "C",
-        "text": "3 - hình thức chuyên chính, hình thức cấu trúc Nhà nước và chế độ KT - XH"
+        "text": "3 - hình thức chuyên chính, hình thức cấu trúc Nhà nước và chế độ kinh tế - xã hội"
       },
       {
         "key": "D",
@@ -5281,10 +5281,10 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Hình thức Nhà nước thể hiện ở 3 khía cạnh chuẩn xác là hình thức chính thể, hình thức cấu trúc Nhà nước (tổ chức theo lãnh thổ) và chế độ chính trị (phương pháp thực hiện quyền lực nhà nước). Không dùng khái niệm 'hình thức chuyên chính' hay 'chế độ KT - XH' trong cấu trúc này.",
+    "explanation": "Hình thức Nhà nước thể hiện ở 3 khía cạnh chuẩn xác là hình thức chính thể, hình thức cấu trúc Nhà nước (tổ chức theo lãnh thổ) và chế độ chính trị (phương pháp thực hiện quyền lực nhà nước). Không dùng khái niệm 'hình thức chuyên chính' hay 'chế độ kinh tế - xã hội' trong cấu trúc này.",
     "optionExplanations": {
-      "A": "Chế độ kinh tế - xã hội (KT - XH) là khái niệm chỉ cơ sở kinh tế và kết cấu xã hội, không phải yếu tố thứ ba của hình thức Nhà nước.",
-      "C": "Không có khái niệm hình thức chuyên chính trong cấu thành hình thức Nhà nước, và chế độ KT - XH cũng không đúng.",
+      "A": "Chế độ kinh tế - xã hội (Kinh tế - xã hội) là khái niệm chỉ cơ sở kinh tế và kết cấu xã hội, không phải yếu tố thứ ba của hình thức Nhà nước.",
+      "C": "Không có khái niệm hình thức chuyên chính trong cấu thành hình thức Nhà nước, và chế độ kinh tế - xã hội cũng không đúng.",
       "D": "Thuật ngữ hình thức chuyên chính không phải là yếu tố cấu thành hình thức Nhà nước theo lý luận chung về nhà nước và pháp luật."
     },
     "active": true,
@@ -5723,7 +5723,7 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Nhận định này sai vì trong các chế độ xã hội có đối kháng giai cấp (chủ nô, phong kiến, tư sản), pháp luật trước hết là công cụ bảo vệ địa vị và lợi ích của giai cấp thống trị thiểu số chứ không phải của đông đảo nhân dân lao động; chỉ ở nhà nước XHCN mới bảo vệ lợi ích nhân dân.",
+    "explanation": "Nhận định này sai vì trong các chế độ xã hội có đối kháng giai cấp (chủ nô, phong kiến, tư sản), pháp luật trước hết là công cụ bảo vệ địa vị và lợi ích của giai cấp thống trị thiểu số chứ không phải của đông đảo nhân dân lao động; chỉ ở nhà nước xã hội chủ nghĩa mới bảo vệ lợi ích nhân dân.",
     "optionExplanations": {
       "A": "Nhận định này đúng vì theo lý luận nhà nước và pháp luật, đây là hai thuộc tính bản chất luôn tồn tại thống nhất trong mọi kiểu pháp luật.",
       "B": "Nhận định này đúng vì pháp luật là công cụ do nhà nước ban hành nhằm thể chế hóa ý chí của giai cấp cầm quyền và bảo vệ trật tự, lợi ích của nhà nước đó.",
@@ -5791,7 +5791,7 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Việc người lao động sử dụng quyền đình công hợp pháp theo BLLĐ để đòi tăng lương, giảm giờ làm minh họa rõ nét vai trò của pháp luật như một công cụ, phương tiện pháp lý giúp công dân bảo vệ các quyền và lợi ích hợp pháp của mình trước người sử dụng lao động.",
+    "explanation": "Việc người lao động sử dụng quyền đình công hợp pháp theo Bộ luật Lao động để đòi tăng lương, giảm giờ làm minh họa rõ nét vai trò của pháp luật như một công cụ, phương tiện pháp lý giúp công dân bảo vệ các quyền và lợi ích hợp pháp của mình trước người sử dụng lao động.",
     "optionExplanations": {
       "A": "Đình công đòi quyền lợi lao động không phải là hoạt động nhằm ổn định các quan hệ xã hội mới phát sinh.",
       "B": "Việc người lao động thực hiện quyền đình công hợp pháp thể hiện quyền tự vệ của công dân, không phải công cụ quản lý của Nhà nước.",
@@ -5991,7 +5991,7 @@
       },
       {
         "key": "D",
-        "text": "Pháp luật XHCN"
+        "text": "Pháp luật xã hội chủ nghĩa"
       }
     ],
     "correctKey": "B",
@@ -6097,7 +6097,7 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Kiểu pháp luật được phân định tương ứng trực tiếp với kiểu Nhà nước (vì Nhà nước nào thì pháp luật đó): kiểu Nhà nước chủ nô tương ứng kiểu pháp luật chủ nô, tương tự với phong kiến, tư sản và XHCN.",
+    "explanation": "Kiểu pháp luật được phân định tương ứng trực tiếp với kiểu Nhà nước (vì Nhà nước nào thì pháp luật đó): kiểu Nhà nước chủ nô tương ứng kiểu pháp luật chủ nô, tương tự với phong kiến, tư sản và xã hội chủ nghĩa.",
     "optionExplanations": {
       "A": "Cách kết hợp này thừa yếu tố bản chất Nhà nước vì bản thân kiểu nhà nước đã gắn liền với hình thái kinh tế - xã hội tương ứng.",
       "B": "Hình thái kinh tế - xã hội là cơ sở sâu xa nhưng trong phân định kiểu pháp luật, tiêu chí trực tiếp và tương ứng nhất là dựa vào kiểu tổ chức quyền lực nhà nước.",
@@ -6165,7 +6165,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Tập quán pháp là hình thức Nhà nước thừa nhận một số tập quán lưu truyền trong xã hội phù hợp với lợi ích của mình, nâng lên thành quy tắc xử sự chung và bảo đảm thực hiện. Tiền lệ pháp xuất phát từ bản án/quyết định của tòa án, còn văn bản QPPL do cơ quan nhà nước ban hành thành văn.",
+    "explanation": "Tập quán pháp là hình thức Nhà nước thừa nhận một số tập quán lưu truyền trong xã hội phù hợp với lợi ích của mình, nâng lên thành quy tắc xử sự chung và bảo đảm thực hiện. Tiền lệ pháp xuất phát từ bản án/quyết định của tòa án, còn văn bản quy phạm pháp luật do cơ quan nhà nước ban hành thành văn.",
     "optionExplanations": {
       "B": "Văn bản quy phạm pháp luật là hình thức pháp luật thành văn do cơ quan nhà nước có thẩm quyền ban hành mới theo trình tự luật định, không phải thừa nhận tập quán lưu truyền.",
       "C": "Tiền lệ pháp (án lệ) là hình thức Nhà nước thừa nhận các bản án, quyết định giải quyết vụ việc cụ thể của Tòa án để làm mẫu cho các vụ việc tương tự sau này.",
@@ -6267,7 +6267,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Theo Điều 4 Luật Ban hành VBQPPL, Chủ tịch nước được quyền ban hành hai loại văn bản quy phạm pháp luật là Lệnh và Quyết định (ví dụ: Lệnh công bố luật, Quyết định về đặc xá hoặc quốc tịch). Nghị quyết, Nghị định hay Thông tư thuộc thẩm quyền các cơ quan khác.",
+    "explanation": "Theo Điều 4 Luật Ban hành văn bản quy phạm pháp luật, Chủ tịch nước được quyền ban hành hai loại văn bản quy phạm pháp luật là Lệnh và Quyết định (ví dụ: Lệnh công bố luật, Quyết định về đặc xá hoặc quốc tịch). Nghị quyết, Nghị định hay Thông tư thuộc thẩm quyền các cơ quan khác.",
     "optionExplanations": {
       "B": "Chủ tịch nước không có thẩm quyền ban hành Nghị quyết (thẩm quyền này thuộc về Quốc hội, Chính phủ, Hội đồng nhân dân...).",
       "C": "Nghị quyết và Nghị định là các hình thức văn bản của Quốc hội, Chính phủ hoặc Hội đồng nhân dân, không phải của Chủ tịch nước.",
@@ -6301,7 +6301,7 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Theo Luật Ban hành VBQPPL hiện hành (2015, sửa đổi 2020), Bộ trưởng, Thủ trưởng cơ quan ngang bộ chỉ ban hành một hình thức văn bản quy phạm pháp luật duy nhất là Thông tư (không còn ban hành Quyết định hay Chỉ thị quy phạm như trước đây).",
+    "explanation": "Theo Luật Ban hành văn bản quy phạm pháp luật hiện hành (2015, sửa đổi 2020), Bộ trưởng, Thủ trưởng cơ quan ngang bộ chỉ ban hành một hình thức văn bản quy phạm pháp luật duy nhất là Thông tư (không còn ban hành Quyết định hay Chỉ thị quy phạm như trước đây).",
     "optionExplanations": {
       "A": "Bộ trưởng không có quyền ban hành Quyết định, Nghị quyết hay Chỉ thị dưới dạng văn bản quy phạm pháp luật.",
       "B": "Lệnh là văn bản của Chủ tịch nước, còn Quyết định và Chỉ thị không phải là hình thức văn bản quy phạm pháp luật của Bộ trưởng.",
@@ -6335,7 +6335,7 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Theo Luật Ban hành VBQPPL, Hội đồng nhân dân các cấp (cơ quan quyền lực nhà nước ở địa phương) chỉ ban hành một hình thức văn bản quy phạm pháp luật duy nhất là Nghị quyết; còn Quyết định thuộc thẩm quyền của Ủy ban nhân dân cùng cấp.",
+    "explanation": "Theo Luật Ban hành văn bản quy phạm pháp luật, Hội đồng nhân dân các cấp (cơ quan quyền lực nhà nước ở địa phương) chỉ ban hành một hình thức văn bản quy phạm pháp luật duy nhất là Nghị quyết; còn Quyết định thuộc thẩm quyền của Ủy ban nhân dân cùng cấp.",
     "optionExplanations": {
       "A": "Quyết định thuộc thẩm quyền ban hành của Ủy ban nhân dân các cấp, không phải của Hội đồng nhân dân.",
       "B": "Hội đồng nhân dân không có thẩm quyền ban hành Quyết định hay Chỉ thị quy phạm pháp luật.",
@@ -6369,7 +6369,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Theo Điều 4 Luật Ban hành VBQPPL, Viện trưởng Viện Kiểm sát nhân dân tối cao có thẩm quyền ban hành Thông tư (và Thông tư liên tịch), không có quyền ban hành Nghị quyết (thẩm quyền ban hành Nghị quyết thuộc Quốc hội, UBTVQH, Chính phủ, Hội đồng Thẩm phán TANDTC, HĐND).",
+    "explanation": "Theo Điều 4 Luật Ban hành văn bản quy phạm pháp luật, Viện trưởng Viện Kiểm sát nhân dân tối cao có thẩm quyền ban hành Thông tư (và Thông tư liên tịch), không có quyền ban hành Nghị quyết (thẩm quyền ban hành Nghị quyết thuộc Quốc hội, Ủy ban Thường vụ Quốc hội, Chính phủ, Hội đồng Thẩm phán Tòa án nhân dân tối cao, Hội đồng nhân dân).",
     "optionExplanations": {
       "B": "Thông tư thuộc thẩm quyền ban hành của Viện trưởng Viện Kiểm sát nhân dân tối cao; ngoài ra Quyết định và Chỉ thị trước đây cũng từng gắn với cơ quan này nên cần loại trừ hình thức không thuộc thẩm quyền tuyệt đối.",
       "C": "Viện trưởng Viện Kiểm sát nhân dân tối cao có quyền ban hành Thông tư để quy định các vấn đề thuộc phạm vi quản lý của ngành Kiểm sát.",
@@ -6505,7 +6505,7 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Trách nhiệm hành chính (phạt tiền, cảnh cáo, tước giấy phép...) chủ yếu do các cơ quan quản lý nhà nước có thẩm quyền (UBND, Công an, Thanh tra, Hải quan, Thuế...) trực tiếp áp dụng để xử lý nhanh chóng các vi phạm trật tự quản lý hành chính.",
+    "explanation": "Trách nhiệm hành chính (phạt tiền, cảnh cáo, tước giấy phép...) chủ yếu do các cơ quan quản lý nhà nước có thẩm quyền (Ủy ban nhân dân, Công an, Thanh tra, Hải quan, Thuế...) trực tiếp áp dụng để xử lý nhanh chóng các vi phạm trật tự quản lý hành chính.",
     "optionExplanations": {
       "A": "Tòa án chủ yếu xét xử các vụ án hình sự, dân sự, hành chính; không phải cơ quan trực tiếp quản lý và xử phạt vi phạm hành chính thông thường.",
       "B": "Viện Kiểm sát thực hiện chức năng công tố và kiểm sát tư pháp, không có thẩm quyền xử phạt vi phạm hành chính.",
@@ -6845,7 +6845,7 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Thời hiệu truy cứu trách nhiệm pháp lý nhìn chung được tính từ thời điểm hành vi vi phạm pháp luật được thực hiện (Điều 27 BLHS 2015).",
+    "explanation": "Thời hiệu truy cứu trách nhiệm pháp lý nhìn chung được tính từ thời điểm hành vi vi phạm pháp luật được thực hiện (Điều 27 Bộ luật Hình sự 2015).",
     "optionExplanations": {
       "A": "Thời hiệu truy cứu không tính từ lúc cơ quan nhà nước phát hiện vì nếu tính như vậy thì thời hiệu có thể kéo dài vô tận nếu hành vi chưa bị phát hiện.",
       "B": "Việc chủ thể ra đầu thú là tình tiết giảm nhẹ hoặc sự kiện tố tụng sau khi hành vi đã xảy ra, không phải mốc bắt đầu tính thời hiệu chung.",
@@ -6875,7 +6875,7 @@
       },
       {
         "key": "D",
-        "text": "Tôn trọng tính tối cao của Hiến pháp và pháp luật là một trong những yêu cầu của pháp chế XHCN"
+        "text": "Tôn trọng tính tối cao của Hiến pháp và pháp luật là một trong những yêu cầu của pháp chế xã hội chủ nghĩa"
       }
     ],
     "correctKey": "C",
@@ -7301,7 +7301,7 @@
     "sourceNumber": 231,
     "chapterId": "nha-nuoc",
     "chapterName": "Những vấn đề cơ bản về Nhà nước và Nhà nước CHXHCN Việt Nam",
-    "prompt": "Cơ cấu bộ máy Nhà nước Cộng hòa XHCN Việt Nam bao gồm?",
+    "prompt": "Cơ cấu bộ máy Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam bao gồm?",
     "options": [
       {
         "key": "A",
@@ -7321,7 +7321,7 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Theo Giáo trình PLĐC, bộ máy Nhà nước CHXHCN Việt Nam được cấu thành từ 4 hệ thống cơ quan: quyền lực nhà nước (Quốc hội, HĐND), quản lý nhà nước (Chính phủ, UBND), xét xử (TAND) và kiểm sát (VKSND).",
+    "explanation": "Theo Giáo trình Pháp luật đại cương, bộ máy Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam được cấu thành từ 4 hệ thống cơ quan: quyền lực nhà nước (Quốc hội, Hội đồng nhân dân), quản lý nhà nước (Chính phủ, Ủy ban nhân dân), xét xử (Tòa án nhân dân) và kiểm sát (Viện kiểm sát nhân dân).",
     "optionExplanations": {
       "A": "Phương án này chỉ nêu các cơ quan quyền lực và hành chính, bỏ sót hệ thống cơ quan xét xử và kiểm sát trong bộ máy nhà nước.",
       "B": "Phương án này thiếu hệ thống cơ quan quản lý hành chính nhà nước là Chính phủ và Ủy ban nhân dân các cấp.",
@@ -7355,7 +7355,7 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Hệ thống cơ quan quyền lực nhà nước do nhân dân trực tiếp bầu ra, gồm Quốc hội ở trung ương và Hội đồng nhân dân các cấp ở địa phương. Chính phủ và UBND thuộc hệ thống cơ quan hành chính (chấp hành).",
+    "explanation": "Hệ thống cơ quan quyền lực nhà nước do nhân dân trực tiếp bầu ra, gồm Quốc hội ở trung ương và Hội đồng nhân dân các cấp ở địa phương. Chính phủ và Ủy ban nhân dân thuộc hệ thống cơ quan hành chính (chấp hành).",
     "optionExplanations": {
       "A": "Chính phủ là cơ quan hành chính nhà nước cao nhất và cơ quan chấp hành của Quốc hội, không thuộc hệ thống cơ quan quyền lực nhà nước.",
       "B": "Ủy ban nhân dân các cấp là cơ quan hành chính nhà nước ở địa phương, không phải cơ quan quyền lực nhà nước.",
@@ -7369,7 +7369,7 @@
     "sourceNumber": 233,
     "chapterId": "nha-nuoc",
     "chapterName": "Những vấn đề cơ bản về Nhà nước và Nhà nước CHXHCN Việt Nam",
-    "prompt": "Vị trí của Chủ tịch nước Cộng hòa XHCN Việt Nam?",
+    "prompt": "Vị trí của Chủ tịch nước Cộng hòa xã hội chủ nghĩa Việt Nam?",
     "options": [
       {
         "key": "A",
@@ -7389,7 +7389,7 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Theo Điều 86 Hiến pháp 2013, Chủ tịch nước là người đứng đầu Nhà nước, thay mặt nước CHXHCN Việt Nam về đối nội và đối ngoại. Tuy nhiên, cơ quan quyết định các vấn đề quan trọng nhất của đất nước là Quốc hội.",
+    "explanation": "Theo Điều 86 Hiến pháp 2013, Chủ tịch nước là người đứng đầu Nhà nước, thay mặt nước Cộng hòa xã hội chủ nghĩa Việt Nam về đối nội và đối ngoại. Tuy nhiên, cơ quan quyết định các vấn đề quan trọng nhất của đất nước là Quốc hội.",
     "optionExplanations": {
       "A": "Chủ tịch nước không có quyền quyết định những vấn đề quan trọng nhất của đất nước, vì thẩm quyền này thuộc về Quốc hội.",
       "B": "Nhận định này đúng nhưng chưa đầy đủ vì mới chỉ nêu vai trò người đứng đầu Nhà nước mà thiếu chức năng đại diện về đối nội và đối ngoại.",
@@ -7403,7 +7403,7 @@
     "sourceNumber": 234,
     "chapterId": "nha-nuoc",
     "chapterName": "Những vấn đề cơ bản về Nhà nước và Nhà nước CHXHCN Việt Nam",
-    "prompt": "Chính phủ nước Cộng hòa XHCN Việt Nam?",
+    "prompt": "Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam?",
     "options": [
       {
         "key": "A",
@@ -8189,26 +8189,26 @@
     "options": [
       {
         "key": "A",
-        "text": "“…Nhà nước thực hiện nhất quán chính sách phát triển nền kinh tế thị trường có sự quản lý của nhà nước theođịnh hướng XHCN…”."
+        "text": "“…Nhà nước thực hiện nhất quán chính sách phát triển nền kinh tế thị trường có sự quản lý của nhà nước theođịnh hướng xã hội chủ nghĩa…”."
       },
       {
         "key": "B",
-        "text": "“…Nhà nước thực hiện nhất quán chính sách phát triển nền kinh tế thị trường định hướng XHCN…”."
+        "text": "“…Nhà nước thực hiện nhất quán chính sách phát triển nền kinh tế thị trường định hướng xã hội chủ nghĩa…”."
       },
       {
         "key": "C",
-        "text": "“…Nhà nước thực hiện nhất quán chính sách phát triển nền kinh tế thị trường tự do cạnh tranh theo định hướng XHCN…”."
+        "text": "“…Nhà nước thực hiện nhất quán chính sách phát triển nền kinh tế thị trường tự do cạnh tranh theo định hướng xã hội chủ nghĩa…”."
       },
       {
         "key": "D",
-        "text": "“…Nhà nước thực hiện nhất quán chính sách phát triển nền kinh tế thị trường kết hợp với kế hoạch phát triển kinh tế của nhà nước theo định hướng XHCN…”."
+        "text": "“…Nhà nước thực hiện nhất quán chính sách phát triển nền kinh tế thị trường kết hợp với kế hoạch phát triển kinh tế của nhà nước theo định hướng xã hội chủ nghĩa…”."
       }
     ],
     "correctKey": "B",
     "explanation": "Điều 15 Hiến pháp năm 1992 (được sửa đổi, bổ sung năm 2001) khẳng định chính sách nhất quán của Nhà nước là phát triển nền kinh tế thị trường định hướng xã hội chủ nghĩa với nhiều hình thức sở hữu và nhiều thành phần kinh tế.",
     "optionExplanations": {
-      "A": "Cách diễn đạt nền kinh tế thị trường có sự quản lý của nhà nước theo định hướng XHCN không phải là câu chữ chính xác của Điều 15 Hiến pháp 1992 sửa đổi.",
-      "C": "Hiến pháp 1992 sửa đổi không sử dụng cụm từ nền kinh tế thị trường tự do cạnh tranh theo định hướng XHCN.",
+      "A": "Cách diễn đạt nền kinh tế thị trường có sự quản lý của nhà nước theo định hướng xã hội chủ nghĩa không phải là câu chữ chính xác của Điều 15 Hiến pháp 1992 sửa đổi.",
+      "C": "Hiến pháp 1992 sửa đổi không sử dụng cụm từ nền kinh tế thị trường tự do cạnh tranh theo định hướng xã hội chủ nghĩa.",
       "D": "Cụm từ kết hợp với kế hoạch phát triển kinh tế của nhà nước không nằm trong nguyên văn quy định tại Điều 15 Hiến pháp 1992 sửa đổi."
     },
     "active": true,
@@ -8253,7 +8253,7 @@
     "sourceNumber": 7,
     "chapterId": "nha-nuoc",
     "chapterName": "Những vấn đề cơ bản về Nhà nước và Nhà nước CHXHCN Việt Nam",
-    "prompt": "Quyền lực và hệ thống tổ chức quyền lực trong xã hội CXNT:",
+    "prompt": "Quyền lực và hệ thống tổ chức quyền lực trong xã hội công xã nguyên thủy:",
     "options": [
       {
         "key": "A",
@@ -8291,19 +8291,19 @@
     "options": [
       {
         "key": "A",
-        "text": "Nhà nước XHCN"
+        "text": "Nhà nước xã hội chủ nghĩa"
       },
       {
         "key": "B",
-        "text": "Nhà nước XHCN; Nhà nước tư sản"
+        "text": "Nhà nước xã hội chủ nghĩa; Nhà nước tư sản"
       },
       {
         "key": "C",
-        "text": "Nhà nước XHCN; Nhà nước tư sản; Nhà nước phong kiến"
+        "text": "Nhà nước xã hội chủ nghĩa; Nhà nước tư sản; Nhà nước phong kiến"
       },
       {
         "key": "D",
-        "text": "Nhà nước XHCN; Nhà nước tư sản; Nhà nước phong kiến; Nhà nước chủ nô"
+        "text": "Nhà nước xã hội chủ nghĩa; Nhà nước tư sản; Nhà nước phong kiến; Nhà nước chủ nô"
       }
     ],
     "correctKey": "D",
@@ -8321,7 +8321,7 @@
     "sourceNumber": 9,
     "chapterId": "nha-nuoc",
     "chapterName": "Những vấn đề cơ bản về Nhà nước và Nhà nước CHXHCN Việt Nam",
-    "prompt": "Theo Hiến pháp Việt Nam 1992, Thủ tướng Chính phủ Nước CHXHCN Việt Nam:",
+    "prompt": "Theo Hiến pháp Việt Nam 1992, Thủ tướng Chính phủ Nước Cộng hòa xã hội chủ nghĩa Việt Nam:",
     "options": [
       {
         "key": "A",
@@ -8355,7 +8355,7 @@
     "sourceNumber": 10,
     "chapterId": "nha-nuoc",
     "chapterName": "Những vấn đề cơ bản về Nhà nước và Nhà nước CHXHCN Việt Nam",
-    "prompt": "Theo Điều lệ ĐCS Việt Nam, nếu không có đại hội bất thường, thì mấy năm ĐCS Việt Nam tổ chức Đại hội đại biểu toàn quốc một lần:",
+    "prompt": "Theo Điều lệ Đảng Cộng sản Việt Nam, nếu không có đại hội bất thường, thì mấy năm Đảng Cộng sản Việt Nam tổ chức Đại hội đại biểu toàn quốc một lần:",
     "options": [
       {
         "key": "A",
@@ -8457,7 +8457,7 @@
     "sourceNumber": 13,
     "chapterId": "nha-nuoc",
     "chapterName": "Những vấn đề cơ bản về Nhà nước và Nhà nước CHXHCN Việt Nam",
-    "prompt": "Nhà nước CHXHCN Việt Nam có hình thức cấu trúc là:",
+    "prompt": "Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam có hình thức cấu trúc là:",
     "options": [
       {
         "key": "A",
@@ -8605,7 +8605,7 @@
       },
       {
         "key": "C",
-        "text": "Quyền lực nhà nước được phân chia cho người đứng đầu nhà nước theo phương thức thừa kế và một CQNN khác."
+        "text": "Quyền lực nhà nước được phân chia cho người đứng đầu nhà nước theo phương thức thừa kế và một cơ quan nhà nước khác."
       },
       {
         "key": "D",
@@ -8695,7 +8695,7 @@
     "sourceNumber": 20,
     "chapterId": "nha-nuoc",
     "chapterName": "Những vấn đề cơ bản về Nhà nước và Nhà nước CHXHCN Việt Nam",
-    "prompt": "Tên gọi nào không phải là tên gọi bộ của bộ máy quản lý hành chính của Nhà nước CHXHCN Việt Nam hiện nay:",
+    "prompt": "Tên gọi nào không phải là tên gọi bộ của bộ máy quản lý hành chính của Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam hiện nay:",
     "options": [
       {
         "key": "A",
@@ -8715,7 +8715,7 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Trong cơ cấu Chính phủ nước CHXHCN Việt Nam hiện nay không tồn tại các bộ có tên gọi là Bộ Thủy lợi hay Bộ Viễn thông.",
+    "explanation": "Trong cơ cấu Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam hiện nay không tồn tại các bộ có tên gọi là Bộ Thủy lợi hay Bộ Viễn thông.",
     "optionExplanations": {
       "A": "Phương án này mới chỉ chỉ ra một tên gọi không tồn tại là Bộ Thủy lợi, chưa bao gồm Bộ Viễn thông.",
       "B": "Phương án này mới chỉ chỉ ra tên gọi Bộ Viễn thông không tồn tại, chưa bao gồm Bộ Thủy lợi.",
@@ -8767,19 +8767,19 @@
     "options": [
       {
         "key": "A",
-        "text": "Nhà nước XHCN"
+        "text": "Nhà nước xã hội chủ nghĩa"
       },
       {
         "key": "B",
-        "text": "Nhà nước XHCN và nhà nước tư sản"
+        "text": "Nhà nước xã hội chủ nghĩa và nhà nước tư sản"
       },
       {
         "key": "C",
-        "text": "Nhà nước XHCN, nhà nước tư sản và nhà nước phong kiến"
+        "text": "Nhà nước xã hội chủ nghĩa, nhà nước tư sản và nhà nước phong kiến"
       },
       {
         "key": "D",
-        "text": "Nhà nước XHCN, nhà nước tư sản, nhà nước phong kiến và nhà nước chủ nô"
+        "text": "Nhà nước xã hội chủ nghĩa, nhà nước tư sản, nhà nước phong kiến và nhà nước chủ nô"
       }
     ],
     "correctKey": "D",
@@ -8797,7 +8797,7 @@
     "sourceNumber": 24,
     "chapterId": "phap-luat",
     "chapterName": "Những vấn đề cơ bản về pháp luật",
-    "prompt": "Văn bản nào có hiệu lực cao nhất trong HTPL Việt Nam:",
+    "prompt": "Văn bản nào có hiệu lực cao nhất trong hệ thống pháp luật Việt Nam:",
     "options": [
       {
         "key": "A",
@@ -8831,7 +8831,7 @@
     "sourceNumber": 25,
     "chapterId": "phap-luat",
     "chapterName": "Những vấn đề cơ bản về pháp luật",
-    "prompt": "Trong Tuyên ngôn ĐCS của C.Mác và Ph.Ăngghen viết: “Pháp luật của các ông chỉ là ý chí của giai cấp các ông được đề lên thành luật, cái ý chí mà nội dung là do các điều kiện sinh hoạt vật chất của giai cấp các ông quyết định”. Đại từ nhân xưng “các ông” trong câu nói trên muốn chỉ ai?:",
+    "prompt": "Trong Tuyên ngôn Đảng Cộng sản của C.Mác và Ph.Ăngghen viết: “Pháp luật của các ông chỉ là ý chí của giai cấp các ông được đề lên thành luật, cái ý chí mà nội dung là do các điều kiện sinh hoạt vật chất của giai cấp các ông quyết định”. Đại từ nhân xưng “các ông” trong câu nói trên muốn chỉ ai?:",
     "options": [
       {
         "key": "A",
@@ -9069,7 +9069,7 @@
     "sourceNumber": 33,
     "chapterId": "nha-nuoc",
     "chapterName": "Những vấn đề cơ bản về Nhà nước và Nhà nước CHXHCN Việt Nam",
-    "prompt": "Cơ quan nào là cơ quan ngang bộ của Nhà nước CHXHCN Việt Nam hiện nay:",
+    "prompt": "Cơ quan nào là cơ quan ngang bộ của Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam hiện nay:",
     "options": [
       {
         "key": "A",
@@ -9089,7 +9089,7 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Trong cơ cấu Chính phủ nước CHXHCN Việt Nam hiện nay, cả Thanh tra Chính phủ và Ngân hàng Nhà nước Việt Nam đều là các cơ quan ngang bộ.",
+    "explanation": "Trong cơ cấu Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam hiện nay, cả Thanh tra Chính phủ và Ngân hàng Nhà nước Việt Nam đều là các cơ quan ngang bộ.",
     "optionExplanations": {
       "A": "Phương án này mới chỉ nêu Thanh tra Chính phủ, chưa đầy đủ vì còn có Ngân hàng Nhà nước Việt Nam.",
       "B": "Bảo hiểm xã hội Việt Nam không phải cơ quan ngang bộ trong cơ cấu tổ chức của Chính phủ.",
@@ -9149,7 +9149,7 @@
       },
       {
         "key": "C",
-        "text": "UBND các cấp"
+        "text": "Ủy ban nhân dân các cấp"
       },
       {
         "key": "D",
@@ -9205,7 +9205,7 @@
     "sourceNumber": 39,
     "chapterId": "nha-nuoc",
     "chapterName": "Những vấn đề cơ bản về Nhà nước và Nhà nước CHXHCN Việt Nam",
-    "prompt": "Theo Hiến pháp Việt Nam 1992, Chủ tịch nước Nước CHXHCN Việt Nam:",
+    "prompt": "Theo Hiến pháp Việt Nam 1992, Chủ tịch nước Nước Cộng hòa xã hội chủ nghĩa Việt Nam:",
     "options": [
       {
         "key": "A",
@@ -9285,7 +9285,7 @@
       },
       {
         "key": "C",
-        "text": "Luật tổ chức Hội đồng nhân dân và UBND"
+        "text": "Luật tổ chức Hội đồng nhân dân và Ủy ban nhân dân"
       },
       {
         "key": "D",
@@ -9307,7 +9307,7 @@
     "sourceNumber": 45,
     "chapterId": "phap-luat",
     "chapterName": "Những vấn đề cơ bản về pháp luật",
-    "prompt": "QPPL là cách xử sự do nhà nước quy định để:",
+    "prompt": "Quy phạm pháp luật là cách xử sự do nhà nước quy định để:",
     "options": [
       {
         "key": "A",
@@ -9341,7 +9341,7 @@
     "sourceNumber": 47,
     "chapterId": "phap-luat",
     "chapterName": "Những vấn đề cơ bản về pháp luật",
-    "prompt": "Đặc điểm của các quy phạm xã hội (tập quán, tín điều tôn giáo) thời kỳ CXNT:",
+    "prompt": "Đặc điểm của các quy phạm xã hội (tập quán, tín điều tôn giáo) thời kỳ công xã nguyên thủy:",
     "options": [
       {
         "key": "A",
@@ -9391,7 +9391,7 @@
       },
       {
         "key": "D",
-        "text": "Từ nhà nước XHCN"
+        "text": "Từ nhà nước xã hội chủ nghĩa"
       }
     ],
     "correctKey": "C",
@@ -9413,15 +9413,15 @@
     "options": [
       {
         "key": "A",
-        "text": "Có thể có đầy đủ cả ba yếu tố cấu thành QPPL."
+        "text": "Có thể có đầy đủ cả ba yếu tố cấu thành quy phạm pháp luật."
       },
       {
         "key": "B",
-        "text": "Có thể chỉ có hai yếu tố cấu thành QPPL"
+        "text": "Có thể chỉ có hai yếu tố cấu thành quy phạm pháp luật"
       },
       {
         "key": "C",
-        "text": "Có thể chỉ có một yếu tố cấu thành QPPL"
+        "text": "Có thể chỉ có một yếu tố cấu thành quy phạm pháp luật"
       },
       {
         "key": "D",
@@ -9443,7 +9443,7 @@
     "sourceNumber": 51,
     "chapterId": "quan-he-phap-luat",
     "chapterName": "Quan hệ pháp luật",
-    "prompt": "Cơ quan nào có thẩm quyền hạn chế NLHV của công dân:",
+    "prompt": "Cơ quan nào có thẩm quyền hạn chế năng lực hành vi của công dân:",
     "options": [
       {
         "key": "A",
@@ -9455,7 +9455,7 @@
       },
       {
         "key": "C",
-        "text": "Hội đồng nhân dân; UBND"
+        "text": "Hội đồng nhân dân; Ủy ban nhân dân"
       },
       {
         "key": "D",
@@ -9481,15 +9481,15 @@
     "options": [
       {
         "key": "A",
-        "text": "NLPL của các chủ thể là giống nhau."
+        "text": "Năng lực pháp luật của các chủ thể là giống nhau."
       },
       {
         "key": "B",
-        "text": "NLPL của các chủ thể là khác nhau."
+        "text": "Năng lực pháp luật của các chủ thể là khác nhau."
       },
       {
         "key": "C",
-        "text": "NLPL của các chủ thể có thể giống nhau, có thể khác nhau, tùy theo từng trường hợp cụ thể."
+        "text": "Năng lực pháp luật của các chủ thể có thể giống nhau, có thể khác nhau, tùy theo từng trường hợp cụ thể."
       },
       {
         "key": "D",
@@ -9515,7 +9515,7 @@
     "options": [
       {
         "key": "A",
-        "text": "Chức năng điều chỉnh các QHXH"
+        "text": "Chức năng điều chỉnh các quan hệ xã hội"
       },
       {
         "key": "B",
@@ -9523,7 +9523,7 @@
       },
       {
         "key": "C",
-        "text": "Chức năng bảo vệ các QHXH"
+        "text": "Chức năng bảo vệ các quan hệ xã hội"
       },
       {
         "key": "D",
@@ -9583,11 +9583,11 @@
     "options": [
       {
         "key": "A",
-        "text": "Chức năng điều chỉnh các QHXH"
+        "text": "Chức năng điều chỉnh các quan hệ xã hội"
       },
       {
         "key": "B",
-        "text": "Chức năng bảo vệ các QHXH"
+        "text": "Chức năng bảo vệ các quan hệ xã hội"
       },
       {
         "key": "C",
@@ -9613,7 +9613,7 @@
     "sourceNumber": 57,
     "chapterId": "quan-he-phap-luat",
     "chapterName": "Quan hệ pháp luật",
-    "prompt": "Xét về độ tuổi, người có NLHV dân sự chưa đầy đủ, khi:",
+    "prompt": "Xét về độ tuổi, người có năng lực hành vi dân sự chưa đầy đủ, khi:",
     "options": [
       {
         "key": "A",
@@ -9715,7 +9715,7 @@
     "sourceNumber": 62,
     "chapterId": "phap-luat",
     "chapterName": "Những vấn đề cơ bản về pháp luật",
-    "prompt": "Hình thức ADPL nào cần phải có sự tham gia của nhà nước:",
+    "prompt": "Hình thức áp dụng pháp luật nào cần phải có sự tham gia của nhà nước:",
     "options": [
       {
         "key": "A",
@@ -9731,7 +9731,7 @@
       },
       {
         "key": "D",
-        "text": "ADPL"
+        "text": "Áp dụng pháp luật"
       }
     ],
     "correctKey": "D",
@@ -9753,19 +9753,19 @@
     "options": [
       {
         "key": "A",
-        "text": "Khi không có QPPL áp dụng cho trường hợp đó."
+        "text": "Khi không có quy phạm pháp luật áp dụng cho trường hợp đó."
       },
       {
         "key": "B",
-        "text": "Khi có cả QPPL áp dụng cho trường hợp đó và cả QPPL áp dụng cho trường hợp tương tự."
+        "text": "Khi có cả quy phạm pháp luật áp dụng cho trường hợp đó và cả quy phạm pháp luật áp dụng cho trường hợp tương tự."
       },
       {
         "key": "C",
-        "text": "Khi không có QPPL áp dụng cho trường hợp đó và không có QPPL áp dụng cho trường hợp tương tự."
+        "text": "Khi không có quy phạm pháp luật áp dụng cho trường hợp đó và không có quy phạm pháp luật áp dụng cho trường hợp tương tự."
       },
       {
         "key": "D",
-        "text": "Khi không có QPPL áp dụng cho trường hợp đó nhưng có QPPL áp dụng cho trường hợp tương tự."
+        "text": "Khi không có quy phạm pháp luật áp dụng cho trường hợp đó nhưng có quy phạm pháp luật áp dụng cho trường hợp tương tự."
       }
     ],
     "correctKey": "D",
@@ -9799,7 +9799,7 @@
       },
       {
         "key": "D",
-        "text": "Từ khi xuất hiện nhà nước XHCN"
+        "text": "Từ khi xuất hiện nhà nước xã hội chủ nghĩa"
       }
     ],
     "correctKey": "C",
@@ -9817,15 +9817,15 @@
     "sourceNumber": 66,
     "chapterId": "quan-he-phap-luat",
     "chapterName": "Quan hệ pháp luật",
-    "prompt": "Điều kiện để làm phát sinh, thay đổi hay chấm dứt một QHPL:",
+    "prompt": "Điều kiện để làm phát sinh, thay đổi hay chấm dứt một quan hệ pháp luật:",
     "options": [
       {
         "key": "A",
-        "text": "Khi có QPPL điều chỉnh QHXH tương ứng"
+        "text": "Khi có quy phạm pháp luật điều chỉnh quan hệ xã hội tương ứng"
       },
       {
         "key": "B",
-        "text": "C. Khi xảy ra SKPL"
+        "text": "C. Khi xảy ra sự kiện pháp lý"
       },
       {
         "key": "C",
@@ -9851,7 +9851,7 @@
     "sourceNumber": 67,
     "chapterId": "phap-luat",
     "chapterName": "Những vấn đề cơ bản về pháp luật",
-    "prompt": "Ủy ban Thường vụ Quốc hội có quyền ban hành những loại VBPL nào:",
+    "prompt": "Ủy ban Thường vụ Quốc hội có quyền ban hành những loại văn bản pháp luật nào:",
     "options": [
       {
         "key": "A",
@@ -9885,7 +9885,7 @@
     "sourceNumber": 68,
     "chapterId": "he-thong-phap-luat",
     "chapterName": "Hệ thống pháp luật Việt Nam",
-    "prompt": "Trong HTPL Việt Nam, để được coi là một ngành luật độc lập khi:",
+    "prompt": "Trong hệ thống pháp luật Việt Nam, để được coi là một ngành luật độc lập khi:",
     "options": [
       {
         "key": "A",
@@ -9897,7 +9897,7 @@
       },
       {
         "key": "C",
-        "text": "Ngành luật đó phải có đầy đủ các VBQPPL"
+        "text": "Ngành luật đó phải có đầy đủ các văn bản quy phạm pháp luật"
       },
       {
         "key": "D",
@@ -9919,7 +9919,7 @@
     "sourceNumber": 69,
     "chapterId": "phap-luat",
     "chapterName": "Những vấn đề cơ bản về pháp luật",
-    "prompt": "UBND và chủ tịch UBND các cấp có quyền ban hành những loại VBPL nào:",
+    "prompt": "Ủy ban nhân dân và chủ tịch Ủy ban nhân dân các cấp có quyền ban hành những loại văn bản pháp luật nào:",
     "options": [
       {
         "key": "A",
@@ -9987,19 +9987,19 @@
     "sourceNumber": 71,
     "chapterId": "he-thong-phap-luat",
     "chapterName": "Hệ thống pháp luật Việt Nam",
-    "prompt": "Có thể thay đổi HTPL bằng cách:",
+    "prompt": "Có thể thay đổi hệ thống pháp luật bằng cách:",
     "options": [
       {
         "key": "A",
-        "text": "Ban hành mới VBPL"
+        "text": "Ban hành mới văn bản pháp luật"
       },
       {
         "key": "B",
-        "text": "Sửa đổi, bổ sung các VBPL hiện hành"
+        "text": "Sửa đổi, bổ sung các văn bản pháp luật hiện hành"
       },
       {
         "key": "C",
-        "text": "Đình chỉ, bãi bỏ các VBPL hiện hành"
+        "text": "Đình chỉ, bãi bỏ các văn bản pháp luật hiện hành"
       },
       {
         "key": "D",
@@ -10021,7 +10021,7 @@
     "sourceNumber": 72,
     "chapterId": "phap-luat",
     "chapterName": "Những vấn đề cơ bản về pháp luật",
-    "prompt": "Hội đồng nhân dân các cấp có quyền ban hành loại VBPL nào:",
+    "prompt": "Hội đồng nhân dân các cấp có quyền ban hành loại văn bản pháp luật nào:",
     "options": [
       {
         "key": "A",
@@ -10093,7 +10093,7 @@
     "options": [
       {
         "key": "A",
-        "text": "Hình thức thực hiện những QPPL mang tính chất ngăn cấm bằng hành vi thụ động, trong đó các chủ thể pháp luật kiềm chế không làm những việc mà pháp luật cấm."
+        "text": "Hình thức thực hiện những quy phạm pháp luật mang tính chất ngăn cấm bằng hành vi thụ động, trong đó các chủ thể pháp luật kiềm chế không làm những việc mà pháp luật cấm."
       },
       {
         "key": "B",
@@ -10127,7 +10127,7 @@
     "options": [
       {
         "key": "A",
-        "text": "Hình thức thực hiện những QPPL mang tính chất ngăn cấm bằng hành vi thụ động, trong đó các chủ thể pháp luật kiềm chế không làm những việc mà pháp luật cấm."
+        "text": "Hình thức thực hiện những quy phạm pháp luật mang tính chất ngăn cấm bằng hành vi thụ động, trong đó các chủ thể pháp luật kiềm chế không làm những việc mà pháp luật cấm."
       },
       {
         "key": "B",
@@ -10157,19 +10157,19 @@
     "sourceNumber": 79,
     "chapterId": "phap-luat",
     "chapterName": "Những vấn đề cơ bản về pháp luật",
-    "prompt": "Nguyên tắc “không áp dụng hiệu lực hồi tố” của VBPL được hiểu là:",
+    "prompt": "Nguyên tắc “không áp dụng hiệu lực hồi tố” của văn bản pháp luật được hiểu là:",
     "options": [
       {
         "key": "A",
-        "text": "VBPL chỉ áp dụng trong phạm vi lãnh thổ Việt Nam."
+        "text": "Văn bản pháp luật chỉ áp dụng trong phạm vi lãnh thổ Việt Nam."
       },
       {
         "key": "B",
-        "text": "VBPL chỉ áp dụng trong một khoảng thời gian nhất định."
+        "text": "Văn bản pháp luật chỉ áp dụng trong một khoảng thời gian nhất định."
       },
       {
         "key": "C",
-        "text": "VBPL không áp dụng đối với những hành vi xảy ra trước thời điểm văn bản đó có hiệu lực pháp luật."
+        "text": "Văn bản pháp luật không áp dụng đối với những hành vi xảy ra trước thời điểm văn bản đó có hiệu lực pháp luật."
       },
       {
         "key": "D",
@@ -10191,11 +10191,11 @@
     "sourceNumber": 80,
     "chapterId": "phap-luat",
     "chapterName": "Những vấn đề cơ bản về pháp luật",
-    "prompt": "Trong các loại VBPL, văn bản chủ đạo:",
+    "prompt": "Trong các loại văn bản pháp luật, văn bản chủ đạo:",
     "options": [
       {
         "key": "A",
-        "text": "Luôn luôn chứa đựng các QPPL"
+        "text": "Luôn luôn chứa đựng các quy phạm pháp luật"
       },
       {
         "key": "B",
@@ -10225,7 +10225,7 @@
     "sourceNumber": 81,
     "chapterId": "he-thong-phap-luat",
     "chapterName": "Hệ thống pháp luật Việt Nam",
-    "prompt": "Đâu không phải là ngành luật trong HTPL Việt Nam:",
+    "prompt": "Đâu không phải là ngành luật trong hệ thống pháp luật Việt Nam:",
     "options": [
       {
         "key": "A",
@@ -10569,15 +10569,15 @@
     "options": [
       {
         "key": "A",
-        "text": "SKPL là sự cụ thể hoá phần giả định của QPPL trong thực tiến."
+        "text": "Sự kiện pháp lý là sự cụ thể hoá phần giả định của quy phạm pháp luật trong thực tiến."
       },
       {
         "key": "B",
-        "text": "SKPL là sự cụ thể hoá phần giả định và quy định của QPPL trong thực tiến."
+        "text": "Sự kiện pháp lý là sự cụ thể hoá phần giả định và quy định của quy phạm pháp luật trong thực tiến."
       },
       {
         "key": "C",
-        "text": "SKPL là sự cụ thể hoá phần giả định, quy định và chế tài của QPPL trong thực tiến."
+        "text": "Sự kiện pháp lý là sự cụ thể hoá phần giả định, quy định và chế tài của quy phạm pháp luật trong thực tiến."
       },
       {
         "key": "D",
@@ -10607,7 +10607,7 @@
       },
       {
         "key": "B",
-        "text": "Là một nhóm những các QPPL có quan hệ chặt chẽ với nhau điều chỉnh một nhóm các QHXH cùng loại – những QHXH có cùng nội dung, tính chất có quan hệ mật thiết với nhau."
+        "text": "Là một nhóm những các quy phạm pháp luật có quan hệ chặt chẽ với nhau điều chỉnh một nhóm các quan hệ xã hội cùng loại – những quan hệ xã hội có cùng nội dung, tính chất có quan hệ mật thiết với nhau."
       },
       {
         "key": "C",
@@ -10633,7 +10633,7 @@
     "sourceNumber": 95,
     "chapterId": "phap-luat",
     "chapterName": "Những vấn đề cơ bản về pháp luật",
-    "prompt": "Sự thay đổi hệ thống QPPL có thể được thực hiện bằng cách:",
+    "prompt": "Sự thay đổi hệ thống quy phạm pháp luật có thể được thực hiện bằng cách:",
     "options": [
       {
         "key": "A",
@@ -10871,7 +10871,7 @@
     "sourceNumber": 102,
     "chapterId": "phap-luat",
     "chapterName": "Những vấn đề cơ bản về pháp luật",
-    "prompt": "Quyết định ADPL:",
+    "prompt": "Quyết định áp dụng pháp luật:",
     "options": [
       {
         "key": "A",
@@ -11007,7 +11007,7 @@
     "sourceNumber": 107,
     "chapterId": "nha-nuoc",
     "chapterName": "Những vấn đề cơ bản về Nhà nước và Nhà nước CHXHCN Việt Nam",
-    "prompt": "Nhà nước CHXHCN Việt Nam có:",
+    "prompt": "Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam có:",
     "options": [
       {
         "key": "A",
@@ -11075,7 +11075,7 @@
     "sourceNumber": 110,
     "chapterId": "nha-nuoc",
     "chapterName": "Những vấn đề cơ bản về Nhà nước và Nhà nước CHXHCN Việt Nam",
-    "prompt": "Nhà nước CHXHCN Việt Nam hiện nay có:",
+    "prompt": "Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam hiện nay có:",
     "options": [
       {
         "key": "A",
@@ -11143,7 +11143,7 @@
     "sourceNumber": 114,
     "chapterId": "nha-nuoc",
     "chapterName": "Những vấn đề cơ bản về Nhà nước và Nhà nước CHXHCN Việt Nam",
-    "prompt": "Theo Hiến pháp Việt Nam 1992, Chủ tịch Quốc hội Nước CHXHCN Việt Nam:",
+    "prompt": "Theo Hiến pháp Việt Nam 1992, Chủ tịch Quốc hội Nước Cộng hòa xã hội chủ nghĩa Việt Nam:",
     "options": [
       {
         "key": "A",
@@ -11159,7 +11159,7 @@
       },
       {
         "key": "D",
-        "text": "Do ĐCS bầu ra"
+        "text": "Do Đảng Cộng sản bầu ra"
       }
     ],
     "correctKey": "B",
@@ -11177,7 +11177,7 @@
     "sourceNumber": 115,
     "chapterId": "nha-nuoc",
     "chapterName": "Những vấn đề cơ bản về Nhà nước và Nhà nước CHXHCN Việt Nam",
-    "prompt": "Nguyên tắc: \"ĐCS Việt Nam lãnh đạo nhà nước và xã hội\" được quy trong bản hiến pháp nào của nước CHXHCN Việt Nam:",
+    "prompt": "Nguyên tắc: \"Đảng Cộng sản Việt Nam lãnh đạo nhà nước và xã hội\" được quy trong bản hiến pháp nào của nước Cộng hòa xã hội chủ nghĩa Việt Nam:",
     "options": [
       {
         "key": "A",
@@ -11223,11 +11223,11 @@
       },
       {
         "key": "C",
-        "text": "Nhà nước phong kiến, nhà nước XHCN."
+        "text": "Nhà nước phong kiến, nhà nước xã hội chủ nghĩa."
       },
       {
         "key": "D",
-        "text": "Nhà nước tư sản, Nhà nước XHCN"
+        "text": "Nhà nước tư sản, Nhà nước xã hội chủ nghĩa"
       }
     ],
     "correctKey": "B",
@@ -11415,7 +11415,7 @@
     "sourceNumber": 124,
     "chapterId": "nha-nuoc",
     "chapterName": "Những vấn đề cơ bản về Nhà nước và Nhà nước CHXHCN Việt Nam",
-    "prompt": "Tên gọi nào là tên gọi bộ của bộ máy quản lý hành chính của Nhà nước CHXHCN Việt Nam hiện nay:",
+    "prompt": "Tên gọi nào là tên gọi bộ của bộ máy quản lý hành chính của Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam hiện nay:",
     "options": [
       {
         "key": "A",
@@ -11517,7 +11517,7 @@
     "sourceNumber": 127,
     "chapterId": "phap-luat",
     "chapterName": "Những vấn đề cơ bản về pháp luật",
-    "prompt": "Văn bản nào có hiệu lực cao nhất trong trong số các loại văn bản sau của HTPL Việt Nam:",
+    "prompt": "Văn bản nào có hiệu lực cao nhất trong trong số các loại văn bản sau của hệ thống pháp luật Việt Nam:",
     "options": [
       {
         "key": "A",
@@ -11539,7 +11539,7 @@
     "correctKey": "B",
     "explanation": "Trong bốn loại văn bản nêu trên, Nghị định do Chính phủ ban hành có hiệu lực pháp lý cao nhất, đứng trên Thông tư của Bộ trưởng và các quyết định, chỉ thị cấp dưới.",
     "optionExplanations": {
-      "A": "Quyết định (như của Thủ tướng hoặc UBND) có hiệu lực pháp lý thấp hơn Nghị định của Chính phủ.",
+      "A": "Quyết định (như của Thủ tướng hoặc Ủy ban nhân dân) có hiệu lực pháp lý thấp hơn Nghị định của Chính phủ.",
       "C": "Thông tư do Bộ trưởng, Thủ trưởng cơ quan ngang bộ ban hành để hướng dẫn thi hành, có hiệu lực dưới Nghị định của Chính phủ.",
       "D": "Chỉ thị là văn bản hành chính mang tính chỉ đạo điều hành, không có hiệu lực pháp lý cao bằng Nghị định."
     },
@@ -11721,7 +11721,7 @@
     "sourceNumber": 138,
     "chapterId": "nha-nuoc",
     "chapterName": "Những vấn đề cơ bản về Nhà nước và Nhà nước CHXHCN Việt Nam",
-    "prompt": "Cơ quan nào là cơ quan ngang bộ của bộ máy hành chính Nhà nước CHXHCN Việt Nam hiện nay:",
+    "prompt": "Cơ quan nào là cơ quan ngang bộ của bộ máy hành chính Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam hiện nay:",
     "options": [
       {
         "key": "A",
@@ -11755,7 +11755,7 @@
     "sourceNumber": 139,
     "chapterId": "nha-nuoc",
     "chapterName": "Những vấn đề cơ bản về Nhà nước và Nhà nước CHXHCN Việt Nam",
-    "prompt": "Cơ quan nào là cơ quan hành chính nhà nước cao nhất của nước CHXNCN Việt Nam:",
+    "prompt": "Cơ quan nào là cơ quan hành chính nhà nước cao nhất của nước Cộng hòa xã hội chủ nghĩa Việt Nam:",
     "options": [
       {
         "key": "A",
@@ -11891,7 +11891,7 @@
     "sourceNumber": 147,
     "chapterId": "phap-luat",
     "chapterName": "Những vấn đề cơ bản về pháp luật",
-    "prompt": "Hiệu lực về không gian của VBQPPL Việt Nam được hiểu là:",
+    "prompt": "Hiệu lực về không gian của văn bản quy phạm pháp luật Việt Nam được hiểu là:",
     "options": [
       {
         "key": "A",
@@ -11937,7 +11937,7 @@
       },
       {
         "key": "C",
-        "text": "QPPL"
+        "text": "Quy phạm pháp luật"
       },
       {
         "key": "D",
@@ -11959,7 +11959,7 @@
     "sourceNumber": 151,
     "chapterId": "phap-luat",
     "chapterName": "Những vấn đề cơ bản về pháp luật",
-    "prompt": "Đặc điểm của QPPL khác so với quy phạm xã hội thời kỳ CXNT.",
+    "prompt": "Đặc điểm của quy phạm pháp luật khác so với quy phạm xã hội thời kỳ công xã nguyên thủy.",
     "options": [
       {
         "key": "A",
@@ -12009,7 +12009,7 @@
       },
       {
         "key": "D",
-        "text": "Nhà nước XHCN"
+        "text": "Nhà nước xã hội chủ nghĩa"
       }
     ],
     "correctKey": "C",
@@ -12095,7 +12095,7 @@
     "sourceNumber": 156,
     "chapterId": "quan-he-phap-luat",
     "chapterName": "Quan hệ pháp luật",
-    "prompt": "Chủ thể của QHPL là:",
+    "prompt": "Chủ thể của quan hệ pháp luật là:",
     "options": [
       {
         "key": "A",
@@ -12103,11 +12103,11 @@
       },
       {
         "key": "B",
-        "text": "Cá nhân, tổ chức được nhà nước công nhận có khả năng tham gia vào các QHPL."
+        "text": "Cá nhân, tổ chức được nhà nước công nhận có khả năng tham gia vào các quan hệ pháp luật."
       },
       {
         "key": "C",
-        "text": "Cá nhân, tổ chức cụ thể có được những quyền và mang những nghĩa vụ pháp lý nhất định được chỉ ra trong các QHPL cụ thể."
+        "text": "Cá nhân, tổ chức cụ thể có được những quyền và mang những nghĩa vụ pháp lý nhất định được chỉ ra trong các quan hệ pháp luật cụ thể."
       },
       {
         "key": "D",
@@ -12133,15 +12133,15 @@
     "options": [
       {
         "key": "A",
-        "text": "NLPL của các chủ thể pháp luật là khác nhau."
+        "text": "Năng lực pháp luật của các chủ thể pháp luật là khác nhau."
       },
       {
         "key": "B",
-        "text": "NLPL của các chủ thể pháp luật là giống nhau."
+        "text": "Năng lực pháp luật của các chủ thể pháp luật là giống nhau."
       },
       {
         "key": "C",
-        "text": "NLPL của các chủ thể pháp luật có thể giống nhau, có thể khác nhau."
+        "text": "Năng lực pháp luật của các chủ thể pháp luật có thể giống nhau, có thể khác nhau."
       },
       {
         "key": "D",
@@ -12163,7 +12163,7 @@
     "sourceNumber": 160,
     "chapterId": "quan-he-phap-luat",
     "chapterName": "Quan hệ pháp luật",
-    "prompt": "NLHV là:",
+    "prompt": "Năng lực hành vi là:",
     "options": [
       {
         "key": "A",
@@ -12171,7 +12171,7 @@
       },
       {
         "key": "B",
-        "text": "Khả năng của chủ thể được nhà nước thừa nhận, bằng các hành vi của mình thực hiện các quyền chủ thể và nghĩa vụ pháp lý, tham gia vào các QHPL."
+        "text": "Khả năng của chủ thể được nhà nước thừa nhận, bằng các hành vi của mình thực hiện các quyền chủ thể và nghĩa vụ pháp lý, tham gia vào các quan hệ pháp luật."
       },
       {
         "key": "C",
@@ -12197,7 +12197,7 @@
     "sourceNumber": 161,
     "chapterId": "quan-he-phap-luat",
     "chapterName": "Quan hệ pháp luật",
-    "prompt": "Xét về độ tuổi, người có NLHV dân sự đầy đủ:",
+    "prompt": "Xét về độ tuổi, người có năng lực hành vi dân sự đầy đủ:",
     "options": [
       {
         "key": "A",
@@ -12231,7 +12231,7 @@
     "sourceNumber": 162,
     "chapterId": "phap-luat",
     "chapterName": "Những vấn đề cơ bản về pháp luật",
-    "prompt": "Chế tài của QPPL là:",
+    "prompt": "Chế tài của quy phạm pháp luật là:",
     "options": [
       {
         "key": "A",
@@ -12239,7 +12239,7 @@
       },
       {
         "key": "B",
-        "text": "Những hậu quả pháp lý bất lợi có thể áp dụng đối với người không thực hiện hoặc thực hiện không đúng quy định của QPPL."
+        "text": "Những hậu quả pháp lý bất lợi có thể áp dụng đối với người không thực hiện hoặc thực hiện không đúng quy định của quy phạm pháp luật."
       },
       {
         "key": "C",
@@ -12265,19 +12265,19 @@
     "sourceNumber": 163,
     "chapterId": "phap-luat",
     "chapterName": "Những vấn đề cơ bản về pháp luật",
-    "prompt": "Loại nguồn được công nhận trong HTPL Việt Nam:",
+    "prompt": "Loại nguồn được công nhận trong hệ thống pháp luật Việt Nam:",
     "options": [
       {
         "key": "A",
-        "text": "VBPL"
+        "text": "Văn bản pháp luật"
       },
       {
         "key": "B",
-        "text": "VBPL và tập quán pháp"
+        "text": "Văn bản pháp luật và tập quán pháp"
       },
       {
         "key": "C",
-        "text": "VBPL, tập quán pháp và tiền lệ pháp"
+        "text": "Văn bản pháp luật, tập quán pháp và tiền lệ pháp"
       },
       {
         "key": "D",
@@ -12299,7 +12299,7 @@
     "sourceNumber": 164,
     "chapterId": "quan-he-phap-luat",
     "chapterName": "Quan hệ pháp luật",
-    "prompt": "Người bị mất NLHV dân sự là người do bị bệnh tâm thần hoặc mắc bệnh khác:",
+    "prompt": "Người bị mất năng lực hành vi dân sự là người do bị bệnh tâm thần hoặc mắc bệnh khác:",
     "options": [
       {
         "key": "A",
@@ -12307,11 +12307,11 @@
       },
       {
         "key": "B",
-        "text": "Mà không thể nhận thức, làm chủ được hành vi của mình thì theo yêu cầu của người có quyền, lợi ích liên quan, Tòa án ra quyết định tuyên bố mất NLHV dân sự kể cả khi chưa có kết luận của tổ chức giám định."
+        "text": "Mà không thể nhận thức, làm chủ được hành vi của mình thì theo yêu cầu của người có quyền, lợi ích liên quan, Tòa án ra quyết định tuyên bố mất năng lực hành vi dân sự kể cả khi chưa có kết luận của tổ chức giám định."
       },
       {
         "key": "C",
-        "text": "Mà không thể nhận thức, làm chủ được hành vi của mình thì theo yêu cầu của người có quyền, lợi ích liên quan, Tòa án ra quyết định tuyên bố mất NLHV dân sự trên cơ sở kết luận của tổ chức giám định."
+        "text": "Mà không thể nhận thức, làm chủ được hành vi của mình thì theo yêu cầu của người có quyền, lợi ích liên quan, Tòa án ra quyết định tuyên bố mất năng lực hành vi dân sự trên cơ sở kết luận của tổ chức giám định."
       },
       {
         "key": "D",
@@ -12333,7 +12333,7 @@
     "sourceNumber": 167,
     "chapterId": "phap-luat",
     "chapterName": "Những vấn đề cơ bản về pháp luật",
-    "prompt": "Hoạt động ADPL:",
+    "prompt": "Hoạt động áp dụng pháp luật:",
     "options": [
       {
         "key": "A",
@@ -12371,19 +12371,19 @@
     "options": [
       {
         "key": "A",
-        "text": "Khi không có QPPL áp dụng cho trường hợp đó."
+        "text": "Khi không có quy phạm pháp luật áp dụng cho trường hợp đó."
       },
       {
         "key": "B",
-        "text": "Khi không có QPPL áp dụng cho trường hợp đó nhưng có QPPL áp dụng cho trường hợp tương tự."
+        "text": "Khi không có quy phạm pháp luật áp dụng cho trường hợp đó nhưng có quy phạm pháp luật áp dụng cho trường hợp tương tự."
       },
       {
         "key": "C",
-        "text": "Khi có cả QPPL áp dụng cho trường hợp đó và có cả QPPL áp dụng cho trường hợp tương tự."
+        "text": "Khi có cả quy phạm pháp luật áp dụng cho trường hợp đó và có cả quy phạm pháp luật áp dụng cho trường hợp tương tự."
       },
       {
         "key": "D",
-        "text": "Khi không có QPPL áp dụng cho trường hợp đó và không có cả QPPL áp dụng cho trường hợp tương tự."
+        "text": "Khi không có quy phạm pháp luật áp dụng cho trường hợp đó và không có cả quy phạm pháp luật áp dụng cho trường hợp tương tự."
       }
     ],
     "correctKey": "B",
@@ -12401,7 +12401,7 @@
     "sourceNumber": 170,
     "chapterId": "phap-luat",
     "chapterName": "Những vấn đề cơ bản về pháp luật",
-    "prompt": "Thủ tướng chính phủ có quyền ban hành những loại VBPL nào:",
+    "prompt": "Thủ tướng chính phủ có quyền ban hành những loại văn bản pháp luật nào:",
     "options": [
       {
         "key": "A",
@@ -12435,7 +12435,7 @@
     "sourceNumber": 171,
     "chapterId": "phap-luat",
     "chapterName": "Những vấn đề cơ bản về pháp luật",
-    "prompt": "Đâu là VBPL:",
+    "prompt": "Đâu là văn bản pháp luật:",
     "options": [
       {
         "key": "A",
@@ -12443,11 +12443,11 @@
       },
       {
         "key": "B",
-        "text": "VBQPPL"
+        "text": "Văn bản quy phạm pháp luật"
       },
       {
         "key": "C",
-        "text": "Văn bản ADPL hay văn bản cá biệt – cụ thể"
+        "text": "Văn bản áp dụng pháp luật hay văn bản cá biệt – cụ thể"
       },
       {
         "key": "D",
@@ -12469,7 +12469,7 @@
     "sourceNumber": 172,
     "chapterId": "phap-luat",
     "chapterName": "Những vấn đề cơ bản về pháp luật",
-    "prompt": "Bộ trưởng có quyền ban hành những loại VBPL nào:",
+    "prompt": "Bộ trưởng có quyền ban hành những loại văn bản pháp luật nào:",
     "options": [
       {
         "key": "A",
@@ -12537,7 +12537,7 @@
     "sourceNumber": 177,
     "chapterId": "phap-luat",
     "chapterName": "Những vấn đề cơ bản về pháp luật",
-    "prompt": "Văn bản nào có hiệu lực cao nhất trong các văn bản sau của hệ thống VBQPPL Việt Nam:",
+    "prompt": "Văn bản nào có hiệu lực cao nhất trong các văn bản sau của hệ thống văn bản quy phạm pháp luật Việt Nam:",
     "options": [
       {
         "key": "A",
@@ -12851,11 +12851,11 @@
       },
       {
         "key": "B",
-        "text": "Có một hệ thống CQNN từ trung ương đến địa phương"
+        "text": "Có một hệ thống cơ quan nhà nước từ trung ương đến địa phương"
       },
       {
         "key": "C",
-        "text": "Có một HTPL thống nhất; Công dân có một quốc tịch"
+        "text": "Có một hệ thống pháp luật thống nhất; Công dân có một quốc tịch"
       },
       {
         "key": "D",
@@ -12877,7 +12877,7 @@
     "sourceNumber": 193,
     "chapterId": "phap-luat",
     "chapterName": "Những vấn đề cơ bản về pháp luật",
-    "prompt": "Về mặt cấu trúc, mỗi một QPPL:",
+    "prompt": "Về mặt cấu trúc, mỗi một quy phạm pháp luật:",
     "options": [
       {
         "key": "A",
@@ -12949,11 +12949,11 @@
     "options": [
       {
         "key": "A",
-        "text": "Là một tiểu hệ thống lớn nhất của HTPL của một quốc gia"
+        "text": "Là một tiểu hệ thống lớn nhất của hệ thống pháp luật của một quốc gia"
       },
       {
         "key": "B",
-        "text": "Mỗi ngành luật điều chỉnh một lĩnh vực QHXH nhất định có tính đặc thù"
+        "text": "Mỗi ngành luật điều chỉnh một lĩnh vực quan hệ xã hội nhất định có tính đặc thù"
       },
       {
         "key": "C",
@@ -13013,7 +13013,7 @@
     "sourceNumber": 199,
     "chapterId": "nha-nuoc",
     "chapterName": "Những vấn đề cơ bản về Nhà nước và Nhà nước CHXHCN Việt Nam",
-    "prompt": "Cơ sở xã hội, cơ cấu giai cấp của nhà nước XHCN, bao gồm:",
+    "prompt": "Cơ sở xã hội, cơ cấu giai cấp của nhà nước xã hội chủ nghĩa, bao gồm:",
     "options": [
       {
         "key": "A",
@@ -13055,23 +13055,23 @@
       },
       {
         "key": "B",
-        "text": "Chủ tịch UBND tỉnh"
+        "text": "Chủ tịch Ủy ban nhân dân tỉnh"
       },
       {
         "key": "C",
-        "text": "Chủ tịch UBND huyện"
+        "text": "Chủ tịch Ủy ban nhân dân huyện"
       },
       {
         "key": "D",
-        "text": "Chủ tịch UBND xã"
+        "text": "Chủ tịch Ủy ban nhân dân xã"
       }
     ],
     "correctKey": "A",
     "explanation": "Theo Hiến pháp năm 2013 và Luật Quốc tịch Việt Nam, thẩm quyền quyết định cho nhập, cho thôi, trở lại hoặc tước quốc tịch Việt Nam thuộc về Chủ tịch nước.",
     "optionExplanations": {
-      "B": "Chủ tịch UBND cấp tỉnh chỉ thực hiện quản lý hành chính tại địa phương, không có thẩm quyền quyết định về quốc tịch.",
-      "C": "Chủ tịch UBND cấp huyện không có thẩm quyền giải quyết các quyết định nhập, thôi hay tước quốc tịch.",
-      "D": "Chủ tịch UBND cấp xã là cấp hành chính cơ sở, không có thẩm quyền quyết định các vấn đề thuộc chủ quyền quốc tịch."
+      "B": "Chủ tịch Ủy ban nhân dân cấp tỉnh chỉ thực hiện quản lý hành chính tại địa phương, không có thẩm quyền quyết định về quốc tịch.",
+      "C": "Chủ tịch Ủy ban nhân dân cấp huyện không có thẩm quyền giải quyết các quyết định nhập, thôi hay tước quốc tịch.",
+      "D": "Chủ tịch Ủy ban nhân dân cấp xã là cấp hành chính cơ sở, không có thẩm quyền quyết định các vấn đề thuộc chủ quyền quốc tịch."
     },
     "active": true,
     "exclusionReason": null
@@ -13115,7 +13115,7 @@
     "sourceNumber": 202,
     "chapterId": "phap-luat",
     "chapterName": "Những vấn đề cơ bản về pháp luật",
-    "prompt": "Các quyết định ADPL được ban hành:",
+    "prompt": "Các quyết định áp dụng pháp luật được ban hành:",
     "options": [
       {
         "key": "A",
@@ -13173,7 +13173,7 @@
     "optionExplanations": {
       "B": "Vũng Tàu và Nha Trang là các thành phố thuộc tỉnh, cấp hành chính thấp hơn so với Cần Thơ, Hải Phòng và Đà Nẵng.",
       "C": "Huế là thành phố trực thuộc trung ương, cao hơn một cấp hành chính so với các thành phố thuộc tỉnh như Nha Trang, Vinh, Đà Lạt, Biên Hòa.",
-      "D": "Nha Trang là thành phố thuộc tỉnh, không cùng cấp hành chính với các thành phố trực thuộc trung ương như TP.HCM, Hà Nội, Đà Nẵng."
+      "D": "Nha Trang là thành phố thuộc tỉnh, không cùng cấp hành chính với các thành phố trực thuộc trung ương như Thành phố Hồ Chí Minh, Hà Nội, Đà Nẵng."
     },
     "active": true,
     "exclusionReason": null
@@ -13183,7 +13183,7 @@
     "sourceNumber": 207,
     "chapterId": "nha-nuoc",
     "chapterName": "Những vấn đề cơ bản về Nhà nước và Nhà nước CHXHCN Việt Nam",
-    "prompt": "Cơ quan nào là CQNN:",
+    "prompt": "Cơ quan nào là cơ quan nhà nước:",
     "options": [
       {
         "key": "A",
@@ -13251,7 +13251,7 @@
     "sourceNumber": 211,
     "chapterId": "nha-nuoc",
     "chapterName": "Những vấn đề cơ bản về Nhà nước và Nhà nước CHXHCN Việt Nam",
-    "prompt": "Nhà nước nào sau đây không phải là nhà nước XHCN:",
+    "prompt": "Nhà nước nào sau đây không phải là nhà nước xã hội chủ nghĩa:",
     "options": [
       {
         "key": "A",
@@ -13335,7 +13335,7 @@
       },
       {
         "key": "D",
-        "text": "Một HTPL"
+        "text": "Một hệ thống pháp luật"
       }
     ],
     "correctKey": "C",
@@ -13357,7 +13357,7 @@
     "options": [
       {
         "key": "A",
-        "text": "Nhà nước XHCN"
+        "text": "Nhà nước xã hội chủ nghĩa"
       },
       {
         "key": "B",
@@ -13527,7 +13527,7 @@
     "options": [
       {
         "key": "A",
-        "text": "Kiểu nhà nước XHCN; Kiểu nhà nước tư sản"
+        "text": "Kiểu nhà nước xã hội chủ nghĩa; Kiểu nhà nước tư sản"
       },
       {
         "key": "B",
@@ -13543,11 +13543,11 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Trong lý luận nhà nước và pháp luật, phương pháp cai trị dân chủ thể hiện rõ nét ở kiểu nhà nước tư sản và nhà nước XHCN thông qua bầu cử, nghị viện và các quyền tự do dân chủ được pháp luật ghi nhận.",
+    "explanation": "Trong lý luận nhà nước và pháp luật, phương pháp cai trị dân chủ thể hiện rõ nét ở kiểu nhà nước tư sản và nhà nước xã hội chủ nghĩa thông qua bầu cử, nghị viện và các quyền tự do dân chủ được pháp luật ghi nhận.",
     "optionExplanations": {
       "B": "Nhà nước phong kiến tổ chức quyền lực tập trung vào vua chúa và giai cấp địa chủ, chủ yếu áp dụng phương pháp cai trị độc tài, chuyên chế.",
       "C": "Nhà nước chủ nô về cơ bản sử dụng phương pháp cai trị bạo lực, cưỡng chế trực tiếp đối với nô lệ và tầng lớp bị trị.",
-      "D": "Không thể gộp cả nhà nước phong kiến và chủ nô vào nhóm áp dụng phổ biến phương pháp cai trị dân chủ như nhà nước tư sản và XHCN."
+      "D": "Không thể gộp cả nhà nước phong kiến và chủ nô vào nhóm áp dụng phổ biến phương pháp cai trị dân chủ như nhà nước tư sản và xã hội chủ nghĩa."
     },
     "active": true,
     "exclusionReason": null
@@ -13577,9 +13577,9 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Xã hội loài người trải qua 5 hình thái kinh tế - xã hội, nhưng hình thái công xã nguyên thủy chưa có giai cấp và nhà nước nên chỉ tương ứng với 4 kiểu nhà nước: chủ nô, phong kiến, tư sản và XHCN.",
+    "explanation": "Xã hội loài người trải qua 5 hình thái kinh tế - xã hội, nhưng hình thái công xã nguyên thủy chưa có giai cấp và nhà nước nên chỉ tương ứng với 4 kiểu nhà nước: chủ nô, phong kiến, tư sản và xã hội chủ nghĩa.",
     "optionExplanations": {
-      "A": "Con số 3 kiểu nhà nước là thiếu vì lịch sử xã hội có giai cấp đã tồn tại đủ bốn kiểu nhà nước gắn với bốn hình thái kinh tế - xã hội có đối kháng giai cấp và quá độ lên CNXH.",
+      "A": "Con số 3 kiểu nhà nước là thiếu vì lịch sử xã hội có giai cấp đã tồn tại đủ bốn kiểu nhà nước gắn với bốn hình thái kinh tế - xã hội có đối kháng giai cấp và quá độ lên chủ nghĩa xã hội.",
       "C": "Hình thái cộng sản nguyên thủy không có nhà nước nên không tương ứng với 5 kiểu nhà nước.",
       "D": "Không có đến 6 kiểu nhà nước trong phân loại của học thuyết Mác - Lênin về 5 hình thái kinh tế - xã hội."
     },
@@ -13591,7 +13591,7 @@
     "sourceNumber": 230,
     "chapterId": "nha-nuoc",
     "chapterName": "Những vấn đề cơ bản về Nhà nước và Nhà nước CHXHCN Việt Nam",
-    "prompt": "Cơ quan hành chính có tên gọi là “Sở” là CQNN thuộc cấp nào:",
+    "prompt": "Cơ quan hành chính có tên gọi là “Sở” là cơ quan nhà nước thuộc cấp nào:",
     "options": [
       {
         "key": "A",
@@ -13611,10 +13611,10 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Sở là cơ quan chuyên môn thuộc Ủy ban nhân dân cấp tỉnh (tỉnh, thành phố trực thuộc trung ương), thực hiện chức năng tham mưu, giúp UBND cấp tỉnh quản lý nhà nước về ngành, lĩnh vực tại địa phương.",
+    "explanation": "Sở là cơ quan chuyên môn thuộc Ủy ban nhân dân cấp tỉnh (tỉnh, thành phố trực thuộc trung ương), thực hiện chức năng tham mưu, giúp Ủy ban nhân dân cấp tỉnh quản lý nhà nước về ngành, lĩnh vực tại địa phương.",
     "optionExplanations": {
       "A": "Cơ quan hành chính chuyên môn ở cấp trung ương là các Bộ và cơ quan ngang Bộ, không gọi là Sở.",
-      "C": "Cơ quan chuyên môn thuộc UBND cấp huyện có tên gọi là Phòng hoặc ban tương đương, không phải Sở.",
+      "C": "Cơ quan chuyên môn thuộc Ủy ban nhân dân cấp huyện có tên gọi là Phòng hoặc ban tương đương, không phải Sở.",
       "D": "Tên gọi Sở chỉ áp dụng cho cơ quan chuyên môn ở cấp tỉnh, không dùng chung cho cấp trung ương và cấp huyện."
     },
     "active": true,
@@ -13625,7 +13625,7 @@
     "sourceNumber": 231,
     "chapterId": "nha-nuoc",
     "chapterName": "Những vấn đề cơ bản về Nhà nước và Nhà nước CHXHCN Việt Nam",
-    "prompt": "Cơ quan nào không phải là cơ quan ngang bộ của Nhà nước CHXHCN Việt Nam hiện nay:",
+    "prompt": "Cơ quan nào không phải là cơ quan ngang bộ của Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam hiện nay:",
     "options": [
       {
         "key": "A",
@@ -13671,7 +13671,7 @@
       },
       {
         "key": "C",
-        "text": "VBQPPL"
+        "text": "Văn bản quy phạm pháp luật"
       },
       {
         "key": "D",
@@ -13693,15 +13693,15 @@
     "sourceNumber": 234,
     "chapterId": "nha-nuoc",
     "chapterName": "Những vấn đề cơ bản về Nhà nước và Nhà nước CHXHCN Việt Nam",
-    "prompt": "Tổ chức bộ máy Nhà nước CHXHCN Việt Nam, theo nguyên tắc nào:",
+    "prompt": "Tổ chức bộ máy Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam, theo nguyên tắc nào:",
     "options": [
       {
         "key": "A",
-        "text": "Tập trung dân chủ; Pháp chế XHCN; Đảm bảo sự lãnh đạo của ĐCS"
+        "text": "Tập trung dân chủ; Pháp chế xã hội chủ nghĩa; Đảm bảo sự lãnh đạo của Đảng Cộng sản"
       },
       {
         "key": "B",
-        "text": "Quyền lực nhà nước là thống nhất những có sự phân công và phối hợp giữa các CQNN trong việc thực hiện các quyền lập pháp, hành pháp, tư pháp."
+        "text": "Quyền lực nhà nước là thống nhất những có sự phân công và phối hợp giữa các cơ quan nhà nước trong việc thực hiện các quyền lập pháp, hành pháp, tư pháp."
       },
       {
         "key": "C",
@@ -13713,7 +13713,7 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Bộ máy Nhà nước CHXHCN Việt Nam được tổ chức và hoạt động dựa trên hệ thống nguyên tắc hiến định gồm: Đảng lãnh đạo, tập trung dân chủ, pháp chế XHCN, quyền lực thống nhất có phân công phối hợp và bảo đảm sự tham gia của nhân dân.",
+    "explanation": "Bộ máy Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam được tổ chức và hoạt động dựa trên hệ thống nguyên tắc hiến định gồm: Đảng lãnh đạo, tập trung dân chủ, pháp chế xã hội chủ nghĩa, quyền lực thống nhất có phân công phối hợp và bảo đảm sự tham gia của nhân dân.",
     "optionExplanations": {
       "A": "Nhóm nguyên tắc này đúng nhưng chưa đầy đủ vì còn thiếu nguyên tắc thống nhất quyền lực và sự tham gia của nhân dân.",
       "B": "Nguyên tắc tổ chức quyền lực nhà nước thống nhất mới chỉ là một trong các nguyên tắc hiến định, chưa bao quát hết.",
@@ -13731,15 +13731,15 @@
     "options": [
       {
         "key": "A",
-        "text": "Quy định về NLPL của công dân"
+        "text": "Quy định về năng lực pháp luật của công dân"
       },
       {
         "key": "B",
-        "text": "Quy định về NLHV của công dân"
+        "text": "Quy định về năng lực hành vi của công dân"
       },
       {
         "key": "C",
-        "text": "Quy định về NLPL và NLHV của công dân"
+        "text": "Quy định về năng lực pháp luật và năng lực hành vi của công dân"
       },
       {
         "key": "D",
@@ -13795,11 +13795,11 @@
     "sourceNumber": 241,
     "chapterId": "phap-luat",
     "chapterName": "Những vấn đề cơ bản về pháp luật",
-    "prompt": "Phần giả định của QPPL là:",
+    "prompt": "Phần giả định của quy phạm pháp luật là:",
     "options": [
       {
         "key": "A",
-        "text": "Quy tắc xử sự thể hiện ý chí của nhà nước mà mọi người phải thi hành khi xuất hiện những điều kiện mà QPPL đã dự kiến trước."
+        "text": "Quy tắc xử sự thể hiện ý chí của nhà nước mà mọi người phải thi hành khi xuất hiện những điều kiện mà quy phạm pháp luật đã dự kiến trước."
       },
       {
         "key": "B",
@@ -13807,7 +13807,7 @@
       },
       {
         "key": "C",
-        "text": "Nêu lên đặc điểm, thời gian, chủ thể, tình huống, điều kiện, hoàn cảnh có thể xảy ra trong thực tế, là môi trường tác động của QPPL."
+        "text": "Nêu lên đặc điểm, thời gian, chủ thể, tình huống, điều kiện, hoàn cảnh có thể xảy ra trong thực tế, là môi trường tác động của quy phạm pháp luật."
       },
       {
         "key": "D",
@@ -13829,19 +13829,19 @@
     "sourceNumber": 242,
     "chapterId": "quan-he-phap-luat",
     "chapterName": "Quan hệ pháp luật",
-    "prompt": "Người nghiện ma túy hoặc các chất kích khác bị hạn chế NLHV dân sự, khi:",
+    "prompt": "Người nghiện ma túy hoặc các chất kích khác bị hạn chế năng lực hành vi dân sự, khi:",
     "options": [
       {
         "key": "A",
-        "text": "Bị công an hạn chế NLHV dân sự"
+        "text": "Bị công an hạn chế năng lực hành vi dân sự"
       },
       {
         "key": "B",
-        "text": "Bị tòa án tuyên bố hạn chế NLHV dân sự"
+        "text": "Bị tòa án tuyên bố hạn chế năng lực hành vi dân sự"
       },
       {
         "key": "C",
-        "text": "Bị viện kiểm sát hạn chế NLHV dân sự"
+        "text": "Bị viện kiểm sát hạn chế năng lực hành vi dân sự"
       },
       {
         "key": "D",
@@ -13867,7 +13867,7 @@
     "options": [
       {
         "key": "A",
-        "text": "Nhà nước XHCN"
+        "text": "Nhà nước xã hội chủ nghĩa"
       },
       {
         "key": "B",
@@ -13885,7 +13885,7 @@
     "correctKey": "B",
     "explanation": "Nguyên tắc tam quyền phân lập (phân chia độc lập và kiềm chế đối trọng giữa lập pháp, hành pháp, tư pháp) là nguyên tắc tổ chức bộ máy nhà nước đặc trưng của kiểu nhà nước tư sản.",
     "optionExplanations": {
-      "A": "Nhà nước XHCN tổ chức quyền lực theo nguyên tắc tập trung dân chủ và quyền lực nhà nước là thống nhất, có sự phân công, phối hợp, kiểm soát.",
+      "A": "Nhà nước xã hội chủ nghĩa tổ chức quyền lực theo nguyên tắc tập trung dân chủ và quyền lực nhà nước là thống nhất, có sự phân công, phối hợp, kiểm soát.",
       "C": "Nhà nước phong kiến tổ chức theo chế độ quân chủ tập quyền hoặc phân quyền cát cứ, không áp dụng tam quyền phân lập.",
       "D": "Nhà nước chủ nô chưa hình thành nguyên tắc phân chia quyền lực lập pháp, hành pháp, tư pháp theo học thuyết tam quyền phân lập."
     },
@@ -13909,7 +13909,7 @@
       },
       {
         "key": "C",
-        "text": "Quy phạm đạo đức; Quy phạm tập quán; Quy phạm tôn giáo; Quy phạm của các TCXH"
+        "text": "Quy phạm đạo đức; Quy phạm tập quán; Quy phạm tôn giáo; Quy phạm của các tổ chức xã hội"
       },
       {
         "key": "D",
@@ -13931,7 +13931,7 @@
     "sourceNumber": 245,
     "chapterId": "quan-he-phap-luat",
     "chapterName": "Quan hệ pháp luật",
-    "prompt": "Xét về độ tuổi, người không có NLHV dân sự là người:",
+    "prompt": "Xét về độ tuổi, người không có năng lực hành vi dân sự là người:",
     "options": [
       {
         "key": "A",
@@ -13965,7 +13965,7 @@
     "sourceNumber": 246,
     "chapterId": "quan-he-phap-luat",
     "chapterName": "Quan hệ pháp luật",
-    "prompt": "Điều kiện để trở thành chủ thể của QHPL:",
+    "prompt": "Điều kiện để trở thành chủ thể của quan hệ pháp luật:",
     "options": [
       {
         "key": "A",
@@ -13973,11 +13973,11 @@
       },
       {
         "key": "B",
-        "text": "Có NLPL."
+        "text": "Có năng lực pháp luật."
       },
       {
         "key": "C",
-        "text": "Có NLHV."
+        "text": "Có năng lực hành vi."
       },
       {
         "key": "D",
@@ -14037,7 +14037,7 @@
     "options": [
       {
         "key": "A",
-        "text": "QPPL"
+        "text": "Quy phạm pháp luật"
       },
       {
         "key": "B",
@@ -14101,7 +14101,7 @@
     "sourceNumber": 250,
     "chapterId": "phap-luat",
     "chapterName": "Những vấn đề cơ bản về pháp luật",
-    "prompt": "Các phương thức thể hiện của pháp luật QPPL:",
+    "prompt": "Các phương thức thể hiện của pháp luật quy phạm pháp luật:",
     "options": [
       {
         "key": "A",
@@ -14169,19 +14169,19 @@
     "sourceNumber": 252,
     "chapterId": "phap-luat",
     "chapterName": "Những vấn đề cơ bản về pháp luật",
-    "prompt": "Ai có quyền tiến hành hoạt động ADPL:",
+    "prompt": "Ai có quyền tiến hành hoạt động áp dụng pháp luật:",
     "options": [
       {
         "key": "A",
-        "text": "Cá nhân; TCXH và doanh nghiệp"
+        "text": "Cá nhân; Tổ chức xã hội và doanh nghiệp"
       },
       {
         "key": "B",
-        "text": "CQNN và người có thẩm quyền"
+        "text": "Cơ quan nhà nước và người có thẩm quyền"
       },
       {
         "key": "C",
-        "text": "TCXH khi được nhà nước trao quyền"
+        "text": "Tổ chức xã hội khi được nhà nước trao quyền"
       },
       {
         "key": "D",
@@ -14203,7 +14203,7 @@
     "sourceNumber": 253,
     "chapterId": "phap-luat",
     "chapterName": "Những vấn đề cơ bản về pháp luật",
-    "prompt": "Tính chất của hoạt động ADPL:",
+    "prompt": "Tính chất của hoạt động áp dụng pháp luật:",
     "options": [
       {
         "key": "A",
@@ -14257,7 +14257,7 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Tùy theo tính chất và mức độ nguy hiểm cho xã hội, hành vi gây rối trật tự công cộng có thể bị xử phạt vi phạm hành chính hoặc bị truy cứu trách nhiệm hình sự theo Điều 318 BLHS 2015, chứ không đồng thời là cả hai cho một hành vi.",
+    "explanation": "Tùy theo tính chất và mức độ nguy hiểm cho xã hội, hành vi gây rối trật tự công cộng có thể bị xử phạt vi phạm hành chính hoặc bị truy cứu trách nhiệm hình sự theo Điều 318 Bộ luật Hình sự 2015, chứ không đồng thời là cả hai cho một hành vi.",
     "optionExplanations": {
       "A": "Nếu gây ảnh hưởng xấu đến an ninh, trật tự, an toàn xã hội hoặc đã bị xử phạt hành chính mà tái phạm thì hành vi này cấu thành tội phạm hình sự, không chỉ dừng ở vi phạm hành chính.",
       "B": "Không phải mọi hành vi gây rối trật tự công cộng đều bị xử lý hình sự; những trường hợp ít nghiêm trọng chỉ là vi phạm hành chính.",
@@ -14271,7 +14271,7 @@
     "sourceNumber": 256,
     "chapterId": "phap-luat",
     "chapterName": "Những vấn đề cơ bản về pháp luật",
-    "prompt": "Chủ tịch nước có quyền ban hành những loại VBPL nào:",
+    "prompt": "Chủ tịch nước có quyền ban hành những loại văn bản pháp luật nào:",
     "options": [
       {
         "key": "A",
@@ -14305,7 +14305,7 @@
     "sourceNumber": 257,
     "chapterId": "phap-luat",
     "chapterName": "Những vấn đề cơ bản về pháp luật",
-    "prompt": "Chính phủ có quyền ban hành những loại VBPL nào:",
+    "prompt": "Chính phủ có quyền ban hành những loại văn bản pháp luật nào:",
     "options": [
       {
         "key": "A",
@@ -14329,7 +14329,7 @@
     "optionExplanations": {
       "A": "Luật do Quốc hội ban hành, còn Pháp lệnh do Ủy ban Thường vụ Quốc hội ban hành, không thuộc thẩm quyền của Chính phủ.",
       "B": "Chính phủ không có thẩm quyền ban hành Pháp lệnh.",
-      "D": "Quyết định là văn bản thuộc thẩm quyền ban hành của Thủ tướng Chính phủ (hoặc Chủ tịch nước, UBND), không phải của tập thể Chính phủ."
+      "D": "Quyết định là văn bản thuộc thẩm quyền ban hành của Thủ tướng Chính phủ (hoặc Chủ tịch nước, Ủy ban nhân dân), không phải của tập thể Chính phủ."
     },
     "active": true,
     "exclusionReason": null
@@ -14373,7 +14373,7 @@
     "sourceNumber": 260,
     "chapterId": "phap-luat",
     "chapterName": "Những vấn đề cơ bản về pháp luật",
-    "prompt": "Hiệu lực của VBQPPL bao gồm:",
+    "prompt": "Hiệu lực của văn bản quy phạm pháp luật bao gồm:",
     "options": [
       {
         "key": "A",
@@ -14411,15 +14411,15 @@
     "options": [
       {
         "key": "A",
-        "text": "Thực hiện các QPPL cho phép."
+        "text": "Thực hiện các quy phạm pháp luật cho phép."
       },
       {
         "key": "B",
-        "text": "Thực hiện các QPPL bắt buộc."
+        "text": "Thực hiện các quy phạm pháp luật bắt buộc."
       },
       {
         "key": "C",
-        "text": "Thực hiện các QPPL cấm đoán."
+        "text": "Thực hiện các quy phạm pháp luật cấm đoán."
       },
       {
         "key": "D",
@@ -14475,7 +14475,7 @@
     "sourceNumber": 265,
     "chapterId": "phap-luat",
     "chapterName": "Những vấn đề cơ bản về pháp luật",
-    "prompt": "Đặc điểm của VBPL cụ thể - cá biệt là:",
+    "prompt": "Đặc điểm của văn bản pháp luật cụ thể - cá biệt là:",
     "options": [
       {
         "key": "A",
@@ -14509,7 +14509,7 @@
     "sourceNumber": 267,
     "chapterId": "he-thong-phap-luat",
     "chapterName": "Hệ thống pháp luật Việt Nam",
-    "prompt": "Đâu là ngành luật trong HTPL Việt Nam",
+    "prompt": "Đâu là ngành luật trong hệ thống pháp luật Việt Nam",
     "options": [
       {
         "key": "A",
@@ -14781,19 +14781,19 @@
     "sourceNumber": 276,
     "chapterId": "phap-luat",
     "chapterName": "Những vấn đề cơ bản về pháp luật",
-    "prompt": "Các chủ thể có quyền thực hiện hình thức ADPL:",
+    "prompt": "Các chủ thể có quyền thực hiện hình thức áp dụng pháp luật:",
     "options": [
       {
         "key": "A",
-        "text": "CQNN và người có thẩm quyền"
+        "text": "Cơ quan nhà nước và người có thẩm quyền"
       },
       {
         "key": "B",
-        "text": "Cá nhân; TCXH"
+        "text": "Cá nhân; Tổ chức xã hội"
       },
       {
         "key": "C",
-        "text": "TCXH khi được nhà nước trao quyền"
+        "text": "Tổ chức xã hội khi được nhà nước trao quyền"
       },
       {
         "key": "D",
@@ -14823,7 +14823,7 @@
       },
       {
         "key": "B",
-        "text": "Có hai hệ thống CQNN; Có hai HTPL"
+        "text": "Có hai hệ thống cơ quan nhà nước; Có hai hệ thống pháp luật"
       },
       {
         "key": "C",
@@ -14849,7 +14849,7 @@
     "sourceNumber": 279,
     "chapterId": "he-thong-phap-luat",
     "chapterName": "Hệ thống pháp luật Việt Nam",
-    "prompt": "Phần tử cấu thành nhỏ nhất của HTPL:",
+    "prompt": "Phần tử cấu thành nhỏ nhất của hệ thống pháp luật:",
     "options": [
       {
         "key": "A",
@@ -14861,7 +14861,7 @@
       },
       {
         "key": "C",
-        "text": "QPPL"
+        "text": "Quy phạm pháp luật"
       },
       {
         "key": "D",
@@ -14907,7 +14907,7 @@
     "optionExplanations": {
       "A": "Chế độ sở hữu đối với tư liệu sản xuất và nô lệ là cơ sở kinh tế của nhà nước chủ nô.",
       "B": "Chế độ sở hữu tư liệu sản xuất chủ yếu là ruộng đất là cơ sở kinh tế của nhà nước phong kiến.",
-      "D": "Quan hệ sản xuất dựa trên chế độ công hữu về tư liệu sản xuất là cơ sở kinh tế của nhà nước XHCN."
+      "D": "Quan hệ sản xuất dựa trên chế độ công hữu về tư liệu sản xuất là cơ sở kinh tế của nhà nước xã hội chủ nghĩa."
     },
     "active": true,
     "exclusionReason": null
@@ -14941,7 +14941,7 @@
     "optionExplanations": {
       "B": "Địa chủ và nông dân là hai giai cấp cơ bản của xã hội phong kiến, không phải xã hội chiếm hữu nô lệ.",
       "C": "Tư sản và vô sản là hai giai cấp cơ bản trong xã hội tư bản chủ nghĩa.",
-      "D": "Giai cấp công nhân lãnh đạo nhà nước và xã hội là cơ sở xã hội của nhà nước XHCN."
+      "D": "Giai cấp công nhân lãnh đạo nhà nước và xã hội là cơ sở xã hội của nhà nước xã hội chủ nghĩa."
     },
     "active": true,
     "exclusionReason": null
@@ -14985,7 +14985,7 @@
     "sourceNumber": 287,
     "chapterId": "phap-luat",
     "chapterName": "Những vấn đề cơ bản về pháp luật",
-    "prompt": "Các quyết định ADPL có thể được ban hành bằng hình thức:",
+    "prompt": "Các quyết định áp dụng pháp luật có thể được ban hành bằng hình thức:",
     "options": [
       {
         "key": "A",
@@ -15155,7 +15155,7 @@
     "sourceNumber": 298,
     "chapterId": "nha-nuoc",
     "chapterName": "Những vấn đề cơ bản về Nhà nước và Nhà nước CHXHCN Việt Nam",
-    "prompt": "Nước nào sau đây không phải là nhà nước XHCN:",
+    "prompt": "Nước nào sau đây không phải là nhà nước xã hội chủ nghĩa:",
     "options": [
       {
         "key": "A",
@@ -15177,9 +15177,9 @@
     "correctKey": "A",
     "explanation": "Liên bang Nga hiện nay là nhà nước theo chế độ cộng hòa bán tổng thống, không phải là nhà nước xã hội chủ nghĩa.",
     "optionExplanations": {
-      "B": "Cộng hòa Dân chủ Nhân dân Lào là một trong những nhà nước XHCN hiện nay.",
-      "C": "Cộng hòa Cuba là nhà nước XHCN.",
-      "D": "Cộng hòa Dân chủ Nhân dân Triều Tiên được xếp vào nhóm nhà nước theo định hướng/mô hình XHCN trong phân loại truyền thống."
+      "B": "Cộng hòa Dân chủ Nhân dân Lào là một trong những nhà nước xã hội chủ nghĩa hiện nay.",
+      "C": "Cộng hòa Cuba là nhà nước xã hội chủ nghĩa.",
+      "D": "Cộng hòa Dân chủ Nhân dân Triều Tiên được xếp vào nhóm nhà nước theo định hướng/mô hình xã hội chủ nghĩa trong phân loại truyền thống."
     },
     "active": true,
     "exclusionReason": null
@@ -15189,7 +15189,7 @@
     "sourceNumber": 299,
     "chapterId": "nha-nuoc",
     "chapterName": "Những vấn đề cơ bản về Nhà nước và Nhà nước CHXHCN Việt Nam",
-    "prompt": "Theo quy định của Hiến pháp 1992 của nước CHXHCN Việt Nam, Quốc hội, Chính phủ, Chủ tịch nước có nhiệm kỳ:",
+    "prompt": "Theo quy định của Hiến pháp 1992 của nước Cộng hòa xã hội chủ nghĩa Việt Nam, Quốc hội, Chính phủ, Chủ tịch nước có nhiệm kỳ:",
     "options": [
       {
         "key": "A",
@@ -15341,15 +15341,15 @@
       },
       {
         "key": "D",
-        "text": "Nhà nước XHCN, nhà nước tư sản, nhà nước phong kiến và nhà nước chủ nô"
+        "text": "Nhà nước xã hội chủ nghĩa, nhà nước tư sản, nhà nước phong kiến và nhà nước chủ nô"
       }
     ],
     "correctKey": "D",
-    "explanation": "Cưỡng chế là thuộc tính gắn liền với quyền lực nhà nước; do đó mọi kiểu nhà nước (chủ nô, phong kiến, tư sản, XHCN) đều phải sử dụng phương pháp cưỡng chế ở mức độ phù hợp để quản lý xã hội.",
+    "explanation": "Cưỡng chế là thuộc tính gắn liền với quyền lực nhà nước; do đó mọi kiểu nhà nước (chủ nô, phong kiến, tư sản, xã hội chủ nghĩa) đều phải sử dụng phương pháp cưỡng chế ở mức độ phù hợp để quản lý xã hội.",
     "optionExplanations": {
       "A": "Không chỉ nhà nước chủ nô mà các kiểu nhà nước ra đời sau cũng đều sử dụng cưỡng chế.",
-      "B": "Nhà nước tư sản và nhà nước XHCN vẫn sử dụng cưỡng chế nhà nước đối với hành vi vi phạm pháp luật.",
-      "C": "Nhà nước XHCN tuy coi trọng thuyết phục, giáo dục nhưng vẫn sử dụng phương pháp cưỡng chế đối với tội phạm và vi phạm pháp luật."
+      "B": "Nhà nước tư sản và nhà nước xã hội chủ nghĩa vẫn sử dụng cưỡng chế nhà nước đối với hành vi vi phạm pháp luật.",
+      "C": "Nhà nước xã hội chủ nghĩa tuy coi trọng thuyết phục, giáo dục nhưng vẫn sử dụng phương pháp cưỡng chế đối với tội phạm và vi phạm pháp luật."
     },
     "active": true,
     "exclusionReason": null
@@ -15393,7 +15393,7 @@
     "sourceNumber": 312,
     "chapterId": "nha-nuoc",
     "chapterName": "Những vấn đề cơ bản về Nhà nước và Nhà nước CHXHCN Việt Nam",
-    "prompt": "Chế độ sở hữu đất đai củaNhà nước CHXHCN Việt Nam là:",
+    "prompt": "Chế độ sở hữu đất đai củaNhà nước Cộng hòa xã hội chủ nghĩa Việt Nam là:",
     "options": [
       {
         "key": "A",
@@ -15495,11 +15495,11 @@
     "sourceNumber": 320,
     "chapterId": "phap-luat",
     "chapterName": "Những vấn đề cơ bản về pháp luật",
-    "prompt": "Phần quy định của QPPL:",
+    "prompt": "Phần quy định của quy phạm pháp luật:",
     "options": [
       {
         "key": "A",
-        "text": "Là quy tắc xử sự mà mọi người phải thi hành khi xuất hiện những điều kiện mà QPPL đã dự kiến trước."
+        "text": "Là quy tắc xử sự mà mọi người phải thi hành khi xuất hiện những điều kiện mà quy phạm pháp luật đã dự kiến trước."
       },
       {
         "key": "B",
@@ -15563,15 +15563,15 @@
     "sourceNumber": 327,
     "chapterId": "quan-he-phap-luat",
     "chapterName": "Quan hệ pháp luật",
-    "prompt": "Điều kiện để một tổ chức tham gia vào một QHPL cụ thể:",
+    "prompt": "Điều kiện để một tổ chức tham gia vào một quan hệ pháp luật cụ thể:",
     "options": [
       {
         "key": "A",
-        "text": "Chỉ cần có NLPL"
+        "text": "Chỉ cần có năng lực pháp luật"
       },
       {
         "key": "B",
-        "text": "Chỉ cần có NLHV"
+        "text": "Chỉ cần có năng lực hành vi"
       },
       {
         "key": "C",
@@ -15631,15 +15631,15 @@
     "sourceNumber": 331,
     "chapterId": "phap-luat",
     "chapterName": "Những vấn đề cơ bản về pháp luật",
-    "prompt": "Theo HTPL châu Âu lục địa, khẳng định nào là đúng:",
+    "prompt": "Theo hệ thống pháp luật châu Âu lục địa, khẳng định nào là đúng:",
     "options": [
       {
         "key": "A",
-        "text": "Công pháp là lĩnh vực pháp luật điều chỉnh những QHXH liên quan tới lợi ích công cộng, lợi ích nhà nước"
+        "text": "Công pháp là lĩnh vực pháp luật điều chỉnh những quan hệ xã hội liên quan tới lợi ích công cộng, lợi ích nhà nước"
       },
       {
         "key": "B",
-        "text": "Công pháp là lĩnh vực pháp luật vừa chỉnh những QHXH liên quan tới lợi ích công cộng, lợi ích nhà nước, vừa điều chỉnh những QHXH liên quan tới lợi ích của cá nhân, tổ chức."
+        "text": "Công pháp là lĩnh vực pháp luật vừa chỉnh những quan hệ xã hội liên quan tới lợi ích công cộng, lợi ích nhà nước, vừa điều chỉnh những quan hệ xã hội liên quan tới lợi ích của cá nhân, tổ chức."
       },
       {
         "key": "C",
@@ -15665,7 +15665,7 @@
     "sourceNumber": 333,
     "chapterId": "phap-luat",
     "chapterName": "Những vấn đề cơ bản về pháp luật",
-    "prompt": "Mỗi QPPL:",
+    "prompt": "Mỗi quy phạm pháp luật:",
     "options": [
       {
         "key": "A",
@@ -15699,7 +15699,7 @@
     "sourceNumber": 334,
     "chapterId": "phap-luat",
     "chapterName": "Những vấn đề cơ bản về pháp luật",
-    "prompt": "Quy phạm nào có chức năng điều chỉnh các QHXH:",
+    "prompt": "Quy phạm nào có chức năng điều chỉnh các quan hệ xã hội:",
     "options": [
       {
         "key": "A",
@@ -15733,19 +15733,19 @@
     "sourceNumber": 336,
     "chapterId": "quan-he-phap-luat",
     "chapterName": "Quan hệ pháp luật",
-    "prompt": "SKPL có thể:",
+    "prompt": "Sự kiện pháp lý có thể:",
     "options": [
       {
         "key": "A",
-        "text": "Làm phát sinh một QHPL cụ thể"
+        "text": "Làm phát sinh một quan hệ pháp luật cụ thể"
       },
       {
         "key": "B",
-        "text": "Làm thay đổi một QHPL cụ thể"
+        "text": "Làm thay đổi một quan hệ pháp luật cụ thể"
       },
       {
         "key": "C",
-        "text": "Làm chấm dứt một QHPL cụ thể"
+        "text": "Làm chấm dứt một quan hệ pháp luật cụ thể"
       },
       {
         "key": "D",
@@ -15835,11 +15835,11 @@
     "sourceNumber": 342,
     "chapterId": "phap-luat",
     "chapterName": "Những vấn đề cơ bản về pháp luật",
-    "prompt": "Loại nguồn được công nhận trong hệ thống VBPL Việt Nam:",
+    "prompt": "Loại nguồn được công nhận trong hệ thống văn bản pháp luật Việt Nam:",
     "options": [
       {
         "key": "A",
-        "text": "VBPL"
+        "text": "Văn bản pháp luật"
       },
       {
         "key": "B",
@@ -15855,7 +15855,7 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Hệ thống pháp luật Việt Nam hiện nay công nhận cả ba loại nguồn cơ bản là văn bản quy phạm pháp luật (nguồn chủ yếu), tập quán pháp (như Điều 5 BLDS 2015) và tiền lệ pháp dưới hình thức án lệ.",
+    "explanation": "Hệ thống pháp luật Việt Nam hiện nay công nhận cả ba loại nguồn cơ bản là văn bản quy phạm pháp luật (nguồn chủ yếu), tập quán pháp (như Điều 5 Bộ luật Dân sự 2015) và tiền lệ pháp dưới hình thức án lệ.",
     "optionExplanations": {
       "A": "Văn bản pháp luật là nguồn chủ yếu nhưng không phải loại nguồn duy nhất được công nhận tại Việt Nam.",
       "B": "Tập quán pháp được công nhận bổ trợ trong trường hợp pháp luật không quy định nhưng chưa phải nguồn duy nhất.",
@@ -15903,7 +15903,7 @@
     "sourceNumber": 346,
     "chapterId": "phap-luat",
     "chapterName": "Những vấn đề cơ bản về pháp luật",
-    "prompt": "Đối với các quy phạm xã hội không phải là QPPL, các chủ thể có phải tuân thủ không khi xử sự theo các quy phạm đó:",
+    "prompt": "Đối với các quy phạm xã hội không phải là quy phạm pháp luật, các chủ thể có phải tuân thủ không khi xử sự theo các quy phạm đó:",
     "options": [
       {
         "key": "A",
@@ -15971,7 +15971,7 @@
     "sourceNumber": 353,
     "chapterId": "quan-he-phap-luat",
     "chapterName": "Quan hệ pháp luật",
-    "prompt": "Người bị hạn chế NLHV dân sự là người nghiện ma túy, nghiện các chất kích thích khác:",
+    "prompt": "Người bị hạn chế năng lực hành vi dân sự là người nghiện ma túy, nghiện các chất kích thích khác:",
     "options": [
       {
         "key": "A",
@@ -15979,11 +15979,11 @@
       },
       {
         "key": "B",
-        "text": "Dẫn đến phá tán tài sản của gia đình thì theo yêu cầu của người có quyền, lợi ích liên quan, cơ quan, tổ chức hữu quan, Tòa án có thể ra quyết định tuyên bố là người bị hạn chế NLHV dân sự."
+        "text": "Dẫn đến phá tán tài sản của gia đình thì theo yêu cầu của người có quyền, lợi ích liên quan, cơ quan, tổ chức hữu quan, Tòa án có thể ra quyết định tuyên bố là người bị hạn chế năng lực hành vi dân sự."
       },
       {
         "key": "C",
-        "text": "Dẫn đến phá tán tài sản của gia đình thì theo yêu cầu của người có quyền, lợi ích liên quan, cơ quan, tổ chức hữu quan, Tòa án, Viện kiểm sát có thể ra quyết định tuyên bố là người bị hạn chế NLHV dân sự."
+        "text": "Dẫn đến phá tán tài sản của gia đình thì theo yêu cầu của người có quyền, lợi ích liên quan, cơ quan, tổ chức hữu quan, Tòa án, Viện kiểm sát có thể ra quyết định tuyên bố là người bị hạn chế năng lực hành vi dân sự."
       },
       {
         "key": "D",
@@ -15995,7 +15995,7 @@
     "optionExplanations": {
       "A": "Chỉ riêng hành vi nghiện và phá tán tài sản chưa tự động làm mất hay hạn chế năng lực hành vi dân sự nếu chưa có quyết định của Tòa án.",
       "C": "Viện kiểm sát không có thẩm quyền ra quyết định tuyên bố hạn chế năng lực hành vi dân sự.",
-      "D": "Quy định đầy đủ gắn với thẩm quyền tuyên bố của Tòa án là chính xác theo BLDS 2015 nên phủ nhận tất cả là sai."
+      "D": "Quy định đầy đủ gắn với thẩm quyền tuyên bố của Tòa án là chính xác theo Bộ luật Dân sự 2015 nên phủ nhận tất cả là sai."
     },
     "active": true,
     "exclusionReason": null
@@ -16021,7 +16021,7 @@
       },
       {
         "key": "D",
-        "text": "ADPL"
+        "text": "Áp dụng pháp luật"
       }
     ],
     "correctKey": "D",
@@ -16073,7 +16073,7 @@
     "sourceNumber": 357,
     "chapterId": "phap-luat",
     "chapterName": "Những vấn đề cơ bản về pháp luật",
-    "prompt": "Quốc hội có quyền ban hành những loại VBPL nào:",
+    "prompt": "Quốc hội có quyền ban hành những loại văn bản pháp luật nào:",
     "options": [
       {
         "key": "A",
@@ -16107,19 +16107,19 @@
     "sourceNumber": 359,
     "chapterId": "phap-luat",
     "chapterName": "Những vấn đề cơ bản về pháp luật",
-    "prompt": "VBPL:",
+    "prompt": "Văn bản pháp luật:",
     "options": [
       {
         "key": "A",
-        "text": "Bắt buộc phải có QPPL"
+        "text": "Bắt buộc phải có quy phạm pháp luật"
       },
       {
         "key": "B",
-        "text": "Không có QPPL"
+        "text": "Không có quy phạm pháp luật"
       },
       {
         "key": "C",
-        "text": "Có thể có hoặc không có QPPL"
+        "text": "Có thể có hoặc không có quy phạm pháp luật"
       },
       {
         "key": "D",
@@ -16197,8 +16197,8 @@
     "correctKey": "D",
     "explanation": "Theo Điều 32 Bộ luật Hình sự 2015, hệ thống hình phạt gồm hình phạt chính và hình phạt bổ sung, trong đó phạt tiền và trục xuất vừa có thể áp dụng làm hình phạt chính vừa có thể là hình phạt bổ sung; vì vậy khẳng định cả hai ý đều sai là không đúng.",
     "optionExplanations": {
-      "A": "Cách chia hệ thống hình phạt thành hai nhóm hình phạt chính và bổ sung là đúng theo quy định của BLHS.",
-      "B": "Phạt tiền và trục xuất đúng là hai loại hình phạt vừa là hình phạt chính vừa có thể là hình phạt bổ sung theo Điều 32 BLHS.",
+      "A": "Cách chia hệ thống hình phạt thành hai nhóm hình phạt chính và bổ sung là đúng theo quy định của Bộ luật Hình sự.",
+      "B": "Phạt tiền và trục xuất đúng là hai loại hình phạt vừa là hình phạt chính vừa có thể là hình phạt bổ sung theo Điều 32 Bộ luật Hình sự.",
       "C": "Nhận định cả hai đều đúng là chính xác về mặt pháp lý nên không thể là khẳng định không đúng."
     },
     "active": true,
@@ -16243,19 +16243,19 @@
     "sourceNumber": 368,
     "chapterId": "phap-luat",
     "chapterName": "Những vấn đề cơ bản về pháp luật",
-    "prompt": "HTPL nào sau đây là HTPL thành văn:",
+    "prompt": "Hệ thống pháp luật nào sau đây là hệ thống pháp luật thành văn:",
     "options": [
       {
         "key": "A",
-        "text": "HTPL Anh – Mỹ"
+        "text": "Hệ thống pháp luật Anh – Mỹ"
       },
       {
         "key": "B",
-        "text": "HTPL châu Âu lục địa"
+        "text": "Hệ thống pháp luật châu Âu lục địa"
       },
       {
         "key": "C",
-        "text": "HTPL XHCN"
+        "text": "Hệ thống pháp luật xã hội chủ nghĩa"
       },
       {
         "key": "D",
@@ -16263,11 +16263,11 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Cả hệ thống pháp luật châu Âu lục địa (Civil Law) và hệ thống pháp luật XHCN đều coi văn bản quy phạm pháp luật là nguồn chủ yếu, thuộc truyền thống pháp luật thành văn.",
+    "explanation": "Cả hệ thống pháp luật châu Âu lục địa (Civil Law) và hệ thống pháp luật xã hội chủ nghĩa đều coi văn bản quy phạm pháp luật là nguồn chủ yếu, thuộc truyền thống pháp luật thành văn.",
     "optionExplanations": {
       "A": "Hệ thống pháp luật Anh - Mỹ (Common Law) coi trọng án lệ (tiền lệ pháp) và tập quán, không thuộc nhóm pháp luật thành văn thuần túy.",
-      "B": "Hệ thống pháp luật châu Âu lục địa là pháp luật thành văn nhưng chưa đầy đủ nếu bỏ sót hệ thống pháp luật XHCN.",
-      "C": "Hệ thống pháp luật XHCN là pháp luật thành văn nhưng còn thiếu hệ thống pháp luật châu Âu lục địa."
+      "B": "Hệ thống pháp luật châu Âu lục địa là pháp luật thành văn nhưng chưa đầy đủ nếu bỏ sót hệ thống pháp luật xã hội chủ nghĩa.",
+      "C": "Hệ thống pháp luật xã hội chủ nghĩa là pháp luật thành văn nhưng còn thiếu hệ thống pháp luật châu Âu lục địa."
     },
     "active": true,
     "exclusionReason": null
@@ -16277,19 +16277,19 @@
     "sourceNumber": 369,
     "chapterId": "phap-luat",
     "chapterName": "Những vấn đề cơ bản về pháp luật",
-    "prompt": "HTPL nào sau đây là HTPL không thành văn:",
+    "prompt": "Hệ thống pháp luật nào sau đây là hệ thống pháp luật không thành văn:",
     "options": [
       {
         "key": "A",
-        "text": "HTPL Anh – Mỹ"
+        "text": "Hệ thống pháp luật Anh – Mỹ"
       },
       {
         "key": "B",
-        "text": "HTPL châu Âu lục địa"
+        "text": "Hệ thống pháp luật châu Âu lục địa"
       },
       {
         "key": "C",
-        "text": "HTPL XHCN"
+        "text": "Hệ thống pháp luật xã hội chủ nghĩa"
       },
       {
         "key": "D",
@@ -16300,8 +16300,8 @@
     "explanation": "Hệ thống pháp luật Anh - Mỹ (Common Law) hình thành và phát triển chủ yếu dựa trên các phán quyết của Tòa án (án lệ) và tập quán pháp, thường được xếp vào nhóm hệ thống pháp luật không thành văn.",
     "optionExplanations": {
       "B": "Hệ thống pháp luật châu Âu lục địa lấy văn bản quy phạm pháp luật làm nguồn cơ bản, thuộc nhóm pháp luật thành văn.",
-      "C": "Hệ thống pháp luật XHCN sử dụng văn bản quy phạm pháp luật làm nguồn chủ yếu, thuộc nhóm pháp luật thành văn.",
-      "D": "Không thể gộp hệ thống châu Âu lục địa và XHCN vào nhóm pháp luật không thành văn."
+      "C": "Hệ thống pháp luật xã hội chủ nghĩa sử dụng văn bản quy phạm pháp luật làm nguồn chủ yếu, thuộc nhóm pháp luật thành văn.",
+      "D": "Không thể gộp hệ thống châu Âu lục địa và xã hội chủ nghĩa vào nhóm pháp luật không thành văn."
     },
     "active": true,
     "exclusionReason": null
@@ -16549,7 +16549,7 @@
     "sourceNumber": 384,
     "chapterId": "nha-nuoc",
     "chapterName": "Những vấn đề cơ bản về Nhà nước và Nhà nước CHXHCN Việt Nam",
-    "prompt": "Các thuộc tính, dấu hiệu, đặc trưng của CQNN:",
+    "prompt": "Các thuộc tính, dấu hiệu, đặc trưng của cơ quan nhà nước:",
     "options": [
       {
         "key": "A",
@@ -16557,7 +16557,7 @@
       },
       {
         "key": "B",
-        "text": "Quyền ban hành VBPL mang tính bắt buộc thi hành đối với cá nhân, tổ chức, CQNN có liên quan."
+        "text": "Quyền ban hành văn bản pháp luật mang tính bắt buộc thi hành đối với cá nhân, tổ chức, cơ quan nhà nước có liên quan."
       },
       {
         "key": "C",
@@ -16583,7 +16583,7 @@
     "sourceNumber": 385,
     "chapterId": "nha-nuoc",
     "chapterName": "Những vấn đề cơ bản về Nhà nước và Nhà nước CHXHCN Việt Nam",
-    "prompt": "Các thuộc tính, dấu hiệu, đặc trưng không phải là của CQNN:",
+    "prompt": "Các thuộc tính, dấu hiệu, đặc trưng không phải là của cơ quan nhà nước:",
     "options": [
       {
         "key": "A",
@@ -16617,15 +16617,15 @@
     "sourceNumber": 387,
     "chapterId": "he-thong-phap-luat",
     "chapterName": "Hệ thống pháp luật Việt Nam",
-    "prompt": "Để phân biệt HTPL và hệ thống VBPL, khẳng định nào sau là đúng:",
+    "prompt": "Để phân biệt hệ thống pháp luật và hệ thống văn bản pháp luật, khẳng định nào sau là đúng:",
     "options": [
       {
         "key": "A",
-        "text": "HTPL là cơ cấu bên trong của pháp luật, bao gồm các ngành luật, các phân ngành luật và các chế định pháp luật"
+        "text": "Hệ thống pháp luật là cơ cấu bên trong của pháp luật, bao gồm các ngành luật, các phân ngành luật và các chế định pháp luật"
       },
       {
         "key": "B",
-        "text": "HTPL là khái niệm liên quan đến hình thức biểu hiện bên ngoài của pháp luật, phản ánh tình trạng nguồn của pháp luật."
+        "text": "Hệ thống pháp luật là khái niệm liên quan đến hình thức biểu hiện bên ngoài của pháp luật, phản ánh tình trạng nguồn của pháp luật."
       },
       {
         "key": "C",
@@ -16651,7 +16651,7 @@
     "sourceNumber": 391,
     "chapterId": "nha-nuoc",
     "chapterName": "Những vấn đề cơ bản về Nhà nước và Nhà nước CHXHCN Việt Nam",
-    "prompt": "Cơ sở kinh tế của nhà nước XHCN là:",
+    "prompt": "Cơ sở kinh tế của nhà nước xã hội chủ nghĩa là:",
     "options": [
       {
         "key": "A",
@@ -16753,7 +16753,7 @@
     "sourceNumber": 399,
     "chapterId": "phap-luat",
     "chapterName": "Những vấn đề cơ bản về pháp luật",
-    "prompt": "Thực hiện quyết định ADPL:",
+    "prompt": "Thực hiện quyết định áp dụng pháp luật:",
     "options": [
       {
         "key": "A",
@@ -16787,11 +16787,11 @@
     "sourceNumber": 400,
     "chapterId": "phap-luat",
     "chapterName": "Những vấn đề cơ bản về pháp luật",
-    "prompt": "VBPL chủ đạo là văn bản:",
+    "prompt": "Văn bản pháp luật chủ đạo là văn bản:",
     "options": [
       {
         "key": "A",
-        "text": "Chứa đựng những QPPL"
+        "text": "Chứa đựng những quy phạm pháp luật"
       },
       {
         "key": "B",
@@ -16821,7 +16821,7 @@
     "sourceNumber": 403,
     "chapterId": "nha-nuoc",
     "chapterName": "Những vấn đề cơ bản về Nhà nước và Nhà nước CHXHCN Việt Nam",
-    "prompt": "Ở xã hội CXNT:",
+    "prompt": "Ở xã hội công xã nguyên thủy:",
     "options": [
       {
         "key": "A",
@@ -16961,7 +16961,7 @@
     "options": [
       {
         "key": "A",
-        "text": "Xã hội CXNT"
+        "text": "Xã hội công xã nguyên thủy"
       },
       {
         "key": "B",
@@ -17063,15 +17063,15 @@
     "options": [
       {
         "key": "A",
-        "text": "Nhà nước chủ nô, nhà nước phong kiến, nhà nước tư sản, nhà nước XHCN"
+        "text": "Nhà nước chủ nô, nhà nước phong kiến, nhà nước tư sản, nhà nước xã hội chủ nghĩa"
       },
       {
         "key": "B",
-        "text": "Nhà nước phong kiến, nhà nước tư sản, nhà nước XHCN."
+        "text": "Nhà nước phong kiến, nhà nước tư sản, nhà nước xã hội chủ nghĩa."
       },
       {
         "key": "C",
-        "text": "Nhà nước tư sản, nhà nước XHCN"
+        "text": "Nhà nước tư sản, nhà nước xã hội chủ nghĩa"
       },
       {
         "key": "D",
@@ -17199,7 +17199,7 @@
     "options": [
       {
         "key": "A",
-        "text": "Nhà nước XHCN; Nhà nước tư sản"
+        "text": "Nhà nước xã hội chủ nghĩa; Nhà nước tư sản"
       },
       {
         "key": "B",
@@ -17249,7 +17249,7 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Theo Điều 127 Hiến pháp năm 1992, Tòa án nhân dân tối cao, các Tòa án nhân dân địa phương, các Tòa án quân sự và các Tòa án khác do luật định là những cơ quan xét xử của nước CHXHCN Việt Nam.",
+    "explanation": "Theo Điều 127 Hiến pháp năm 1992, Tòa án nhân dân tối cao, các Tòa án nhân dân địa phương, các Tòa án quân sự và các Tòa án khác do luật định là những cơ quan xét xử của nước Cộng hòa xã hội chủ nghĩa Việt Nam.",
     "optionExplanations": {
       "A": "Chính phủ là cơ quan chấp hành của Quốc hội và là cơ quan hành chính nhà nước cao nhất, không có chức năng xét xử.",
       "B": "Quốc hội là cơ quan đại biểu cao nhất và cơ quan quyền lực nhà nước cao nhất, thực hiện quyền lập hiến, lập pháp và giám sát tối cao, không thực hiện chức năng xét xử.",
@@ -17263,7 +17263,7 @@
     "sourceNumber": 433,
     "chapterId": "nha-nuoc",
     "chapterName": "Những vấn đề cơ bản về Nhà nước và Nhà nước CHXHCN Việt Nam",
-    "prompt": "Tổ chức và hoạt động của bộ máy Nhà nước CHXHCN Việt Nam theo nguyên tắc:",
+    "prompt": "Tổ chức và hoạt động của bộ máy Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam theo nguyên tắc:",
     "options": [
       {
         "key": "A",
@@ -17271,7 +17271,7 @@
       },
       {
         "key": "B",
-        "text": "Quyền lực nhà nước là thống nhất có sự phân công và phối hợp giữa các CQNN trong việc thực hiện các quyền lập pháp, hành pháp, tư pháp."
+        "text": "Quyền lực nhà nước là thống nhất có sự phân công và phối hợp giữa các cơ quan nhà nước trong việc thực hiện các quyền lập pháp, hành pháp, tư pháp."
       },
       {
         "key": "C",
@@ -17283,7 +17283,7 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Bộ máy Nhà nước CHXHCN Việt Nam được tổ chức và hoạt động dựa trên nguyên tắc tập trung dân chủ, quyền lực nhà nước thống nhất có phân công và phối hợp giữa các nhánh quyền lực, đồng thời có tiếp thu hạt nhân hợp lý của thuyết tam quyền phân lập.",
+    "explanation": "Bộ máy Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam được tổ chức và hoạt động dựa trên nguyên tắc tập trung dân chủ, quyền lực nhà nước thống nhất có phân công và phối hợp giữa các nhánh quyền lực, đồng thời có tiếp thu hạt nhân hợp lý của thuyết tam quyền phân lập.",
     "optionExplanations": {
       "A": "Phương án này chưa đầy đủ vì mới nêu nguyên tắc tập trung dân chủ mà thiếu các nguyên tắc về thống nhất và phân công quyền lực.",
       "B": "Phương án này chưa đầy đủ vì còn thiếu nguyên tắc tập trung dân chủ và việc vận dụng hạt nhân hợp lý trong phân công quyền lực.",
@@ -17297,7 +17297,7 @@
     "sourceNumber": 434,
     "chapterId": "nha-nuoc",
     "chapterName": "Những vấn đề cơ bản về Nhà nước và Nhà nước CHXHCN Việt Nam",
-    "prompt": "Tổ chức và hoạt động của bộ máy NNCHXHCN Việt Nam không theo nguyên tắc nào:",
+    "prompt": "Tổ chức và hoạt động của bộ máy Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam không theo nguyên tắc nào:",
     "options": [
       {
         "key": "A",
@@ -17309,7 +17309,7 @@
       },
       {
         "key": "C",
-        "text": "Quyền lực nhà nước là thống nhất có sự phân công và phối hợp giữa các CQNN trong việc thực hiện các quyền lập pháp, hành pháp, tư pháp."
+        "text": "Quyền lực nhà nước là thống nhất có sự phân công và phối hợp giữa các cơ quan nhà nước trong việc thực hiện các quyền lập pháp, hành pháp, tư pháp."
       },
       {
         "key": "D",
@@ -17317,7 +17317,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Nhà nước CHXHCN Việt Nam tổ chức bộ máy theo nguyên tắc quyền lực nhà nước là thống nhất, không áp dụng nguyên tắc tam quyền phân lập đối trọng tuyệt đối của các nhà nước tư sản.",
+    "explanation": "Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam tổ chức bộ máy theo nguyên tắc quyền lực nhà nước là thống nhất, không áp dụng nguyên tắc tam quyền phân lập đối trọng tuyệt đối của các nhà nước tư sản.",
     "optionExplanations": {
       "A": "Tập trung dân chủ là một trong những nguyên tắc cơ bản nhất trong tổ chức và hoạt động của bộ máy nhà nước Việt Nam.",
       "C": "Đây là nguyên tắc hiến định về tổ chức quyền lực nhà nước tại Việt Nam.",
@@ -17365,15 +17365,15 @@
     "sourceNumber": 441,
     "chapterId": "phap-luat",
     "chapterName": "Những vấn đề cơ bản về pháp luật",
-    "prompt": "Phần giả định của QPPL:",
+    "prompt": "Phần giả định của quy phạm pháp luật:",
     "options": [
       {
         "key": "A",
-        "text": "Bộ phận nêu lên địa điểm, thời gian, chủ thể, các hoàn cảnh, tình huống có thể xảy ra trong thực tế để QPPL có thể áp dụng."
+        "text": "Bộ phận nêu lên địa điểm, thời gian, chủ thể, các hoàn cảnh, tình huống có thể xảy ra trong thực tế để quy phạm pháp luật có thể áp dụng."
       },
       {
         "key": "B",
-        "text": "Bộ phận nêu lên môi trường tác động của QPPL."
+        "text": "Bộ phận nêu lên môi trường tác động của quy phạm pháp luật."
       },
       {
         "key": "C",
@@ -17467,7 +17467,7 @@
     "sourceNumber": 449,
     "chapterId": "he-thong-phap-luat",
     "chapterName": "Hệ thống pháp luật Việt Nam",
-    "prompt": "Đạo luật điều chỉnh việc ban hành VBQPPL:",
+    "prompt": "Đạo luật điều chỉnh việc ban hành văn bản quy phạm pháp luật:",
     "options": [
       {
         "key": "A",
@@ -17483,7 +17483,7 @@
       },
       {
         "key": "D",
-        "text": "Luật ban hành VBQPPL"
+        "text": "Luật ban hành văn bản quy phạm pháp luật"
       }
     ],
     "correctKey": "D",
@@ -17539,19 +17539,19 @@
     "options": [
       {
         "key": "A",
-        "text": "VBQPPL"
+        "text": "Văn bản quy phạm pháp luật"
       },
       {
         "key": "B",
-        "text": "VBQPPL và tập quán pháp"
+        "text": "Văn bản quy phạm pháp luật và tập quán pháp"
       },
       {
         "key": "C",
-        "text": "VBQPPL và tiền lệ pháp"
+        "text": "Văn bản quy phạm pháp luật và tiền lệ pháp"
       },
       {
         "key": "D",
-        "text": "VBQPPL, tập quán pháp và tiền lệ pháp"
+        "text": "Văn bản quy phạm pháp luật, tập quán pháp và tiền lệ pháp"
       }
     ],
     "correctKey": "D",
@@ -17577,7 +17577,7 @@
       },
       {
         "key": "B",
-        "text": "NLHV không mang tính giai cấp."
+        "text": "Năng lực hành vi không mang tính giai cấp."
       },
       {
         "key": "C",
@@ -17739,7 +17739,7 @@
     "sourceNumber": 469,
     "chapterId": "he-thong-phap-luat",
     "chapterName": "Hệ thống pháp luật Việt Nam",
-    "prompt": "HTPL của Nước CHXHCN Việt Nam hiện nay được chia thành mấy ngành:",
+    "prompt": "Hệ thống pháp luật của Nước Cộng hòa xã hội chủ nghĩa Việt Nam hiện nay được chia thành mấy ngành:",
     "options": [
       {
         "key": "A",
@@ -18045,7 +18045,7 @@
     "sourceNumber": 483,
     "chapterId": "nha-nuoc",
     "chapterName": "Những vấn đề cơ bản về Nhà nước và Nhà nước CHXHCN Việt Nam",
-    "prompt": "Bản chất của Nhà nước CHXHCN Việt Nam:",
+    "prompt": "Bản chất của Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam:",
     "options": [
       {
         "key": "A",
@@ -18065,7 +18065,7 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Bản chất Nhà nước CHXHCN Việt Nam được thể hiện toàn diện qua tính nhân dân sâu sắc (của dân, do dân, vì dân), tính dân tộc (nhà nước của các dân tộc trên lãnh thổ Việt Nam), chính sách đối ngoại hòa bình rộng mở và sự bình đẳng về quyền, nghĩa vụ giữa nhà nước và công dân.",
+    "explanation": "Bản chất Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam được thể hiện toàn diện qua tính nhân dân sâu sắc (của dân, do dân, vì dân), tính dân tộc (nhà nước của các dân tộc trên lãnh thổ Việt Nam), chính sách đối ngoại hòa bình rộng mở và sự bình đẳng về quyền, nghĩa vụ giữa nhà nước và công dân.",
     "optionExplanations": {
       "A": "Phương án này chưa đầy đủ vì mới chỉ nêu tính nhân dân mà thiếu đặc điểm về dân tộc, đối ngoại và quan hệ với công dân.",
       "B": "Phương án này chưa đầy đủ vì mới nêu tính dân tộc và đối ngoại mà thiếu tính nhân dân cốt lõi.",
@@ -18079,7 +18079,7 @@
     "sourceNumber": 485,
     "chapterId": "phap-luat",
     "chapterName": "Những vấn đề cơ bản về pháp luật",
-    "prompt": "Một VBQPPL do CQNN hoặc người có thẩm quyền ban hành, hết hiệu lực khi:",
+    "prompt": "Một văn bản quy phạm pháp luật do cơ quan nhà nước hoặc người có thẩm quyền ban hành, hết hiệu lực khi:",
     "options": [
       {
         "key": "A",
@@ -18087,11 +18087,11 @@
       },
       {
         "key": "B",
-        "text": "Bị CQNN hoặc người có thẩm quyền bãi bỏ hay đình chỉ hiệu lực"
+        "text": "Bị cơ quan nhà nước hoặc người có thẩm quyền bãi bỏ hay đình chỉ hiệu lực"
       },
       {
         "key": "C",
-        "text": "Được CQNN hoặc người có thẩm quyền sửa đổi, bổ sung"
+        "text": "Được cơ quan nhà nước hoặc người có thẩm quyền sửa đổi, bổ sung"
       },
       {
         "key": "D",
@@ -18113,7 +18113,7 @@
     "sourceNumber": 490,
     "chapterId": "nha-nuoc",
     "chapterName": "Những vấn đề cơ bản về Nhà nước và Nhà nước CHXHCN Việt Nam",
-    "prompt": "Các hình thức ra đời của nhà nước XHCN:",
+    "prompt": "Các hình thức ra đời của nhà nước xã hội chủ nghĩa:",
     "options": [
       {
         "key": "A",
@@ -18125,7 +18125,7 @@
       },
       {
         "key": "C",
-        "text": "Nhà nước XHCN"
+        "text": "Nhà nước xã hội chủ nghĩa"
       },
       {
         "key": "D",
@@ -18133,10 +18133,10 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Trong lịch sử phát triển của chủ nghĩa xã hội, nhà nước xã hội chủ nghĩa đã từng ra đời dưới các hình thức tiêu biểu là Công xã Paris, nhà nước dân chủ nhân dân và nhà nước Xô viết (nhà nước XHCN).",
+    "explanation": "Trong lịch sử phát triển của chủ nghĩa xã hội, nhà nước xã hội chủ nghĩa đã từng ra đời dưới các hình thức tiêu biểu là Công xã Paris, nhà nước dân chủ nhân dân và nhà nước Xô viết (nhà nước xã hội chủ nghĩa).",
     "optionExplanations": {
       "A": "Phương án này chưa đầy đủ vì Công xã Paris chỉ là hình thức phôi thai đầu tiên.",
-      "B": "Phương án này chưa đầy đủ vì còn hình thức Công xã Paris và nhà nước XHCN kiểu Xô viết.",
+      "B": "Phương án này chưa đầy đủ vì còn hình thức Công xã Paris và nhà nước xã hội chủ nghĩa kiểu Xô viết.",
       "C": "Phương án này chưa đầy đủ vì mới chỉ nêu một trong các hình thức lịch sử của nhà nước vô sản."
     },
     "active": true,
@@ -18283,7 +18283,7 @@
     "sourceNumber": 499,
     "chapterId": "phap-luat",
     "chapterName": "Những vấn đề cơ bản về pháp luật",
-    "prompt": "Việc thực hiện các quyết định ADPL:",
+    "prompt": "Việc thực hiện các quyết định áp dụng pháp luật:",
     "options": [
       {
         "key": "A",
@@ -18317,7 +18317,7 @@
     "sourceNumber": 500,
     "chapterId": "phap-luat",
     "chapterName": "Những vấn đề cơ bản về pháp luật",
-    "prompt": "Các dấu hiệu của VBQPPL:",
+    "prompt": "Các dấu hiệu của văn bản quy phạm pháp luật:",
     "options": [
       {
         "key": "A",
@@ -18351,7 +18351,7 @@
     "sourceNumber": 516,
     "chapterId": "he-thong-phap-luat",
     "chapterName": "Hệ thống pháp luật Việt Nam",
-    "prompt": "Trên một tờ báo có viết \"Đến tháng 6 năm 2006, Chính phủ còn \"nợ\" của dân 200 VBPL\", điều này có nghĩa là:",
+    "prompt": "Trên một tờ báo có viết \"Đến tháng 6 năm 2006, Chính phủ còn \"nợ\" của dân 200 văn bản pháp luật\", điều này có nghĩa là:",
     "options": [
       {
         "key": "A",
@@ -18521,7 +18521,7 @@
     "sourceNumber": 521,
     "chapterId": "he-thong-phap-luat",
     "chapterName": "Hệ thống pháp luật Việt Nam",
-    "prompt": "Trong một quan hệ dân sự giữa CQNN và cá nhân công dân:",
+    "prompt": "Trong một quan hệ dân sự giữa cơ quan nhà nước và cá nhân công dân:",
     "options": [
       {
         "key": "A",
@@ -18559,11 +18559,11 @@
     "options": [
       {
         "key": "A",
-        "text": "CQNN và người phạm tội có sự bình đẳng về địa vị pháp lý"
+        "text": "Cơ quan nhà nước và người phạm tội có sự bình đẳng về địa vị pháp lý"
       },
       {
         "key": "B",
-        "text": "CQNN và người phạm tội có sự bất bình đẳng về địa vị pháp lý"
+        "text": "Cơ quan nhà nước và người phạm tội có sự bất bình đẳng về địa vị pháp lý"
       },
       {
         "key": "C",
@@ -18661,7 +18661,7 @@
     "options": [
       {
         "key": "A",
-        "text": "Người VN"
+        "text": "Người Việt Nam"
       },
       {
         "key": "B",
@@ -18699,7 +18699,7 @@
       },
       {
         "key": "B",
-        "text": "Có tài sản độc lập với tài sản của tổ chức, cá nhân khác và tự chịu trách nhiệm bằng tài sản đó; Nhân danh mình tham gia vào các QHPL một cách độc lập"
+        "text": "Có tài sản độc lập với tài sản của tổ chức, cá nhân khác và tự chịu trách nhiệm bằng tài sản đó; Nhân danh mình tham gia vào các quan hệ pháp luật một cách độc lập"
       },
       {
         "key": "C",
@@ -18767,7 +18767,7 @@
       },
       {
         "key": "B",
-        "text": "Các QPPL của Hiến pháp và các đạo luật khác điều chỉnh quan hệ dân sự là nguồn của ngành luật dân sự"
+        "text": "Các quy phạm pháp luật của Hiến pháp và các đạo luật khác điều chỉnh quan hệ dân sự là nguồn của ngành luật dân sự"
       },
       {
         "key": "C",
@@ -18793,7 +18793,7 @@
     "sourceNumber": 594,
     "chapterId": "he-thong-phap-luat",
     "chapterName": "Hệ thống pháp luật Việt Nam",
-    "prompt": "Đối tượng điều chỉnh của ngành luật nhà nước (ngành luật hiến pháp), là những QHXH:",
+    "prompt": "Đối tượng điều chỉnh của ngành luật nhà nước (ngành luật hiến pháp), là những quan hệ xã hội:",
     "options": [
       {
         "key": "A",
@@ -18907,7 +18907,7 @@
       },
       {
         "key": "C",
-        "text": "Ngoài Hiến pháp và các đạo luật về tổ chức bộ máy nhà nước thì các nghị quyết của ĐCS cũng là nguồn của ngành luật nhà nước"
+        "text": "Ngoài Hiến pháp và các đạo luật về tổ chức bộ máy nhà nước thì các nghị quyết của Đảng Cộng sản cũng là nguồn của ngành luật nhà nước"
       },
       {
         "key": "D",
@@ -18933,15 +18933,15 @@
     "options": [
       {
         "key": "A",
-        "text": "Các quy định của Hiến pháp điều chỉnh những QHXH mang tính chất chấp hành và điều hành phát sinh trong hoạt động của các cơ quan quản lý nhà nước."
+        "text": "Các quy định của Hiến pháp điều chỉnh những quan hệ xã hội mang tính chất chấp hành và điều hành phát sinh trong hoạt động của các cơ quan quản lý nhà nước."
       },
       {
         "key": "B",
-        "text": "Các đạo luật điều chỉnh những QHXH mang tính chất chấp hành và điều hành phát sinh trong hoạt động của các cơ quan quản lý nhà nước."
+        "text": "Các đạo luật điều chỉnh những quan hệ xã hội mang tính chất chấp hành và điều hành phát sinh trong hoạt động của các cơ quan quản lý nhà nước."
       },
       {
         "key": "C",
-        "text": "Các văn bản dưới luật điều chỉnh những QHXH mang tính chất chấp hành và điều hành phát sinh trong hoạt động của các cơ quan quản lý nhà nước."
+        "text": "Các văn bản dưới luật điều chỉnh những quan hệ xã hội mang tính chất chấp hành và điều hành phát sinh trong hoạt động của các cơ quan quản lý nhà nước."
       },
       {
         "key": "D",
@@ -18967,15 +18967,15 @@
     "options": [
       {
         "key": "A",
-        "text": "Những QHXH mang tính chất chấp hành và điều hành phát sinh trong hoạt động của các cơ quan quản lý nhà nước."
+        "text": "Những quan hệ xã hội mang tính chất chấp hành và điều hành phát sinh trong hoạt động của các cơ quan quản lý nhà nước."
       },
       {
         "key": "B",
-        "text": "Những QHXH mang tính chất chấp hành và điều hành phát sinh trong hoạt động xây dựng, tổ chức công tác nội bộ của các CQNN khác."
+        "text": "Những quan hệ xã hội mang tính chất chấp hành và điều hành phát sinh trong hoạt động xây dựng, tổ chức công tác nội bộ của các cơ quan nhà nước khác."
       },
       {
         "key": "C",
-        "text": "Những QHXH mang tính chất chấp hành và điều hành phát sinh trong hoạt động của các CQNN khác hoặc các TCXH khi được nhà nước trao quyền thực hiện chức năng quản lý nhà nước."
+        "text": "Những quan hệ xã hội mang tính chất chấp hành và điều hành phát sinh trong hoạt động của các cơ quan nhà nước khác hoặc các tổ chức xã hội khi được nhà nước trao quyền thực hiện chức năng quản lý nhà nước."
       },
       {
         "key": "D",
@@ -19035,11 +19035,11 @@
     "options": [
       {
         "key": "A",
-        "text": "Mọi CQNN, những người có chức vụ cũng như mọi cán bộ, công chức, viên chức"
+        "text": "Mọi cơ quan nhà nước, những người có chức vụ cũng như mọi cán bộ, công chức, viên chức"
       },
       {
         "key": "B",
-        "text": "TCXH, cơ quan xã hội"
+        "text": "Tổ chức xã hội, cơ quan xã hội"
       },
       {
         "key": "C",
@@ -19137,15 +19137,15 @@
     "options": [
       {
         "key": "A",
-        "text": "Những QHXH phát sinh giữa nhà nước và người phạm tội khi người này thực hiện một hành vi mà nhà nước quy định là tội phạm."
+        "text": "Những quan hệ xã hội phát sinh giữa nhà nước và người phạm tội khi người này thực hiện một hành vi mà nhà nước quy định là tội phạm."
       },
       {
         "key": "B",
-        "text": "Những QHXH phát sinh giữa nhà nước với tất cả các cá nhân công dân, người nước ngoài, người không quốc tịch"
+        "text": "Những quan hệ xã hội phát sinh giữa nhà nước với tất cả các cá nhân công dân, người nước ngoài, người không quốc tịch"
       },
       {
         "key": "C",
-        "text": "Những QHXH phát sinh giữa nhà nước với tất cả các cơ quan, tổ chức, cá nhân công dân, người nước ngoài, người không quốc tịch"
+        "text": "Những quan hệ xã hội phát sinh giữa nhà nước với tất cả các cơ quan, tổ chức, cá nhân công dân, người nước ngoài, người không quốc tịch"
       },
       {
         "key": "D",
@@ -19273,11 +19273,11 @@
     "options": [
       {
         "key": "A",
-        "text": "Phương pháp quyền uy và phối hợp, chế ước lẫn nhau giữa các cơ quan tiến hành tố tụng để điều chỉnh các QHPL tố tụng hình sự."
+        "text": "Phương pháp quyền uy và phối hợp, chế ước lẫn nhau giữa các cơ quan tiến hành tố tụng để điều chỉnh các quan hệ pháp luật tố tụng hình sự."
       },
       {
         "key": "B",
-        "text": "Phương pháp bình đẳng thỏa thuận giữa các cơ quan tiến hành tố tụng để điều chỉnh các QHPL tố tụng hình sự"
+        "text": "Phương pháp bình đẳng thỏa thuận giữa các cơ quan tiến hành tố tụng để điều chỉnh các quan hệ pháp luật tố tụng hình sự"
       },
       {
         "key": "C",
@@ -19323,7 +19323,7 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Ngoài Bộ luật Tố tụng hình sự là nguồn chủ yếu, nguồn của ngành luật tố tụng hình sự còn bao gồm các đạo luật liên quan và nhiều văn bản dưới luật hướng dẫn thi hành như thông tư liên tịch, nghị quyết của Hội đồng Thẩm phán TANDTC.",
+    "explanation": "Ngoài Bộ luật Tố tụng hình sự là nguồn chủ yếu, nguồn của ngành luật tố tụng hình sự còn bao gồm các đạo luật liên quan và nhiều văn bản dưới luật hướng dẫn thi hành như thông tư liên tịch, nghị quyết của Hội đồng Thẩm phán Tòa án nhân dân tối cao.",
     "optionExplanations": {
       "A": "Bộ luật Tố tụng hình sự không phải nguồn duy nhất, vì quá trình tố tụng còn chịu sự điều chỉnh của nhiều văn bản hướng dẫn.",
       "B": "Phương án này còn thiếu hệ thống các văn bản dưới luật hướng dẫn thi hành tố tụng hình sự.",
@@ -19405,7 +19405,7 @@
     "sourceNumber": 679,
     "chapterId": "nha-nuoc",
     "chapterName": "Những vấn đề cơ bản về Nhà nước và Nhà nước CHXHCN Việt Nam",
-    "prompt": "Trên một tờ báo có đưa tin: “Sáng ngày 20 tháng 6 năm 2008, Chủ tịch nước CHXHCN Việt Nam đã tổ chức cuộc họp báo về việc ban hành ………… công bố các luật đã được thông qua tại kỳ họp thứ 3 Quốc hội khóa XII.",
+    "prompt": "Trên một tờ báo có đưa tin: “Sáng ngày 20 tháng 6 năm 2008, Chủ tịch nước Cộng hòa xã hội chủ nghĩa Việt Nam đã tổ chức cuộc họp báo về việc ban hành ………… công bố các luật đã được thông qua tại kỳ họp thứ 3 Quốc hội khóa XII.",
     "options": [
       {
         "key": "A",
@@ -19439,7 +19439,7 @@
     "sourceNumber": 683,
     "chapterId": "nha-nuoc",
     "chapterName": "Những vấn đề cơ bản về Nhà nước và Nhà nước CHXHCN Việt Nam",
-    "prompt": "Trên một tờ báo có đưa tin: “Sáng ngày 25 tháng 8 năm 2007, Chủ tịch nước CHXHCN Việt Nam đã tổ chức cuộc họp báo về việc ban hành ………… công bố việc đặc xá cho phạm nhân đợt hai năm 2007.",
+    "prompt": "Trên một tờ báo có đưa tin: “Sáng ngày 25 tháng 8 năm 2007, Chủ tịch nước Cộng hòa xã hội chủ nghĩa Việt Nam đã tổ chức cuộc họp báo về việc ban hành ………… công bố việc đặc xá cho phạm nhân đợt hai năm 2007.",
     "options": [
       {
         "key": "A",
@@ -19473,7 +19473,7 @@
     "sourceNumber": 684,
     "chapterId": "nha-nuoc",
     "chapterName": "Những vấn đề cơ bản về Nhà nước và Nhà nước CHXHCN Việt Nam",
-    "prompt": "Trên một tờ báo có đưa tin: “Sáng ngày 25 tháng 8 năm 2007, Chủ tịch nước CHXHCN Việt Nam đã tổ chức cuộc họp báo về việc ban hành ………… công bố việc……………… cho phạm nhân đợt hai năm 2007.",
+    "prompt": "Trên một tờ báo có đưa tin: “Sáng ngày 25 tháng 8 năm 2007, Chủ tịch nước Cộng hòa xã hội chủ nghĩa Việt Nam đã tổ chức cuộc họp báo về việc ban hành ………… công bố việc……………… cho phạm nhân đợt hai năm 2007.",
     "options": [
       {
         "key": "A",

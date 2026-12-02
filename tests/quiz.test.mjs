@@ -143,6 +143,13 @@ test('PLDC bank JSON and archive JSON match all source markdown files and Phenik
       }
     }
   }
+  const abbrRe = /(?<![\p{L}\p{N}])(?:ĐCS(?:VN)?|BLLĐ|VPPL|TNPL|HNGĐ|XLVPHC|BLTT(?:HS|DS)|VKSNDTC|TANDTC|UBTVQH|UBND|HĐND|TAND|VKSND|CQNN|QPPL|VBQPPL|VBPL|HTPL|QHXH|QHPL|NLHV(?:DS)?|NLPL|ADPL|TCXH|SKPL|CXNT|PLĐC|BLDS|BLHS|XHCN|CHXHCN|CHXNCN|NNCHXHCN|CNXH|TNHH|TNCS|KT\s*-\s*XH|TP\.?\s*HCM|VN)(?![\p{L}\p{N}])/u;
+  for (const q of pldcJson) {
+    const texts = [q.prompt, ...q.options.map((o) => o.text), q.explanation, ...Object.values(q.optionExplanations)];
+    for (const text of texts) {
+      assert.equal(abbrRe.test(text), false, `Abbreviation found in ${q.id}: ${text}`);
+    }
+  }
   for (const chapter of PLDC_CHAPTERS) {
     assert.ok(pldcJson.some((q) => q.chapterId === chapter.id), `Missing questions for chapter ${chapter.id}`);
   }
