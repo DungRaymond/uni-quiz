@@ -26,6 +26,8 @@ export const PLDC_OPTION_EXPLANATIONS = existsSync(pldcOptionExplanationsPath)
 export const pldcOutputPath = path.join(root, 'data/pldc-bank.json');
 export const pldcArchivePath = path.join(root, 'data/pldc-archive.json');
 export const pldcSeedPath = path.join(root, 'supabase/seed-pldc.sql');
+export const pldcSheetSourcePath = path.join(root, 'data/pldc-phenikaa-sheet.json');
+export const pldcSheetCurationPath = path.join(root, 'scripts/pldc-phenikaa-curation.json');
 
 export const PLDC_EXCLUDED_IDS = new Set([
   'pldc-005', // Lỗi OCR cắt chữ […] ở phương án A, D và sai chính tả "từ bình"
@@ -509,6 +511,37 @@ export function buildPldcBank(markdownList) {
   return buildPldcDatasets(markdownList).bank;
 }
 
+export function buildPldcSheetBank(sheetItems, curationMap) {
+  const bank = [];
+  for (const item of sheetItems) {
+    const curation = curationMap[item.id];
+    if (!curation || curation.action === 'exclude') continue;
+    const chapter = getPldcChapter(item.chapterId);
+    if (!chapter) throw new Error(`Không tìm thấy chương ${item.chapterId} cho ${item.id}`);
+    const correctKey = curation.correctKey ?? item.correctKey;
+    if (!item.options.some((o) => o.key === correctKey)) {
+      throw new Error(`Đáp án không hợp lệ cho ${item.id}: ${correctKey}`);
+    }
+    const expandedOptExp = curation.optionExplanations
+      ? Object.fromEntries(Object.entries(curation.optionExplanations).map(([k, v]) => [k, expandPldcAbbreviations(v)]))
+      : undefined;
+    bank.push({
+      id: item.id,
+      sourceNumber: item.sourceNumber,
+      chapterId: chapter.id,
+      chapterName: chapter.name,
+      prompt: expandPldcAbbreviations(item.prompt),
+      options: item.options.map(({ key, text }) => ({ key, text: expandPldcAbbreviations(text) })),
+      correctKey,
+      explanation: expandPldcAbbreviations(curation.explanation),
+      ...(expandedOptExp ? { optionExplanations: expandedOptExp } : {}),
+      active: true,
+      exclusionReason: null,
+    });
+  }
+  return bank;
+}
+
 export function createPldcSeed({ bank, archived }) {
   const quoteText = (value) => `'${String(value).replaceAll("'", "''")}'`;
   const quoteJson = (value) => `'${JSON.stringify(value).replaceAll("'", "''")}'::jsonb`;
@@ -544,18 +577,19 @@ export function createPldcSeed({ bank, archived }) {
 }
 
 async function main() {
-  const markdownList = await Promise.all(pldcSources.map((sourcePath) => readFile(sourcePath, 'utf8')));
-  const { bank, archived } = buildPldcDatasets(markdownList);
+  const sheetItems = JSON.parse(await readFile(pldcSheetSourcePath, 'utf8'));
+  const curationMap = JSON.parse(await readFile(pldcSheetCurationPath, 'utf8'));
+  const bank = buildPldcSheetBank(sheetItems, curationMap);
+  const archived = existsSync(pldcArchivePath) ? JSON.parse(await readFile(pldcArchivePath, 'utf8')) : [];
   if (bank.length < 30) throw new Error('Ngân hàng Pháp luật đại cương phải có ít nhất 30 câu hợp lệ.');
   if (!process.argv.includes('--check')) {
     await mkdir(path.dirname(pldcOutputPath), { recursive: true });
     await mkdir(path.dirname(pldcSeedPath), { recursive: true });
     await writeFile(pldcOutputPath, `${JSON.stringify(bank, null, 2)}\n`, 'utf8');
-    await writeFile(pldcArchivePath, `${JSON.stringify(archived, null, 2)}\n`, 'utf8');
     await writeFile(pldcSeedPath, createPldcSeed({ bank, archived }), 'utf8');
   }
   const byChapter = PLDC_CHAPTERS.map((chapter) => `${chapter.shortName}: ${bank.filter((q) => q.chapterId === chapter.id).length}`).join(' | ');
-  console.log(`PLDC Phenikaa: ${bank.length} câu trong 5 chương (${byChapter}); ${archived.length} câu ngoài phạm vi chuyển sang archive.`);
+  console.log(`PLDC Phenikaa (Google Sheet): ${bank.length} câu trong 5 chương (${byChapter}).`);
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {

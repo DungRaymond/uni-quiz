@@ -1,0 +1,6398 @@
+[
+  {
+    "id": "pldc-pk-001",
+    "sourceNumber": 1,
+    "chapterId": "nha-nuoc",
+    "section": "1. Nguồn gốc",
+    "prompt": "Theo quan điểm của chủ nghĩa Mác-Lênin thì nguyên nhân chủ yếu làm xuất hiện Nhà nước là?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Do có sự phân hóa lao động trong xã hội"
+      },
+      {
+        "key": "B",
+        "text": "Do có sự phân hóa giai cấp và đấu tranh giai cấp trong xã hội"
+      },
+      {
+        "key": "C",
+        "text": "Do địa hình, khí hậu không thuận lợi nên con người phải hợp sức lại để phát triển sản xuất"
+      },
+      {
+        "key": "D",
+        "text": "Do các thành viên trong xã hội lập ra"
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-002",
+    "sourceNumber": 2,
+    "chapterId": "nha-nuoc",
+    "section": "1. Nguồn gốc",
+    "prompt": "Nhà nước chưa tồn tại trong hình thái kinh tế - xã hội nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cộng sản nguyên thủy"
+      },
+      {
+        "key": "B",
+        "text": "Chiếm hữu nô lệ"
+      },
+      {
+        "key": "C",
+        "text": "Phong kiến"
+      },
+      {
+        "key": "D",
+        "text": "Tư bản chủ nghĩa"
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-003",
+    "sourceNumber": 3,
+    "chapterId": "nha-nuoc",
+    "section": "1. Nguồn gốc",
+    "prompt": "Tổ chức thị tộc trong xã hội Cộng sản nguyên thủy là?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Một tổ chức kinh tế"
+      },
+      {
+        "key": "B",
+        "text": "Một tập đoàn người có cùng quan hệ huyết thống"
+      },
+      {
+        "key": "C",
+        "text": "Một xã hội độc lập"
+      },
+      {
+        "key": "D",
+        "text": "Một đơn vị độc lập"
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-004",
+    "sourceNumber": 4,
+    "chapterId": "nha-nuoc",
+    "section": "1. Nguồn gốc",
+    "prompt": "Khi nghiên cứu về tổ chức thị tộc, khẳng định nào sau đây là đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Thị tộc là gia đình trong xã hội Cộng sản nguyên thủy"
+      },
+      {
+        "key": "B",
+        "text": "Trong thị tộc đã có sự phân công lao động chuyên môn hóa ngành nghề"
+      },
+      {
+        "key": "C",
+        "text": "Thị tộc là đơn vị kinh tế đầu tiên của xã hội cộng sản nguyên thủy"
+      },
+      {
+        "key": "D",
+        "text": "Tổ chức thị tộc gắn liền với nền kinh tế sản xuất"
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-005",
+    "sourceNumber": 5,
+    "chapterId": "nha-nuoc",
+    "section": "1. Nguồn gốc",
+    "prompt": "Khi nghiên cứu về nguồn gốc Nhà nước, xem Nhà nước là hiện tượng siêu nhiên, vĩnh cửu, đó là quan điểm của?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Thuyết thần học"
+      },
+      {
+        "key": "B",
+        "text": "Thuyết gia trưởng"
+      },
+      {
+        "key": "C",
+        "text": "Thuyết khế ước xã hội"
+      },
+      {
+        "key": "D",
+        "text": "Thuyết bạo lực"
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-006",
+    "sourceNumber": 6,
+    "chapterId": "nha-nuoc",
+    "section": "1. Nguồn gốc",
+    "prompt": "Quan điểm nào cho rằng Nhà nước ra đời bởi sự thỏa thuận giữa các công dân?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Học thuyết thần quyền"
+      },
+      {
+        "key": "B",
+        "text": "Học thuyết gia trưởng"
+      },
+      {
+        "key": "C",
+        "text": "Học thuyết Mác – Lênin"
+      },
+      {
+        "key": "D",
+        "text": "Học thuyết khế ước xã hội"
+      }
+    ],
+    "correctKey": "D"
+  },
+  {
+    "id": "pldc-pk-007",
+    "sourceNumber": 7,
+    "chapterId": "nha-nuoc",
+    "section": "1. Nguồn gốc",
+    "prompt": "Nhà nước là hiện tượng xã hội mang tính lịch sử, đây là khẳng định về nguồn gốc Nhà nước theo quan điểm của?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Aristote"
+      },
+      {
+        "key": "B",
+        "text": "J.J. Rousseau"
+      },
+      {
+        "key": "C",
+        "text": "E. Duyring"
+      },
+      {
+        "key": "D",
+        "text": "Mác – Lênin"
+      }
+    ],
+    "correctKey": "D"
+  },
+  {
+    "id": "pldc-pk-008",
+    "sourceNumber": 8,
+    "chapterId": "nha-nuoc",
+    "section": "1. Nguồn gốc",
+    "prompt": "C.Mác và Ăngghen đã khái quát hóa quá trình tồn tại, phát triển, thay đổi của xã hội loài người trải qua bao nhiêu lần phân công lao động?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hai"
+      },
+      {
+        "key": "B",
+        "text": "Ba"
+      },
+      {
+        "key": "C",
+        "text": "Bốn"
+      },
+      {
+        "key": "D",
+        "text": "Năm"
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-009",
+    "sourceNumber": 9,
+    "chapterId": "nha-nuoc",
+    "section": "1. Nguồn gốc",
+    "prompt": "Quyền lực trong xã hội cộng sản nguyên thủy mới chỉ là quyền lực xã hội vì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chưa mang tính giai cấp"
+      },
+      {
+        "key": "B",
+        "text": "Quyền lực gắn liền với xã hội, hòa nhập với xã hội"
+      },
+      {
+        "key": "C",
+        "text": "Do toàn xã hội tổ chức ra và phục vụ lợi ích cho cả cộng đồng"
+      },
+      {
+        "key": "D",
+        "text": "Bao gồm các đáp án trên"
+      }
+    ],
+    "correctKey": "D"
+  },
+  {
+    "id": "pldc-pk-010",
+    "sourceNumber": 10,
+    "chapterId": "nha-nuoc",
+    "section": "1. Nguồn gốc",
+    "prompt": "Trong các quan điểm phi Mác-xít về nguồn gốc Nhà nước, quan điểm nào được coi là tiến bộ nhất?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Thuyết thần học"
+      },
+      {
+        "key": "B",
+        "text": "Thuyết gia trưởng"
+      },
+      {
+        "key": "C",
+        "text": "Thuyết khế ước xã hội"
+      },
+      {
+        "key": "D",
+        "text": "Thuyết bạo lực"
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-011",
+    "sourceNumber": 11,
+    "chapterId": "nha-nuoc",
+    "section": "2. Bản chất",
+    "prompt": "Quan điểm nào nhấn mạnh tính giai cấp của Nhà nước?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quan điểm thần quyền"
+      },
+      {
+        "key": "B",
+        "text": "Quan điểm gia trưởng"
+      },
+      {
+        "key": "C",
+        "text": "Quan điểm của chủ nghĩa Mác – Lênin"
+      },
+      {
+        "key": "D",
+        "text": "Quan điểm của thuyết khế ước xã hội"
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-012",
+    "sourceNumber": 12,
+    "chapterId": "nha-nuoc",
+    "section": "2. Bản chất",
+    "prompt": "Thuộc tính nào sau đây không phải là một thuộc tính của Nhà nước?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nhà nước thiết lập quyền lực công cộng đặc biệt"
+      },
+      {
+        "key": "B",
+        "text": "Nhà nước ban hành pháp luật"
+      },
+      {
+        "key": "C",
+        "text": "Nhà nước quy định và thu các loại thuế"
+      },
+      {
+        "key": "D",
+        "text": "Nhà nước quản lý dân cư theo huyết thống"
+      }
+    ],
+    "correctKey": "D"
+  },
+  {
+    "id": "pldc-pk-013",
+    "sourceNumber": 13,
+    "chapterId": "nha-nuoc",
+    "section": "2. Bản chất",
+    "prompt": "Theo quan điểm chủ nghĩa Mác – Lênin, đây không phải là điều kiện xuất hiện Nhà nước?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sự phát triển của sở hữu tư nhân"
+      },
+      {
+        "key": "B",
+        "text": "Phân hóa xã hội"
+      },
+      {
+        "key": "C",
+        "text": "Đồng thuận xã hội"
+      },
+      {
+        "key": "D",
+        "text": "Mâu thuẫn giai cấp"
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-014",
+    "sourceNumber": 14,
+    "chapterId": "nha-nuoc",
+    "section": "2. Bản chất",
+    "prompt": "Khẳng định nào sau đây đúng khi đề cập về bản chất Nhà nước?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nhà nước nào cũng chỉ mang bản chất xã hội"
+      },
+      {
+        "key": "B",
+        "text": "Mọi Nhà nước đều là bộ máy dùng để duy trì sự thống trị của giai cấp này đối với giai cấp khác"
+      },
+      {
+        "key": "C",
+        "text": "Bất cứ Nhà nước nào cũng thể hiện bản chất xã hội rõ nét hơn bản chất giai cấp"
+      },
+      {
+        "key": "D",
+        "text": "Bất cứ Nhà nước nào cũng đều mang bản chất giai cấp và bản chất xã hội"
+      }
+    ],
+    "correctKey": "D"
+  },
+  {
+    "id": "pldc-pk-015",
+    "sourceNumber": 15,
+    "chapterId": "nha-nuoc",
+    "section": "2. Bản chất",
+    "prompt": "Bản chất giai cấp của Nhà nước được thể hiện?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nhà nước là công cụ bảo vệ lợi ích của nhân dân lao động"
+      },
+      {
+        "key": "B",
+        "text": "Nhà nước là một bộ máy trấn áp đặc biệt của giai cấp này đối với giai cấp khác"
+      },
+      {
+        "key": "C",
+        "text": "Nhà nước là công cụ để tổ chức, quản lý xã hội"
+      },
+      {
+        "key": "D",
+        "text": "Cả A, B, C đều đúng"
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-016",
+    "sourceNumber": 16,
+    "chapterId": "nha-nuoc",
+    "section": "2. Bản chất",
+    "prompt": "Bản chất xã hội của Nhà nước được thể hiện?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nhà nước là công cụ sắc bén để duy trì sự thống trị giai cấp"
+      },
+      {
+        "key": "B",
+        "text": "Nhà nước là một bộ máy trấn áp đặc biệt của giai cấp này đối với giai cấp khác"
+      },
+      {
+        "key": "C",
+        "text": "Nhà nước bảo đảm trật tự an toàn xã hội và giải quyết công việc chung của xã hội"
+      },
+      {
+        "key": "D",
+        "text": "Nhà nước là một bộ máy cưỡng chế đặc biệt nằm trong tay giai cấp cầm quyền"
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-017",
+    "sourceNumber": 17,
+    "chapterId": "nha-nuoc",
+    "section": "2. Bản chất",
+    "prompt": "Nhà nước có mấy đặc điểm (thuộc tính) cơ bản?",
+    "options": [
+      {
+        "key": "A",
+        "text": "2"
+      },
+      {
+        "key": "B",
+        "text": "3"
+      },
+      {
+        "key": "C",
+        "text": "4"
+      },
+      {
+        "key": "D",
+        "text": "5"
+      }
+    ],
+    "correctKey": "D"
+  },
+  {
+    "id": "pldc-pk-018",
+    "sourceNumber": 18,
+    "chapterId": "nha-nuoc",
+    "section": "2. Bản chất",
+    "prompt": "Nhà nước có chức năng nào sau đây?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Trấn áp tội phạm"
+      },
+      {
+        "key": "B",
+        "text": "Bảo vệ quyền lợi chính đáng của công dân"
+      },
+      {
+        "key": "C",
+        "text": "Phòng thủ đất nước, chống ngoại xâm"
+      },
+      {
+        "key": "D",
+        "text": "Tất cả các chức năng trên"
+      }
+    ],
+    "correctKey": "D"
+  },
+  {
+    "id": "pldc-pk-019",
+    "sourceNumber": 19,
+    "chapterId": "nha-nuoc",
+    "section": "2. Bản chất",
+    "prompt": "Nhà nước thu thuế để làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chứng tỏ quyền lực của Nhà nước"
+      },
+      {
+        "key": "B",
+        "text": "Phục vụ cho hoạt động chi tiêu công của Nhà nước"
+      },
+      {
+        "key": "C",
+        "text": "Phục vụ cho hoạt động từ thiện"
+      },
+      {
+        "key": "D",
+        "text": "Chỉ nhằm tăng thu nhập cá nhân cho người lãnh đạo"
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-020",
+    "sourceNumber": 20,
+    "chapterId": "nha-nuoc",
+    "section": "2. Bản chất",
+    "prompt": "Nhà nước quy định và thu thuế dưới những hình thức bắt buộc nhằm mục đích?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Có nguồn tài chính để duy trì hoạt động của bộ máy Nhà nước"
+      },
+      {
+        "key": "B",
+        "text": "Trả chi phí cho những công việc chung của xã hội"
+      },
+      {
+        "key": "C",
+        "text": "Cả A và B đều sai"
+      },
+      {
+        "key": "D",
+        "text": "Cả A và B đều đúng"
+      }
+    ],
+    "correctKey": "D"
+  },
+  {
+    "id": "pldc-pk-021",
+    "sourceNumber": 21,
+    "chapterId": "nha-nuoc",
+    "section": "3. Chức năng, kiểu",
+    "prompt": "Đối nội và đối ngoại là những mặt hoạt động chủ yếu của Nhà nước, đó chính là?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bản chất Nhà nước"
+      },
+      {
+        "key": "B",
+        "text": "Đặc trưng cơ bản của Nhà nước"
+      },
+      {
+        "key": "C",
+        "text": "Cách thức tồn tại của Nhà nước"
+      },
+      {
+        "key": "D",
+        "text": "Chức năng của Nhà nước"
+      }
+    ],
+    "correctKey": "D"
+  },
+  {
+    "id": "pldc-pk-022",
+    "sourceNumber": 22,
+    "chapterId": "nha-nuoc",
+    "section": "3. Chức năng, kiểu",
+    "prompt": "Chức năng đối nội và chức năng đối ngoại của Nhà nước có mối quan hệ như thế nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Có mối liên hệ mật thiết với nhau"
+      },
+      {
+        "key": "B",
+        "text": "Chỉ có sự tác động một chiều"
+      },
+      {
+        "key": "C",
+        "text": "Không có sự tác động qua lại"
+      },
+      {
+        "key": "D",
+        "text": "Không có mối quan hệ nào"
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-023",
+    "sourceNumber": 23,
+    "chapterId": "nha-nuoc",
+    "section": "3. Chức năng, kiểu",
+    "prompt": "Việt Nam phối hợp với lực lượng an ninh các quốc gia trong khu vực giải quyết vấn đề tội phạm xuyên quốc gia, đây là hoạt động thể hiện?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chức năng của Nhà nước"
+      },
+      {
+        "key": "B",
+        "text": "Chức năng đối ngoại của Nhà nước"
+      },
+      {
+        "key": "C",
+        "text": "Nhiệm vụ của Nhà nước"
+      },
+      {
+        "key": "D",
+        "text": "Mối quan hệ của Nhà nước Việt Nam"
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-024",
+    "sourceNumber": 24,
+    "chapterId": "nha-nuoc",
+    "section": "3. Chức năng, kiểu",
+    "prompt": "Đẩy mạnh cải cách thủ tục hành chính, tăng cường hiệu quả hoạt động của bộ máy Nhà nước là nội dung thuộc về?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chức năng đối nội của Nhà nước"
+      },
+      {
+        "key": "B",
+        "text": "Quyền hạn của Nhà nước"
+      },
+      {
+        "key": "C",
+        "text": "Chức năng Nhà nước"
+      },
+      {
+        "key": "D",
+        "text": "Nhiệm vụ của Nhà nước"
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-025",
+    "sourceNumber": 25,
+    "chapterId": "nha-nuoc",
+    "section": "3. Chức năng, kiểu",
+    "prompt": "Theo học thuyết Mác – Lênin, kiểu Nhà nước đầu tiên trong lịch sử loài người là?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Công xã nguyên thủy"
+      },
+      {
+        "key": "B",
+        "text": "Nhà nước phong kiến"
+      },
+      {
+        "key": "C",
+        "text": "Nhà nước chủ nô"
+      },
+      {
+        "key": "D",
+        "text": "Nhà nước xã hội chủ nghĩa"
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-026",
+    "sourceNumber": 26,
+    "chapterId": "nha-nuoc",
+    "section": "3. Chức năng, kiểu",
+    "prompt": "Theo quan điểm Mác-xít, kiểu Nhà nước chủ nô tồn tại sự mâu thuẫn giai cấp giữa?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chủ nô và nô lệ"
+      },
+      {
+        "key": "B",
+        "text": "Chủ nô và công nhân"
+      },
+      {
+        "key": "C",
+        "text": "Địa chủ và nông dân"
+      },
+      {
+        "key": "D",
+        "text": "Tư sản và công nhân"
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-027",
+    "sourceNumber": 27,
+    "chapterId": "nha-nuoc",
+    "section": "3. Chức năng, kiểu",
+    "prompt": "Theo quan điểm Mác-xít, kiểu Nhà nước phong kiến tồn tại sự mâu thuẫn giai cấp giữa?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chủ nô và nô lệ"
+      },
+      {
+        "key": "B",
+        "text": "Địa chủ và công nhân"
+      },
+      {
+        "key": "C",
+        "text": "Địa chủ và nông dân"
+      },
+      {
+        "key": "D",
+        "text": "Tư sản và công nhân"
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-028",
+    "sourceNumber": 28,
+    "chapterId": "nha-nuoc",
+    "section": "3. Chức năng, kiểu",
+    "prompt": "Theo quan điểm Mác-xít, kiểu Nhà nước tư sản tồn tại sự mâu thuẫn giai cấp giữa?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chủ nô và nô lệ"
+      },
+      {
+        "key": "B",
+        "text": "Chủ nô và công nhân"
+      },
+      {
+        "key": "C",
+        "text": "Địa chủ và nông dân"
+      },
+      {
+        "key": "D",
+        "text": "Tư sản và công nhân"
+      }
+    ],
+    "correctKey": "D"
+  },
+  {
+    "id": "pldc-pk-029",
+    "sourceNumber": 29,
+    "chapterId": "nha-nuoc",
+    "section": "3. Chức năng, kiểu",
+    "prompt": "Theo quan điểm Mác-xít, kiểu Nhà nước của Việt Nam hiện nay là?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kiểu Nhà nước chủ nô"
+      },
+      {
+        "key": "B",
+        "text": "Kiểu Nhà nước phong kiến"
+      },
+      {
+        "key": "C",
+        "text": "Kiểu Nhà nước tư sản"
+      },
+      {
+        "key": "D",
+        "text": "Kiểu Nhà nước xã hội chủ nghĩa"
+      }
+    ],
+    "correctKey": "D"
+  },
+  {
+    "id": "pldc-pk-030",
+    "sourceNumber": 30,
+    "chapterId": "nha-nuoc",
+    "section": "3. Chức năng, kiểu",
+    "prompt": "Lịch sử xã hội loài người đã tồn tại bao nhiêu kiểu Nhà nước?",
+    "options": [
+      {
+        "key": "A",
+        "text": "2"
+      },
+      {
+        "key": "B",
+        "text": "3"
+      },
+      {
+        "key": "C",
+        "text": "4"
+      },
+      {
+        "key": "D",
+        "text": "5"
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-031",
+    "sourceNumber": 31,
+    "chapterId": "nha-nuoc",
+    "section": "4. Hình thức",
+    "prompt": "Hình thức chính thể của Nhà nước bao gồm các loại?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chính thể quân chủ và cộng hòa dân chủ"
+      },
+      {
+        "key": "B",
+        "text": "Chính thể quân chủ và cộng hòa"
+      },
+      {
+        "key": "C",
+        "text": "Chính thể cộng hòa tổng thống và cộng hòa đại nghị"
+      },
+      {
+        "key": "D",
+        "text": "Chính thể quân chủ tuyệt đối và quân chủ tương đối"
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-032",
+    "sourceNumber": 32,
+    "chapterId": "nha-nuoc",
+    "section": "4. Hình thức",
+    "prompt": "Chính thể quân chủ tuyệt đối thường xuất hiện ở chế độ xã hội nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cộng sản nguyên thủy"
+      },
+      {
+        "key": "B",
+        "text": "Phong kiến"
+      },
+      {
+        "key": "C",
+        "text": "Chiếm hữu nô lệ"
+      },
+      {
+        "key": "D",
+        "text": "Tư bản chủ nghĩa"
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-033",
+    "sourceNumber": 33,
+    "chapterId": "nha-nuoc",
+    "section": "4. Hình thức",
+    "prompt": "Hình thức Nhà nước được tạo thành từ các yếu tố nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hình thức kinh tế; chế độ kinh tế - chính trị; cấu trúc lãnh thổ"
+      },
+      {
+        "key": "B",
+        "text": "Chế độ chính trị; chế độ kinh tế; chế độ văn hóa"
+      },
+      {
+        "key": "C",
+        "text": "Hình thức chính thể; hình thức cấu trúc Nhà nước; chế độ chính trị"
+      },
+      {
+        "key": "D",
+        "text": "Hình thức cấu trúc; hình thức chính thể; chế độ kinh tế - chính trị"
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-034",
+    "sourceNumber": 34,
+    "chapterId": "nha-nuoc",
+    "section": "4. Hình thức",
+    "prompt": "Theo quan điểm chủ nghĩa Mác – Lênin, Nhà nước nào dưới đây là Nhà nước liên bang?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Việt Nam"
+      },
+      {
+        "key": "B",
+        "text": "Trung Quốc"
+      },
+      {
+        "key": "C",
+        "text": "Pháp"
+      },
+      {
+        "key": "D",
+        "text": "Mỹ"
+      }
+    ],
+    "correctKey": "D"
+  },
+  {
+    "id": "pldc-pk-035",
+    "sourceNumber": 35,
+    "chapterId": "nha-nuoc",
+    "section": "4. Hình thức",
+    "prompt": "Theo quan điểm chủ nghĩa Mác – Lênin, Nhà nước nào dưới đây là Nhà nước đơn nhất?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đức"
+      },
+      {
+        "key": "B",
+        "text": "Nga"
+      },
+      {
+        "key": "C",
+        "text": "Singapore"
+      },
+      {
+        "key": "D",
+        "text": "Mỹ"
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-036",
+    "sourceNumber": 36,
+    "chapterId": "nha-nuoc",
+    "section": "4. Hình thức",
+    "prompt": "Theo quan điểm chủ nghĩa Mác – Lênin, Nhà nước nào sau đây có chính thể cộng hòa tổng thống?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mỹ"
+      },
+      {
+        "key": "B",
+        "text": "Trung Quốc"
+      },
+      {
+        "key": "C",
+        "text": "Việt Nam"
+      },
+      {
+        "key": "D",
+        "text": "Triều Tiên"
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-037",
+    "sourceNumber": 37,
+    "chapterId": "nha-nuoc",
+    "section": "4. Hình thức",
+    "prompt": "Chức năng của Nhà nước là những phương diện, loại hoạt động cơ bản của Nhà nước nhằm thực hiện những nhiệm vụ đặt ra trước Nhà nước. Nội dung trên nói đến khái niệm nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dấu hiệu"
+      },
+      {
+        "key": "B",
+        "text": "Vai trò"
+      },
+      {
+        "key": "C",
+        "text": "Chức năng"
+      },
+      {
+        "key": "D",
+        "text": "Thẩm quyền"
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-038",
+    "sourceNumber": 38,
+    "chapterId": "nha-nuoc",
+    "section": "5. Nhà nước Việt Nam",
+    "prompt": "Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam mang bản chất nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bản chất giai cấp"
+      },
+      {
+        "key": "B",
+        "text": "Bản chất xã hội"
+      },
+      {
+        "key": "C",
+        "text": "Bản chất nhân đạo"
+      },
+      {
+        "key": "D",
+        "text": "Bản chất giai cấp và bản chất xã hội"
+      }
+    ],
+    "correctKey": "D"
+  },
+  {
+    "id": "pldc-pk-039",
+    "sourceNumber": 39,
+    "chapterId": "nha-nuoc",
+    "section": "5. Nhà nước Việt Nam",
+    "prompt": "Theo Hiến pháp năm 2013, Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam là?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nhà nước pháp quyền xã hội chủ nghĩa"
+      },
+      {
+        "key": "B",
+        "text": "Nhà nước quân chủ"
+      },
+      {
+        "key": "C",
+        "text": "Nhà nước liên bang"
+      },
+      {
+        "key": "D",
+        "text": "Nhà nước tư sản"
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-040",
+    "sourceNumber": 40,
+    "chapterId": "nha-nuoc",
+    "section": "5. Nhà nước Việt Nam",
+    "prompt": "Nguyên tắc đảm bảo sự lãnh đạo của Đảng Cộng sản Việt Nam đối với việc tổ chức và hoạt động của bộ máy Nhà nước được hiểu là?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đảng xây dựng pháp luật để các cơ quan Nhà nước thực thi"
+      },
+      {
+        "key": "B",
+        "text": "Chỉ các đảng viên mới là người lãnh đạo trong bộ máy Nhà nước"
+      },
+      {
+        "key": "C",
+        "text": "Đảng xây dựng chủ trương, Nhà nước cụ thể hóa các chủ trương đó"
+      },
+      {
+        "key": "D",
+        "text": "Đảng trực tiếp thay thế cơ quan Nhà nước thực hiện chức năng quản lý"
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-041",
+    "sourceNumber": 41,
+    "chapterId": "nha-nuoc",
+    "section": "5. Nhà nước Việt Nam",
+    "prompt": "Cơ quan quyền lực Nhà nước cao nhất trong bộ máy Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam là cơ quan nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chính phủ"
+      },
+      {
+        "key": "B",
+        "text": "Chủ tịch nước"
+      },
+      {
+        "key": "C",
+        "text": "Thủ tướng Chính phủ"
+      },
+      {
+        "key": "D",
+        "text": "Quốc hội"
+      }
+    ],
+    "correctKey": "D"
+  },
+  {
+    "id": "pldc-pk-042",
+    "sourceNumber": 42,
+    "chapterId": "nha-nuoc",
+    "section": "5. Nhà nước Việt Nam",
+    "prompt": "Theo Hiến pháp 2013, Quốc hội nước CHXHCN Việt Nam là?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cơ quan quyền lực Nhà nước cao nhất"
+      },
+      {
+        "key": "B",
+        "text": "Cơ quan đại biểu cao nhất của nhân dân"
+      },
+      {
+        "key": "C",
+        "text": "Cơ quan có quyền lập hiến, lập pháp"
+      },
+      {
+        "key": "D",
+        "text": "Cả A, B và C"
+      }
+    ],
+    "correctKey": "D"
+  },
+  {
+    "id": "pldc-pk-043",
+    "sourceNumber": 43,
+    "chapterId": "nha-nuoc",
+    "section": "5. Nhà nước Việt Nam",
+    "prompt": "Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam không có quyền?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Lập pháp"
+      },
+      {
+        "key": "B",
+        "text": "Giám sát tối cao"
+      },
+      {
+        "key": "C",
+        "text": "Xét xử"
+      },
+      {
+        "key": "D",
+        "text": "Lập hiến"
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-044",
+    "sourceNumber": 44,
+    "chapterId": "nha-nuoc",
+    "section": "5. Nhà nước Việt Nam",
+    "prompt": "Theo Hiến pháp 2013, Chính phủ nước CHXHCN Việt Nam là?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cơ quan hành chính Nhà nước cao nhất"
+      },
+      {
+        "key": "B",
+        "text": "Cơ quan hành pháp Nhà nước cao nhất"
+      },
+      {
+        "key": "C",
+        "text": "Cơ quan chấp hành cao nhất của Nhà nước"
+      },
+      {
+        "key": "D",
+        "text": "Cơ quan giám sát cao nhất"
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-045",
+    "sourceNumber": 45,
+    "chapterId": "nha-nuoc",
+    "section": "5. Nhà nước Việt Nam",
+    "prompt": "Theo Hiến pháp 2013, Thủ tướng Chính phủ nước CHXHCN Việt Nam do cơ quan nào bầu ra?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nhân dân bầu trực tiếp"
+      },
+      {
+        "key": "B",
+        "text": "Quốc hội"
+      },
+      {
+        "key": "C",
+        "text": "Chủ tịch nước"
+      },
+      {
+        "key": "D",
+        "text": "Tòa án nhân dân tối cao"
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-046",
+    "sourceNumber": 46,
+    "chapterId": "nha-nuoc",
+    "section": "5. Nhà nước Việt Nam",
+    "prompt": "Cơ quan nào có chức năng xét xử ở nước CHXHCN Việt Nam?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bộ Công an"
+      },
+      {
+        "key": "B",
+        "text": "Viện Kiểm sát nhân dân"
+      },
+      {
+        "key": "C",
+        "text": "Tòa án nhân dân"
+      },
+      {
+        "key": "D",
+        "text": "Bộ Tư pháp"
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-047",
+    "sourceNumber": 47,
+    "chapterId": "nha-nuoc",
+    "section": "5. Nhà nước Việt Nam",
+    "prompt": "Theo Hiến pháp 2013, nhiệm kỳ của Quốc hội nước CHXHCN Việt Nam là?",
+    "options": [
+      {
+        "key": "A",
+        "text": "3 năm"
+      },
+      {
+        "key": "B",
+        "text": "4 năm"
+      },
+      {
+        "key": "C",
+        "text": "5 năm"
+      },
+      {
+        "key": "D",
+        "text": "6 năm"
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-048",
+    "sourceNumber": 48,
+    "chapterId": "nha-nuoc",
+    "section": "5. Nhà nước Việt Nam",
+    "prompt": "Ủy ban thường vụ Quốc hội nước CHXHCN Việt Nam là?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cơ quan chuyên môn của Quốc hội"
+      },
+      {
+        "key": "B",
+        "text": "Cơ quan lãnh đạo Quốc hội"
+      },
+      {
+        "key": "C",
+        "text": "Cơ quan thường trực của Quốc hội"
+      },
+      {
+        "key": "D",
+        "text": "Cơ quan chấp hành Quốc hội"
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-049",
+    "sourceNumber": 49,
+    "chapterId": "nha-nuoc",
+    "section": "5. Nhà nước Việt Nam",
+    "prompt": "Hội đồng nhân dân do ai trực tiếp bầu ra?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quốc hội"
+      },
+      {
+        "key": "B",
+        "text": "Chính phủ"
+      },
+      {
+        "key": "C",
+        "text": "Nhân dân địa phương"
+      },
+      {
+        "key": "D",
+        "text": "Tòa án nhân dân tối cao"
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-050",
+    "sourceNumber": 50,
+    "chapterId": "nha-nuoc",
+    "section": "5. Nhà nước Việt Nam",
+    "prompt": "Theo Hiến pháp 2013, việc thực hiện các quyền nào là thống nhất, có sự phân công, phối hợp, kiểm soát giữa các cơ quan Nhà nước?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Lập pháp, hành chính và tư pháp"
+      },
+      {
+        "key": "B",
+        "text": "Lập quy, hành chính và tư pháp"
+      },
+      {
+        "key": "C",
+        "text": "Hành pháp, lập quy và tư pháp"
+      },
+      {
+        "key": "D",
+        "text": "Lập pháp, hành pháp và tư pháp"
+      }
+    ],
+    "correctKey": "D"
+  },
+  {
+    "id": "pldc-pk-051",
+    "sourceNumber": 2,
+    "chapterId": "phap-luat",
+    "section": "",
+    "prompt": "Pháp luật chưa tồn tại trong xã hội nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Xã hội phong kiến."
+      },
+      {
+        "key": "B",
+        "text": "Xã hội tư bản chủ nghĩa."
+      },
+      {
+        "key": "C",
+        "text": "Xã hội cộng sản nguyên thủy."
+      },
+      {
+        "key": "D",
+        "text": "Xã hội chiếm hữu nô lệ."
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-052",
+    "sourceNumber": 3,
+    "chapterId": "phap-luat",
+    "section": "",
+    "prompt": "Theo học thuyết Mác – Lênin, nhà nước và pháp luật có mối quan hệ như thế nào về nguồn gốc?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Xuất hiện độc lập với nhau."
+      },
+      {
+        "key": "B",
+        "text": "Pháp luật xuất hiện trước nhà nước."
+      },
+      {
+        "key": "C",
+        "text": "Nhà nước xuất hiện trước pháp luật rất lâu."
+      },
+      {
+        "key": "D",
+        "text": "Cùng xuất hiện, tồn tại, phát triển và tiêu vong."
+      }
+    ],
+    "correctKey": "D"
+  },
+  {
+    "id": "pldc-pk-053",
+    "sourceNumber": 4,
+    "chapterId": "phap-luat",
+    "section": "",
+    "prompt": "Quan điểm cho rằng pháp luật do đấng siêu nhiên, thần linh hoặc thượng đế tạo ra thuộc học thuyết nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Thuyết thần học."
+      },
+      {
+        "key": "B",
+        "text": "Thuyết gia trưởng."
+      },
+      {
+        "key": "C",
+        "text": "Thuyết khế ước xã hội."
+      },
+      {
+        "key": "D",
+        "text": "Học thuyết Mác – Lênin."
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-054",
+    "sourceNumber": 5,
+    "chapterId": "phap-luat",
+    "section": "",
+    "prompt": "Theo học thuyết Mác – Lênin, pháp luật là sản phẩm của yếu tố nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tôn giáo."
+      },
+      {
+        "key": "B",
+        "text": "Đạo đức."
+      },
+      {
+        "key": "C",
+        "text": "Nhà nước trong xã hội có giai cấp."
+      },
+      {
+        "key": "D",
+        "text": "Các tổ chức xã hội tự quản."
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-055",
+    "sourceNumber": 6,
+    "chapterId": "phap-luat",
+    "section": "",
+    "prompt": "Pháp luật được hình thành bằng những con đường nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ bằng việc Nhà nước ban hành văn bản."
+      },
+      {
+        "key": "B",
+        "text": "Chỉ bằng việc Nhà nước thừa nhận tập quán."
+      },
+      {
+        "key": "C",
+        "text": "Nhà nước ban hành văn bản và thừa nhận những quy phạm phù hợp."
+      },
+      {
+        "key": "D",
+        "text": "Do cá nhân tự thỏa thuận và thực hiện."
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-056",
+    "sourceNumber": 7,
+    "chapterId": "phap-luat",
+    "section": "",
+    "prompt": "Pháp luật là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hệ thống quy tắc đạo đức do xã hội đặt ra."
+      },
+      {
+        "key": "B",
+        "text": "Hệ thống quy tắc xử sự có tính bắt buộc chung, do Nhà nước ban hành hoặc thừa nhận."
+      },
+      {
+        "key": "C",
+        "text": "Những quy định chỉ áp dụng đối với cán bộ nhà nước."
+      },
+      {
+        "key": "D",
+        "text": "Những quy tắc mang tính tự nguyện trong xã hội."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-057",
+    "sourceNumber": 8,
+    "chapterId": "phap-luat",
+    "section": "",
+    "prompt": "Bản chất của pháp luật bao gồm những yếu tố nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tính chính trị và tính kinh tế."
+      },
+      {
+        "key": "B",
+        "text": "Tính đạo đức và tính xã hội."
+      },
+      {
+        "key": "C",
+        "text": "Tính giai cấp và giá trị xã hội."
+      },
+      {
+        "key": "D",
+        "text": "Tính tự nguyện và tính cưỡng chế."
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-058",
+    "sourceNumber": 9,
+    "chapterId": "phap-luat",
+    "section": "",
+    "prompt": "Tính giai cấp của pháp luật thể hiện rõ nhất ở nội dung nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pháp luật phản ánh ý chí của giai cấp thống trị."
+      },
+      {
+        "key": "B",
+        "text": "Pháp luật phản ánh phong tục của mọi cộng đồng."
+      },
+      {
+        "key": "C",
+        "text": "Pháp luật chỉ bảo vệ lợi ích của cá nhân."
+      },
+      {
+        "key": "D",
+        "text": "Pháp luật không chịu ảnh hưởng của điều kiện kinh tế."
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-059",
+    "sourceNumber": 10,
+    "chapterId": "phap-luat",
+    "section": "",
+    "prompt": "Giá trị xã hội của pháp luật thể hiện ở điểm nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pháp luật chỉ biểu thị ý chí của giai cấp thống trị."
+      },
+      {
+        "key": "B",
+        "text": "Pháp luật là thước đo hành vi con người và phản ánh trình độ văn minh của xã hội."
+      },
+      {
+        "key": "C",
+        "text": "Pháp luật chỉ bảo vệ lợi ích của Nhà nước."
+      },
+      {
+        "key": "D",
+        "text": "Pháp luật chỉ được áp dụng trong cơ quan công quyền."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-060",
+    "sourceNumber": 11,
+    "chapterId": "phap-luat",
+    "section": "2. Thuộc tính, chức năng",
+    "prompt": "Theo slide Chương 2, pháp luật có những thuộc tính cơ bản nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tính tự nguyện, tính đạo đức, tính phổ biến."
+      },
+      {
+        "key": "B",
+        "text": "Tính quy phạm phổ biến, tính bắt buộc chung, tính xác định chặt chẽ về mặt hình thức."
+      },
+      {
+        "key": "C",
+        "text": "Tính giai cấp, tính xã hội, tính lịch sử."
+      },
+      {
+        "key": "D",
+        "text": "Tính cưỡng chế, tính tự quản, tính linh hoạt."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-061",
+    "sourceNumber": 12,
+    "chapterId": "phap-luat",
+    "section": "2. Thuộc tính, chức năng",
+    "prompt": "Tính quy phạm phổ biến của pháp luật được hiểu là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pháp luật chỉ áp dụng cho một cá nhân cụ thể."
+      },
+      {
+        "key": "B",
+        "text": "Pháp luật chỉ áp dụng cho cơ quan nhà nước."
+      },
+      {
+        "key": "C",
+        "text": "Pháp luật đặt ra khuôn mẫu xử sự chung cho các chủ thể thuộc phạm vi điều chỉnh."
+      },
+      {
+        "key": "D",
+        "text": "Pháp luật chỉ áp dụng khi có tranh chấp."
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-062",
+    "sourceNumber": 13,
+    "chapterId": "phap-luat",
+    "section": "2. Thuộc tính, chức năng",
+    "prompt": "Tính bắt buộc chung của pháp luật thể hiện ở điểm nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mọi người có thể tự lựa chọn thực hiện hoặc không."
+      },
+      {
+        "key": "B",
+        "text": "Pháp luật áp dụng đối với mọi thành viên thuộc phạm vi điều chỉnh."
+      },
+      {
+        "key": "C",
+        "text": "Pháp luật chỉ áp dụng đối với người có chức vụ."
+      },
+      {
+        "key": "D",
+        "text": "Pháp luật chỉ áp dụng trong một địa phương."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-063",
+    "sourceNumber": 14,
+    "chapterId": "phap-luat",
+    "section": "2. Thuộc tính, chức năng",
+    "prompt": "Tính xác định chặt chẽ về mặt hình thức thể hiện ở đâu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pháp luật được thể hiện bằng những hình thức xác định, nội dung rõ ràng."
+      },
+      {
+        "key": "B",
+        "text": "Pháp luật được truyền miệng qua nhiều thế hệ."
+      },
+      {
+        "key": "C",
+        "text": "Pháp luật chỉ tồn tại dưới dạng phong tục."
+      },
+      {
+        "key": "D",
+        "text": "Pháp luật không cần quy định về trình tự ban hành."
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-064",
+    "sourceNumber": 15,
+    "chapterId": "phap-luat",
+    "section": "2. Thuộc tính, chức năng",
+    "prompt": "Ưu thế nổi bật của pháp luật so với nhiều quy phạm xã hội khác là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tính tự nguyện."
+      },
+      {
+        "key": "B",
+        "text": "Tính truyền thống."
+      },
+      {
+        "key": "C",
+        "text": "Tính bắt buộc và được Nhà nước bảo đảm thực hiện."
+      },
+      {
+        "key": "D",
+        "text": "Tính linh hoạt tuyệt đối."
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-065",
+    "sourceNumber": 16,
+    "chapterId": "phap-luat",
+    "section": "2. Thuộc tính, chức năng",
+    "prompt": "Pháp luật có chức năng nào sau đây?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Điều chỉnh các quan hệ xã hội."
+      },
+      {
+        "key": "B",
+        "text": "Bảo vệ các quan hệ xã hội."
+      },
+      {
+        "key": "C",
+        "text": "Giáo dục."
+      },
+      {
+        "key": "D",
+        "text": "Cả A, B và C."
+      }
+    ],
+    "correctKey": "D"
+  },
+  {
+    "id": "pldc-pk-066",
+    "sourceNumber": 17,
+    "chapterId": "phap-luat",
+    "section": "2. Thuộc tính, chức năng",
+    "prompt": "Pháp luật xác định quyền và nghĩa vụ pháp lý của các chủ thể trong quan hệ xã hội. Đây là biểu hiện của chức năng nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chức năng giáo dục."
+      },
+      {
+        "key": "B",
+        "text": "Chức năng điều chỉnh các quan hệ xã hội."
+      },
+      {
+        "key": "C",
+        "text": "Chức năng bảo vệ các quan hệ xã hội."
+      },
+      {
+        "key": "D",
+        "text": "Chức năng quản lý kinh tế."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-067",
+    "sourceNumber": 18,
+    "chapterId": "phap-luat",
+    "section": "2. Thuộc tính, chức năng",
+    "prompt": "Pháp luật quy định các biện pháp nhằm bảo vệ những quan hệ xã hội được Nhà nước thừa nhận. Đây là chức năng nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chức năng bảo vệ."
+      },
+      {
+        "key": "B",
+        "text": "Chức năng giáo dục."
+      },
+      {
+        "key": "C",
+        "text": "Chức năng điều chỉnh."
+      },
+      {
+        "key": "D",
+        "text": "Chức năng tổ chức."
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-068",
+    "sourceNumber": 19,
+    "chapterId": "phap-luat",
+    "section": "2. Thuộc tính, chức năng",
+    "prompt": "Chức năng giáo dục của pháp luật thể hiện rõ nhất ở nội dung nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Xác lập quyền sở hữu tài sản."
+      },
+      {
+        "key": "B",
+        "text": "Quy định cơ cấu tổ chức Nhà nước."
+      },
+      {
+        "key": "C",
+        "text": "Tác động đến nhận thức, ý thức và hành vi của con người."
+      },
+      {
+        "key": "D",
+        "text": "Quy định thẩm quyền ban hành văn bản."
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-069",
+    "sourceNumber": 20,
+    "chapterId": "phap-luat",
+    "section": "2. Thuộc tính, chức năng",
+    "prompt": "Nhận định nào sau đây là sai khi nói về chức năng của pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pháp luật có chức năng điều chỉnh quan hệ xã hội."
+      },
+      {
+        "key": "B",
+        "text": "Pháp luật có chức năng bảo vệ quan hệ xã hội."
+      },
+      {
+        "key": "C",
+        "text": "Pháp luật có chức năng giáo dục."
+      },
+      {
+        "key": "D",
+        "text": "Pháp luật có chức năng bảo vệ tất cả mọi quan hệ xã hội đang tồn tại."
+      }
+    ],
+    "correctKey": "D"
+  },
+  {
+    "id": "pldc-pk-070",
+    "sourceNumber": 21,
+    "chapterId": "phap-luat",
+    "section": "3. Kiểu pháp luật",
+    "prompt": "Kiểu pháp luật là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cách thức tổ chức bộ máy nhà nước."
+      },
+      {
+        "key": "B",
+        "text": "Tổng thể những dấu hiệu cơ bản, đặc thù của pháp luật trong một hình thái kinh tế – xã hội nhất định."
+      },
+      {
+        "key": "C",
+        "text": "Cách thức Nhà nước ban hành văn bản pháp luật."
+      },
+      {
+        "key": "D",
+        "text": "Hệ thống các cơ quan thực hiện pháp luật."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-071",
+    "sourceNumber": 22,
+    "chapterId": "phap-luat",
+    "section": "3. Kiểu pháp luật",
+    "prompt": "Trong lịch sử, có bao nhiêu kiểu pháp luật cơ bản theo phân loại trong bài giảng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "2 kiểu."
+      },
+      {
+        "key": "B",
+        "text": "3 kiểu."
+      },
+      {
+        "key": "C",
+        "text": "4 kiểu."
+      },
+      {
+        "key": "D",
+        "text": "5 kiểu."
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-072",
+    "sourceNumber": 23,
+    "chapterId": "phap-luat",
+    "section": "3. Kiểu pháp luật",
+    "prompt": "Các kiểu pháp luật trong lịch sử bao gồm những kiểu nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chủ nô, phong kiến, tư sản, xã hội chủ nghĩa."
+      },
+      {
+        "key": "B",
+        "text": "Nguyên thủy, chủ nô, tư bản, cộng sản."
+      },
+      {
+        "key": "C",
+        "text": "Chủ nô, quân chủ, cộng hòa, xã hội chủ nghĩa."
+      },
+      {
+        "key": "D",
+        "text": "Phong kiến, tư bản, dân chủ, cộng sản."
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-073",
+    "sourceNumber": 24,
+    "chapterId": "phap-luat",
+    "section": "3. Kiểu pháp luật",
+    "prompt": "Kiểu pháp luật chủ nô phản ánh ý chí của giai cấp nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Giai cấp nông dân."
+      },
+      {
+        "key": "B",
+        "text": "Giai cấp chủ nô."
+      },
+      {
+        "key": "C",
+        "text": "Giai cấp tư sản."
+      },
+      {
+        "key": "D",
+        "text": "Giai cấp công nhân."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-074",
+    "sourceNumber": 25,
+    "chapterId": "phap-luat",
+    "section": "3. Kiểu pháp luật",
+    "prompt": "Đặc trưng nổi bật của pháp luật chủ nô là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Công khai thừa nhận chế độ bóc lột nô lệ."
+      },
+      {
+        "key": "B",
+        "text": "Xóa bỏ hoàn toàn sự phân chia giai cấp."
+      },
+      {
+        "key": "C",
+        "text": "Bảo đảm bình đẳng tuyệt đối giữa chủ nô và nô lệ."
+      },
+      {
+        "key": "D",
+        "text": "Bảo vệ quyền lợi của giai cấp công nhân."
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-075",
+    "sourceNumber": 26,
+    "chapterId": "phap-luat",
+    "section": "3. Kiểu pháp luật",
+    "prompt": "Pháp luật phong kiến chủ yếu phản ánh ý chí và bảo vệ lợi ích của giai cấp nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Giai cấp tư sản."
+      },
+      {
+        "key": "B",
+        "text": "Giai cấp chủ nô."
+      },
+      {
+        "key": "C",
+        "text": "Giai cấp địa chủ, phong kiến."
+      },
+      {
+        "key": "D",
+        "text": "Giai cấp công nhân."
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-076",
+    "sourceNumber": 27,
+    "chapterId": "phap-luat",
+    "section": "3. Kiểu pháp luật",
+    "prompt": "Đặc điểm nổi bật của pháp luật phong kiến là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quy định đẳng cấp và đặc quyền, đặc lợi của địa chủ, phong kiến."
+      },
+      {
+        "key": "B",
+        "text": "Xóa bỏ mọi hình thức sở hữu tư nhân."
+      },
+      {
+        "key": "C",
+        "text": "Công nhận quyền bình đẳng tuyệt đối giữa các tầng lớp."
+      },
+      {
+        "key": "D",
+        "text": "Bảo vệ quyền lợi của giai cấp công nhân."
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-077",
+    "sourceNumber": 28,
+    "chapterId": "phap-luat",
+    "section": "3. Kiểu pháp luật",
+    "prompt": "Pháp luật tư sản phản ánh ý chí của giai cấp nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Giai cấp chủ nô."
+      },
+      {
+        "key": "B",
+        "text": "Giai cấp địa chủ."
+      },
+      {
+        "key": "C",
+        "text": "Giai cấp tư sản."
+      },
+      {
+        "key": "D",
+        "text": "Giai cấp nông dân."
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-078",
+    "sourceNumber": 29,
+    "chapterId": "phap-luat",
+    "section": "3. Kiểu pháp luật",
+    "prompt": "Pháp luật xã hội chủ nghĩa hướng đến bảo vệ lợi ích của đối tượng nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ giai cấp địa chủ."
+      },
+      {
+        "key": "B",
+        "text": "Nhân dân và người lao động."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ giai cấp tư sản."
+      },
+      {
+        "key": "D",
+        "text": "Chỉ tầng lớp quý tộc."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-079",
+    "sourceNumber": 30,
+    "chapterId": "phap-luat",
+    "section": "3. Kiểu pháp luật",
+    "prompt": "Cơ sở để phân biệt các kiểu pháp luật trong lịch sử là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hình thái kinh tế – xã hội và bản chất giai cấp của pháp luật."
+      },
+      {
+        "key": "B",
+        "text": "Số lượng văn bản pháp luật."
+      },
+      {
+        "key": "C",
+        "text": "Hình thức tổ chức bộ máy nhà nước."
+      },
+      {
+        "key": "D",
+        "text": "Diện tích lãnh thổ quốc gia."
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-080",
+    "sourceNumber": 31,
+    "chapterId": "phap-luat",
+    "section": "4. Hình thức pháp luật",
+    "prompt": "Hình thức pháp luật là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cách thức mà giai cấp thống trị nâng ý chí của giai cấp mình lên thành luật."
+      },
+      {
+        "key": "B",
+        "text": "Cách thức tổ chức bộ máy nhà nước."
+      },
+      {
+        "key": "C",
+        "text": "Hệ thống các cơ quan thực thi pháp luật."
+      },
+      {
+        "key": "D",
+        "text": "Những quy tắc đạo đức được xã hội thừa nhận."
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-081",
+    "sourceNumber": 32,
+    "chapterId": "phap-luat",
+    "section": "4. Hình thức pháp luật",
+    "prompt": "Theo bài giảng, các hình thức pháp luật cơ bản gồm những hình thức nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tập quán pháp, tiền lệ pháp/án lệ, văn bản quy phạm pháp luật."
+      },
+      {
+        "key": "B",
+        "text": "Hiến pháp, đạo đức, tập quán."
+      },
+      {
+        "key": "C",
+        "text": "Luật, nghị định, thông tư."
+      },
+      {
+        "key": "D",
+        "text": "Văn bản hành chính, điều lệ, nội quy."
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-082",
+    "sourceNumber": 33,
+    "chapterId": "phap-luat",
+    "section": "4. Hình thức pháp luật",
+    "prompt": "Tập quán pháp là hình thức pháp luật được hình thành bằng cách nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nhà nước thừa nhận một số tập quán phù hợp và bảo đảm thực hiện."
+      },
+      {
+        "key": "B",
+        "text": "Tòa án tự đặt ra quy tắc xử sự mới."
+      },
+      {
+        "key": "C",
+        "text": "Quốc hội ban hành mọi tập quán trong xã hội."
+      },
+      {
+        "key": "D",
+        "text": "Cá nhân tự thỏa thuận và áp dụng."
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-083",
+    "sourceNumber": 34,
+    "chapterId": "phap-luat",
+    "section": "4. Hình thức pháp luật",
+    "prompt": "Hình thức pháp luật xuất hiện sớm nhất trong lịch sử là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Văn bản quy phạm pháp luật."
+      },
+      {
+        "key": "B",
+        "text": "Tiền lệ pháp."
+      },
+      {
+        "key": "C",
+        "text": "Tập quán pháp."
+      },
+      {
+        "key": "D",
+        "text": "Án lệ."
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-084",
+    "sourceNumber": 35,
+    "chapterId": "phap-luat",
+    "section": "4. Hình thức pháp luật",
+    "prompt": "Nhận định nào sau đây là sai khi nói về tập quán pháp?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tập quán pháp có nguồn gốc từ những tập quán tồn tại trong xã hội."
+      },
+      {
+        "key": "B",
+        "text": "Nhà nước có thể thừa nhận tập quán phù hợp để trở thành pháp luật."
+      },
+      {
+        "key": "C",
+        "text": "Tất cả tập quán tồn tại trong xã hội đều tự động trở thành pháp luật."
+      },
+      {
+        "key": "D",
+        "text": "Tập quán pháp là một hình thức pháp luật."
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-085",
+    "sourceNumber": 36,
+    "chapterId": "phap-luat",
+    "section": "4. Hình thức pháp luật",
+    "prompt": "Tiền lệ pháp/án lệ được hiểu là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nhà nước thừa nhận quyết định đã có của cơ quan xét xử làm căn cứ giải quyết vụ việc tương tự."
+      },
+      {
+        "key": "B",
+        "text": "Nhà nước thừa nhận mọi phong tục trong xã hội."
+      },
+      {
+        "key": "C",
+        "text": "Quy định do cá nhân tự đặt ra."
+      },
+      {
+        "key": "D",
+        "text": "Văn bản do Quốc hội ban hành."
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-086",
+    "sourceNumber": 37,
+    "chapterId": "phap-luat",
+    "section": "4. Hình thức pháp luật",
+    "prompt": "Hình thức pháp luật nào dựa trên việc thừa nhận một số quyết định xét xử trước đó để giải quyết các vụ việc tương tự về sau?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tập quán pháp."
+      },
+      {
+        "key": "B",
+        "text": "Tiền lệ pháp."
+      },
+      {
+        "key": "C",
+        "text": "Văn bản quy phạm pháp luật."
+      },
+      {
+        "key": "D",
+        "text": "Điều lệ pháp."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-087",
+    "sourceNumber": 38,
+    "chapterId": "phap-luat",
+    "section": "4. Hình thức pháp luật",
+    "prompt": "Án lệ số 01/2016/AL được đề cập trong slide Phenikaa liên quan đến vụ án nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tranh chấp hợp đồng mua bán."
+      },
+      {
+        "key": "B",
+        "text": "Tranh chấp quyền sử dụng đất."
+      },
+      {
+        "key": "C",
+        "text": "Giết người."
+      },
+      {
+        "key": "D",
+        "text": "Tranh chấp thừa kế."
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-088",
+    "sourceNumber": 39,
+    "chapterId": "phap-luat",
+    "section": "4. Hình thức pháp luật",
+    "prompt": "Văn bản quy phạm pháp luật là văn bản do chủ thể nào ban hành hoặc phối hợp ban hành?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bất kỳ cá nhân nào."
+      },
+      {
+        "key": "B",
+        "text": "Cơ quan nhà nước có thẩm quyền."
+      },
+      {
+        "key": "C",
+        "text": "Các tổ chức xã hội tự quản."
+      },
+      {
+        "key": "D",
+        "text": "Các doanh nghiệp tư nhân."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-089",
+    "sourceNumber": 40,
+    "chapterId": "phap-luat",
+    "section": "4. Hình thức pháp luật",
+    "prompt": "Văn bản quy phạm pháp luật phải đáp ứng yêu cầu nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Được ban hành đúng thẩm quyền, hình thức, trình tự và thủ tục luật định."
+      },
+      {
+        "key": "B",
+        "text": "Chỉ cần có chữ ký của người đứng đầu doanh nghiệp."
+      },
+      {
+        "key": "C",
+        "text": "Không cần chứa quy tắc xử sự chung."
+      },
+      {
+        "key": "D",
+        "text": "Chỉ cần được đa số người dân đồng ý."
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-090",
+    "sourceNumber": 41,
+    "chapterId": "phap-luat",
+    "section": "5. Vận dụng",
+    "prompt": "Một tập quán được Nhà nước thừa nhận và bảo đảm thực hiện bằng quyền lực nhà nước. Đây là hình thức pháp luật nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tiền lệ pháp."
+      },
+      {
+        "key": "B",
+        "text": "Tập quán pháp."
+      },
+      {
+        "key": "C",
+        "text": "Văn bản quy phạm pháp luật."
+      },
+      {
+        "key": "D",
+        "text": "Án lệ."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-091",
+    "sourceNumber": 42,
+    "chapterId": "phap-luat",
+    "section": "5. Vận dụng",
+    "prompt": "Một Tòa án sử dụng quyết định xét xử trước đó làm căn cứ giải quyết vụ việc có tình tiết tương tự. Đây là biểu hiện của hình thức nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tập quán pháp."
+      },
+      {
+        "key": "B",
+        "text": "Văn bản quy phạm pháp luật."
+      },
+      {
+        "key": "C",
+        "text": "Tiền lệ pháp/án lệ."
+      },
+      {
+        "key": "D",
+        "text": "Quy phạm đạo đức."
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-092",
+    "sourceNumber": 43,
+    "chapterId": "phap-luat",
+    "section": "5. Vận dụng",
+    "prompt": "Quốc hội ban hành một văn bản chứa các quy tắc xử sự chung, có hiệu lực bắt buộc chung. Đây là hình thức pháp luật nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tập quán pháp."
+      },
+      {
+        "key": "B",
+        "text": "Tiền lệ pháp."
+      },
+      {
+        "key": "C",
+        "text": "Văn bản quy phạm pháp luật."
+      },
+      {
+        "key": "D",
+        "text": "Án lệ."
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-093",
+    "sourceNumber": 44,
+    "chapterId": "phap-luat",
+    "section": "5. Vận dụng",
+    "prompt": "Việt Nam chủ yếu sử dụng hình thức pháp luật nào theo nội dung bài giảng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tập quán pháp."
+      },
+      {
+        "key": "B",
+        "text": "Tiền lệ pháp."
+      },
+      {
+        "key": "C",
+        "text": "Án lệ."
+      },
+      {
+        "key": "D",
+        "text": "Văn bản quy phạm pháp luật."
+      }
+    ],
+    "correctKey": "D"
+  },
+  {
+    "id": "pldc-pk-094",
+    "sourceNumber": 45,
+    "chapterId": "phap-luat",
+    "section": "5. Vận dụng",
+    "prompt": "Nhận định nào sau đây phân biệt đúng kiểu pháp luật và hình thức pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hai khái niệm có ý nghĩa hoàn toàn giống nhau."
+      },
+      {
+        "key": "B",
+        "text": "Kiểu pháp luật phản ánh những dấu hiệu cơ bản của pháp luật trong một hình thái kinh tế – xã hội; hình thức pháp luật là cách thức thể hiện ý chí thành luật."
+      },
+      {
+        "key": "C",
+        "text": "Kiểu pháp luật chỉ nói về văn bản; hình thức pháp luật chỉ nói về cơ quan nhà nước."
+      },
+      {
+        "key": "D",
+        "text": "Hai khái niệm đều chỉ cách thức xét xử của Tòa án."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-095",
+    "sourceNumber": 46,
+    "chapterId": "phap-luat",
+    "section": "5. Vận dụng",
+    "prompt": "Một quy định pháp luật áp dụng cho tất cả cá nhân thuộc phạm vi điều chỉnh, không phân biệt địa vị xã hội. Điều này thể hiện thuộc tính nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tính bắt buộc chung."
+      },
+      {
+        "key": "B",
+        "text": "Tính tự nguyện."
+      },
+      {
+        "key": "C",
+        "text": "Tính đạo đức."
+      },
+      {
+        "key": "D",
+        "text": "Tính truyền thống."
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-096",
+    "sourceNumber": 47,
+    "chapterId": "phap-luat",
+    "section": "5. Vận dụng",
+    "prompt": "Nhà nước quy định hành vi bị cấm và hậu quả pháp lý khi chủ thể vi phạm. Điều này thể hiện vai trò nào của pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ có chức năng giáo dục."
+      },
+      {
+        "key": "B",
+        "text": "Chức năng bảo vệ các quan hệ xã hội."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ có chức năng điều chỉnh."
+      },
+      {
+        "key": "D",
+        "text": "Không thuộc chức năng của pháp luật."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-097",
+    "sourceNumber": 48,
+    "chapterId": "phap-luat",
+    "section": "5. Vận dụng",
+    "prompt": "Pháp luật quy định quyền và nghĩa vụ của người mua, người bán trong giao dịch mua bán hàng hóa. Đây là biểu hiện của chức năng nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chức năng giáo dục."
+      },
+      {
+        "key": "B",
+        "text": "Chức năng điều chỉnh các quan hệ xã hội."
+      },
+      {
+        "key": "C",
+        "text": "Chức năng bảo vệ."
+      },
+      {
+        "key": "D",
+        "text": "Chức năng đối ngoại."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-098",
+    "sourceNumber": 49,
+    "chapterId": "phap-luat",
+    "section": "5. Vận dụng",
+    "prompt": "Nhận định nào sau đây đúng về bản chất pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pháp luật chỉ mang tính giai cấp, không có giá trị xã hội."
+      },
+      {
+        "key": "B",
+        "text": "Pháp luật chỉ phản ánh lợi ích chung, không chịu ảnh hưởng của giai cấp."
+      },
+      {
+        "key": "C",
+        "text": "Pháp luật vừa mang tính giai cấp, vừa có giá trị xã hội."
+      },
+      {
+        "key": "D",
+        "text": "Pháp luật không liên quan đến điều kiện kinh tế – xã hội."
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-099",
+    "sourceNumber": 50,
+    "chapterId": "phap-luat",
+    "section": "5. Vận dụng",
+    "prompt": "Nhận định nào sau đây đúng về hình thức pháp luật ở Việt Nam theo slide Chương 2?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tập quán pháp là hình thức chủ yếu."
+      },
+      {
+        "key": "B",
+        "text": "Tiền lệ pháp là hình thức chủ yếu."
+      },
+      {
+        "key": "C",
+        "text": "Văn bản quy phạm pháp luật là hình thức chủ yếu."
+      },
+      {
+        "key": "D",
+        "text": "Án lệ là hình thức duy nhất."
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-100",
+    "sourceNumber": 2,
+    "chapterId": "quan-he-phap-luat",
+    "section": "",
+    "prompt": "Quy phạm pháp luật có mục đích chủ yếu là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Điều chỉnh các quan hệ xã hội."
+      },
+      {
+        "key": "B",
+        "text": "Bảo vệ lợi ích cá nhân của người ban hành."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ điều chỉnh hoạt động kinh doanh."
+      },
+      {
+        "key": "D",
+        "text": "Thay thế các quy tắc đạo đức."
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-101",
+    "sourceNumber": 3,
+    "chapterId": "quan-he-phap-luat",
+    "section": "",
+    "prompt": "Quy phạm pháp luật có đặc điểm nào sau đây?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ áp dụng một lần duy nhất."
+      },
+      {
+        "key": "B",
+        "text": "Không có tính bắt buộc."
+      },
+      {
+        "key": "C",
+        "text": "Có tính bắt buộc chung."
+      },
+      {
+        "key": "D",
+        "text": "Chỉ áp dụng với người ban hành."
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-102",
+    "sourceNumber": 4,
+    "chapterId": "quan-he-phap-luat",
+    "section": "",
+    "prompt": "Quy phạm pháp luật do chủ thể nào đặt ra hoặc thừa nhận?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Các tổ chức xã hội."
+      },
+      {
+        "key": "B",
+        "text": "Nhà nước."
+      },
+      {
+        "key": "C",
+        "text": "Các cá nhân."
+      },
+      {
+        "key": "D",
+        "text": "Các doanh nghiệp."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-103",
+    "sourceNumber": 5,
+    "chapterId": "quan-he-phap-luat",
+    "section": "",
+    "prompt": "Quy phạm pháp luật được Nhà nước bảo đảm thực hiện bằng cách nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ bằng sự tự giác của cá nhân."
+      },
+      {
+        "key": "B",
+        "text": "Chỉ bằng dư luận xã hội."
+      },
+      {
+        "key": "C",
+        "text": "Bằng các biện pháp của Nhà nước, trong đó có cưỡng chế khi cần thiết."
+      },
+      {
+        "key": "D",
+        "text": "Bằng sự thỏa thuận giữa các cá nhân."
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-104",
+    "sourceNumber": 6,
+    "chapterId": "quan-he-phap-luat",
+    "section": "",
+    "prompt": "Cấu trúc thông thường của một quy phạm pháp luật gồm những bộ phận nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chủ thể, khách thể, nội dung."
+      },
+      {
+        "key": "B",
+        "text": "Giả định, quy định, chế tài."
+      },
+      {
+        "key": "C",
+        "text": "Quyền, nghĩa vụ, trách nhiệm."
+      },
+      {
+        "key": "D",
+        "text": "Điều kiện, hành vi, hậu quả."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-105",
+    "sourceNumber": 7,
+    "chapterId": "quan-he-phap-luat",
+    "section": "",
+    "prompt": "Bộ phận giả định của quy phạm pháp luật có chức năng gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nêu lên biện pháp xử lý khi vi phạm."
+      },
+      {
+        "key": "B",
+        "text": "Nêu lên cách xử sự của chủ thể."
+      },
+      {
+        "key": "C",
+        "text": "Dự liệu điều kiện, hoàn cảnh có thể xảy ra trong đời sống."
+      },
+      {
+        "key": "D",
+        "text": "Quy định cơ quan có thẩm quyền xử lý."
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-106",
+    "sourceNumber": 8,
+    "chapterId": "quan-he-phap-luat",
+    "section": "",
+    "prompt": "Bộ phận quy định của quy phạm pháp luật thể hiện nội dung nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Điều kiện phát sinh quan hệ pháp luật."
+      },
+      {
+        "key": "B",
+        "text": "Cách xử sự mà chủ thể được phép hoặc buộc phải thực hiện."
+      },
+      {
+        "key": "C",
+        "text": "Biện pháp xử lý khi vi phạm."
+      },
+      {
+        "key": "D",
+        "text": "Thời điểm văn bản có hiệu lực."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-107",
+    "sourceNumber": 9,
+    "chapterId": "quan-he-phap-luat",
+    "section": "",
+    "prompt": "Bộ phận chế tài của quy phạm pháp luật có chức năng gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Xác định điều kiện áp dụng quy phạm."
+      },
+      {
+        "key": "B",
+        "text": "Nêu quyền của chủ thể."
+      },
+      {
+        "key": "C",
+        "text": "Dự kiến biện pháp áp dụng khi chủ thể không thực hiện đúng quy định."
+      },
+      {
+        "key": "D",
+        "text": "Xác định chủ thể ban hành văn bản."
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-108",
+    "sourceNumber": 10,
+    "chapterId": "quan-he-phap-luat",
+    "section": "",
+    "prompt": "Trong quy phạm pháp luật, bộ phận nào trả lời câu hỏi “Ai, trong hoàn cảnh nào”?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Giả định."
+      },
+      {
+        "key": "B",
+        "text": "Quy định."
+      },
+      {
+        "key": "C",
+        "text": "Chế tài."
+      },
+      {
+        "key": "D",
+        "text": "Hiệu lực."
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-109",
+    "sourceNumber": 11,
+    "chapterId": "quan-he-phap-luat",
+    "section": "2. Giả định, quy định, chế tài",
+    "prompt": "Trong quy phạm “Người nào trộm cắp tài sản của người khác thì bị phạt tù…”, cụm từ “Người nào trộm cắp tài sản của người khác” thuộc bộ phận nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Giả định."
+      },
+      {
+        "key": "B",
+        "text": "Quy định."
+      },
+      {
+        "key": "C",
+        "text": "Chế tài."
+      },
+      {
+        "key": "D",
+        "text": "Hiệu lực."
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-110",
+    "sourceNumber": 12,
+    "chapterId": "quan-he-phap-luat",
+    "section": "2. Giả định, quy định, chế tài",
+    "prompt": "Trong quy phạm “Người điều khiển xe máy phải đội mũ bảo hiểm”, nội dung “phải đội mũ bảo hiểm” thuộc bộ phận nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Giả định."
+      },
+      {
+        "key": "B",
+        "text": "Quy định."
+      },
+      {
+        "key": "C",
+        "text": "Chế tài."
+      },
+      {
+        "key": "D",
+        "text": "Chủ thể."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-111",
+    "sourceNumber": 13,
+    "chapterId": "quan-he-phap-luat",
+    "section": "2. Giả định, quy định, chế tài",
+    "prompt": "Trong quy phạm “Người nào gây thiệt hại cho người khác thì phải bồi thường”, nội dung “phải bồi thường” thể hiện bộ phận nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Giả định."
+      },
+      {
+        "key": "B",
+        "text": "Quy định."
+      },
+      {
+        "key": "C",
+        "text": "Chế tài."
+      },
+      {
+        "key": "D",
+        "text": "Đối tượng."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-112",
+    "sourceNumber": 14,
+    "chapterId": "quan-he-phap-luat",
+    "section": "2. Giả định, quy định, chế tài",
+    "prompt": "Trong câu “Vợ chồng có quyền lựa chọn áp dụng chế độ tài sản theo luật định hoặc theo thỏa thuận”, đây là quy định thuộc loại nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bắt buộc."
+      },
+      {
+        "key": "B",
+        "text": "Cấm đoán."
+      },
+      {
+        "key": "C",
+        "text": "Tùy nghi."
+      },
+      {
+        "key": "D",
+        "text": "Hình sự."
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-113",
+    "sourceNumber": 15,
+    "chapterId": "quan-he-phap-luat",
+    "section": "2. Giả định, quy định, chế tài",
+    "prompt": "Quy định bắt buộc là quy định như thế nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cho phép chủ thể tự do lựa chọn cách xử sự."
+      },
+      {
+        "key": "B",
+        "text": "Buộc chủ thể phải thực hiện một hành vi nhất định."
+      },
+      {
+        "key": "C",
+        "text": "Cấm chủ thể thực hiện hành vi nhất định."
+      },
+      {
+        "key": "D",
+        "text": "Không xác định cách xử sự."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-114",
+    "sourceNumber": 16,
+    "chapterId": "quan-he-phap-luat",
+    "section": "2. Giả định, quy định, chế tài",
+    "prompt": "Quy định cấm đoán thể hiện điều gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chủ thể phải thực hiện hành vi."
+      },
+      {
+        "key": "B",
+        "text": "Chủ thể được tự do lựa chọn hành vi."
+      },
+      {
+        "key": "C",
+        "text": "Chủ thể không được thực hiện hành vi nhất định."
+      },
+      {
+        "key": "D",
+        "text": "Chủ thể có quyền yêu cầu bồi thường."
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-115",
+    "sourceNumber": 17,
+    "chapterId": "quan-he-phap-luat",
+    "section": "2. Giả định, quy định, chế tài",
+    "prompt": "Quy định tùy nghi cho phép chủ thể làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Không được thực hiện hành vi."
+      },
+      {
+        "key": "B",
+        "text": "Được lựa chọn cách xử sự trong phạm vi pháp luật cho phép."
+      },
+      {
+        "key": "C",
+        "text": "Bắt buộc thực hiện một hành vi duy nhất."
+      },
+      {
+        "key": "D",
+        "text": "Tự ý không tuân thủ pháp luật."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-116",
+    "sourceNumber": 18,
+    "chapterId": "quan-he-phap-luat",
+    "section": "2. Giả định, quy định, chế tài",
+    "prompt": "Trong quy phạm “Người nào cố ý gây thương tích cho người khác thì bị phạt tù…”, nội dung hình phạt thuộc bộ phận nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Giả định."
+      },
+      {
+        "key": "B",
+        "text": "Quy định."
+      },
+      {
+        "key": "C",
+        "text": "Chế tài."
+      },
+      {
+        "key": "D",
+        "text": "Chủ thể."
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-117",
+    "sourceNumber": 19,
+    "chapterId": "quan-he-phap-luat",
+    "section": "2. Giả định, quy định, chế tài",
+    "prompt": "Chế tài hình sự được áp dụng đối với hành vi nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vi phạm kỷ luật nội bộ."
+      },
+      {
+        "key": "B",
+        "text": "Vi phạm hành chính."
+      },
+      {
+        "key": "C",
+        "text": "Hành vi phạm tội."
+      },
+      {
+        "key": "D",
+        "text": "Vi phạm hợp đồng dân sự."
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-118",
+    "sourceNumber": 20,
+    "chapterId": "quan-he-phap-luat",
+    "section": "2. Giả định, quy định, chế tài",
+    "prompt": "Theo tài liệu, chế tài được phân thành những loại nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hình sự, hành chính, dân sự, kỷ luật."
+      },
+      {
+        "key": "B",
+        "text": "Bắt buộc, cấm đoán, tùy nghi."
+      },
+      {
+        "key": "C",
+        "text": "Dứt khoát, không dứt khoát, hướng dẫn."
+      },
+      {
+        "key": "D",
+        "text": "Định nghĩa, điều chỉnh, bảo vệ."
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-119",
+    "sourceNumber": 21,
+    "chapterId": "quan-he-phap-luat",
+    "section": "3. Phân loại QPPL",
+    "prompt": "Căn cứ vào tính chất mệnh lệnh, quy phạm pháp luật được chia thành những loại nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cấm đoán, mệnh lệnh, tùy nghi."
+      },
+      {
+        "key": "B",
+        "text": "Dứt khoát, không dứt khoát, hướng dẫn."
+      },
+      {
+        "key": "C",
+        "text": "Định nghĩa, điều chỉnh, bảo vệ."
+      },
+      {
+        "key": "D",
+        "text": "Hình sự, dân sự, hành chính."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-120",
+    "sourceNumber": 22,
+    "chapterId": "quan-he-phap-luat",
+    "section": "3. Phân loại QPPL",
+    "prompt": "Quy phạm pháp luật dứt khoát là quy phạm như thế nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ đưa ra một cách xử sự xác định, không để chủ thể lựa chọn phương án khác."
+      },
+      {
+        "key": "B",
+        "text": "Cho phép chủ thể tự do lựa chọn nhiều phương án."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ mang tính chất hướng dẫn."
+      },
+      {
+        "key": "D",
+        "text": "Không có nội dung bắt buộc."
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-121",
+    "sourceNumber": 23,
+    "chapterId": "quan-he-phap-luat",
+    "section": "3. Phân loại QPPL",
+    "prompt": "Quy phạm pháp luật không dứt khoát có đặc điểm nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ quy định một cách xử sự duy nhất."
+      },
+      {
+        "key": "B",
+        "text": "Đưa ra nhiều khả năng xử sự hoặc cho phép lựa chọn trong phạm vi quy định."
+      },
+      {
+        "key": "C",
+        "text": "Không có giá trị pháp lý."
+      },
+      {
+        "key": "D",
+        "text": "Chỉ áp dụng đối với cơ quan Nhà nước."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-122",
+    "sourceNumber": 24,
+    "chapterId": "quan-he-phap-luat",
+    "section": "3. Phân loại QPPL",
+    "prompt": "Quy phạm pháp luật hướng dẫn có mục đích gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đưa ra hướng dẫn để chủ thể thực hiện pháp luật."
+      },
+      {
+        "key": "B",
+        "text": "Quy định hình phạt tù."
+      },
+      {
+        "key": "C",
+        "text": "Cấm mọi hành vi của chủ thể."
+      },
+      {
+        "key": "D",
+        "text": "Xác định cơ quan xét xử."
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-123",
+    "sourceNumber": 25,
+    "chapterId": "quan-he-phap-luat",
+    "section": "3. Phân loại QPPL",
+    "prompt": "Căn cứ vào cách thức xử sự, quy phạm pháp luật được chia thành những loại nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dứt khoát, không dứt khoát, hướng dẫn."
+      },
+      {
+        "key": "B",
+        "text": "Cấm đoán, mệnh lệnh, tùy nghi."
+      },
+      {
+        "key": "C",
+        "text": "Định nghĩa, điều chỉnh, bảo vệ."
+      },
+      {
+        "key": "D",
+        "text": "Hình sự, hành chính, dân sự."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-124",
+    "sourceNumber": 26,
+    "chapterId": "quan-he-phap-luat",
+    "section": "3. Phân loại QPPL",
+    "prompt": "Căn cứ vào cách thể hiện nội dung, quy phạm pháp luật được chia thành những loại nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cấm đoán, mệnh lệnh, tùy nghi."
+      },
+      {
+        "key": "B",
+        "text": "Dứt khoát, không dứt khoát, hướng dẫn."
+      },
+      {
+        "key": "C",
+        "text": "Định nghĩa, điều chỉnh, bảo vệ."
+      },
+      {
+        "key": "D",
+        "text": "Bắt buộc, tùy chọn, hướng dẫn."
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-125",
+    "sourceNumber": 27,
+    "chapterId": "quan-he-phap-luat",
+    "section": "3. Phân loại QPPL",
+    "prompt": "Quy phạm pháp luật định nghĩa có chức năng gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đưa ra khái niệm, giải thích nội dung của thuật ngữ pháp lý."
+      },
+      {
+        "key": "B",
+        "text": "Quy định hình phạt đối với hành vi phạm tội."
+      },
+      {
+        "key": "C",
+        "text": "Quy định cách xử sự bắt buộc."
+      },
+      {
+        "key": "D",
+        "text": "Quy định thủ tục xét xử."
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-126",
+    "sourceNumber": 28,
+    "chapterId": "quan-he-phap-luat",
+    "section": "3. Phân loại QPPL",
+    "prompt": "Quy phạm pháp luật điều chỉnh có mục đích gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Xác định khái niệm pháp lý."
+      },
+      {
+        "key": "B",
+        "text": "Điều chỉnh hành vi và các quan hệ xã hội."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ quy định các hình phạt."
+      },
+      {
+        "key": "D",
+        "text": "Giải thích thuật ngữ chuyên môn."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-127",
+    "sourceNumber": 29,
+    "chapterId": "quan-he-phap-luat",
+    "section": "3. Phân loại QPPL",
+    "prompt": "Quy phạm pháp luật bảo vệ có mục đích gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bảo vệ các quan hệ xã hội bằng cách quy định biện pháp xử lý."
+      },
+      {
+        "key": "B",
+        "text": "Định nghĩa các thuật ngữ pháp lý."
+      },
+      {
+        "key": "C",
+        "text": "Quy định quyền lựa chọn của cá nhân."
+      },
+      {
+        "key": "D",
+        "text": "Hướng dẫn cách soạn thảo văn bản."
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-128",
+    "sourceNumber": 30,
+    "chapterId": "quan-he-phap-luat",
+    "section": "3. Phân loại QPPL",
+    "prompt": "Một quy phạm pháp luật có thể được phân loại dựa trên nhiều căn cứ khác nhau hay không?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Không, chỉ được phân loại theo một căn cứ."
+      },
+      {
+        "key": "B",
+        "text": "Có, tùy theo căn cứ phân loại được sử dụng."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ được phân loại theo chủ thể ban hành."
+      },
+      {
+        "key": "D",
+        "text": "Chỉ được phân loại theo chế tài."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-129",
+    "sourceNumber": 31,
+    "chapterId": "quan-he-phap-luat",
+    "section": "4. Hệ thống VBQPPL",
+    "prompt": "Văn bản quy phạm pháp luật là văn bản có nội dung nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chứa quy phạm pháp luật và được ban hành đúng thẩm quyền, hình thức, trình tự, thủ tục theo quy định."
+      },
+      {
+        "key": "B",
+        "text": "Chỉ chứa thông tin hành chính."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ chứa quyết định áp dụng cho một cá nhân."
+      },
+      {
+        "key": "D",
+        "text": "Do bất kỳ cá nhân nào ban hành."
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-130",
+    "sourceNumber": 32,
+    "chapterId": "quan-he-phap-luat",
+    "section": "4. Hệ thống VBQPPL",
+    "prompt": "Đặc điểm nào sau đây không phải đặc điểm của văn bản quy phạm pháp luật theo tài liệu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Do chủ thể có thẩm quyền ban hành."
+      },
+      {
+        "key": "B",
+        "text": "Tuân theo trình tự, thủ tục do pháp luật quy định."
+      },
+      {
+        "key": "C",
+        "text": "Nội dung chứa các quy phạm pháp luật."
+      },
+      {
+        "key": "D",
+        "text": "Do cá nhân bất kỳ tự ban hành."
+      }
+    ],
+    "correctKey": "D"
+  },
+  {
+    "id": "pldc-pk-131",
+    "sourceNumber": 33,
+    "chapterId": "quan-he-phap-luat",
+    "section": "4. Hệ thống VBQPPL",
+    "prompt": "Cơ quan nào có thẩm quyền ban hành Hiến pháp, Luật và Nghị quyết theo bảng trong tài liệu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chính phủ."
+      },
+      {
+        "key": "B",
+        "text": "Quốc hội."
+      },
+      {
+        "key": "C",
+        "text": "Chủ tịch nước."
+      },
+      {
+        "key": "D",
+        "text": "Thủ tướng Chính phủ."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-132",
+    "sourceNumber": 34,
+    "chapterId": "quan-he-phap-luat",
+    "section": "4. Hệ thống VBQPPL",
+    "prompt": "Ủy ban Thường vụ Quốc hội ban hành loại văn bản nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nghị định và quyết định."
+      },
+      {
+        "key": "B",
+        "text": "Pháp lệnh và nghị quyết."
+      },
+      {
+        "key": "C",
+        "text": "Thông tư và nghị quyết."
+      },
+      {
+        "key": "D",
+        "text": "Lệnh và quyết định."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-133",
+    "sourceNumber": 35,
+    "chapterId": "quan-he-phap-luat",
+    "section": "4. Hệ thống VBQPPL",
+    "prompt": "Chính phủ ban hành loại văn bản nào theo bảng hệ thống văn bản trong tài liệu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nghị định."
+      },
+      {
+        "key": "B",
+        "text": "Thông tư."
+      },
+      {
+        "key": "C",
+        "text": "Pháp lệnh."
+      },
+      {
+        "key": "D",
+        "text": "Nghị quyết."
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-134",
+    "sourceNumber": 36,
+    "chapterId": "quan-he-phap-luat",
+    "section": "4. Hệ thống VBQPPL",
+    "prompt": "Thủ tướng Chính phủ ban hành loại văn bản nào theo tài liệu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Luật."
+      },
+      {
+        "key": "B",
+        "text": "Nghị định."
+      },
+      {
+        "key": "C",
+        "text": "Quyết định."
+      },
+      {
+        "key": "D",
+        "text": "Pháp lệnh."
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-135",
+    "sourceNumber": 37,
+    "chapterId": "quan-he-phap-luat",
+    "section": "4. Hệ thống VBQPPL",
+    "prompt": "Bộ trưởng, Thủ trưởng cơ quan ngang Bộ ban hành loại văn bản nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nghị quyết."
+      },
+      {
+        "key": "B",
+        "text": "Thông tư."
+      },
+      {
+        "key": "C",
+        "text": "Luật."
+      },
+      {
+        "key": "D",
+        "text": "Pháp lệnh."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-136",
+    "sourceNumber": 38,
+    "chapterId": "quan-he-phap-luat",
+    "section": "4. Hệ thống VBQPPL",
+    "prompt": "Hội đồng nhân dân ban hành loại văn bản nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quyết định."
+      },
+      {
+        "key": "B",
+        "text": "Nghị định."
+      },
+      {
+        "key": "C",
+        "text": "Nghị quyết."
+      },
+      {
+        "key": "D",
+        "text": "Thông tư."
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-137",
+    "sourceNumber": 39,
+    "chapterId": "quan-he-phap-luat",
+    "section": "4. Hệ thống VBQPPL",
+    "prompt": "Ủy ban nhân dân ban hành loại văn bản nào theo tài liệu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nghị quyết."
+      },
+      {
+        "key": "B",
+        "text": "Quyết định."
+      },
+      {
+        "key": "C",
+        "text": "Pháp lệnh."
+      },
+      {
+        "key": "D",
+        "text": "Thông tư."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-138",
+    "sourceNumber": 40,
+    "chapterId": "quan-he-phap-luat",
+    "section": "4. Hệ thống VBQPPL",
+    "prompt": "Theo tài liệu, cơ quan nào ban hành Hiến pháp?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chính phủ."
+      },
+      {
+        "key": "B",
+        "text": "Chủ tịch nước."
+      },
+      {
+        "key": "C",
+        "text": "Quốc hội."
+      },
+      {
+        "key": "D",
+        "text": "Tòa án nhân dân tối cao."
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-139",
+    "sourceNumber": 41,
+    "chapterId": "quan-he-phap-luat",
+    "section": "5. Hiệu lực, áp dụng",
+    "prompt": "Hiệu lực của văn bản quy phạm pháp luật được xác định theo những phương diện nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Thời gian, không gian, đối tượng."
+      },
+      {
+        "key": "B",
+        "text": "Thời gian, chủ thể, nội dung."
+      },
+      {
+        "key": "C",
+        "text": "Không gian, nội dung, hình thức."
+      },
+      {
+        "key": "D",
+        "text": "Chủ thể, đối tượng, chế tài."
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-140",
+    "sourceNumber": 42,
+    "chapterId": "quan-he-phap-luat",
+    "section": "5. Hiệu lực, áp dụng",
+    "prompt": "Hiệu lực theo thời gian của văn bản quy phạm pháp luật được xác định như thế nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Từ thời điểm văn bản được ký ban hành."
+      },
+      {
+        "key": "B",
+        "text": "Từ thời điểm văn bản bắt đầu có hiệu lực đến khi chấm dứt hiệu lực."
+      },
+      {
+        "key": "C",
+        "text": "Từ thời điểm văn bản được soạn thảo."
+      },
+      {
+        "key": "D",
+        "text": "Từ thời điểm cơ quan ban hành công bố dự thảo."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-141",
+    "sourceNumber": 43,
+    "chapterId": "quan-he-phap-luat",
+    "section": "5. Hiệu lực, áp dụng",
+    "prompt": "Hiệu lực theo không gian của văn bản quy phạm pháp luật thể hiện điều gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phạm vi lãnh thổ mà văn bản có hiệu lực áp dụng."
+      },
+      {
+        "key": "B",
+        "text": "Thời điểm văn bản bắt đầu có hiệu lực."
+      },
+      {
+        "key": "C",
+        "text": "Thời gian tồn tại của văn bản."
+      },
+      {
+        "key": "D",
+        "text": "Số lượng cơ quan ban hành văn bản."
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-142",
+    "sourceNumber": 44,
+    "chapterId": "quan-he-phap-luat",
+    "section": "5. Hiệu lực, áp dụng",
+    "prompt": "Hiệu lực theo đối tượng của văn bản quy phạm pháp luật thể hiện điều gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phạm vi địa lý áp dụng."
+      },
+      {
+        "key": "B",
+        "text": "Thời điểm ban hành văn bản."
+      },
+      {
+        "key": "C",
+        "text": "Những chủ thể mà văn bản được áp dụng."
+      },
+      {
+        "key": "D",
+        "text": "Cơ quan có quyền ban hành văn bản."
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-143",
+    "sourceNumber": 45,
+    "chapterId": "quan-he-phap-luat",
+    "section": "5. Hiệu lực, áp dụng",
+    "prompt": "Khi áp dụng pháp luật, nguyên tắc đầu tiên cần chú ý là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Áp dụng văn bản có hiệu lực pháp lý thấp hơn."
+      },
+      {
+        "key": "B",
+        "text": "Áp dụng từ thời điểm văn bản bắt đầu có hiệu lực."
+      },
+      {
+        "key": "C",
+        "text": "Áp dụng văn bản được ban hành sớm nhất."
+      },
+      {
+        "key": "D",
+        "text": "Áp dụng văn bản theo ý chí cá nhân."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-144",
+    "sourceNumber": 46,
+    "chapterId": "quan-he-phap-luat",
+    "section": "5. Hiệu lực, áp dụng",
+    "prompt": "Khi có nhiều văn bản quy phạm pháp luật quy định khác nhau về cùng một vấn đề, nguyên tắc chung theo tài liệu là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ưu tiên văn bản có hiệu lực pháp lý cao hơn."
+      },
+      {
+        "key": "B",
+        "text": "Ưu tiên văn bản có hiệu lực thấp hơn."
+      },
+      {
+        "key": "C",
+        "text": "Ưu tiên văn bản được ban hành sớm hơn."
+      },
+      {
+        "key": "D",
+        "text": "Không cần áp dụng văn bản nào."
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-145",
+    "sourceNumber": 47,
+    "chapterId": "quan-he-phap-luat",
+    "section": "5. Hiệu lực, áp dụng",
+    "prompt": "Khi các văn bản có cùng hiệu lực pháp lý quy định khác nhau về cùng một vấn đề, nguyên tắc được nêu trong tài liệu là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Áp dụng văn bản được ban hành sau."
+      },
+      {
+        "key": "B",
+        "text": "Áp dụng văn bản được ban hành trước."
+      },
+      {
+        "key": "C",
+        "text": "Áp dụng văn bản có ít điều khoản hơn."
+      },
+      {
+        "key": "D",
+        "text": "Áp dụng văn bản do cá nhân lựa chọn."
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-146",
+    "sourceNumber": 48,
+    "chapterId": "quan-he-phap-luat",
+    "section": "5. Hiệu lực, áp dụng",
+    "prompt": "Nguyên tắc áp dụng hiệu lực trở về trước có lợi cho đối tượng được hiểu như thế nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Văn bản mới luôn được áp dụng cho mọi hành vi trong quá khứ."
+      },
+      {
+        "key": "B",
+        "text": "Trong trường hợp pháp luật cho phép, có thể áp dụng quy định có hiệu lực trở về trước nếu có lợi cho đối tượng."
+      },
+      {
+        "key": "C",
+        "text": "Văn bản đã hết hiệu lực luôn được áp dụng."
+      },
+      {
+        "key": "D",
+        "text": "Mọi văn bản đều có hiệu lực từ ngày ký."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-147",
+    "sourceNumber": 49,
+    "chapterId": "quan-he-phap-luat",
+    "section": "5. Hiệu lực, áp dụng",
+    "prompt": "Theo tài liệu, khi áp dụng văn bản quy phạm pháp luật cần chú ý nguyên tắc nào liên quan đến điều ước quốc tế?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Không làm cản trở việc thực hiện điều ước quốc tế."
+      },
+      {
+        "key": "B",
+        "text": "Luôn bỏ qua điều ước quốc tế."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ áp dụng điều ước quốc tế khi có yêu cầu của cá nhân."
+      },
+      {
+        "key": "D",
+        "text": "Không cần quan tâm đến điều ước quốc tế."
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-148",
+    "sourceNumber": 50,
+    "chapterId": "quan-he-phap-luat",
+    "section": "5. Hiệu lực, áp dụng",
+    "prompt": "Nguyên tắc ưu tiên áp dụng luật chuyên ngành trước luật chung có ý nghĩa gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Luôn áp dụng luật chung trước luật chuyên ngành."
+      },
+      {
+        "key": "B",
+        "text": "Khi cùng điều chỉnh một vấn đề thuộc phạm vi chuyên ngành, ưu tiên áp dụng quy định của luật chuyên ngành theo nguyên tắc pháp luật."
+      },
+      {
+        "key": "C",
+        "text": "Không cần áp dụng luật chuyên ngành."
+      },
+      {
+        "key": "D",
+        "text": "Cá nhân được tự lựa chọn luật áp dụng."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-149",
+    "sourceNumber": 2,
+    "chapterId": "vi-pham-phap-luat",
+    "section": "",
+    "prompt": "Yếu tố nào là cơ sở trực tiếp để hình thành quan hệ pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quy phạm pháp luật."
+      },
+      {
+        "key": "B",
+        "text": "Quy phạm đạo đức."
+      },
+      {
+        "key": "C",
+        "text": "Tập quán xã hội."
+      },
+      {
+        "key": "D",
+        "text": "Quan điểm cá nhân."
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-150",
+    "sourceNumber": 3,
+    "chapterId": "vi-pham-phap-luat",
+    "section": "",
+    "prompt": "Quan hệ pháp luật có đặc điểm nào sau đây?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Không mang tính ý chí."
+      },
+      {
+        "key": "B",
+        "text": "Không có chủ thể cụ thể."
+      },
+      {
+        "key": "C",
+        "text": "Có tính ý chí."
+      },
+      {
+        "key": "D",
+        "text": "Không được pháp luật bảo đảm."
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-151",
+    "sourceNumber": 4,
+    "chapterId": "vi-pham-phap-luat",
+    "section": "",
+    "prompt": "Nội dung của quan hệ pháp luật biểu hiện thành:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quyền và nghĩa vụ pháp lý cụ thể của các bên."
+      },
+      {
+        "key": "B",
+        "text": "Các quy tắc đạo đức."
+      },
+      {
+        "key": "C",
+        "text": "Các phong tục tập quán."
+      },
+      {
+        "key": "D",
+        "text": "Các lợi ích kinh tế đơn thuần."
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-152",
+    "sourceNumber": 5,
+    "chapterId": "vi-pham-phap-luat",
+    "section": "",
+    "prompt": "Quan hệ pháp luật có tính cụ thể, xác định thể hiện ở đâu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Các bên tham gia và quyền, nghĩa vụ của họ được xác định cụ thể."
+      },
+      {
+        "key": "B",
+        "text": "Không xác định được chủ thể tham gia."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ tồn tại giữa các cơ quan Nhà nước."
+      },
+      {
+        "key": "D",
+        "text": "Không xác định được nội dung quan hệ."
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-153",
+    "sourceNumber": 6,
+    "chapterId": "vi-pham-phap-luat",
+    "section": "",
+    "prompt": "Đặc điểm nào sau đây không thuộc quan hệ pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Có tính ý chí."
+      },
+      {
+        "key": "B",
+        "text": "Có tính cụ thể, xác định."
+      },
+      {
+        "key": "C",
+        "text": "Có nội dung biểu hiện thành quyền và nghĩa vụ cụ thể."
+      },
+      {
+        "key": "D",
+        "text": "Không chịu sự điều chỉnh của quy phạm pháp luật."
+      }
+    ],
+    "correctKey": "D"
+  },
+  {
+    "id": "pldc-pk-154",
+    "sourceNumber": 7,
+    "chapterId": "vi-pham-phap-luat",
+    "section": "",
+    "prompt": "Mối quan hệ giữa quan hệ xã hội và quan hệ pháp luật được hiểu như thế nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mọi quan hệ xã hội đều là quan hệ pháp luật."
+      },
+      {
+        "key": "B",
+        "text": "Quan hệ pháp luật là quan hệ xã hội được quy phạm pháp luật điều chỉnh."
+      },
+      {
+        "key": "C",
+        "text": "Quan hệ pháp luật không thuộc quan hệ xã hội."
+      },
+      {
+        "key": "D",
+        "text": "Hai khái niệm hoàn toàn giống nhau."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-155",
+    "sourceNumber": 8,
+    "chapterId": "vi-pham-phap-luat",
+    "section": "",
+    "prompt": "Nhà nước bảo đảm thực hiện quyền và nghĩa vụ pháp lý trong quan hệ pháp luật nhằm mục đích gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đảm bảo các bên thực hiện đúng quyền và nghĩa vụ theo pháp luật."
+      },
+      {
+        "key": "B",
+        "text": "Loại bỏ mọi quan hệ xã hội."
+      },
+      {
+        "key": "C",
+        "text": "Thay thế các quy phạm pháp luật bằng đạo đức."
+      },
+      {
+        "key": "D",
+        "text": "Chỉ bảo vệ quyền lợi của một bên."
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-156",
+    "sourceNumber": 9,
+    "chapterId": "vi-pham-phap-luat",
+    "section": "",
+    "prompt": "Hợp đồng mua bán tài sản giữa hai cá nhân, được pháp luật điều chỉnh, là ví dụ về:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quan hệ đạo đức."
+      },
+      {
+        "key": "B",
+        "text": "Quan hệ tập quán."
+      },
+      {
+        "key": "C",
+        "text": "Quan hệ pháp luật."
+      },
+      {
+        "key": "D",
+        "text": "Quan hệ xã hội không được pháp luật điều chỉnh."
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-157",
+    "sourceNumber": 10,
+    "chapterId": "vi-pham-phap-luat",
+    "section": "",
+    "prompt": "Quan hệ pháp luật có thể phát sinh giữa những chủ thể nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ giữa cá nhân với cá nhân."
+      },
+      {
+        "key": "B",
+        "text": "Chỉ giữa tổ chức với tổ chức."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ giữa cá nhân với Nhà nước."
+      },
+      {
+        "key": "D",
+        "text": "Giữa các cá nhân, tổ chức tùy theo quy định pháp luật."
+      }
+    ],
+    "correctKey": "D"
+  },
+  {
+    "id": "pldc-pk-158",
+    "sourceNumber": 11,
+    "chapterId": "vi-pham-phap-luat",
+    "section": "2. Chủ thể",
+    "prompt": "Chủ thể của quan hệ pháp luật là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ những cá nhân có quốc tịch Việt Nam."
+      },
+      {
+        "key": "B",
+        "text": "Các cá nhân, tổ chức có khả năng tham gia quan hệ pháp luật với quyền và nghĩa vụ pháp lý."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ các cơ quan Nhà nước."
+      },
+      {
+        "key": "D",
+        "text": "Chỉ những tổ chức có tư cách pháp nhân."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-159",
+    "sourceNumber": 12,
+    "chapterId": "vi-pham-phap-luat",
+    "section": "2. Chủ thể",
+    "prompt": "Chủ thể của quan hệ pháp luật được chia thành hai nhóm cơ bản nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cá nhân và tổ chức."
+      },
+      {
+        "key": "B",
+        "text": "Công dân và doanh nghiệp."
+      },
+      {
+        "key": "C",
+        "text": "Nhà nước và cá nhân."
+      },
+      {
+        "key": "D",
+        "text": "Pháp nhân và cơ quan Nhà nước."
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-160",
+    "sourceNumber": 13,
+    "chapterId": "vi-pham-phap-luat",
+    "section": "2. Chủ thể",
+    "prompt": "Nhóm chủ thể cá nhân bao gồm những đối tượng nào theo sơ đồ bài giảng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Công dân Việt Nam."
+      },
+      {
+        "key": "B",
+        "text": "Người nước ngoài."
+      },
+      {
+        "key": "C",
+        "text": "Người không quốc tịch."
+      },
+      {
+        "key": "D",
+        "text": "Tất cả các phương án trên."
+      }
+    ],
+    "correctKey": "D"
+  },
+  {
+    "id": "pldc-pk-161",
+    "sourceNumber": 14,
+    "chapterId": "vi-pham-phap-luat",
+    "section": "2. Chủ thể",
+    "prompt": "Nhóm chủ thể tổ chức được chia thành:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Doanh nghiệp và cá nhân."
+      },
+      {
+        "key": "B",
+        "text": "Pháp nhân và tổ chức không phải pháp nhân."
+      },
+      {
+        "key": "C",
+        "text": "Cơ quan Nhà nước và công dân."
+      },
+      {
+        "key": "D",
+        "text": "Tổ chức trong nước và cá nhân nước ngoài."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-162",
+    "sourceNumber": 15,
+    "chapterId": "vi-pham-phap-luat",
+    "section": "2. Chủ thể",
+    "prompt": "Năng lực chủ thể được thể hiện thông qua những yếu tố nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Năng lực pháp luật và năng lực hành vi."
+      },
+      {
+        "key": "B",
+        "text": "Quyền và lợi ích."
+      },
+      {
+        "key": "C",
+        "text": "Quyền và nghĩa vụ."
+      },
+      {
+        "key": "D",
+        "text": "Khách thể và nội dung."
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-163",
+    "sourceNumber": 16,
+    "chapterId": "vi-pham-phap-luat",
+    "section": "2. Chủ thể",
+    "prompt": "Năng lực pháp luật là một bộ phận của:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Khách thể quan hệ pháp luật."
+      },
+      {
+        "key": "B",
+        "text": "Nội dung quan hệ pháp luật."
+      },
+      {
+        "key": "C",
+        "text": "Năng lực chủ thể."
+      },
+      {
+        "key": "D",
+        "text": "Sự kiện pháp lý."
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-164",
+    "sourceNumber": 17,
+    "chapterId": "vi-pham-phap-luat",
+    "section": "2. Chủ thể",
+    "prompt": "Năng lực hành vi là một bộ phận của:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Năng lực chủ thể."
+      },
+      {
+        "key": "B",
+        "text": "Khách thể quan hệ pháp luật."
+      },
+      {
+        "key": "C",
+        "text": "Nội dung quan hệ pháp luật."
+      },
+      {
+        "key": "D",
+        "text": "Quy phạm pháp luật."
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-165",
+    "sourceNumber": 18,
+    "chapterId": "vi-pham-phap-luat",
+    "section": "2. Chủ thể",
+    "prompt": "Một tổ chức muốn trở thành chủ thể của quan hệ pháp luật cần có:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Khả năng tham gia quan hệ pháp luật với quyền và nghĩa vụ pháp lý theo quy định."
+      },
+      {
+        "key": "B",
+        "text": "Bắt buộc phải là cơ quan Nhà nước."
+      },
+      {
+        "key": "C",
+        "text": "Bắt buộc phải có vốn điều lệ lớn."
+      },
+      {
+        "key": "D",
+        "text": "Bắt buộc phải có hoạt động kinh doanh."
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-166",
+    "sourceNumber": 19,
+    "chapterId": "vi-pham-phap-luat",
+    "section": "2. Chủ thể",
+    "prompt": "Theo bài giảng, pháp nhân được phân loại thành:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pháp nhân công và pháp nhân tư."
+      },
+      {
+        "key": "B",
+        "text": "Pháp nhân thương mại và pháp nhân phi thương mại."
+      },
+      {
+        "key": "C",
+        "text": "Pháp nhân trong nước và nước ngoài."
+      },
+      {
+        "key": "D",
+        "text": "Pháp nhân Nhà nước và pháp nhân tư nhân."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-167",
+    "sourceNumber": 20,
+    "chapterId": "vi-pham-phap-luat",
+    "section": "2. Chủ thể",
+    "prompt": "Nội dung về điều kiện của pháp nhân trong bài giảng được dẫn chiếu đến điều luật nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Điều 74 Bộ luật Dân sự 2015."
+      },
+      {
+        "key": "B",
+        "text": "Điều 108 Bộ luật Hình sự 2015."
+      },
+      {
+        "key": "C",
+        "text": "Điều 28 Luật Hôn nhân và gia đình 2014."
+      },
+      {
+        "key": "D",
+        "text": "Điều 15 Hiến pháp 2013."
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-168",
+    "sourceNumber": 21,
+    "chapterId": "vi-pham-phap-luat",
+    "section": "3. Khách thể",
+    "prompt": "Khách thể của quan hệ pháp luật là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Những cá nhân tham gia quan hệ pháp luật."
+      },
+      {
+        "key": "B",
+        "text": "Những lợi ích mà các chủ thể mong muốn đạt được khi tham gia quan hệ pháp luật."
+      },
+      {
+        "key": "C",
+        "text": "Các cơ quan có thẩm quyền ban hành pháp luật."
+      },
+      {
+        "key": "D",
+        "text": "Các quy phạm pháp luật điều chỉnh quan hệ."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-169",
+    "sourceNumber": 22,
+    "chapterId": "vi-pham-phap-luat",
+    "section": "3. Khách thể",
+    "prompt": "Khách thể của quan hệ pháp luật phản ánh điều gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Lợi ích mà các chủ thể hướng tới khi tham gia quan hệ."
+      },
+      {
+        "key": "B",
+        "text": "Cơ quan ban hành văn bản pháp luật."
+      },
+      {
+        "key": "C",
+        "text": "Năng lực hành vi của chủ thể."
+      },
+      {
+        "key": "D",
+        "text": "Hình thức xử phạt vi phạm."
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-170",
+    "sourceNumber": 23,
+    "chapterId": "vi-pham-phap-luat",
+    "section": "3. Khách thể",
+    "prompt": "Khách thể của quan hệ pháp luật được chia thành những nhóm nào theo bài giảng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Lợi ích kinh tế và lợi ích chính trị."
+      },
+      {
+        "key": "B",
+        "text": "Lợi ích cá nhân và lợi ích tập thể."
+      },
+      {
+        "key": "C",
+        "text": "Lợi ích vật chất và lợi ích phi vật chất."
+      },
+      {
+        "key": "D",
+        "text": "Lợi ích Nhà nước và lợi ích xã hội."
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-171",
+    "sourceNumber": 24,
+    "chapterId": "vi-pham-phap-luat",
+    "section": "3. Khách thể",
+    "prompt": "Trong hợp đồng mua bán xe máy, chiếc xe máy mà các bên hướng tới có thể được xem là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chủ thể quan hệ pháp luật."
+      },
+      {
+        "key": "B",
+        "text": "Khách thể của quan hệ pháp luật."
+      },
+      {
+        "key": "C",
+        "text": "Nội dung quan hệ pháp luật."
+      },
+      {
+        "key": "D",
+        "text": "Sự kiện pháp lý."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-172",
+    "sourceNumber": 25,
+    "chapterId": "vi-pham-phap-luat",
+    "section": "3. Khách thể",
+    "prompt": "Trong quan hệ pháp luật về quyền tác giả, lợi ích về danh dự và sự ghi nhận tác giả thuộc nhóm:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Lợi ích vật chất."
+      },
+      {
+        "key": "B",
+        "text": "Lợi ích phi vật chất."
+      },
+      {
+        "key": "C",
+        "text": "Nghĩa vụ pháp lý."
+      },
+      {
+        "key": "D",
+        "text": "Năng lực hành vi."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-173",
+    "sourceNumber": 26,
+    "chapterId": "vi-pham-phap-luat",
+    "section": "3. Khách thể",
+    "prompt": "Tiền, tài sản và lợi ích kinh tế thường được xếp vào nhóm nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Lợi ích vật chất."
+      },
+      {
+        "key": "B",
+        "text": "Lợi ích phi vật chất."
+      },
+      {
+        "key": "C",
+        "text": "Quyền chủ thể."
+      },
+      {
+        "key": "D",
+        "text": "Nghĩa vụ pháp lý."
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-174",
+    "sourceNumber": 27,
+    "chapterId": "vi-pham-phap-luat",
+    "section": "3. Khách thể",
+    "prompt": "Nhận định nào sau đây đúng về khách thể quan hệ pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Khách thể luôn là cá nhân tham gia quan hệ."
+      },
+      {
+        "key": "B",
+        "text": "Khách thể luôn là một tổ chức."
+      },
+      {
+        "key": "C",
+        "text": "Khách thể là lợi ích mà chủ thể mong muốn đạt được."
+      },
+      {
+        "key": "D",
+        "text": "Khách thể chính là cơ quan Nhà nước."
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-175",
+    "sourceNumber": 28,
+    "chapterId": "vi-pham-phap-luat",
+    "section": "3. Khách thể",
+    "prompt": "Trong quan hệ pháp luật, khách thể có vai trò gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Là lợi ích hướng tới của các chủ thể tham gia quan hệ."
+      },
+      {
+        "key": "B",
+        "text": "Là cơ quan giải quyết tranh chấp."
+      },
+      {
+        "key": "C",
+        "text": "Là chủ thể ban hành quy phạm pháp luật."
+      },
+      {
+        "key": "D",
+        "text": "Là căn cứ xác định năng lực hành vi."
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-176",
+    "sourceNumber": 29,
+    "chapterId": "vi-pham-phap-luat",
+    "section": "4. Nội dung",
+    "prompt": "Nội dung của quan hệ pháp luật bao gồm:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chủ thể và khách thể."
+      },
+      {
+        "key": "B",
+        "text": "Quyền của chủ thể và nghĩa vụ pháp lý."
+      },
+      {
+        "key": "C",
+        "text": "Quy phạm pháp luật và sự kiện pháp lý."
+      },
+      {
+        "key": "D",
+        "text": "Lợi ích vật chất và phi vật chất."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-177",
+    "sourceNumber": 30,
+    "chapterId": "vi-pham-phap-luat",
+    "section": "4. Nội dung",
+    "prompt": "Quyền của chủ thể là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Khả năng được xử sự theo cách thức mà pháp luật cho phép."
+      },
+      {
+        "key": "B",
+        "text": "Nghĩa vụ bắt buộc phải thực hiện."
+      },
+      {
+        "key": "C",
+        "text": "Hành vi bị pháp luật nghiêm cấm."
+      },
+      {
+        "key": "D",
+        "text": "Biện pháp xử lý khi vi phạm."
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-178",
+    "sourceNumber": 31,
+    "chapterId": "vi-pham-phap-luat",
+    "section": "4. Nội dung",
+    "prompt": "Nghĩa vụ pháp lý là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Khả năng chủ thể được tự do hành động."
+      },
+      {
+        "key": "B",
+        "text": "Xử sự mà chủ thể bắt buộc phải thực hiện nhằm đáp ứng quyền của chủ thể phía bên kia."
+      },
+      {
+        "key": "C",
+        "text": "Lợi ích mà chủ thể mong muốn đạt được."
+      },
+      {
+        "key": "D",
+        "text": "Quyền lựa chọn không thực hiện nghĩa vụ."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-179",
+    "sourceNumber": 32,
+    "chapterId": "vi-pham-phap-luat",
+    "section": "4. Nội dung",
+    "prompt": "Trong quan hệ mua bán, người mua có quyền yêu cầu người bán giao hàng đúng thỏa thuận. Đây là biểu hiện của:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nghĩa vụ pháp lý của người mua."
+      },
+      {
+        "key": "B",
+        "text": "Quyền của chủ thể."
+      },
+      {
+        "key": "C",
+        "text": "Khách thể quan hệ pháp luật."
+      },
+      {
+        "key": "D",
+        "text": "Sự kiện pháp lý."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-180",
+    "sourceNumber": 33,
+    "chapterId": "vi-pham-phap-luat",
+    "section": "4. Nội dung",
+    "prompt": "Trong quan hệ mua bán, người bán có nghĩa vụ giao hàng đúng thỏa thuận. Đây là biểu hiện của:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quyền chủ thể."
+      },
+      {
+        "key": "B",
+        "text": "Khách thể."
+      },
+      {
+        "key": "C",
+        "text": "Nghĩa vụ pháp lý."
+      },
+      {
+        "key": "D",
+        "text": "Năng lực pháp luật."
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-181",
+    "sourceNumber": 34,
+    "chapterId": "vi-pham-phap-luat",
+    "section": "4. Nội dung",
+    "prompt": "Quyền của một bên trong quan hệ pháp luật thường gắn với điều gì ở phía bên kia?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nghĩa vụ pháp lý tương ứng."
+      },
+      {
+        "key": "B",
+        "text": "Quyền lợi không liên quan."
+      },
+      {
+        "key": "C",
+        "text": "Năng lực pháp luật của Nhà nước."
+      },
+      {
+        "key": "D",
+        "text": "Một sự kiện bất kỳ."
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-182",
+    "sourceNumber": 35,
+    "chapterId": "vi-pham-phap-luat",
+    "section": "4. Nội dung",
+    "prompt": "Nhận định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quyền chủ thể là khả năng xử sự theo cách thức pháp luật cho phép."
+      },
+      {
+        "key": "B",
+        "text": "Quyền chủ thể là hành vi bắt buộc phải thực hiện."
+      },
+      {
+        "key": "C",
+        "text": "Nghĩa vụ pháp lý là quyền lựa chọn của chủ thể."
+      },
+      {
+        "key": "D",
+        "text": "Nghĩa vụ pháp lý không được pháp luật bảo đảm."
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-183",
+    "sourceNumber": 36,
+    "chapterId": "vi-pham-phap-luat",
+    "section": "5. Sự kiện pháp lý",
+    "prompt": "Sự kiện pháp lý là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Những sự kiện xảy ra trong thực tế, phù hợp với điều kiện được dự liệu trong quy phạm pháp luật, làm phát sinh, thay đổi hoặc chấm dứt quan hệ pháp luật cụ thể."
+      },
+      {
+        "key": "B",
+        "text": "Mọi sự kiện xảy ra trong đời sống."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ những hành vi vi phạm pháp luật."
+      },
+      {
+        "key": "D",
+        "text": "Chỉ những sự kiện do con người tạo ra."
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-184",
+    "sourceNumber": 37,
+    "chapterId": "vi-pham-phap-luat",
+    "section": "5. Sự kiện pháp lý",
+    "prompt": "Sự kiện pháp lý có thể dẫn đến hậu quả nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ làm phát sinh quan hệ pháp luật."
+      },
+      {
+        "key": "B",
+        "text": "Chỉ làm thay đổi quan hệ pháp luật."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ làm chấm dứt quan hệ pháp luật."
+      },
+      {
+        "key": "D",
+        "text": "Làm phát sinh, thay đổi hoặc chấm dứt quan hệ pháp luật."
+      }
+    ],
+    "correctKey": "D"
+  },
+  {
+    "id": "pldc-pk-185",
+    "sourceNumber": 38,
+    "chapterId": "vi-pham-phap-luat",
+    "section": "5. Sự kiện pháp lý",
+    "prompt": "Sự kiện pháp lý được phân loại theo mối quan hệ với ý chí của chủ thể thành:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sự biến và hành vi."
+      },
+      {
+        "key": "B",
+        "text": "Phát sinh và chấm dứt."
+      },
+      {
+        "key": "C",
+        "text": "Vật chất và phi vật chất."
+      },
+      {
+        "key": "D",
+        "text": "Quyền và nghĩa vụ."
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-186",
+    "sourceNumber": 39,
+    "chapterId": "vi-pham-phap-luat",
+    "section": "5. Sự kiện pháp lý",
+    "prompt": "Sự biến pháp lý là sự kiện:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Xảy ra phụ thuộc hoàn toàn vào ý chí của chủ thể."
+      },
+      {
+        "key": "B",
+        "text": "Xảy ra không phụ thuộc vào ý chí của chủ thể."
+      },
+      {
+        "key": "C",
+        "text": "Luôn do hành vi vi phạm pháp luật gây ra."
+      },
+      {
+        "key": "D",
+        "text": "Luôn do cơ quan Nhà nước ban hành."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-187",
+    "sourceNumber": 40,
+    "chapterId": "vi-pham-phap-luat",
+    "section": "5. Sự kiện pháp lý",
+    "prompt": "Hành vi pháp lý là sự kiện:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Xảy ra không phụ thuộc vào ý chí con người."
+      },
+      {
+        "key": "B",
+        "text": "Xảy ra phụ thuộc vào ý chí của chủ thể."
+      },
+      {
+        "key": "C",
+        "text": "Luôn là thiên tai."
+      },
+      {
+        "key": "D",
+        "text": "Không tạo ra hậu quả pháp lý."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-188",
+    "sourceNumber": 41,
+    "chapterId": "vi-pham-phap-luat",
+    "section": "5. Sự kiện pháp lý",
+    "prompt": "Thiên tai gây ngập lụt khiến hợp đồng vận chuyển hàng hóa không thể thực hiện được là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hành vi hợp pháp."
+      },
+      {
+        "key": "B",
+        "text": "Hành vi bất hợp pháp."
+      },
+      {
+        "key": "C",
+        "text": "Sự biến pháp lý."
+      },
+      {
+        "key": "D",
+        "text": "Hành vi vi phạm pháp luật."
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-189",
+    "sourceNumber": 42,
+    "chapterId": "vi-pham-phap-luat",
+    "section": "5. Sự kiện pháp lý",
+    "prompt": "Một người ký kết hợp đồng mua bán tài sản là ví dụ về:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sự biến pháp lý."
+      },
+      {
+        "key": "B",
+        "text": "Hành vi pháp lý."
+      },
+      {
+        "key": "C",
+        "text": "Thiên tai."
+      },
+      {
+        "key": "D",
+        "text": "Sự kiện không có ý nghĩa pháp lý."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-190",
+    "sourceNumber": 43,
+    "chapterId": "vi-pham-phap-luat",
+    "section": "5. Sự kiện pháp lý",
+    "prompt": "Một người qua đời và việc này làm phát sinh quan hệ thừa kế là ví dụ về:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sự biến pháp lý."
+      },
+      {
+        "key": "B",
+        "text": "Hành vi hợp pháp."
+      },
+      {
+        "key": "C",
+        "text": "Hành vi bất hợp pháp."
+      },
+      {
+        "key": "D",
+        "text": "Quy phạm pháp luật."
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-191",
+    "sourceNumber": 44,
+    "chapterId": "vi-pham-phap-luat",
+    "section": "5. Sự kiện pháp lý",
+    "prompt": "Một cá nhân thực hiện hành vi đăng ký kết hôn theo đúng quy định pháp luật là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sự biến pháp lý."
+      },
+      {
+        "key": "B",
+        "text": "Hành vi pháp lý."
+      },
+      {
+        "key": "C",
+        "text": "Sự kiện không có ý nghĩa pháp lý."
+      },
+      {
+        "key": "D",
+        "text": "Hành vi bất hợp pháp."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-192",
+    "sourceNumber": 45,
+    "chapterId": "vi-pham-phap-luat",
+    "section": "5. Sự kiện pháp lý",
+    "prompt": "Căn cứ vào hậu quả pháp lý, sự kiện pháp lý được chia thành những loại nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sự biến và hành vi."
+      },
+      {
+        "key": "B",
+        "text": "Phát sinh, thay đổi và chấm dứt quan hệ pháp luật."
+      },
+      {
+        "key": "C",
+        "text": "Vật chất và phi vật chất."
+      },
+      {
+        "key": "D",
+        "text": "Hợp pháp và bất hợp pháp."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-193",
+    "sourceNumber": 46,
+    "chapterId": "vi-pham-phap-luat",
+    "section": "5. Sự kiện pháp lý",
+    "prompt": "Một người đủ điều kiện và thực hiện thủ tục kết hôn, từ đó phát sinh quan hệ hôn nhân. Đây là sự kiện làm:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chấm dứt quan hệ pháp luật."
+      },
+      {
+        "key": "B",
+        "text": "Thay đổi quan hệ pháp luật."
+      },
+      {
+        "key": "C",
+        "text": "Phát sinh quan hệ pháp luật."
+      },
+      {
+        "key": "D",
+        "text": "Không làm phát sinh hậu quả pháp lý."
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-194",
+    "sourceNumber": 47,
+    "chapterId": "vi-pham-phap-luat",
+    "section": "5. Sự kiện pháp lý",
+    "prompt": "Khi các bên thay đổi nội dung hợp đồng theo đúng quy định, sự kiện này có thể làm:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phát sinh quan hệ pháp luật mới trong mọi trường hợp."
+      },
+      {
+        "key": "B",
+        "text": "Thay đổi quan hệ pháp luật."
+      },
+      {
+        "key": "C",
+        "text": "Chấm dứt mọi quan hệ pháp luật."
+      },
+      {
+        "key": "D",
+        "text": "Không tạo ra hậu quả pháp lý."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-195",
+    "sourceNumber": 48,
+    "chapterId": "vi-pham-phap-luat",
+    "section": "5. Sự kiện pháp lý",
+    "prompt": "Khi hợp đồng chấm dứt theo đúng quy định pháp luật, sự kiện đó làm:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phát sinh quan hệ pháp luật."
+      },
+      {
+        "key": "B",
+        "text": "Thay đổi quan hệ pháp luật."
+      },
+      {
+        "key": "C",
+        "text": "Chấm dứt quan hệ pháp luật."
+      },
+      {
+        "key": "D",
+        "text": "Không có ý nghĩa pháp lý."
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-196",
+    "sourceNumber": 49,
+    "chapterId": "vi-pham-phap-luat",
+    "section": "5. Sự kiện pháp lý",
+    "prompt": "Một sự kiện trong thực tế chỉ được coi là sự kiện pháp lý khi:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Được nhiều người biết đến."
+      },
+      {
+        "key": "B",
+        "text": "Có liên quan đến đời sống kinh tế."
+      },
+      {
+        "key": "C",
+        "text": "Phù hợp với điều kiện, hoàn cảnh đã được dự liệu trong quy phạm pháp luật và tạo ra hậu quả pháp lý."
+      },
+      {
+        "key": "D",
+        "text": "Được các bên đồng ý."
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-197",
+    "sourceNumber": 50,
+    "chapterId": "vi-pham-phap-luat",
+    "section": "5. Sự kiện pháp lý",
+    "prompt": "Nhận định nào sau đây đúng nhất về sự kiện pháp lý?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ có hành vi của con người mới là sự kiện pháp lý."
+      },
+      {
+        "key": "B",
+        "text": "Chỉ có thiên tai mới là sự kiện pháp lý."
+      },
+      {
+        "key": "C",
+        "text": "Sự kiện pháp lý có thể là sự biến hoặc hành vi, làm phát sinh, thay đổi hoặc chấm dứt quan hệ pháp luật."
+      },
+      {
+        "key": "D",
+        "text": "Sự kiện pháp lý không liên quan đến quy phạm pháp luật."
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-198",
+    "sourceNumber": 2,
+    "chapterId": "he-thong-phap-luat",
+    "section": "",
+    "prompt": "Dấu hiệu nào sau đây là dấu hiệu cơ bản của vi phạm pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hành vi xác định của con người."
+      },
+      {
+        "key": "B",
+        "text": "Hành vi trái với quy định của pháp luật."
+      },
+      {
+        "key": "C",
+        "text": "Hành vi chứa đựng lỗi và do chủ thể có năng lực trách nhiệm pháp lý thực hiện."
+      },
+      {
+        "key": "D",
+        "text": "Tất cả các đáp án trên."
+      }
+    ],
+    "correctKey": "D"
+  },
+  {
+    "id": "pldc-pk-199",
+    "sourceNumber": 3,
+    "chapterId": "he-thong-phap-luat",
+    "section": "",
+    "prompt": "Vi phạm pháp luật phải là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Suy nghĩ tiêu cực của con người."
+      },
+      {
+        "key": "B",
+        "text": "Ý định thực hiện hành vi trái pháp luật."
+      },
+      {
+        "key": "C",
+        "text": "Hành vi xác định của con người."
+      },
+      {
+        "key": "D",
+        "text": "Mọi hậu quả xấu xảy ra trong xã hội."
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-200",
+    "sourceNumber": 4,
+    "chapterId": "he-thong-phap-luat",
+    "section": "",
+    "prompt": "Hành vi nào sau đây có thể được xem là vi phạm pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Một người có suy nghĩ muốn trộm cắp tài sản nhưng chưa thực hiện."
+      },
+      {
+        "key": "B",
+        "text": "Một người thực hiện hành vi trái pháp luật, có lỗi và đủ năng lực trách nhiệm pháp lý."
+      },
+      {
+        "key": "C",
+        "text": "Một người gặp tai nạn do thiên tai."
+      },
+      {
+        "key": "D",
+        "text": "Một người không đồng tình với quy định pháp luật."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-201",
+    "sourceNumber": 5,
+    "chapterId": "he-thong-phap-luat",
+    "section": "",
+    "prompt": "Hành vi vi phạm pháp luật phải có đặc điểm nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Trái với quy định của pháp luật."
+      },
+      {
+        "key": "B",
+        "text": "Trái với sở thích cá nhân."
+      },
+      {
+        "key": "C",
+        "text": "Trái với quan điểm của số đông."
+      },
+      {
+        "key": "D",
+        "text": "Trái với phong tục địa phương."
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-202",
+    "sourceNumber": 6,
+    "chapterId": "he-thong-phap-luat",
+    "section": "",
+    "prompt": "Chủ thể thực hiện hành vi vi phạm pháp luật phải có:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Năng lực pháp luật."
+      },
+      {
+        "key": "B",
+        "text": "Năng lực trách nhiệm pháp lý."
+      },
+      {
+        "key": "C",
+        "text": "Địa vị xã hội."
+      },
+      {
+        "key": "D",
+        "text": "Tài sản cá nhân."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-203",
+    "sourceNumber": 7,
+    "chapterId": "he-thong-phap-luat",
+    "section": "",
+    "prompt": "Một hành vi chỉ được xác định là vi phạm pháp luật khi:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Gây ra hậu quả nghiêm trọng."
+      },
+      {
+        "key": "B",
+        "text": "Bị nhiều người phản đối."
+      },
+      {
+        "key": "C",
+        "text": "Có đầy đủ các dấu hiệu cơ bản của vi phạm pháp luật."
+      },
+      {
+        "key": "D",
+        "text": "Được đăng tải trên phương tiện truyền thông."
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-204",
+    "sourceNumber": 8,
+    "chapterId": "he-thong-phap-luat",
+    "section": "",
+    "prompt": "Một người có suy nghĩ muốn thực hiện hành vi trái pháp luật nhưng chưa có hành động cụ thể thì:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đã vi phạm pháp luật."
+      },
+      {
+        "key": "B",
+        "text": "Chưa đủ căn cứ xác định là vi phạm pháp luật theo khái niệm trong bài giảng."
+      },
+      {
+        "key": "C",
+        "text": "Chắc chắn phải chịu trách nhiệm hình sự."
+      },
+      {
+        "key": "D",
+        "text": "Chắc chắn phải chịu trách nhiệm dân sự."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-205",
+    "sourceNumber": 9,
+    "chapterId": "he-thong-phap-luat",
+    "section": "2. Cấu thành vi phạm",
+    "prompt": "Cấu thành của vi phạm pháp luật gồm bao nhiêu yếu tố?",
+    "options": [
+      {
+        "key": "A",
+        "text": "2 yếu tố."
+      },
+      {
+        "key": "B",
+        "text": "3 yếu tố."
+      },
+      {
+        "key": "C",
+        "text": "4 yếu tố."
+      },
+      {
+        "key": "D",
+        "text": "5 yếu tố."
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-206",
+    "sourceNumber": 10,
+    "chapterId": "he-thong-phap-luat",
+    "section": "2. Cấu thành vi phạm",
+    "prompt": "Bốn yếu tố cấu thành vi phạm pháp luật là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chủ thể, khách thể, mặt khách quan, mặt chủ quan."
+      },
+      {
+        "key": "B",
+        "text": "Chủ thể, đối tượng, hành vi, hậu quả."
+      },
+      {
+        "key": "C",
+        "text": "Hành vi, lỗi, động cơ, mục đích."
+      },
+      {
+        "key": "D",
+        "text": "Chủ thể, quyền, nghĩa vụ, trách nhiệm."
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-207",
+    "sourceNumber": 11,
+    "chapterId": "he-thong-phap-luat",
+    "section": "2. Cấu thành vi phạm",
+    "prompt": "Mặt khách quan của vi phạm pháp luật phản ánh:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Thái độ tâm lý của chủ thể."
+      },
+      {
+        "key": "B",
+        "text": "Những biểu hiện bên ngoài của hành vi vi phạm pháp luật."
+      },
+      {
+        "key": "C",
+        "text": "Động cơ thực hiện hành vi."
+      },
+      {
+        "key": "D",
+        "text": "Mục đích thực hiện hành vi."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-208",
+    "sourceNumber": 12,
+    "chapterId": "he-thong-phap-luat",
+    "section": "2. Cấu thành vi phạm",
+    "prompt": "Nội dung nào sau đây thuộc mặt khách quan?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Lỗi cố ý."
+      },
+      {
+        "key": "B",
+        "text": "Động cơ."
+      },
+      {
+        "key": "C",
+        "text": "Hậu quả thiệt hại cho xã hội."
+      },
+      {
+        "key": "D",
+        "text": "Mục đích."
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-209",
+    "sourceNumber": 13,
+    "chapterId": "he-thong-phap-luat",
+    "section": "2. Cấu thành vi phạm",
+    "prompt": "Mặt khách quan của vi phạm pháp luật bao gồm:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hành vi nguy hiểm cho xã hội."
+      },
+      {
+        "key": "B",
+        "text": "Hậu quả thiệt hại cho xã hội."
+      },
+      {
+        "key": "C",
+        "text": "Mối quan hệ nhân quả giữa hành vi và thiệt hại cùng các yếu tố khác như thời gian, địa điểm."
+      },
+      {
+        "key": "D",
+        "text": "Tất cả các đáp án trên."
+      }
+    ],
+    "correctKey": "D"
+  },
+  {
+    "id": "pldc-pk-210",
+    "sourceNumber": 14,
+    "chapterId": "he-thong-phap-luat",
+    "section": "2. Cấu thành vi phạm",
+    "prompt": "Khách thể của vi phạm pháp luật là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Người thực hiện hành vi vi phạm."
+      },
+      {
+        "key": "B",
+        "text": "Những quan hệ xã hội được pháp luật điều chỉnh và bảo vệ nhưng bị hành vi vi phạm xâm phạm."
+      },
+      {
+        "key": "C",
+        "text": "Công cụ được sử dụng để thực hiện hành vi."
+      },
+      {
+        "key": "D",
+        "text": "Hậu quả mà hành vi gây ra."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-211",
+    "sourceNumber": 15,
+    "chapterId": "he-thong-phap-luat",
+    "section": "2. Cấu thành vi phạm",
+    "prompt": "Chủ thể của vi phạm pháp luật là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cá nhân, tổ chức có năng lực trách nhiệm pháp lý."
+      },
+      {
+        "key": "B",
+        "text": "Mọi cá nhân trong xã hội."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ những người đã thành niên."
+      },
+      {
+        "key": "D",
+        "text": "Chỉ cơ quan nhà nước."
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-212",
+    "sourceNumber": 16,
+    "chapterId": "he-thong-phap-luat",
+    "section": "2. Cấu thành vi phạm",
+    "prompt": "Mặt chủ quan của vi phạm pháp luật bao gồm những yếu tố nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hành vi và hậu quả."
+      },
+      {
+        "key": "B",
+        "text": "Chủ thể và khách thể."
+      },
+      {
+        "key": "C",
+        "text": "Lỗi, động cơ và mục đích."
+      },
+      {
+        "key": "D",
+        "text": "Thời gian và địa điểm."
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-213",
+    "sourceNumber": 17,
+    "chapterId": "he-thong-phap-luat",
+    "section": "2. Cấu thành vi phạm",
+    "prompt": "Yếu tố nào sau đây thuộc mặt chủ quan của vi phạm pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Địa điểm xảy ra hành vi."
+      },
+      {
+        "key": "B",
+        "text": "Hậu quả thiệt hại."
+      },
+      {
+        "key": "C",
+        "text": "Mối quan hệ nhân quả."
+      },
+      {
+        "key": "D",
+        "text": "Động cơ thực hiện hành vi."
+      }
+    ],
+    "correctKey": "D"
+  },
+  {
+    "id": "pldc-pk-214",
+    "sourceNumber": 18,
+    "chapterId": "he-thong-phap-luat",
+    "section": "2. Cấu thành vi phạm",
+    "prompt": "Lỗi được hiểu là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Trạng thái tâm lý phản ánh thái độ của chủ thể đối với hành vi trái pháp luật của mình và hậu quả của hành vi đó."
+      },
+      {
+        "key": "B",
+        "text": "Hậu quả vật chất mà hành vi gây ra."
+      },
+      {
+        "key": "C",
+        "text": "Hành vi trái pháp luật của chủ thể."
+      },
+      {
+        "key": "D",
+        "text": "Mối quan hệ giữa hành vi và hậu quả."
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-215",
+    "sourceNumber": 19,
+    "chapterId": "he-thong-phap-luat",
+    "section": "2. Cấu thành vi phạm",
+    "prompt": "Lỗi trong vi phạm pháp luật được chia thành:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Lỗi nặng và lỗi nhẹ."
+      },
+      {
+        "key": "B",
+        "text": "Lỗi trực tiếp và lỗi gián tiếp."
+      },
+      {
+        "key": "C",
+        "text": "Lỗi cố ý và lỗi vô ý."
+      },
+      {
+        "key": "D",
+        "text": "Lỗi chủ động và lỗi bị động."
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-216",
+    "sourceNumber": 20,
+    "chapterId": "he-thong-phap-luat",
+    "section": "2. Cấu thành vi phạm",
+    "prompt": "Lỗi cố ý bao gồm:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cố ý trực tiếp và cố ý gián tiếp."
+      },
+      {
+        "key": "B",
+        "text": "Cố ý chủ động và cố ý bị động."
+      },
+      {
+        "key": "C",
+        "text": "Cố ý do cẩu thả và cố ý vì quá tự tin."
+      },
+      {
+        "key": "D",
+        "text": "Cố ý nặng và cố ý nhẹ."
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-217",
+    "sourceNumber": 21,
+    "chapterId": "he-thong-phap-luat",
+    "section": "2. Cấu thành vi phạm",
+    "prompt": "Lỗi vô ý bao gồm:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vô ý trực tiếp và vô ý gián tiếp."
+      },
+      {
+        "key": "B",
+        "text": "Vô ý do quá tự tin và vô ý do cẩu thả."
+      },
+      {
+        "key": "C",
+        "text": "Vô ý chủ động và vô ý bị động."
+      },
+      {
+        "key": "D",
+        "text": "Vô ý nặng và vô ý nhẹ."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-218",
+    "sourceNumber": 22,
+    "chapterId": "he-thong-phap-luat",
+    "section": "2. Cấu thành vi phạm",
+    "prompt": "Một người nhận thức rõ hành vi của mình nguy hiểm, thấy trước hậu quả có thể xảy ra và mong muốn hậu quả đó xảy ra. Đây là dạng lỗi nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vô ý do cẩu thả."
+      },
+      {
+        "key": "B",
+        "text": "Vô ý vì quá tự tin."
+      },
+      {
+        "key": "C",
+        "text": "Cố ý trực tiếp."
+      },
+      {
+        "key": "D",
+        "text": "Cố ý gián tiếp."
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-219",
+    "sourceNumber": 23,
+    "chapterId": "he-thong-phap-luat",
+    "section": "2. Cấu thành vi phạm",
+    "prompt": "Một người nhận thức rõ hành vi nguy hiểm, thấy trước hậu quả có thể xảy ra nhưng không mong muốn, tuy nhiên vẫn có ý thức để mặc hậu quả xảy ra. Đây là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cố ý trực tiếp."
+      },
+      {
+        "key": "B",
+        "text": "Cố ý gián tiếp."
+      },
+      {
+        "key": "C",
+        "text": "Vô ý vì quá tự tin."
+      },
+      {
+        "key": "D",
+        "text": "Vô ý do cẩu thả."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-220",
+    "sourceNumber": 24,
+    "chapterId": "he-thong-phap-luat",
+    "section": "2. Cấu thành vi phạm",
+    "prompt": "Một người thấy trước hành vi của mình có thể gây hậu quả nguy hiểm nhưng tin rằng hậu quả đó sẽ không xảy ra hoặc có thể ngăn ngừa được. Đây là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cố ý trực tiếp."
+      },
+      {
+        "key": "B",
+        "text": "Cố ý gián tiếp."
+      },
+      {
+        "key": "C",
+        "text": "Vô ý vì quá tự tin."
+      },
+      {
+        "key": "D",
+        "text": "Vô ý do cẩu thả."
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-221",
+    "sourceNumber": 25,
+    "chapterId": "he-thong-phap-luat",
+    "section": "2. Cấu thành vi phạm",
+    "prompt": "Một người do cẩu thả nên không thấy trước hậu quả nguy hiểm mà lẽ ra phải thấy trước và có thể thấy trước. Đây là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cố ý trực tiếp."
+      },
+      {
+        "key": "B",
+        "text": "Cố ý gián tiếp."
+      },
+      {
+        "key": "C",
+        "text": "Vô ý vì quá tự tin."
+      },
+      {
+        "key": "D",
+        "text": "Vô ý do cẩu thả."
+      }
+    ],
+    "correctKey": "D"
+  },
+  {
+    "id": "pldc-pk-222",
+    "sourceNumber": 26,
+    "chapterId": "he-thong-phap-luat",
+    "section": "2. Cấu thành vi phạm",
+    "prompt": "Động cơ của hành vi vi phạm pháp luật là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Lý do thúc đẩy chủ thể thực hiện hành vi vi phạm pháp luật."
+      },
+      {
+        "key": "B",
+        "text": "Kết quả chủ thể muốn đạt được."
+      },
+      {
+        "key": "C",
+        "text": "Hậu quả của hành vi vi phạm."
+      },
+      {
+        "key": "D",
+        "text": "Thái độ của chủ thể đối với hành vi."
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-223",
+    "sourceNumber": 27,
+    "chapterId": "he-thong-phap-luat",
+    "section": "2. Cấu thành vi phạm",
+    "prompt": "Mục đích của hành vi vi phạm pháp luật là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Lý do thúc đẩy chủ thể thực hiện hành vi."
+      },
+      {
+        "key": "B",
+        "text": "Kết quả mà chủ thể muốn đạt được khi thực hiện hành vi vi phạm pháp luật."
+      },
+      {
+        "key": "C",
+        "text": "Hậu quả thiệt hại cho xã hội."
+      },
+      {
+        "key": "D",
+        "text": "Mối quan hệ giữa hành vi và hậu quả."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-224",
+    "sourceNumber": 28,
+    "chapterId": "he-thong-phap-luat",
+    "section": "2. Cấu thành vi phạm",
+    "prompt": "Phân biệt động cơ và mục đích, nhận định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Động cơ là kết quả muốn đạt được, mục đích là lý do thúc đẩy hành vi."
+      },
+      {
+        "key": "B",
+        "text": "Động cơ và mục đích hoàn toàn giống nhau."
+      },
+      {
+        "key": "C",
+        "text": "Động cơ là lý do thúc đẩy, mục đích là kết quả chủ thể muốn đạt được."
+      },
+      {
+        "key": "D",
+        "text": "Động cơ thuộc mặt khách quan, mục đích thuộc chủ thể."
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-225",
+    "sourceNumber": 29,
+    "chapterId": "he-thong-phap-luat",
+    "section": "3. Phân loại vi phạm",
+    "prompt": "Theo bài giảng, vi phạm pháp luật được chia thành bao nhiêu loại chính?",
+    "options": [
+      {
+        "key": "A",
+        "text": "2 loại."
+      },
+      {
+        "key": "B",
+        "text": "3 loại."
+      },
+      {
+        "key": "C",
+        "text": "4 loại."
+      },
+      {
+        "key": "D",
+        "text": "5 loại."
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-226",
+    "sourceNumber": 30,
+    "chapterId": "he-thong-phap-luat",
+    "section": "3. Phân loại vi phạm",
+    "prompt": "Bốn loại vi phạm pháp luật gồm:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hình sự, hành chính, dân sự, kỷ luật."
+      },
+      {
+        "key": "B",
+        "text": "Hình sự, kinh tế, chính trị, dân sự."
+      },
+      {
+        "key": "C",
+        "text": "Hành chính, lao động, hình sự, đạo đức."
+      },
+      {
+        "key": "D",
+        "text": "Dân sự, kinh tế, kỷ luật, xã hội."
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-227",
+    "sourceNumber": 31,
+    "chapterId": "he-thong-phap-luat",
+    "section": "3. Phân loại vi phạm",
+    "prompt": "Hành vi không đội mũ bảo hiểm khi tham gia giao thông thuộc loại vi phạm nào theo ví dụ trong bài giảng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vi phạm hình sự."
+      },
+      {
+        "key": "B",
+        "text": "Vi phạm dân sự."
+      },
+      {
+        "key": "C",
+        "text": "Vi phạm hành chính."
+      },
+      {
+        "key": "D",
+        "text": "Vi phạm kỷ luật."
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-228",
+    "sourceNumber": 32,
+    "chapterId": "he-thong-phap-luat",
+    "section": "3. Phân loại vi phạm",
+    "prompt": "Một nhân viên tự ý nghỉ việc trái với nội quy của cơ quan, đơn vị có thể được xác định là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vi phạm hình sự."
+      },
+      {
+        "key": "B",
+        "text": "Vi phạm kỷ luật."
+      },
+      {
+        "key": "C",
+        "text": "Vi phạm dân sự."
+      },
+      {
+        "key": "D",
+        "text": "Vi phạm hành chính."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-229",
+    "sourceNumber": 33,
+    "chapterId": "he-thong-phap-luat",
+    "section": "3. Phân loại vi phạm",
+    "prompt": "Một người có hành vi trộm cắp tài sản đủ yếu tố cấu thành tội phạm thì thuộc loại vi phạm nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vi phạm hành chính."
+      },
+      {
+        "key": "B",
+        "text": "Vi phạm dân sự."
+      },
+      {
+        "key": "C",
+        "text": "Vi phạm kỷ luật."
+      },
+      {
+        "key": "D",
+        "text": "Vi phạm hình sự."
+      }
+    ],
+    "correctKey": "D"
+  },
+  {
+    "id": "pldc-pk-230",
+    "sourceNumber": 34,
+    "chapterId": "he-thong-phap-luat",
+    "section": "3. Phân loại vi phạm",
+    "prompt": "Một người không thực hiện nghĩa vụ trả nợ theo hợp đồng vay tài sản có thể thuộc loại vi phạm nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vi phạm dân sự."
+      },
+      {
+        "key": "B",
+        "text": "Vi phạm hình sự trong mọi trường hợp."
+      },
+      {
+        "key": "C",
+        "text": "Vi phạm kỷ luật."
+      },
+      {
+        "key": "D",
+        "text": "Vi phạm hành chính trong mọi trường hợp."
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-231",
+    "sourceNumber": 35,
+    "chapterId": "he-thong-phap-luat",
+    "section": "3. Phân loại vi phạm",
+    "prompt": "Một học sinh vi phạm nội quy của nhà trường có thể được xem xét dưới góc độ:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vi phạm hình sự."
+      },
+      {
+        "key": "B",
+        "text": "Vi phạm kỷ luật."
+      },
+      {
+        "key": "C",
+        "text": "Vi phạm dân sự."
+      },
+      {
+        "key": "D",
+        "text": "Vi phạm hành chính trong mọi trường hợp."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-232",
+    "sourceNumber": 36,
+    "chapterId": "he-thong-phap-luat",
+    "section": "3. Phân loại vi phạm",
+    "prompt": "Nhận định nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mọi hành vi trái pháp luật đều là vi phạm hình sự."
+      },
+      {
+        "key": "B",
+        "text": "Mọi hành vi gây thiệt hại đều là vi phạm dân sự."
+      },
+      {
+        "key": "C",
+        "text": "Vi phạm pháp luật có thể được phân loại thành hình sự, hành chính, dân sự và kỷ luật."
+      },
+      {
+        "key": "D",
+        "text": "Vi phạm kỷ luật chỉ xảy ra trong cơ quan nhà nước."
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-233",
+    "sourceNumber": 37,
+    "chapterId": "he-thong-phap-luat",
+    "section": "4. Trách nhiệm pháp lý",
+    "prompt": "Trách nhiệm pháp lý là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nghĩa vụ đạo đức mà mọi cá nhân phải thực hiện."
+      },
+      {
+        "key": "B",
+        "text": "Hậu quả bất lợi mà cá nhân, tổ chức vi phạm pháp luật phải gánh chịu."
+      },
+      {
+        "key": "C",
+        "text": "Nghĩa vụ tự nguyện của chủ thể."
+      },
+      {
+        "key": "D",
+        "text": "Hình thức khen thưởng của Nhà nước."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-234",
+    "sourceNumber": 38,
+    "chapterId": "he-thong-phap-luat",
+    "section": "4. Trách nhiệm pháp lý",
+    "prompt": "Trách nhiệm pháp lý có đặc điểm nào sau đây?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Là hậu quả bất lợi mà Nhà nước buộc chủ thể vi phạm pháp luật phải gánh chịu."
+      },
+      {
+        "key": "B",
+        "text": "Nội dung được quy định trong phần chế tài của quy phạm pháp luật."
+      },
+      {
+        "key": "C",
+        "text": "Việc xác định phải tuân theo trình tự, thủ tục pháp luật quy định."
+      },
+      {
+        "key": "D",
+        "text": "Tất cả các đáp án trên."
+      }
+    ],
+    "correctKey": "D"
+  },
+  {
+    "id": "pldc-pk-235",
+    "sourceNumber": 39,
+    "chapterId": "he-thong-phap-luat",
+    "section": "4. Trách nhiệm pháp lý",
+    "prompt": "Nội dung của trách nhiệm pháp lý được quy định trong bộ phận nào của quy phạm pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Giả định."
+      },
+      {
+        "key": "B",
+        "text": "Quy định."
+      },
+      {
+        "key": "C",
+        "text": "Chế tài."
+      },
+      {
+        "key": "D",
+        "text": "Cả giả định và quy định."
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-236",
+    "sourceNumber": 40,
+    "chapterId": "he-thong-phap-luat",
+    "section": "4. Trách nhiệm pháp lý",
+    "prompt": "Việc xác định trách nhiệm pháp lý phải tuân theo:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ý kiến của người bị thiệt hại."
+      },
+      {
+        "key": "B",
+        "text": "Trình tự, thủ tục được quy định trong các văn bản quy phạm pháp luật."
+      },
+      {
+        "key": "C",
+        "text": "Quyết định của người có liên quan."
+      },
+      {
+        "key": "D",
+        "text": "Sự thỏa thuận trong mọi trường hợp."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-237",
+    "sourceNumber": 41,
+    "chapterId": "he-thong-phap-luat",
+    "section": "4. Trách nhiệm pháp lý",
+    "prompt": "Trách nhiệm pháp lý được phân thành bao nhiêu loại chính theo bài giảng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "2 loại."
+      },
+      {
+        "key": "B",
+        "text": "3 loại."
+      },
+      {
+        "key": "C",
+        "text": "4 loại."
+      },
+      {
+        "key": "D",
+        "text": "5 loại."
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-238",
+    "sourceNumber": 42,
+    "chapterId": "he-thong-phap-luat",
+    "section": "4. Trách nhiệm pháp lý",
+    "prompt": "Bốn loại trách nhiệm pháp lý gồm:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hình sự, hành chính, dân sự, kỷ luật."
+      },
+      {
+        "key": "B",
+        "text": "Hình sự, kinh tế, chính trị, dân sự."
+      },
+      {
+        "key": "C",
+        "text": "Hành chính, lao động, kinh tế, kỷ luật."
+      },
+      {
+        "key": "D",
+        "text": "Dân sự, đạo đức, hình sự, xã hội."
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-239",
+    "sourceNumber": 43,
+    "chapterId": "he-thong-phap-luat",
+    "section": "4. Trách nhiệm pháp lý",
+    "prompt": "Chủ thể có quyền áp dụng trách nhiệm pháp lý hình sự theo câu hỏi trong bài giảng là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tòa án."
+      },
+      {
+        "key": "B",
+        "text": "Viện kiểm sát."
+      },
+      {
+        "key": "C",
+        "text": "Công an."
+      },
+      {
+        "key": "D",
+        "text": "Ủy ban nhân dân."
+      }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": "pldc-pk-240",
+    "sourceNumber": 44,
+    "chapterId": "he-thong-phap-luat",
+    "section": "4. Trách nhiệm pháp lý",
+    "prompt": "Một người thực hiện hành vi phạm tội và bị Tòa án tuyên phạt tù. Đây là hình thức trách nhiệm pháp lý nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Trách nhiệm dân sự."
+      },
+      {
+        "key": "B",
+        "text": "Trách nhiệm kỷ luật."
+      },
+      {
+        "key": "C",
+        "text": "Trách nhiệm hành chính."
+      },
+      {
+        "key": "D",
+        "text": "Trách nhiệm hình sự."
+      }
+    ],
+    "correctKey": "D"
+  },
+  {
+    "id": "pldc-pk-241",
+    "sourceNumber": 45,
+    "chapterId": "he-thong-phap-luat",
+    "section": "4. Trách nhiệm pháp lý",
+    "prompt": "Một người vi phạm quy định về trật tự an toàn giao thông và bị phạt tiền. Đây là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Trách nhiệm hình sự."
+      },
+      {
+        "key": "B",
+        "text": "Trách nhiệm hành chính."
+      },
+      {
+        "key": "C",
+        "text": "Trách nhiệm dân sự."
+      },
+      {
+        "key": "D",
+        "text": "Trách nhiệm kỷ luật."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-242",
+    "sourceNumber": 46,
+    "chapterId": "he-thong-phap-luat",
+    "section": "4. Trách nhiệm pháp lý",
+    "prompt": "Một nhân viên vi phạm nội quy lao động và bị cơ quan áp dụng hình thức xử lý kỷ luật. Đây là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Trách nhiệm dân sự."
+      },
+      {
+        "key": "B",
+        "text": "Trách nhiệm hình sự."
+      },
+      {
+        "key": "C",
+        "text": "Trách nhiệm kỷ luật."
+      },
+      {
+        "key": "D",
+        "text": "Trách nhiệm hành chính."
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-243",
+    "sourceNumber": 47,
+    "chapterId": "he-thong-phap-luat",
+    "section": "4. Trách nhiệm pháp lý",
+    "prompt": "Một người gây thiệt hại tài sản cho người khác và phải bồi thường thiệt hại. Đây là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Trách nhiệm hình sự."
+      },
+      {
+        "key": "B",
+        "text": "Trách nhiệm hành chính."
+      },
+      {
+        "key": "C",
+        "text": "Trách nhiệm kỷ luật."
+      },
+      {
+        "key": "D",
+        "text": "Trách nhiệm dân sự."
+      }
+    ],
+    "correctKey": "D"
+  },
+  {
+    "id": "pldc-pk-244",
+    "sourceNumber": 48,
+    "chapterId": "he-thong-phap-luat",
+    "section": "5. Vận dụng",
+    "prompt": "A điều khiển xe máy vượt đèn đỏ và bị xử phạt theo quy định. Hành vi của A thuộc loại vi phạm nào và có thể phải chịu loại trách nhiệm pháp lý nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vi phạm hình sự – trách nhiệm hình sự."
+      },
+      {
+        "key": "B",
+        "text": "Vi phạm hành chính – trách nhiệm hành chính."
+      },
+      {
+        "key": "C",
+        "text": "Vi phạm dân sự – trách nhiệm dân sự."
+      },
+      {
+        "key": "D",
+        "text": "Vi phạm kỷ luật – trách nhiệm kỷ luật."
+      }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": "pldc-pk-245",
+    "sourceNumber": 49,
+    "chapterId": "he-thong-phap-luat",
+    "section": "5. Vận dụng",
+    "prompt": "B cố ý đập phá tài sản của C, gây thiệt hại về tài sản. Xét về cấu thành vi phạm pháp luật, tài sản của C bị xâm phạm được xác định là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chủ thể."
+      },
+      {
+        "key": "B",
+        "text": "Mặt chủ quan."
+      },
+      {
+        "key": "C",
+        "text": "Khách thể."
+      },
+      {
+        "key": "D",
+        "text": "Mặt khách quan."
+      }
+    ],
+    "correctKey": "C"
+  },
+  {
+    "id": "pldc-pk-246",
+    "sourceNumber": 50,
+    "chapterId": "he-thong-phap-luat",
+    "section": "5. Vận dụng",
+    "prompt": "Nhận định nào sau đây chính xác nhất về mối quan hệ giữa vi phạm pháp luật và trách nhiệm pháp lý?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Có vi phạm pháp luật thì trong mọi trường hợp đều phải chịu cả bốn loại trách nhiệm pháp lý."
+      },
+      {
+        "key": "B",
+        "text": "Trách nhiệm pháp lý là hậu quả bất lợi mà chủ thể vi phạm pháp luật phải gánh chịu theo quy định pháp luật."
+      },
+      {
+        "key": "C",
+        "text": "Trách nhiệm pháp lý chỉ áp dụng đối với cá nhân, không áp dụng đối với tổ chức."
+      },
+      {
+        "key": "D",
+        "text": "Trách nhiệm pháp lý do người bị thiệt hại tự quyết định."
+      }
+    ],
+    "correctKey": "B"
+  }
+]
