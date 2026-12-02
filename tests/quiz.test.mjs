@@ -42,17 +42,17 @@ test('seed is deterministic, transactional, escaped and idempotent', () => {
   assert.ok(sql.endsWith('commit;\n'));
   assert.equal(createSeed(bank), createSeed(bank));
 });
-test('samples 30 unique active questions without mutating bank; varies between attempts', () => {
+test('samples 40 unique active questions without mutating bank; varies between attempts', () => {
   const before = JSON.stringify(bank);
   const samples = Array.from({ length: 15 }, () => sampleQuestions(bank));
   for (const sample of samples) {
-    assert.equal(sample.length, 30);
-    assert.equal(new Set(sample.map((question) => question.id)).size, 30);
+    assert.equal(sample.length, 40);
+    assert.equal(new Set(sample.map((question) => question.id)).size, 40);
     assert.ok(sample.every((question) => question.active));
   }
   assert.ok(new Set(samples.map((sample) => sample.map((question) => question.id).join(','))).size > 1);
   assert.equal(JSON.stringify(bank), before);
-  assert.throws(() => sampleQuestions(bank.slice(0, 29)), /ít nhất/);
+  assert.throws(() => sampleQuestions(bank.slice(0, 39)), /ít nhất/);
 });
 test('question response never exposes answer keys or explanation', () => {
   for (const question of bank) {
@@ -67,19 +67,19 @@ test('legacy signed-attempt validation rejects tampering, expiry and bank update
   assert.throws(() => verifyAttempt(token + 'x', bank, secret, 2000), /không hợp lệ/);
   assert.throws(() => verifyAttempt(token, bank, secret, 1000 + TOKEN_TTL), /hết hạn/);
   assert.throws(() => verifyAttempt(token, bank.slice(1), secret, 2000), /cập nhật/);
-  assert.throws(() => verifyAttempt(signAttempt(Array(30).fill(ids[0]), bankVersion(bank), secret), bank, secret), /Đề thi/);
+  assert.throws(() => verifyAttempt(signAttempt(Array(40).fill(ids[0]), bankVersion(bank), secret), bank, secret), /Đề thi/);
 });
 test('legacy cached-attempt validation checks attempt metadata', () => {
   const version = bankVersion(bank);
   const body = { attemptId: 'f02c3efc-6931-401b-8ae7-7d38c977b3ec', startedAt: 1000, completedAt: 2000,
     version, bankToken: signBankVersion(version, secret), ids: sampleQuestions(bank).map((q) => q.id) };
-  assert.equal(verifyCachedAttempt(body, bank, secret, 2000).questions.length, 30);
-  assert.throws(() => verifyCachedAttempt({ ...body, ids: Array(30).fill(body.ids[0]) }, bank, secret, 2000), /Đề thi/);
+  assert.equal(verifyCachedAttempt(body, bank, secret, 2000).questions.length, 40);
+  assert.throws(() => verifyCachedAttempt({ ...body, ids: Array(40).fill(body.ids[0]) }, bank, secret, 2000), /Đề thi/);
   assert.throws(() => verifyCachedAttempt({ ...body, ids: ['outside', ...body.ids.slice(1)] }, bank, secret, 2000), /khả dụng/);
   assert.throws(() => verifyCachedAttempt({ ...body, bankToken: 'x' }, bank, secret, 2000), /Chữ ký/);
   assert.throws(() => verifyCachedAttempt({ ...body, attemptId: 'invalid' }, bank, secret, 2000), /Mã bài/);
-  assert.equal(verifyCachedAttempt({ ...body, completedAt: 1000 + TOKEN_TTL }, bank, secret, 1000 + TOKEN_TTL + 60000).questions.length, 30);
-  assert.equal(verifyCachedAttempt({ ...body, completedAt: 1001 + TOKEN_TTL }, bank, secret, 1001 + TOKEN_TTL).questions.length, 30);
+  assert.equal(verifyCachedAttempt({ ...body, completedAt: 1000 + TOKEN_TTL }, bank, secret, 1000 + TOKEN_TTL + 60000).questions.length, 40);
+  assert.equal(verifyCachedAttempt({ ...body, completedAt: 1001 + TOKEN_TTL }, bank, secret, 1001 + TOKEN_TTL).questions.length, 40);
   assert.throws(() => verifyCachedAttempt({ ...body, completedAt: undefined }, bank, secret, 2000), /Thời gian nộp/);
   assert.throws(() => verifyCachedAttempt({ ...body, completedAt: 999 }, bank, secret, 2000), /Thời gian nộp/);
   assert.throws(() => verifyCachedAttempt(body, bank.slice(1), secret, 2000), /cập nhật/);
@@ -87,14 +87,14 @@ test('legacy cached-attempt validation checks attempt metadata', () => {
 test('grades right, wrong, skipped; rejects unknown questions and invalid options', () => {
   const questions = sampleQuestions(bank);
   const answers = Object.fromEntries(questions.map((question) => [question.id, question.correctKey]));
-  assert.equal(gradeQuestions(questions, answers).correct, 30);
+  assert.equal(gradeQuestions(questions, answers).correct, 40);
   delete answers[questions[0].id];
   answers[questions[1].id] = questions[1].correctKey === 'A' ? 'B' : 'A';
   const result = gradeQuestions(questions, answers);
-  assert.equal(result.correct, 28);
+  assert.equal(result.correct, 38);
   assert.equal(result.wrong, 1);
   assert.equal(result.skipped, 1);
-  assert.equal(gradeQuestions(questions, {}).skipped, 30);
+  assert.equal(gradeQuestions(questions, {}).skipped, 40);
   assert.throws(() => gradeQuestions(questions, { outside: 'A' }), /ngoài đề/);
   assert.throws(() => gradeQuestions(questions, { [questions[0].id]: 'E' }), /không hợp lệ/);
   assert.throws(() => gradeQuestions(questions, []), /không hợp lệ/);
@@ -151,7 +151,7 @@ test('PLDC bank JSON matches Phenikaa Google Sheet 5 chapters with full explanat
   for (const chapter of PLDC_CHAPTERS) {
     assert.ok(pldcJson.some((q) => q.chapterId === chapter.id), `Missing questions for chapter ${chapter.id}`);
   }
-  assert.equal(sampleQuestions(pldcJson).length, 30);
+  assert.equal(sampleQuestions(pldcJson).length, 40);
   const sheetItems = JSON.parse(await readFile(pldcSheetSourcePath, 'utf8'));
   const curationMap = JSON.parse(await readFile(pldcSheetCurationPath, 'utf8'));
   assert.deepEqual(pldcJson, buildPldcSheetBank(sheetItems, curationMap));

@@ -31,8 +31,8 @@ export default function Home({
   const activePoolSize = selectedSubject === 'pldc' && selectedChapter !== 'all'
     ? (chapterCounts[selectedChapter] ?? 0)
     : totalBankSize;
-  const drawSize = Math.min(30, activePoolSize);
-  const canStart = selectedSubject === 'pldc' ? activePoolSize > 0 : activePoolSize >= 30;
+  const drawSize = Math.min(40, activePoolSize);
+  const canStart = selectedSubject === 'pldc' ? activePoolSize > 0 : activePoolSize >= 40;
 
   return <section className="home-simple" aria-labelledby="home-title">
     <h1 id="home-title">Chọn môn luyện tập</h1>

@@ -12,7 +12,7 @@ try {
   }
   const bank = await loadBank();
   const active = bank.filter((question) => question.active).length;
-  if (active < 30) throw new Error(`Chỉ có ${active} câu hợp lệ. Chạy npm run sync:supabase sau migration.`);
+  if (active < 40) throw new Error(`Chỉ có ${active} câu hợp lệ. Chạy npm run sync:supabase sau migration.`);
   console.log(`Ngân hàng hợp lệ: ${bank.length} câu, ${active} câu dùng được.`);
   const anon = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
   if (!anon) throw new Error('Thiếu NEXT_PUBLIC_SUPABASE_ANON_KEY để xác minh quyền truy cập ẩn danh.');

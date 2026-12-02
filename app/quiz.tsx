@@ -159,7 +159,7 @@ export default function Quiz() {
       const pool = scopeKey
         ? activeBank.questions.filter((item) => item.chapterId === scopeKey)
         : activeBank.questions;
-      const { questions, seenCount } = sampleUnseenQuestions({ questions: pool }, storage, subject, 30, scopeKey);
+      const { questions, seenCount } = sampleUnseenQuestions({ questions: pool }, storage, subject, 40, scopeKey);
       if (!scopeKey) setSeenCounts((prev) => ({ ...prev, [subject]: seenCount }));
       const next: Attempt = { token: crypto.randomUUID(), questions };
       setAttempt(next); setPicks({}); setIndex(0); setScreen('exam');

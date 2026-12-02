@@ -55,7 +55,7 @@ export function createSeed(questions) {
 async function main() {
   const questions = parseQuestions(await readFile(source, 'utf8'));
   const active = questions.filter((question) => question.active).length;
-  if (active < 30) throw new Error('Ngân hàng phải có ít nhất 30 câu hợp lệ.');
+  if (active < 40) throw new Error('Ngân hàng phải có ít nhất 40 câu hợp lệ.');
   if (!process.argv.includes('--check')) {
     await mkdir(path.join(root, 'supabase'), { recursive: true });
     await writeFile(path.join(root, 'supabase/seed.sql'), createSeed(questions));

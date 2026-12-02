@@ -56,7 +56,7 @@ test('rejects malformed remote answer data', async (t) => {
   await assert.rejects(loadBank, /sai định dạng/);
 });
 test('returns saved first submission on retry, never overwrites previous answers', async (t) => {
-  const first = { correct: 30, review: [] };
+  const first = { correct: 40, review: [] };
   let stored;
   let inserts = 0;
   stub(t, async (input, init) => {

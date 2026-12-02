@@ -52,13 +52,13 @@ test('changed background response updates cache; failed refresh never erases it'
   await assert.rejects(() => refreshCache(updated, disk, async () => Response.json({ error: 'bad' }, { status: 503 })));
   assert.equal(readCache(disk).version, changed.version);
 });
-test('local sampling makes no requests and returns 30 unique questions each attempt', () => {
+test('local sampling makes no requests and returns 40 unique questions each attempt', () => {
   const cache = validateCache(bank);
   const before = JSON.stringify(cache);
   const samples = Array.from({ length: 10 }, () => sampleCachedQuestions(cache));
   for (const sample of samples) {
-    assert.equal(sample.length, 30);
-    assert.equal(new Set(sample.map((q) => q.id)).size, 30);
+    assert.equal(sample.length, 40);
+    assert.equal(new Set(sample.map((q) => q.id)).size, 40);
   }
   assert.ok(new Set(samples.map((sample) => sample.map((q) => q.id).join(','))).size > 1);
   assert.equal(JSON.stringify(cache), before);
@@ -70,7 +70,7 @@ test('supports per-subject cache keys, API paths, and 2-to-5 options for pldc', 
     getItem: (key) => disk.get(key) ?? null,
     setItem: (key, value) => disk.set(key, value),
   };
-  const pldcQuestions = questions.slice(0, 30).map((q, idx) => (
+  const pldcQuestions = questions.slice(0, 40).map((q, idx) => (
     idx === 0
       ? { ...q, id: 'pldc-001', options: [{ key: 'A', text: 'Đúng' }, { key: 'B', text: 'Sai' }], correctKey: 'A' }
       : { ...q, id: `pldc-${String(idx + 1).padStart(3, '0')}` }
@@ -85,7 +85,7 @@ test('supports per-subject cache keys, API paths, and 2-to-5 options for pldc', 
       answerKeys: pldcQuestions.map((item) => ({ id: item.id, correctKey: item.correctKey, explanation: item.explanation })),
     });
   }, 'pldc');
-  assert.equal(updated.questions.length, 30);
+  assert.equal(updated.questions.length, 40);
   assert.equal(readCache(multiStorage, 'pldc').version, pldcBank.version);
   assert.equal(readCache(multiStorage, 'ly-duoc'), null);
   assert.ok(disk.has('uni-quiz-bank-v2:pldc'));
@@ -100,59 +100,65 @@ test('sampleUnseenQuestions avoids repeating until entire 71-question bank is ex
   const cache = validateCache(bank);
   const first = sampleUnseenQuestions(cache, multiStorage, 'ly-duoc');
   const second = sampleUnseenQuestions(cache, multiStorage, 'ly-duoc');
-  assert.equal(first.questions.length, 30);
-  assert.equal(second.questions.length, 30);
+  assert.equal(first.questions.length, 40);
+  assert.equal(second.questions.length, 40);
   const firstIds = new Set(first.questions.map((q) => q.id));
   const secondIds = new Set(second.questions.map((q) => q.id));
-  assert.equal([...secondIds].some((id) => firstIds.has(id)), false);
   assert.equal(first.cycled, false);
-  assert.equal(second.cycled, false);
-
-  const third = sampleUnseenQuestions(cache, multiStorage, 'ly-duoc');
-  assert.equal(third.questions.length, 30);
-  assert.equal(third.cycled, true);
-  const covered = new Set([...firstIds, ...secondIds, ...third.questions.map((q) => q.id)]);
+  assert.equal(second.cycled, true);
+  const remainingUnseen = cache.questions.filter((q) => !firstIds.has(q.id));
+  assert.equal(remainingUnseen.length, 31);
+  assert.ok(remainingUnseen.every((q) => secondIds.has(q.id)));
+  const covered = new Set([...firstIds, ...secondIds]);
   assert.equal(covered.size, 71);
 
-  const fourth = sampleUnseenQuestions(cache, multiStorage, 'ly-duoc');
+  const third = sampleUnseenQuestions(cache, multiStorage, 'ly-duoc');
+  assert.equal(third.questions.length, 40);
+  assert.equal(third.cycled, true);
   const thirdIds = new Set(third.questions.map((q) => q.id));
-  assert.equal(fourth.questions.some((q) => thirdIds.has(q.id)), false);
+  const unseenForThird = cache.questions.filter((q) => !secondIds.has(q.id));
+  assert.equal(unseenForThird.length, 31);
+  assert.ok(unseenForThird.every((q) => thirdIds.has(q.id)));
 });
 
-test('sampleUnseenQuestions handles exact multiple of 30, per-subject isolation, and corrupt storage', () => {
+test('sampleUnseenQuestions handles exact multiple of 40, per-subject isolation, and corrupt storage', () => {
   const disk = new Map([['uni-quiz-seen-v1:pldc', '{broken-json']]);
   const multiStorage = {
     getItem: (key) => disk.get(key) ?? null,
     setItem: (key, value) => disk.set(key, value),
   };
-  const sixtyBank = validateCache({ ...bank, questions: questions.slice(0, 60) });
+  const eightyQuestions = [
+    ...questions,
+    ...questions.slice(0, 9).map((q, idx) => ({ ...q, id: `extra-${idx + 1}`, sourceNumber: 72 + idx })),
+  ];
+  const eightyBank = validateCache({ ...bank, questions: eightyQuestions });
   writeSeenIds(multiStorage, ['stale-id-not-in-bank'], 'ly-duoc');
 
-  const a1 = sampleUnseenQuestions(sixtyBank, multiStorage, 'ly-duoc');
-  const a2 = sampleUnseenQuestions(sixtyBank, multiStorage, 'ly-duoc');
+  const a1 = sampleUnseenQuestions(eightyBank, multiStorage, 'ly-duoc');
+  const a2 = sampleUnseenQuestions(eightyBank, multiStorage, 'ly-duoc');
   const ids1 = new Set(a1.questions.map((q) => q.id));
   const ids2 = new Set(a2.questions.map((q) => q.id));
-  assert.equal(new Set([...ids1, ...ids2]).size, 60);
+  assert.equal(new Set([...ids1, ...ids2]).size, 80);
 
-  const a3 = sampleUnseenQuestions(sixtyBank, multiStorage, 'ly-duoc');
+  const a3 = sampleUnseenQuestions(eightyBank, multiStorage, 'ly-duoc');
   assert.equal(a3.cycled, true);
-  assert.equal(a3.seenCount, 30);
+  assert.equal(a3.seenCount, 40);
 
   // Corrupt JSON on pldc recovers gracefully without affecting ly-duoc
   assert.equal(readSeenIds(multiStorage, 'pldc').size, 0);
-  const p1 = sampleUnseenQuestions(sixtyBank, multiStorage, 'pldc');
-  assert.equal(p1.questions.length, 30);
-  assert.equal(readSeenIds(multiStorage, 'pldc').size, 30);
+  const p1 = sampleUnseenQuestions(eightyBank, multiStorage, 'pldc');
+  assert.equal(p1.questions.length, 40);
+  assert.equal(readSeenIds(multiStorage, 'pldc').size, 40);
 });
 
-test('sampleUnseenQuestions handles small chapter pool (< 30) with scopeKey', () => {
+test('sampleUnseenQuestions handles small chapter pool (< 40) with scopeKey', () => {
   const disk = new Map();
   const multiStorage = {
     getItem: (key) => disk.get(key) ?? null,
     setItem: (key, value) => disk.set(key, value),
   };
   const smallPool = { questions: questions.slice(0, 6) };
-  const res = sampleUnseenQuestions(smallPool, multiStorage, 'pldc', 30, 'quan-he-phap-luat');
+  const res = sampleUnseenQuestions(smallPool, multiStorage, 'pldc', 40, 'quan-he-phap-luat');
   assert.equal(res.questions.length, 6);
   assert.equal(res.seenCount, 6);
   assert.ok(disk.has('uni-quiz-seen-v1:pldc:quan-he-phap-luat'));

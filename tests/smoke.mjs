@@ -43,7 +43,7 @@ try {
   assert.equal(cachedBank.excluded, 0);
   assert.ok(cachedBank.questions.every((q) => q.correctKey && q.explanation));
   const cachedQuestions = sampleCachedQuestions(cachedBank);
-  assert.equal(cachedQuestions.length, 30);
+  assert.equal(cachedQuestions.length, 40);
 
   const pldcResponse = await fetch(base + '/api/quiz/bank?subject=pldc');
   assert.equal(pldcResponse.status, 200);
@@ -52,7 +52,7 @@ try {
   assert.equal(pldcPayload.answerKeys.length, pldcPayload.questions.length);
   assert.ok(pldcPayload.questions.every((q) => q.chapterId && q.chapterName));
   const cachedPldc = validateCache({ ...pldcPayload, questions: pldcPayload.questions.map((question) => ({ ...question, ...pldcPayload.answerKeys.find((item) => item.id === question.id) })) });
-  assert.equal(sampleCachedQuestions(cachedPldc).length, 30);
+  assert.equal(sampleCachedQuestions(cachedPldc).length, 40);
   assert.equal((await fetch(base + '/api/quiz/bank?subject=invalid')).status, 400);
 
   assert.ok(!html.includes(bank[0].explanation), 'SSR must not expose cached bank contents.');

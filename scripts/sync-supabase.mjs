@@ -7,7 +7,7 @@ import { loadBank, supabaseRequest } from '../lib/supabase.mjs';
 try { loadEnvFile(path.join(root, '.env.local')); } catch (error) { if (error.code !== 'ENOENT') throw error; }
 try {
   const questions = parseQuestions(await readFile(source, 'utf8'));
-  if (questions.filter((question) => question.active).length < 30) throw new Error('Cần ít nhất 30 câu hợp lệ.');
+  if (questions.filter((question) => question.active).length < 40) throw new Error('Cần ít nhất 40 câu hợp lệ.');
   const response = await supabaseRequest('rpc/import_question_bank', {
     method: 'POST', body: JSON.stringify({ p_questions: questions }),
   });

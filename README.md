@@ -26,7 +26,7 @@ Mở http://localhost:3000. Nguồn gốc: `F:\uni\lý-dược\ngan_hang_cau_hoi
 
 ## Luồng luyện tập
 
-- Mỗi lượt lấy 30 câu khác nhau từ cache bằng Fisher–Yates và Web Crypto, không gọi Supabase khi tạo đề.
+- Mỗi lượt lấy 40 câu khác nhau từ cache bằng Fisher–Yates và Web Crypto, không gọi Supabase khi tạo đề.
 - Các lượt độc lập; có thể gặp lại câu đã làm.
 - Chuyển câu và đổi đáp án tùy ý; đáp án đúng và lời giải hiện ngay sau khi chọn.
 - Không giới hạn thời gian, không có bước nộp bài hoặc chấm/lưu kết quả tập trung.

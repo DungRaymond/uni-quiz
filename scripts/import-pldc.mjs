@@ -581,7 +581,7 @@ async function main() {
   const curationMap = JSON.parse(await readFile(pldcSheetCurationPath, 'utf8'));
   const bank = buildPldcSheetBank(sheetItems, curationMap);
   const archived = existsSync(pldcArchivePath) ? JSON.parse(await readFile(pldcArchivePath, 'utf8')) : [];
-  if (bank.length < 30) throw new Error('Ngân hàng Pháp luật đại cương phải có ít nhất 30 câu hợp lệ.');
+  if (bank.length < 40) throw new Error('Ngân hàng Pháp luật đại cương phải có ít nhất 40 câu hợp lệ.');
   if (!process.argv.includes('--check')) {
     await mkdir(path.dirname(pldcOutputPath), { recursive: true });
     await mkdir(path.dirname(pldcSeedPath), { recursive: true });
