@@ -2183,53 +2183,82 @@
   },
   {
     "id": "pldc-374",
-    "sourceNumber": 3,
+    "sourceNumber": 44,
     "subject": "pldc",
     "archived": true,
     "archiveCategory": "luat-khac",
     "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
-    "prompt": "Thành phố […]c trung ương:",
+    "prompt": "Người Việt Nam định cư ở nước ngoài:",
     "options": [
       {
         "key": "A",
-        "text": "Thành phố Hu[…]"
+        "text": "Không được thành lập doanh nghiệp tại Việt Nam"
       },
       {
         "key": "B",
-        "text": "Thành phố Cần Th[…]"
+        "text": "Được thành lập doanh nghiệp như người nước ngoài thành lập doanh nghiệp tại Việt Nam."
       },
       {
         "key": "C",
-        "text": "Thành phố Đà N[…]"
+        "text": "Được thành lập doanh nghiệp như người Việt Nam"
       },
       {
         "key": "D",
-        "text": "Thành phố Hải P[…]"
+        "text": "Cả A, B và C đều sai"
       }
     ],
     "correctKey": "C",
-    "explanation": "Đáp án đúng: C. Thành phố Đà N[…]"
+    "explanation": "Đáp án đúng: C. Được thành lập doanh nghiệp như người Việt Nam"
   },
   {
     "id": "pldc-376",
-    "sourceNumber": 5,
+    "sourceNumber": 46,
     "subject": "pldc",
     "archived": true,
     "archiveCategory": "luat-lao-dong-chi-tiet",
     "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
-    "prompt": "Sự tồn tại của nhà nước:",
+    "prompt": "Quyền tham gia ký hợp đồng lao động đối với cá nhân:",
     "options": [
       {
         "key": "A",
-        "text": "Là kết quả tất yếu của xã hội loài người, ở đâu có xã hội ở đó tồn tại nhà nước"
+        "text": "Từ đủ 14 tuổi"
       },
       {
         "key": "B",
-        "text": "Là kết quả tất yếu của xã hội có giai cấp"
+        "text": "Từ đủ 15 tuổi"
       },
       {
         "key": "C",
-        "text": "Là do ý chí của các thành viên trong xã hội với mong muốn thành lập nên nhà nước để bảo vệ lợi ích chung."
+        "text": "Từ đủ 16 tuổi"
+      },
+      {
+        "key": "D",
+        "text": "Từ đủ 18 tuổi"
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Đáp án đúng: B. Từ đủ 15 tuổi"
+  },
+  {
+    "id": "pldc-402",
+    "sourceNumber": 78,
+    "subject": "pldc",
+    "archived": true,
+    "archiveCategory": "luat-khac",
+    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
+    "prompt": "Bản án đã có hiệu lực pháp luật được viện kiểm sát, tòa án có thẩm quyền kháng nghị theo thủ tục tái thẩm khi:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Người bị kết án, người bị hại, các đương sự, người có quyền và nghĩa vụ liên quan không đồng ý với phán quyết của tòa án."
+      },
+      {
+        "key": "B",
+        "text": "Phát hiện ra tình tiết mới, quan trọng của vụ án."
+      },
+      {
+        "key": "C",
+        "text": "Có sự vi phạm nghiêm trọng thủ tục tố tụng, vi phạm nghiêm trọng pháp luật trong quá trình giải quyết vụ án."
       },
       {
         "key": "D",
@@ -2237,188 +2266,72 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Đáp án đúng: B. Là kết quả tất yếu của xã hội có giai cấp"
-  },
-  {
-    "id": "pldc-402",
-    "sourceNumber": 32,
-    "subject": "pldc",
-    "archived": true,
-    "archiveCategory": "luat-khac",
-    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
-    "prompt": "Theo quy định của Hiến pháp Việt Nam 1992, có mấy cấp xét xử:",
-    "options": [
-      {
-        "key": "A",
-        "text": "2 cấp"
-      },
-      {
-        "key": "B",
-        "text": "3 cấp"
-      },
-      {
-        "key": "C",
-        "text": "4 cấp"
-      },
-      {
-        "key": "D",
-        "text": "5 cấp"
-      }
-    ],
-    "correctKey": "B",
-    "explanation": "Đáp án đúng: B. 3 cấp"
+    "explanation": "Đáp án đúng: B. Phát hiện ra tình tiết mới, quan trọng của vụ án."
   },
   {
     "id": "pldc-518",
-    "sourceNumber": 177,
+    "sourceNumber": 235,
     "subject": "pldc",
     "archived": true,
     "archiveCategory": "luat-khac",
     "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
-    "prompt": "Văn bản nào có hiệu lực cao nhất trong các văn bản sau của hệ thống VBQPPL Việt Nam:",
+    "prompt": "Xét về độ tuổi, cá nhân được tham gia quản lý doanh nghiệp khi:",
     "options": [
       {
         "key": "A",
-        "text": "Bộ Luật"
+        "text": "Từ đủ 15 tuổi"
       },
       {
         "key": "B",
-        "text": "Pháp lệnh"
+        "text": "Từ đủ 18 tuổi"
       },
       {
         "key": "C",
-        "text": "Thông tư"
+        "text": "Từ đủ 21 tuổi"
       },
       {
         "key": "D",
-        "text": "Chỉ thị"
+        "text": "Từ đủ 25 tuổi"
       }
     ],
     "correctKey": "B",
-    "explanation": "Đáp án đúng: B. Pháp lệnh"
+    "explanation": "Đáp án đúng: B. Từ đủ 18 tuổi"
   },
   {
     "id": "pldc-519",
-    "sourceNumber": 178,
+    "sourceNumber": 236,
     "subject": "pldc",
     "archived": true,
     "archiveCategory": "luat-khac",
     "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
-    "prompt": "Chủ thể có hành vi trái pháp luật, thì:",
+    "prompt": "Doanh nghiệp nói chung có thể được kinh doanh:",
     "options": [
       {
         "key": "A",
-        "text": "Phải chịu trách nhiệm pháp lý"
+        "text": "Tất cả những ngành nghề mà pháp luật không cấm."
       },
       {
         "key": "B",
-        "text": "Không phải chịu trách nhiệm pháp lý"
+        "text": "Tất cả những ngành nghề pháp luật cho phép trong danh mục ngành, nghề kinh tế quốc dân."
       },
       {
         "key": "C",
-        "text": "Có thể phải chịu trách nhiệm pháp lý hoặc không, tùy theo từng trường hợp cụ thể"
+        "text": "Tất cả những ngành nghề đã đăng ký kinh doanh với nhà nước."
       },
       {
         "key": "D",
-        "text": "Cả A, B và C đều sai"
+        "text": "Cả A, B và C đều đúng"
       }
     ],
     "correctKey": "A",
-    "explanation": "Đáp án đúng: A. Phải chịu trách nhiệm pháp lý"
+    "explanation": "Đáp án đúng: A. Tất cả những ngành nghề mà pháp luật không cấm."
   },
   {
     "id": "pldc-578",
-    "sourceNumber": 260,
-    "subject": "pldc",
-    "archived": true,
-    "archiveCategory": "luat-khac",
-    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
-    "prompt": "Hiệu lực của VBQPPL bao gồm:",
-    "options": [
-      {
-        "key": "A",
-        "text": "Hiệu lực về thời gian; hiệu lực về không gian"
-      },
-      {
-        "key": "B",
-        "text": "Hiệu lực về không gian; hiệu lực về đối tượng áp dụng"
-      },
-      {
-        "key": "C",
-        "text": "Hiệu lực về thời gian; hiệu lực về đối tượng áp dụng"
-      },
-      {
-        "key": "D",
-        "text": "Hiệu lực về thời gian; hiệu lực về không gian; hiệu lực về đối tượng áp dụng"
-      }
-    ],
-    "correctKey": "C",
-    "explanation": "Đáp án đúng: C. Hiệu lực về thời gian; hiệu lực về đối tượng áp dụng"
-  },
-  {
-    "id": "pldc-598",
-    "sourceNumber": 292,
-    "subject": "pldc",
-    "archived": true,
-    "archiveCategory": "luat-hanh-chinh-chi-tiet",
-    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
-    "prompt": "Thành phố nào sau đây không phải là thành phố trực thuộc trung ương:",
-    "options": [
-      {
-        "key": "A",
-        "text": "Thành phố Đà Nẵng"
-      },
-      {
-        "key": "B",
-        "text": "Thành phố Hải Phòng"
-      },
-      {
-        "key": "C",
-        "text": "Thành phố Nha Trang"
-      },
-      {
-        "key": "D",
-        "text": "Thành phố Cần Thơ"
-      }
-    ],
-    "correctKey": "C",
-    "explanation": "Đáp án đúng: C. Thành phố Nha Trang"
-  },
-  {
-    "id": "pldc-605",
-    "sourceNumber": 306,
-    "subject": "pldc",
-    "archived": true,
-    "archiveCategory": "luat-khac",
-    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
-    "prompt": "Nhà nước nào sau đây là nhà nước có chính thể quân chủ hạn chế (quân chủ đại nghị):",
-    "options": [
-      {
-        "key": "A",
-        "text": "Phần Lan"
-      },
-      {
-        "key": "B",
-        "text": "Thụy Sĩ"
-      },
-      {
-        "key": "C",
-        "text": "Thụy Điển"
-      },
-      {
-        "key": "D",
-        "text": "Áo"
-      }
-    ],
-    "correctKey": "A",
-    "explanation": "Đáp án đúng: A. Phần Lan"
-  },
-  {
-    "id": "pldc-616",
     "sourceNumber": 325,
     "subject": "pldc",
     "archived": true,
-    "archiveCategory": "luat-dan-su-chi-tiet",
+    "archiveCategory": "luat-khac",
     "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
     "prompt": "Xét về độ tuổi, cá nhân được thành lập doanh nghiệp khi:",
     "options": [
@@ -2439,25 +2352,25 @@
         "text": "Từ đủ 21 tuổi"
       }
     ],
-    "correctKey": "B",
-    "explanation": "Đáp án đúng: B. Từ đủ 16 tuổi"
+    "correctKey": "C",
+    "explanation": "Đáp án đúng: C. Từ đủ 18 tuổi"
   },
   {
-    "id": "pldc-637",
-    "sourceNumber": 362,
+    "id": "pldc-598",
+    "sourceNumber": 360,
     "subject": "pldc",
     "archived": true,
-    "archiveCategory": "luat-lao-dong-chi-tiet",
+    "archiveCategory": "luat-hanh-chinh-chi-tiet",
     "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
-    "prompt": "Phương pháp tự do, tự nguyện cam kết, thỏa thuận là phương pháp điều chỉnh của ngành luật nào:",
+    "prompt": "Cá nhân, tổ chức vi phạm hành chính còn có thể bị áp dụng các biện pháp khôi phục pháp luật nào sau đây:",
     "options": [
       {
         "key": "A",
-        "text": "Ngành luật kinh tế"
+        "text": "Buộc khôi phục lại tình trạng ban đầu đã bị thay đổi do vi phạm hành chính gây ra hoặc buộc tháo dỡ công trình xây dựng trái phép."
       },
       {
         "key": "B",
-        "text": "Ngành luật hôn nhân – gia đình"
+        "text": "Buộc thực hiện các biện pháp khắc phục tình trạng ô nhiễm môi trường sống, lây lan dịch bệnh do vi phạm hành chính gây ra."
       },
       {
         "key": "C",
@@ -2468,40 +2381,11 @@
         "text": "Cả A và B đều sai"
       }
     ],
-    "correctKey": "B",
-    "explanation": "Đáp án đúng: B. Ngành luật hôn nhân – gia đình"
+    "correctKey": "C",
+    "explanation": "Đáp án đúng: C. Cả A và B đều đúng"
   },
   {
-    "id": "pldc-642",
-    "sourceNumber": 370,
-    "subject": "pldc",
-    "archived": true,
-    "archiveCategory": "luat-khac",
-    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
-    "prompt": "Bản án sơ thẩm của tòa án nhân dân có hiệu lực thi hành khi:",
-    "options": [
-      {
-        "key": "A",
-        "text": "Ngay khi tòa tuyên án."
-      },
-      {
-        "key": "B",
-        "text": "Sau 15 ngày kể từ ngày tòa tuyên án nếu người bị kết án, các đương sự, người có quyền lợi và nghĩa vụ liên quan không kháng cáo, viện kiểm sát và tòa án có thẩm quyền không kháng nghị."
-      },
-      {
-        "key": "C",
-        "text": "Sau 30 ngày kể từ ngày tòa tuyên án."
-      },
-      {
-        "key": "D",
-        "text": "Sau 1 năm kể từ ngày tòa tuyên án."
-      }
-    ],
-    "correctKey": "D",
-    "explanation": "Đáp án đúng: D. Sau 1 năm kể từ ngày tòa tuyên án."
-  },
-  {
-    "id": "pldc-643",
+    "id": "pldc-605",
     "sourceNumber": 371,
     "subject": "pldc",
     "archived": true,
@@ -2526,160 +2410,73 @@
         "text": "Sau một năm kể từ ngày tòa tuyên án"
       }
     ],
-    "correctKey": "C",
-    "explanation": "Đáp án đúng: C. Sau 30 ngày kể từ ngày tòa tuyên án."
+    "correctKey": "A",
+    "explanation": "Đáp án đúng: A. Ngay sau khi tòa tuyên án."
   },
   {
-    "id": "pldc-657",
-    "sourceNumber": 392,
+    "id": "pldc-616",
+    "sourceNumber": 386,
     "subject": "pldc",
     "archived": true,
-    "archiveCategory": "luat-khac",
+    "archiveCategory": "luat-dan-su-chi-tiet",
     "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
-    "prompt": "Cơ sở kinh tế, cơ cấu xã hội của chế độ cộng sản nguyên thủy:",
+    "prompt": "Giải quyết các tranh chấp dân sự có yếu tố nước ngoài thuộc thẩm quyền của:",
     "options": [
       {
         "key": "A",
-        "text": "Cơ sở kinh tế là chế độ sở hữu chung về tư liệu sản xuất và sản phẩm lao động."
+        "text": "Toà án nhân dân cấp huyện"
       },
       {
         "key": "B",
-        "text": "Cơ cấu xã hội là một tổ chức tự quản với hệ thống quản lý là Hội đồng thị tộc và tù trưởng."
+        "text": "Toà án nhân dân cấp tỉnh"
       },
       {
         "key": "C",
-        "text": "Cả A và B đều đúng"
+        "text": "Cả toà án nhân dân cấp huyện và toà án nhân dân cấp tỉnh"
       },
       {
         "key": "D",
-        "text": "Cả A và B đều sai"
-      }
-    ],
-    "correctKey": "C",
-    "explanation": "Đáp án đúng: C. Cả A và B đều đúng"
-  },
-  {
-    "id": "pldc-668",
-    "sourceNumber": 413,
-    "subject": "pldc",
-    "archived": true,
-    "archiveCategory": "luat-khac",
-    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
-    "prompt": "Nhà nước nào sau đây có hình thức cấu trúc là nhà nước liên bang:",
-    "options": [
-      {
-        "key": "A",
-        "text": "Indonesia"
-      },
-      {
-        "key": "B",
-        "text": "Philíppin"
-      },
-      {
-        "key": "C",
-        "text": "Thái Lan"
-      },
-      {
-        "key": "D",
-        "text": "Mianna (Miến Điện)"
+        "text": "Cả A, B và C đều sai"
       }
     ],
     "correctKey": "B",
-    "explanation": "Đáp án đúng: B. Philíppin"
+    "explanation": "Đáp án đúng: B. Toà án nhân dân cấp tỉnh"
   },
   {
-    "id": "pldc-677",
-    "sourceNumber": 433,
+    "id": "pldc-637",
+    "sourceNumber": 429,
     "subject": "pldc",
     "archived": true,
-    "archiveCategory": "luat-hanh-chinh-chi-tiet",
+    "archiveCategory": "luat-lao-dong-chi-tiet",
     "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
-    "prompt": "Tổ chức và hoạt động của bộ máy Nhà nước CHXHCN Việt Nam theo nguyên tắc:",
+    "prompt": "Theo quy định của pháp luật lao động Việt Nam, thì cán bộ, công chức, viên chức một tuần làm việc mấy ngày:",
     "options": [
       {
         "key": "A",
-        "text": "Tập trung dân chủ"
+        "text": "4 ngày"
       },
       {
         "key": "B",
-        "text": "Quyền lực nhà nước là thống nhất có sự phân công và phối hợp giữa các CQNN trong việc thực hiện các quyền lập pháp, hành pháp, tư pháp."
+        "text": "5 ngày"
       },
       {
         "key": "C",
-        "text": "Tập quyền nhưng có vận dụng những hạt nhân hợp lý của học thuyết \"Tam quyền phân lập\"."
+        "text": "6 ngày"
       },
       {
         "key": "D",
-        "text": "Cả A, B và C đều đúng"
+        "text": "7 ngày"
       }
     ],
-    "correctKey": "D",
-    "explanation": "Đáp án đúng: D. Cả A, B và C đều đúng"
+    "correctKey": "B",
+    "explanation": "Đáp án đúng: B. 5 ngày"
   },
   {
-    "id": "pldc-678",
-    "sourceNumber": 434,
-    "subject": "pldc",
-    "archived": true,
-    "archiveCategory": "luat-hanh-chinh-chi-tiet",
-    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
-    "prompt": "Tổ chức và hoạt động của bộ máy NNCHXHCN Việt Nam không theo nguyên tắc nào:",
-    "options": [
-      {
-        "key": "A",
-        "text": "Tập trung dân chủ"
-      },
-      {
-        "key": "B",
-        "text": "Tam quyền phân lập"
-      },
-      {
-        "key": "C",
-        "text": "Quyền lực nhà nước là thống nhất có sự phân công và phối hợp giữa các CQNN trong việc thực hiện các quyền lập pháp, hành pháp, tư pháp."
-      },
-      {
-        "key": "D",
-        "text": "Tập quyền nhưng có vận dụng những hạt nhân hợp lý của học thuyết \"Tam quyền phân lập\"."
-      }
-    ],
-    "correctKey": "D",
-    "explanation": "Đáp án đúng: D. Tập quyền nhưng có vận dụng những hạt nhân hợp lý của học thuyết \"Tam quyền phân lập\"."
-  },
-  {
-    "id": "pldc-679",
-    "sourceNumber": 436,
-    "subject": "pldc",
-    "archived": true,
-    "archiveCategory": "luat-hanh-chinh-chi-tiet",
-    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
-    "prompt": "Đâu không phải là chức năng của nhà nước:",
-    "options": [
-      {
-        "key": "A",
-        "text": "Lập hiến và lập pháp"
-      },
-      {
-        "key": "B",
-        "text": "Quản lý các hoạt động kinh tế, văn hóa, xã hội"
-      },
-      {
-        "key": "C",
-        "text": "Xét xử đều sai"
-      },
-      {
-        "key": "D",
-        "text": "Cả A, B và C"
-      }
-    ],
-    "correctKey": "C",
-    "explanation": "Đáp án đúng: C. Xét xử đều sai"
-  },
-  {
-    "id": "pldc-680",
+    "id": "pldc-642",
     "sourceNumber": 438,
     "subject": "pldc",
     "archived": true,
-    "archiveCategory": "luat-hanh-chinh-chi-tiet",
+    "archiveCategory": "luat-khac",
     "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
     "prompt": "Theo pháp luật Việt Nam, chủ thể kinh doanh bao gồm:",
     "options": [
@@ -2700,15 +2497,15 @@
         "text": "Cá nhân, tổ chức có quyền thực hiện hành vi kinh doanh"
       }
     ],
-    "correctKey": "B",
-    "explanation": "Đáp án đúng: B. Tất cả các pháp nhân theo pháp luật Việt Nam"
+    "correctKey": "D",
+    "explanation": "Đáp án đúng: D. Cá nhân, tổ chức có quyền thực hiện hành vi kinh doanh"
   },
   {
-    "id": "pldc-681",
+    "id": "pldc-643",
     "sourceNumber": 439,
     "subject": "pldc",
     "archived": true,
-    "archiveCategory": "luat-hinh-su-chi-tiet",
+    "archiveCategory": "luat-khac",
     "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
     "prompt": "Xét về địa điểm, người đầu tư được thành lập doanh nghiệp:",
     "options": [
@@ -2729,290 +2526,29 @@
         "text": "Tại nơi có đăng ký tạm trú dài hạn"
       }
     ],
-    "correctKey": "B",
-    "explanation": "Đáp án đúng: B. Tại nơi được cấp chứng minh nhân dân"
-  },
-  {
-    "id": "pldc-682",
-    "sourceNumber": 440,
-    "subject": "pldc",
-    "archived": true,
-    "archiveCategory": "luat-hinh-su-chi-tiet",
-    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
-    "prompt": "Độ tuổi tối thiểu mà cá nhân có thể phải chịu trách nhiệm hành chính là:",
-    "options": [
-      {
-        "key": "A",
-        "text": "Từ đủ 14 tuổi"
-      },
-      {
-        "key": "B",
-        "text": "Từ đủ 16 tuổi"
-      },
-      {
-        "key": "C",
-        "text": "Từ đủ 18 tuổi"
-      },
-      {
-        "key": "D",
-        "text": "Từ đủ 21 tuổi"
-      }
-    ],
-    "correctKey": "D",
-    "explanation": "Đáp án đúng: D. Từ đủ 21 tuổi"
-  },
-  {
-    "id": "pldc-683",
-    "sourceNumber": 441,
-    "subject": "pldc",
-    "archived": true,
-    "archiveCategory": "luat-hinh-su-chi-tiet",
-    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
-    "prompt": "Phần giả định của QPPL:",
-    "options": [
-      {
-        "key": "A",
-        "text": "Bộ phận nêu lên địa điểm, thời gian, chủ thể, các hoàn cảnh, tình huống có thể xảy ra trong thực tế để QPPL có thể áp dụng."
-      },
-      {
-        "key": "B",
-        "text": "Bộ phận nêu lên môi trường tác động của QPPL."
-      },
-      {
-        "key": "C",
-        "text": "Cả A và B đều đúng"
-      },
-      {
-        "key": "D",
-        "text": "Cả A và B đều sai"
-      }
-    ],
     "correctKey": "C",
-    "explanation": "Đáp án đúng: C. Cả A và B đều đúng"
+    "explanation": "Đáp án đúng: C. Theo sự lựa chọn của người đầu tư trên lãnh thổ VN"
   },
   {
-    "id": "pldc-684",
-    "sourceNumber": 446,
-    "subject": "pldc",
-    "archived": true,
-    "archiveCategory": "luat-hinh-su-chi-tiet",
-    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
-    "prompt": "Chủ thể pháp luật là khái niệm để chỉ chủ thể pháp luật:",
-    "options": [
-      {
-        "key": "A",
-        "text": "Một cách chung chung, không chỉ ra chủ thể cụ thể trong các trường hợp cụ thể"
-      },
-      {
-        "key": "B",
-        "text": "Một cách cụ thể, trong các trường hợp cụ thể"
-      },
-      {
-        "key": "C",
-        "text": "Có thể là cụ thể hoặc là chung chung, tùy từng trường hợp."
-      },
-      {
-        "key": "D",
-        "text": "Cả A, B và C đều sai"
-      }
-    ],
-    "correctKey": "C",
-    "explanation": "Đáp án đúng: C. Có thể là cụ thể hoặc là chung chung, tùy từng trường hợp."
-  },
-  {
-    "id": "pldc-685",
-    "sourceNumber": 447,
-    "subject": "pldc",
-    "archived": true,
-    "archiveCategory": "luat-hinh-su-chi-tiet",
-    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
-    "prompt": "Trong mối quan hệ giữa pháp luật và kinh tế, thì:",
-    "options": [
-      {
-        "key": "A",
-        "text": "Pháp luật là yếu tố quyết định kinh tế."
-      },
-      {
-        "key": "B",
-        "text": "Kinh tế là yếu tố quyết định pháp luật."
-      },
-      {
-        "key": "C",
-        "text": "Pháp luật là yếu tố quyết định kinh tế, nhưng kinh tế có tính độc lập tương đối, tác động trở lại pháp luật."
-      },
-      {
-        "key": "D",
-        "text": "Kinh tế là yếu tố quyết định pháp luật, nhưng pháp luật có tính độc lập tương đối, tác động trở lại kinh tế."
-      }
-    ],
-    "correctKey": "B",
-    "explanation": "Đáp án đúng: B. Kinh tế là yếu tố quyết định pháp luật."
-  },
-  {
-    "id": "pldc-686",
-    "sourceNumber": 448,
-    "subject": "pldc",
-    "archived": true,
-    "archiveCategory": "luat-hinh-su-chi-tiet",
-    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
-    "prompt": "[…]",
-    "options": [
-      {
-        "key": "A",
-        "text": "Khả năng của chủ thể có được các quyền chủ thể và mang các nghĩa vụ pháp lý mà nhà nước thừa nhận."
-      },
-      {
-        "key": "B",
-        "text": "Khả năng của chủ thể được nhà nước thừa nhận, bằng các hành vi của mình thực hiện các quyền chủ thể và nghĩa vụ pháp lý, tham gia vào các QHPL."
-      },
-      {
-        "key": "C",
-        "text": "Cả A và B đều đúng."
-      },
-      {
-        "key": "D",
-        "text": "Cả A và B đều sai"
-      }
-    ],
-    "correctKey": "B",
-    "explanation": "Đáp án đúng: B. Khả năng của chủ thể được nhà nước thừa nhận, bằng các hành vi của mình thực hiện các quyền chủ thể và nghĩa vụ pháp lý, tham gia vào các QHPL."
-  },
-  {
-    "id": "pldc-698",
-    "sourceNumber": 474,
+    "id": "pldc-657",
+    "sourceNumber": 467,
     "subject": "pldc",
     "archived": true,
     "archiveCategory": "luat-khac",
     "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
-    "prompt": "Chế định \"Pháp nhân\" thuộc ngành luật nào:",
+    "prompt": "Bản án đã có hiệu lực pháp luật được viện kiểm sát nhân dân, tòa án nhân dân có thẩm quyền kháng nghị theo thủ tục giám đốc thẩm khi:",
     "options": [
       {
         "key": "A",
-        "text": "Ngành luật dân sự"
+        "text": "Khi người bị kết án, người bị hại, các đương sự, người có quyền và nghĩa vụ liên quan không đồng ý với phán quyết của tòa án."
       },
       {
         "key": "B",
-        "text": "Ngành luật tố tụng dân sự"
+        "text": "Phát hiện ra tình tiết mới, quan trọng của vụ án."
       },
       {
         "key": "C",
-        "text": "Ngành luật hôn nhân và gia đình"
-      },
-      {
-        "key": "D",
-        "text": "Ngành luật lao động"
-      }
-    ],
-    "correctKey": "B",
-    "explanation": "Đáp án đúng: B. Ngành luật tố tụng dân sự"
-  },
-  {
-    "id": "pldc-699",
-    "sourceNumber": 475,
-    "subject": "pldc",
-    "archived": true,
-    "archiveCategory": "luat-khac",
-    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
-    "prompt": "Chế định \"Khởi tố vụ án hình sự\" thuộc ngành luật nào:",
-    "options": [
-      {
-        "key": "A",
-        "text": "Ngành luật hình sự"
-      },
-      {
-        "key": "B",
-        "text": "Ngành luật tố tụng hình sự"
-      },
-      {
-        "key": "C",
-        "text": "Ngành luật tố tụng dân sự"
-      },
-      {
-        "key": "D",
-        "text": "Ngành luật nhà nước (ngành luật hiến pháp)"
-      }
-    ],
-    "correctKey": "B",
-    "explanation": "Đáp án đúng: B. Ngành luật tố tụng hình sự"
-  },
-  {
-    "id": "pldc-702",
-    "sourceNumber": 478,
-    "subject": "pldc",
-    "archived": true,
-    "archiveCategory": "luat-khac",
-    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
-    "prompt": "Chế định \"Xét xử sơ thẩm\" thuộc ngành luật nào:",
-    "options": [
-      {
-        "key": "A",
-        "text": "Ngành luật tố tụng hình sự"
-      },
-      {
-        "key": "B",
-        "text": "Ngành luật hình sự"
-      },
-      {
-        "key": "C",
-        "text": "Ngành luật lao động"
-      },
-      {
-        "key": "D",
-        "text": "Ngành luật đất đai"
-      }
-    ],
-    "correctKey": "B",
-    "explanation": "Đáp án đúng: B. Ngành luật hình sự"
-  },
-  {
-    "id": "pldc-703",
-    "sourceNumber": 481,
-    "subject": "pldc",
-    "archived": true,
-    "archiveCategory": "luat-khac",
-    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
-    "prompt": "Theo quy định của Hiến pháp Việt Nam 1992, Hội đồng nhân dân là cơ quan quyền lực nhà nước ở địa phương:",
-    "options": [
-      {
-        "key": "A",
-        "text": "Đại diện cho quyền lợi nhân dân địa phương nơi được bầu ra."
-      },
-      {
-        "key": "B",
-        "text": "Đại diện cho quyền lợi của nhân dân cả nước."
-      },
-      {
-        "key": "C",
-        "text": "Đại diện cho quyền lợi của nhân dân cả nước và đại diện cho quyền lợi của nhân dân địa phương nơi được bầu ra."
-      },
-      {
-        "key": "D",
-        "text": "Cả A, B và C đều sai"
-      }
-    ],
-    "correctKey": "A",
-    "explanation": "Đáp án đúng: A. Đại diện cho quyền lợi nhân dân địa phương nơi được bầu ra."
-  },
-  {
-    "id": "pldc-704",
-    "sourceNumber": 482,
-    "subject": "pldc",
-    "archived": true,
-    "archiveCategory": "luat-khac",
-    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
-    "prompt": "Thi hành pháp luật:",
-    "options": [
-      {
-        "key": "A",
-        "text": "Không được làm những điều mà pháp luật cấm bằng hành vi thụ động"
-      },
-      {
-        "key": "B",
-        "text": "Phải làm những điều mà pháp luật bắt buộc bằng hành vi tích cực"
-      },
-      {
-        "key": "C",
-        "text": "Có quyền thực hiện hay không thực hiện những điều mà pháp luật cho phép"
+        "text": "Có sự vi phạm nghiêm trọng trong thủ tục tố tụng, vi phạm nghiêm trọng pháp luật trong quá trình giải quyết vụ án."
       },
       {
         "key": "D",
@@ -3020,39 +2556,10 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Đáp án đúng: C. Có quyền thực hiện hay không thực hiện những điều mà pháp luật cho phép"
+    "explanation": "Đáp án đúng: C. Có sự vi phạm nghiêm trọng trong thủ tục tố tụng, vi phạm nghiêm trọng pháp luật trong quá trình giải quyết vụ án."
   },
   {
-    "id": "pldc-705",
-    "sourceNumber": 483,
-    "subject": "pldc",
-    "archived": true,
-    "archiveCategory": "luat-khac",
-    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
-    "prompt": "Bản chất của Nhà nước CHXHCN Việt Nam:",
-    "options": [
-      {
-        "key": "A",
-        "text": "Thể hiện ở tính nhân dân, là nhà nước của dân, do dân, vì dân, tất cả quyền lực nhà nước thuộc về nhân dân."
-      },
-      {
-        "key": "B",
-        "text": "Nhà nước của tất cả các dân tộc trên lãnh thổ; Thực hiện chính sách đối ngoại rộng mở."
-      },
-      {
-        "key": "C",
-        "text": "Tổ chức và hoạt động của nhà nước trên cơ sở mối quan hệ bình đẳng giữa nhà nước và công dân."
-      },
-      {
-        "key": "D",
-        "text": "Cả A, B và C đều đúng"
-      }
-    ],
-    "correctKey": "C",
-    "explanation": "Đáp án đúng: C. Tổ chức và hoạt động của nhà nước trên cơ sở mối quan hệ bình đẳng giữa nhà nước và công dân."
-  },
-  {
-    "id": "pldc-706",
+    "id": "pldc-668",
     "sourceNumber": 484,
     "subject": "pldc",
     "archived": true,
@@ -3077,218 +2584,44 @@
         "text": "Cả B và C đều đúng"
       }
     ],
-    "correctKey": "A",
-    "explanation": "Đáp án đúng: A. Toà án nhân dân cấp huyện"
+    "correctKey": "B",
+    "explanation": "Đáp án đúng: B. Toà án nhân dân cấp tỉnh xét xử phúc thẩm theo thẩm quyền do luật định"
   },
   {
-    "id": "pldc-707",
-    "sourceNumber": 485,
+    "id": "pldc-677",
+    "sourceNumber": 503,
     "subject": "pldc",
     "archived": true,
-    "archiveCategory": "luat-khac",
+    "archiveCategory": "luat-hanh-chinh-chi-tiet",
     "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
-    "prompt": "Một VBQPPL do CQNN hoặc người có thẩm quyền ban hành, hết hiệu lực khi:",
+    "prompt": "Số lượng các biện pháp trách nhiệm hành chính:",
     "options": [
       {
         "key": "A",
-        "text": "Bị một văn bản được ban hành sau thay thế và văn bản đó đã có hiệu lực"
+        "text": "Có 1 biện pháp xử phạt chính và 2 biện pháp xử phạt bổ sung"
       },
       {
         "key": "B",
-        "text": "Bị CQNN hoặc người có thẩm quyền bãi bỏ hay đình chỉ hiệu lực"
+        "text": "Có 2 biện pháp xử phạt chính và 3 biện pháp xử phạt bổ sung"
       },
       {
         "key": "C",
-        "text": "Được CQNN hoặc người có thẩm quyền sửa đổi, bổ sung"
+        "text": "Có 2 biện pháp xử phạt chính và 2 biện pháp xử phạt bổ sung"
       },
       {
         "key": "D",
-        "text": "Cả A, B và C đều đúng"
+        "text": "Tất cả đều sai"
       }
     ],
-    "correctKey": "A",
-    "explanation": "Đáp án đúng: A. Bị một văn bản được ban hành sau thay thế và văn bản đó đã có hiệu lực"
+    "correctKey": "D",
+    "explanation": "Đáp án đúng: D. Tất cả đều sai"
   },
   {
-    "id": "pldc-708",
-    "sourceNumber": 490,
-    "subject": "pldc",
-    "archived": true,
-    "archiveCategory": "luat-khac",
-    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
-    "prompt": "Các hình thức ra đời của nhà nước XHCN:",
-    "options": [
-      {
-        "key": "A",
-        "text": "Công xã Paris"
-      },
-      {
-        "key": "B",
-        "text": "Nhà nước dân chủ nhân dân"
-      },
-      {
-        "key": "C",
-        "text": "Nhà nước XHCN"
-      },
-      {
-        "key": "D",
-        "text": "Cả A, B và C đều đúng"
-      }
-    ],
-    "correctKey": "A",
-    "explanation": "Đáp án đúng: A. Công xã Paris"
-  },
-  {
-    "id": "pldc-709",
-    "sourceNumber": 491,
-    "subject": "pldc",
-    "archived": true,
-    "archiveCategory": "luat-khac",
-    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
-    "prompt": "Cơ sở xã hội, cơ cấu giai cấp của nhà nước phong kiến, bao gồm:",
-    "options": [
-      {
-        "key": "A",
-        "text": "Hai giai cấp chính là chủ nô và nô lệ, ngoài ra còn có tầng lớp thợ thủ công và những người lao động tự do khác."
-      },
-      {
-        "key": "B",
-        "text": "Kết cấu giai cấp phức tạp, địa chủ và nông dân là hai giai cấp chính, ngoài ra còn có thợ thủ công, thương nhân"
-      },
-      {
-        "key": "C",
-        "text": "Hai giai cấp chính là tư sản và vô sản, ngoài ra còn có giai cấp nông dân, tầng lớp tiểu tư sản, trí thức…"
-      },
-      {
-        "key": "D",
-        "text": "Giai cấp công nhân là giai cấp lãnh đạo nhà nước và xã hội, quyền lực nhà nước thuộc về giai cấp công nhân và nhân dân lao động."
-      }
-    ],
-    "correctKey": "A",
-    "explanation": "Đáp án đúng: A. Hai giai cấp chính là chủ nô và nô lệ, ngoài ra còn có tầng lớp thợ thủ công và những người lao động tự do khác."
-  },
-  {
-    "id": "pldc-710",
-    "sourceNumber": 492,
-    "subject": "pldc",
-    "archived": true,
-    "archiveCategory": "luat-khac",
-    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
-    "prompt": "Các giai đoạn phát triển của chủ nghĩa tư bản:",
-    "options": [
-      {
-        "key": "A",
-        "text": "Thời kỳ thắng lợi của các cuộc cách mạng tư sản đến năm 1871, đây là quá trình hình thành, củng cố nhà nước và các thiết chế tư sản."
-      },
-      {
-        "key": "B",
-        "text": "Giai đoạn 1871 – 1917: chủ nghĩa tư bản phát triển thành chủ nghĩa tư bản độc quyền và chủ nghĩa đế quốc."
-      },
-      {
-        "key": "C",
-        "text": "Cả A và B đều đúng"
-      },
-      {
-        "key": "D",
-        "text": "Cả A và B đều sai"
-      }
-    ],
-    "correctKey": "A",
-    "explanation": "Đáp án đúng: A. Thời kỳ thắng lợi của các cuộc cách mạng tư sản đến năm 1871, đây là quá trình hình thành, củng cố nhà nước và các thiết chế tư sản."
-  },
-  {
-    "id": "pldc-711",
-    "sourceNumber": 494,
-    "subject": "pldc",
-    "archived": true,
-    "archiveCategory": "luat-khac",
-    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
-    "prompt": "Khái niệm \"Hành pháp\" tương đương với khái niệm nào:",
-    "options": [
-      {
-        "key": "A",
-        "text": "Hành chính"
-      },
-      {
-        "key": "B",
-        "text": "Lập pháp"
-      },
-      {
-        "key": "C",
-        "text": "Tư pháp"
-      },
-      {
-        "key": "D",
-        "text": "Cả A, B và C đều đúng"
-      }
-    ],
-    "correctKey": "A",
-    "explanation": "Đáp án đúng: A. Hành chính"
-  },
-  {
-    "id": "pldc-712",
-    "sourceNumber": 497,
-    "subject": "pldc",
-    "archived": true,
-    "archiveCategory": "luat-khac",
-    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
-    "prompt": "Toà án có chức năng xét xử những hành vi vi phạm hiến pháp (vi hiến):",
-    "options": [
-      {
-        "key": "A",
-        "text": "Toà bảo hiến"
-      },
-      {
-        "key": "B",
-        "text": "Toà hiến pháp"
-      },
-      {
-        "key": "C",
-        "text": "Cả A và B đều đúng"
-      },
-      {
-        "key": "D",
-        "text": "Cả A và B đều sai"
-      }
-    ],
-    "correctKey": "C",
-    "explanation": "Đáp án đúng: C. Cả A và B đều đúng"
-  },
-  {
-    "id": "pldc-713",
-    "sourceNumber": 499,
-    "subject": "pldc",
-    "archived": true,
-    "archiveCategory": "luat-khac",
-    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
-    "prompt": "Việc thực hiện các quyết định ADPL:",
-    "options": [
-      {
-        "key": "A",
-        "text": "Bằng các biện pháp vật chất, tổ chức, kỹ thuật, kiểm tra việc thực hiện."
-      },
-      {
-        "key": "B",
-        "text": "Có thể áp dụng các biện pháp cưỡng chế thi hành."
-      },
-      {
-        "key": "C",
-        "text": "Cả A và B đều đúng."
-      },
-      {
-        "key": "D",
-        "text": "Cả A và B đều sai"
-      }
-    ],
-    "correctKey": "C",
-    "explanation": "Đáp án đúng: C. Cả A và B đều đúng."
-  },
-  {
-    "id": "pldc-716",
+    "id": "pldc-678",
     "sourceNumber": 504,
     "subject": "pldc",
     "archived": true,
-    "archiveCategory": "luat-khac",
+    "archiveCategory": "luat-hanh-chinh-chi-tiet",
     "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
     "prompt": "Các biện pháp xử phạt chính trong các biện pháp xử phạt hành chính:",
     "options": [
@@ -3309,15 +2642,15 @@
         "text": "Cảnh cáo, phạt tiền"
       }
     ],
-    "correctKey": "C",
-    "explanation": "Đáp án đúng: C. Tước quyền sử dụng giấy phép, tịch thu tang vật, phương tiện vi phạm"
+    "correctKey": "D",
+    "explanation": "Đáp án đúng: D. Cảnh cáo, phạt tiền"
   },
   {
-    "id": "pldc-717",
+    "id": "pldc-679",
     "sourceNumber": 505,
     "subject": "pldc",
     "archived": true,
-    "archiveCategory": "luat-khac",
+    "archiveCategory": "luat-hanh-chinh-chi-tiet",
     "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
     "prompt": "Các biện pháp xử phạt bổ sung trong các biện pháp xử phạt hành chính:",
     "options": [
@@ -3338,15 +2671,15 @@
         "text": "Phạt tiền, tước quyền sử dụng giấy phép"
       }
     ],
-    "correctKey": "D",
-    "explanation": "Đáp án đúng: D. Phạt tiền, tước quyền sử dụng giấy phép"
+    "correctKey": "C",
+    "explanation": "Đáp án đúng: C. Tước quyền sử dụng giấy phép, tịch thu tang vật, phương tiện vi phạm"
   },
   {
-    "id": "pldc-718",
+    "id": "pldc-680",
     "sourceNumber": 506,
     "subject": "pldc",
     "archived": true,
-    "archiveCategory": "luat-khac",
+    "archiveCategory": "luat-hanh-chinh-chi-tiet",
     "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
     "prompt": "Nguyên tắc xử phạt hành chính:",
     "options": [
@@ -3367,15 +2700,15 @@
         "text": "Áp dụng phụ thuộc cả biện pháp xử phạt chính và cả biện pháp xử phạt bổ sung"
       }
     ],
-    "correctKey": "D",
-    "explanation": "Đáp án đúng: D. Áp dụng phụ thuộc cả biện pháp xử phạt chính và cả biện pháp xử phạt bổ sung"
+    "correctKey": "B",
+    "explanation": "Đáp án đúng: B. Áp dụng độc lập biện pháp xử phạt chính, và áp dụng phụ thuộc các biện pháp xử phạt bổ sung"
   },
   {
-    "id": "pldc-719",
+    "id": "pldc-681",
     "sourceNumber": 508,
     "subject": "pldc",
     "archived": true,
-    "archiveCategory": "luat-khac",
+    "archiveCategory": "luat-hinh-su-chi-tiet",
     "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
     "prompt": "Nguyên tắc áp dụng các hình phạt trong trách nhiệm hình sự:",
     "options": [
@@ -3400,11 +2733,11 @@
     "explanation": "Đáp án đúng: B. Áp dụng độc lập hình phạt chính, và áp dụng phụ thuộc hình phạt bổ sung"
   },
   {
-    "id": "pldc-720",
+    "id": "pldc-682",
     "sourceNumber": 510,
     "subject": "pldc",
     "archived": true,
-    "archiveCategory": "luat-khac",
+    "archiveCategory": "luat-hinh-su-chi-tiet",
     "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
     "prompt": "Số lượng các hình phạt trong trách nhiệm hình sự:",
     "options": [
@@ -3429,11 +2762,40 @@
     "explanation": "Đáp án đúng: D. Có 7 hình phạt chính và 7 hình phạt bổ sung"
   },
   {
-    "id": "pldc-722",
+    "id": "pldc-683",
+    "sourceNumber": 511,
+    "subject": "pldc",
+    "archived": true,
+    "archiveCategory": "luat-hinh-su-chi-tiet",
+    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
+    "prompt": "Trong các hình phạt của trách nhiệm hình sự:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phạt tiền là hình phạt chính"
+      },
+      {
+        "key": "B",
+        "text": "Phạt tiền là hình phạt bổ sung"
+      },
+      {
+        "key": "C",
+        "text": "Phạt tiền vừa là hình thức xử phạt chính vừa là hình thức xử phạt bổ sung"
+      },
+      {
+        "key": "D",
+        "text": "Tất cả đều sai"
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Đáp án đúng: C. Phạt tiền vừa là hình thức xử phạt chính vừa là hình thức xử phạt bổ sung"
+  },
+  {
+    "id": "pldc-684",
     "sourceNumber": 512,
     "subject": "pldc",
     "archived": true,
-    "archiveCategory": "luat-khac",
+    "archiveCategory": "luat-hinh-su-chi-tiet",
     "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
     "prompt": "Trong các hình phạt của trách nhiệm hình phạt:",
     "options": [
@@ -3454,15 +2816,15 @@
         "text": "Tất cả đều sai"
       }
     ],
-    "correctKey": "B",
-    "explanation": "Đáp án đúng: B. Trục xuất là hình phạt bổ sung"
+    "correctKey": "C",
+    "explanation": "Đáp án đúng: C. Trục xuất vừa là hình thức xử phạt chính vừa là hình thức xử phạt bổ sung"
   },
   {
-    "id": "pldc-723",
+    "id": "pldc-685",
     "sourceNumber": 513,
     "subject": "pldc",
     "archived": true,
-    "archiveCategory": "luat-khac",
+    "archiveCategory": "luat-hinh-su-chi-tiet",
     "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
     "prompt": "Hình phạt tịch thu tài sản:",
     "options": [
@@ -3483,15 +2845,15 @@
         "text": "Cả A, B và C đều sai"
       }
     ],
-    "correctKey": "D",
-    "explanation": "Đáp án đúng: D. Cả A, B và C đều sai"
+    "correctKey": "B",
+    "explanation": "Đáp án đúng: B. Là hình phạt bổ sung"
   },
   {
-    "id": "pldc-724",
+    "id": "pldc-686",
     "sourceNumber": 514,
     "subject": "pldc",
     "archived": true,
-    "archiveCategory": "luat-dan-su-chi-tiet",
+    "archiveCategory": "luat-hinh-su-chi-tiet",
     "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
     "prompt": "Hình phạt cấm đảm nhiệm những chức vụ, làm những nghề hoặc công việc nhất định:",
     "options": [
@@ -3512,276 +2874,15 @@
         "text": "Cả A, B và C đều sai"
       }
     ],
-    "correctKey": "C",
-    "explanation": "Đáp án đúng: C. Vừa là hình phạt chính, vừa là hình phạt bổ sung"
+    "correctKey": "B",
+    "explanation": "Đáp án đúng: B. Là hình phạt bổ sung"
   },
   {
-    "id": "pldc-725",
-    "sourceNumber": 516,
-    "subject": "pldc",
-    "archived": true,
-    "archiveCategory": "luat-dan-su-chi-tiet",
-    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
-    "prompt": "Trên một tờ báo có viết \"Đến tháng 6 năm 2006, Chính phủ còn \"nợ\" của dân 200 VBPL\", điều này có nghĩa là:",
-    "options": [
-      {
-        "key": "A",
-        "text": "Chính phủ còn ban hành thiếu 200 đạo luật"
-      },
-      {
-        "key": "B",
-        "text": "Chính phủ còn ban hành thiếu 200 văn bản hướng dẫn (văn bản pháp quy)"
-      },
-      {
-        "key": "C",
-        "text": "Quốc hội còn ban hành thiếu 200 đạo luật"
-      },
-      {
-        "key": "D",
-        "text": "Tất cả các câu trên đều sai"
-      }
-    ],
-    "correctKey": "A",
-    "explanation": "Đáp án đúng: A. Chính phủ còn ban hành thiếu 200 đạo luật"
-  },
-  {
-    "id": "pldc-726",
-    "sourceNumber": 517,
-    "subject": "pldc",
-    "archived": true,
-    "archiveCategory": "luat-dan-su-chi-tiet",
-    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
-    "prompt": "Phương pháp điều chỉnh của ngành luật dân sự có đặc điểm:",
-    "options": [
-      {
-        "key": "A",
-        "text": "Bảo đảm sự bình đẳng về mặt pháp lý giữa các chủ thể"
-      },
-      {
-        "key": "B",
-        "text": "Bảo đảm quyền tự định đoạt của các chủ thể"
-      },
-      {
-        "key": "C",
-        "text": "Truy cứu trách nhiệm tài sản của những người có hành vi gây thiệt hại cho người khác nếu có đủ điều kiện quy định về việc bồi thường thiệt hại."
-      },
-      {
-        "key": "D",
-        "text": "Cả A, B và C đều đúng"
-      }
-    ],
-    "correctKey": "C",
-    "explanation": "Đáp án đúng: C. Truy cứu trách nhiệm tài sản của những người có hành vi gây thiệt hại cho người khác nếu có đủ điều kiện quy định về việc bồi thường thiệt hại."
-  },
-  {
-    "id": "pldc-727",
-    "sourceNumber": 518,
-    "subject": "pldc",
-    "archived": true,
-    "archiveCategory": "luat-dan-su-chi-tiet",
-    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
-    "prompt": "Tài sản theo ngành luật dân sự bao gồm:",
-    "options": [
-      {
-        "key": "A",
-        "text": "Vật; Tiền"
-      },
-      {
-        "key": "B",
-        "text": "Giấy tờ có giá; Các quyền tài sản"
-      },
-      {
-        "key": "C",
-        "text": "Cả A và B đều đúng"
-      },
-      {
-        "key": "D",
-        "text": "Cả A và B đều sai"
-      }
-    ],
-    "correctKey": "A",
-    "explanation": "Đáp án đúng: A. Vật; Tiền"
-  },
-  {
-    "id": "pldc-728",
-    "sourceNumber": 519,
-    "subject": "pldc",
-    "archived": true,
-    "archiveCategory": "luat-dan-su-chi-tiet",
-    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
-    "prompt": "Chủ thể của ngành luật dân sự bao gồm:",
-    "options": [
-      {
-        "key": "A",
-        "text": "Cá nhân"
-      },
-      {
-        "key": "B",
-        "text": "Cá nhân, pháp nhân"
-      },
-      {
-        "key": "C",
-        "text": "Cá nhân, pháp nhân, tổ hợp tác"
-      },
-      {
-        "key": "D",
-        "text": "Cá nhân, pháp nhân, tổ hợp tác, hộ gia đình"
-      }
-    ],
-    "correctKey": "C",
-    "explanation": "Đáp án đúng: C. Cá nhân, pháp nhân, tổ hợp tác"
-  },
-  {
-    "id": "pldc-729",
-    "sourceNumber": 520,
-    "subject": "pldc",
-    "archived": true,
-    "archiveCategory": "luat-dan-su-chi-tiet",
-    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
-    "prompt": "Trong các quan hệ dân sự:",
-    "options": [
-      {
-        "key": "A",
-        "text": "Các bên có sự bình đẳng về địa vị pháp lý"
-      },
-      {
-        "key": "B",
-        "text": "Các bên không có sự bình đẳng về địa vị pháp lý"
-      },
-      {
-        "key": "C",
-        "text": "Tùy từng trường hợp mà các bên có thể bình đẳng hoặc không bình đẳng về địa vị pháp lý"
-      },
-      {
-        "key": "D",
-        "text": "Cả A, B và C đều sai"
-      }
-    ],
-    "correctKey": "D",
-    "explanation": "Đáp án đúng: D. Cả A, B và C đều sai"
-  },
-  {
-    "id": "pldc-730",
-    "sourceNumber": 521,
-    "subject": "pldc",
-    "archived": true,
-    "archiveCategory": "luat-dan-su-chi-tiet",
-    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
-    "prompt": "Trong một quan hệ dân sự giữa CQNN và cá nhân công dân:",
-    "options": [
-      {
-        "key": "A",
-        "text": "Luôn thể hiện sự bất bình đẳng về địa vị pháp lý"
-      },
-      {
-        "key": "B",
-        "text": "Luôn thể hiện sự bình đẳng về địa vị pháp lý"
-      },
-      {
-        "key": "C",
-        "text": "Tùy từng trường hợp, có thể là bình đẳng hoặc không bình đẳng về địa vị pháp lý"
-      },
-      {
-        "key": "D",
-        "text": "Cả A, B và C đều sai"
-      }
-    ],
-    "correctKey": "A",
-    "explanation": "Đáp án đúng: A. Luôn thể hiện sự bất bình đẳng về địa vị pháp lý"
-  },
-  {
-    "id": "pldc-731",
-    "sourceNumber": 522,
-    "subject": "pldc",
-    "archived": true,
-    "archiveCategory": "luat-dan-su-chi-tiet",
-    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
-    "prompt": "Trong quan hệ hình sự:",
-    "options": [
-      {
-        "key": "A",
-        "text": "CQNN và người phạm tội có sự bình đẳng về địa vị pháp lý"
-      },
-      {
-        "key": "B",
-        "text": "CQNN và người phạm tội có sự bất bình đẳng về địa vị pháp lý"
-      },
-      {
-        "key": "C",
-        "text": "Tùy từng trường hợp mà các bên có thể bình đẳng hoặc không bình đẳng về địa vị pháp lý"
-      },
-      {
-        "key": "D",
-        "text": "Cả A, B và C đều sai"
-      }
-    ],
-    "correctKey": "A",
-    "explanation": "Đáp án đúng: A. CQNN và người phạm tội có sự bình đẳng về địa vị pháp lý"
-  },
-  {
-    "id": "pldc-732",
-    "sourceNumber": 523,
-    "subject": "pldc",
-    "archived": true,
-    "archiveCategory": "luat-dan-su-chi-tiet",
-    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
-    "prompt": "Trong một quan hệ hình sự:",
-    "options": [
-      {
-        "key": "A",
-        "text": "Luôn thể hiện sự bất bình đẳng về địa vị pháp lý"
-      },
-      {
-        "key": "B",
-        "text": "Luôn thể hiện sự bình đẳng về địa vị pháp lý"
-      },
-      {
-        "key": "C",
-        "text": "Tùy từng trường hợp, có thể là bình đẳng hoặc không bình đẳng về địa vị pháp lý"
-      },
-      {
-        "key": "D",
-        "text": "Cả A, B và C đều sai"
-      }
-    ],
-    "correctKey": "A",
-    "explanation": "Đáp án đúng: A. Luôn thể hiện sự bất bình đẳng về địa vị pháp lý"
-  },
-  {
-    "id": "pldc-734",
-    "sourceNumber": 526,
-    "subject": "pldc",
-    "archived": true,
-    "archiveCategory": "luat-dan-su-chi-tiet",
-    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
-    "prompt": "Cá nhân trong ngành luật dân sự gồm:",
-    "options": [
-      {
-        "key": "A",
-        "text": "Người VN"
-      },
-      {
-        "key": "B",
-        "text": "Người nước ngoài"
-      },
-      {
-        "key": "C",
-        "text": "Người không quốc tịch"
-      },
-      {
-        "key": "D",
-        "text": "Cả A, B và C đều đúng"
-      }
-    ],
-    "correctKey": "A",
-    "explanation": "Đáp án đúng: A. Người VN"
-  },
-  {
-    "id": "pldc-736",
+    "id": "pldc-698",
     "sourceNumber": 528,
     "subject": "pldc",
     "archived": true,
-    "archiveCategory": "luat-dan-su-chi-tiet",
+    "archiveCategory": "luat-khac",
     "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
     "prompt": "Trong một phiên tòa dân sự, theo quy định chung:",
     "options": [
@@ -3802,15 +2903,15 @@
         "text": "Nhà nước trả án phí"
       }
     ],
-    "correctKey": "A",
-    "explanation": "Đáp án đúng: A. Người thắng kiện phải chịu án phí"
+    "correctKey": "B",
+    "explanation": "Đáp án đúng: B. Người thua kiện phải chịu án phí"
   },
   {
-    "id": "pldc-737",
+    "id": "pldc-699",
     "sourceNumber": 529,
     "subject": "pldc",
     "archived": true,
-    "archiveCategory": "luat-dan-su-chi-tiet",
+    "archiveCategory": "luat-khac",
     "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
     "prompt": "Trong trường hợp người phải thi hành án không tự nguyện thi hành án và phải chịu sự cưỡng chế của cơ quan thi hành án, thì:",
     "options": [
@@ -3831,73 +2932,305 @@
         "text": "Chi phí cưỡng chế được chia đôi cho người được thi hành án và người phải thi hành án cùng chịu"
       }
     ],
-    "correctKey": "C",
-    "explanation": "Đáp án đúng: C. Chi phí cưỡng chế do người được thi hành án chịu"
+    "correctKey": "B",
+    "explanation": "Đáp án đúng: B. Chi phí cưỡng chế do người bị cưỡng chế thi hành án chịu"
   },
   {
-    "id": "pldc-738",
-    "sourceNumber": 530,
+    "id": "pldc-702",
+    "sourceNumber": 532,
     "subject": "pldc",
     "archived": true,
-    "archiveCategory": "luat-dan-su-chi-tiet",
+    "archiveCategory": "luat-khac",
     "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
-    "prompt": "Trong trường hợp người được thi hành án không tự nguyện thi hành, đối với người được thi hành án là cá nhân, thì người được thi hành án có quyền yêu cầu cơ quan thi hành án thi hành bản án, quyết định trong thời hạn nào sau đây kể từ khi bản án, quyết định có hiệu lực:",
+    "prompt": "Trong vụ án dân sự, tòa án đã tuyên bản án hoặc quyết định đã có hiệu lực pháp luật:",
     "options": [
       {
         "key": "A",
-        "text": "1 năm"
+        "text": "Tòa án không có nghĩa vụ cấp cho người được thi hành và người phải thi hành bản sao bản án hoặc quyết định."
       },
       {
         "key": "B",
-        "text": "2 năm"
+        "text": "Tòa án có nghĩa vụ cấp cho người được thi hành và người phải thi hành bản sao bản án hoặc quyết định."
       },
       {
         "key": "C",
-        "text": "3 năm"
+        "text": "Tòa án chỉ có nghĩa vụ cấp cho người được thi hành bản sao bản án hoặc quyết định."
       },
       {
         "key": "D",
-        "text": "4 năm"
-      }
-    ],
-    "correctKey": "A",
-    "explanation": "Đáp án đúng: A. 1 năm"
-  },
-  {
-    "id": "pldc-739",
-    "sourceNumber": 531,
-    "subject": "pldc",
-    "archived": true,
-    "archiveCategory": "luat-dan-su-chi-tiet",
-    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
-    "prompt": "Trong trường hợp người được thi hành án không tự nguyện thi hành, đối với người được thi hành án là tổ chức, thì người được thi hành án có quyền yêu cầu cơ quan thi hành án thi hành bản án, quyết định trong thời hạn nào sau đây kể từ khi bản án, quyết định có hiệu lực:",
-    "options": [
-      {
-        "key": "A",
-        "text": "1 năm"
-      },
-      {
-        "key": "B",
-        "text": "2 năm"
-      },
-      {
-        "key": "C",
-        "text": "3 năm"
-      },
-      {
-        "key": "D",
-        "text": "4 năm"
+        "text": "Toá án chỉ có nghĩa vụ cấp cho người phải thi hành bản sao bản án hoặc quyết định."
       }
     ],
     "correctKey": "B",
-    "explanation": "Đáp án đúng: B. 2 năm"
+    "explanation": "Đáp án đúng: B. Tòa án có nghĩa vụ cấp cho người được thi hành và người phải thi hành bản sao bản án hoặc quyết định."
   },
   {
-    "id": "pldc-750",
+    "id": "pldc-703",
+    "sourceNumber": 533,
+    "subject": "pldc",
+    "archived": true,
+    "archiveCategory": "luat-khac",
+    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
+    "prompt": "Trong tố tụng dân sự, thời hạn để chấp hành viên định cho người phải thi hành án tự nguyện thi hành bản án, quyết định đã có hiệu lực pháp luật:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Không quá 10 ngày"
+      },
+      {
+        "key": "B",
+        "text": "Không quá 20 ngày"
+      },
+      {
+        "key": "C",
+        "text": "Không quá 30 ngày"
+      },
+      {
+        "key": "D",
+        "text": "Không quá 40 ngày"
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Đáp án đúng: A. Không quá 10 ngày"
+  },
+  {
+    "id": "pldc-704",
+    "sourceNumber": 534,
+    "subject": "pldc",
+    "archived": true,
+    "archiveCategory": "luat-khac",
+    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
+    "prompt": "Trong tố tụng dân sự, căn cứ pháp lý để kháng nghị bản án, quyết định đã có hiệu lực pháp luật theo thủ tục giám đốc thẩm:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Việc điều tra không đầy đủ; Kết luận trong bản án, quyết định không phù hợp với tình tiết khách quan của vụ án"
+      },
+      {
+        "key": "B",
+        "text": "Có vi phạm nghiêm trọng thủ tục tố tụng; Có sai lầm nghiêm trọng trong việc ADPL"
+      },
+      {
+        "key": "C",
+        "text": "Cả A và B đều đúng"
+      },
+      {
+        "key": "D",
+        "text": "Cả A và B đều sai"
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Đáp án đúng: C. Cả A và B đều đúng"
+  },
+  {
+    "id": "pldc-705",
+    "sourceNumber": 535,
+    "subject": "pldc",
+    "archived": true,
+    "archiveCategory": "luat-khac",
+    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
+    "prompt": "Trong tố tụng dân sự, căn cứ pháp lý để kháng nghị bản án, quyết định đã có hiệu lực pháp luật theo thủ tục tái thẩm:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mới phát hiện được tình tiết quan trọng của vụ án mà đương sự không thể biết được; Đã xác định được lời khai của người làm chứng, kết luận giám định hoặc lời dịch rõ ràng không đúng sự thật hoặc đã có sự giả mạo bằng chứng"
+      },
+      {
+        "key": "B",
+        "text": "Thẩm phán, hội thẩm, kiểm sát viên cố tình làm sai lệch hồ sơ vụ án hoặc cố tình kết luận trái pháp luật; Bản án hình sự, dân sự hoặc quyết định của cơ quan, tổ chức mà tòa án đã dựa vào để giải quyết vụ án đã bị hủy."
+      },
+      {
+        "key": "C",
+        "text": "Cả A và B đều đúng"
+      },
+      {
+        "key": "D",
+        "text": "Cả A và B đều sai"
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Đáp án đúng: C. Cả A và B đều đúng"
+  },
+  {
+    "id": "pldc-706",
+    "sourceNumber": 536,
+    "subject": "pldc",
+    "archived": true,
+    "archiveCategory": "luat-khac",
+    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
+    "prompt": "Trong tố tụng dân sự, ai có thẩm quyền kháng nghị bản án, quyết định đã có hiệu lực pháp luật theo thủ tục giám đốc thẩm:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chánh án tòa án nhân dân tối cao, Viện trưởng Viện kiểm sát nhân dân tối cao"
+      },
+      {
+        "key": "B",
+        "text": "Phó Chánh án Tòa án nhân dân tối cao, Phó Viện trưởng Viện kiểm sát nhân dân tối cao"
+      },
+      {
+        "key": "C",
+        "text": "Cả A và B đều đúng"
+      },
+      {
+        "key": "D",
+        "text": "Cả A và B đều sai"
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Đáp án đúng: A. Chánh án tòa án nhân dân tối cao, Viện trưởng Viện kiểm sát nhân dân tối cao"
+  },
+  {
+    "id": "pldc-707",
+    "sourceNumber": 538,
+    "subject": "pldc",
+    "archived": true,
+    "archiveCategory": "luat-khac",
+    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
+    "prompt": "Trong tố tụng dân sự, ai có thẩm quyền kháng nghị bản án, quyết định đã có hiệu lực pháp luật theo thủ tục tái thẩm:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chánh án Tòa án nhân dân tối cao, Viện trưởng Viện kiểm sát nhân dân tối cao"
+      },
+      {
+        "key": "B",
+        "text": "Chánh án tòa án cấp huyện, Viện trưởng Viện kiểm sát cấp huyện"
+      },
+      {
+        "key": "C",
+        "text": "Cả A và B đều đúng"
+      },
+      {
+        "key": "D",
+        "text": "Cả A và B đều sai"
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Đáp án đúng: A. Chánh án Tòa án nhân dân tối cao, Viện trưởng Viện kiểm sát nhân dân tối cao"
+  },
+  {
+    "id": "pldc-708",
+    "sourceNumber": 541,
+    "subject": "pldc",
+    "archived": true,
+    "archiveCategory": "luat-khac",
+    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
+    "prompt": "Trong tố tụng dân sự, phiên tòa giám đốc thẩm:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phiên tòa giám đốc thẩm không mở công khai"
+      },
+      {
+        "key": "B",
+        "text": "Phiên tòa giám đốc thẩm được mở công khai"
+      },
+      {
+        "key": "C",
+        "text": "Phiên tòa giám đốc thẩm có thể được mở công khai hoặc không được mở công khai tùy theo từng trường hợp cụ thể"
+      },
+      {
+        "key": "D",
+        "text": "Cả A, B và C đều sai"
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Đáp án đúng: A. Phiên tòa giám đốc thẩm không mở công khai"
+  },
+  {
+    "id": "pldc-709",
+    "sourceNumber": 542,
+    "subject": "pldc",
+    "archived": true,
+    "archiveCategory": "luat-khac",
+    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
+    "prompt": "Trong tố tụng dân sự, phiên tòa tái thẩm:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phiên tòa tái thẩm không mở công khai"
+      },
+      {
+        "key": "B",
+        "text": "Phiên tòa tái thẩm được mở công khai"
+      },
+      {
+        "key": "C",
+        "text": "Phiên tòa tái thẩm có thể được mở công khai hoặc không được mở công khai tùy theo từng trường hợp cụ thể"
+      },
+      {
+        "key": "D",
+        "text": "Cả A, B và C đều sai"
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Đáp án đúng: A. Phiên tòa tái thẩm không mở công khai"
+  },
+  {
+    "id": "pldc-710",
+    "sourceNumber": 543,
+    "subject": "pldc",
+    "archived": true,
+    "archiveCategory": "luat-khac",
+    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
+    "prompt": "Trong tố tụng dân sự, tại phiên tòa giám đốc thẩm:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hội đồng xét xử chỉ có thẩm phán"
+      },
+      {
+        "key": "B",
+        "text": "Hội đồng xét xử chỉ có hội thẩm nhân dân"
+      },
+      {
+        "key": "C",
+        "text": "Hội đồng xét xử vừa có thẩm phán, vừa có hội thẩm nhân dân"
+      },
+      {
+        "key": "D",
+        "text": "Cả A, B và C đều sai"
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Đáp án đúng: A. Hội đồng xét xử chỉ có thẩm phán"
+  },
+  {
+    "id": "pldc-711",
+    "sourceNumber": 544,
+    "subject": "pldc",
+    "archived": true,
+    "archiveCategory": "luat-khac",
+    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
+    "prompt": "Trong tố tụng dân sự, tại phiên tòa tái thẩm:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hội đồng xét xử chỉ có thẩm phán"
+      },
+      {
+        "key": "B",
+        "text": "Hội đồng xét xử chỉ có hội thẩm nhân dân"
+      },
+      {
+        "key": "C",
+        "text": "Hội đồng xét xử vừa có thẩm phán, vừa có hội thẩm nhân dân"
+      },
+      {
+        "key": "D",
+        "text": "Cả A, B và C đều sai"
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Đáp án đúng: A. Hội đồng xét xử chỉ có thẩm phán"
+  },
+  {
+    "id": "pldc-712",
     "sourceNumber": 547,
     "subject": "pldc",
     "archived": true,
-    "archiveCategory": "luat-hanh-chinh-chi-tiet",
+    "archiveCategory": "luat-khac",
     "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
     "prompt": "Hội đồng xét xử phiên tòa giám đốc thẩm trong vụ án dân sự có thẩm quyền:",
     "options": [
@@ -3918,15 +3251,15 @@
         "text": "Cả A và B đều sai"
       }
     ],
-    "correctKey": "A",
-    "explanation": "Đáp án đúng: A. Giữ nguyên bản án, quyết định đã có hiệu lực pháp luật"
+    "correctKey": "C",
+    "explanation": "Đáp án đúng: C. Cả A và B đều đúng"
   },
   {
-    "id": "pldc-751",
+    "id": "pldc-713",
     "sourceNumber": 550,
     "subject": "pldc",
     "archived": true,
-    "archiveCategory": "luat-hanh-chinh-chi-tiet",
+    "archiveCategory": "luat-khac",
     "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
     "prompt": "Hội đồng xét xử phiên tòa tái thẩm trong vụ án dân sự có thẩm quyền:",
     "options": [
@@ -3951,69 +3284,11 @@
     "explanation": "Đáp án đúng: C. Cả A và B đều đúng"
   },
   {
-    "id": "pldc-752",
-    "sourceNumber": 552,
-    "subject": "pldc",
-    "archived": true,
-    "archiveCategory": "luat-hanh-chinh-chi-tiet",
-    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
-    "prompt": "Đối tượng điều chỉnh của ngành luật dân sự:",
-    "options": [
-      {
-        "key": "A",
-        "text": "Chỉ bao gồm các quan hệ tài sản"
-      },
-      {
-        "key": "B",
-        "text": "Chỉ bao gồm các quan hệ nhân thân"
-      },
-      {
-        "key": "C",
-        "text": "Cả các quan hệ tài sản và các quan hệ nhân thân"
-      },
-      {
-        "key": "D",
-        "text": "Cả A, B và C đều sai"
-      }
-    ],
-    "correctKey": "D",
-    "explanation": "Đáp án đúng: D. Cả A, B và C đều sai"
-  },
-  {
-    "id": "pldc-753",
-    "sourceNumber": 553,
-    "subject": "pldc",
-    "archived": true,
-    "archiveCategory": "luat-hanh-chinh-chi-tiet",
-    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
-    "prompt": "Đâu là nguồn của ngành luật dân sự:",
-    "options": [
-      {
-        "key": "A",
-        "text": "Chỉ có Bộ luật dân sự là nguồn duy nhất của ngành luật dân sự"
-      },
-      {
-        "key": "B",
-        "text": "Các QPPL của Hiến pháp và các đạo luật khác điều chỉnh quan hệ dân sự là nguồn của ngành luật dân sự"
-      },
-      {
-        "key": "C",
-        "text": "Cả A và B đều đúng"
-      },
-      {
-        "key": "D",
-        "text": "Cả A và B đều sai"
-      }
-    ],
-    "correctKey": "C",
-    "explanation": "Đáp án đúng: C. Cả A và B đều đúng"
-  },
-  {
-    "id": "pldc-754",
+    "id": "pldc-716",
     "sourceNumber": 556,
     "subject": "pldc",
     "archived": true,
-    "archiveCategory": "luat-hanh-chinh-chi-tiet",
+    "archiveCategory": "luat-khac",
     "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
     "prompt": "Nguyên tắc của Ngành luật tố tụng dân sự:",
     "options": [
@@ -4038,40 +3313,127 @@
     "explanation": "Đáp án đúng: C. Hòa giải là nguyên tắc bắt buộc, trừ một số trường hợp pháp luật không cho phép hòa giải"
   },
   {
-    "id": "pldc-759",
-    "sourceNumber": 566,
+    "id": "pldc-717",
+    "sourceNumber": 562,
     "subject": "pldc",
     "archived": true,
-    "archiveCategory": "luat-hinh-su-chi-tiet",
+    "archiveCategory": "luat-khac",
     "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
-    "prompt": "Đương sự trong vụ án dân sự bao gồm:",
+    "prompt": "Chủ thể của ngành luật tố tụng dân sự:",
     "options": [
       {
         "key": "A",
-        "text": "Bị đơn"
+        "text": "Tòa án nhân dân là chủ thể bắt buộc"
       },
       {
         "key": "B",
-        "text": "Bị cáo"
+        "text": "Cơ quan điều tra là chủ thể bắt buộc"
       },
       {
         "key": "C",
-        "text": "Cả A và B đều sai"
+        "text": "Các đương sự là chủ thể bắt buộc"
       },
       {
         "key": "D",
-        "text": "Cả A và B đều sai"
+        "text": "Cả A và C đều đúng"
       }
     ],
-    "correctKey": "C",
-    "explanation": "Đáp án đúng: C. Cả A và B đều sai"
+    "correctKey": "D",
+    "explanation": "Đáp án đúng: D. Cả A và C đều đúng"
   },
   {
-    "id": "pldc-760",
+    "id": "pldc-718",
+    "sourceNumber": 563,
+    "subject": "pldc",
+    "archived": true,
+    "archiveCategory": "luat-khac",
+    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
+    "prompt": "Thẩm quyền của cấp tòa án giải quyết vụ án dân sự:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tòa án cấp huyện"
+      },
+      {
+        "key": "B",
+        "text": "Tòa án cấp tỉnh"
+      },
+      {
+        "key": "C",
+        "text": "Tòa án nhân dân tối cao"
+      },
+      {
+        "key": "D",
+        "text": "Cả A, B và C đều đúng"
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Đáp án đúng: D. Cả A, B và C đều đúng"
+  },
+  {
+    "id": "pldc-719",
+    "sourceNumber": 564,
+    "subject": "pldc",
+    "archived": true,
+    "archiveCategory": "luat-khac",
+    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
+    "prompt": "Thẩm quyền của cấp tòa án giải quyết các vụ án dân sự có yếu tố nước ngoài:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tòa án cấp huyện"
+      },
+      {
+        "key": "B",
+        "text": "Tòa án cấp tỉnh"
+      },
+      {
+        "key": "C",
+        "text": "Tòa án nhân dân tối cao"
+      },
+      {
+        "key": "D",
+        "text": "Cả B và C đều đúng"
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Đáp án đúng: B. Tòa án cấp tỉnh"
+  },
+  {
+    "id": "pldc-720",
+    "sourceNumber": 565,
+    "subject": "pldc",
+    "archived": true,
+    "archiveCategory": "luat-khac",
+    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
+    "prompt": "Thẩm quyền của tòa án theo lãnh thổ:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Là tòa án nơi cư trú hoặc nơi làm việc của bị đơn; nếu bị đơn là pháp nhân thì đó là tòa án nơi pháp nhân có trụ sở. Các đương sự có thể thỏa thuận yêu cầu tòa án nơi cư trú của nguyên đơn giải quyết."
+      },
+      {
+        "key": "B",
+        "text": "Tranh chấp bất động sản do tòa án nơi có bất động sản giải quyết."
+      },
+      {
+        "key": "C",
+        "text": "Trong một số trường hợp, nguyên đơn được lựa chọn tòa án giải quyết."
+      },
+      {
+        "key": "D",
+        "text": "Cả A, B và C đều đúng"
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Đáp án đúng: D. Cả A, B và C đều đúng"
+  },
+  {
+    "id": "pldc-722",
     "sourceNumber": 569,
     "subject": "pldc",
     "archived": true,
-    "archiveCategory": "luat-hinh-su-chi-tiet",
+    "archiveCategory": "luat-khac",
     "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
     "prompt": "Quyền khởi kiện vụ án dân sự thuộc về:",
     "options": [
@@ -4096,11 +3458,11 @@
     "explanation": "Đáp án đúng: B. Cá nhân, pháp nhân hoặc các chủ thể khác có quyền lợi bị xâm phạm."
   },
   {
-    "id": "pldc-761",
+    "id": "pldc-723",
     "sourceNumber": 571,
     "subject": "pldc",
     "archived": true,
-    "archiveCategory": "luat-hinh-su-chi-tiet",
+    "archiveCategory": "luat-khac",
     "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
     "prompt": "Khi một vụ án dân sự không có ai khởi kiện, quyền khởi tố vụ án dân sự đó thuộc về:",
     "options": [
@@ -4121,15 +3483,15 @@
         "text": "Cả A và B đều sai"
       }
     ],
-    "correctKey": "A",
-    "explanation": "Đáp án đúng: A. Viện kiểm sát có quyền khởi tố để bảo vệ lợi ích chung."
+    "correctKey": "D",
+    "explanation": "Đáp án đúng: D. Cả A và B đều sai"
   },
   {
-    "id": "pldc-762",
+    "id": "pldc-724",
     "sourceNumber": 574,
     "subject": "pldc",
     "archived": true,
-    "archiveCategory": "luat-hinh-su-chi-tiet",
+    "archiveCategory": "luat-dan-su-chi-tiet",
     "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
     "prompt": "Các vụ việc không được hòa giải trong vụ án dân sự:",
     "options": [
@@ -4154,11 +3516,11 @@
     "explanation": "Đáp án đúng: C. Cả A và B đều đúng"
   },
   {
-    "id": "pldc-763",
+    "id": "pldc-725",
     "sourceNumber": 576,
     "subject": "pldc",
     "archived": true,
-    "archiveCategory": "luat-hinh-su-chi-tiet",
+    "archiveCategory": "luat-dan-su-chi-tiet",
     "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
     "prompt": "Trong vụ án dân sự, nếu hòa giải thành, sau 15 ngày mà các bên đương sự không có phản đối thì tòa án ra quyết định công nhận, quyết định này:",
     "options": [
@@ -4183,11 +3545,11 @@
     "explanation": "Đáp án đúng: A. A. Có hiệu lực đối với các bên đương sự"
   },
   {
-    "id": "pldc-764",
+    "id": "pldc-726",
     "sourceNumber": 577,
     "subject": "pldc",
     "archived": true,
-    "archiveCategory": "luat-hinh-su-chi-tiet",
+    "archiveCategory": "luat-dan-su-chi-tiet",
     "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
     "prompt": "Trong phiên tòa sơ thẩm vụ án dân sự:",
     "options": [
@@ -4208,15 +3570,15 @@
         "text": "Cả A, B và C đều sai"
       }
     ],
-    "correctKey": "A",
-    "explanation": "Đáp án đúng: A. Trong bất cứ trường hợp nào, các đương sự có quyền yêu cầu thay đổi các thành viên của hội đồng xét xử, kiểm sát viên, thư ký phiên tòa, người giám định, người phiên dịch;"
+    "correctKey": "C",
+    "explanation": "Đáp án đúng: C. Trong những trường hợp nhất định theo quy định của pháp luật, các đương sự có quyền yêu cầu thay đổi các thành viên của hội đồng xét xử, kiểm sát viên, thư ký phiên tòa, người giám định, người phiên dịch"
   },
   {
-    "id": "pldc-765",
+    "id": "pldc-727",
     "sourceNumber": 578,
     "subject": "pldc",
     "archived": true,
-    "archiveCategory": "luat-hinh-su-chi-tiet",
+    "archiveCategory": "luat-dan-su-chi-tiet",
     "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
     "prompt": "Trong vụ án dân sự, người được tòa án triệu tập để làm chứng hoặc cung cấp chứng cứ:",
     "options": [
@@ -4237,15 +3599,15 @@
         "text": "Cả A, B và C đều sai"
       }
     ],
-    "correctKey": "C",
-    "explanation": "Đáp án đúng: C. Người được triệu tập có thể từ chối việc triệu tập của tòa án trong mọi trường hợp"
+    "correctKey": "A",
+    "explanation": "Đáp án đúng: A. Người được triệu tập phải tuân thủ nghiêm chỉnh quyết định của tòa án"
   },
   {
-    "id": "pldc-766",
+    "id": "pldc-728",
     "sourceNumber": 579,
     "subject": "pldc",
     "archived": true,
-    "archiveCategory": "luat-hinh-su-chi-tiet",
+    "archiveCategory": "luat-dan-su-chi-tiet",
     "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
     "prompt": "Trong việc nghị án vụ án dân sự:",
     "options": [
@@ -4270,11 +3632,11 @@
     "explanation": "Đáp án đúng: C. Quyền quyết định bản án, quyết định thuộc về hội đồng xét xử (thẩm phán và hội thẩm nhân dân)"
   },
   {
-    "id": "pldc-767",
+    "id": "pldc-729",
     "sourceNumber": 580,
     "subject": "pldc",
     "archived": true,
-    "archiveCategory": "luat-hinh-su-chi-tiet",
+    "archiveCategory": "luat-dan-su-chi-tiet",
     "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
     "prompt": "Trong vụ án dân sự:",
     "options": [
@@ -4295,44 +3657,131 @@
         "text": "Cả A, B và C đều sai"
       }
     ],
-    "correctKey": "B",
-    "explanation": "Đáp án đúng: B. Nghiêm cấm tòa án và viện kiểm sát thực hiện các hoạt động điều tra"
+    "correctKey": "D",
+    "explanation": "Đáp án đúng: D. Cả A, B và C đều sai"
   },
   {
-    "id": "pldc-773",
-    "sourceNumber": 588,
+    "id": "pldc-730",
+    "sourceNumber": 581,
     "subject": "pldc",
     "archived": true,
-    "archiveCategory": "luat-hinh-su-chi-tiet",
+    "archiveCategory": "luat-dan-su-chi-tiet",
     "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
-    "prompt": "Người có thẩm quyền kháng nghị bản án, quyết định đã có hiệu lực pháp luật theo thủ tục phúc thẩm vụ án dân sự:",
+    "prompt": "Trong vụ án dân sự, sau khi tuyên án:",
     "options": [
       {
         "key": "A",
-        "text": "Tất cả tòa án các cấp và viện kiểm sát các cấp"
+        "text": "Chủ tọa phiên tòa có nghĩa vụ giải thích cho các đương sự quyền kháng cáo của họ."
       },
       {
         "key": "B",
-        "text": "Viện kiểm sát cùng cấp hoặc trên một cấp với tòa án đã xét xử sơ thẩm"
+        "text": "Chủ tọa phiên tòa không có nghĩa vụ giải thích cho các đương sự quyền kháng cáo của họ."
       },
       {
         "key": "C",
-        "text": "Tòa án nhân dân tối cao và Viện kiểm sát nhân dân tối cao"
+        "text": "Chủ tọa phiên tòa có nghĩa vụ giải thích cho các đương sự quyền kháng cáo của họ chỉ trong một số vụ án theo quy định của pháp luật."
       },
       {
         "key": "D",
         "text": "Cả A, B và C đều sai"
       }
     ],
-    "correctKey": "D",
-    "explanation": "Đáp án đúng: D. Cả A, B và C đều sai"
+    "correctKey": "A",
+    "explanation": "Đáp án đúng: A. Chủ tọa phiên tòa có nghĩa vụ giải thích cho các đương sự quyền kháng cáo của họ."
   },
   {
-    "id": "pldc-774",
+    "id": "pldc-731",
+    "sourceNumber": 582,
+    "subject": "pldc",
+    "archived": true,
+    "archiveCategory": "luat-dan-su-chi-tiet",
+    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
+    "prompt": "Bản án, quyết định của vụ án dân sự:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Được quyết định theo đa số tương đối (trên 50%)"
+      },
+      {
+        "key": "B",
+        "text": "Được quy định theo đa số tuyệt đối (trên 2/3)"
+      },
+      {
+        "key": "C",
+        "text": "Phái được tất cả các thành viên của hội đồng xét xử chấp thuận"
+      },
+      {
+        "key": "D",
+        "text": "Cả A, B và C đều sai"
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Đáp án đúng: A. Được quyết định theo đa số tương đối (trên 50%)"
+  },
+  {
+    "id": "pldc-732",
+    "sourceNumber": 583,
+    "subject": "pldc",
+    "archived": true,
+    "archiveCategory": "luat-dan-su-chi-tiet",
+    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
+    "prompt": "Thủ tục phúc thẩm dân sự là thủ tục của tố tụng dân sự, trong đó tòa án cấp trên xét lại:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Các bản án, quyết định chưa có hiệu lực pháp luật của tòa án cấp dưới bị kháng cáo, kháng nghị"
+      },
+      {
+        "key": "B",
+        "text": "Các bản án, quyết định đã có hiệu lực pháp luật của tòa án cấp dưới bị kháng cáo, kháng nghị"
+      },
+      {
+        "key": "C",
+        "text": "Các bản án, quyết định chưa có hiệu lực pháp luật, đã có hiệu lực pháp luật của tòa án cấp dưới bị kháng cáo kháng nghị"
+      },
+      {
+        "key": "D",
+        "text": "Cả A, B và C đều sai"
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Đáp án đúng: A. Các bản án, quyết định chưa có hiệu lực pháp luật của tòa án cấp dưới bị kháng cáo, kháng nghị"
+  },
+  {
+    "id": "pldc-734",
+    "sourceNumber": 585,
+    "subject": "pldc",
+    "archived": true,
+    "archiveCategory": "luat-dan-su-chi-tiet",
+    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
+    "prompt": "Người có quyền kháng cáo bản án, quyết định chưa có hiệu lực pháp luật theo thủ tục phúc thẩm vụ án dân sự:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Các đương sự"
+      },
+      {
+        "key": "B",
+        "text": "Bất kỳ tổ chức, cá nhân nào nếu muốn"
+      },
+      {
+        "key": "C",
+        "text": "Cả A và B đều đúng"
+      },
+      {
+        "key": "D",
+        "text": "Cả A và B đều sai"
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Đáp án đúng: A. Các đương sự"
+  },
+  {
+    "id": "pldc-736",
     "sourceNumber": 589,
     "subject": "pldc",
     "archived": true,
-    "archiveCategory": "luat-hinh-su-chi-tiet",
+    "archiveCategory": "luat-dan-su-chi-tiet",
     "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
     "prompt": "Trước và trong phiên tòa phúc thẩm vụ án dân sự:",
     "options": [
@@ -4357,11 +3806,11 @@
     "explanation": "Đáp án đúng: A. Người kháng cáo, kháng nghị có quyền sửa đổi nội dung kháng cáo, kháng nghị hoặc rút kháng cáo, kháng nghị."
   },
   {
-    "id": "pldc-775",
+    "id": "pldc-737",
     "sourceNumber": 590,
     "subject": "pldc",
     "archived": true,
-    "archiveCategory": "luat-hinh-su-chi-tiet",
+    "archiveCategory": "luat-dan-su-chi-tiet",
     "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
     "prompt": "Khi giải quyết vụ án theo thủ tục phúc thẩm, tòa án có quyền:",
     "options": [
@@ -4382,15 +3831,15 @@
         "text": "Cả A và B đều sai"
       }
     ],
-    "correctKey": "B",
-    "explanation": "Đáp án đúng: B. Sửa bản án, quyết định"
+    "correctKey": "C",
+    "explanation": "Đáp án đúng: C. Cả A và B đều đúng"
   },
   {
-    "id": "pldc-776",
+    "id": "pldc-738",
     "sourceNumber": 592,
     "subject": "pldc",
     "archived": true,
-    "archiveCategory": "luat-hinh-su-chi-tiet",
+    "archiveCategory": "luat-dan-su-chi-tiet",
     "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
     "prompt": "Hiệu lực của bản án, quyết định phúc thẩm của vụ án dân sự:",
     "options": [
@@ -4411,15 +3860,15 @@
         "text": "Bản án, quyết định phúc thẩm là chung thẩm, có hiệu lực thi hành sau 60 ngày"
       }
     ],
-    "correctKey": "C",
-    "explanation": "Đáp án đúng: C. Bản án, quyết định phúc thẩm là chung thẩm, có hiệu lực thi hành sau 30 ngày"
+    "correctKey": "A",
+    "explanation": "Đáp án đúng: A. Bản án, quyết định phúc thẩm là chung thẩm, có hiệu lực thi hành ngay."
   },
   {
-    "id": "pldc-777",
+    "id": "pldc-739",
     "sourceNumber": 593,
     "subject": "pldc",
     "archived": true,
-    "archiveCategory": "luat-hinh-su-chi-tiet",
+    "archiveCategory": "luat-dan-su-chi-tiet",
     "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
     "prompt": "Khi bản án, quyết định của phiên tòa phúc thẩm vụ án dân sự có hiệu lực:",
     "options": [
@@ -4440,220 +3889,17 @@
         "text": "Cả A, B và C đều sai"
       }
     ],
-    "correctKey": "D",
-    "explanation": "Đáp án đúng: D. Cả A, B và C đều sai"
-  },
-  {
-    "id": "pldc-778",
-    "sourceNumber": 594,
-    "subject": "pldc",
-    "archived": true,
-    "archiveCategory": "luat-hinh-su-chi-tiet",
-    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
-    "prompt": "Đối tượng điều chỉnh của ngành luật nhà nước (ngành luật hiến pháp), là những QHXH:",
-    "options": [
-      {
-        "key": "A",
-        "text": "Liên quan đến nguồn gốc của quyền lực nhà nước, bản chất của nhà nước."
-      },
-      {
-        "key": "B",
-        "text": "Liên quan đến nguyên tắc tổ chức và hoạt động của các cơ quan, các tổ chức, các cá nhân thực hiện quyền lực nhà nước."
-      },
-      {
-        "key": "C",
-        "text": "Liên quan đến việc xác định mối quan hệ giữa nhà nước và công dân, tức là quan hệ về quyền và nghĩa vụ giữa chúng với nhau, và mức độ tham gia của nhân dân vào việc tổ chức nhà nước."
-      },
-      {
-        "key": "D",
-        "text": "Cả A, B và C đều đúng"
-      }
-    ],
-    "correctKey": "D",
-    "explanation": "Đáp án đúng: D. Cả A, B và C đều đúng"
-  },
-  {
-    "id": "pldc-779",
-    "sourceNumber": 595,
-    "subject": "pldc",
-    "archived": true,
-    "archiveCategory": "luat-hinh-su-chi-tiet",
-    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
-    "prompt": "Phương pháp điều chỉnh của ngành luật nhà nước (ngành luật hiến pháp):",
-    "options": [
-      {
-        "key": "A",
-        "text": "Phương pháp định nghĩa"
-      },
-      {
-        "key": "B",
-        "text": "Phương pháp bắt buộc"
-      },
-      {
-        "key": "C",
-        "text": "Phương pháp quyền uy"
-      },
-      {
-        "key": "D",
-        "text": "Cả A, B và C đều đúng"
-      }
-    ],
-    "correctKey": "A",
-    "explanation": "Đáp án đúng: A. Phương pháp định nghĩa"
-  },
-  {
-    "id": "pldc-780",
-    "sourceNumber": 596,
-    "subject": "pldc",
-    "archived": true,
-    "archiveCategory": "luat-hinh-su-chi-tiet",
-    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
-    "prompt": "Chủ thể của ngành luật nhà nước (ngành luật hiến pháp):",
-    "options": [
-      {
-        "key": "A",
-        "text": "Nhân dân, nhà nước, dân tộc, tập thể ưu tú, một nhóm người khó xác định, một đơn vị hành chính lãnh thổ, hay một cá nhân không có quốc tịch… - là những khái niệm chung nhất."
-      },
-      {
-        "key": "B",
-        "text": "Những con người cụ thể"
-      },
-      {
-        "key": "C",
-        "text": "Những cơ quan, tổ chức cụ thể"
-      },
-      {
-        "key": "D",
-        "text": "Cả A, B và C đều đúng"
-      }
-    ],
     "correctKey": "B",
-    "explanation": "Đáp án đúng: B. Những con người cụ thể"
+    "explanation": "Đáp án đúng: B. Các đương sự không có quyền kháng cáo bản án, quyết định đã có hiệu lực pháp luật"
   },
   {
-    "id": "pldc-781",
-    "sourceNumber": 597,
+    "id": "pldc-750",
+    "sourceNumber": 611,
     "subject": "pldc",
     "archived": true,
-    "archiveCategory": "luat-hinh-su-chi-tiet",
+    "archiveCategory": "luat-hanh-chinh-chi-tiet",
     "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
-    "prompt": "Nguồn của ngành luật nhà nước (ngành luật hiến pháp):",
-    "options": [
-      {
-        "key": "A",
-        "text": "Hiến pháp là nguồn duy nhất của ngành luật nhà nước"
-      },
-      {
-        "key": "B",
-        "text": "Ngoài Hiến pháp thì các đạo luật về tổ chức bộ máy nhà nước cũng là nguồn của ngành luật nhà nước"
-      },
-      {
-        "key": "C",
-        "text": "Ngoài Hiến pháp và các đạo luật về tổ chức bộ máy nhà nước thì các nghị quyết của ĐCS cũng là nguồn của ngành luật nhà nước"
-      },
-      {
-        "key": "D",
-        "text": "Cả A, B và C đều sai"
-      }
-    ],
-    "correctKey": "B",
-    "explanation": "Đáp án đúng: B. Ngoài Hiến pháp thì các đạo luật về tổ chức bộ máy nhà nước cũng là nguồn của ngành luật nhà nước"
-  },
-  {
-    "id": "pldc-782",
-    "sourceNumber": 598,
-    "subject": "pldc",
-    "archived": true,
-    "archiveCategory": "luat-hinh-su-chi-tiet",
-    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
-    "prompt": "Đâu là nguồn của ngành luật hành chính:",
-    "options": [
-      {
-        "key": "A",
-        "text": "Các quy định của Hiến pháp điều chỉnh những QHXH mang tính chất chấp hành và điều hành phát sinh trong hoạt động của các cơ quan quản lý nhà nước."
-      },
-      {
-        "key": "B",
-        "text": "Các đạo luật điều chỉnh những QHXH mang tính chất chấp hành và điều hành phát sinh trong hoạt động của các cơ quan quản lý nhà nước."
-      },
-      {
-        "key": "C",
-        "text": "Các văn bản dưới luật điều chỉnh những QHXH mang tính chất chấp hành và điều hành phát sinh trong hoạt động của các cơ quan quản lý nhà nước."
-      },
-      {
-        "key": "D",
-        "text": "Cả A, B và C đều đúng"
-      }
-    ],
-    "correctKey": "A",
-    "explanation": "Đáp án đúng: A. Các quy định của Hiến pháp điều chỉnh những QHXH mang tính chất chấp hành và điều hành phát sinh trong hoạt động của các cơ quan quản lý nhà nước."
-  },
-  {
-    "id": "pldc-783",
-    "sourceNumber": 600,
-    "subject": "pldc",
-    "archived": true,
-    "archiveCategory": "luat-hinh-su-chi-tiet",
-    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
-    "prompt": "Đối tượng điều chỉnh của ngành luật hành chính:",
-    "options": [
-      {
-        "key": "A",
-        "text": "Những QHXH mang tính chất chấp hành và điều hành phát sinh trong hoạt động của các cơ quan quản lý nhà nước."
-      },
-      {
-        "key": "B",
-        "text": "Những QHXH mang tính chất chấp hành và điều hành phát sinh trong hoạt động xây dựng, tổ chức công tác nội bộ của các CQNN khác."
-      },
-      {
-        "key": "C",
-        "text": "Những QHXH mang tính chất chấp hành và điều hành phát sinh trong hoạt động của các CQNN khác hoặc các TCXH khi được nhà nước trao quyền thực hiện chức năng quản lý nhà nước."
-      },
-      {
-        "key": "D",
-        "text": "Cả A, B và C đều đúng"
-      }
-    ],
-    "correctKey": "A",
-    "explanation": "Đáp án đúng: A. Những QHXH mang tính chất chấp hành và điều hành phát sinh trong hoạt động của các cơ quan quản lý nhà nước."
-  },
-  {
-    "id": "pldc-784",
-    "sourceNumber": 602,
-    "subject": "pldc",
-    "archived": true,
-    "archiveCategory": "luat-hinh-su-chi-tiet",
-    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
-    "prompt": "Phương pháp điều chỉnh của ngành luật hành chính:",
-    "options": [
-      {
-        "key": "A",
-        "text": "Phương pháp mệnh lệnh - phục tùng"
-      },
-      {
-        "key": "B",
-        "text": "Phương pháp quyền uy – phục tùng"
-      },
-      {
-        "key": "C",
-        "text": "Phương pháp bình đẳng, thỏa thuận"
-      },
-      {
-        "key": "D",
-        "text": "Cả A, B và C đều đúng"
-      }
-    ],
-    "correctKey": "C",
-    "explanation": "Đáp án đúng: C. Phương pháp bình đẳng, thỏa thuận"
-  },
-  {
-    "id": "pldc-785",
-    "sourceNumber": 603,
-    "subject": "pldc",
-    "archived": true,
-    "archiveCategory": "luat-hinh-su-chi-tiet",
-    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
-    "prompt": "Chủ thể của ngành luật hành chính:",
+    "prompt": "Chủ thể quản lý nhà nước:",
     "options": [
       {
         "key": "A",
@@ -4676,40 +3922,98 @@
     "explanation": "Đáp án đúng: A. Mọi CQNN, những người có chức vụ cũng như mọi cán bộ, công chức, viên chức"
   },
   {
-    "id": "pldc-786",
-    "sourceNumber": 606,
+    "id": "pldc-751",
+    "sourceNumber": 614,
     "subject": "pldc",
     "archived": true,
-    "archiveCategory": "luat-hinh-su-chi-tiet",
+    "archiveCategory": "luat-hanh-chinh-chi-tiet",
     "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
-    "prompt": "Tính chất của phương pháp mệnh lệnh – phục tùng trong ngành luật hành chính:",
+    "prompt": "Về xử lý vi phạm hành chính, khẳng định nào sau đây là đúng:",
     "options": [
       {
         "key": "A",
-        "text": "Hoạt động quản lý, hoạt động chấp hành - điều hành mang bản chất là tính quyền uy."
+        "text": "Tịch thu tang vật, phương tiện được sử dụng để thực hiện vi phạm hành chính trong mọi trường hợp"
       },
       {
         "key": "B",
-        "text": "Các bên tham gia quan hệ có địa vị không bình đẳng với nhau về ý chí: một bên đưa ra lệnh, bên kia phải phục tùng."
+        "text": "Tịch thu tang vật, phương tiện được sử dụng để thực hiện vi phạm hành chính nếu có giá trị trên 1.000.000đ"
       },
       {
         "key": "C",
-        "text": "Bảo đảm sự bình đẳng, quyền tự định đoạt về mặt pháp lý giữa các chủ thể. Truy cứu trách nhiệm tài sản của những người có hành vi gây thiệt hại cho người."
+        "text": "Không tịch thu tang vật, phương tiện bị cá nhân, tổ chức vi phạm hành chính chiếm đoạt, mà trả lại cho chủ sở hữu hoặc người quản lý hợp pháp."
       },
       {
         "key": "D",
-        "text": "Cả A và B đều đúng"
+        "text": "Cả A, B và C đều sai"
       }
     ],
     "correctKey": "C",
-    "explanation": "Đáp án đúng: C. Bảo đảm sự bình đẳng, quyền tự định đoạt về mặt pháp lý giữa các chủ thể. Truy cứu trách nhiệm tài sản của những người có hành vi gây thiệt hại cho người."
+    "explanation": "Đáp án đúng: C. Không tịch thu tang vật, phương tiện bị cá nhân, tổ chức vi phạm hành chính chiếm đoạt, mà trả lại cho chủ sở hữu hoặc người quản lý hợp pháp."
   },
   {
-    "id": "pldc-792",
+    "id": "pldc-752",
+    "sourceNumber": 616,
+    "subject": "pldc",
+    "archived": true,
+    "archiveCategory": "luat-hanh-chinh-chi-tiet",
+    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
+    "prompt": "Khiếu kiện của công dân, tổ chức, cơ quan đối với các hành vi hành chính, các quyết định hành chính được giải quyết theo con đường hành chính bởi chính các cơ quan hành chính là không độc lập và không khách quan, bởi vì:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Các cơ quan giải quyết khiếu kiện hành chính đều thuộc hệ thống các cơ quan hành chính nhà nước"
+      },
+      {
+        "key": "B",
+        "text": "Các cơ quan giải quyết khiếu kiện hành chính đồng thời là người thực hiện hoạt động quản lý hành chính nhà nước"
+      },
+      {
+        "key": "C",
+        "text": "Các cơ quan giải quyết khiếu kiện hành chính đồng thời là người ban hành các quyết định quyết định (văn bản) quản lý hành chính nhà nước"
+      },
+      {
+        "key": "D",
+        "text": "Cả A, B và C đều đúng"
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Đáp án đúng: D. Cả A, B và C đều đúng"
+  },
+  {
+    "id": "pldc-753",
+    "sourceNumber": 618,
+    "subject": "pldc",
+    "archived": true,
+    "archiveCategory": "luat-hanh-chinh-chi-tiet",
+    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
+    "prompt": "Khiếu kiện của công dân, tổ chức, cơ quan đối với các hành vi hành chính, các quyết định hành chính có thể được giải quyết theo con đường:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hành chính bởi chính các cơ quan hành chính"
+      },
+      {
+        "key": "B",
+        "text": "Khởi kiện ra tòa án hành chính"
+      },
+      {
+        "key": "C",
+        "text": "Cả A và B đều đúng"
+      },
+      {
+        "key": "D",
+        "text": "Cả A và B đều sai"
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Đáp án đúng: C. Cả A và B đều đúng"
+  },
+  {
+    "id": "pldc-754",
     "sourceNumber": 619,
     "subject": "pldc",
     "archived": true,
-    "archiveCategory": "luat-dan-su-chi-tiet",
+    "archiveCategory": "luat-hanh-chinh-chi-tiet",
     "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
     "prompt": "Khiếu kiện của công dân, tổ chức, cơ quan đối với các hành vi hành chính, các quyết định hành chính được giải quyết theo con đường khởi kiện ra tòa án hành chính là đảm bảo tính độc lập, khách quan trong việc xét xử, bởi vì:",
     "options": [
@@ -4730,98 +4034,69 @@
         "text": "Cả A và B đều sai"
       }
     ],
-    "correctKey": "A",
-    "explanation": "Đáp án đúng: A. Tòa án nói chung và tòa hành chính nói riêng hoạt động độc lập và chỉ tuân theo pháp luật"
+    "correctKey": "C",
+    "explanation": "Đáp án đúng: C. Cả A và B đều đúng"
   },
   {
-    "id": "pldc-793",
-    "sourceNumber": 623,
+    "id": "pldc-759",
+    "sourceNumber": 629,
     "subject": "pldc",
     "archived": true,
-    "archiveCategory": "luat-dan-su-chi-tiet",
+    "archiveCategory": "luat-hinh-su-chi-tiet",
     "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
-    "prompt": "Đối tượng điều chỉnh của ngành luật hình sự:",
+    "prompt": "Những dấu hiệu cơ bản của tội phạm:",
     "options": [
       {
         "key": "A",
-        "text": "Những QHXH phát sinh giữa nhà nước và người phạm tội khi người này thực hiện một hành vi mà nhà nước quy định là tội phạm."
+        "text": "Là hành vi; Tính nguy hiểm cho xã hội; Tính phải chịu hình phạt"
       },
       {
         "key": "B",
-        "text": "Những QHXH phát sinh giữa nhà nước với tất cả các cá nhân công dân, người nước ngoài, người không quốc tịch"
+        "text": "Tính có lỗi của tội phạm; Tính trái pháp luật hình sự"
       },
       {
         "key": "C",
-        "text": "Những QHXH phát sinh giữa nhà nước với tất cả các cơ quan, tổ chức, cá nhân công dân, người nước ngoài, người không quốc tịch"
+        "text": "Cả A và B đều đúng"
       },
       {
         "key": "D",
-        "text": "Cả A, B và C đều đúng"
+        "text": "Cả A và B đều sai"
       }
     ],
-    "correctKey": "A",
-    "explanation": "Đáp án đúng: A. Những QHXH phát sinh giữa nhà nước và người phạm tội khi người này thực hiện một hành vi mà nhà nước quy định là tội phạm."
+    "correctKey": "C",
+    "explanation": "Đáp án đúng: C. Cả A và B đều đúng"
   },
   {
-    "id": "pldc-794",
-    "sourceNumber": 624,
+    "id": "pldc-760",
+    "sourceNumber": 630,
     "subject": "pldc",
     "archived": true,
-    "archiveCategory": "luat-khac",
+    "archiveCategory": "luat-hinh-su-chi-tiet",
     "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
-    "prompt": "Phương pháp điều chỉnh của ngành luật hình sự:",
+    "prompt": "Tội phạm hình sự được chia thành:",
     "options": [
       {
         "key": "A",
-        "text": "Phương pháp quyền uy – phục tùng"
+        "text": "3 loại"
       },
       {
         "key": "B",
-        "text": "Phương pháp bình đẳng thỏa thuận"
+        "text": "4 loại"
       },
       {
         "key": "C",
-        "text": "Kết hợp phương pháp quyền uy và phương pháp bình đẳng thỏa thuận"
+        "text": "5 loại"
       },
       {
         "key": "D",
-        "text": "Cả A, B và C đều sai"
-      }
-    ],
-    "correctKey": "B",
-    "explanation": "Đáp án đúng: B. Phương pháp bình đẳng thỏa thuận"
-  },
-  {
-    "id": "pldc-795",
-    "sourceNumber": 625,
-    "subject": "pldc",
-    "archived": true,
-    "archiveCategory": "luat-khac",
-    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
-    "prompt": "Nguồn của ngành luật hình sự :",
-    "options": [
-      {
-        "key": "A",
-        "text": "Bộ luật hình sự là nguồn duy nhất của ngành luật hình sự"
-      },
-      {
-        "key": "B",
-        "text": "Ngoài Bộ luật hình sự thì các đạo luật khác cũng là nguồn của ngành luật hình sự"
-      },
-      {
-        "key": "C",
-        "text": "Ngoài Bộ luật hình sự và các đạo luật thì các văn bản dưới luật cũng là nguồn của ngành luật hình sự"
-      },
-      {
-        "key": "D",
-        "text": "Cả A, B và C đều sai"
+        "text": "6 loại"
       }
     ],
     "correctKey": "B",
-    "explanation": "Đáp án đúng: B. Ngoài Bộ luật hình sự thì các đạo luật khác cũng là nguồn của ngành luật hình sự"
+    "explanation": "Đáp án đúng: B. 4 loại"
   },
   {
-    "id": "pldc-799",
+    "id": "pldc-761",
     "sourceNumber": 632,
     "subject": "pldc",
     "archived": true,
@@ -4846,15 +4121,44 @@
         "text": "Tội phạm đặc biệt nghiêm trọng có khung hình phạt nhỏ hơn hoặc bằng 3 năm"
       }
     ],
-    "correctKey": "B",
-    "explanation": "Đáp án đúng: B. Tội phạm nghiêm trọng có khung hình phạt nhỏ hơn hoặc bằng 3 năm"
+    "correctKey": "A",
+    "explanation": "Đáp án đúng: A. Tội phạm ít nghiêm trọng có khung hình phạt nhỏ hơn hoặc bằng 3 năm"
   },
   {
-    "id": "pldc-801",
+    "id": "pldc-762",
+    "sourceNumber": 636,
+    "subject": "pldc",
+    "archived": true,
+    "archiveCategory": "luat-hinh-su-chi-tiet",
+    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
+    "prompt": "Trong trách nhiệm hình sự, xét về độ tuổi:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Người từ đủ 12 tuổi phải chịu trách nhiệm hình sự về mọi tội phạm"
+      },
+      {
+        "key": "B",
+        "text": "Người từ đủ 14 tuổi phải chịu trách nhiệm hình sự về mọi tội phạm"
+      },
+      {
+        "key": "C",
+        "text": "Người từ đủ 16 tuổi phải chịu trách nhiệm hình sự về mọi tội phạm"
+      },
+      {
+        "key": "D",
+        "text": "Người từ đủ 18 tuổi phải chịu trách nhiệm hình sự về mọi tội phạm"
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Đáp án đúng: C. Người từ đủ 16 tuổi phải chịu trách nhiệm hình sự về mọi tội phạm"
+  },
+  {
+    "id": "pldc-763",
     "sourceNumber": 638,
     "subject": "pldc",
     "archived": true,
-    "archiveCategory": "luat-dan-su-chi-tiet",
+    "archiveCategory": "luat-hinh-su-chi-tiet",
     "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
     "prompt": "Hình phạt cao nhất đối với người từ đủ 14 tuổi đến dưới 16 tuổi thực hiện hành vi phạm tội:",
     "options": [
@@ -4877,5 +4181,701 @@
     ],
     "correctKey": "A",
     "explanation": "Đáp án đúng: A. 12 năm"
+  },
+  {
+    "id": "pldc-764",
+    "sourceNumber": 640,
+    "subject": "pldc",
+    "archived": true,
+    "archiveCategory": "luat-hinh-su-chi-tiet",
+    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
+    "prompt": "Hình phạt cao nhất đối với người từ đủ 16 tuổi đến dưới 18 tuổi thực hiện hành vi phạm tội:",
+    "options": [
+      {
+        "key": "A",
+        "text": "18 năm"
+      },
+      {
+        "key": "B",
+        "text": "20 năm"
+      },
+      {
+        "key": "C",
+        "text": "Tù chung thân"
+      },
+      {
+        "key": "D",
+        "text": "Tử hình"
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Đáp án đúng: A. 18 năm"
+  },
+  {
+    "id": "pldc-765",
+    "sourceNumber": 643,
+    "subject": "pldc",
+    "archived": true,
+    "archiveCategory": "luat-hinh-su-chi-tiet",
+    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
+    "prompt": "Không thi hành án tử hình đối với phụ nữ:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Có thai, phụ nữ đang nuôi con dưới 12 tháng tuổi"
+      },
+      {
+        "key": "B",
+        "text": "Có thai, phụ nữ đang nuôi con dưới 24 tháng tuổi"
+      },
+      {
+        "key": "C",
+        "text": "Có thai, phụ nữ đang nuôi con dưới 36 tháng tuổi"
+      },
+      {
+        "key": "D",
+        "text": "Có thai, phụ nữ đang nuôi con dưới 48 tháng tuổi"
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Đáp án đúng: C. Có thai, phụ nữ đang nuôi con dưới 36 tháng tuổi"
+  },
+  {
+    "id": "pldc-766",
+    "sourceNumber": 644,
+    "subject": "pldc",
+    "archived": true,
+    "archiveCategory": "luat-hinh-su-chi-tiet",
+    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
+    "prompt": "Căn cứ vào nhân thân người phạm tội và các tình tiết giảm nhẹ, án treo có thể được áp dụng đối với người phạm tội bị xử phạt tù:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Không quá 1 năm"
+      },
+      {
+        "key": "B",
+        "text": "Không quá 2 năm"
+      },
+      {
+        "key": "C",
+        "text": "Không quá 3 năm"
+      },
+      {
+        "key": "D",
+        "text": "Không quá 4 năm"
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Đáp án đúng: C. Không quá 3 năm"
+  },
+  {
+    "id": "pldc-767",
+    "sourceNumber": 647,
+    "subject": "pldc",
+    "archived": true,
+    "archiveCategory": "luat-hinh-su-chi-tiet",
+    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
+    "prompt": "Quá trình tố tụng hình sự có thể được chia thành:",
+    "options": [
+      {
+        "key": "A",
+        "text": "4 giai đoạn"
+      },
+      {
+        "key": "B",
+        "text": "5 giai đoạn"
+      },
+      {
+        "key": "C",
+        "text": "6 giai đoạn"
+      },
+      {
+        "key": "D",
+        "text": "7 giai đoạn"
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Đáp án đúng: B. 5 giai đoạn"
+  },
+  {
+    "id": "pldc-773",
+    "sourceNumber": 657,
+    "subject": "pldc",
+    "archived": true,
+    "archiveCategory": "luat-hinh-su-chi-tiet",
+    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
+    "prompt": "Các cơ quan tiến hành tố tụng trong tố tụng hình sự:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cơ quan điều tra"
+      },
+      {
+        "key": "B",
+        "text": "Viện kiểm sát"
+      },
+      {
+        "key": "C",
+        "text": "Tòa án"
+      },
+      {
+        "key": "D",
+        "text": "Cả A, B và C đều đúng"
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Đáp án đúng: D. Cả A, B và C đều đúng"
+  },
+  {
+    "id": "pldc-774",
+    "sourceNumber": 658,
+    "subject": "pldc",
+    "archived": true,
+    "archiveCategory": "luat-hinh-su-chi-tiet",
+    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
+    "prompt": "Người tiến hành tố tụng trong tố tụng hình sự:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Thư ký phiên tòa là người tiến hành tố tụng"
+      },
+      {
+        "key": "B",
+        "text": "Thư ký phiên tòa không phải là người tiến hành tố tụng"
+      },
+      {
+        "key": "C",
+        "text": "Thư ký phiên tòa có thể là người tiến hành tố tụng, có thể không phải là người tiến hành tố tụng tùy thuộc vào từng trường hợp cụ thể theo quy định của pháp luật"
+      },
+      {
+        "key": "D",
+        "text": "Cả A, B và C đều sai"
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Đáp án đúng: A. Thư ký phiên tòa là người tiến hành tố tụng"
+  },
+  {
+    "id": "pldc-775",
+    "sourceNumber": 660,
+    "subject": "pldc",
+    "archived": true,
+    "archiveCategory": "luat-hinh-su-chi-tiet",
+    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
+    "prompt": "Bị can:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bị can là người bị bắt trong trường hợp khẩn cấp hoặc phạm tội quả tang và đã có quyết định tạm giữ nhưng chưa bị khởi tố với tư cách bị can."
+      },
+      {
+        "key": "B",
+        "text": "Bị can là người đã thực hiện hành vi có dấu hiệu tội phạm và đã có quyết định của người có thẩm quyền khởi tố với tư cách bị can"
+      },
+      {
+        "key": "C",
+        "text": "Bị can là người đã có quyết định đưa ra xét xử tại tòa án"
+      },
+      {
+        "key": "D",
+        "text": "Cả A, B và C đều đúng"
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Đáp án đúng: B. Bị can là người đã thực hiện hành vi có dấu hiệu tội phạm và đã có quyết định của người có thẩm quyền khởi tố với tư cách bị can"
+  },
+  {
+    "id": "pldc-776",
+    "sourceNumber": 661,
+    "subject": "pldc",
+    "archived": true,
+    "archiveCategory": "luat-hinh-su-chi-tiet",
+    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
+    "prompt": "Bị cáo:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bị cáo là người bị bắt trong trường hợp khẩn cấp hoặc phạm tội quả tang và đã có quyết định tạm giữ nhưng chưa bị khởi tố với tư cách bị can."
+      },
+      {
+        "key": "B",
+        "text": "Bị cáo là người đã thực hiện hành vi có dấu hiệu tội phạm và đã có quyết định của người có thẩm quyền khởi tố với tư cách bị can"
+      },
+      {
+        "key": "C",
+        "text": "Bị cáo là người đã có quyết định đưa ra xét xử tại tòa án"
+      },
+      {
+        "key": "D",
+        "text": "Cả A , B và C đều đúng"
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Đáp án đúng: C. Bị cáo là người đã có quyết định đưa ra xét xử tại tòa án"
+  },
+  {
+    "id": "pldc-777",
+    "sourceNumber": 662,
+    "subject": "pldc",
+    "archived": true,
+    "archiveCategory": "luat-hinh-su-chi-tiet",
+    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
+    "prompt": "Khi tham gia tố tụng, bị can, bị cáo có quyền:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Được biết khởi tố về tội gì"
+      },
+      {
+        "key": "B",
+        "text": "Nhận bản quyết định khởi tố và được giải thích các quyền và nghĩa vụ"
+      },
+      {
+        "key": "C",
+        "text": "Nhận bản sao quyết định áp dụng biện pháp ngăn chặn"
+      },
+      {
+        "key": "D",
+        "text": "Cả A, B và C đều đúng"
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Đáp án đúng: D. Cả A, B và C đều đúng"
+  },
+  {
+    "id": "pldc-778",
+    "sourceNumber": 666,
+    "subject": "pldc",
+    "archived": true,
+    "archiveCategory": "luat-hinh-su-chi-tiet",
+    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
+    "prompt": "Khi tham gia tố tụng, bị can, bị cáo có nghĩa vụ:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phải có mặt theo giấy triệu tập của cơ quan tiến hành tố tụng"
+      },
+      {
+        "key": "B",
+        "text": "Không sử dụng các biện pháp bào chữa trái pháp luật; Tuân thủ kỷ luật tại phiên tòa"
+      },
+      {
+        "key": "C",
+        "text": "Chấp hành các biện pháp ngăn chặn mà cơ quan tiến hành tố tụng áp dụng"
+      },
+      {
+        "key": "D",
+        "text": "Cả A, B và C đều đúng"
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Đáp án đúng: D. Cả A, B và C đều đúng"
+  },
+  {
+    "id": "pldc-779",
+    "sourceNumber": 667,
+    "subject": "pldc",
+    "archived": true,
+    "archiveCategory": "luat-hinh-su-chi-tiet",
+    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
+    "prompt": "Người bị tạm giữ:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Là người bị bắt trong trường hợp khẩn cấp hoặc phạm tội quả tang và đã có quyết định tạm giữ nhưng chưa bị khởi tố với tư cách bị can."
+      },
+      {
+        "key": "B",
+        "text": "Là người đã thực hiện hành vi có dấu hiệu tội phạm và đã có quyết định của người có thẩm quyền khởi tố với tư cách bị can"
+      },
+      {
+        "key": "C",
+        "text": "Là người đã có quyết định đưa ra xét xử tại tòa án"
+      },
+      {
+        "key": "D",
+        "text": "Cả A, B và C đều đúng"
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Đáp án đúng: A. Là người bị bắt trong trường hợp khẩn cấp hoặc phạm tội quả tang và đã có quyết định tạm giữ nhưng chưa bị khởi tố với tư cách bị can."
+  },
+  {
+    "id": "pldc-780",
+    "sourceNumber": 671,
+    "subject": "pldc",
+    "archived": true,
+    "archiveCategory": "luat-hinh-su-chi-tiet",
+    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
+    "prompt": "Thẩm quyền xét xử sơ thẩm vụ án hình sự thuộc về:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tòa án nhân dân huyện, tòa án quân sự khu vực đối với những vụ án mà Bộ luật hình sự quy định từ 7 năm tù trở xuống trừ các tội phạm thuộc thẩm quyền của tòa án cấp trên."
+      },
+      {
+        "key": "B",
+        "text": "Tòa án nhân dân huyện, tòa án quân sự khu vực đối với những vụ án mà Bộ luật hình sự quy định từ 15 năm tù trở xuống trừ các tội phạm thuộc thẩm quyền của tòa án cấp trên."
+      },
+      {
+        "key": "C",
+        "text": "Tòa án nhân dân huyện, tòa án quân sự khu vực đối với những vụ án mà Bộ luật hình sự quy định từ 20 năm tù trở xuống trừ các tội phạm thuộc thẩm quyền của tòa án cấp trên."
+      },
+      {
+        "key": "D",
+        "text": "Cả A, B và C đều sai"
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Đáp án đúng: B. Tòa án nhân dân huyện, tòa án quân sự khu vực đối với những vụ án mà Bộ luật hình sự quy định từ 15 năm tù trở xuống trừ các tội phạm thuộc thẩm quyền của tòa án cấp trên."
+  },
+  {
+    "id": "pldc-781",
+    "sourceNumber": 672,
+    "subject": "pldc",
+    "archived": true,
+    "archiveCategory": "luat-hinh-su-chi-tiet",
+    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
+    "prompt": "Thẩm quyền xét xử phúc thẩm vụ án hình sự thuộc về:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tòa án nhân dân cấp huyện"
+      },
+      {
+        "key": "B",
+        "text": "Tòa án nhân dân cấp tỉnh"
+      },
+      {
+        "key": "C",
+        "text": "Tòa án nhân dân tối cao"
+      },
+      {
+        "key": "D",
+        "text": "Cả B và C đều đúng"
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Đáp án đúng: B. Tòa án nhân dân cấp tỉnh"
+  },
+  {
+    "id": "pldc-782",
+    "sourceNumber": 673,
+    "subject": "pldc",
+    "archived": true,
+    "archiveCategory": "luat-hinh-su-chi-tiet",
+    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
+    "prompt": "Quyền kháng cáo yêu cầu xét xử phúc thẩm vụ án hình sự thuộc về:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bị cáo, người bào chữa, người bị hại, nguyên đơn dân sự, bị đơn dân sự và người đại diện hợp pháp của họ, người có quyền lợi và nghĩa vụ liên quan đến vụ án."
+      },
+      {
+        "key": "B",
+        "text": "Người làm chứng; Người phiên dịch; Người giám định"
+      },
+      {
+        "key": "C",
+        "text": "Cả A và B đều đúng"
+      },
+      {
+        "key": "D",
+        "text": "Cả A và B đều sai"
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Đáp án đúng: A. Bị cáo, người bào chữa, người bị hại, nguyên đơn dân sự, bị đơn dân sự và người đại diện hợp pháp của họ, người có quyền lợi và nghĩa vụ liên quan đến vụ án."
+  },
+  {
+    "id": "pldc-783",
+    "sourceNumber": 675,
+    "subject": "pldc",
+    "archived": true,
+    "archiveCategory": "luat-hinh-su-chi-tiet",
+    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
+    "prompt": "Thời hạn kháng cáo yêu cầu xét xử phúc thẩm vụ án hình sự:",
+    "options": [
+      {
+        "key": "A",
+        "text": "15 ngày kể từ ngày tuyên án"
+      },
+      {
+        "key": "B",
+        "text": "20 ngày kể từ ngày tuyên án"
+      },
+      {
+        "key": "C",
+        "text": "30 ngày kể từ ngày tuyên án"
+      },
+      {
+        "key": "D",
+        "text": "45 ngày kể từ ngày tuyên án"
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Đáp án đúng: A. 15 ngày kể từ ngày tuyên án"
+  },
+  {
+    "id": "pldc-784",
+    "sourceNumber": 676,
+    "subject": "pldc",
+    "archived": true,
+    "archiveCategory": "luat-hinh-su-chi-tiet",
+    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
+    "prompt": "Quyền kháng nghị yêu cầu xét xử phúc thẩm vụ án hình sự thuộc về:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Viện kiểm sát cùng cấp với tòa sơ thẩm"
+      },
+      {
+        "key": "B",
+        "text": "Viện kiểm sát cấp trên"
+      },
+      {
+        "key": "C",
+        "text": "Cả A và B đều đúng"
+      },
+      {
+        "key": "D",
+        "text": "Cả A và B đều sai"
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Đáp án đúng: C. Cả A và B đều đúng"
+  },
+  {
+    "id": "pldc-785",
+    "sourceNumber": 677,
+    "subject": "pldc",
+    "archived": true,
+    "archiveCategory": "luat-hinh-su-chi-tiet",
+    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
+    "prompt": "Thời hạn kháng nghị yêu cầu xét xử phúc thẩm vụ án hình sự:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Của viện kiểm sát cùng cấp là 15 ngày, của viện kiểm sát cấp trên là 30 ngày kể từ ngày tuyên án."
+      },
+      {
+        "key": "B",
+        "text": "Của viện kiểm sát cùng cấp là 30 ngày, của viện kiểm sát cấp trên là 45 ngày kể từ ngày tuyên án."
+      },
+      {
+        "key": "C",
+        "text": "Của viện kiểm sát cùng cấp là 45 ngày, của viện kiểm sát cấp trên là 60 ngày kể từ ngày tuyên án."
+      },
+      {
+        "key": "D",
+        "text": "Cả A, B và C đều sai"
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Đáp án đúng: A. Của viện kiểm sát cùng cấp là 15 ngày, của viện kiểm sát cấp trên là 30 ngày kể từ ngày tuyên án."
+  },
+  {
+    "id": "pldc-786",
+    "sourceNumber": 678,
+    "subject": "pldc",
+    "archived": true,
+    "archiveCategory": "luat-hinh-su-chi-tiet",
+    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
+    "prompt": "Thẩm quyền của tòa án phúc thẩm:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bác kháng cáo, kháng nghị và giữ nguyên bản án, quyết định sơ thẩm; Sửa bản án, quyết định sơ thẩm"
+      },
+      {
+        "key": "B",
+        "text": "Hủy bản án, quyết định sơ thẩm để điều tra hoặc xét xử lại; Hủy án sơ thẩm và đình chỉ vụ án"
+      },
+      {
+        "key": "C",
+        "text": "Cả A và B đều đúng"
+      },
+      {
+        "key": "D",
+        "text": "Cả A và B đều sai"
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Đáp án đúng: C. Cả A và B đều đúng"
+  },
+  {
+    "id": "pldc-792",
+    "sourceNumber": 686,
+    "subject": "pldc",
+    "archived": true,
+    "archiveCategory": "luat-dan-su-chi-tiet",
+    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
+    "prompt": "Việc khách hàng khiếu nại ngân hàng thương mại là thuộc loại khiếu nại:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dân sự"
+      },
+      {
+        "key": "B",
+        "text": "Hành chính"
+      },
+      {
+        "key": "C",
+        "text": "Lao động"
+      },
+      {
+        "key": "D",
+        "text": "Cả A, B và C đều đúng"
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Đáp án đúng: A. Dân sự"
+  },
+  {
+    "id": "pldc-793",
+    "sourceNumber": 687,
+    "subject": "pldc",
+    "archived": true,
+    "archiveCategory": "luat-dan-su-chi-tiet",
+    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
+    "prompt": "Việc khách hàng là cá nhân (vay tiền ngân hàng với mục đích sinh hoạt, tiêu dùng) khởi kiện ngân hàng thương mại lên tòa án. Đây là vụ án…………",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dân sự"
+      },
+      {
+        "key": "B",
+        "text": "Kinh tế"
+      },
+      {
+        "key": "C",
+        "text": "Hành chính"
+      },
+      {
+        "key": "D",
+        "text": "Lao động"
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Đáp án đúng: A. Dân sự"
+  },
+  {
+    "id": "pldc-794",
+    "sourceNumber": 688,
+    "subject": "pldc",
+    "archived": true,
+    "archiveCategory": "luat-khac",
+    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
+    "prompt": "Việc khách hàng là cá nhân có đăng ký kinh doanh (vay tiền ngân hàng với mục đích kinh doanh) khởi kiện ngân hàng thương mại lên tòa án. Đây là vụ án…………",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dân sự"
+      },
+      {
+        "key": "B",
+        "text": "Kinh tế"
+      },
+      {
+        "key": "C",
+        "text": "Hành chính"
+      },
+      {
+        "key": "D",
+        "text": "Lao động"
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Đáp án đúng: B. Kinh tế"
+  },
+  {
+    "id": "pldc-795",
+    "sourceNumber": 689,
+    "subject": "pldc",
+    "archived": true,
+    "archiveCategory": "luat-khac",
+    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
+    "prompt": "Việc khách hàng là doanh nghiệp (vay tiền ngân hàng với mục đích kinh doanh) khởi kiện ngân hàng thương mại lên tòa án. Đây là vụ án…………",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dân sự"
+      },
+      {
+        "key": "B",
+        "text": "Kinh tế"
+      },
+      {
+        "key": "C",
+        "text": "Hành chính"
+      },
+      {
+        "key": "D",
+        "text": "Cả A, B và C đều đúng"
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Đáp án đúng: B. Kinh tế"
+  },
+  {
+    "id": "pldc-799",
+    "sourceNumber": 695,
+    "subject": "pldc",
+    "archived": true,
+    "archiveCategory": "luat-hinh-su-chi-tiet",
+    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
+    "prompt": "Các vụ án hình sự:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Không bao giờ liên quan đến phần dân sự"
+      },
+      {
+        "key": "B",
+        "text": "Đa số liên quan đến phần dân sự"
+      },
+      {
+        "key": "C",
+        "text": "Đều liên quan đến phần dân sự"
+      },
+      {
+        "key": "D",
+        "text": "Cả A, B và C đều sai"
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Đáp án đúng: B. Đa số liên quan đến phần dân sự"
+  },
+  {
+    "id": "pldc-801",
+    "sourceNumber": 699,
+    "subject": "pldc",
+    "archived": true,
+    "archiveCategory": "luat-dan-su-chi-tiet",
+    "archiveReason": "Ngoài phạm vi 5 chương giáo trình Pháp luật đại cương Phenikaa; lưu bảng riêng để dùng lại sau.",
+    "prompt": "Người lập di chúc chưa chết thì có thể hủy bỏ di chúc do mình lập ra hay không, nếu nó đã được trao cho người thừa kế:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Có thể hủy bỏ"
+      },
+      {
+        "key": "B",
+        "text": "Không thể hủy bỏ"
+      },
+      {
+        "key": "C",
+        "text": "Có thể hủy bỏ nếu những người thừa kế thỏa thuận được với nhau"
+      },
+      {
+        "key": "D",
+        "text": "Có thể hủy bỏ nếu được cơ quan nhà nước có thẩm quyền cho phép"
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Đáp án đúng: A. Có thể hủy bỏ"
   }
 ]

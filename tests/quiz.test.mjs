@@ -126,17 +126,14 @@ test('accepts 2, 3, and 5-option questions and rejects out-of-range correctKey',
 test('PLDC bank JSON and archive JSON match all source markdown files and Phenikaa chapters', async () => {
   const pldcJson = JSON.parse(await readFile(pldcOutputPath, 'utf8'));
   const archiveJson = JSON.parse(await readFile(pldcArchivePath, 'utf8'));
-  assert.equal(pldcJson.length + archiveJson.length, 741);
-  assert.equal(pldcJson.length, 570);
+  assert.equal(pldcJson.length + archiveJson.length, 752);
+  assert.equal(pldcJson.length, 581);
   assert.equal(archiveJson.length, 171);
   assert.equal(validateBank(pldcJson), pldcJson);
   const validChapterIds = new Set(PLDC_CHAPTERS.map((c) => c.id));
   assert.ok(pldcJson.every((q) => q.id.startsWith('pldc-') && q.active && validChapterIds.has(q.chapterId) && q.chapterName && q.options.length >= 2 && q.options.length <= 5));
-  assert.ok(pldcJson.every((q) => q.explanation.length >= 25 && !q.explanation.includes('Đáp án đúng:')));
-  const stmtRe = /(phát biểu|nhận định|khẳng định|câu nào|mệnh đề|ý kiến|quan điểm|luận điểm|điều nào|phương án nào|đáp án nào|nội dung nào).*(đúng|sai|không đúng|chính xác|không chính xác)|^(câu|nhận định|khẳng định|phát biểu)\s+nào|^tìm đáp án (đúng|sai) trong (các )?nhận định sau/i;
-  const stmtQuestions = pldcJson.filter((q) => !/chỗ trống|điền vào/i.test(q.prompt) && stmtRe.test(q.prompt));
-  assert.equal(stmtQuestions.length, 40);
-  for (const q of stmtQuestions) {
+  assert.ok(pldcJson.every((q) => q.explanation.length >= 25 && !/Đáp án đúng:|bộ đề gốc|đáp án gốc|chọn nhầm/i.test(q.explanation)));
+  for (const q of pldcJson) {
     assert.ok(q.optionExplanations, `Missing optionExplanations for ${q.id}`);
     for (const opt of q.options) {
       if (opt.key !== q.correctKey) {

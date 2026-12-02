@@ -355,13 +355,11 @@ export function buildPldcDatasets(markdownList) {
   const archived = [];
   let rawIndex = 0;
 
-  for (const markdown of markdownList) {
+  for (const [fileIndex, markdown] of markdownList.entries()) {
     for (const item of parsePldcMarkdown(markdown)) {
       if (!isStructurallyValidQuestion(item)) continue;
       const markedCorrectCount = item.options.filter((option) => option.isCorrect).length;
-      const nextId = `pldc-${String(rawIndex + 1).padStart(3, '0')}`;
-      const curated = PLDC_700_CURATION[nextId];
-      if (!curated && markedCorrectCount !== 1) continue;
+      if (fileIndex < 2 && markedCorrectCount !== 1) continue;
 
       const key = normalizePrompt(item.prompt);
       if (seen.has(key)) continue;
@@ -369,7 +367,12 @@ export function buildPldcDatasets(markdownList) {
 
       rawIndex += 1;
       const id = `pldc-${String(rawIndex).padStart(3, '0')}`;
-      const curation = PLDC_700_CURATION[id];
+      const curation = fileIndex >= 2 ? PLDC_700_CURATION[id] : undefined;
+      if (fileIndex >= 2) {
+        if (!curation || curation.sourceNumber !== item.sourceNumber) {
+          throw new Error(`Lệch ánh xạ curation cho ${id}: sourceNumber=${item.sourceNumber}`);
+        }
+      }
       if (PLDC_EXCLUDED_IDS.has(id) || curation?.action === 'exclude') continue;
 
       const override = PLDC_ANSWER_OVERRIDES[id];
