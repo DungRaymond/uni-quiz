@@ -1,0 +1,562 @@
+[
+  {
+    "prompt": "Nhận định nào sau đây là DUY NHẤT SAI khi phân tích ranh giới giữa pháp luật và quy phạm đạo đức?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pháp luật và đạo đức có vùng giao thoa rộng lớn khi nhiều chuẩn mực đạo đức tiến bộ được nhà nước thừa nhận và thể chế hóa thành quy phạm pháp luật."
+      },
+      {
+        "key": "B",
+        "text": "Khi có sự xung đột giữa nghĩa vụ đạo đức cá nhân và quy định pháp luật hiện hành, chủ thể không thể viện dẫn chuẩn mực đạo đức để miễn trừ trách nhiệm pháp lý."
+      },
+      {
+        "key": "C",
+        "text": "Quy phạm đạo đức chỉ có thể chuyển hóa thành quy phạm pháp luật khi được nhà nước ban hành hoặc thừa nhận thông qua hình thức pháp lý xác định."
+      },
+      {
+        "key": "D",
+        "text": "Mọi hành vi hợp pháp đều đồng thời phù hợp với chuẩn mực đạo đức xã hội vì pháp luật luôn bao quát toàn bộ các yêu cầu của đạo đức."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Pháp luật chỉ đặt ra mức chuẩn mực tối thiểu mang tính bắt buộc chung nhằm duy trì trật tự xã hội, trong khi đạo đức có phạm vi điều chỉnh rộng hơn và đòi hỏi cao hơn về mặt lương tâm, phẩm chất. Do đó, có những hành vi không vi phạm pháp luật (hợp pháp) nhưng vẫn bị dư luận xã hội lên án về mặt đạo đức.",
+    "optionExplanations": {
+      "A": "Nhận định này đúng vì phần lớn các quy phạm pháp luật về hôn nhân, gia đình, bảo vệ tính mạng và tài sản đều bắt nguồn từ các giá trị đạo đức truyền thống được nhà nước luật hóa.",
+      "B": "Nhận định này đúng vì pháp luật có tính bắt buộc chung cao nhất; nghĩa vụ đạo đức cá nhân không thể là căn cứ hợp pháp để loại trừ trách nhiệm pháp lý khi đã vi phạm pháp luật.",
+      "C": "Nhận định này đúng vì quy phạm đạo đức tự thân không có tính cưỡng chế nhà nước, chỉ khi được nhà nước ghi nhận bằng hình thức pháp lý xác định mới trở thành quy phạm pháp luật."
+    }
+  },
+  {
+    "prompt": "Mệnh đề nào sau đây là DUY NHẤT ĐÚNG khi phân biệt giữa quy phạm pháp luật và quy phạm tập quán?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Điểm khác biệt quyết định giữa quy phạm pháp luật và tập quán thông thường nằm ở việc quy phạm pháp luật mang tính bắt buộc chung và được bảo đảm thực hiện bằng quyền lực nhà nước."
+      },
+      {
+        "key": "B",
+        "text": "Quy phạm tập quán chỉ trở thành quy phạm pháp luật khi được đa số thành viên cộng đồng tự nguyện tuân thủ liên tục trong thời gian dài mà không cần sự thừa nhận của nhà nước."
+      },
+      {
+        "key": "C",
+        "text": "Tập quán luôn có phạm vi tác động rộng lớn hơn pháp luật vì tập quán gắn liền với truyền thống lịch sử và không bị giới hạn bởi biên giới hành chính của quốc gia."
+      },
+      {
+        "key": "D",
+        "text": "Pháp luật và tập quán hoàn toàn đối lập nhau về nguồn gốc hình thành nên trong thực tiễn xét xử không bao giờ cho phép áp dụng tập quán để giải quyết tranh chấp."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Tập quán thông thường được bảo đảm thực hiện chủ yếu bằng thói quen, niềm tin và dư luận cộng đồng, còn quy phạm pháp luật mang tính bắt buộc chung đối với mọi chủ thể và được bảo đảm thực hiện bằng quyền lực cưỡng chế của bộ máy nhà nước.",
+    "optionExplanations": {
+      "B": "Mệnh đề này sai vì sự tự nguyện tuân thủ lâu dài của cộng đồng chỉ tạo nên tập quán thông thường; tập quán chỉ trở thành tập quán pháp khi được nhà nước chính thức thừa nhận.",
+      "C": "Mệnh đề này sai vì tập quán thường mang tính cục bộ theo từng vùng miền, dân tộc hoặc cộng đồng nhỏ, trong khi pháp luật có hiệu lực thống nhất trên toàn bộ lãnh thổ quốc gia.",
+      "D": "Mệnh đề này sai vì pháp luật vẫn có thể thừa nhận và cho phép áp dụng tập quán trong một số trường hợp cụ thể, chẳng hạn như giải quyết tranh chấp dân sự khi pháp luật chưa quy định."
+    }
+  },
+  {
+    "prompt": "Khẳng định nào sau đây là ĐÚNG NHẤT về mối quan hệ giữa pháp luật và điều lệ của tổ chức xã hội?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Điều lệ tổ chức xã hội có hiệu lực pháp lý ngang bằng với văn bản quy phạm pháp luật nếu tổ chức đó có tư cách pháp nhân và hoạt động hợp pháp trên phạm vi toàn quốc."
+      },
+      {
+        "key": "B",
+        "text": "Điều lệ tổ chức xã hội chỉ có giá trị bắt buộc đối với hội viên trong phạm vi nội bộ tổ chức và không được trái với quy định của pháp luật hiện hành."
+      },
+      {
+        "key": "C",
+        "text": "Mọi vi phạm điều lệ của tổ chức xã hội đều tất yếu làm phát sinh trách nhiệm pháp lý hành chính hoặc dân sự trước cơ quan nhà nước có thẩm quyền."
+      },
+      {
+        "key": "D",
+        "text": "Nhà nước sử dụng bộ máy cưỡng chế chuyên nghiệp để trực tiếp xử lý mọi hành vi vi phạm điều lệ nội bộ của các tổ chức xã hội nhằm duy trì trật tự công cộng."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Điều lệ của tổ chức xã hội là quy phạm xã hội phi pháp luật, chỉ điều chỉnh hành vi của các thành viên trong tổ chức đó và được bảo đảm bằng kỷ luật nội bộ. Về mặt thứ bậc, điều lệ luôn phải phù hợp và không được trái với pháp luật của nhà nước.",
+    "optionExplanations": {
+      "A": "Khẳng định này sai vì điều lệ của tổ chức xã hội không phải là văn bản quy phạm pháp luật và không có hiệu lực bắt buộc chung đối với toàn xã hội dù tổ chức có quy mô toàn quốc.",
+      "C": "Khẳng định này sai vì hành vi vi phạm điều lệ thông thường chỉ bị xử lý bằng các hình thức kỷ luật nội bộ như khiển trách hoặc khai trừ, trừ khi hành vi đó đồng thời vi phạm pháp luật.",
+      "D": "Khẳng định này sai vì cơ quan nhà nước không can thiệp bằng biện pháp cưỡng chế nhà nước đối với những vi phạm thuần túy mang tính kỷ luật nội bộ của tổ chức xã hội."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là DUY NHẤT SAI khi so sánh pháp luật với tín điều tôn giáo?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tín điều tôn giáo điều chỉnh cả đời sống tâm linh, niềm tin nội tâm lẫn hành vi bên ngoài của tín đồ, trong khi pháp luật chỉ điều chỉnh hành vi thực tế của chủ thể."
+      },
+      {
+        "key": "B",
+        "text": "Khi tín điều của một tôn giáo mâu thuẫn với quy định của pháp luật quốc gia, chủ thể buộc phải ưu tiên tuân thủ pháp luật vì pháp luật có tính bắt buộc chung cao hơn."
+      },
+      {
+        "key": "C",
+        "text": "Tín điều tôn giáo được bảo đảm thực hiện chủ yếu bằng niềm tin, lương tâm và các hình thức chế tài tinh thần hoặc kỷ luật nội bộ giáo hội thay vì cưỡng chế nhà nước."
+      },
+      {
+        "key": "D",
+        "text": "Trong nhà nước pháp quyền hiện đại, tín điều tôn giáo được áp dụng thay thế cho pháp luật đối với những vụ việc dân sự và hình sự xảy ra giữa các tín đồ cùng một giáo hội."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Trong nhà nước pháp quyền hiện đại, pháp luật giữ vị trí tối thượng và thống nhất trên toàn lãnh thổ. Tín điều tôn giáo không thể thay thế pháp luật để xét xử hoặc giải quyết các quan hệ dân sự, hình sự ngay cả khi các bên đều là tín đồ.",
+    "optionExplanations": {
+      "A": "Nhận định này đúng vì pháp luật chỉ đánh giá và điều chỉnh hành vi biểu hiện ra bên ngoài của con người, còn tôn giáo tác động sâu vào cả thế giới niềm tin và đức tin nội tâm.",
+      "B": "Nhận định này đúng vì tính bắt buộc chung và quyền lực nhà nước đòi hỏi mọi cá nhân, không phân biệt tôn giáo, đều phải đặt quy định pháp luật lên trên tín điều khi có xung đột.",
+      "C": "Nhận định này đúng vì tôn giáo dựa trên sự tự nguyện tín ngưỡng, do đó chế tài tôn giáo mang tính tinh thần hoặc nội bộ giáo hội chứ không sử dụng bộ máy cưỡng chế nhà nước."
+    }
+  },
+  {
+    "prompt": "Mệnh đề nào sau đây là DUY NHẤT ĐÚNG về mối quan hệ nhân quả và sự tồn tại song hành giữa Nhà nước và pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pháp luật ra đời trước Nhà nước trong xã hội cộng sản nguyên thủy nhằm tạo lập trật tự xã hội, từ đó làm tiền đề hình thành nên bộ máy Nhà nước đầu tiên."
+      },
+      {
+        "key": "B",
+        "text": "Nhà nước và pháp luật cùng phát sinh từ những nguyên nhân kinh tế và xã hội khách quan của sự tan rã chế độ cộng sản nguyên thủy, luôn tồn tại song hành và tác động qua lại lẫn nhau."
+      },
+      {
+        "key": "C",
+        "text": "Nhà nước hoàn toàn đứng trên pháp luật và không bị ràng buộc bởi pháp luật vì Nhà nước là chủ thể duy nhất có quyền ban hành và sửa đổi các quy phạm pháp luật."
+      },
+      {
+        "key": "D",
+        "text": "Pháp luật chỉ là công cụ thụ động phản ánh ý chí chủ quan của Nhà nước nên pháp luật không có khả năng tác động ngược trở lại để tổ chức và kiểm soát quyền lực Nhà nước."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Theo lý luận về nhà nước và pháp luật, sự tư hữu và phân hóa giai cấp làm xã hội cộng sản nguyên thủy tan rã đã đồng thời đòi hỏi sự ra đời của cả Nhà nước và pháp luật. Hai hiện tượng này gắn bó mật thiết, không thể tồn tại tách rời nhau.",
+    "optionExplanations": {
+      "A": "Mệnh đề này sai vì trong xã hội cộng sản nguyên thủy chưa có Nhà nước và cũng chưa có pháp luật; trật tự khi đó được duy trì bằng tập quán, đạo đức và tín điều sơ khai.",
+      "C": "Mệnh đề này sai vì dù Nhà nước ban hành pháp luật, bản thân các cơ quan và công chức nhà nước vẫn phải tuân thủ pháp luật để bảo đảm tính hợp pháp và ngăn ngừa lạm quyền.",
+      "D": "Mệnh đề này sai vì pháp luật có tính độc lập tương đối, đóng vai trò thiết lập cơ cấu tổ chức, phân định thẩm quyền và giới hạn quyền lực của chính bộ máy Nhà nước."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là ĐÚNG NHẤT khi phân tích hai con đường hình thành pháp luật trong lịch sử?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nhà nước hình thành pháp luật thông qua việc thừa nhận các tập quán, quy tắc xử sự đã tồn tại sẵn trong xã hội hoặc thông qua hoạt động đặt ra các quy phạm pháp luật mới."
+      },
+      {
+        "key": "B",
+        "text": "Con đường thứ nhất là nhà nước ban hành các bộ luật thành văn hoàn chỉnh, còn con đường thứ hai là toàn thể nhân dân trực tiếp bỏ phiếu thông qua từng quy phạm tập quán."
+      },
+      {
+        "key": "C",
+        "text": "Pháp luật chỉ có thể hình thành bằng con đường ban hành văn bản quy phạm pháp luật của cơ quan lập pháp, còn mọi tập quán đều không bao giờ mang bản chất pháp luật."
+      },
+      {
+        "key": "D",
+        "text": "Con đường thừa nhận tập quán chỉ tồn tại duy nhất trong thời kỳ chiếm hữu nô lệ và đã chấm dứt hoàn toàn kể từ khi kiểu pháp luật tư sản ra đời."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Trong lịch sử, pháp luật hình thành bằng hai con đường cơ bản: nhà nước thừa nhận những quy tắc xử sự vốn có (tập quán, quy phạm đạo đức, án lệ) để nâng lên thành pháp luật, hoặc nhà nước trực tiếp sáng tạo, ban hành các quy phạm pháp luật mới.",
+    "optionExplanations": {
+      "B": "Nhận định này sai vì nhân dân không trực tiếp bỏ phiếu thông qua từng quy phạm tập quán để biến chúng thành pháp luật; thẩm quyền thừa nhận thuộc về cơ quan nhà nước có thẩm quyền.",
+      "C": "Nhận định này sai vì ngoài văn bản quy phạm pháp luật do cơ quan lập pháp ban hành, tập quán pháp vẫn là một nguồn hình thành pháp luật quan trọng khi được nhà nước thừa nhận.",
+      "D": "Nhận định này sai vì ngay cả trong các hệ thống pháp luật hiện đại ngày nay, nhiều quốc gia vẫn duy trì và thừa nhận tập quán pháp như một nguồn bổ sung cho luật thành văn."
+    }
+  },
+  {
+    "prompt": "Khẳng định nào sau đây là DUY NHẤT SAI về thuộc tính 'tính quy phạm phổ biến' của pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tính quy phạm phổ biến thể hiện ở việc pháp luật đóng vai trò là thước đo, khuôn mẫu chuẩn mực cho hành vi xử sự của mọi cá nhân và tổ chức trong phạm vi điều chỉnh."
+      },
+      {
+        "key": "B",
+        "text": "Nhờ tính quy phạm phổ biến, một quy phạm pháp luật có thể được áp dụng lặp đi lặp lại nhiều lần trong không gian và thời gian đối với bất kỳ chủ thể nào rơi vào điều kiện đã dự liệu."
+      },
+      {
+        "key": "C",
+        "text": "Tính quy phạm phổ biến đòi hỏi mọi quy phạm pháp luật đều phải áp dụng đồng loạt cho tất cả công dân mà không được phép phân biệt đối tượng chịu sự tác động theo độ tuổi hay ngành nghề."
+      },
+      {
+        "key": "D",
+        "text": "Thuộc tính này giúp phân biệt quy phạm pháp luật với các văn bản áp dụng pháp luật cá biệt vốn chỉ giải quyết một vụ việc cụ thể đối với một chủ thể xác định một lần duy nhất."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Tính quy phạm phổ biến không đồng nghĩa với sự cào bằng đối tượng. Pháp luật hoàn toàn có thể đặt ra quy định riêng cho từng nhóm chủ thể như người chưa thành niên, người lao động hay doanh nghiệp, nhưng quy định đó sẽ áp dụng chung cho mọi chủ thể thuộc nhóm ấy.",
+    "optionExplanations": {
+      "A": "Khẳng định này đúng vì pháp luật đặt ra các quy tắc xử sự chung làm chuẩn mực để các chủ thể định hướng hành vi của mình trong các quan hệ xã hội.",
+      "B": "Khẳng định này đúng vì quy phạm pháp luật không mất đi sau một lần sử dụng mà được áp dụng nhiều lần mỗi khi xuất hiện tình huống pháp lý tương ứng.",
+      "D": "Khẳng định này đúng vì văn bản áp dụng pháp luật chỉ có hiệu lực cá biệt đối với chủ thể cụ thể, còn quy phạm pháp luật mang tính khái quát và phổ biến."
+    }
+  },
+  {
+    "prompt": "Mệnh đề nào sau đây là DUY NHẤT ĐÚNG về thuộc tính 'tính xác định chặt chẽ về mặt hình thức' của pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tính xác định chặt chẽ về mặt hình thức chỉ đòi hỏi nội dung pháp luật phải được trình bày bằng ngôn ngữ hoa mỹ, giàu tính biểu cảm để dễ dàng thuyết phục người dân tự nguyện tuân thủ."
+      },
+      {
+        "key": "B",
+        "text": "Tính xác định chặt chẽ về mặt hình thức có nghĩa là mọi quy phạm pháp luật bắt buộc phải được ghi nhận trong một văn bản luật duy nhất do Quốc hội ban hành."
+      },
+      {
+        "key": "C",
+        "text": "Thuộc tính này đòi hỏi nội dung pháp luật phải được thể hiện bằng ngôn ngữ pháp lý chính xác, một nghĩa, dưới những hình thức pháp lý xác định và theo đúng thẩm quyền, trình tự."
+      },
+      {
+        "key": "D",
+        "text": "Tính xác định chặt chẽ về mặt hình thức đồng nghĩa với việc pháp luật không bao giờ cần đến hoạt động giải thích pháp luật trong quá trình áp dụng vào thực tiễn xét xử."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Tính xác định chặt chẽ về mặt hình thức đòi hỏi pháp luật phải được thể hiện qua các nguồn xác định (như văn bản quy phạm pháp luật, án lệ, tập quán pháp), do cơ quan có thẩm quyền ban hành đúng trình tự, với ngôn ngữ rõ ràng, chính xác và một nghĩa.",
+    "optionExplanations": {
+      "A": "Mệnh đề này sai vì ngôn ngữ pháp lý phải chính xác, cô đọng, đơn nghĩa và tránh lối diễn đạt hoa mỹ hay ẩn dụ dễ gây hiểu lầm khi áp dụng.",
+      "B": "Mệnh đề này sai vì pháp luật tồn tại dưới nhiều hình thức văn bản quy phạm pháp luật khác nhau của nhiều cơ quan có thẩm quyền, không chỉ gói gọn trong một văn bản duy nhất.",
+      "D": "Mệnh đề này sai vì dù hình thức đã chặt chẽ, thực tiễn cuộc sống luôn biến động nên hoạt động giải thích pháp luật vẫn cần thiết để áp dụng thống nhất."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là ĐÚNG NHẤT khi giải thích nội hàm thuộc tính 'tính được bảo đảm thực hiện bằng Nhà nước' của pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nhà nước chỉ bảo đảm thực hiện pháp luật thông qua việc áp dụng các biện pháp cưỡng chế hình sự hoặc hành chính sau khi hành vi vi phạm pháp luật đã xảy ra trên thực tế."
+      },
+      {
+        "key": "B",
+        "text": "Nhà nước bảo đảm thực hiện pháp luật bằng hệ thống các biện pháp đa dạng từ giáo dục, thuyết phục, tổ chức thực hiện đến cưỡng chế nhà nước khi cần thiết thông qua bộ máy quyền lực công."
+      },
+      {
+        "key": "C",
+        "text": "Tính được bảo đảm thực hiện bằng Nhà nước khiến mọi quy phạm pháp luật đều được thực hiện tuyệt đối trên thực tế mà không bao giờ xảy ra tình trạng vi phạm pháp luật."
+      },
+      {
+        "key": "D",
+        "text": "Biện pháp bảo đảm thực hiện pháp luật của Nhà nước chỉ áp dụng đối với các cá nhân và tổ chức ngoài khu vực công, còn bản thân cơ quan nhà nước tự giác tuân thủ không cần giám sát."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Nhà nước sử dụng tổng hợp nhiều biện pháp để bảo đảm pháp luật đi vào cuộc sống, bao gồm tuyên truyền, giáo dục, tổ chức điều kiện vật chất - kỹ thuật và sử dụng sức mạnh cưỡng chế của bộ máy quyền lực công khi có hành vi vi phạm.",
+    "optionExplanations": {
+      "A": "Nhận định này sai vì cưỡng chế chỉ là biện pháp cuối cùng khi giáo dục, thuyết phục và các biện pháp tổ chức không đạt hiệu quả; nhà nước luôn kết hợp nhiều phương thức bảo đảm.",
+      "C": "Nhận định này sai vì dù có sự bảo đảm của nhà nước, vi phạm pháp luật vẫn có thể xảy ra do ý thức chủ quan hoặc xung đột lợi ích của các chủ thể trong xã hội.",
+      "D": "Nhận định này sai vì chính các cơ quan và cán bộ nhà nước cũng chịu sự kiểm tra, giám sát và xử lý nghiêm minh nếu vi phạm pháp luật trong khi thi hành công vụ."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là DUY NHẤT SAI khi phân tích mối quan hệ giữa ba thuộc tính cơ bản của pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ba thuộc tính của pháp luật có mối liên hệ hữu cơ, gắn bó chặt chẽ với nhau và cùng nhau tạo nên dấu hiệu đặc trưng để phân biệt pháp luật với các quy phạm xã hội khác."
+      },
+      {
+        "key": "B",
+        "text": "Nếu thiếu tính xác định chặt chẽ về mặt hình thức, tính quy phạm phổ biến của pháp luật sẽ dễ bị hiểu sai lệch và gây khó khăn cho việc bảo đảm thực hiện thống nhất."
+      },
+      {
+        "key": "C",
+        "text": "Tính được bảo đảm thực hiện bằng Nhà nước là thuộc tính có thể tồn tại độc lập ngay cả khi quy tắc xử sự đó không mang tính quy phạm phổ biến và không có hình thức xác định."
+      },
+      {
+        "key": "D",
+        "text": "Trong ba thuộc tính, quyền lực nhà nước đóng vai trò hậu thuẫn trực tiếp giúp các khuôn mẫu xử sự phổ biến và rõ ràng về hình thức trở thành hiện thực trong đời sống xã hội."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Ba thuộc tính của pháp luật là một chỉnh thể thống nhất. Một quy tắc không mang tính quy phạm phổ biến và không có hình thức pháp lý xác định thì chỉ là mệnh lệnh tùy tiện, không thể coi là thuộc tính của pháp luật.",
+    "optionExplanations": {
+      "A": "Nhận định này đúng vì cả ba thuộc tính hợp thành bộ tiêu chí nhận diện bản chất hình thức và hiệu lực đặc thù của pháp luật so với đạo đức hay tập quán.",
+      "B": "Nhận định này đúng vì ngôn ngữ mơ hồ hoặc hình thức thiếu chuẩn xác sẽ khiến người dân và cơ quan thực thi hiểu khác nhau, làm phá vỡ tính thống nhất phổ biến.",
+      "D": "Nhận định này đúng vì nếu thiếu sức mạnh bảo đảm từ bộ máy nhà nước, các quy phạm dù rõ ràng và phổ biến đến đâu cũng chỉ dừng lại trên giấy."
+    }
+  },
+  {
+    "prompt": "Khẳng định nào sau đây là DUY NHẤT ĐÚNG về chức năng điều chỉnh của pháp luật đối với các quan hệ xã hội?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chức năng điều chỉnh của pháp luật chỉ tác động đến các quan hệ xã hội đã phát sinh tranh chấp nhằm khôi phục lại trật tự ban đầu thông qua phán quyết của tòa án."
+      },
+      {
+        "key": "B",
+        "text": "Pháp luật thực hiện chức năng điều chỉnh bằng cách trực tiếp thay thế toàn bộ các quy phạm đạo đức và tập quán trong mọi lĩnh vực đời sống riêng tư của cá nhân."
+      },
+      {
+        "key": "C",
+        "text": "Chức năng điều chỉnh của pháp luật chỉ hướng tới việc ngăn cấm các hành vi gây nguy hiểm cho xã hội chứ không nhằm khuyến khích hay mở đường cho các quan hệ xã hội mới phát triển."
+      },
+      {
+        "key": "D",
+        "text": "Chức năng điều chỉnh của pháp luật được thực hiện thông qua việc ghi nhận các quan hệ xã hội chủ yếu, quy định quyền và nghĩa vụ pháp lý để định hướng hành vi của các chủ thể theo trật tự nhất định."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Chức năng điều chỉnh thể hiện vai trò kiến tạo trật tự của pháp luật bằng cách xác lập khuôn khổ quyền, nghĩa vụ và trách nhiệm cho các chủ thể, vừa duy trì ổn định các quan hệ hiện có vừa định hướng cho các quan hệ mới phát triển.",
+    "optionExplanations": {
+      "A": "Khẳng định này sai vì việc giải quyết tranh chấp và khôi phục trật tự bị xâm phạm thuộc về chức năng bảo vệ, còn chức năng điều chỉnh tác động ngay từ khi xác lập hành vi bình thường.",
+      "B": "Khẳng định này sai vì pháp luật chỉ điều chỉnh các quan hệ xã hội cơ bản, phổ biến và có ý nghĩa xã hội; nhiều khía cạnh đời tư vẫn nhường cho đạo đức và tập quán.",
+      "C": "Khẳng định này sai vì bên cạnh quy phạm cấm đoán, pháp luật còn sử dụng nhiều quy phạm trao quyền và khuyến khích để thúc đẩy sáng tạo, đầu tư và phát triển kinh tế."
+    }
+  },
+  {
+    "prompt": "Mệnh đề nào sau đây là DUY NHẤT SAI khi phân tích chức năng bảo vệ của pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chức năng bảo vệ của pháp luật nhằm giữ gìn sự ổn định của các quan hệ xã hội được pháp luật điều chỉnh trước những hành vi xâm hại trái pháp luật."
+      },
+      {
+        "key": "B",
+        "text": "Chức năng bảo vệ được thể hiện thông qua việc pháp luật quy định các biện pháp phòng ngừa, ngăn chặn hành vi vi phạm và áp dụng các loại chế tài đối với chủ thể vi phạm."
+      },
+      {
+        "key": "C",
+        "text": "Chức năng bảo vệ có mối liên hệ chặt chẽ với chức năng điều chỉnh vì chỉ khi các quan hệ xã hội đã được xác lập và điều chỉnh thì mới đặt ra yêu cầu bảo vệ trước sự xâm phạm."
+      },
+      {
+        "key": "D",
+        "text": "Chức năng bảo vệ của pháp luật chỉ được thực hiện bởi cơ quan công an và tòa án trong lĩnh vực pháp luật hình sự, không tồn tại trong các lĩnh vực dân sự hay hành chính."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Chức năng bảo vệ của pháp luật được thực hiện rộng khắp trong tất cả các ngành luật, không riêng lĩnh vực hình sự. Ví dụ, bồi thường thiệt hại trong dân sự hay xử phạt vi phạm hành chính đều là biểu hiện của chức năng bảo vệ.",
+    "optionExplanations": {
+      "A": "Mệnh đề này đúng vì mục tiêu cốt lõi của chức năng bảo vệ là bảo toàn trật tự các quan hệ xã hội hợp pháp trước nguy cơ hoặc thực tế bị xâm hại.",
+      "B": "Mệnh đề này đúng vì cơ chế bảo vệ của pháp luật bao gồm cả biện pháp phòng ngừa, ngăn chặn kịp thời lẫn việc áp dụng chế tài nghiêm khắc khi có vi phạm.",
+      "C": "Mệnh đề này đúng vì chức năng điều chỉnh xác lập trật tự và quyền, nghĩa vụ hợp pháp, làm tiền đề để chức năng bảo vệ can thiệp khi trật tự đó bị phá vỡ."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là ĐÚNG NHẤT về cơ chế tác động của chức năng giáo dục của pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chức năng giáo dục của pháp luật tác động lên ý thức và tâm lý của con người, hình thành niềm tin, thái độ tôn trọng pháp luật và thói quen xử sự hợp pháp tự giác."
+      },
+      {
+        "key": "B",
+        "text": "Chức năng giáo dục của pháp luật chỉ phát huy tác dụng đối với những người đã từng bị áp dụng hình phạt tù nhằm giúp họ cải tạo và tái hòa nhập cộng đồng."
+      },
+      {
+        "key": "C",
+        "text": "Chức năng giáo dục của pháp luật hoàn toàn tách rời khỏi hoạt động xét xử và xử phạt vì việc áp dụng chế tài chỉ thuần túy mang tính trừng trị chứ không có ý nghĩa răn đe, giáo dục."
+      },
+      {
+        "key": "D",
+        "text": "Chức năng giáo dục của pháp luật là chức năng duy nhất có thể làm thay đổi hành vi của con người mà không cần đến sự hỗ trợ của chức năng điều chỉnh hay chức năng bảo vệ."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Chức năng giáo dục hướng tới việc tác động vào nhận thức, tình cảm và ý thức pháp luật của mọi thành viên trong xã hội, từ đó chuyển hóa các quy định pháp luật thành thói quen xử sự tự giác, tích cực.",
+    "optionExplanations": {
+      "B": "Nhận định này sai vì chức năng giáo dục hướng tới toàn thể công dân để phòng ngừa vi phạm từ sớm, chứ không chỉ giới hạn ở người đang chấp hành án phạt tù.",
+      "C": "Nhận định này sai vì hoạt động xét xử công khai và áp dụng chế tài đúng pháp luật có tác dụng răn đe, cảnh tỉnh và giáo dục ý thức tôn trọng pháp luật rất mạnh mẽ cho cộng đồng.",
+      "D": "Nhận định này sai vì cả ba chức năng luôn phối hợp với nhau; giáo dục không thể thay thế việc đặt ra khuôn khổ quyền, nghĩa vụ và chế tài bảo vệ."
+    }
+  },
+  {
+    "prompt": "Mệnh đề nào sau đây là DUY NHẤT ĐÚNG khi phân biệt ba chức năng cơ bản của pháp luật (điều chỉnh, bảo vệ, giáo dục)?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chức năng điều chỉnh chỉ xuất hiện trong giai đoạn xây dựng pháp luật, còn chức năng bảo vệ chỉ xuất hiện trong giai đoạn xử lý vi phạm pháp luật của cơ quan tư pháp."
+      },
+      {
+        "key": "B",
+        "text": "Chức năng giáo dục của pháp luật có phạm vi tác động hẹp nhất vì chỉ hướng tới nhóm đối tượng đang theo học tại các cơ sở giáo dục đào tạo chính quy."
+      },
+      {
+        "key": "C",
+        "text": "Ba chức năng điều chỉnh, bảo vệ và giáo dục cùng tồn tại trong hệ thống pháp luật, đan xen và bổ trợ cho nhau nhằm duy trì trật tự xã hội và phát triển ý thức pháp luật."
+      },
+      {
+        "key": "D",
+        "text": "Một quy phạm pháp luật cụ thể chỉ có thể thực hiện duy nhất một chức năng trong ba chức năng cơ bản chứ không bao giờ đồng thời thể hiện nhiều chức năng cùng lúc."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Ba chức năng của pháp luật thống nhất trong một hệ thống hoàn chỉnh: điều chỉnh để tạo lập trật tự, bảo vệ để giữ vững trật tự trước xâm hại và giáo dục để nâng cao ý thức tự giác tuân thủ.",
+    "optionExplanations": {
+      "A": "Mệnh đề này sai vì chức năng điều chỉnh diễn ra xuyên suốt cả trong quá trình các chủ thể thực hiện pháp luật hằng ngày, không chỉ dừng ở khâu ban hành văn bản.",
+      "B": "Mệnh đề này sai vì chức năng giáo dục tác động đến ý thức của mọi tầng lớp nhân dân thông qua nhiều kênh như truyền thông, phổ biến pháp luật và thực tiễn xét xử.",
+      "D": "Mệnh đề này sai vì một quy phạm pháp luật, chẳng hạn quy định cấm hành vi gây thiệt hại và buộc bồi thường, vừa điều chỉnh hành vi, vừa bảo vệ quyền lợi và vừa có tính răn đe giáo dục."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là DUY NHẤT SAI về mối quan hệ giữa bản chất giai cấp và giá trị xã hội (tính xã hội) của pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Khi bản chất giai cấp của pháp luật càng thể hiện rõ nét thì giá trị xã hội của pháp luật tất yếu bị triệt tiêu hoàn toàn vì lợi ích của giai cấp cầm quyền luôn đối lập tuyệt đối với lợi ích chung."
+      },
+      {
+        "key": "B",
+        "text": "Pháp luật phản ánh ý chí của giai cấp thống trị, nhưng ý chí đó không thể hoàn toàn tùy tiện mà phải phù hợp với những điều kiện sinh hoạt vật chất khách quan của xã hội."
+      },
+      {
+        "key": "C",
+        "text": "Bản chất giai cấp và giá trị xã hội là hai thuộc tính cơ bản luôn song hành, thống nhất biện chứng và cùng tồn tại trong mọi kiểu pháp luật trong lịch sử."
+      },
+      {
+        "key": "D",
+        "text": "Mức độ hài hòa giữa bản chất giai cấp và giá trị xã hội của pháp luật phụ thuộc vào bản chất của chế độ nhà nước, trình độ phát triển kinh tế và tương quan lực lượng giai cấp trong từng giai đoạn lịch sử."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Không có hệ thống pháp luật nào chỉ thuần túy mang tính giai cấp mà thiếu vắng giá trị xã hội. Ngay cả giai cấp thống trị cũng cần duy trì trật tự công cộng, sản xuất và an toàn chung của xã hội để bảo đảm sự tồn tại của chính chế độ đó.",
+    "optionExplanations": {
+      "B": "Nhận định này đúng vì ý chí của giai cấp thống trị bị quy định bởi cơ sở hạ tầng kinh tế và điều kiện lịch sử khách quan của xã hội tại thời điểm ban hành pháp luật.",
+      "C": "Nhận định này đúng vì bất kỳ kiểu pháp luật nào cũng đồng thời là công cụ bảo vệ lợi ích giai cấp cầm quyền và là phương tiện tổ chức đời sống chung của toàn xã hội.",
+      "D": "Nhận định này đúng vì sự thống nhất giữa hai mặt này biến đổi theo từng kiểu nhà nước và tương quan đấu tranh giai cấp trong từng bối cảnh lịch sử cụ thể."
+    }
+  },
+  {
+    "prompt": "Khẳng định nào sau đây là DUY NHẤT ĐÚNG về bản chất giai cấp và giá trị xã hội của kiểu pháp luật chủ nô?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pháp luật chủ nô đã thừa nhận quyền bình đẳng về mặt pháp lý giữa chủ nô và nô lệ nhưng vẫn duy trì sự bất bình đẳng về mặt tài sản trong đời sống kinh tế."
+      },
+      {
+        "key": "B",
+        "text": "Pháp luật chủ nô công khai bảo vệ quyền sở hữu tuyệt đối của giai cấp chủ nô đối với tư liệu sản xuất và đối với bản thân người nô lệ, đồng thời vẫn chứa đựng một số quy tắc duy trì trật tự xã hội chung."
+      },
+      {
+        "key": "C",
+        "text": "Pháp luật chủ nô hoàn toàn không có bất kỳ giá trị xã hội nào vì toàn bộ các quy phạm của nó chỉ nhằm mục đích duy nhất là đàn áp các cuộc khởi nghĩa của nô lệ."
+      },
+      {
+        "key": "D",
+        "text": "Trong kiểu pháp luật chủ nô, hình phạt được áp dụng hoàn toàn bình đẳng cho mọi tầng lớp dân cư căn cứ vào mức độ thiệt hại thực tế mà hành vi vi phạm gây ra."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Pháp luật chủ nô coi nô lệ là tài sản thuộc quyền sở hữu của chủ nô chứ không phải chủ thể có quyền bình đẳng, nhưng đồng thời vẫn thiết lập các quy định về giao lưu dân sự, thương mại, thủy lợi và trật tự trị an chung.",
+    "optionExplanations": {
+      "A": "Khẳng định này sai vì pháp luật chủ nô phủ nhận tư cách chủ thể pháp luật bình đẳng của nô lệ, thậm chí cho phép chủ nô mua bán hoặc định đoạt tính mạng nô lệ.",
+      "C": "Khẳng định này sai vì pháp luật chủ nô vẫn có giá trị xã hội nhất định trong việc điều chỉnh quan hệ gia đình, hợp đồng trao đổi hàng hóa và bảo vệ trật tự công cộng.",
+      "D": "Khẳng định này sai vì chế tài trong pháp luật chủ nô phân biệt đẳng cấp rất khắc nghiệt; cùng một hành vi nhưng hình phạt đối với nô lệ nặng nề hơn nhiều so với chủ nô."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là DUY NHẤT SAI khi phân tích bản chất và đặc điểm của kiểu pháp luật phong kiến?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pháp luật phong kiến đã thiết lập nguyên tắc phân chia quyền lực nhà nước độc lập giữa lập pháp, hành pháp và tư pháp nhằm hạn chế sự chuyên quyền của nhà vua."
+      },
+      {
+        "key": "B",
+        "text": "Pháp luật phong kiến chịu ảnh hưởng sâu sắc của các tín điều tôn giáo và hệ tư tưởng phong kiến, thể hiện rõ nét qua việc hình sự hóa nhiều quan hệ đạo đức và gia đình."
+      },
+      {
+        "key": "C",
+        "text": "Bên cạnh việc bảo vệ chế độ sở hữu ruộng đất phong kiến, pháp luật phong kiến vẫn có giá trị xã hội nhất định trong việc giữ gìn trật tự công cộng, điều chỉnh giao lưu dân sự và bảo vệ lãnh thổ quốc gia."
+      },
+      {
+        "key": "D",
+        "text": "Pháp luật phong kiến công khai thừa nhận đặc quyền, đặc lợi của giai cấp địa chủ, quý tộc phong kiến và quy định sự bất bình đẳng về địa vị pháp lý giữa các đẳng cấp trong xã hội."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Nguyên tắc phân chia quyền lực nhà nước (tam quyền phân lập) để kiểm soát quyền lực là sản phẩm đặc trưng của kiểu pháp luật tư sản. Trong chế độ phong kiến, quyền lực tối cao tập trung thống nhất trong tay nhà vua.",
+    "optionExplanations": {
+      "B": "Nhận định này đúng vì pháp luật phong kiến thường gắn chặt với giáo lý tôn giáo hoặc lễ giáo phong kiến, trừng phạt bằng hình phạt nặng các hành vi vi phạm luân lý gia đình.",
+      "C": "Nhận định này đúng vì pháp luật phong kiến vẫn đóng vai trò tổ chức quản lý đất đai, đê điều, trật tự trị an và chống ngoại xâm để bảo đảm sự tồn tại của cộng đồng quốc gia.",
+      "D": "Nhận định này đúng vì sự phân chia đẳng cấp quý tộc, tăng lữ và nông dân được pháp luật phong kiến bảo hộ công khai thông qua các quy định về đặc quyền và hình phạt."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là ĐÚNG NHẤT khi đánh giá bản chất giai cấp và giá trị xã hội của kiểu pháp luật tư sản?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pháp luật tư sản đã xóa bỏ hoàn toàn mọi sự bất bình đẳng xã hội trên thực tế nhờ việc tuyên bố nguyên tắc mọi công dân đều bình đẳng trước pháp luật."
+      },
+      {
+        "key": "B",
+        "text": "Pháp luật tư sản mang bản chất của giai cấp tư sản nhằm bảo vệ chế độ tư hữu tư bản chủ nghĩa, đồng thời có giá trị xã hội tiến bộ vượt bậc khi ghi nhận các quyền tự do, dân chủ và bình đẳng về mặt pháp lý."
+      },
+      {
+        "key": "C",
+        "text": "Pháp luật tư sản hoàn toàn không mang bản chất giai cấp vì nó được xây dựng dựa trên nguyên tắc pháp quyền, phổ thông đầu phiếu và bảo vệ quyền con người phổ quát."
+      },
+      {
+        "key": "D",
+        "text": "Pháp luật tư sản chỉ bảo vệ quyền lợi của tầng lớp chủ doanh nghiệp lớn và hoàn toàn tước bỏ mọi quyền lợi pháp lý cơ bản của người lao động làm thuê."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Pháp luật tư sản đánh dấu bước tiến lớn của văn minh nhân loại khi xóa bỏ đặc quyền đẳng cấp phong kiến và ghi nhận quyền con người, quyền công dân, nhưng về bản chất vẫn bảo vệ sở hữu tư nhân tư bản chủ nghĩa và địa vị thống trị của giai cấp tư sản.",
+    "optionExplanations": {
+      "A": "Nhận định này sai vì sự bình đẳng mà pháp luật tư sản tuyên bố chủ yếu mang tính hình thức về mặt pháp lý, trong khi sự chênh lệch lớn về kinh tế vẫn tạo ra bất bình đẳng thực tế.",
+      "C": "Nhận định này sai vì mọi kiểu pháp luật trong xã hội có giai cấp đều mang bản chất giai cấp; các nguyên tắc pháp quyền tư sản vẫn vận hành trong khuôn khổ bảo vệ trật tự kinh tế tư bản.",
+      "D": "Nhận định này sai vì dưới áp lực đấu tranh xã hội và yêu cầu ổn định sản xuất, pháp luật tư sản vẫn phải ghi nhận các quyền lao động, an sinh xã hội và quyền tự do cơ bản của người làm thuê."
+    }
+  },
+  {
+    "prompt": "Mệnh đề nào sau đây là DUY NHẤT SAI về bản chất giai cấp và giá trị xã hội của kiểu pháp luật xã hội chủ nghĩa?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pháp luật xã hội chủ nghĩa mang bản chất của giai cấp công nhân và nhân dân lao động, phản ánh ý chí, nguyện vọng và lợi ích cơ bản của đại đa số nhân dân trong xã hội."
+      },
+      {
+        "key": "B",
+        "text": "Trong kiểu pháp luật xã hội chủ nghĩa, tính giai cấp và giá trị xã hội có sự thống nhất cao độ vì mục tiêu của giai cấp cầm quyền phù hợp với lợi ích của toàn thể nhân dân lao động."
+      },
+      {
+        "key": "C",
+        "text": "Vì mang tính nhân dân sâu sắc nên pháp luật xã hội chủ nghĩa không còn mang bản chất giai cấp và không cần sử dụng biện pháp cưỡng chế nhà nước đối với hành vi vi phạm."
+      },
+      {
+        "key": "D",
+        "text": "Pháp luật xã hội chủ nghĩa kế thừa có chọn lọc các giá trị tiến bộ của nhân loại, hướng tới việc bảo đảm quyền con người, quyền công dân và công bằng xã hội."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Pháp luật xã hội chủ nghĩa vẫn mang bản chất giai cấp rõ nét là bản chất của giai cấp công nhân gắn với lợi ích nhân dân lao động, đồng thời vẫn sử dụng sức mạnh cưỡng chế nhà nước để bảo vệ trật tự pháp luật và xử lý nghiêm hành vi vi phạm.",
+    "optionExplanations": {
+      "A": "Mệnh đề này đúng vì khác với các kiểu pháp luật bóc lột phục vụ thiểu số, pháp luật xã hội chủ nghĩa thể hiện ý chí của giai cấp công nhân và đông đảo nhân dân lao động.",
+      "B": "Mệnh đề này đúng vì khi lợi ích của giai cấp công nhân phù hợp với lợi ích chung của đa số nhân dân, bản chất giai cấp và giá trị xã hội đạt mức độ thống nhất sâu sắc.",
+      "D": "Mệnh đề này đúng vì pháp luật xã hội chủ nghĩa tiếp thu các thành tựu kỹ thuật lập pháp và giá trị nhân văn tiến bộ của nhân loại để phục vụ mục tiêu công bằng xã hội."
+    }
+  },
+  {
+    "prompt": "Khẳng định nào sau đây là DUY NHẤT ĐÚNG khi so sánh sự phát triển về bản chất giai cấp và giá trị xã hội qua bốn kiểu pháp luật trong lịch sử?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sự thay thế lẫn nhau giữa các kiểu pháp luật diễn ra hoàn toàn ngẫu nhiên theo ý muốn chủ quan của các nhà lập pháp mà không chịu sự chi phối của quy luật kinh tế - xã hội."
+      },
+      {
+        "key": "B",
+        "text": "Kiểu pháp luật xã hội chủ nghĩa là kiểu pháp luật đầu tiên trong lịch sử có chứa đựng giá trị xã hội, còn ba kiểu pháp luật trước đó hoàn toàn chỉ mang tính cưỡng bức giai cấp thuần túy."
+      },
+      {
+        "key": "C",
+        "text": "Việc chuyển hóa từ kiểu pháp luật phong kiến sang kiểu pháp luật tư sản đã xóa bỏ hoàn toàn chức năng bảo vệ lợi ích giai cấp thống trị của pháp luật."
+      },
+      {
+        "key": "D",
+        "text": "Cả ba kiểu pháp luật chủ nô, phong kiến và tư sản đều có điểm chung là bảo vệ chế độ tư hữu và lợi ích của thiểu số giai cấp bóc lột, dù mức độ tiến bộ về giá trị xã hội và kỹ thuật pháp lý ngày càng tăng lên."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Ba kiểu pháp luật chủ nô, phong kiến và tư sản đều dựa trên nền tảng kinh tế tư hữu và bảo vệ địa vị thống trị của thiểu số, nhưng kiểu sau luôn tiến bộ hơn kiểu trước về phạm vi giá trị xã hội và trình độ kỹ thuật lập pháp.",
+    "optionExplanations": {
+      "A": "Khẳng định này sai vì sự thay thế các kiểu pháp luật tuân theo quy luật khách quan về sự phù hợp giữa quan hệ sản xuất với trình độ phát triển của lực lượng sản xuất.",
+      "B": "Khẳng định này sai vì cả pháp luật chủ nô, phong kiến và tư sản đều chứa đựng những giá trị xã hội nhất định nhằm duy trì trật tự chung và điều hòa sinh hoạt cộng đồng.",
+      "C": "Khẳng định này sai vì pháp luật tư sản vẫn thực hiện chức năng bảo vệ lợi ích của giai cấp thống trị mới là giai cấp tư sản sau khi thay thế giai cấp địa chủ phong kiến."
+    }
+  }
+]

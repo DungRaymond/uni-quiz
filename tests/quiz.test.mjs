@@ -161,15 +161,15 @@ test('PLDC bank JSON matches Phenikaa Google Sheet 5 chapters with full explanat
   assert.ok(seedSql.includes('public.questions'));
 });
 
-test('PLDC hard bank JSON has 300 tricky questions (60/chapter), balanced keys, non-spoiler explanations, zero abbreviations', async () => {
+test('PLDC hard bank JSON has 500 tricky questions (100/chapter), balanced keys, non-spoiler explanations, zero abbreviations', async () => {
   const hardJson = JSON.parse(await readFile(pldcHardOutputPath, 'utf8'));
-  assert.equal(hardJson.length, 300);
+  assert.equal(hardJson.length, 500);
   assert.equal(validateBank(hardJson), hardJson);
   assert.deepEqual(hardJson, await buildPldcHardBank());
 
   for (const chapter of PLDC_HARD_CHAPTERS) {
     const count = hardJson.filter((q) => q.chapterId === chapter.id).length;
-    assert.equal(count, 60, `Expected 60 questions for ${chapter.id}, got ${count}`);
+    assert.equal(count, 100, `Expected 100 questions for ${chapter.id}, got ${count}`);
   }
 
   const keyCounts = { A: 0, B: 0, C: 0, D: 0 };
@@ -190,6 +190,6 @@ test('PLDC hard bank JSON has 300 tricky questions (60/chapter), balanced keys, 
       assert.equal(ABBR_RE.test(text), false, `Abbreviation in ${q.id}: ${text}`);
     }
   }
-  assert.ok(Object.values(keyCounts).every((n) => n >= 55 && n <= 95), `Unbalanced keys: ${JSON.stringify(keyCounts)}`);
+  assert.ok(Object.values(keyCounts).every((n) => n >= 95 && n <= 155), `Unbalanced keys: ${JSON.stringify(keyCounts)}`);
   assert.equal(sampleQuestions(hardJson).length, 40);
 });

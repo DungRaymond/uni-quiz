@@ -1,0 +1,562 @@
+[
+  {
+    "prompt": "Khẳng định nào sau đây là duy nhất SAI khi đối chiếu nguyên tắc tổ chức quyền lực nhà nước theo Hiến pháp năm 2013 với mô hình phân chia quyền lực trong các chính thể cộng hòa hiện đại?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tại Việt Nam, quyền lực nhà nước được phân chia độc lập tuyệt đối giữa ba nhánh lập pháp, hành pháp và tư pháp để các nhánh kiềm chế đối trọng ngang bằng nhau."
+      },
+      {
+        "key": "B",
+        "text": "Trong chính thể cộng hòa tổng thống, tổng thống vừa là nguyên thủ quốc gia vừa trực tiếp đứng đầu nhánh hành pháp và không chịu trách nhiệm chính trị trước nghị viện."
+      },
+      {
+        "key": "C",
+        "text": "Trong chính thể cộng hòa đại nghị, chính phủ được thành lập trên cơ sở đa số ghế tại nghị viện và phải chịu trách nhiệm chính trị tập thể trước nghị viện."
+      },
+      {
+        "key": "D",
+        "text": "Theo Hiến pháp năm 2013, Quốc hội là cơ quan duy nhất thực hiện quyền lập hiến và quyền lập pháp nhưng vẫn chịu sự kiểm soát quyền lực theo quy định của Hiến pháp."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Điều 2 Hiến pháp năm 2013 khẳng định quyền lực nhà nước ở Việt Nam là thống nhất, có sự phân công, phối hợp, kiểm soát giữa các cơ quan nhà nước trong việc thực hiện các quyền lập pháp, hành pháp, tư pháp. Việt Nam không áp dụng học thuyết tam quyền phân lập với sự chia cắt độc lập tuyệt đối và đối trọng ngang bằng giữa ba nhánh quyền lực.",
+    "optionExplanations": {
+      "B": "Đây là nhận định chính xác về đặc trưng của chính thể cộng hòa tổng thống, nơi nhánh hành pháp và nhánh lập pháp được bầu độc lập và tách bạch về trách nhiệm chính trị.",
+      "C": "Nhận định này phản ánh đúng cơ chế thành lập và chịu trách nhiệm của chính phủ trước nghị viện trong mô hình cộng hòa đại nghị.",
+      "D": "Nhận định này phù hợp với Hiến pháp năm 2013 khi Quốc hội giữ quyền lập hiến, lập pháp nhưng hoạt động trong khuôn khổ phân công, phối hợp và kiểm soát quyền lực."
+    }
+  },
+  {
+    "prompt": "Mệnh đề nào sau đây là duy nhất ĐÚNG khi so sánh cơ chế chịu trách nhiệm của chính phủ và quyền giải tán nghị viện giữa các hình thức chính thể?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Trong chính thể cộng hòa tổng thống, tổng thống có quyền giải tán nghị viện trước thời hạn nếu nghị viện bác bỏ các dự án luật quan trọng do hành pháp trình."
+      },
+      {
+        "key": "B",
+        "text": "Trong chính thể quân chủ nhị nguyên, chính phủ chịu trách nhiệm hoàn toàn trước nghị viện và nhà vua không có quyền bổ nhiệm hay bãi nhiệm các bộ trưởng."
+      },
+      {
+        "key": "C",
+        "text": "Trong chính thể cộng hòa lưỡng tính, chính phủ vừa chịu trách nhiệm trước tổng thống vừa chịu trách nhiệm trước nghị viện, đồng thời tổng thống có quyền giải tán hạ viện."
+      },
+      {
+        "key": "D",
+        "text": "Trong chính thể cộng hòa đại nghị, tổng thống do nhân dân trực tiếp bầu ra nên nắm thực quyền điều hành toàn bộ hoạt động hành pháp và trực tiếp đứng đầu nội các."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Chính thể cộng hòa lưỡng tính (cộng hòa hỗn hợp) kết hợp đặc điểm của cả cộng hòa tổng thống và cộng hòa đại nghị: tổng thống có thực quyền lớn và có quyền giải tán hạ viện, trong khi chính phủ do thủ tướng đứng đầu phải chịu trách nhiệm kép trước cả tổng thống lẫn nghị viện.",
+    "optionExplanations": {
+      "A": "Trong chính thể cộng hòa tổng thống, quyền lập pháp và hành pháp tách bạch cứng rắn nên tổng thống không có quyền giải tán nghị viện trước thời hạn.",
+      "B": "Trong chính thể quân chủ nhị nguyên, nhà vua nắm quyền hành pháp thực tế, trực tiếp thành lập chính phủ và các bộ trưởng chịu trách nhiệm trước nhà vua.",
+      "D": "Trong chính thể cộng hòa đại nghị, nguyên thủ quốc gia thường không do nhân dân trực tiếp bầu và không nắm thực quyền điều hành hành pháp; thủ tướng mới là người đứng đầu nội các."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là ĐÚNG NHẤT khi giải thích mối liên hệ giữa hình thức cấu trúc nhà nước đơn nhất của Việt Nam với hệ thống cơ quan nhà nước theo Hiến pháp năm 2013?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vì là nhà nước đơn nhất nên mọi đơn vị hành chính ở Việt Nam đều không có cơ quan đại diện do nhân dân địa phương bầu ra mà chỉ có cơ quan hành chính bổ nhiệm."
+      },
+      {
+        "key": "B",
+        "text": "Việt Nam chỉ có một bản Hiến pháp duy nhất, một hệ thống pháp luật thống nhất và một hệ thống cơ quan quyền lực, hành chính, xét xử, kiểm sát thống nhất từ trung ương đến địa phương."
+      },
+      {
+        "key": "C",
+        "text": "Các tỉnh và thành phố trực thuộc trung ương ở Việt Nam có quyền ban hành đạo luật riêng áp dụng trong phạm vi lãnh thổ địa phương mình để phù hợp với điều kiện kinh tế."
+      },
+      {
+        "key": "D",
+        "text": "Chính quyền địa phương ở Việt Nam hoàn toàn độc lập với chính quyền trung ương về mặt tổ chức bộ máy và không chịu sự chỉ đạo hành chính từ Chính phủ."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Là nhà nước đơn nhất, nước Cộng hòa xã hội chủ nghĩa Việt Nam có chủ quyền quốc gia thống nhất, chỉ có một Hiến pháp, một hệ thống pháp luật thống nhất và một hệ thống các cơ quan nhà nước (từ Quốc hội, Chính phủ, Tòa án nhân dân, Viện kiểm sát nhân dân đến chính quyền địa phương) được tổ chức thống nhất trên toàn lãnh thổ.",
+    "optionExplanations": {
+      "A": "Tại các đơn vị hành chính ở Việt Nam có Hội đồng nhân dân là cơ quan quyền lực nhà nước ở địa phương do nhân dân địa phương bầu ra, không phải chỉ có cơ quan bổ nhiệm.",
+      "C": "Chỉ Quốc hội mới có quyền làm luật; các tỉnh và thành phố trực thuộc trung ương không có thẩm quyền ban hành đạo luật riêng.",
+      "D": "Ủy ban nhân dân ở địa phương vừa chịu trách nhiệm trước Hội đồng nhân dân cùng cấp vừa chịu sự chỉ đạo của cơ quan hành chính nhà nước cấp trên và Chính phủ."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là duy nhất SAI về thẩm quyền ban hành văn bản quy phạm pháp luật của các cơ quan nhà nước ở trung ương theo Hiến pháp năm 2013?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quốc hội là cơ quan duy nhất có quyền làm Hiến pháp, sửa đổi Hiến pháp và làm luật, sửa đổi luật trong hệ thống bộ máy nhà nước."
+      },
+      {
+        "key": "B",
+        "text": "Ủy ban Thường vụ Quốc hội có quyền ban hành pháp lệnh và nghị quyết để thực hiện nhiệm vụ giải thích Hiến pháp, luật và pháp lệnh."
+      },
+      {
+        "key": "C",
+        "text": "Chính phủ ban hành nghị định để quy định chi tiết điều, khoản, điểm được giao trong luật, nghị quyết của Quốc hội và pháp lệnh của Ủy ban Thường vụ Quốc hội."
+      },
+      {
+        "key": "D",
+        "text": "Chủ tịch nước có quyền ban hành lệnh, quyết định và pháp lệnh để công bố luật hoặc quy định các vấn đề khẩn cấp về quốc phòng và an ninh quốc gia."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Theo Hiến pháp năm 2013 và Luật Ban hành văn bản quy phạm pháp luật, Chủ tịch nước chỉ có thẩm quyền ban hành lệnh và quyết định. Thẩm quyền ban hành pháp lệnh thuộc về Ủy ban Thường vụ Quốc hội, không thuộc về Chủ tịch nước.",
+    "optionExplanations": {
+      "A": "Khoản 1 Điều 70 Hiến pháp năm 2013 quy định Quốc hội là cơ quan duy nhất có quyền lập hiến và lập pháp.",
+      "B": "Điều 74 Hiến pháp năm 2013 quy định Ủy ban Thường vụ Quốc hội có quyền ra pháp lệnh về những vấn đề được Quốc hội giao và giải thích Hiến pháp, luật, pháp lệnh.",
+      "C": "Điều 100 Hiến pháp năm 2013 và Luật Ban hành văn bản quy phạm pháp luật ghi nhận Chính phủ ban hành nghị định để quy định chi tiết và tổ chức thi hành luật, pháp lệnh."
+    }
+  },
+  {
+    "prompt": "Khẳng định nào sau đây là duy nhất ĐÚNG về trình tự hình thành và cơ chế chịu trách nhiệm của các chức danh lãnh đạo nhà nước cấp cao theo Hiến pháp năm 2013?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chủ tịch nước, Thủ tướng Chính phủ, Chánh án Tòa án nhân dân tối cao và Viện trưởng Viện kiểm sát nhân dân tối cao đều do Quốc hội bầu, chịu trách nhiệm và báo cáo công tác trước Quốc hội."
+      },
+      {
+        "key": "B",
+        "text": "Chủ tịch nước trực tiếp bổ nhiệm, miễn nhiệm, cách chức Phó Thủ tướng Chính phủ, Bộ trưởng và Thủ trưởng cơ quan ngang bộ mà không cần sự phê chuẩn của Quốc hội."
+      },
+      {
+        "key": "C",
+        "text": "Viện trưởng Viện kiểm sát nhân dân tối cao chỉ chịu trách nhiệm và báo cáo công tác trước Chủ tịch nước trong suốt nhiệm kỳ công tác của mình."
+      },
+      {
+        "key": "D",
+        "text": "Thủ tướng Chính phủ không nhất thiết phải là đại biểu Quốc hội nhưng các Bộ trưởng và Thủ trưởng cơ quan ngang bộ bắt buộc phải là đại biểu Quốc hội."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo Điều 70, Điều 87, Điều 98, Điều 105 và Điều 108 Hiến pháp năm 2013, Quốc hội bầu Chủ tịch nước, Thủ tướng Chính phủ, Chánh án Tòa án nhân dân tối cao và Viện trưởng Viện kiểm sát nhân dân tối cao; các chức danh này đều chịu trách nhiệm và báo cáo công tác trước Quốc hội.",
+    "optionExplanations": {
+      "B": "Chủ tịch nước chỉ bổ nhiệm, miễn nhiệm, cách chức Phó Thủ tướng, Bộ trưởng và Thủ trưởng cơ quan ngang bộ căn cứ vào nghị quyết phê chuẩn của Quốc hội.",
+      "C": "Viện trưởng Viện kiểm sát nhân dân tối cao chịu trách nhiệm và báo cáo công tác trước Quốc hội; trong thời gian Quốc hội không họp mới báo cáo trước Ủy ban Thường vụ Quốc hội và Chủ tịch nước.",
+      "D": "Theo Hiến pháp năm 2013, Thủ tướng Chính phủ bắt buộc phải là đại biểu Quốc hội, còn các Bộ trưởng và Thủ trưởng cơ quan ngang bộ không bắt buộc phải là đại biểu Quốc hội."
+    }
+  },
+  {
+    "prompt": "Mệnh đề nào sau đây là ĐÚNG NHẤT khi phân biệt thẩm quyền xử lý văn bản quy phạm pháp luật trái pháp luật giữa Quốc hội và Ủy ban Thường vụ Quốc hội theo Hiến pháp năm 2013?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ủy ban Thường vụ Quốc hội có quyền bãi bỏ trực tiếp các nghị định của Chính phủ khi phát hiện nội dung trái với Hiến pháp, luật hoặc nghị quyết của Quốc hội."
+      },
+      {
+        "key": "B",
+        "text": "Quốc hội chỉ có quyền bãi bỏ văn bản của Chính phủ và Chủ tịch nước, không có quyền bãi bỏ văn bản do Ủy ban Thường vụ Quốc hội ban hành."
+      },
+      {
+        "key": "C",
+        "text": "Ủy ban Thường vụ Quốc hội có quyền sửa đổi trực tiếp các điều khoản của đạo luật đang có hiệu lực nếu nhận thấy không còn phù hợp với thực tiễn."
+      },
+      {
+        "key": "D",
+        "text": "Ủy ban Thường vụ Quốc hội chỉ có quyền đình chỉ việc thi hành văn bản của Chính phủ trái với luật của Quốc hội rồi trình Quốc hội bãi bỏ, nhưng có quyền bãi bỏ trực tiếp văn bản của Chính phủ trái với pháp lệnh của mình."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Khoản 4 Điều 74 Hiến pháp năm 2013 phân định rất tinh tế: đối với văn bản của Chính phủ, Thủ tướng Chính phủ, Tòa án nhân dân tối cao, Viện kiểm sát nhân dân tối cao trái với Hiến pháp, luật, nghị quyết của Quốc hội thì Ủy ban Thường vụ Quốc hội chỉ được đình chỉ thi hành và trình Quốc hội quyết định bãi bỏ tại kỳ họp gần nhất; còn nếu trái với pháp lệnh, nghị quyết của Ủy ban Thường vụ Quốc hội thì cơ quan này có quyền bãi bỏ trực tiếp.",
+    "optionExplanations": {
+      "A": "Ủy ban Thường vụ Quốc hội không có quyền tự mình bãi bỏ văn bản của Chính phủ trái với Hiến pháp hoặc luật của Quốc hội mà chỉ có quyền đình chỉ và trình Quốc hội bãi bỏ.",
+      "B": "Khoản 10 Điều 70 Hiến pháp năm 2013 quy định Quốc hội có quyền bãi bỏ văn bản của cả Ủy ban Thường vụ Quốc hội nếu trái với Hiến pháp, luật, nghị quyết của Quốc hội.",
+      "C": "Quyền làm luật và sửa đổi luật thuộc độc quyền của Quốc hội; Ủy ban Thường vụ Quốc hội không có quyền sửa đổi trực tiếp đạo luật."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là duy nhất SAI khi phân biệt thẩm quyền của tập thể Chính phủ và cá nhân Thủ tướng Chính phủ theo Hiến pháp năm 2013?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chính phủ ban hành nghị định để thực hiện chức năng hành pháp, trong khi Thủ tướng Chính phủ ban hành quyết định để lãnh đạo công tác của Chính phủ."
+      },
+      {
+        "key": "B",
+        "text": "Chính phủ có quyền trực tiếp bãi bỏ các nghị quyết của Hội đồng nhân dân cấp tỉnh khi phát hiện nội dung trái với Hiến pháp, luật và văn bản của cơ quan nhà nước cấp trên."
+      },
+      {
+        "key": "C",
+        "text": "Thủ tướng Chính phủ có quyền đình chỉ việc thi hành hoặc bãi bỏ văn bản của Bộ trưởng, Thủ trưởng cơ quan ngang bộ và Chủ tịch Ủy ban nhân dân cấp tỉnh trái với văn bản của cơ quan nhà nước cấp trên."
+      },
+      {
+        "key": "D",
+        "text": "Chính phủ chịu trách nhiệm trước Quốc hội và báo cáo công tác trước Quốc hội, Ủy ban Thường vụ Quốc hội và Chủ tịch nước."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Theo khoản 4 Điều 98 Hiến pháp năm 2013, Thủ tướng Chính phủ mới là chủ thể có quyền đình chỉ việc thi hành nghị quyết của Hội đồng nhân dân cấp tỉnh trái với Hiến pháp, luật và văn bản của cơ quan nhà nước cấp trên, đồng thời đề nghị Ủy ban Thường vụ Quốc hội bãi bỏ. Tập thể Chính phủ không có quyền trực tiếp bãi bỏ nghị quyết của Hội đồng nhân dân cấp tỉnh.",
+    "optionExplanations": {
+      "A": "Điều 100 Hiến pháp năm 2013 phân định rõ Chính phủ ban hành nghị định, còn Thủ tướng Chính phủ ban hành quyết định.",
+      "C": "Thẩm quyền đình chỉ hoặc bãi bỏ văn bản trái pháp luật của Bộ trưởng, Thủ trưởng cơ quan ngang bộ và Ủy ban nhân dân, Chủ tịch Ủy ban nhân dân cấp tỉnh thuộc về Thủ tướng Chính phủ theo Điều 98 Hiến pháp năm 2013.",
+      "D": "Điều 94 Hiến pháp năm 2013 khẳng định Chính phủ chịu trách nhiệm trước Quốc hội và báo cáo công tác trước Quốc hội, Ủy ban Thường vụ Quốc hội, Chủ tịch nước."
+    }
+  },
+  {
+    "prompt": "Khẳng định nào sau đây là duy nhất ĐÚNG về vị trí, chức năng và thẩm quyền ban hành văn bản quy phạm pháp luật của Tòa án nhân dân và Viện kiểm sát nhân dân theo Hiến pháp năm 2013?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Viện kiểm sát nhân dân cùng với Tòa án nhân dân đồng thời thực hiện quyền tư pháp và đều có quyền ra phán quyết cuối cùng về tội phạm trong tố tụng hình sự."
+      },
+      {
+        "key": "B",
+        "text": "Hội đồng Thẩm phán Tòa án nhân dân tối cao có thẩm quyền ban hành nghị quyết để bảo đảm áp dụng thống nhất pháp luật trong xét xử, còn Viện trưởng Viện kiểm sát nhân dân tối cao ban hành thông tư."
+      },
+      {
+        "key": "C",
+        "text": "Khi xét xử, Thẩm phán và Hội thẩm nhân dân phải tuân theo sự chỉ đạo nghiệp vụ của Chánh án Tòa án nhân dân cấp trên và ý kiến buộc tội của Viện kiểm sát cùng cấp."
+      },
+      {
+        "key": "D",
+        "text": "Viện kiểm sát nhân dân tối cao có quyền ban hành pháp lệnh quy định trình tự, thủ tục giải quyết các vụ án hành chính và vụ án dân sự trên toàn quốc."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Theo Luật Ban hành văn bản quy phạm pháp luật, Hội đồng Thẩm phán Tòa án nhân dân tối cao ban hành nghị quyết để hướng dẫn áp dụng thống nhất pháp luật trong xét xử, Chánh án Tòa án nhân dân tối cao và Viện trưởng Viện kiểm sát nhân dân tối cao ban hành thông tư trong phạm vi chức năng, nhiệm vụ của mình.",
+    "optionExplanations": {
+      "A": "Theo Điều 102 Hiến pháp năm 2013, chỉ Tòa án nhân dân mới là cơ quan xét xử và thực hiện quyền tư pháp; Viện kiểm sát nhân dân thực hành quyền công tố và kiểm sát hoạt động tư pháp.",
+      "C": "Điều 103 Hiến pháp năm 2013 bảo đảm nguyên tắc Thẩm phán, Hội thẩm xét xử độc lập và chỉ tuân theo pháp luật, nghiêm cấm mọi sự can thiệp vào việc xét xử.",
+      "D": "Quyền ban hành pháp lệnh chỉ thuộc về Ủy ban Thường vụ Quốc hội, không thuộc về Viện kiểm sát nhân dân tối cao."
+    }
+  },
+  {
+    "prompt": "Mệnh đề nào sau đây là duy nhất SAI khi phân tích mối quan hệ giữa Hội đồng nhân dân và Ủy ban nhân dân trong hệ thống chính quyền địa phương ở Việt Nam?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hội đồng nhân dân do nhân dân địa phương bầu ra, là cơ quan quyền lực nhà nước ở địa phương, đại diện cho ý chí, nguyện vọng và quyền làm chủ của Nhân dân."
+      },
+      {
+        "key": "B",
+        "text": "Ủy ban nhân dân do Hội đồng nhân dân cùng cấp bầu ra, là cơ quan chấp hành của Hội đồng nhân dân và là cơ quan hành chính nhà nước ở địa phương."
+      },
+      {
+        "key": "C",
+        "text": "Hội đồng nhân dân và Ủy ban nhân dân cùng cấp đều có quyền ban hành nghị quyết quy phạm pháp luật và quyết định quy phạm pháp luật để quản lý địa phương."
+      },
+      {
+        "key": "D",
+        "text": "Ủy ban nhân dân chịu trách nhiệm trước Hội đồng nhân dân cùng cấp và cơ quan hành chính nhà nước cấp trên theo nguyên tắc song trùng trực thuộc."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Trong hệ thống văn bản quy phạm pháp luật, Hội đồng nhân dân ban hành nghị quyết, còn Ủy ban nhân dân ban hành quyết định. Ủy ban nhân dân không có thẩm quyền ban hành nghị quyết quy phạm pháp luật và Hội đồng nhân dân cũng không ban hành quyết định quy phạm pháp luật.",
+    "optionExplanations": {
+      "A": "Điều 113 Hiến pháp năm 2013 định nghĩa chính xác Hội đồng nhân dân là cơ quan quyền lực nhà nước ở địa phương do nhân dân địa phương bầu ra.",
+      "B": "Điều 114 Hiến pháp năm 2013 xác định rõ hai tư cách của Ủy ban nhân dân là cơ quan chấp hành của Hội đồng nhân dân và cơ quan hành chính nhà nước ở địa phương.",
+      "D": "Cơ chế chịu trách nhiệm hai chiều trước Hội đồng nhân dân cùng cấp và cơ quan hành chính cấp trên là biểu hiện đặc trưng của nguyên tắc song trùng trực thuộc."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là ĐÚNG NHẤT về cơ chế kiểm soát quyền lực giữa các cơ quan nhà nước ở trung ương theo Hiến pháp năm 2013?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quyền lực nhà nước được kiểm soát thông qua cơ chế giám sát tối cao của Quốc hội, quyền đề nghị xem xét lại pháp lệnh của Chủ tịch nước và sự độc lập xét xử của Tòa án nhân dân."
+      },
+      {
+        "key": "B",
+        "text": "Quốc hội kiểm soát tuyệt đối mọi hoạt động của Chính phủ và Tòa án nhân dân, bao gồm cả quyền trực tiếp sửa đổi bản án đã có hiệu lực pháp luật của Tòa án nhân dân tối cao."
+      },
+      {
+        "key": "C",
+        "text": "Chính phủ có quyền giải tán Quốc hội trước thời hạn nếu Quốc hội không thông qua dự toán ngân sách nhà nước hoặc chương trình lập pháp do Chính phủ trình."
+      },
+      {
+        "key": "D",
+        "text": "Tòa án nhân dân tối cao có quyền tuyên bố một đạo luật do Quốc hội ban hành là vi hiến và vô hiệu hóa hiệu lực áp dụng của đạo luật đó ngay lập tức."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Tại Việt Nam, cơ chế kiểm soát quyền lực được thiết kế phù hợp với nguyên tắc quyền lực nhà nước thống nhất: Quốc hội giám sát tối cao Chính phủ, Tòa án, Viện kiểm sát; Chủ tịch nước có quyền đề nghị Ủy ban Thường vụ Quốc hội xem xét lại pháp lệnh; Tòa án nhân dân xét xử độc lập, có thẩm quyền giải quyết khiếu kiện hành chính đối với quyết định của cơ quan hành chính.",
+    "optionExplanations": {
+      "B": "Quốc hội thực hiện giám sát tối cao nhưng không can thiệp vào hoạt động xét xử cụ thể và không có quyền trực tiếp sửa đổi bản án của Tòa án nhân dân tối cao.",
+      "C": "Trong bộ máy nhà nước Việt Nam, Chính phủ là cơ quan chấp hành của Quốc hội nên không có quyền giải tán Quốc hội.",
+      "D": "Hiến pháp năm 2013 không trao cho Tòa án nhân dân tối cao thẩm quyền tài phán hiến pháp để tuyên bố đạo luật của Quốc hội vi hiến."
+    }
+  },
+  {
+    "prompt": "Khẳng định nào sau đây là duy nhất SAI về vị trí và thẩm quyền của Chủ tịch nước Cộng hòa xã hội chủ nghĩa Việt Nam theo Hiến pháp năm 2013?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chủ tịch nước có quyền phủ quyết tuyệt đối đối với mọi đạo luật do Quốc hội thông qua nếu xét thấy nội dung đạo luật chưa phù hợp với đường lối đối ngoại."
+      },
+      {
+        "key": "B",
+        "text": "Chủ tịch nước là người đứng đầu Nhà nước, thay mặt nước Cộng hòa xã hội chủ nghĩa Việt Nam về đối nội và đối ngoại, do Quốc hội bầu trong số đại biểu Quốc hội."
+      },
+      {
+        "key": "C",
+        "text": "Chủ tịch nước có quyền tham dự phiên họp của Chính phủ và yêu cầu Chính phủ họp bàn về vấn đề mà Chủ tịch nước xét thấy cần thiết để thực hiện nhiệm vụ, quyền hạn của mình."
+      },
+      {
+        "key": "D",
+        "text": "Chủ tịch nước có quyền đề nghị Quốc hội bầu, miễn nhiệm, bãi nhiệm Phó Chủ tịch nước, Thủ tướng Chính phủ, Chánh án Tòa án nhân dân tối cao và Viện trưởng Viện kiểm sát nhân dân tối cao."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo Điều 88 Hiến pháp năm 2013, Chủ tịch nước có nghĩa vụ công bố Hiến pháp, luật và không có quyền phủ quyết đối với luật đã được Quốc hội thông qua. Chủ tịch nước chỉ có quyền đề nghị Ủy ban Thường vụ Quốc hội xem xét lại pháp lệnh trong thời hạn mười ngày kể từ ngày pháp lệnh được thông qua.",
+    "optionExplanations": {
+      "B": "Điều 86 và Điều 87 Hiến pháp năm 2013 quy định rõ vị trí nguyên thủ quốc gia của Chủ tịch nước và điều kiện bắt buộc phải là đại biểu Quốc hội.",
+      "C": "Điều 90 Hiến pháp năm 2013 trao cho Chủ tịch nước quyền tham dự phiên họp của Chính phủ và quyền yêu cầu Chính phủ họp bàn những vấn đề cần thiết.",
+      "D": "Khoản 2 và khoản 3 Điều 88 Hiến pháp năm 2013 quy định thẩm quyền của Chủ tịch nước trong việc đề nghị Quốc hội bầu, miễn nhiệm, bãi nhiệm các chức danh chủ chốt này."
+    }
+  },
+  {
+    "prompt": "Mệnh đề nào sau đây là duy nhất ĐÚNG về thẩm quyền ban hành văn bản quy phạm pháp luật của các chủ thể đặc thù ở trung ương theo pháp luật Việt Nam hiện hành?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bộ trưởng và Thủ trưởng cơ quan thuộc Chính phủ đều có thẩm quyền ban hành thông tư để quy định chi tiết việc thực hiện các nghị định của Chính phủ."
+      },
+      {
+        "key": "B",
+        "text": "Chánh án Tòa án nhân dân tối cao chỉ được ban hành quyết định hành chính nội bộ, không có thẩm quyền ban hành thông tư quy phạm pháp luật."
+      },
+      {
+        "key": "C",
+        "text": "Tổng Kiểm toán nhà nước ban hành nghị định và thông tư để hướng dẫn hoạt động kiểm toán tài chính công và tài sản công trên phạm vi cả nước."
+      },
+      {
+        "key": "D",
+        "text": "Chánh án Tòa án nhân dân tối cao, Viện trưởng Viện kiểm sát nhân dân tối cao, Tổng Kiểm toán nhà nước và Bộ trưởng có thể phối hợp ban hành thông tư liên tịch trong những trường hợp luật định."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Theo Luật Ban hành văn bản quy phạm pháp luật, Chánh án Tòa án nhân dân tối cao, Viện trưởng Viện kiểm sát nhân dân tối cao, Tổng Kiểm toán nhà nước, Bộ trưởng và Thủ trưởng cơ quan ngang bộ được phối hợp ban hành thông tư liên tịch để quy định về việc phối hợp trong thực hiện trình tự, thủ tục tố tụng hoặc phòng, chống tham nhũng theo quy định của luật.",
+    "optionExplanations": {
+      "A": "Chỉ Bộ trưởng và Thủ trưởng cơ quan ngang bộ mới có quyền ban hành thông tư; Thủ trưởng cơ quan thuộc Chính phủ không có thẩm quyền ban hành văn bản quy phạm pháp luật.",
+      "B": "Chánh án Tòa án nhân dân tối cao là một trong những chủ thể có thẩm quyền ban hành thông tư quy phạm pháp luật theo quy định hiện hành.",
+      "C": "Tổng Kiểm toán nhà nước ban hành quyết định quy phạm pháp luật, không có thẩm quyền ban hành nghị định hay thông tư."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là duy nhất SAI khi so sánh cơ chế tổ chức bộ máy nhà nước của Việt Nam theo Hiến pháp năm 2013 với chính thể cộng hòa đại nghị?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Trong cả hai mô hình, cơ quan lập pháp đều có vai trò trung tâm trong việc thành lập hoặc phê chuẩn thành viên của cơ quan hành pháp cấp cao nhất."
+      },
+      {
+        "key": "B",
+        "text": "Giống như thủ tướng trong chính thể cộng hòa đại nghị, Thủ tướng Chính phủ Việt Nam có quyền đề nghị Chủ tịch nước giải tán Quốc hội khi Quốc hội bỏ phiếu bất tín nhiệm Chính phủ."
+      },
+      {
+        "key": "C",
+        "text": "Khác với chế độ đa đảng phổ biến trong cộng hòa đại nghị, bộ máy nhà nước Việt Nam đặt dưới sự lãnh đạo của một chính đảng duy nhất là Đảng Cộng sản Việt Nam."
+      },
+      {
+        "key": "D",
+        "text": "Trong cộng hòa đại nghị, nguyên thủ quốc gia thường không chịu trách nhiệm chính trị trước nghị viện, còn ở Việt Nam Chủ tịch nước chịu trách nhiệm và báo cáo công tác trước Quốc hội."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Ở Việt Nam, Quốc hội là cơ quan quyền lực nhà nước cao nhất; không một cá nhân hay cơ quan nào trong nhánh hành pháp, kể cả Thủ tướng Chính phủ hay Chủ tịch nước, có quyền giải tán Quốc hội trước thời hạn. Ngược lại, trong cộng hòa đại nghị, thủ tướng thường có thể đề nghị nguyên thủ quốc gia giải tán hạ viện.",
+    "optionExplanations": {
+      "A": "Cả Quốc hội Việt Nam và nghị viện trong cộng hòa đại nghị đều giữ vai trò quyết định hoặc phê chuẩn sự hình thành của chính phủ.",
+      "C": "Điều 4 Hiến pháp năm 2013 khẳng định vai trò lãnh đạo Nhà nước và xã hội của Đảng Cộng sản Việt Nam, tạo nên sự khác biệt căn bản với chế độ đa đảng ở nhiều nước cộng hòa đại nghị.",
+      "D": "Ở Việt Nam, Chủ tịch nước do Quốc hội bầu và phải chịu trách nhiệm, báo cáo công tác trước Quốc hội theo Điều 87 Hiến pháp năm 2013."
+    }
+  },
+  {
+    "prompt": "Khẳng định nào sau đây là duy nhất ĐÚNG về sự phân công thẩm quyền giữa Quốc hội, Ủy ban Thường vụ Quốc hội và Chủ tịch nước trong các tình huống đặc biệt theo Hiến pháp năm 2013?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quốc hội quyết định đại xá và quyết định tình trạng chiến tranh, trong khi Chủ tịch nước quyết định đặc xá và căn cứ vào nghị quyết để công bố tình trạng chiến tranh hoặc tình trạng khẩn cấp."
+      },
+      {
+        "key": "B",
+        "text": "Chủ tịch nước có toàn quyền tự mình quyết định đại xá cho phạm nhân nhân các ngày lễ lớn và tự mình quyết định tuyên bố tình trạng chiến tranh khi có xung đột vũ trang."
+      },
+      {
+        "key": "C",
+        "text": "Ủy ban Thường vụ Quốc hội là cơ quan duy nhất có quyền quyết định đặc xá cho người bị kết án phạt tù có thời hạn hoặc tù chung thân đang chấp hành án."
+      },
+      {
+        "key": "D",
+        "text": "Khi Quốc hội không thể họp được vì thiên tai hoặc dịch bệnh, Chính phủ có quyền thay mặt Quốc hội quyết định ban bố tình trạng khẩn cấp trên phạm vi cả nước."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Hiến pháp năm 2013 phân định rành mạch: Quốc hội quyết định đại xá (khoản 11 Điều 70) và quyết định tình trạng chiến tranh (khoản 13 Điều 70); còn Chủ tịch nước quyết định đặc xá (khoản 3 Điều 88) và căn cứ vào nghị quyết của Quốc hội hoặc Ủy ban Thường vụ Quốc hội để công bố tình trạng chiến tranh hoặc tình trạng khẩn cấp (khoản 5 Điều 88).",
+    "optionExplanations": {
+      "B": "Chủ tịch nước không có quyền tự mình quyết định đại xá hay tự mình quyết định tình trạng chiến tranh mà những thẩm quyền quyết định này thuộc về Quốc hội.",
+      "C": "Thẩm quyền quyết định đặc xá thuộc về Chủ tịch nước, không thuộc về Ủy ban Thường vụ Quốc hội.",
+      "D": "Quyết định ban bố tình trạng khẩn cấp thuộc thẩm quyền của Ủy ban Thường vụ Quốc hội; nếu Ủy ban Thường vụ Quốc hội không thể họp được thì Chủ tịch nước công bố tình trạng khẩn cấp."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là ĐÚNG NHẤT khi phân tích mối quan hệ giữa hình thức chính thể và hình thức cấu trúc nhà nước trên thực tiễn thế giới?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mọi quốc gia theo chính thể quân chủ hạn chế đều bắt buộc phải có hình thức cấu trúc nhà nước đơn nhất để bảo toàn ngôi vị thế tập của nhà vua."
+      },
+      {
+        "key": "B",
+        "text": "Chính thể cộng hòa tổng thống chỉ có thể tồn tại trong các quốc gia có hình thức cấu trúc nhà nước liên bang như Hợp chúng quốc Hoa Kỳ."
+      },
+      {
+        "key": "C",
+        "text": "Hình thức chính thể và hình thức cấu trúc nhà nước là hai phương diện độc lập tương đối, nên một quốc gia quân chủ lập hiến vẫn có thể tổ chức theo cấu trúc nhà nước liên bang."
+      },
+      {
+        "key": "D",
+        "text": "Nhà nước xã hội chủ nghĩa Việt Nam có hình thức chính thể cộng hòa đại nghị kết hợp với cấu trúc nhà nước đơn nhất có phân quyền địa phương như mô hình liên bang."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Hình thức chính thể phản ánh cách thức tổ chức và phân bổ quyền lực nhà nước tối cao ở trung ương, còn hình thức cấu trúc phản ánh sự phân chia lãnh thổ và quan hệ giữa trung ương với địa phương. Thực tiễn cho thấy nhiều nước quân chủ lập hiến lại có cấu trúc liên bang như Ca-na-đa, Ô-xtrây-li-a hay Ma-lai-xi-a.",
+    "optionExplanations": {
+      "A": "Thực tiễn có nhiều quốc gia quân chủ lập hiến tổ chức theo cấu trúc liên bang chứ không bắt buộc phải là nhà nước đơn nhất.",
+      "B": "Nhiều quốc gia đơn nhất như Hàn Quốc, Phi-líp-pin hay In-đô-nê-xi-a vẫn lựa chọn chính thể cộng hòa tổng thống.",
+      "D": "Việt Nam tổ chức theo chính thể cộng hòa xã hội chủ nghĩa (dân chủ nhân dân) và cấu trúc đơn nhất, không phải cộng hòa đại nghị hay phân quyền kiểu liên bang."
+    }
+  },
+  {
+    "prompt": "Mệnh đề nào sau đây là duy nhất SAI về quyền chất vấn và cơ chế giám sát trong bộ máy nhà nước Việt Nam theo Hiến pháp năm 2013?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đại biểu Quốc hội có quyền chất vấn Chủ tịch nước, Chủ tịch Quốc hội, Thủ tướng Chính phủ, Bộ trưởng, Chánh án Tòa án nhân dân tối cao và Viện trưởng Viện kiểm sát nhân dân tối cao."
+      },
+      {
+        "key": "B",
+        "text": "Đại biểu Hội đồng nhân dân có quyền chất vấn Chủ tịch Ủy ban nhân dân, các thành viên khác của Ủy ban nhân dân, Chánh án Tòa án nhân dân và Viện trưởng Viện kiểm sát nhân dân cùng cấp."
+      },
+      {
+        "key": "C",
+        "text": "Quốc hội thực hiện quyền giám sát tối cao đối với việc tuân theo Hiến pháp, luật và nghị quyết của Quốc hội trên phạm vi toàn quốc."
+      },
+      {
+        "key": "D",
+        "text": "Chỉ đại biểu Quốc hội mới có quyền chất vấn, còn đại biểu Hội đồng nhân dân không có quyền chất vấn Chánh án Tòa án nhân dân và Viện trưởng Viện kiểm sát nhân dân cùng cấp."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Khoản 2 Điều 115 Hiến pháp năm 2013 quy định rõ đại biểu Hội đồng nhân dân có quyền chất vấn Chủ tịch Ủy ban nhân dân, các thành viên khác của Ủy ban nhân dân, Chánh án Tòa án nhân dân, Viện trưởng Viện kiểm sát nhân dân và Thủ trưởng cơ quan thuộc Ủy ban nhân dân cùng cấp.",
+    "optionExplanations": {
+      "A": "Khoản 1 Điều 80 Hiến pháp năm 2013 ghi nhận đầy đủ danh sách các chức danh cấp cao mà đại biểu Quốc hội có quyền chất vấn.",
+      "B": "Quyền chất vấn của đại biểu Hội đồng nhân dân đối với lãnh đạo Ủy ban nhân dân, Tòa án nhân dân và Viện kiểm sát nhân dân cùng cấp được Hiến pháp năm 2013 bảo đảm trực tiếp.",
+      "C": "Khoản 2 Điều 70 Hiến pháp năm 2013 trao cho Quốc hội quyền giám sát tối cao việc tuân theo Hiến pháp, luật và nghị quyết của Quốc hội."
+    }
+  },
+  {
+    "prompt": "Khẳng định nào sau đây là duy nhất ĐÚNG về thứ bậc hiệu lực pháp lý của các loại văn bản quy phạm pháp luật trong hệ thống pháp luật Việt Nam?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nghị định của Chính phủ có hiệu lực pháp lý cao hơn pháp lệnh của Ủy ban Thường vụ Quốc hội vì Chính phủ là cơ quan hành chính nhà nước cao nhất."
+      },
+      {
+        "key": "B",
+        "text": "Hiến pháp là luật cơ bản, có hiệu lực pháp lý cao nhất; mọi văn bản quy phạm pháp luật khác từ luật, pháp lệnh đến nghị định, thông tư đều không được trái với Hiến pháp."
+      },
+      {
+        "key": "C",
+        "text": "Quyết định của Thủ tướng Chính phủ có hiệu lực pháp lý cao hơn lệnh của Chủ tịch nước trong mọi lĩnh vực quản lý hành chính nhà nước."
+      },
+      {
+        "key": "D",
+        "text": "Nghị quyết của Hội đồng nhân dân cấp tỉnh có giá trị pháp lý ngang bằng với thông tư của Bộ trưởng nếu cùng điều chỉnh một vấn đề tại địa phương."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Điều 119 Hiến pháp năm 2013 khẳng định Hiến pháp là luật cơ bản của nước Cộng hòa xã hội chủ nghĩa Việt Nam, có hiệu lực pháp lý cao nhất; mọi văn bản khác phải phù hợp với Hiến pháp và mọi hành vi vi phạm Hiến pháp đều bị xử lý.",
+    "optionExplanations": {
+      "A": "Pháp lệnh của Ủy ban Thường vụ Quốc hội là văn bản do cơ quan thường trực của Quốc hội ban hành nên có hiệu lực pháp lý cao hơn nghị định của Chính phủ.",
+      "C": "Trong hệ thống thứ bậc văn bản quy phạm pháp luật, lệnh và quyết định của Chủ tịch nước xếp ở bậc trên so với nghị định của Chính phủ và quyết định của Thủ tướng Chính phủ.",
+      "D": "Thông tư của Bộ trưởng là văn bản quy phạm pháp luật của cơ quan nhà nước ở trung ương nên có hiệu lực pháp lý cao hơn nghị quyết của Hội đồng nhân dân cấp tỉnh."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là duy nhất ĐÚNG khi so sánh hệ thống cơ quan nhà nước ở địa phương tại Việt Nam với các bang trong nhà nước liên bang?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Các tỉnh và thành phố trực thuộc trung ương ở Việt Nam cũng có quyền ban hành hiến pháp riêng và tổ chức hệ thống tòa án độc lập hoàn toàn như các bang trong nhà nước liên bang."
+      },
+      {
+        "key": "B",
+        "text": "Chủ tịch Ủy ban nhân dân cấp tỉnh ở Việt Nam do nhân dân trong tỉnh trực tiếp bầu ra theo phổ thông đầu phiếu, tương tự như thống đốc bang ở nhiều nhà nước liên bang."
+      },
+      {
+        "key": "C",
+        "text": "Tòa án nhân dân cấp tỉnh ở Việt Nam nằm trong một hệ thống Tòa án nhân dân thống nhất toàn quốc, còn mỗi bang trong nhà nước liên bang thường có hệ thống tòa án riêng của bang."
+      },
+      {
+        "key": "D",
+        "text": "Hội đồng nhân dân cấp tỉnh ở Việt Nam có thẩm quyền ban hành các đạo luật hình sự và dân sự áp dụng riêng trong phạm vi địa giới hành chính của tỉnh."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Do Việt Nam là nhà nước đơn nhất, hệ thống Tòa án nhân dân được tổ chức thống nhất từ Tòa án nhân dân tối cao đến các Tòa án nhân dân địa phương. Ngược lại, trong nhà nước liên bang, bên cạnh hệ thống tòa án liên bang còn có hệ thống tòa án riêng của từng bang thành viên.",
+    "optionExplanations": {
+      "A": "Các tỉnh và thành phố trực thuộc trung ương ở Việt Nam không có hiến pháp riêng và không được tổ chức hệ thống tòa án độc lập tách rời trung ương.",
+      "B": "Chủ tịch Ủy ban nhân dân cấp tỉnh ở Việt Nam do Hội đồng nhân dân cấp tỉnh bầu ra và được Thủ tướng Chính phủ phê chuẩn, không do nhân dân trực tiếp bầu.",
+      "D": "Hội đồng nhân dân cấp tỉnh chỉ được ban hành nghị quyết phù hợp với luật của Quốc hội và văn bản cấp trên, không có quyền ban hành đạo luật hình sự hay dân sự."
+    }
+  },
+  {
+    "prompt": "Mệnh đề nào sau đây là ĐÚNG NHẤT khi phân biệt văn bản quy phạm pháp luật có tên gọi là quyết định do các chủ thể khác nhau ban hành ở Việt Nam?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mọi quyết định do Thủ tướng Chính phủ và Chủ tịch Ủy ban nhân dân cấp tỉnh ban hành đều là văn bản quy phạm pháp luật có hiệu lực áp dụng chung."
+      },
+      {
+        "key": "B",
+        "text": "Tổng Kiểm toán nhà nước không thuộc hệ thống cơ quan hành pháp nên không có thẩm quyền ban hành quyết định quy phạm pháp luật."
+      },
+      {
+        "key": "C",
+        "text": "Quyết định của Chủ tịch nước chỉ dùng để bổ nhiệm cán bộ và tặng thưởng huân chương, hoàn toàn không bao giờ mang tính quy phạm pháp luật."
+      },
+      {
+        "key": "D",
+        "text": "Trong hệ thống văn bản quy phạm pháp luật Việt Nam, thẩm quyền ban hành quyết định thuộc về Chủ tịch nước, Thủ tướng Chính phủ, Tổng Kiểm toán nhà nước và Ủy ban nhân dân các cấp."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Theo Luật Ban hành văn bản quy phạm pháp luật, có bốn nhóm chủ thể có thẩm quyền ban hành văn bản quy phạm pháp luật mang tên gọi quyết định gồm: Chủ tịch nước, Thủ tướng Chính phủ, Tổng Kiểm toán nhà nước và tập thể Ủy ban nhân dân các cấp (tỉnh, huyện, xã).",
+    "optionExplanations": {
+      "A": "Chủ tịch Ủy ban nhân dân cấp tỉnh với tư cách cá nhân không có thẩm quyền ban hành quyết định quy phạm pháp luật; chỉ tập thể Ủy ban nhân dân mới có thẩm quyền này.",
+      "B": "Tổng Kiểm toán nhà nước được Luật Ban hành văn bản quy phạm pháp luật trao thẩm quyền ban hành quyết định quy phạm pháp luật trong lĩnh vực kiểm toán nhà nước.",
+      "C": "Bên cạnh các quyết định cá biệt về nhân sự hay khen thưởng, Chủ tịch nước vẫn có thẩm quyền ban hành quyết định chứa quy phạm pháp luật theo luật định."
+    }
+  },
+  {
+    "prompt": "Khẳng định nào sau đây là duy nhất SAI về mối quan hệ giữa Tòa án nhân dân, Viện kiểm sát nhân dân ở địa phương với Hội đồng nhân dân cùng cấp và cơ quan cấp trên theo Hiến pháp năm 2013?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chánh án Tòa án nhân dân và Viện trưởng Viện kiểm sát nhân dân địa phương phải báo cáo công tác trước Hội đồng nhân dân cùng cấp và trả lời chất vấn của đại biểu Hội đồng nhân dân."
+      },
+      {
+        "key": "B",
+        "text": "Viện kiểm sát nhân dân các cấp hoạt động theo nguyên tắc tập trung thống nhất lãnh đạo trong ngành, đặt dưới sự lãnh đạo của Viện trưởng Viện kiểm sát nhân dân tối cao."
+      },
+      {
+        "key": "C",
+        "text": "Chánh án Tòa án nhân dân và Viện trưởng Viện kiểm sát nhân dân cấp tỉnh do Hội đồng nhân dân cấp tỉnh bầu ra và có thể bị Hội đồng nhân dân cấp tỉnh miễn nhiệm."
+      },
+      {
+        "key": "D",
+        "text": "Tòa án nhân dân cấp tỉnh chịu sự giám sát của Hội đồng nhân dân cùng cấp nhưng vẫn bảo đảm nguyên tắc Thẩm phán và Hội thẩm xét xử độc lập, chỉ tuân theo pháp luật."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Chánh án Tòa án nhân dân cấp tỉnh do Chánh án Tòa án nhân dân tối cao bổ nhiệm, miễn nhiệm, cách chức; Viện trưởng Viện kiểm sát nhân dân cấp tỉnh do Viện trưởng Viện kiểm sát nhân dân tối cao bổ nhiệm, miễn nhiệm, cách chức. Hội đồng nhân dân cấp tỉnh không bầu và không có quyền miễn nhiệm hai chức danh này.",
+    "optionExplanations": {
+      "A": "Hiến pháp năm 2013 và Luật Tổ chức chính quyền địa phương quy định Chánh án Tòa án nhân dân và Viện trưởng Viện kiểm sát nhân dân địa phương phải báo cáo công tác và trả lời chất vấn trước Hội đồng nhân dân cùng cấp.",
+      "B": "Điều 109 Hiến pháp năm 2013 khẳng định Viện kiểm sát nhân dân do Viện trưởng lãnh đạo, Viện trưởng cấp dưới chịu sự lãnh đạo của Viện trưởng cấp trên và thống nhất dưới sự lãnh đạo của Viện trưởng Viện kiểm sát nhân dân tối cao.",
+      "D": "Hoạt động giám sát của Hội đồng nhân dân cùng cấp đối với Tòa án nhân dân cấp tỉnh luôn phải tôn trọng nguyên tắc độc lập xét xử được ghi nhận tại Điều 103 Hiến pháp năm 2013."
+    }
+  }
+]

@@ -1,0 +1,562 @@
+[
+  {
+    "prompt": "Nhận định nào sau đây là DUY NHẤT SAI về thời điểm có hiệu lực của văn bản quy phạm pháp luật theo quy định của Luật Ban hành văn bản quy phạm pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Thời điểm có hiệu lực của toàn bộ hoặc một phần văn bản quy phạm pháp luật được quy định tại văn bản đó nhưng không sớm hơn bốn mươi lăm ngày kể từ ngày thông qua hoặc ký ban hành đối với văn bản của cơ quan nhà nước ở trung ương."
+      },
+      {
+        "key": "B",
+        "text": "Thời điểm có hiệu lực của văn bản quy phạm pháp luật của Hội đồng nhân dân và Ủy ban nhân dân cấp tỉnh được quy định không sớm hơn mười ngày kể từ ngày thông qua hoặc ký ban hành theo trình tự thông thường."
+      },
+      {
+        "key": "C",
+        "text": "Thời điểm có hiệu lực của văn bản quy phạm pháp luật của Hội đồng nhân dân và Ủy ban nhân dân cấp huyện, cấp xã được tính không sớm hơn bảy ngày kể từ ngày văn bản đó được đăng trên Công báo của tỉnh."
+      },
+      {
+        "key": "D",
+        "text": "Văn bản quy phạm pháp luật được ban hành theo trình tự, thủ tục rút gọn có thể có hiệu lực ngay kể từ ngày thông qua hoặc ký ban hành mà không phải chờ hết khoảng thời gian tối thiểu theo thủ tục thông thường."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Theo Luật Ban hành văn bản quy phạm pháp luật, thời điểm có hiệu lực của văn bản quy phạm pháp luật của Hội đồng nhân dân, Ủy ban nhân dân cấp huyện và cấp xã không sớm hơn bảy ngày kể từ ngày thông qua hoặc ký ban hành, không phải tính từ ngày đăng trên Công báo của tỉnh.",
+    "optionExplanations": {
+      "A": "Mệnh đề này phản ánh chính xác mốc thời gian tối thiểu bốn mươi lăm ngày kể từ ngày thông qua hoặc ký ban hành đối với văn bản quy phạm pháp luật của cơ quan nhà nước ở trung ương.",
+      "B": "Mệnh đề này nêu đúng quy định về khoảng thời gian tối thiểu mười ngày kể từ ngày thông qua hoặc ký ban hành đối với văn bản quy phạm pháp luật ở cấp tỉnh.",
+      "D": "Mệnh đề này đúng với ngoại lệ dành cho văn bản quy phạm pháp luật ban hành theo trình tự, thủ tục rút gọn nhằm đáp ứng yêu cầu cấp bách trong quản lý nhà nước."
+    }
+  },
+  {
+    "prompt": "Mệnh đề nào sau đây là DUY NHẤT ĐÚNG về thời điểm có hiệu lực của văn bản quy phạm pháp luật ban hành theo trình tự, thủ tục rút gọn?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mọi văn bản quy phạm pháp luật ban hành theo trình tự, thủ tục rút gọn đều bắt buộc có hiệu lực kể từ ngày thông qua hoặc ký ban hành mà cơ quan ban hành không được quyền ấn định một ngày có hiệu lực muộn hơn."
+      },
+      {
+        "key": "B",
+        "text": "Văn bản quy phạm pháp luật ban hành theo trình tự, thủ tục rút gọn có thể có hiệu lực kể từ ngày thông qua hoặc ký ban hành, đồng thời phải được đăng ngay trên cổng thông tin điện tử của cơ quan ban hành và đưa tin trên phương tiện thông tin đại chúng."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ văn bản quy phạm pháp luật của cơ quan nhà nước ở trung ương ban hành theo trình tự, thủ tục rút gọn mới được phép có hiệu lực kể từ ngày thông qua hoặc ký ban hành, còn văn bản của chính quyền địa phương vẫn phải chờ đủ bảy hoặc mười ngày."
+      },
+      {
+        "key": "D",
+        "text": "Văn bản quy phạm pháp luật ban hành theo trình tự, thủ tục rút gọn được phép có hiệu lực trước ngày thông qua hoặc ký ban hành trong mọi trường hợp để bảo đảm kịp thời giải quyết tình huống khẩn cấp ở địa phương."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Luật Ban hành văn bản quy phạm pháp luật quy định văn bản ban hành theo trình tự, thủ tục rút gọn có thể có hiệu lực kể từ ngày thông qua hoặc ký ban hành nhằm xử lý kịp thời tình huống cấp bách, nhưng bắt buộc phải công khai ngay trên cổng thông tin điện tử của cơ quan ban hành và đưa tin trên phương tiện thông tin đại chúng để người dân biết và thực hiện.",
+    "optionExplanations": {
+      "A": "Pháp luật quy định văn bản rút gọn có thể có hiệu lực từ ngày thông qua hoặc ký ban hành chứ không bắt buộc tuyệt đối, cơ quan ban hành vẫn có thể xác định ngày có hiệu lực cụ thể sau đó.",
+      "C": "Trình tự, thủ tục rút gọn và cơ chế có hiệu lực kể từ ngày thông qua hoặc ký ban hành được áp dụng cho cả cơ quan trung ương lẫn Hội đồng nhân dân, Ủy ban nhân dân khi đáp ứng đủ điều kiện luật định.",
+      "D": "Cơ chế có hiệu lực từ ngày thông qua hoặc ký ban hành khác với hiệu lực trở về trước, và văn bản của chính quyền địa phương bị cấm tuyệt đối việc quy định hiệu lực trở về trước."
+    }
+  },
+  {
+    "prompt": "Khẳng định nào sau đây là ĐÚNG NHẤT về mối liên hệ giữa việc đăng Công báo và thời điểm có hiệu lực của văn bản quy phạm pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Văn bản quy phạm pháp luật của cơ quan nhà nước ở trung ương chỉ phát sinh hiệu lực pháp luật sau khi được đăng tải chính thức trên Công báo, bất kể ngày thông qua hoặc ngày ký ban hành là ngày nào."
+      },
+      {
+        "key": "B",
+        "text": "Văn bản quy phạm pháp luật của cơ quan nhà nước ở trung ương phải được đăng Công báo nước Cộng hòa xã hội chủ nghĩa Việt Nam, trừ trường hợp văn bản có nội dung thuộc bí mật nhà nước, nhằm bảo đảm tính công khai, minh bạch."
+      },
+      {
+        "key": "C",
+        "text": "Mọi văn bản quy phạm pháp luật từ trung ương đến cấp xã đều phải được đăng trên Công báo nước Cộng hòa xã hội chủ nghĩa Việt Nam trong thời hạn chậm nhất mười lăm ngày kể từ ngày ký ban hành."
+      },
+      {
+        "key": "D",
+        "text": "Nếu một văn bản quy phạm pháp luật được ban hành theo trình tự thông thường nhưng bị đăng Công báo chậm quá bốn mươi lăm ngày thì văn bản đó đương nhiên mất hiệu lực pháp luật mà không cần bãi bỏ."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Theo Luật Ban hành văn bản quy phạm pháp luật, văn bản quy phạm pháp luật của các cơ quan nhà nước ở trung ương phải được đăng Công báo nước Cộng hòa xã hội chủ nghĩa Việt Nam, ngoại trừ trường hợp văn bản có nội dung thuộc bí mật nhà nước. Đây là yêu cầu bắt buộc về công khai hóa pháp luật nhưng có ngoại lệ đối với bí mật nhà nước.",
+    "optionExplanations": {
+      "A": "Thời điểm có hiệu lực của văn bản quy phạm pháp luật được xác định theo quy định tại văn bản đó gắn với mốc ngày thông qua hoặc ký ban hành chứ không phụ thuộc hoàn toàn vào ngày phát hành Công báo.",
+      "C": "Văn bản quy phạm pháp luật của Hội đồng nhân dân, Ủy ban nhân dân cấp tỉnh đăng Công báo cấp tỉnh; văn bản cấp huyện, cấp xã thực hiện niêm yết công khai chứ không đăng trên Công báo trung ương.",
+      "D": "Việc đăng Công báo chậm không làm văn bản quy phạm pháp luật đương nhiên hết hiệu lực; các trường hợp hết hiệu lực được quy định giới hạn trong luật."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là DUY NHẤT SAI về việc quy định thời điểm có hiệu lực của văn bản quy định chi tiết và thẩm quyền xác định ngày có hiệu lực?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Văn bản quy định chi tiết phải được ban hành để có hiệu lực cùng thời điểm có hiệu lực của văn bản hoặc điều, khoản, điểm được quy định chi tiết nhằm tránh khoảng trống pháp luật."
+      },
+      {
+        "key": "B",
+        "text": "Trong một văn bản quy phạm pháp luật có thể quy định nhiều thời điểm có hiệu lực khác nhau đối với từng phần, từng điều hoặc từng nhóm quy định cụ thể của văn bản đó."
+      },
+      {
+        "key": "C",
+        "text": "Văn bản quy phạm pháp luật của Quốc hội được tính mốc tối thiểu bốn mươi lăm ngày kể từ ngày Chủ tịch nước ký lệnh công bố chứ không tính từ ngày Quốc hội biểu quyết thông qua."
+      },
+      {
+        "key": "D",
+        "text": "Việc xác định ngày có hiệu lực của văn bản quy phạm pháp luật phải bảo đảm khoảng thời gian hợp lý để cơ quan nhà nước chuẩn bị điều kiện thi hành và đối tượng chịu sự tác động tiếp cận quy định mới."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Theo Luật Ban hành văn bản quy phạm pháp luật, mốc thời gian không sớm hơn bốn mươi lăm ngày đối với văn bản của cơ quan nhà nước ở trung ương được tính kể từ ngày thông qua (đối với luật, nghị quyết của Quốc hội) hoặc ngày ký ban hành, không tính từ ngày Chủ tịch nước ký lệnh công bố.",
+    "optionExplanations": {
+      "A": "Mệnh đề này phản ánh đúng nguyên tắc bắt buộc văn bản quy định chi tiết phải có hiệu lực đồng thời với văn bản hoặc phần quy định được giao quy định chi tiết.",
+      "B": "Luật cho phép quy định thời điểm có hiệu lực của toàn bộ hoặc một phần văn bản quy phạm pháp luật, nên một văn bản có thể có các mốc hiệu lực khác nhau cho từng phần.",
+      "D": "Mệnh đề này giải thích chính xác mục đích lý luận và thực tiễn của việc ấn định khoảng thời gian chờ tối thiểu trước khi văn bản phát sinh hiệu lực."
+    }
+  },
+  {
+    "prompt": "Mệnh đề nào sau đây là DUY NHẤT ĐÚNG về điều kiện áp dụng hiệu lực trở về trước của văn bản quy phạm pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ trong trường hợp thật cần thiết để bảo đảm lợi ích chung của xã hội, thực hiện các quyền và lợi ích của tổ chức, cá nhân được quy định trong luật, nghị quyết của Quốc hội, văn bản quy phạm pháp luật của cơ quan trung ương mới được quy định hiệu lực trở về trước."
+      },
+      {
+        "key": "B",
+        "text": "Mọi văn bản quy phạm pháp luật do Quốc hội, Ủy ban Thường vụ Quốc hội và Chính phủ ban hành đều mặc nhiên có hiệu lực trở về trước nếu nội dung văn bản đó có lợi cho người dân mà không cần ghi nhận rõ trong văn bản."
+      },
+      {
+        "key": "C",
+        "text": "Hội đồng nhân dân cấp tỉnh được phép quy định hiệu lực trở về trước cho nghị quyết của mình trong trường hợp thật cần thiết nhằm bảo đảm lợi ích chung và khắc phục hậu quả thiên tai tại địa phương."
+      },
+      {
+        "key": "D",
+        "text": "Văn bản quy phạm pháp luật của cơ quan trung ương được quy định hiệu lực trở về trước để tăng mức xử phạt hành chính đối với các hành vi vi phạm nghiêm trọng xảy ra trước ngày văn bản có hiệu lực."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Khoản 1 Điều 152 Luật Ban hành văn bản quy phạm pháp luật quy định rất chặt chẽ điều kiện hồi tố: chỉ trong trường hợp thật cần thiết để bảo đảm lợi ích chung của xã hội, thực hiện các quyền, lợi ích của tổ chức, cá nhân được quy định trong luật, nghị quyết của Quốc hội, văn bản của cơ quan trung ương mới được quy định hiệu lực trở về trước.",
+    "optionExplanations": {
+      "B": "Hiệu lực trở về trước không mang tính mặc nhiên đối với mọi văn bản có lợi, mà phải thỏa mãn điều kiện luật định hoặc thuộc trường hợp miễn, giảm trách nhiệm pháp lý theo nguyên tắc áp dụng văn bản mới.",
+      "C": "Luật nghiêm cấm văn bản quy phạm pháp luật của Hội đồng nhân dân và Ủy ban nhân dân các cấp quy định hiệu lực trở về trước trong bất kỳ trường hợp nào.",
+      "D": "Pháp luật cấm tuyệt đối việc quy định hiệu lực trở về trước nhằm áp đặt trách nhiệm pháp lý nặng hơn đối với hành vi xảy ra trước ngày văn bản có hiệu lực."
+    }
+  },
+  {
+    "prompt": "Khẳng định nào sau đây là DUY NHẤT SAI về giới hạn chủ thể và nội dung khi quy định hiệu lực trở về trước trong hệ thống pháp luật Việt Nam?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Văn bản quy phạm pháp luật của Hội đồng nhân dân và Ủy ban nhân dân các cấp không được quy định hiệu lực trở về trước."
+      },
+      {
+        "key": "B",
+        "text": "Không được quy định hiệu lực trở về trước để đặt ra trách nhiệm pháp lý mới đối với hành vi mà vào thời điểm thực hiện pháp luật không quy định trách nhiệm pháp lý."
+      },
+      {
+        "key": "C",
+        "text": "Không được quy định hiệu lực trở về trước để quy định trách nhiệm pháp lý nặng hơn đối với hành vi đã thực hiện trước thời điểm văn bản phát sinh hiệu lực."
+      },
+      {
+        "key": "D",
+        "text": "Chính quyền địa phương ở đơn vị hành chính - kinh tế đặc biệt được quyền ban hành văn bản có hiệu lực trở về trước nếu được Ủy ban nhân dân cấp tỉnh ủy quyền."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Theo khoản 3 Điều 152 Luật Ban hành văn bản quy phạm pháp luật, văn bản quy phạm pháp luật của Hội đồng nhân dân, Ủy ban nhân dân các cấp, chính quyền địa phương ở đơn vị hành chính - kinh tế đặc biệt không được quy định hiệu lực trở về trước, và Ủy ban nhân dân cấp tỉnh cũng không có thẩm quyền ủy quyền cho phép hồi tố.",
+    "optionExplanations": {
+      "A": "Mệnh đề này nêu chính xác lệnh cấm hồi tố tuyệt đối đối với văn bản quy phạm pháp luật của Hội đồng nhân dân và Ủy ban nhân dân ở cả ba cấp.",
+      "B": "Mệnh đề này phản ánh đúng nguyên tắc nhân đạo và bảo đảm an toàn pháp lý khi cấm hồi tố để truy cứu trách nhiệm đối với hành vi hợp pháp tại thời điểm thực hiện.",
+      "C": "Mệnh đề này phù hợp với nguyên tắc cấm hồi tố gây bất lợi dưới hình thức tăng nặng trách nhiệm pháp lý đối với chủ thể vi phạm."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là ĐÚNG NHẤT lý giải mối quan hệ giữa nguyên tắc cấm hồi tố bất lợi và việc truy cứu trách nhiệm pháp lý?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cấm quy định trách nhiệm pháp lý mới hoặc nặng hơn theo hướng hồi tố nhằm bảo đảm khả năng dự báo của pháp luật, không buộc chủ thể phải chịu chế tài mà họ không thể lường trước tại thời điểm hành xử."
+      },
+      {
+        "key": "B",
+        "text": "Nguyên tắc cấm hồi tố bất lợi đồng nghĩa với việc mọi văn bản pháp luật mới ban hành đều không bao giờ được áp dụng để giải quyết các vụ việc phát sinh trước ngày văn bản đó có hiệu lực."
+      },
+      {
+        "key": "C",
+        "text": "Cấm hồi tố trách nhiệm pháp lý chỉ áp dụng trong lĩnh vực pháp luật hình sự đối với tội phạm và hình phạt, còn trong lĩnh vực hành chính và dân sự thì cơ quan nhà nước vẫn được tự do hồi tố tăng mức phạt."
+      },
+      {
+        "key": "D",
+        "text": "Lý do duy nhất của việc cấm hồi tố trách nhiệm pháp lý mới hoặc nặng hơn là để giảm tải khối lượng hồ sơ xét xử tồn đọng cho Tòa án nhân dân và cơ quan điều tra các cấp."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Bản chất của nguyên tắc cấm hồi tố bất lợi trong nhà nước pháp quyền là bảo đảm tính xác định, công bằng và khả năng dự báo của pháp luật: công dân chỉ phải chịu trách nhiệm pháp lý theo những quy tắc đã tồn tại và có hiệu lực vào thời điểm họ thực hiện hành vi.",
+    "optionExplanations": {
+      "B": "Pháp luật vẫn cho phép áp dụng văn bản mới đối với hành vi xảy ra trước ngày văn bản có hiệu lực nếu văn bản mới không quy định trách nhiệm pháp lý hoặc quy định trách nhiệm pháp lý nhẹ hơn.",
+      "C": "Lệnh cấm quy định hiệu lực trở về trước để đặt ra trách nhiệm pháp lý mới hoặc nặng hơn áp dụng chung cho mọi loại trách nhiệm pháp lý, bao gồm cả hình sự, hành chính và dân sự.",
+      "D": "Cơ sở của nguyên tắc cấm hồi tố xuất phát từ quyền con người, quyền công dân và công lý pháp quyền chứ không phải vì mục tiêu kỹ thuật giảm tải công việc cho cơ quan tư pháp."
+    }
+  },
+  {
+    "prompt": "Mệnh đề nào sau đây là DUY NHẤT SAI về nguyên tắc áp dụng văn bản quy phạm pháp luật khi có sự thay đổi pháp luật liên quan đến trách nhiệm pháp lý?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Văn bản quy phạm pháp luật về nguyên tắc được áp dụng đối với hành vi xảy ra tại thời điểm mà văn bản đó đang có hiệu lực pháp luật."
+      },
+      {
+        "key": "B",
+        "text": "Trong trường hợp văn bản quy phạm pháp luật mới không quy định trách nhiệm pháp lý đối với hành vi xảy ra trước ngày văn bản có hiệu lực thì áp dụng văn bản mới có lợi cho chủ thể."
+      },
+      {
+        "key": "C",
+        "text": "Trong trường hợp văn bản quy phạm pháp luật mới quy định trách nhiệm pháp lý nhẹ hơn đối với hành vi xảy ra trước ngày văn bản có hiệu lực thì được áp dụng văn bản mới."
+      },
+      {
+        "key": "D",
+        "text": "Trong trường hợp văn bản quy phạm pháp luật mới giảm mức phạt tiền nhưng bổ sung thêm hình thức xử phạt tước quyền sử dụng giấy phép thì vẫn bắt buộc áp dụng toàn bộ văn bản mới vì mức phạt tiền đã nhẹ hơn."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Việc xác định trách nhiệm pháp lý nhẹ hơn phải đánh giá tổng thể tính chất bất lợi của chế tài; nếu văn bản mới bổ sung thêm hình thức xử phạt bổ sung nặng hơn như tước quyền sử dụng giấy phép đối với hành vi trước đó không bị tước giấy phép thì không thể coi toàn bộ văn bản mới là quy định trách nhiệm pháp lý nhẹ hơn để áp dụng hồi tố.",
+    "optionExplanations": {
+      "A": "Mệnh đề này nêu đúng nguyên tắc cơ bản về hiệu lực theo thời gian của văn bản quy phạm pháp luật quy định tại Điều 156 Luật Ban hành văn bản quy phạm pháp luật.",
+      "B": "Mệnh đề này phù hợp với nguyên tắc áp dụng quy định có lợi khi văn bản mới bãi bỏ trách nhiệm pháp lý đối với hành vi đã thực hiện trước đó.",
+      "C": "Mệnh đề này phản ánh chính xác quy tắc áp dụng quy định mới nhẹ hơn về trách nhiệm pháp lý đối với hành vi xảy ra trước thời điểm văn bản mới có hiệu lực."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là DUY NHẤT ĐÚNG về bốn trường hợp văn bản quy phạm pháp luật hết hiệu lực toàn bộ hoặc một phần theo Luật Ban hành văn bản quy phạm pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Văn bản quy phạm pháp luật hết hiệu lực khi hết thời hạn có hiệu lực đã được quy định; được sửa đổi, bổ sung hoặc thay thế bằng văn bản mới của chính cơ quan đã ban hành; bị bãi bỏ bằng văn bản của cơ quan có thẩm quyền; hoặc văn bản mà nó quy định chi tiết hết hiệu lực."
+      },
+      {
+        "key": "B",
+        "text": "Văn bản quy phạm pháp luật chỉ hết hiệu lực toàn bộ khi bị Quốc hội ra nghị quyết bãi bỏ hoặc khi hết thời hạn áp dụng được ghi trực tiếp ở điều khoản cuối cùng của văn bản đó."
+      },
+      {
+        "key": "C",
+        "text": "Khi một văn bản quy phạm pháp luật được sửa đổi, bổ sung bởi văn bản của cơ quan nhà nước cấp trên thì toàn bộ văn bản cấp dưới đó đương nhiên chấm dứt hiệu lực ngay lập tức mà không cần bãi bỏ."
+      },
+      {
+        "key": "D",
+        "text": "Văn bản quy phạm pháp luật không áp dụng trong thực tế liên tục suốt năm năm sẽ tự động hết hiệu lực toàn bộ theo nguyên tắc tập quán phủ định pháp luật thành văn."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Điều 154 Luật Ban hành văn bản quy phạm pháp luật liệt kê chính xác bốn trường hợp hết hiệu lực toàn bộ hoặc một phần: hết thời hạn ghi trong văn bản; được sửa đổi, bổ sung hoặc thay thế bởi văn bản mới của chính cơ quan đã ban hành; bị bãi bỏ bởi cơ quan có thẩm quyền; và đồng thời hết hiệu lực theo văn bản gốc mà nó quy định chi tiết.",
+    "optionExplanations": {
+      "B": "Văn bản quy phạm pháp luật còn có thể hết hiệu lực thông qua việc được sửa đổi, bổ sung, thay thế bởi chính cơ quan ban hành hoặc hết hiệu lực kéo theo khi văn bản gốc hết hiệu lực.",
+      "C": "Cơ quan cấp trên không ban hành văn bản sửa đổi trực tiếp văn bản của cơ quan cấp dưới mà thực hiện quyền bãi bỏ nếu trái pháp luật; trường hợp sửa đổi, bổ sung chỉ áp dụng cho chính cơ quan đã ban hành văn bản đó.",
+      "D": "Pháp luật Việt Nam không công nhận cơ chế tự động hết hiệu lực do lâu ngày không được áp dụng trên thực tế."
+    }
+  },
+  {
+    "prompt": "Mệnh đề nào sau đây là DUY NHẤT SAI về hậu quả pháp lý đối với văn bản quy định chi tiết khi văn bản quy phạm pháp luật gốc có sự thay đổi?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Khi văn bản quy phạm pháp luật hết hiệu lực toàn bộ thì văn bản quy phạm pháp luật quy định chi tiết thi hành văn bản đó về nguyên tắc cũng đồng thời hết hiệu lực."
+      },
+      {
+        "key": "B",
+        "text": "Khi một văn bản quy phạm pháp luật chỉ bị sửa đổi, bổ sung một số điều thì toàn bộ văn bản quy định chi tiết trước đó lập tức hết hiệu lực đối với cả những phần không bị sửa đổi và không có xung đột."
+      },
+      {
+        "key": "C",
+        "text": "Trong trường hợp một văn bản quy phạm pháp luật quy định chi tiết cho nhiều văn bản khác nhau mà chỉ một văn bản gốc hết hiệu lực thì phần quy định chi tiết tương ứng với văn bản gốc đó mới hết hiệu lực."
+      },
+      {
+        "key": "D",
+        "text": "Cơ quan ban hành văn bản quy định chi tiết có trách nhiệm rà soát, xử lý kịp thời để bảo đảm tính thống nhất, đồng bộ của hệ thống pháp luật khi văn bản gốc bị thay thế hoặc bãi bỏ."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Khi văn bản gốc chỉ bị sửa đổi, bổ sung một số điều khoản nhất định chứ không hết hiệu lực toàn bộ, thì chỉ những phần của văn bản quy định chi tiết tương ứng với điều khoản bị sửa đổi, bổ sung hoặc trái với quy định mới mới bị thay đổi hoặc hết hiệu lực; các phần còn lại phù hợp với văn bản gốc vẫn tiếp tục có hiệu lực.",
+    "optionExplanations": {
+      "A": "Mệnh đề này nêu đúng nguyên tắc cơ bản tại khoản 4 Điều 154 Luật Ban hành văn bản quy phạm pháp luật về mối liên hệ phụ thuộc của văn bản quy định chi tiết.",
+      "C": "Mệnh đề này giải quyết đúng trường hợp một văn bản quy định chi tiết cùng lúc nhiều văn bản gốc, tránh làm mất hiệu lực oan phần quy định chi tiết của văn bản gốc vẫn còn hiệu lực.",
+      "D": "Mệnh đề này nêu đúng trách nhiệm rà soát, hệ thống hóa và ban hành văn bản mới của cơ quan nhà nước có thẩm quyền."
+    }
+  },
+  {
+    "prompt": "Khẳng định nào sau đây là ĐÚNG NHẤT khi phân biệt bản chất pháp lý giữa \"hết hiệu lực\" và \"ngưng hiệu lực\" của văn bản quy phạm pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hết hiệu lực làm chấm dứt vĩnh viễn giá trị thi hành của văn bản từ thời điểm xác định, còn ngưng hiệu lực chỉ tạm dừng việc thi hành trong một khoảng thời gian nhất định để chờ xử lý hoặc giải quyết vấn đề phát sinh."
+      },
+      {
+        "key": "B",
+        "text": "Hết hiệu lực chỉ áp dụng cho toàn bộ văn bản quy phạm pháp luật, còn ngưng hiệu lực chỉ được phép áp dụng đối với từng điều hoặc từng khoản riêng lẻ trong văn bản."
+      },
+      {
+        "key": "C",
+        "text": "Khi văn bản hết hiệu lực thì cơ quan ban hành có thể khôi phục hiệu lực bất cứ lúc nào bằng một công văn hành chính, còn văn bản bị ngưng hiệu lực thì không thể tiếp tục thi hành trở lại."
+      },
+      {
+        "key": "D",
+        "text": "Hết hiệu lực là biện pháp xử lý kỷ luật đối với cơ quan ban hành văn bản trái pháp luật, còn ngưng hiệu lực là cơ chế tự động xảy ra khi hết thời hạn ghi ở phần cuối văn bản."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Điểm phân biệt cốt lõi là tính chất vĩnh viễn hay tạm thời: hết hiệu lực chấm dứt hẳn sức sống pháp lý của văn bản hoặc phần văn bản đó, trong khi ngưng hiệu lực chỉ làm đóng băng tạm thời hiệu lực thi hành; nếu hết thời hạn ngưng hoặc cơ quan có thẩm quyền xác định văn bản hợp pháp thì văn bản tiếp tục có hiệu lực.",
+    "optionExplanations": {
+      "B": "Cả hết hiệu lực lẫn ngưng hiệu lực đều có thể áp dụng đối với toàn bộ hoặc một phần của văn bản quy phạm pháp luật.",
+      "C": "Mệnh đề này đảo ngược hoàn toàn bản chất hai khái niệm: văn bản bị ngưng hiệu lực mới có thể tiếp tục có hiệu lực trở lại khi hết thời hạn ngưng mà không bị bãi bỏ.",
+      "D": "Hết thời hạn ghi trong văn bản là một trường hợp hết hiệu lực, còn ngưng hiệu lực phát sinh khi có quyết định đình chỉ thi hành hoặc quyết định ngưng hiệu lực của cơ quan có thẩm quyền."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là DUY NHẤT SAI về thẩm quyền đình chỉ thi hành, ngưng hiệu lực và bãi bỏ văn bản quy phạm pháp luật trong bộ máy nhà nước?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Thủ tướng Chính phủ có quyền đình chỉ việc thi hành nghị quyết của Hội đồng nhân dân cấp tỉnh trái với Hiến pháp, luật và văn bản của cơ quan nhà nước cấp trên, đồng thời đề nghị Ủy ban Thường vụ Quốc hội bãi bỏ."
+      },
+      {
+        "key": "B",
+        "text": "Thủ tướng Chính phủ có quyền tự mình ra quyết định bãi bỏ trực tiếp nghị quyết của Hội đồng nhân dân cấp tỉnh nếu xét thấy nghị quyết đó trái với nghị định của Chính phủ."
+      },
+      {
+        "key": "C",
+        "text": "Ủy ban Thường vụ Quốc hội có quyền đình chỉ việc thi hành văn bản của Chính phủ trái với Hiến pháp, luật, nghị quyết của Quốc hội và trình Quốc hội quyết định việc bãi bỏ tại kỳ họp gần nhất."
+      },
+      {
+        "key": "D",
+        "text": "Chủ tịch Ủy ban nhân dân cấp tỉnh có quyền đình chỉ việc thi hành nghị quyết trái pháp luật của Hội đồng nhân dân cấp huyện và đề nghị Hội đồng nhân dân cấp tỉnh bãi bỏ."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Theo Hiến pháp năm 2013 và Luật Tổ chức Chính phủ, Thủ tướng Chính phủ chỉ có quyền đình chỉ việc thi hành nghị quyết của Hội đồng nhân dân cấp tỉnh và đề nghị Ủy ban Thường vụ Quốc hội bãi bỏ, chứ không có quyền tự bãi bỏ trực tiếp văn bản của cơ quan quyền lực nhà nước ở địa phương.",
+    "optionExplanations": {
+      "A": "Mệnh đề này nêu chính xác thẩm quyền của Thủ tướng Chính phủ đối với nghị quyết của Hội đồng nhân dân cấp tỉnh nhằm giữ vững nguyên tắc phân công giữa cơ quan hành pháp và cơ quan đại diện.",
+      "C": "Mệnh đề này phản ánh đúng thẩm quyền của Ủy ban Thường vụ Quốc hội trong việc kiểm soát tính hợp hiến, hợp pháp đối với văn bản của Chính phủ.",
+      "D": "Mệnh đề này phù hợp với cơ chế kiểm soát văn bản giữa Chủ tịch Ủy ban nhân dân cấp tỉnh và Hội đồng nhân dân các cấp theo Luật Tổ chức chính quyền địa phương."
+    }
+  },
+  {
+    "prompt": "Mệnh đề nào sau đây là DUY NHẤT ĐÚNG về nguyên tắc giải quyết xung đột hiệu lực giữa các văn bản quy phạm pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Khi các văn bản quy phạm pháp luật do cùng một cơ quan ban hành có quy định khác nhau về cùng một vấn đề thì áp dụng quy định của văn bản quy phạm pháp luật ban hành sau."
+      },
+      {
+        "key": "B",
+        "text": "Khi các văn bản quy phạm pháp luật do các cơ quan khác nhau ban hành có quy định khác nhau về cùng một vấn đề thì luôn ưu tiên áp dụng văn bản ban hành sau bất kể cơ quan nào ban hành."
+      },
+      {
+        "key": "C",
+        "text": "Khi nghị định của Chính phủ ban hành sau có quy định khác với luật của Quốc hội ban hành trước về cùng một vấn đề thì phải ưu tiên áp dụng nghị định của Chính phủ vì đó là quy định mới hơn."
+      },
+      {
+        "key": "D",
+        "text": "Khi thông tư của Bộ trưởng và quyết định của Ủy ban nhân dân cấp tỉnh có quy định khác nhau về cùng một vấn đề thuộc phạm vi quản lý ngành thì luôn ưu tiên áp dụng quyết định của Ủy ban nhân dân cấp tỉnh."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo khoản 3 Điều 156 Luật Ban hành văn bản quy phạm pháp luật, quy tắc ưu tiên văn bản ban hành sau chỉ áp dụng khi các văn bản xung đột do cùng một cơ quan ban hành (tức có cùng thứ bậc hiệu lực pháp lý).",
+    "optionExplanations": {
+      "B": "Khi các văn bản do các cơ quan có thứ bậc khác nhau ban hành có quy định khác nhau, nguyên tắc bắt buộc là áp dụng văn bản có hiệu lực pháp lý cao hơn chứ không xét thời điểm ban hành.",
+      "C": "Luật của Quốc hội có hiệu lực pháp lý cao hơn nghị định của Chính phủ, nên dù nghị định ban hành sau vẫn không thể thắng thế trước quy định của luật.",
+      "D": "Thông tư của Bộ trưởng thuộc văn bản của cơ quan nhà nước ở trung ương có hiệu lực pháp lý cao hơn quyết định của Ủy ban nhân dân cấp tỉnh."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là DUY NHẤT SAI về thứ bậc hiệu lực pháp lý của văn bản quy phạm pháp luật gắn với vị trí của cơ quan ban hành trong bộ máy nhà nước?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hiến pháp là đạo luật cơ bản có hiệu lực pháp lý cao nhất; mọi văn bản quy phạm pháp luật khác đều phải phù hợp với Hiến pháp và không được trái với Hiến pháp."
+      },
+      {
+        "key": "B",
+        "text": "Luật và nghị quyết của Quốc hội có hiệu lực pháp lý cao hơn pháp lệnh, nghị quyết của Ủy ban Thường vụ Quốc hội và nghị định của Chính phủ."
+      },
+      {
+        "key": "C",
+        "text": "Quyết định của Thủ tướng Chính phủ có hiệu lực pháp lý cao hơn nghị định của Chính phủ vì Thủ tướng Chính phủ là người đứng đầu Chính phủ."
+      },
+      {
+        "key": "D",
+        "text": "Thông tư của Bộ trưởng, Thủ trưởng cơ quan ngang bộ có hiệu lực pháp lý cao hơn quyết định quy phạm pháp luật của Ủy ban nhân dân cấp tỉnh."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Trong hệ thống văn bản quy phạm pháp luật Việt Nam, nghị định do tập thể Chính phủ ban hành có hiệu lực pháp lý cao hơn quyết định do cá nhân Thủ tướng Chính phủ ban hành; quyết định của Thủ tướng Chính phủ không được trái với nghị định của Chính phủ.",
+    "optionExplanations": {
+      "A": "Mệnh đề này khẳng định đúng vị trí tối thượng của Hiến pháp trong toàn bộ hệ thống pháp luật quốc gia.",
+      "B": "Mệnh đề này nêu đúng thứ bậc giữa cơ quan quyền lực nhà nước cao nhất là Quốc hội với cơ quan thường trực của Quốc hội và cơ quan hành chính nhà nước cao nhất.",
+      "D": "Mệnh đề này phản ánh đúng thứ bậc giữa văn bản quy phạm pháp luật của cơ quan chuyên môn ở trung ương với văn bản của cơ quan hành chính ở địa phương."
+    }
+  },
+  {
+    "prompt": "Khẳng định nào sau đây là ĐÚNG NHẤT về nguyên tắc xử lý khi có sự khác nhau giữa quy định của luật chung và luật chuyên ngành?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Luật chung luôn có hiệu lực pháp lý cao hơn luật chuyên ngành trong mọi trường hợp vì luật chung điều chỉnh những quan hệ xã hội cơ bản và phổ quát hơn."
+      },
+      {
+        "key": "B",
+        "text": "Khi cùng có hiệu lực pháp lý ngang nhau do Quốc hội ban hành, quy định đặc thù của luật chuyên ngành thường được ưu tiên áp dụng đối với lĩnh vực chuyên biệt đó nếu không trái với các nguyên tắc cơ bản của luật chung và khi luật chung có quy định dẫn chiếu."
+      },
+      {
+        "key": "C",
+        "text": "Luật chuyên ngành chỉ được áp dụng nếu được ban hành sau luật chung; nếu luật chuyên ngành ban hành trước thì toàn bộ nội dung của nó đương nhiên bị luật chung thay thế."
+      },
+      {
+        "key": "D",
+        "text": "Khi có sự khác nhau giữa luật chung và luật chuyên ngành, Tòa án nhân dân được toàn quyền lựa chọn áp dụng một trong hai đạo luật tùy theo nhận định chủ quan về tính hợp lý."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Cả luật chung (như Bộ luật Dân sự) và luật chuyên ngành đều do Quốc hội ban hành nên ngang bậc hiệu lực. Trong thực tiễn lập pháp và áp dụng pháp luật, quy định đặc thù của luật chuyên ngành được ưu tiên áp dụng cho quan hệ chuyên biệt nhằm bảo đảm tính sát thực, miễn là không trái với nguyên tắc cơ bản của luật chung hoặc phù hợp quy tắc dẫn chiếu.",
+    "optionExplanations": {
+      "A": "Luật chung và luật chuyên ngành đều là luật do Quốc hội ban hành nên có cùng thứ bậc hiệu lực pháp lý, không có chuyện luật chung cao hơn luật chuyên ngành về mặt thứ bậc.",
+      "C": "Quy tắc văn bản ban hành sau không mặc nhiên xóa bỏ quy định đặc thù của luật chuyên ngành đang có hiệu lực nếu luật chung ban hành sau không bãi bỏ hoặc vẫn giữ cơ chế tôn trọng luật khác có liên quan.",
+      "D": "Cơ quan áp dụng pháp luật phải tuân thủ các nguyên tắc giải quyết xung đột quy định tại Luật Ban hành văn bản quy phạm pháp luật và quy tắc áp dụng trong từng bộ luật chứ không được lựa chọn tùy tiện."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là DUY NHẤT SAI về mối quan hệ hiệu lực giữa văn bản quy phạm pháp luật trong nước với điều ước quốc tế mà Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Việc áp dụng văn bản quy phạm pháp luật trong nước không được cản trở việc thực hiện điều ước quốc tế mà Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên."
+      },
+      {
+        "key": "B",
+        "text": "Trong trường hợp luật do Quốc hội ban hành và điều ước quốc tế mà Việt Nam là thành viên có quy định khác nhau về cùng một vấn đề thì áp dụng quy định của điều ước quốc tế đó."
+      },
+      {
+        "key": "C",
+        "text": "Trong trường hợp Hiến pháp và điều ước quốc tế mà Việt Nam là thành viên có quy định khác nhau về cùng một vấn đề thì vẫn phải ưu tiên áp dụng điều ước quốc tế để bảo đảm cam kết quốc tế."
+      },
+      {
+        "key": "D",
+        "text": "Các quy định của nghị định do Chính phủ ban hành nếu mâu thuẫn với điều ước quốc tế mà Việt Nam là thành viên thì không được cản trở việc thi hành điều ước quốc tế đó."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Khoản 5 Điều 156 Luật Ban hành văn bản quy phạm pháp luật và Luật Điều ước quốc tế quy định rõ: trường hợp văn bản quy phạm pháp luật trong nước và điều ước quốc tế có quy định khác nhau thì áp dụng quy định của điều ước quốc tế đó, TRỪ Hiến pháp. Hiến pháp luôn giữ vị trí tối thượng.",
+    "optionExplanations": {
+      "A": "Mệnh đề này nêu đúng nguyên tắc tôn trọng và bảo đảm thực hiện đầy đủ các nghĩa vụ quốc tế đã cam kết của Nhà nước.",
+      "B": "Mệnh đề này phù hợp với quy tắc ưu tiên áp dụng điều ước quốc tế khi có sự khác biệt với luật, pháp lệnh và văn bản dưới luật trong nước.",
+      "D": "Mệnh đề này phản ánh chính xác việc văn bản dưới luật của Chính phủ phải nhường chỗ cho điều ước quốc tế mà Việt Nam là thành viên khi có xung đột."
+    }
+  },
+  {
+    "prompt": "Mệnh đề nào sau đây là DUY NHẤT ĐÚNG về tiêu chí phân biệt văn bản quy phạm pháp luật với văn bản áp dụng pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Văn bản quy phạm pháp luật là văn bản có chứa quy phạm pháp luật, được ban hành theo đúng thẩm quyền, hình thức, trình tự, thủ tục quy định trong Luật Ban hành văn bản quy phạm pháp luật và được áp dụng nhiều lần trong thực tiễn."
+      },
+      {
+        "key": "B",
+        "text": "Văn bản quy phạm pháp luật chỉ cần do cơ quan nhà nước có thẩm quyền ban hành bằng hình thức quyết định hoặc nghị quyết, không cần phải chứa quy tắc xử sự chung."
+      },
+      {
+        "key": "C",
+        "text": "Văn bản áp dụng pháp luật là văn bản có chứa quy tắc xử sự chung áp dụng cho mọi công dân nhưng chỉ có hiệu lực thi hành trong phạm vi một địa phương nhất định."
+      },
+      {
+        "key": "D",
+        "text": "Điểm khác biệt duy nhất giữa văn bản quy phạm pháp luật và văn bản áp dụng pháp luật là văn bản quy phạm pháp luật luôn có hiệu lực vĩnh viễn còn văn bản áp dụng pháp luật chỉ có hiệu lực một năm."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Điều 2 Luật Ban hành văn bản quy phạm pháp luật xác định văn bản quy phạm pháp luật phải hội tụ đồng thời cả nội dung (chứa quy phạm pháp luật — quy tắc xử sự chung, áp dụng nhiều lần) lẫn hình thức pháp lý (đúng thẩm quyền, hình thức, trình tự, thủ tục luật định).",
+    "optionExplanations": {
+      "B": "Một quyết định hoặc nghị quyết không chứa quy tắc xử sự chung (như quyết định bổ nhiệm cán bộ, nghị quyết phê chuẩn nhân sự) chỉ là văn bản áp dụng pháp luật hoặc văn bản cá biệt.",
+      "C": "Văn bản áp dụng pháp luật không chứa quy tắc xử sự chung mà chỉ chứa mệnh lệnh cá biệt áp dụng một lần đối với tổ chức, cá nhân cụ thể.",
+      "D": "Văn bản quy phạm pháp luật có thể có thời hạn hiệu lực xác định, còn văn bản áp dụng pháp luật chấm dứt hiệu lực khi đã được thi hành xong một lần chứ không phân biệt bằng mốc một năm hay vĩnh viễn."
+    }
+  },
+  {
+    "prompt": "Khẳng định nào sau đây là DUY NHẤT ĐÚNG về thẩm quyền ban hành văn bản quy phạm pháp luật của các chủ thể trong bộ máy nhà nước Việt Nam?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chủ tịch Ủy ban nhân dân các cấp có thẩm quyền ban hành quyết định và chỉ thị mang tính quy phạm pháp luật để trực tiếp điều hành công tác quản lý hành chính tại địa phương."
+      },
+      {
+        "key": "B",
+        "text": "Ủy ban nhân dân các cấp có thẩm quyền ban hành quyết định là văn bản quy phạm pháp luật, còn cá nhân Chủ tịch Ủy ban nhân dân các cấp không có thẩm quyền ban hành văn bản quy phạm pháp luật."
+      },
+      {
+        "key": "C",
+        "text": "Tòa án nhân dân cấp tỉnh và Viện kiểm sát nhân dân cấp tỉnh có thẩm quyền ban hành thông tư quy phạm pháp luật để hướng dẫn áp dụng thống nhất pháp luật trên địa bàn tỉnh."
+      },
+      {
+        "key": "D",
+        "text": "Chính phủ là cơ quan duy nhất trong bộ máy hành chính nhà nước có thẩm quyền ban hành nghị định và thông tư quy phạm pháp luật."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Theo Điều 4 Luật Ban hành văn bản quy phạm pháp luật, ở địa phương chỉ có Hội đồng nhân dân các cấp (ban hành nghị quyết) và Ủy ban nhân dân các cấp (ban hành quyết định) là có thẩm quyền ban hành văn bản quy phạm pháp luật; cá nhân Chủ tịch Ủy ban nhân dân các cấp chỉ ban hành văn bản cá biệt, chỉ đạo điều hành, không ban hành văn bản quy phạm pháp luật.",
+    "optionExplanations": {
+      "A": "Luật Ban hành văn bản quy phạm pháp luật không trao thẩm quyền ban hành văn bản quy phạm pháp luật cho cá nhân Chủ tịch Ủy ban nhân dân các cấp, và chỉ thị cũng không còn là hình thức văn bản quy phạm pháp luật.",
+      "C": "Trong hệ thống cơ quan tư pháp, chỉ Hội đồng Thẩm phán Tòa án nhân dân tối cao (nghị quyết), Chánh án Tòa án nhân dân tối cao và Viện trưởng Viện kiểm sát nhân dân tối cao (thông tư) mới có quyền ban hành văn bản quy phạm pháp luật.",
+      "D": "Chính phủ ban hành nghị định, còn thẩm quyền ban hành thông tư thuộc về Bộ trưởng, Thủ trưởng cơ quan ngang bộ và một số người đứng đầu cơ quan tư pháp, kiểm toán ở trung ương."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là ĐÚNG NHẤT giải thích lý do một công văn chỉ đạo chuyên môn của Bộ trưởng hoặc một quyết định xử phạt vi phạm hành chính không phải là văn bản quy phạm pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vì các văn bản đó không có giá trị bắt buộc thi hành đối với cơ quan, tổ chức, cá nhân và không được bảo đảm thực hiện bằng sức mạnh cưỡng chế của Nhà nước."
+      },
+      {
+        "key": "B",
+        "text": "Vì các văn bản đó không chứa quy tắc xử sự chung để áp dụng nhiều lần hoặc không được ban hành theo đúng tên loại, trình tự, thủ tục của Luật Ban hành văn bản quy phạm pháp luật."
+      },
+      {
+        "key": "C",
+        "text": "Vì Bộ trưởng và cơ quan hành chính nhà nước chỉ có chức năng chấp hành và điều hành, hoàn toàn không có thẩm quyền ban hành bất kỳ loại văn bản quy phạm pháp luật nào."
+      },
+      {
+        "key": "D",
+        "text": "Vì mọi văn bản do cá nhân người đứng đầu cơ quan nhà nước ký ban hành đều mặc nhiên bị xếp vào nhóm văn bản áp dụng pháp luật cá biệt."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Công văn không phải là tên loại văn bản quy phạm pháp luật theo Điều 4 Luật Ban hành văn bản quy phạm pháp luật, còn quyết định xử phạt vi phạm hành chính chỉ giải quyết một vụ việc cụ thể đối với đối tượng xác định (áp dụng một lần), nên chúng thiếu các dấu hiệu bắt buộc về nội dung quy phạm hoặc hình thức, trình tự luật định.",
+    "optionExplanations": {
+      "A": "Quyết định xử phạt vi phạm hành chính vẫn mang tính bắt buộc thi hành và được bảo đảm bằng cưỡng chế nhà nước, chỉ khác là nó áp dụng cá biệt cho một vụ việc cụ thể.",
+      "C": "Bộ trưởng có thẩm quyền ban hành thông tư là văn bản quy phạm pháp luật để thực hiện chức năng quản lý nhà nước đối với ngành, lĩnh vực.",
+      "D": "Nhiều cá nhân người đứng đầu cơ quan ở trung ương như Thủ tướng Chính phủ, Bộ trưởng, Tổng Kiểm toán nhà nước vẫn có thẩm quyền ban hành văn bản quy phạm pháp luật."
+    }
+  },
+  {
+    "prompt": "Mệnh đề nào sau đây là DUY NHẤT ĐÚNG về hiệu lực theo không gian và hiệu lực theo đối tượng áp dụng của văn bản quy phạm pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Văn bản quy phạm pháp luật của các cơ quan nhà nước ở trung ương có hiệu lực trong phạm vi cả nước và được áp dụng đối với mọi cơ quan, tổ chức, cá nhân, trừ trường hợp văn bản đó có quy định khác hoặc điều ước quốc tế mà Việt Nam là thành viên có quy định khác."
+      },
+      {
+        "key": "B",
+        "text": "Văn bản quy phạm pháp luật của Hội đồng nhân dân cấp tỉnh chỉ có hiệu lực áp dụng đối với công dân có hộ khẩu thường trú tại tỉnh đó, không áp dụng đối với tổ chức, cá nhân từ địa phương khác đến hoạt động trên địa bàn."
+      },
+      {
+        "key": "C",
+        "text": "Khi một phần địa giới hành chính của tỉnh A được sáp nhập vào tỉnh B thì văn bản quy phạm pháp luật của tỉnh A vẫn vĩnh viễn tiếp tục có hiệu lực trên phần lãnh thổ được sáp nhập đó."
+      },
+      {
+        "key": "D",
+        "text": "Văn bản quy phạm pháp luật của cơ quan nhà nước Việt Nam chỉ có hiệu lực trên lãnh thổ Việt Nam và tuyệt đối không bao giờ áp dụng đối với hành vi của công dân Việt Nam ở nước ngoài."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Khoản 1 Điều 155 Luật Ban hành văn bản quy phạm pháp luật quy định văn bản quy phạm pháp luật của các cơ quan nhà nước ở trung ương có hiệu lực trong phạm vi cả nước và áp dụng đối với mọi cơ quan, tổ chức, cá nhân, trừ trường hợp văn bản quy phạm pháp luật của cơ quan nhà nước cấp trên có quy định khác hoặc điều ước quốc tế mà Việt Nam là thành viên có quy định khác.",
+    "optionExplanations": {
+      "B": "Văn bản của Hội đồng nhân dân, Ủy ban nhân dân địa phương có hiệu lực theo nguyên tắc lãnh thổ trong phạm vi đơn vị hành chính đó, điều chỉnh cả những tổ chức, cá nhân khác có hoạt động liên quan trên địa bàn.",
+      "C": "Khi có sự điều chỉnh địa giới hành chính, phần địa giới sáp nhập vào đơn vị hành chính mới sẽ áp dụng văn bản của đơn vị hành chính mới hoặc thực hiện theo quy định chuyển tiếp, không giữ hiệu lực vĩnh viễn của địa phương cũ.",
+      "D": "Một số văn bản quy phạm pháp luật như Bộ luật Hình sự vẫn có hiệu lực đối với công dân Việt Nam phạm tội ở ngoài lãnh thổ Việt Nam."
+    }
+  }
+]

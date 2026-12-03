@@ -11,16 +11,26 @@ export const pldcHardOutputPath = path.join(root, 'data', 'pldc-hard-bank.json')
 export const pldcBasePath = path.join(root, 'data', 'pldc-bank.json');
 
 const SHARD_CHAPTERS = [
-  { file: 'ch1-a.json', chapterId: 'nha-nuoc' },
-  { file: 'ch1-b.json', chapterId: 'nha-nuoc' },
-  { file: 'ch2-a.json', chapterId: 'phap-luat' },
-  { file: 'ch2-b.json', chapterId: 'phap-luat' },
-  { file: 'ch3-a.json', chapterId: 'quy-pham-van-ban' },
-  { file: 'ch3-b.json', chapterId: 'quy-pham-van-ban' },
-  { file: 'ch4-a.json', chapterId: 'quan-he-phap-luat' },
-  { file: 'ch4-b.json', chapterId: 'quan-he-phap-luat' },
-  { file: 'ch5-a.json', chapterId: 'vi-pham-trach-nhiem' },
-  { file: 'ch5-b.json', chapterId: 'vi-pham-trach-nhiem' },
+  { file: 'ch1-a.json', chapterId: 'nha-nuoc', expectedCount: 30 },
+  { file: 'ch1-b.json', chapterId: 'nha-nuoc', expectedCount: 30 },
+  { file: 'ch1-c.json', chapterId: 'nha-nuoc', expectedCount: 20 },
+  { file: 'ch1-d.json', chapterId: 'nha-nuoc', expectedCount: 20 },
+  { file: 'ch2-a.json', chapterId: 'phap-luat', expectedCount: 30 },
+  { file: 'ch2-b.json', chapterId: 'phap-luat', expectedCount: 30 },
+  { file: 'ch2-c.json', chapterId: 'phap-luat', expectedCount: 20 },
+  { file: 'ch2-d.json', chapterId: 'phap-luat', expectedCount: 20 },
+  { file: 'ch3-a.json', chapterId: 'quy-pham-van-ban', expectedCount: 30 },
+  { file: 'ch3-b.json', chapterId: 'quy-pham-van-ban', expectedCount: 30 },
+  { file: 'ch3-c.json', chapterId: 'quy-pham-van-ban', expectedCount: 20 },
+  { file: 'ch3-d.json', chapterId: 'quy-pham-van-ban', expectedCount: 20 },
+  { file: 'ch4-a.json', chapterId: 'quan-he-phap-luat', expectedCount: 30 },
+  { file: 'ch4-b.json', chapterId: 'quan-he-phap-luat', expectedCount: 30 },
+  { file: 'ch4-c.json', chapterId: 'quan-he-phap-luat', expectedCount: 20 },
+  { file: 'ch4-d.json', chapterId: 'quan-he-phap-luat', expectedCount: 20 },
+  { file: 'ch5-a.json', chapterId: 'vi-pham-trach-nhiem', expectedCount: 30 },
+  { file: 'ch5-b.json', chapterId: 'vi-pham-trach-nhiem', expectedCount: 30 },
+  { file: 'ch5-c.json', chapterId: 'vi-pham-trach-nhiem', expectedCount: 20 },
+  { file: 'ch5-d.json', chapterId: 'vi-pham-trach-nhiem', expectedCount: 20 },
 ];
 
 export const ABBR_RE =
@@ -74,8 +84,8 @@ export async function buildPldcHardBank() {
   for (const shard of SHARD_CHAPTERS) {
     const shardPath = path.join(pldcHardDir, shard.file);
     const items = JSON.parse(await readFile(shardPath, 'utf8'));
-    if (!Array.isArray(items) || items.length !== 30) {
-      throw new Error(`${shard.file} phải có đúng 30 câu (hiện có ${Array.isArray(items) ? items.length : 'không phải mảng'}).`);
+    if (!Array.isArray(items) || items.length !== shard.expectedCount) {
+      throw new Error(`${shard.file} phải có đúng ${shard.expectedCount} câu (hiện có ${Array.isArray(items) ? items.length : 'không phải mảng'}).`);
     }
     for (const item of items) {
       rawQuestions.push({ ...item, chapterId: shard.chapterId, shardFile: shard.file });
@@ -156,8 +166,8 @@ export async function buildPldcHardBank() {
     return fullRecord;
   });
 
-  if (bank.length !== 300) {
-    throw new Error(`Ngân hàng nâng cao phải có đúng 300 câu (hiện có ${bank.length}).`);
+  if (bank.length !== 500) {
+    throw new Error(`Ngân hàng nâng cao phải có đúng 500 câu (hiện có ${bank.length}).`);
   }
 
   return validateBank(bank);

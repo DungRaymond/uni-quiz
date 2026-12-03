@@ -1,0 +1,562 @@
+[
+  {
+    "prompt": "Khẳng định nào sau đây là SAI khi phân tích mối quan hệ tương ứng giữa quyền chủ thể và nghĩa vụ pháp lý trong quan hệ pháp luật đơn vụ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Trong quan hệ pháp luật đơn vụ, quyền chủ thể của một bên tồn tại độc lập mà không đòi hỏi bất kỳ nghĩa vụ pháp lý tương ứng nào từ phía chủ thể còn lại."
+      },
+      {
+        "key": "B",
+        "text": "Trong quan hệ pháp luật đơn vụ, quyền và nghĩa vụ được phân bổ không đối xứng khi một bên chủ yếu nắm giữ quyền còn bên kia chủ yếu gánh vác nghĩa vụ."
+      },
+      {
+        "key": "C",
+        "text": "Trong hợp đồng tặng cho tài sản không kèm điều kiện, bên được tặng cho có quyền tiếp nhận tài sản tương ứng với nghĩa vụ giao tài sản của bên tặng cho nếu hợp đồng đã có hiệu lực."
+      },
+      {
+        "key": "D",
+        "text": "Trong quan hệ thừa kế theo di chúc, việc người thừa kế có quyền hưởng di sản vẫn tương ứng với nghĩa vụ tôn trọng và thực hiện di chúc của những chủ thể liên quan."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Khẳng định A sai vì trong mọi quan hệ pháp luật, kể cả quan hệ đơn vụ như tặng cho hay thừa kế theo di chúc, quyền chủ thể và nghĩa vụ pháp lý luôn tồn tại tương ứng hai chiều. Đơn vụ chỉ có nghĩa là một bên chủ yếu có quyền và bên kia chủ yếu có nghĩa vụ, chứ không phải quyền tồn tại tách rời khỏi nghĩa vụ tương ứng.",
+    "optionExplanations": {
+      "B": "Nhận định này mô tả chính xác đặc trưng phân bổ không đối xứng của quan hệ pháp luật đơn vụ, khi quyền chủ yếu tập trung ở một phía và nghĩa vụ tập trung ở phía còn lại.",
+      "C": "Nhận định này phản ánh đúng cơ chế tương ứng quyền và nghĩa vụ trong hợp đồng tặng cho không có điều kiện khi hợp đồng đã phát sinh hiệu lực pháp luật.",
+      "D": "Nhận định này nêu đúng sự tương ứng giữa quyền hưởng di sản của người thừa kế theo di chúc với nghĩa vụ pháp lý của người quản lý di sản hoặc các chủ thể khác trong việc thi hành di chúc."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là ĐÚNG khi so sánh cấu trúc quyền chủ thể và nghĩa vụ pháp lý giữa quan hệ pháp luật song vụ và quan hệ pháp luật đơn vụ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ trong quan hệ pháp luật song vụ mới tồn tại sự bảo đảm thực hiện bằng sức mạnh cưỡng chế của Nhà nước, còn quan hệ đơn vụ hoàn toàn dựa vào thiện chí tự nguyện."
+      },
+      {
+        "key": "B",
+        "text": "Trong quan hệ pháp luật song vụ, mỗi bên đều chỉ có quyền hoặc chỉ có nghĩa vụ tại một thời điểm nhất định nên không thể đồng thời vừa là người có quyền vừa là người có nghĩa vụ."
+      },
+      {
+        "key": "C",
+        "text": "Trong quan hệ pháp luật song vụ, mỗi bên đều đồng thời mang cả quyền chủ thể và nghĩa vụ pháp lý đối xứng với nhau, khác với sự phân bổ lệch về một phía trong quan hệ đơn vụ."
+      },
+      {
+        "key": "D",
+        "text": "Quan hệ pháp luật đơn vụ không làm phát sinh bất kỳ trách nhiệm pháp lý nào nếu bên có nghĩa vụ vi phạm cam kết vì không có lợi ích trao đổi ngang giá giữa các bên."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Trong quan hệ pháp luật song vụ (như hợp đồng mua bán, hợp đồng thuê tài sản), các bên đều có quyền và nghĩa vụ đối xứng nhau: quyền của bên này là nghĩa vụ của bên kia và ngược lại. Ngược lại, trong quan hệ đơn vụ (như tặng cho không điều kiện), quyền và nghĩa vụ tập trung lệch về mỗi phía.",
+    "optionExplanations": {
+      "A": "Cả quan hệ đơn vụ và quan hệ song vụ đều là quan hệ pháp luật nên đều được Nhà nước bảo đảm thực hiện bằng các biện pháp cưỡng chế khi cần thiết.",
+      "B": "Trong quan hệ song vụ, hai bên hoàn toàn có thể đồng thời vừa có quyền chủ thể vừa có nghĩa vụ pháp lý tương ứng đối với nhau trong suốt thời gian quan hệ tồn tại.",
+      "D": "Tính không ngang giá trong quan hệ đơn vụ không làm mất đi tính bắt buộc của nghĩa vụ pháp lý; khi vi phạm nghĩa vụ đã phát sinh hiệu lực, chủ thể vẫn có thể phải chịu trách nhiệm pháp lý."
+    }
+  },
+  {
+    "prompt": "Mệnh đề nào sau đây là SAI về vai trò bảo đảm của Nhà nước đối với quyền chủ thể và nghĩa vụ pháp lý trong quan hệ pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Khả năng yêu cầu cơ quan nhà nước có thẩm quyền áp dụng biện pháp cưỡng chế là một trong những nội dung cấu thành nên quyền chủ thể của bên có quyền."
+      },
+      {
+        "key": "B",
+        "text": "Mọi quan hệ pháp luật chỉ có thể được thực hiện trên thực tế khi cơ quan nhà nước trực tiếp sử dụng biện pháp cưỡng chế đối với bên mang nghĩa vụ pháp lý."
+      },
+      {
+        "key": "C",
+        "text": "Nghĩa vụ pháp lý mang tính bắt buộc thực hiện đối với chủ thể mang nghĩa vụ và sự bắt buộc này được hậu thuẫn bởi cơ chế cưỡng chế của Nhà nước."
+      },
+      {
+        "key": "D",
+        "text": "Khi bên mang nghĩa vụ không tự nguyện thực hiện đúng nghĩa vụ pháp lý, bên có quyền có thể kích hoạt cơ chế bảo vệ của Nhà nước để buộc thực hiện hoặc xử lý vi phạm."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Mệnh đề B sai vì phần lớn quan hệ pháp luật trong đời sống được thực hiện một cách tự nguyện, tự giác thông qua ý thức tuân thủ pháp luật của các chủ thể. Cưỡng chế nhà nước đóng vai trò là biện pháp bảo đảm dự phòng khi có hành vi vi phạm hoặc tranh chấp, chứ không phải được áp dụng trực tiếp trong mọi trường hợp.",
+    "optionExplanations": {
+      "A": "Khả năng yêu cầu cơ quan nhà nước có thẩm quyền bảo vệ quyền và lợi ích hợp pháp của mình là một trong ba quyền năng cơ bản cấu thành quyền chủ thể.",
+      "C": "Tính bắt buộc được bảo đảm bằng cưỡng chế nhà nước là đặc trưng phân biệt nghĩa vụ pháp lý với nghĩa vụ đạo đức hay tập quán thông thường.",
+      "D": "Cơ chế bảo vệ của Nhà nước được thiết kế để can thiệp khi nghĩa vụ pháp lý bị vi phạm nhằm khôi phục quyền chủ thể hoặc áp dụng chế tài."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là ĐÚNG NHẤT khi liên kết nội dung của quyền chủ thể trong quan hệ pháp luật với cấu trúc của quy phạm pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quyền chủ thể chỉ phản ánh phần giả định của quy phạm pháp luật vì nó mô tả điều kiện để cá nhân hoặc tổ chức được tham gia vào quan hệ xã hội."
+      },
+      {
+        "key": "B",
+        "text": "Quyền chủ thể chỉ là sự cho phép xử sự trong phần quy định của quy phạm pháp luật và hoàn toàn tách rời khỏi phần chế tài của quy phạm pháp luật."
+      },
+      {
+        "key": "C",
+        "text": "Quyền chủ thể chỉ phát sinh sau khi cơ quan nhà nước áp dụng phần chế tài của quy phạm pháp luật đối với hành vi vi phạm của chủ thể bên kia."
+      },
+      {
+        "key": "D",
+        "text": "Quyền chủ thể cụ thể hóa cách xử sự được phép trong phần quy định, đồng thời được bảo đảm bằng khả năng yêu cầu áp dụng biện pháp nêu ở phần chế tài khi bị xâm hại."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Quyền chủ thể gồm khả năng tự xử sự, yêu cầu bên kia thực hiện nghĩa vụ (tương ứng với phần quy định của quy phạm pháp luật) và khả năng yêu cầu cơ quan nhà nước có thẩm quyền áp dụng biện pháp cưỡng chế bảo vệ (liên hệ trực tiếp với phần chế tài khi quyền bị xâm phạm).",
+    "optionExplanations": {
+      "A": "Phần giả định chỉ nêu hoàn cảnh, điều kiện và chủ thể áp dụng quy phạm, chứ không quy định trực tiếp các quyền năng cụ thể của chủ thể.",
+      "B": "Nếu tách rời khỏi phần chế tài, quyền yêu cầu cơ quan nhà nước bảo vệ bằng biện pháp cưỡng chế sẽ không có cơ sở pháp lý để thực thi trên thực tế.",
+      "C": "Quyền chủ thể phát sinh ngay khi có sự kiện pháp lý phù hợp với phần giả định của quy phạm pháp luật, không phải đợi đến khi có vi phạm và áp dụng chế tài."
+    }
+  },
+  {
+    "prompt": "Khẳng định nào sau đây là ĐÚNG về mối liên hệ giữa nghĩa vụ pháp lý trong quan hệ pháp luật nội dung với hậu quả pháp lý khi chủ thể không thực hiện nghĩa vụ đó?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Việc không thực hiện hoặc thực hiện không đúng nghĩa vụ pháp lý có thể trở thành vi phạm pháp luật, làm phát sinh quan hệ pháp luật bảo vệ để áp dụng chế tài."
+      },
+      {
+        "key": "B",
+        "text": "Nghĩa vụ pháp lý và trách nhiệm pháp lý là hai khái niệm đồng nhất vì ngay từ khi xác lập hợp đồng, bên có nghĩa vụ đã phải chịu trách nhiệm pháp lý."
+      },
+      {
+        "key": "C",
+        "text": "Khi bên có nghĩa vụ không thực hiện nghĩa vụ trong quan hệ pháp luật đơn vụ, quan hệ pháp luật đó tự động chấm dứt mà không phát sinh bất kỳ hệ quả pháp lý nào."
+      },
+      {
+        "key": "D",
+        "text": "Nghĩa vụ pháp lý chỉ phát sinh từ hợp đồng do các bên tự nguyện thỏa thuận, còn quy phạm pháp luật mệnh lệnh chỉ tạo ra trách nhiệm pháp lý."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Nghĩa vụ pháp lý là cách xử sự bắt buộc phải thực hiện trong quan hệ pháp luật điều chỉnh. Khi chủ thể có lỗi không thực hiện hoặc thực hiện không đúng nghĩa vụ đó, hành vi này cấu thành vi phạm pháp luật và làm phát sinh quan hệ pháp luật bảo vệ gắn với trách nhiệm pháp lý.",
+    "optionExplanations": {
+      "B": "Nghĩa vụ pháp lý tồn tại ngay trong quan hệ điều chỉnh bình thường, còn trách nhiệm pháp lý chỉ phát sinh khi có hành vi vi phạm nghĩa vụ pháp lý đó.",
+      "C": "Việc vi phạm nghĩa vụ không làm quan hệ chấm dứt không dấu vết mà làm phát sinh quyền yêu cầu buộc thực hiện đúng nghĩa vụ hoặc bồi thường thiệt hại.",
+      "D": "Nghĩa vụ pháp lý có thể phát sinh trực tiếp từ quy định của pháp luật mệnh lệnh (như nghĩa vụ nộp thuế, nghĩa vụ bảo vệ môi trường) chứ không chỉ từ hợp đồng."
+    }
+  },
+  {
+    "prompt": "Mệnh đề nào sau đây là SAI khi phân tích quyền và nghĩa vụ tương ứng trong các quan hệ hợp đồng song vụ phổ biến như mua bán, thuê hoặc vay tài sản?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Trong hợp đồng mua bán tài sản, quyền nhận tiền của bên bán tương ứng với nghĩa vụ thanh toán tiền của bên mua và quyền nhận tài sản của bên mua tương ứng với nghĩa vụ giao tài sản của bên bán."
+      },
+      {
+        "key": "B",
+        "text": "Trong hợp đồng thuê tài sản, bên cho thuê không chỉ có quyền thu tiền thuê mà còn có nghĩa vụ giao tài sản đúng tình trạng thỏa thuận và bảo đảm quyền sử dụng ổn định cho bên thuê."
+      },
+      {
+        "key": "C",
+        "text": "Trong hợp đồng vay tài sản có lãi, bên cho vay có quyền đòi lại tiền gốc và lãi khi đến hạn, đồng thời phải thực hiện nghĩa vụ giao đủ tiền vay cho bên vay theo đúng thỏa thuận."
+      },
+      {
+        "key": "D",
+        "text": "Trong hợp đồng vay tài sản không có lãi, quan hệ pháp luật giữa các bên trở thành quan hệ đơn vụ tuyệt đối nên bên cho vay không có bất kỳ nghĩa vụ pháp lý nào kể cả nghĩa vụ giao tài sản đã cam kết."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Mệnh đề D sai vì ngay cả trong hợp đồng vay không có lãi, bên cho vay vẫn có nghĩa vụ giao tài sản cho bên vay đúng thời hạn, số lượng, chất lượng như đã thỏa thuận (hoặc nghĩa vụ thông báo khuyết tật của tài sản nếu có). Không thể khẳng định bên cho vay không có bất kỳ nghĩa vụ pháp lý nào.",
+    "optionExplanations": {
+      "A": "Mệnh đề này mô tả chính xác cặp quyền và nghĩa vụ tương ứng hai chiều điển hình trong hợp đồng mua bán tài sản.",
+      "B": "Mệnh đề này phản ánh đúng tính song vụ của hợp đồng thuê tài sản khi cả bên cho thuê và bên thuê đều có các quyền và nghĩa vụ đối xứng.",
+      "C": "Mệnh đề này trình bày chính xác sự đan xen giữa quyền đòi nợ và nghĩa vụ giao tài sản vay của bên cho vay trong hợp đồng vay có lãi."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là ĐÚNG NHẤT về nguyên tắc tương ứng giữa quyền chủ thể và nghĩa vụ pháp lý trong lý luận chung về quan hệ pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Số lượng quyền chủ thể của một bên trong mọi quan hệ pháp luật luôn phải bằng đúng số lượng nghĩa vụ pháp lý của chính bên đó để bảo đảm công bằng."
+      },
+      {
+        "key": "B",
+        "text": "Mỗi quyền chủ thể trong quan hệ pháp luật luôn tương ứng với một nghĩa vụ pháp lý ở phía chủ thể khác, tạo thành cặp nội dung thống nhất không thể tách rời."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ trong các quan hệ pháp luật dân sự có yếu tố tài sản thì quyền chủ thể mới cần có nghĩa vụ pháp lý tương ứng đi kèm."
+      },
+      {
+        "key": "D",
+        "text": "Nghĩa vụ pháp lý luôn xuất hiện trước quyền chủ thể về mặt thời gian trong mọi quan hệ pháp luật được xác lập giữa các cá nhân."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Theo lý luận chung về nhà nước và pháp luật, nội dung của quan hệ pháp luật là sự thống nhất biện chứng giữa quyền chủ thể và nghĩa vụ pháp lý: quyền của chủ thể này chỉ có thể thực hiện được khi có nghĩa vụ tương ứng của chủ thể khác (thực hiện hành vi hoặc kiềm chế hành vi).",
+    "optionExplanations": {
+      "A": "Trong quan hệ đơn vụ, một bên có thể có nhiều quyền hơn và ít nghĩa vụ hơn, nên sự tương ứng là giữa quyền của bên này với nghĩa vụ của bên kia, không phải cân bằng số lượng trên cùng một chủ thể.",
+      "C": "Nguyên tắc tương ứng giữa quyền và nghĩa vụ áp dụng cho mọi quan hệ pháp luật ở tất cả các ngành luật, bao gồm cả hành chính, hình sự, lao động và hôn nhân gia đình.",
+      "D": "Quyền chủ thể và nghĩa vụ pháp lý cùng phát sinh đồng thời khi có sự kiện pháp lý làm phát sinh quan hệ pháp luật, không có chuyện nghĩa vụ luôn có trước quyền."
+    }
+  },
+  {
+    "prompt": "Khẳng định nào sau đây là ĐÚNG khi phân biệt giữa khách thể của quan hệ pháp luật và đối tượng tác động cụ thể trong một quan hệ pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Khách thể của quan hệ pháp luật luôn đồng nhất với vật chất hữu hình mà các bên cầm nắm hoặc trao đổi trực tiếp với nhau trong giao dịch."
+      },
+      {
+        "key": "B",
+        "text": "Đối tượng tác động cụ thể là khái niệm rộng hơn, bao trùm cả các giá trị tinh thần và hành vi dịch vụ mà các chủ thể hướng tới khi tham gia quan hệ pháp luật."
+      },
+      {
+        "key": "C",
+        "text": "Khách thể của quan hệ pháp luật là lợi ích vật chất, tinh thần hoặc hành vi mà chủ thể hướng tới, còn đối tượng tác động là sự vật, hiện tượng cụ thể chịu sự tác động trực tiếp của hành vi chủ thể."
+      },
+      {
+        "key": "D",
+        "text": "Trong các quan hệ pháp luật có tài sản hữu hình, chỉ có đối tượng tác động cụ thể chứ không tồn tại khách thể của quan hệ pháp luật."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Khách thể của quan hệ pháp luật là cái mà các chủ thể hướng tới nhằm đạt được hoặc bảo vệ khi tham gia quan hệ (lợi ích vật chất, tinh thần, hành vi nhất định). Trong khi đó, đối tượng tác động cụ thể là thực thể vật chất hoặc bộ phận cụ thể mà hành vi của chủ thể trực tiếp tác động lên để đạt được lợi ích đó.",
+    "optionExplanations": {
+      "A": "Khách thể của quan hệ pháp luật không chỉ là vật chất hữu hình mà còn có thể là lợi ích tinh thần (danh dự, nhân phẩm) hoặc hành vi phục vụ (dịch vụ khám bệnh, vận chuyển).",
+      "B": "Lợi ích tinh thần hay hành vi mà chủ thể hướng tới chính là khách thể của quan hệ pháp luật, chứ không phải khái niệm đối tượng tác động cụ thể.",
+      "D": "Mọi quan hệ pháp luật đều có khách thể; ngay cả khi có tài sản hữu hình, lợi ích vật chất gắn với quyền sở hữu hay quyền sử dụng tài sản đó vẫn là khách thể của quan hệ pháp luật."
+    }
+  },
+  {
+    "prompt": "Mệnh đề nào sau đây là SAI khi so sánh khách thể của quan hệ pháp luật với khách thể của vi phạm pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Khách thể của quan hệ pháp luật và khách thể của vi phạm pháp luật hoàn toàn đồng nhất với nhau vì đều chỉ những tài sản hoặc lợi ích cụ thể mà người vi phạm muốn chiếm đoạt."
+      },
+      {
+        "key": "B",
+        "text": "Khách thể của vi phạm pháp luật là những quan hệ xã hội được pháp luật bảo vệ nhưng đã bị hành vi vi phạm pháp luật xâm hại hoặc đe dọa xâm hại."
+      },
+      {
+        "key": "C",
+        "text": "Khách thể của quan hệ pháp luật là yếu tố thúc đẩy các chủ thể tham gia vào quan hệ pháp luật để thỏa mãn nhu cầu vật chất, tinh thần hoặc xã hội hợp pháp."
+      },
+      {
+        "key": "D",
+        "text": "Mức độ nguy hiểm của hành vi vi phạm pháp luật phụ thuộc phần lớn vào tính chất và tầm quan trọng của khách thể vi phạm pháp luật bị xâm hại."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Mệnh đề A sai vì khách thể của vi phạm pháp luật là quan hệ xã hội được pháp luật bảo vệ bị xâm hại (ví dụ quan hệ sở hữu, tính mạng, sức khỏe, trật tự quản lý hành chính), chứ không đồng nhất với vật cụ thể hay mục đích chiếm đoạt của người vi phạm; còn khách thể của quan hệ pháp luật là lợi ích hoặc hành vi mà chủ thể hướng tới.",
+    "optionExplanations": {
+      "B": "Mệnh đề này định nghĩa chính xác khái niệm khách thể của vi phạm pháp luật trong lý luận về cấu thành vi phạm pháp luật.",
+      "C": "Mệnh đề này phản ánh đúng bản chất và vai trò tạo động lực của khách thể đối với việc hình thành quan hệ pháp luật.",
+      "D": "Tầm quan trọng của quan hệ xã hội bị xâm hại (khách thể của vi phạm pháp luật) là tiêu chí cốt lõi để đánh giá mức độ nguy hiểm cho xã hội và phân loại vi phạm pháp luật."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là ĐÚNG NHẤT khi phân tích cấu trúc khách thể và đối tượng tác động trong một hành vi trộm cắp tài sản?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chiếc tài sản bị lấy cắp vừa là khách thể của vi phạm pháp luật, vừa là chủ thể bị động trong quan hệ pháp luật hình sự."
+      },
+      {
+        "key": "B",
+        "text": "Lợi ích kinh tế mà người trộm cắp thu được sau khi tiêu thụ tài sản chính là khách thể của vi phạm pháp luật bị xâm hại."
+      },
+      {
+        "key": "C",
+        "text": "Hành vi lén lút chiếm đoạt tài sản là khách thể của vi phạm pháp luật, còn chủ sở hữu tài sản là đối tượng tác động cụ thể."
+      },
+      {
+        "key": "D",
+        "text": "Tài sản cụ thể bị chiếm đoạt là đối tượng tác động của hành vi vi phạm, còn quan hệ sở hữu tài sản được pháp luật bảo vệ mới là khách thể của vi phạm pháp luật."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Trong hành vi trộm cắp tài sản, hành vi lén lút tác động trực tiếp vào vật cụ thể (như xe máy, điện thoại) nên vật đó là đối tượng tác động. Tuy nhiên, cái bị xâm hại về mặt pháp lý là quan hệ sở hữu được pháp luật bảo vệ, nên quan hệ sở hữu chính là khách thể của vi phạm pháp luật.",
+    "optionExplanations": {
+      "A": "Vật bị lấy cắp không thể là chủ thể của quan hệ pháp luật và cũng không phải là bản thân quan hệ xã hội tạo nên khách thể của vi phạm pháp luật.",
+      "B": "Lợi ích kinh tế mà người phạm tội hướng tới là động cơ hoặc mục đích phạm tội, không phải là quan hệ xã hội được pháp luật bảo vệ bị xâm hại.",
+      "C": "Hành vi lén lút chiếm đoạt thuộc mặt khách quan của vi phạm pháp luật, còn chủ sở hữu là chủ thể bị xâm hại quyền, không phải đối tượng vật chất bị tác động trực tiếp."
+    }
+  },
+  {
+    "prompt": "Khẳng định nào sau đây là ĐÚNG về trường hợp hành vi của chủ thể giữ vai trò là khách thể của quan hệ pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hành vi không bao giờ có thể trở thành khách thể của quan hệ pháp luật vì hành vi chỉ thuộc về nội dung hoặc sự kiện pháp lý."
+      },
+      {
+        "key": "B",
+        "text": "Trong các quan hệ pháp luật cung ứng dịch vụ như khám chữa bệnh, vận chuyển hay tư vấn pháp lý, chính hành vi phục vụ mang lại lợi ích cho bên thuê dịch vụ là khách thể của quan hệ pháp luật."
+      },
+      {
+        "key": "C",
+        "text": "Khi hành vi là khách thể của quan hệ pháp luật thì công cụ, phương tiện dùng để thực hiện hành vi đó tự động mất tư cách là đối tượng vật chất liên quan."
+      },
+      {
+        "key": "D",
+        "text": "Hành vi chỉ trở thành khách thể của quan hệ pháp luật khi đó là hành vi vi phạm pháp luật gây thiệt hại cho Nhà nước."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Bên cạnh lợi ích vật chất và lợi ích tinh thần, hành vi (như thực hiện công việc dịch vụ, chăm sóc y tế, vận chuyển hành khách, bảo vệ tài sản) là một nhóm khách thể quan trọng của quan hệ pháp luật khi đó là thứ mà bên có quyền hướng tới để đáp ứng nhu cầu của mình.",
+    "optionExplanations": {
+      "A": "Quan điểm này thu hẹp sai lầm khái niệm khách thể, bỏ qua nhóm quan hệ dịch vụ mà lợi ích hướng tới nằm ở chính hoạt động thực hiện công việc.",
+      "C": "Công cụ, phương tiện vẫn giữ vai trò là tài sản hoặc điều kiện vật chất hỗ trợ thực hiện dịch vụ, không mất đi tính chất vật chất của chúng.",
+      "D": "Hành vi vi phạm pháp luật là sự kiện pháp lý làm phát sinh quan hệ pháp luật bảo vệ, chứ không phải khách thể của quan hệ pháp luật điều chỉnh."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là SAI khi bàn về khách thể trong quan hệ pháp luật nhân thân so với quan hệ pháp luật tài sản?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Khách thể của quan hệ pháp luật nhân thân thường là những giá trị tinh thần gắn liền với cá nhân hoặc tổ chức như danh dự, nhân phẩm, uy tín, họ tên hoặc quyền tác giả phần nhân thân."
+      },
+      {
+        "key": "B",
+        "text": "Các giá trị tinh thần làm khách thể của quan hệ pháp luật nhân thân về nguyên tắc không thể chuyển dịch tự do như hàng hóa thông thường trên thị trường."
+      },
+      {
+        "key": "C",
+        "text": "Vì không thể quy đổi trực tiếp thành tiền nên các giá trị nhân thân không thể trở thành khách thể của quan hệ pháp luật và không được bảo vệ khi bị xâm hại."
+      },
+      {
+        "key": "D",
+        "text": "Khi giá trị nhân thân bị xâm hại trái pháp luật, quan hệ pháp luật bảo vệ vẫn phát sinh và chủ thể vi phạm có thể phải xin lỗi công khai, cải chính thông tin hoặc bồi thường tổn thất tinh thần."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Nhận định C sai vì pháp luật công nhận và bảo vệ mạnh mẽ các giá trị tinh thần (danh dự, nhân phẩm, uy tín, bí mật đời tư) với tư cách là khách thể của quan hệ pháp luật nhân thân. Dù không định giá ngang giá như tài sản, chúng vẫn là khách thể hợp pháp và được bảo vệ bằng các chế tài dân sự, hành chính hoặc hình sự.",
+    "optionExplanations": {
+      "A": "Nhận định này liệt kê chính xác các giá trị tinh thần đặc trưng làm khách thể của nhóm quan hệ pháp luật nhân thân.",
+      "B": "Tính gắn liền với chủ thể và không thể chuyển giao tự do là đặc điểm cơ bản của quyền nhân thân so với quyền tài sản.",
+      "D": "Nhận định này nêu đúng hậu quả pháp lý khi quyền nhân thân bị xâm phạm theo quy định của pháp luật dân sự hiện hành."
+    }
+  },
+  {
+    "prompt": "Mệnh đề nào sau đây là ĐÚNG NHẤT khi kết nối vai trò của quy phạm pháp luật với khách thể của quan hệ pháp luật và khách thể của vi phạm pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quy phạm pháp luật xác lập và bảo vệ các quan hệ xã hội; khi quan hệ vận hành hợp pháp thì lợi ích các bên hướng tới là khách thể của quan hệ pháp luật, còn khi bị xâm hại trái pháp luật thì chính quan hệ xã hội được bảo vệ đó là khách thể của vi phạm pháp luật."
+      },
+      {
+        "key": "B",
+        "text": "Quy phạm pháp luật chỉ quy định về khách thể của vi phạm pháp luật trong luật hình sự, còn khách thể của quan hệ pháp luật do các bên tự đặt ra ngoài phạm vi điều chỉnh của quy phạm pháp luật."
+      },
+      {
+        "key": "C",
+        "text": "Khách thể của quan hệ pháp luật luôn đứng cao hơn quy phạm pháp luật và quyết định việc chủ thể có cần tuân thủ phần giả định của quy phạm pháp luật hay không."
+      },
+      {
+        "key": "D",
+        "text": "Mỗi quy phạm pháp luật chỉ bảo vệ duy nhất một đối tượng vật chất hữu hình, đồng thời cấm mọi chủ thể tiếp cận đối tượng đó dưới bất kỳ hình thức nào."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Mệnh đề A thể hiện chính xác trục liên kết giữa quy phạm pháp luật, quan hệ pháp luật và vi phạm pháp luật: quy phạm pháp luật điều chỉnh và bảo vệ quan hệ xã hội; trong trạng thái thực hiện pháp luật bình thường, lợi ích mà chủ thể hướng tới là khách thể của quan hệ pháp luật, còn khi xảy ra hành vi trái pháp luật, quan hệ xã hội được bảo vệ bị xâm hại chính là khách thể của vi phạm pháp luật.",
+    "optionExplanations": {
+      "B": "Cả khách thể của quan hệ pháp luật và khách thể của vi phạm pháp luật đều gắn liền với phạm vi điều chỉnh và bảo vệ của các quy phạm pháp luật thuộc mọi ngành luật.",
+      "C": "Quy phạm pháp luật là chuẩn mực bắt buộc chung; chủ thể muốn đạt được lợi ích hợp pháp vẫn phải tuân thủ đầy đủ các điều kiện do quy phạm pháp luật đặt ra.",
+      "D": "Quy phạm pháp luật bảo vệ các quan hệ xã hội và lợi ích hợp pháp đa dạng, chứ không chỉ bảo vệ một vật hữu hình hay cấm tuyệt đối mọi sự tiếp cận."
+    }
+  },
+  {
+    "prompt": "Khẳng định nào sau đây là SAI về điều kiện để một sự kiện thực tế trở thành sự kiện pháp lý?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sự kiện thực tế đó phải được quy phạm pháp luật dự liệu trước trong phần giả định gắn với hậu quả làm phát sinh, thay đổi hoặc chấm dứt quan hệ pháp luật."
+      },
+      {
+        "key": "B",
+        "text": "Cùng một sự kiện thực tế có thể là sự kiện pháp lý trong lĩnh vực pháp luật này nhưng lại không làm phát sinh hậu quả pháp lý trong một quan hệ xã hội không được pháp luật điều chỉnh."
+      },
+      {
+        "key": "C",
+        "text": "Sự kiện thực tế chỉ trở thành sự kiện pháp lý khi nó xảy ra trên thực tế và khớp với các điều kiện, hoàn cảnh được quy phạm pháp luật hiện hành ghi nhận."
+      },
+      {
+        "key": "D",
+        "text": "Mọi sự kiện thực tế đều tự động trở thành sự kiện pháp lý nếu các bên tham gia giao tiếp xã hội tự thỏa thuận miệng coi đó là căn cứ phát sinh quan hệ pháp luật bất chấp quy định pháp luật."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Khẳng định D sai vì một sự kiện thực tế chỉ trở thành sự kiện pháp lý khi được quy phạm pháp luật dự liệu là căn cứ làm phát sinh, thay đổi hoặc chấm dứt quan hệ pháp luật. Ý chí chủ quan hoặc thỏa thuận trái pháp luật không thể biến một sự kiện không được pháp luật thừa nhận thành sự kiện pháp lý hợp pháp.",
+    "optionExplanations": {
+      "A": "Việc được dự liệu trong bộ phận giả định của quy phạm pháp luật là điều kiện tiên quyết để nhận diện một sự kiện pháp lý.",
+      "B": "Tính chất sự kiện pháp lý phụ thuộc vào quy phạm pháp luật điều chỉnh từng lĩnh vực cụ thể, nên một sự kiện có thể có giá trị pháp lý ở lĩnh vực này mà không ở lĩnh vực khác.",
+      "C": "Sự kiện pháp lý đòi hỏi phải có sự kiện xảy ra trên thực tế kết hợp với sự dự liệu của quy phạm pháp luật đang có hiệu lực."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là ĐÚNG khi phân biệt sự biến pháp lý tuyệt đối và sự biến pháp lý tương đối?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sự biến pháp lý tuyệt đối là hành vi không hành động có chủ ý của con người, còn sự biến pháp lý tương đối là hành vi hành động hợp pháp."
+      },
+      {
+        "key": "B",
+        "text": "Sự biến pháp lý tuyệt đối phát sinh và diễn biến hoàn toàn độc lập với ý chí con người, còn sự biến pháp lý tương đối khởi phát từ hành vi của con người nhưng diễn biến và hậu quả tiếp theo vượt ngoài ý chí kiểm soát của chủ thể."
+      },
+      {
+        "key": "C",
+        "text": "Sự biến pháp lý tuyệt đối chỉ làm phát sinh quan hệ pháp luật hình sự, còn sự biến pháp lý tương đối chỉ làm chấm dứt quan hệ pháp luật dân sự."
+      },
+      {
+        "key": "D",
+        "text": "Cả sự biến pháp lý tuyệt đối và sự biến pháp lý tương đối đều đòi hỏi phải có lỗi cố ý trực tiếp của chủ thể gây ra sự kiện mới tạo ra hậu quả pháp lý."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Sự biến pháp lý tuyệt đối (như thiên tai, động đất tự nhiên, cái chết do tuổi già) không bắt nguồn từ ý chí con người. Trong khi đó, sự biến pháp lý tương đối có nguyên nhân ban đầu từ hành vi con người (như vô ý làm cháy lan, phát tán dịch bệnh) nhưng quá trình diễn biến và hậu quả pháp lý phát sinh nằm ngoài ý chí điều khiển của người đó.",
+    "optionExplanations": {
+      "A": "Sự biến pháp lý là nhóm sự kiện không phụ thuộc vào ý chí trực tiếp về hậu quả pháp lý, không phải là hành vi pháp lý có chủ ý.",
+      "C": "Cả hai loại sự biến đều có thể tác động đến nhiều ngành luật khác nhau như dân sự, bảo hiểm, lao động hoặc hành chính, không bị giới hạn cứng nhắc như vậy.",
+      "D": "Nếu có lỗi cố ý trực tiếp điều khiển diễn biến và hậu quả thì đó thuộc nhóm hành vi pháp lý bất hợp pháp chứ không phải sự biến pháp lý."
+    }
+  },
+  {
+    "prompt": "Mệnh đề nào sau đây là ĐÚNG NHẤT khi phân tích đặc điểm của hành vi pháp lý dưới dạng không hành động?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hành vi không hành động luôn bị coi là vi phạm pháp luật vì pháp luật chỉ khuyến khích các chủ thể tích cực thực hiện hành động thực tế."
+      },
+      {
+        "key": "B",
+        "text": "Hành vi không hành động không bao giờ là sự kiện pháp lý vì khi chủ thể không làm gì thì không có tác động vật lý nào ra thế giới khách quan."
+      },
+      {
+        "key": "C",
+        "text": "Hành vi pháp lý không hành động có thể là hợp pháp khi chủ thể kiềm chế thực hiện điều pháp luật cấm, hoặc bất hợp pháp khi chủ thể không thực hiện nghĩa vụ mà pháp luật buộc phải làm."
+      },
+      {
+        "key": "D",
+        "text": "Hành vi không hành động chỉ tồn tại trong quan hệ pháp luật dân sự khi một bên từ chối nhận di sản thừa kế bằng văn bản."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Hành vi pháp lý không hành động tồn tại ở cả hai chiều: hợp pháp (ví dụ công dân không xâm phạm tài sản của người khác theo quy phạm cấm đoán) và bất hợp pháp (ví dụ người có điều kiện nhưng không cứu giúp người đang ở trong tình trạng nguy hiểm đến tính mạng, hoặc trốn tránh nghĩa vụ kê khai nộp thuế).",
+    "optionExplanations": {
+      "A": "Khi pháp luật đặt ra quy phạm cấm đoán, việc không hành động (kiềm chế không làm điều bị cấm) chính là hình thức tuân thủ pháp luật hợp pháp.",
+      "B": "Trong khoa học pháp lý, sự không hành động khi có nghĩa vụ phải hành động vẫn có ý nghĩa pháp lý và là một dạng sự kiện pháp lý.",
+      "D": "Hành vi không hành động xuất hiện rộng rãi trong nhiều ngành luật như hình sự, hành chính, thuế và lao động, không chỉ giới hạn ở việc từ chối nhận di sản."
+    }
+  },
+  {
+    "prompt": "Khẳng định nào sau đây là SAI về phạm vi tác động của một sự kiện pháp lý đối với các quan hệ pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mỗi sự kiện pháp lý đơn lẻ chỉ có thể tác động đến duy nhất một quan hệ pháp luật tại một thời điểm và không bao giờ đồng thời làm phát sinh, thay đổi hoặc chấm dứt các quan hệ pháp luật khác."
+      },
+      {
+        "key": "B",
+        "text": "Một sự kiện pháp lý như cái chết của một cá nhân có thể đồng thời làm chấm dứt quan hệ hôn nhân, chấm dứt hợp đồng lao động và làm phát sinh quan hệ pháp luật về thừa kế."
+      },
+      {
+        "key": "C",
+        "text": "Một hành vi vi phạm pháp luật có thể đồng thời làm thay đổi hoặc chấm dứt quan hệ lao động hiện có và làm phát sinh quan hệ pháp luật bảo vệ về bồi thường thiệt hại hoặc xử lý kỷ luật."
+      },
+      {
+        "key": "D",
+        "text": "Trong thực tiễn áp dụng pháp luật, nhiều sự kiện pháp lý phức tạp đòi hỏi phải hội tụ đủ một tổ hợp nhiều sự kiện đơn lẻ mới làm phát sinh hoặc chấm dứt một quan hệ pháp luật."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Khẳng định A sai vì một sự kiện pháp lý hoàn toàn có thể đồng thời tạo ra nhiều hệ quả pháp lý khác nhau đối với nhiều quan hệ pháp luật cùng lúc: vừa làm phát sinh quan hệ này, vừa làm thay đổi hoặc chấm dứt các quan hệ khác.",
+    "optionExplanations": {
+      "B": "Ví dụ về cái chết của một cá nhân minh họa chính xác khả năng một sự kiện pháp lý tác động đa chiều lên nhiều quan hệ pháp luật đồng thời.",
+      "C": "Một hành vi vi phạm nghĩa vụ lao động nghiêm trọng vừa có thể dẫn đến chấm dứt quan hệ lao động vừa làm phát sinh quan hệ trách nhiệm vật chất.",
+      "D": "Cấu trúc sự kiện pháp lý phức tạp (tổ hợp nhiều sự kiện cùng xảy ra theo trình tự hoặc điều kiện luật định) là hiện tượng phổ biến trong thực tiễn pháp lý."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là ĐÚNG về vị trí của vi phạm pháp luật trong hệ thống phân loại sự kiện pháp lý?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vi phạm pháp luật được xếp vào nhóm sự biến pháp lý vì hậu quả chế tài xảy ra ngoài mong muốn chủ quan của người thực hiện hành vi."
+      },
+      {
+        "key": "B",
+        "text": "Vi phạm pháp luật chỉ là một hiện tượng xã hội thuần túy nằm ngoài khái niệm sự kiện pháp lý vì pháp luật không khuyến khích hành vi trái pháp luật."
+      },
+      {
+        "key": "C",
+        "text": "Mọi hành vi pháp lý bất hợp pháp đều đồng nhất tuyệt đối với vi phạm pháp luật mà không cần xem xét yếu tố lỗi hay năng lực trách nhiệm pháp lý."
+      },
+      {
+        "key": "D",
+        "text": "Vi phạm pháp luật là một loại hành vi pháp lý bất hợp pháp có lỗi do chủ thể có năng lực trách nhiệm pháp lý thực hiện và là sự kiện pháp lý làm phát sinh quan hệ pháp luật bảo vệ."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Trong phân loại sự kiện pháp lý, hành vi pháp lý chia thành hành vi hợp pháp và hành vi bất hợp pháp. Vi phạm pháp luật là hành vi trái pháp luật, có lỗi, do chủ thể có năng lực trách nhiệm pháp lý thực hiện, đóng vai trò là sự kiện pháp lý làm phát sinh quan hệ pháp luật bảo vệ để truy cứu trách nhiệm pháp lý.",
+    "optionExplanations": {
+      "A": "Dù người vi phạm không mong muốn bị xử phạt, hành vi vi phạm vẫn xuất phát từ ý chí có lỗi của con người nên thuộc nhóm hành vi pháp lý bất hợp pháp, không phải sự biến.",
+      "B": "Dù bị pháp luật lên án và ngăn chặn, vi phạm pháp luật vẫn được quy phạm pháp luật dự liệu để làm căn cứ phát sinh quan hệ trách nhiệm pháp lý, nên chắc chắn là sự kiện pháp lý.",
+      "C": "Hành vi trái pháp luật của người mất năng lực hành vi hoặc không có lỗi không cấu thành vi phạm pháp luật, nên hai khái niệm này không đồng nhất tuyệt đối."
+    }
+  },
+  {
+    "prompt": "Mệnh đề nào sau đây là SAI khi phân biệt hành vi pháp lý hợp pháp với hành vi pháp lý bất hợp pháp?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hành vi pháp lý hợp pháp là xử sự phù hợp với quy định của pháp luật, được thực hiện dưới hình thức tuân thủ, thi hành, sử dụng hoặc áp dụng pháp luật."
+      },
+      {
+        "key": "B",
+        "text": "Mọi hành vi của con người gây ra thiệt hại về tài sản hoặc sức khỏe cho người khác trên thực tế đều đương nhiên bị xếp vào nhóm hành vi pháp lý bất hợp pháp."
+      },
+      {
+        "key": "C",
+        "text": "Hành vi gây thiệt hại trong tình thế phòng vệ chính đáng hoặc tình thế cấp thiết theo đúng giới hạn luật định vẫn được coi là hành vi hợp pháp."
+      },
+      {
+        "key": "D",
+        "text": "Việc phân biệt hành vi hợp pháp và hành vi bất hợp pháp phải căn cứ vào tính chất trái pháp luật của hành vi chứ không chỉ nhìn vào hậu quả vật chất đơn thuần."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Mệnh đề B sai vì có những hành vi gây thiệt hại thực tế nhưng vẫn hợp pháp theo quy định của pháp luật, chẳng hạn như phòng vệ chính đáng, tình thế cấp thiết, thi hành mệnh lệnh hợp pháp hoặc thực hiện biện pháp cưỡng chế đúng thẩm quyền của cơ quan nhà nước.",
+    "optionExplanations": {
+      "A": "Mệnh đề này khái quát chính xác các hình thức biểu hiện của hành vi pháp lý hợp pháp trong đời sống pháp luật.",
+      "C": "Pháp luật loại trừ tính trái pháp luật đối với hành vi trong giới hạn phòng vệ chính đáng và tình thế cấp thiết.",
+      "D": "Tiêu chí cốt lõi để phân loại hành vi là sự phù hợp hay trái ngược với yêu cầu của quy phạm pháp luật, không chỉ dựa vào thiệt hại cơ học."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là ĐÚNG về mối liên hệ cấu trúc giữa quy phạm pháp luật, sự kiện pháp lý và quan hệ pháp luật bảo vệ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phần chế tài của quy phạm pháp luật trực tiếp tạo ra quan hệ pháp luật điều chỉnh ngay cả khi chưa có bất kỳ sự kiện pháp lý nào xảy ra trên thực tế."
+      },
+      {
+        "key": "B",
+        "text": "Sự kiện pháp lý chỉ gắn với phần quy định của quy phạm pháp luật và hoàn toàn không liên quan đến việc kích hoạt phần chế tài khi có vi phạm pháp luật."
+      },
+      {
+        "key": "C",
+        "text": "Phần giả định của quy phạm pháp luật dự liệu các sự kiện pháp lý làm phát sinh, thay đổi hoặc chấm dứt quan hệ pháp luật; còn khi xuất hiện sự kiện pháp lý là vi phạm pháp luật thì phần chế tài làm phát sinh quan hệ pháp luật bảo vệ."
+      },
+      {
+        "key": "D",
+        "text": "Quan hệ pháp luật bảo vệ chỉ có thể phát sinh từ các sự biến pháp lý tuyệt đối chứ không bao giờ phát sinh từ hành vi pháp lý bất hợp pháp của chủ thể."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Cấu trúc quy phạm pháp luật vận hành thông qua sự kiện pháp lý: phần giả định mô hình hóa điều kiện, hoàn cảnh (tức sự kiện pháp lý) để khi xảy ra trên thực tế sẽ làm phát sinh, thay đổi hoặc chấm dứt quan hệ pháp luật; riêng khi sự kiện pháp lý là hành vi vi phạm pháp luật xảy ra, phần chế tài sẽ được áp dụng để hình thành quan hệ pháp luật bảo vệ.",
+    "optionExplanations": {
+      "A": "Phần chế tài chỉ được áp dụng khi có hành vi vi phạm pháp luật xảy ra trên thực tế, không tự động tạo ra quan hệ pháp luật điều chỉnh khi chưa có sự kiện pháp lý.",
+      "B": "Vi phạm pháp luật chính là một loại sự kiện pháp lý đặc biệt đóng vai trò cầu nối để kích hoạt phần chế tài của quy phạm pháp luật.",
+      "D": "Quan hệ pháp luật bảo vệ phát sinh chủ yếu từ hành vi vi phạm pháp luật của chủ thể chứ không phải từ sự biến pháp lý tuyệt đối."
+    }
+  }
+]

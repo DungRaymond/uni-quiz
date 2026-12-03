@@ -57,8 +57,8 @@ try {
   const hardResponse = await fetch(base + '/api/quiz/bank?subject=pldc-hard');
   assert.equal(hardResponse.status, 200);
   const hardPayload = await hardResponse.json();
-  assert.equal(hardPayload.questions.length, 300);
-  assert.equal(hardPayload.answerKeys.length, 300);
+  assert.equal(hardPayload.questions.length, 500);
+  assert.equal(hardPayload.answerKeys.length, 500);
   const cachedHard = validateCache({ ...hardPayload, questions: hardPayload.questions.map((question) => ({ ...question, ...hardPayload.answerKeys.find((item) => item.id === question.id) })) });
   assert.equal(sampleCachedQuestions(cachedHard).length, 40);
   assert.ok(!html.includes(hardPayload.questions[0].prompt), 'SSR must not expose PLDC hard questions.');

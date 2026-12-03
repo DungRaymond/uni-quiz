@@ -1,0 +1,562 @@
+[
+  {
+    "prompt": "Nhận định nào sau đây là ĐÚNG NHẤT khi phân tích mối liên hệ giữa Nhà nước, bộ phận chế tài của quy phạm pháp luật và trách nhiệm pháp lý?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mọi bộ phận chế tài trong quy phạm pháp luật đều chỉ mô tả hậu quả bất lợi mà Nhà nước áp dụng đối với chủ thể vi phạm, không bao giờ chứa đựng biện pháp khôi phục quyền lợi cho bên bị thiệt hại."
+      },
+      {
+        "key": "B",
+        "text": "Nội dung cụ thể của trách nhiệm pháp lý được rút ra từ bộ phận chế tài của quy phạm pháp luật do Nhà nước ban hành hoặc thừa nhận, bảo đảm thực hiện bằng sức mạnh cưỡng chế của quyền lực công."
+      },
+      {
+        "key": "C",
+        "text": "Chế tài pháp luật tự động phát sinh hiệu lực trừng phạt ngay khi chủ thể thực hiện hành vi trái pháp luật, không cần thông qua hoạt động áp dụng pháp luật của cơ quan nhà nước có thẩm quyền."
+      },
+      {
+        "key": "D",
+        "text": "Nhà nước có toàn quyền ấn định mức độ trách nhiệm pháp lý theo ý chí chủ quan của cơ quan xét xử mà không bị ràng buộc bởi khung chế tài đã được quy định sẵn trong văn bản quy phạm pháp luật."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Theo lý luận chung về nhà nước và pháp luật, Nhà nước sử dụng pháp luật làm công cụ quản lý xã hội, trong đó bộ phận chế tài dự liệu những hậu quả pháp lý bất lợi (trừng phạt hoặc buộc khôi phục) khi chủ thể vi phạm phần quy định. Khi vi phạm xảy ra, cơ quan có thẩm quyền căn cứ vào bộ phận chế tài để xác định nội dung trách nhiệm pháp lý và bảo đảm thi hành bằng cưỡng chế nhà nước.",
+    "optionExplanations": {
+      "A": "Nhận định này sai vì chế tài dân sự chủ yếu mang tính chất khôi phục tình trạng ban đầu hoặc buộc bồi thường thiệt hại cho bên bị xâm hại quyền lợi.",
+      "C": "Nhận định này sai vì đa số các loại trách nhiệm pháp lý (đặc biệt là hình sự, hành chính, kỷ luật) đòi hỏi phải có quyết định áp dụng pháp luật của chủ thể có thẩm quyền mới phát sinh hiệu lực thi hành cưỡng chế.",
+      "D": "Nhận định này sai vì nguyên tắc pháp chế đòi hỏi cơ quan áp dụng pháp luật phải tuân thủ nghiêm ngặt giới hạn, loại và mức chế tài được quy định trong pháp luật hiện hành."
+    }
+  },
+  {
+    "prompt": "Mệnh đề nào sau đây là DUY NHẤT SAI về mối quan hệ giữa vi phạm pháp luật và việc truy cứu trách nhiệm pháp lý?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vi phạm pháp luật là cơ sở thực tế duy nhất làm phát sinh trách nhiệm pháp lý, nhưng không phải mọi hành vi vi phạm pháp luật trên thực tế đều dẫn đến việc bị truy cứu trách nhiệm pháp lý."
+      },
+      {
+        "key": "B",
+        "text": "Khi thời hiệu truy cứu trách nhiệm pháp lý đã hết theo quy định của luật, cơ quan nhà nước có thẩm quyền không được phép áp dụng chế tài xử phạt đối với chủ thể đã thực hiện hành vi vi phạm."
+      },
+      {
+        "key": "C",
+        "text": "Mọi trường hợp chủ thể đã thực hiện hành vi có đủ bốn yếu tố cấu thành vi phạm pháp luật đều bắt buộc phải gánh chịu chế tài pháp lý, ngoại trừ trường hợp chủ thể đó chưa đủ tuổi chịu trách nhiệm."
+      },
+      {
+        "key": "D",
+        "text": "Trường hợp người thực hiện hành vi vi phạm pháp luật đã chết hoặc được cơ quan có thẩm quyền miễn trách nhiệm pháp lý theo luật định thì việc truy cứu trách nhiệm mang tính nhân thân sẽ chấm dứt."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Dù hành vi có đủ cấu thành vi phạm pháp luật, việc truy cứu trách nhiệm pháp lý vẫn không diễn ra trong nhiều trường hợp như hết thời hiệu truy cứu, người vi phạm đã chết, hoặc được miễn trách nhiệm pháp lý theo chính sách khoan hồng của Nhà nước, chứ không chỉ riêng trường hợp chưa đủ tuổi.",
+    "optionExplanations": {
+      "A": "Mệnh đề này phản ánh đúng nguyên tắc cơ bản: không có vi phạm pháp luật thì không có trách nhiệm pháp lý, song có vi phạm vẫn có thể không bị truy cứu vì các lý do luật định.",
+      "B": "Mệnh đề này đúng theo quy định về thời hiệu xử lý vi phạm hành chính và thời hiệu truy cứu trách nhiệm hình sự trong pháp luật Việt Nam hiện hành.",
+      "D": "Mệnh đề này đúng vì các trách nhiệm gắn liền với nhân thân như hình phạt tù hoặc xử phạt hành chính không thể thi hành khi chủ thể đã chết hoặc đã có quyết định miễn trách nhiệm."
+    }
+  },
+  {
+    "prompt": "Khẳng định nào sau đây là DUY NHẤT ĐÚNG khi kết nối quy phạm pháp luật, sự kiện pháp lý và quan hệ trách nhiệm pháp lý?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hành vi vi phạm pháp luật đóng vai trò là sự kiện pháp lý làm phát sinh quan hệ pháp luật bảo vệ, trong đó nội dung quyền và nghĩa vụ của các bên được cụ thể hóa từ bộ phận chế tài của quy phạm pháp luật."
+      },
+      {
+        "key": "B",
+        "text": "Quan hệ trách nhiệm pháp lý luôn phát sinh đồng thời với quan hệ pháp luật điều chỉnh ngay tại thời điểm các chủ thể xác lập hợp đồng hoặc thực hiện hành vi hợp pháp."
+      },
+      {
+        "key": "C",
+        "text": "Cơ sở thực tế của trách nhiệm pháp lý là văn bản quy phạm pháp luật có chứa bộ phận chế tài, còn cơ sở pháp lý của trách nhiệm pháp lý chính là hành vi trái pháp luật của chủ thể."
+      },
+      {
+        "key": "D",
+        "text": "Mọi sự kiện pháp lý bất lợi xảy ra ngoài ý muốn của con người như thiên tai, dịch bệnh đều làm phát sinh trực tiếp quan hệ trách nhiệm pháp lý giữa Nhà nước và công dân."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Trong cơ chế điều chỉnh pháp luật, khi quy phạm pháp luật tồn tại (cơ sở pháp lý), hành vi vi phạm pháp luật xảy ra đóng vai trò là sự kiện pháp lý (cơ sở thực tế) làm phát sinh quan hệ pháp luật bảo vệ (quan hệ trách nhiệm pháp lý), đưa nội dung của bộ phận chế tài vào thực tiễn thông qua quyền và nghĩa vụ pháp lý mới.",
+    "optionExplanations": {
+      "B": "Khẳng định này sai vì quan hệ pháp luật điều chỉnh phát sinh từ hành vi hợp pháp, còn quan hệ trách nhiệm pháp lý chỉ phát sinh khi có hành vi vi phạm pháp luật.",
+      "C": "Khẳng định này đảo ngược hai khái niệm: văn bản quy phạm pháp luật là cơ sở pháp lý, còn hành vi vi phạm pháp luật mới là cơ sở thực tế.",
+      "D": "Khẳng định này sai vì sự biến pháp lý như thiên tai không phải là hành vi vi phạm pháp luật nên không làm phát sinh trách nhiệm pháp lý."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là DUY NHẤT SAI về nguyên tắc áp dụng một hoặc nhiều loại trách nhiệm pháp lý đối với cùng một hành vi vi phạm?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Một hành vi vi phạm pháp luật gây thiệt hại nghiêm trọng cho xã hội có thể đồng thời làm phát sinh trách nhiệm hình sự, trách nhiệm dân sự bồi thường thiệt hại và trách nhiệm kỷ luật."
+      },
+      {
+        "key": "B",
+        "text": "Một hành vi vi phạm hành chính gây thiệt hại về tài sản cho cá nhân hoặc tổ chức khác vẫn có thể đồng thời làm phát sinh nghĩa vụ bồi thường thiệt hại theo quy định của pháp luật dân sự."
+      },
+      {
+        "key": "C",
+        "text": "Một hành vi vi phạm hành chính chỉ bị xử phạt hành chính một lần bởi cơ quan hoặc người có thẩm quyền, không được tách ra để xử phạt hành chính hai lần cho cùng một hành vi đó."
+      },
+      {
+        "key": "D",
+        "text": "Nếu một người đã bị Tòa án kết án và áp dụng hình phạt hình sự về hành vi gây thương tích cho người khác thì người đó đương nhiên được miễn hoàn toàn trách nhiệm dân sự bồi thường thiệt hại."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Trách nhiệm hình sự nhằm trừng trị người phạm tội và bảo vệ trật tự công cộng, còn trách nhiệm dân sự nhằm bù đắp tổn thất về tài sản, sức khỏe cho người bị hại. Việc đã chịu hình phạt hình sự không làm mất đi nghĩa vụ bồi thường thiệt hại dân sự đối với nạn nhân.",
+    "optionExplanations": {
+      "A": "Nhận định này đúng vì một hành vi có thể đồng thời xâm phạm nhiều khách thể khác nhau thuộc đối tượng điều chỉnh của luật hình sự, luật dân sự và pháp luật về cán bộ, công chức hoặc lao động.",
+      "B": "Nhận định này đúng vì xử phạt hành chính thuộc quan hệ công giữa Nhà nước và người vi phạm, hoàn toàn tách biệt với nghĩa vụ bồi thường thiệt hại cho chủ thể bị hại.",
+      "C": "Nhận định này đúng theo nguyên tắc một hành vi vi phạm hành chính chỉ bị xử phạt một lần được ghi nhận trong pháp luật xử lý vi phạm hành chính Việt Nam."
+    }
+  },
+  {
+    "prompt": "Mệnh đề nào sau đây là ĐÚNG NHẤT khi giải thích sự chuyển hóa từ quan hệ pháp luật điều chỉnh sang quan hệ trách nhiệm pháp lý?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Khi một bên trong quan hệ pháp luật điều chỉnh không thực hiện đúng nghĩa vụ pháp lý của mình, quan hệ pháp luật điều chỉnh đó lập tức bị xóa bỏ hoàn toàn và không còn giá trị ràng buộc."
+      },
+      {
+        "key": "B",
+        "text": "Quan hệ trách nhiệm pháp lý chỉ có thể hình thành giữa Nhà nước với người vi phạm mà không bao giờ tồn tại giữa hai chủ thể bình đẳng về địa vị pháp lý với nhau."
+      },
+      {
+        "key": "C",
+        "text": "Sự vi phạm nghĩa vụ trong quan hệ pháp luật điều chỉnh là tiền đề làm phát sinh quan hệ trách nhiệm pháp lý nhằm buộc chủ thể vi phạm phải gánh chịu hậu quả bất lợi hoặc khắc phục tổn thất."
+      },
+      {
+        "key": "D",
+        "text": "Chủ thể vi phạm nghĩa vụ trong quan hệ pháp luật điều chỉnh chỉ phải chịu trách nhiệm pháp lý khi hai bên đã thỏa thuận trước về mức chế tài trong nội dung quan hệ ban đầu."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Khi các chủ thể thực hiện đúng quyền và nghĩa vụ thì quan hệ pháp luật vận hành bình thường dưới dạng quan hệ điều chỉnh. Khi một bên vi phạm nghĩa vụ có lỗi, hành vi vi phạm đó kích hoạt quan hệ pháp luật bảo vệ (quan hệ trách nhiệm pháp lý) để buộc bên vi phạm chịu chế tài hoặc bồi thường.",
+    "optionExplanations": {
+      "A": "Mệnh đề này sai vì trong nhiều trường hợp (như hợp đồng dân sự), bên vi phạm vẫn có thể bị buộc tiếp tục thực hiện nghĩa vụ ban đầu song song với việc chịu chế tài phạt vi phạm hoặc bồi thường.",
+      "B": "Mệnh đề này sai vì trong trách nhiệm dân sự (như bồi thường thiệt hại hoặc phạt vi phạm hợp đồng), quan hệ trách nhiệm pháp lý vẫn tồn tại giữa các chủ thể bình đẳng với nhau.",
+      "D": "Mệnh đề này sai vì trách nhiệm pháp lý phát sinh trên cơ sở quy định của pháp luật, không phụ thuộc hoàn toàn vào việc các bên có thỏa thuận trước về chế tài hay không."
+    }
+  },
+  {
+    "prompt": "Khẳng định nào sau đây là DUY NHẤT ĐÚNG về thẩm quyền áp dụng trách nhiệm hình sự trong bộ máy nhà nước Việt Nam?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ có Tòa án nhân dân thông qua hoạt động xét xử theo trình tự tố tụng luật định mới có thẩm quyền kết tội và áp dụng trách nhiệm hình sự đối với người hoặc pháp nhân thương mại phạm tội."
+      },
+      {
+        "key": "B",
+        "text": "Viện kiểm sát nhân dân có quyền trực tiếp ban hành bản án áp dụng hình phạt tù có thời hạn đối với bị can trong trường hợp người đó đã thừa nhận toàn bộ hành vi phạm tội tại cơ quan điều tra."
+      },
+      {
+        "key": "C",
+        "text": "Cơ quan công an có thẩm quyền quyết định áp dụng các hình phạt nhẹ trong Bộ luật Hình sự như cảnh cáo hoặc phạt tiền mà không cần chuyển hồ sơ sang Tòa án xét xử."
+      },
+      {
+        "key": "D",
+        "text": "Ủy ban nhân dân cấp tỉnh có quyền phối hợp với cơ quan điều tra để ra quyết định áp dụng trách nhiệm hình sự đối với các vụ án kinh tế đặc biệt nghiêm trọng xảy ra trên địa bàn."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo Hiến pháp và pháp luật tố tụng hình sự Việt Nam, Tòa án nhân dân là cơ quan duy nhất thực hiện quyền tư pháp, có thẩm quyền xét xử và quyết định áp dụng trách nhiệm hình sự thông qua bản án có hiệu lực pháp luật.",
+    "optionExplanations": {
+      "B": "Khẳng định này sai vì Viện kiểm sát nhân dân thực hành quyền công tố và kiểm sát hoạt động tư pháp, không có thẩm quyền xét xử và kết tội.",
+      "C": "Khẳng định này sai vì cơ quan công an chỉ có thẩm quyền điều tra và xử phạt vi phạm hành chính trong phạm vi luật định, không được áp dụng hình phạt hình sự.",
+      "D": "Khẳng định này sai vì Ủy ban nhân dân là cơ quan hành chính nhà nước ở địa phương, hoàn toàn không có thẩm quyền xét xử hình sự."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là DUY NHẤT SAI về thẩm quyền áp dụng trách nhiệm hành chính và trách nhiệm kỷ luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mọi trường hợp xử phạt vi phạm hành chính đối với công dân đều bắt buộc phải do Tòa án nhân dân xem xét và ra quyết định áp dụng thông qua một phiên tòa công khai."
+      },
+      {
+        "key": "B",
+        "text": "Thẩm quyền áp dụng trách nhiệm hành chính chủ yếu thuộc về các cơ quan quản lý hành chính nhà nước và những người có chức danh quản lý được luật định cụ thể."
+      },
+      {
+        "key": "C",
+        "text": "Trách nhiệm kỷ luật do người đứng đầu cơ quan, tổ chức hoặc đơn vị sử dụng lao động áp dụng đối với chủ thể có quan hệ công vụ, lao động hoặc học tập nội bộ khi vi phạm nội quy, quy chế."
+      },
+      {
+        "key": "D",
+        "text": "Một số biện pháp xử lý hành chính đặc biệt đưa người vi phạm vào trường giáo dưỡng hoặc cơ sở cai nghiện bắt buộc thuộc thẩm quyền xem xét, quyết định của Tòa án nhân dân."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Trách nhiệm hành chính chủ yếu do các cơ quan quản lý hành chính nhà nước (như Ủy ban nhân dân, công an, thanh tra chuyên ngành, quản lý thị trường) áp dụng theo thủ tục hành chính, không đòi hỏi mọi trường hợp đều phải đưa ra Tòa án xét xử.",
+    "optionExplanations": {
+      "B": "Nhận định này đúng vì bản chất của trách nhiệm hành chính là công cụ bảo đảm trật tự quản lý hành chính nhà nước do chủ thể có thẩm quyền hành chính thực thi.",
+      "C": "Nhận định này đúng vì trách nhiệm kỷ luật mang tính nội bộ tổ chức, do thủ trưởng cơ quan, doanh nghiệp hoặc cơ sở giáo dục áp dụng theo thẩm quyền quản lý nhân sự.",
+      "D": "Nhận định này đúng theo Luật Xử lý vi phạm hành chính, trong đó Tòa án nhân dân cấp huyện có thẩm quyền quyết định áp dụng một số biện pháp xử lý hành chính đưa vào cơ sở giáo dục, cai nghiện bắt buộc."
+    }
+  },
+  {
+    "prompt": "Mệnh đề nào sau đây là DUY NHẤT ĐÚNG khi phân biệt trách nhiệm pháp lý với biện pháp cách ly y tế bắt buộc trong phòng, chống dịch bệnh?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Biện pháp cách ly y tế bắt buộc đối với người tiếp xúc gần ca bệnh truyền nhiễm nhóm A là một hình thức chế tài hành chính nhằm trừng phạt hành vi thiếu ý thức phòng dịch."
+      },
+      {
+        "key": "B",
+        "text": "Cả trách nhiệm pháp lý và biện pháp cách ly y tế bắt buộc đều chỉ được cơ quan nhà nước áp dụng khi chứng minh được người bị áp dụng có lỗi cố ý hoặc lỗi vô ý."
+      },
+      {
+        "key": "C",
+        "text": "Người bị áp dụng biện pháp cách ly y tế bắt buộc phải gánh chịu án tích hoặc bị ghi nhận tiền sự vi phạm pháp luật trong hồ sơ lý lịch tư pháp cá nhân."
+      },
+      {
+        "key": "D",
+        "text": "Cách ly y tế bắt buộc là biện pháp cưỡng chế hành chính phòng ngừa nhằm bảo vệ sức khỏe cộng đồng, không đòi hỏi người bị cách ly phải có hành vi vi phạm pháp luật từ trước."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Không phải mọi biện pháp cưỡng chế nhà nước đều là trách nhiệm pháp lý. Cách ly y tế bắt buộc là biện pháp phòng ngừa, ngăn chặn dịch bệnh lây lan vì lợi ích chung của cộng đồng; người bị cách ly có thể hoàn toàn không vi phạm pháp luật và không có lỗi.",
+    "optionExplanations": {
+      "A": "Mệnh đề này sai vì cách ly y tế bắt buộc không mang mục đích trừng phạt vi phạm mà nhằm mục đích y tế dự phòng.",
+      "B": "Mệnh đề này sai vì trách nhiệm pháp lý đòi hỏi có hành vi vi phạm pháp luật và lỗi, còn cách ly y tế chỉ căn cứ vào yếu tố nguy cơ dịch tễ.",
+      "C": "Mệnh đề này sai vì cách ly y tế không phải là hình phạt hình sự hay xử phạt vi phạm hành chính nên không làm phát sinh án tích hay tiền sự."
+    }
+  },
+  {
+    "prompt": "Khẳng định nào sau đây là DUY NHẤT SAI về biện pháp bắt buộc chữa bệnh trong mối quan hệ phân biệt với trách nhiệm pháp lý?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Người mắc bệnh tâm thần làm mất hoàn toàn khả năng nhận thức hoặc khả năng điều khiển hành vi khi gây thiệt hại thì không bị truy cứu trách nhiệm hình sự mà có thể bị áp dụng biện pháp bắt buộc chữa bệnh."
+      },
+      {
+        "key": "B",
+        "text": "Biện pháp bắt buộc chữa bệnh thực chất là một loại hình phạt chính trong Bộ luật Hình sự nhằm răn đe và trừng trị nghiêm khắc đối với người thực hiện hành vi nguy hiểm cho xã hội."
+      },
+      {
+        "key": "C",
+        "text": "Mục đích cốt lõi của biện pháp bắt buộc chữa bệnh là điều trị phục hồi sức khỏe cho người bệnh và phòng ngừa khả năng họ tiếp tục gây nguy hiểm cho xã hội trong trạng thái bệnh lý."
+      },
+      {
+        "key": "D",
+        "text": "Biện pháp bắt buộc chữa bệnh vẫn mang tính cưỡng chế nhà nước vì người bệnh phải chấp hành việc điều trị tại cơ sở chuyên khoa theo quyết định của cơ quan có thẩm quyền."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Trong pháp luật hình sự Việt Nam, bắt buộc chữa bệnh là một biện pháp tư pháp có tính chất y tế và phòng ngừa, hoàn toàn không phải là hình phạt và không phải là trách nhiệm hình sự đối với người mất năng lực trách nhiệm hình sự.",
+    "optionExplanations": {
+      "A": "Khẳng định này đúng vì người mất khả năng nhận thức và điều khiển hành vi không có lỗi nên không cấu thành tội phạm, chỉ bị áp dụng biện pháp tư pháp bắt buộc chữa bệnh.",
+      "C": "Khẳng định này đúng vì mục đích của biện pháp này là chữa bệnh và ngăn ngừa nguy hiểm cho cộng đồng, không mang tính chất trừng phạt.",
+      "D": "Khẳng định này đúng vì dù không phải trách nhiệm pháp lý, việc đưa vào cơ sở chữa bệnh vẫn được thực hiện bằng quyền lực cưỡng chế của Nhà nước."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là ĐÚNG NHẤT về bản chất pháp lý của quyết định thu hồi đất vì mục đích quốc phòng, an ninh?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đây là biện pháp cưỡng chế hành chính phát sinh từ nhu cầu lợi ích công cộng của Nhà nước, không phải là trách nhiệm pháp lý do người sử dụng đất không có hành vi vi phạm pháp luật."
+      },
+      {
+        "key": "B",
+        "text": "Đây là một hình thức xử phạt vi phạm hành chính bổ sung nhằm tước đoạt quyền sử dụng đất của công dân khi họ không tự nguyện hiến đất cho Nhà nước."
+      },
+      {
+        "key": "C",
+        "text": "Đây là biện pháp áp dụng trách nhiệm dân sự buộc chấm dứt quyền sở hữu tài sản mà Nhà nước không có nghĩa vụ bồi thường, hỗ trợ cho người bị thu hồi đất."
+      },
+      {
+        "key": "D",
+        "text": "Đây là chế tài hình sự áp dụng đối với cá nhân, tổ chức nắm giữ vị trí đất đai quan trọng nhưng không đáp ứng được yêu cầu phát triển kinh tế địa phương."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Thu hồi đất vì mục đích quốc phòng, an ninh là biểu hiện của quyền đại diện chủ sở hữu toàn dân về đất đai của Nhà nước vì lợi ích chung. Người có đất bị thu hồi không hề vi phạm pháp luật nên đây không phải trách nhiệm pháp lý và họ được bồi thường, hỗ trợ, tái định cư theo luật định.",
+    "optionExplanations": {
+      "B": "Nhận định này sai vì thu hồi đất vì quốc phòng, an ninh không gắn với hành vi vi phạm hành chính nào của người sử dụng đất.",
+      "C": "Nhận định này sai vì Nhà nước có nghĩa vụ bồi thường về đất và tài sản gắn liền với đất theo quy định của pháp luật đất đai.",
+      "D": "Nhận định này sai vì thu hồi đất là hoạt động quản lý hành chính nhà nước về đất đai, không phải chế tài hình sự do Tòa án tuyên."
+    }
+  },
+  {
+    "prompt": "Mệnh đề nào sau đây là DUY NHẤT ĐÚNG khi bàn về nguyên tắc hiệu lực trở về trước (hồi tố) có lợi đối với người vi phạm pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mọi văn bản quy phạm pháp luật mới ban hành đều bắt buộc phải áp dụng hồi tố cho tất cả các hành vi vi phạm đã xảy ra trước đó bất kể chế tài mới nặng hơn hay nhẹ hơn."
+      },
+      {
+        "key": "B",
+        "text": "Nếu văn bản quy phạm pháp luật mới quy định chế tài nhẹ hơn nhưng hành vi vi phạm đã được thực hiện trước ngày văn bản có hiệu lực thì cơ quan có thẩm quyền vẫn phải áp dụng chế tài nặng của văn bản cũ."
+      },
+      {
+        "key": "C",
+        "text": "Khi văn bản quy phạm pháp luật mới xóa bỏ một hành vi vi phạm hoặc quy định hình phạt, mức xử phạt nhẹ hơn thì được phép áp dụng hồi tố có lợi cho người đã thực hiện hành vi trước khi văn bản có hiệu lực."
+      },
+      {
+        "key": "D",
+        "text": "Nguyên tắc áp dụng hồi tố có lợi chỉ được áp dụng trong lĩnh vực quan hệ dân sự, hoàn toàn bị cấm áp dụng trong lĩnh vực pháp luật hình sự và xử lý vi phạm hành chính."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Theo nguyên tắc nhân đạo và pháp chế trong pháp luật Việt Nam (Luật Ban hành văn bản quy phạm pháp luật và Bộ luật Hình sự), văn bản mới quy định trách nhiệm pháp lý nhẹ hơn hoặc không quy định trách nhiệm pháp lý đối với hành vi đã xảy ra trước đó thì được áp dụng trở về trước theo hướng có lợi cho chủ thể.",
+    "optionExplanations": {
+      "A": "Mệnh đề này sai vì pháp luật nghiêm cấm áp dụng hồi tố bất lợi (quy định trách nhiệm mới hoặc trách nhiệm nặng hơn) đối với hành vi xảy ra trước thời điểm văn bản có hiệu lực.",
+      "B": "Mệnh đề này sai vì trái với nguyên tắc áp dụng quy định có lợi cho người phạm tội hoặc người vi phạm hành chính khi văn bản mới quy định chế tài nhẹ hơn.",
+      "D": "Mệnh đề này sai vì nguyên tắc hồi tố có lợi được ghi nhận và áp dụng rõ ràng nhất chính trong pháp luật hình sự và pháp luật xử lý vi phạm hành chính."
+    }
+  },
+  {
+    "prompt": "Khẳng định nào sau đây là DUY NHẤT SAI về giới hạn của hiệu lực trở về trước khi thay đổi quy phạm pháp luật chế tài?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Không được phép quy định hiệu lực trở về trước đối với văn bản quy phạm pháp luật quy định trách nhiệm pháp lý mới cho hành vi mà vào thời điểm thực hiện hành vi đó pháp luật không quy định trách nhiệm pháp lý."
+      },
+      {
+        "key": "B",
+        "text": "Không được phép áp dụng hiệu lực trở về trước đối với văn bản quy phạm pháp luật quy định chế tài xử phạt nặng hơn cho hành vi xảy ra trước khi văn bản mới có hiệu lực thi hành."
+      },
+      {
+        "key": "C",
+        "text": "Việc áp dụng hồi tố có lợi thể hiện sự thống nhất giữa tính nghiêm minh của pháp luật với nguyên tắc nhân đạo xã hội chủ nghĩa trong chính sách trách nhiệm pháp lý của Nhà nước."
+      },
+      {
+        "key": "D",
+        "text": "Trong trường hợp tội phạm đặc biệt nghiêm trọng xâm phạm an ninh quốc gia, cơ quan lập pháp luôn áp dụng hồi tố tăng nặng hình phạt để bảo đảm răn đe tuyệt đối."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Nguyên tắc không hồi tố bất lợi là nguyên tắc hiến định và pháp chế bất di bất dịch trong nhà nước pháp quyền. Không được áp dụng quy định tăng nặng trách nhiệm pháp lý trở về trước đối với hành vi xảy ra trước thời điểm văn bản có hiệu lực, kể cả đối với tội phạm đặc biệt nghiêm trọng.",
+    "optionExplanations": {
+      "A": "Khẳng định này đúng theo quy định của Luật Ban hành văn bản quy phạm pháp luật nhằm bảo đảm công dân chỉ chịu trách nhiệm về những gì pháp luật đã cấm tại thời điểm hành động.",
+      "B": "Khẳng định này đúng vì việc áp dụng chế tài nặng hơn của luật mới cho hành vi cũ là vi phạm nghiêm trọng nguyên tắc không hồi tố bất lợi.",
+      "C": "Khẳng định này đúng vì khi Nhà nước đánh giá hành vi không còn nguy hiểm hoặc giảm nhẹ mức độ nguy hiểm thì không cần thiết tiếp tục áp dụng chế tài nặng trước đây."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là DUY NHẤT ĐÚNG khi phân tích hậu quả pháp lý trong trường hợp cá nhân thực hiện hành vi vi phạm pháp luật đã chết?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Khi người thực hiện hành vi vi phạm pháp luật chết, mọi nghĩa vụ bồi thường thiệt hại dân sự do hành vi của người đó gây ra cũng đương nhiên chấm dứt hoàn toàn cùng với cái chết."
+      },
+      {
+        "key": "B",
+        "text": "Việc truy cứu trách nhiệm hình sự và xử phạt vi phạm hành chính mang tính nhân thân sẽ đình chỉ khi chủ thể chết, nhưng nghĩa vụ bồi thường thiệt hại tài sản vẫn có thể thực hiện trong phạm vi di sản để lại."
+      },
+      {
+        "key": "C",
+        "text": "Các thành viên trong gia đình hoặc người thừa kế của người vi phạm đã chết phải chịu trách nhiệm thi hành thay hình phạt tù hoặc tiền phạt vi phạm hành chính bằng tài sản riêng của họ."
+      },
+      {
+        "key": "D",
+        "text": "Tòa án nhân dân vẫn tiến hành xét xử và tuyên bản án kết tội đối với người đã chết nếu vụ án đã hoàn tất giai đoạn điều tra trước thời điểm người đó qua đời."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Trách nhiệm hình sự và trách nhiệm hành chính gắn liền với nhân thân người vi phạm nên chấm dứt khi họ chết (không có chuyện con cái chịu tù thay cha mẹ). Tuy nhiên, trách nhiệm dân sự mang tính tài sản nên người thừa kế có nghĩa vụ thanh toán các khoản bồi thường trong phạm vi di sản do người chết để lại.",
+    "optionExplanations": {
+      "A": "Nhận định này sai vì quyền lợi hợp pháp của người bị thiệt hại vẫn được pháp luật dân sự bảo vệ thông qua việc thanh toán từ di sản thừa kế của người chết.",
+      "C": "Nhận định này sai vì nguyên tắc cá thể hóa trách nhiệm hình sự và hành chính không cho phép chuyển giao hình phạt cho người thân chịu thay bằng tài sản riêng.",
+      "D": "Nhận định này sai vì theo Bộ luật Tố tụng hình sự, khi bị can, bị cáo chết thì cơ quan tiến hành tố tụng phải ra quyết định đình chỉ điều tra hoặc đình chỉ vụ án (trừ trường hợp cần minh oan theo yêu cầu)."
+    }
+  },
+  {
+    "prompt": "Mệnh đề nào sau đây là DUY NHẤT SAI về ý nghĩa pháp lý của việc hết thời hiệu truy cứu trách nhiệm pháp lý?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hết thời hiệu truy cứu trách nhiệm hình sự hoặc xử phạt vi phạm hành chính làm chấm dứt quyền của cơ quan nhà nước trong việc buộc chủ thể vi phạm phải chịu chế tài trừng phạt."
+      },
+      {
+        "key": "B",
+        "text": "Thời hiệu truy cứu trách nhiệm pháp lý được thiết kế nhằm bảo đảm tính kịp thời của hoạt động áp dụng pháp luật và sự ổn định của các quan hệ xã hội theo thời gian."
+      },
+      {
+        "key": "C",
+        "text": "Khi đã hết thời hiệu truy cứu trách nhiệm pháp lý thì hành vi mà chủ thể từng thực hiện trước đó tự động chuyển hóa thành hành vi hợp pháp và chưa từng vi phạm pháp luật."
+      },
+      {
+        "key": "D",
+        "text": "Thời hiệu truy cứu trách nhiệm hình sự đối với các loại tội phạm khác nhau được quy định khác nhau tùy thuộc vào mức độ nghiêm trọng của tội phạm theo Bộ luật Hình sự."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Hết thời hiệu chỉ làm mất đi khả năng truy cứu và áp dụng chế tài của Nhà nước do thời gian đã trôi qua quá lâu, chứ không xóa bỏ sự thật khách quan rằng hành vi đó đã từng trái pháp luật và có cấu thành vi phạm pháp luật tại thời điểm thực hiện.",
+    "optionExplanations": {
+      "A": "Mệnh đề này đúng vì một khi thời hiệu đã hết, cơ quan có thẩm quyền không được phép ra quyết định xử phạt hay truy tố xét xử (trừ các tội không áp dụng thời hiệu theo luật định).",
+      "B": "Mệnh đề này đúng vì nếu kéo dài vô thời hạn thì chứng cứ bị mai một và trật tự xã hội khó được ổn định lâu dài.",
+      "D": "Mệnh đề này đúng vì Bộ luật Hình sự phân chia thời hiệu tương ứng với tội phạm ít nghiêm trọng, nghiêm trọng, rất nghiêm trọng và đặc biệt nghiêm trọng."
+    }
+  },
+  {
+    "prompt": "Khẳng định nào sau đây là ĐÚNG NHẤT để phân biệt trường hợp được miễn trách nhiệm pháp lý với trường hợp không có vi phạm pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Người được miễn trách nhiệm pháp lý là người chưa đủ độ tuổi chịu trách nhiệm hoặc mất năng lực nhận thức nên hành vi của họ không bị coi là trái pháp luật."
+      },
+      {
+        "key": "B",
+        "text": "Cả người được miễn trách nhiệm pháp lý và người không có vi phạm pháp luật đều không thực hiện bất kỳ hành vi nào xâm hại đến quan hệ xã hội được pháp luật bảo vệ."
+      },
+      {
+        "key": "C",
+        "text": "Miễn trách nhiệm pháp lý là việc cơ quan nhà nước kết luận hành vi của chủ thể hoàn toàn phù hợp với quy định của pháp luật nên không cần áp dụng chế tài."
+      },
+      {
+        "key": "D",
+        "text": "Chủ thể được miễn trách nhiệm pháp lý vẫn là người đã thực hiện hành vi vi phạm pháp luật có lỗi, nhưng vì các điều kiện khoan hồng luật định nên không bị buộc gánh chịu chế tài."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Miễn trách nhiệm pháp lý chỉ đặt ra khi hành vi đã cấu thành vi phạm pháp luật đầy đủ (có hành vi trái pháp luật, có lỗi, có năng lực trách nhiệm), nhưng sau đó xuất hiện các tình tiết giảm nhẹ đặc biệt như tự nguyện khắc phục hậu quả, lập công chuộc tội hoặc do chuyển biến tình hình nên Nhà nước miễn truy cứu.",
+    "optionExplanations": {
+      "A": "Khẳng định này sai vì người chưa đủ tuổi hoặc mất năng lực nhận thức thuộc trường hợp không có năng lực chủ thể nên không cấu thành vi phạm pháp luật, không phải miễn trách nhiệm.",
+      "B": "Khẳng định này sai vì người được miễn trách nhiệm pháp lý trên thực tế đã có hành vi xâm hại quan hệ xã hội được pháp luật bảo vệ.",
+      "C": "Khẳng định này sai vì hành vi của người được miễn trách nhiệm vẫn là hành vi vi phạm pháp luật, không phải hành vi hợp pháp."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là DUY NHẤT ĐÚNG về sự giao thoa nhiều loại trách nhiệm pháp lý từ một hành vi vi phạm thực tế?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Một cán bộ nhà nước lái xe công vụ trong tình trạng say rượu gây tai nạn làm chết người có thể đồng thời phải chịu trách nhiệm hình sự, trách nhiệm dân sự và trách nhiệm kỷ luật."
+      },
+      {
+        "key": "B",
+        "text": "Một hành vi vi phạm pháp luật vừa có dấu hiệu vi phạm hành chính vừa có dấu hiệu tội phạm thì cơ quan công an sẽ áp dụng đồng thời cả xử phạt hành chính và hình phạt tù để tăng sức răn đe."
+      },
+      {
+        "key": "C",
+        "text": "Khi người lao động trộm cắp tài sản của công ty và đã bị sa thải theo kỷ luật lao động thì công ty không còn quyền yêu cầu cơ quan công an xử lý hình sự hoặc yêu cầu bồi thường thiệt hại."
+      },
+      {
+        "key": "D",
+        "text": "Pháp luật Việt Nam quy định nguyên tắc mỗi hành vi vi phạm pháp luật chỉ được phép làm phát sinh tối đa một loại trách nhiệm pháp lý duy nhất thuộc một ngành luật cụ thể."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Một hành vi thực tế có thể đồng thời xâm phạm trật tự an toàn giao thông và tính mạng con người (trách nhiệm hình sự), gây tổn thất cho gia đình nạn nhân và cơ quan (trách nhiệm dân sự), đồng thời vi phạm kỷ luật công vụ (trách nhiệm kỷ luật). Ba loại trách nhiệm này có mục đích và cơ chế áp dụng độc lập nên có thể cùng phát sinh.",
+    "optionExplanations": {
+      "B": "Nhận định này sai vì nếu hành vi đã cấu thành tội phạm hình sự thì phải chuyển sang xử lý hình sự chứ không xử phạt vi phạm hành chính song song cho cùng hành vi đó.",
+      "C": "Nhận định này sai vì sa thải là trách nhiệm kỷ luật lao động nội bộ, không làm triệt tiêu trách nhiệm hình sự của Nhà nước và nghĩa vụ bồi thường dân sự.",
+      "D": "Nhận định này sai vì chỉ cấm xử phạt hành chính hai lần hoặc kết án hình sự hai lần cho một hành vi, còn việc kết hợp các loại trách nhiệm khác nhau vẫn hoàn toàn hợp pháp."
+    }
+  },
+  {
+    "prompt": "Mệnh đề nào sau đây là DUY NHẤT SAI về vai trò giới hạn của bộ phận chế tài đối với hoạt động áp dụng trách nhiệm pháp lý?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bộ phận chế tài trong quy phạm pháp luật xác định rõ loại biện pháp cưỡng chế và khung mức độ tối thiểu, tối đa mà cơ quan nhà nước có thẩm quyền được phép áp dụng."
+      },
+      {
+        "key": "B",
+        "text": "Khi xét xử vụ án hình sự có tính chất đặc biệt bức xúc trong dư luận, Hội đồng xét xử được quyền tuyên mức hình phạt cao hơn mức tối đa của khung hình phạt để đáp ứng yêu cầu xã hội."
+      },
+      {
+        "key": "C",
+        "text": "Việc gắn kết chặt chẽ nội dung trách nhiệm pháp lý với bộ phận chế tài giúp ngăn ngừa sự lạm quyền, tùy tiện của người có thẩm quyền trong bộ máy nhà nước."
+      },
+      {
+        "key": "D",
+        "text": "Trong trách nhiệm dân sự, ngoài các quy định chế tài của pháp luật, các bên tham gia quan hệ hợp đồng có thể tự do thỏa thuận mức phạt vi phạm trong phạm vi pháp luật cho phép."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Nguyên tắc pháp chế xã hội chủ nghĩa và nguyên tắc độc lập xét xử chỉ tuân theo pháp luật đòi hỏi Tòa án tuyệt đối không được tuyên mức hình phạt vượt quá giới hạn tối đa mà Bộ luật Hình sự đã quy định cho tội danh đó, dù dư luận xã hội có bức xúc đến đâu.",
+    "optionExplanations": {
+      "A": "Mệnh đề này đúng vì chế tài chính là thước đo pháp lý ấn định trước phạm vi hậu quả bất lợi mà chủ thể vi phạm phải gánh chịu.",
+      "C": "Mệnh đề này đúng vì việc công khai, minh bạch khung chế tài trong luật là rào cản bảo vệ quyền con người trước nguy cơ lạm dụng quyền lực công.",
+      "D": "Mệnh đề này đúng vì pháp luật dân sự và thương mại tôn trọng quyền tự do thỏa thuận của các bên trong khuôn khổ không trái điều cấm của luật."
+    }
+  },
+  {
+    "prompt": "Khẳng định nào sau đây là DUY NHẤT ĐÚNG khi tổng hợp cơ chế vận hành của hệ thống pháp luật từ quy phạm đến trách nhiệm pháp lý?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quy phạm pháp luật chỉ phát huy tác dụng điều chỉnh xã hội khi tất cả mọi công dân đều thực hiện hành vi vi phạm để bộ phận chế tài được áp dụng trên thực tế."
+      },
+      {
+        "key": "B",
+        "text": "Quan hệ pháp luật bảo vệ luôn xuất hiện trước quan hệ pháp luật điều chỉnh nhằm phòng ngừa mọi nguy cơ phát sinh tranh chấp giữa các chủ thể."
+      },
+      {
+        "key": "C",
+        "text": "Khi chủ thể vi phạm phần quy định của quy phạm pháp luật, cơ quan có thẩm quyền sẽ căn cứ vào phần chế tài và trình tự tố tụng luật định để truy cứu trách nhiệm pháp lý."
+      },
+      {
+        "key": "D",
+        "text": "Chế tài pháp luật là bộ phận duy nhất bắt buộc phải có mặt đầy đủ trong mọi điều khoản của văn bản quy phạm pháp luật thuộc tất cả các ngành luật."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Trong cấu trúc logic của quy phạm pháp luật, phần quy định nêu lên quy tắc xử sự bắt buộc (hoặc được phép). Khi chủ thể làm trái phần quy định trong hoàn cảnh phần giả định đã nêu, phần chế tài sẽ được kích hoạt thông qua thủ tục áp dụng pháp luật để truy cứu trách nhiệm pháp lý.",
+    "optionExplanations": {
+      "A": "Khẳng định này sai vì pháp luật phát huy hiệu quả cao nhất khi chủ thể tự giác tuân thủ quy định mà không cần phải dùng đến cưỡng chế chế tài.",
+      "B": "Khẳng định này sai vì quan hệ pháp luật điều chỉnh là trạng thái bình thường ban đầu, chỉ khi có vi phạm mới làm phát sinh quan hệ pháp luật bảo vệ.",
+      "D": "Khẳng định này sai vì nhiều quy phạm định nghĩa, quy phạm nguyên tắc hoặc quy phạm trao quyền trong Hiến pháp và luật không nhất thiết phải chứa bộ phận chế tài ngay trong cùng một điều luật."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là DUY NHẤT SAI khi xem xét trách nhiệm pháp lý của pháp nhân thương mại và cá nhân trực tiếp thực hiện hành vi?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Khi pháp nhân thương mại bị truy cứu trách nhiệm hình sự về một tội phạm do người đại diện nhân danh pháp nhân thực hiện vì lợi ích của pháp nhân thì cá nhân đó đương nhiên được miễn trách nhiệm hình sự."
+      },
+      {
+        "key": "B",
+        "text": "Pháp nhân thương mại có thể phải chịu trách nhiệm hình sự đối với một số tội danh được liệt kê cụ thể trong Bộ luật Hình sự nếu đáp ứng đủ các điều kiện luật định."
+      },
+      {
+        "key": "C",
+        "text": "Một doanh nghiệp có hành vi xả thải gây ô nhiễm môi trường nghiêm trọng có thể vừa bị xử phạt hành chính hoặc truy cứu trách nhiệm hình sự, vừa phải bồi thường thiệt hại dân sự."
+      },
+      {
+        "key": "D",
+        "text": "Chế tài hình sự áp dụng đối với pháp nhân thương mại bao gồm các hình phạt đặc thù như phạt tiền, đình chỉ hoạt động có thời hạn hoặc đình chỉ hoạt động vĩnh viễn, không có hình phạt tù."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo Bộ luật Hình sự Việt Nam, việc pháp nhân thương mại chịu trách nhiệm hình sự không loại trừ trách nhiệm hình sự của cá nhân trực tiếp thực hiện tội phạm nhân danh và vì lợi ích của pháp nhân. Cả pháp nhân và cá nhân đều có thể bị truy cứu đồng thời.",
+    "optionExplanations": {
+      "B": "Nhận định này đúng vì pháp nhân thương mại chỉ chịu trách nhiệm hình sự đối với nhóm tội phạm cụ thể được quy định tại Điều 76 Bộ luật Hình sự chứ không phải mọi tội danh.",
+      "C": "Nhận định này đúng vì trách nhiệm công pháp (hình sự hoặc hành chính) không thay thế cho nghĩa vụ bồi thường thiệt hại môi trường theo pháp luật dân sự.",
+      "D": "Nhận định này đúng vì pháp nhân là tổ chức pháp lý chứ không phải con người tự nhiên nên không thể áp dụng các hình phạt tước tự do thân thể như phạt tù."
+    }
+  },
+  {
+    "prompt": "Mệnh đề nào sau đây là ĐÚNG NHẤT khi khái quát mối quan hệ biện chứng giữa Nhà nước và Pháp luật thông qua cơ chế trách nhiệm pháp lý?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nhà nước sử dụng quyền lực cưỡng chế tùy nghi để xử lý bất kỳ cá nhân nào có biểu hiện chống đối, bất kể hành vi đó đã được quy định trong pháp luật hay chưa."
+      },
+      {
+        "key": "B",
+        "text": "Pháp luật chỉ tồn tại dưới dạng các lời khuyên đạo đức tự nguyện, còn việc xử lý mọi vi phạm hoàn toàn do tập quán xã hội quyết định thay cho Nhà nước."
+      },
+      {
+        "key": "C",
+        "text": "Trách nhiệm pháp lý là công cụ duy nhất giúp Nhà nước tồn tại, còn mọi biện pháp giáo dục, thuyết phục và phòng ngừa xã hội đều không có vai trò trong quản lý nhà nước."
+      },
+      {
+        "key": "D",
+        "text": "Nhà nước ban hành pháp luật và bảo đảm thực hiện pháp luật bằng sức mạnh cưỡng chế, nhưng chính quyền lực cưỡng chế đó khi truy cứu trách nhiệm pháp lý lại phải tuân thủ chặt chẽ khuôn khổ pháp luật."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Trong nhà nước pháp quyền, Nhà nước và Pháp luật có mối quan hệ tác động qua lại biện chứng: Nhà nước ban hành và dùng sức mạnh cưỡng chế bảo vệ pháp luật; ngược lại, pháp luật giới hạn và kiểm soát quyền lực nhà nước, buộc việc truy cứu trách nhiệm pháp lý phải đúng thẩm quyền, đúng căn cứ và đúng thủ tục luật định.",
+    "optionExplanations": {
+      "A": "Mệnh đề này sai vì trái với nguyên tắc pháp chế; Nhà nước chỉ được phép truy cứu trách nhiệm pháp lý khi có hành vi vi phạm pháp luật rõ ràng.",
+      "B": "Mệnh đề này sai vì đặc trưng cốt lõi phân biệt pháp luật với đạo đức và tập quán là tính quy phạm bắt buộc chung được bảo đảm thực hiện bằng cưỡng chế nhà nước.",
+      "C": "Mệnh đề này sai vì Nhà nước quản lý xã hội bằng sự kết hợp giữa giáo dục, thuyết phục với cưỡng chế, trong đó giáo dục và phòng ngừa luôn giữ vai trò nền tảng."
+    }
+  }
+]

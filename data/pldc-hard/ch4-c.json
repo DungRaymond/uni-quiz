@@ -1,0 +1,562 @@
+[
+  {
+    "prompt": "Nhận định nào sau đây là SAI (duy nhất SAI) về năng lực pháp luật dân sự và năng lực hành vi dân sự của cá nhân?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Năng lực pháp luật dân sự của cá nhân có từ khi người đó sinh ra và chấm dứt khi người đó chết, mọi cá nhân đều có năng lực pháp luật dân sự như nhau."
+      },
+      {
+        "key": "B",
+        "text": "Khi cá nhân bị Tòa án ra quyết định tuyên bố mất năng lực hành vi dân sự thì người đó đồng thời bị tước bỏ hoàn toàn năng lực pháp luật dân sự của mình."
+      },
+      {
+        "key": "C",
+        "text": "Năng lực pháp luật dân sự của cá nhân không bị hạn chế, trừ trường hợp Bộ luật Dân sự hoặc các đạo luật khác có liên quan có quy định khác."
+      },
+      {
+        "key": "D",
+        "text": "Năng lực hành vi dân sự của cá nhân là khả năng của cá nhân bằng hành vi của mình xác lập, thực hiện quyền và nghĩa vụ dân sự theo quy định pháp luật."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Theo Bộ luật Dân sự năm 2015, năng lực pháp luật dân sự của cá nhân có từ khi sinh ra và chấm dứt khi chết. Việc Tòa án tuyên bố một người mất năng lực hành vi dân sự chỉ làm họ mất khả năng tự mình xác lập, thực hiện giao dịch dân sự chứ không làm mất năng lực pháp luật dân sự; quyền và nghĩa vụ của họ vẫn tồn tại và được thực hiện thông qua người đại diện theo pháp luật.",
+    "optionExplanations": {
+      "A": "Mệnh đề này hoàn toàn chính xác theo Điều 16 Bộ luật Dân sự năm 2015 về thời điểm phát sinh, chấm dứt và tính bình đẳng của năng lực pháp luật dân sự cá nhân.",
+      "C": "Mệnh đề này phù hợp với nguyên tắc bảo đảm năng lực pháp luật dân sự của cá nhân tại Điều 18 Bộ luật Dân sự năm 2015 nên đây là một nhận định đúng.",
+      "D": "Mệnh đề này phản ánh đúng khái niệm pháp lý về năng lực hành vi dân sự của cá nhân được quy định tại Điều 19 Bộ luật Dân sự năm 2015."
+    }
+  },
+  {
+    "prompt": "Khẳng định nào sau đây là ĐÚNG (duy nhất ĐÚNG) về quyền thừa kế của thai nhi theo quy định của pháp luật dân sự Việt Nam?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Thai nhi đã thành thai trước khi người để lại di sản chết chỉ được hưởng thừa kế theo di chúc nếu được chỉ định rõ tên, không được hưởng thừa kế theo pháp luật."
+      },
+      {
+        "key": "B",
+        "text": "Do năng lực pháp luật dân sự chỉ có từ khi cá nhân sinh ra nên thai nhi đã thành thai trước khi người để lại di sản chết tuyệt đối không thể hưởng di sản thừa kế."
+      },
+      {
+        "key": "C",
+        "text": "Người đã thành thai trước khi người để lại di sản chết vẫn có quyền hưởng di sản thừa kế nếu người đó sinh ra và còn sống sau thời điểm mở thừa kế."
+      },
+      {
+        "key": "D",
+        "text": "Thai nhi đã thành thai trước khi người để lại di sản chết được công nhận có đầy đủ năng lực pháp luật dân sự ngay từ trong bụng mẹ dù sau đó sinh ra không còn sống."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Theo Điều 613 Bộ luật Dân sự năm 2015, người thừa kế là cá nhân phải là người còn sống vào thời điểm mở thừa kế hoặc sinh ra và còn sống sau thời điểm mở thừa kế nhưng đã thành thai trước khi người để lại di sản chết. Quy định nhân đạo này bảo vệ quyền lợi chính đáng cho thai nhi như một ngoại lệ đặc biệt gắn với điều kiện sinh ra còn sống.",
+    "optionExplanations": {
+      "A": "Nhận định này sai vì người đã thành thai trước khi người để lại di sản chết và sinh ra còn sống được hưởng cả thừa kế theo pháp luật lẫn thừa kế theo di chúc.",
+      "B": "Nhận định này máy móc và trái với Điều 613 Bộ luật Dân sự năm 2015, bởi pháp luật vẫn bảo lưu phần di sản cho thai nhi nếu đáp ứng đủ điều kiện luật định.",
+      "D": "Nhận định này sai vì nếu thai nhi sinh ra không còn sống (thai chết lưu) thì không được xác định là người thừa kế và không phát sinh năng lực pháp luật dân sự."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là ĐÚNG NHẤT (chính xác nhất) về chế định người mất năng lực hành vi dân sự theo Bộ luật Dân sự năm 2015?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Một người chỉ bị coi là mất năng lực hành vi dân sự khi có quyết định của Tòa án trên cơ sở kết luận giám định pháp y tâm thần, và mọi giao dịch dân sự của họ phải do người đại diện theo pháp luật xác lập, thực hiện."
+      },
+      {
+        "key": "B",
+        "text": "Bất kỳ người nào mắc bệnh tâm thần có giấy xác nhận của bệnh viện chuyên khoa tâm thần đều đương nhiên bị mất năng lực hành vi dân sự mà không cần thông qua thủ tục tố tụng tại Tòa án."
+      },
+      {
+        "key": "C",
+        "text": "Người bị Tòa án tuyên bố mất năng lực hành vi dân sự vẫn có thể tự mình xác lập các giao dịch dân sự có giá trị nhỏ nhằm phục vụ nhu cầu thiết yếu hàng ngày của bản thân."
+      },
+      {
+        "key": "D",
+        "text": "Người bị Tòa án tuyên bố mất năng lực hành vi dân sự sẽ bị tước bỏ đồng thời cả năng lực hành vi dân sự lẫn năng lực pháp luật dân sự cho đến khi có quyết định hủy bỏ."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo Điều 22 Bộ luật Dân sự năm 2015, việc tuyên bố một người mất năng lực hành vi dân sự thuộc thẩm quyền duy nhất của Tòa án trên cơ sở kết luận giám định pháp y tâm thần, khi có yêu cầu của người có quyền, lợi ích liên quan hoặc cơ quan, tổ chức hữu quan. Giao dịch dân sự của người mất năng lực hành vi dân sự phải do người đại diện theo pháp luật xác lập, thực hiện.",
+    "optionExplanations": {
+      "B": "Mệnh đề này sai ở chỗ giấy xác nhận của bệnh viện không có giá trị thay thế quyết định tuyên bố mất năng lực hành vi dân sự của Tòa án có thẩm quyền.",
+      "C": "Mệnh đề này nhầm lẫn với quy định dành cho người từ đủ sáu tuổi đến chưa đủ mười lăm tuổi; người mất năng lực hành vi dân sự không thể tự mình xác lập giao dịch dân sự.",
+      "D": "Mệnh đề này sai vì năng lực pháp luật dân sự của cá nhân chỉ chấm dứt khi người đó chết, không chấm dứt khi bị tuyên bố mất năng lực hành vi dân sự."
+    }
+  },
+  {
+    "prompt": "Mệnh đề nào sau đây là SAI (duy nhất SAI) khi phân định các mốc độ tuổi trong năng lực hành vi dân sự của cá nhân theo Bộ luật Dân sự năm 2015?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Giao dịch dân sự của người chưa đủ sáu tuổi phải do người đại diện theo pháp luật của người đó xác lập và thực hiện."
+      },
+      {
+        "key": "B",
+        "text": "Người từ đủ sáu tuổi đến chưa đủ mười lăm tuổi khi xác lập, thực hiện giao dịch dân sự phải được người đại diện theo pháp luật đồng ý, trừ giao dịch phục vụ nhu cầu sinh hoạt hàng ngày phù hợp với lứa tuổi."
+      },
+      {
+        "key": "C",
+        "text": "Người từ đủ mười lăm tuổi đến chưa đủ mười tám tuổi tự mình xác lập, thực hiện giao dịch dân sự, trừ giao dịch liên quan đến bất động sản, động sản phải đăng ký và giao dịch khác theo quy định của luật phải được người đại diện theo pháp luật đồng ý."
+      },
+      {
+        "key": "D",
+        "text": "Người từ đủ mười lăm tuổi đến chưa đủ mười tám tuổi có tài sản riêng từ tiền lương hoặc thừa kế thì được toàn quyền tự mình mua bán bất động sản mà không cần sự đồng ý của người đại diện theo pháp luật."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Theo khoản 4 Điều 21 Bộ luật Dân sự năm 2015, người từ đủ mười lăm tuổi đến chưa đủ mười tám tuổi tự mình xác lập, thực hiện giao dịch dân sự, nhưng đối với giao dịch dân sự liên quan đến bất động sản, động sản phải đăng ký và giao dịch dân sự khác theo quy định của luật thì vẫn bắt buộc phải được người đại diện theo pháp luật đồng ý, kể cả khi họ có tài sản riêng.",
+    "optionExplanations": {
+      "A": "Mệnh đề này phản ánh đúng quy định tại khoản 2 Điều 21 Bộ luật Dân sự năm 2015 về giao dịch dân sự của người chưa đủ sáu tuổi.",
+      "B": "Mệnh đề này hoàn toàn phù hợp với khoản 3 Điều 21 Bộ luật Dân sự năm 2015 đối với người từ đủ sáu tuổi đến chưa đủ mười lăm tuổi.",
+      "C": "Mệnh đề này nêu chính xác nội dung khoản 4 Điều 21 Bộ luật Dân sự năm 2015 về phạm vi tự chủ giao dịch của người từ đủ mười lăm đến chưa đủ mười tám tuổi."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là ĐÚNG (duy nhất ĐÚNG) khi phân biệt người bị hạn chế năng lực hành vi dân sự với người có khó khăn trong nhận thức, làm chủ hành vi?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cả hai đối tượng này đều chỉ do Tòa án tuyên bố khi người đó mắc bệnh tâm thần nặng dẫn đến mất hoàn toàn khả năng nhận thức và điều khiển hành vi."
+      },
+      {
+        "key": "B",
+        "text": "Người bị hạn chế năng lực hành vi dân sự xuất phát từ hành vi nghiện ma túy hoặc chất kích thích khác dẫn đến phá tán tài sản gia đình, còn người có khó khăn trong nhận thức, làm chủ hành vi xuất phát từ tình trạng thể chất hoặc tinh thần nhưng chưa đến mức mất năng lực hành vi."
+      },
+      {
+        "key": "C",
+        "text": "Người bị hạn chế năng lực hành vi dân sự bắt buộc phải có người giám hộ do Tòa án chỉ định, còn người có khó khăn trong nhận thức, làm chủ hành vi thì có người đại diện theo pháp luật."
+      },
+      {
+        "key": "D",
+        "text": "Mọi giao dịch dân sự của người có khó khăn trong nhận thức, làm chủ hành vi đều hoàn toàn vô hiệu kể cả những giao dịch nhằm phục vụ nhu cầu sinh hoạt hàng ngày."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Theo Điều 23 và Điều 24 Bộ luật Dân sự năm 2015, người nghiện ma túy, nghiện các chất kích thích khác dẫn đến phá tán tài sản của gia đình có thể bị Tòa án tuyên bố hạn chế năng lực hành vi dân sự và có người đại diện theo pháp luật. Trong khi đó, người thành niên do tình trạng thể chất hoặc tinh thần mà không đủ khả năng nhận thức, làm chủ hành vi nhưng chưa đến mức mất năng lực hành vi dân sự thì bị Tòa án tuyên bố là người có khó khăn trong nhận thức, làm chủ hành vi và được chỉ định người giám hộ.",
+    "optionExplanations": {
+      "A": "Mệnh đề này sai vì trường hợp mất hoàn toàn khả năng nhận thức và điều khiển hành vi do bệnh tâm thần thuộc diện tuyên bố mất năng lực hành vi dân sự theo Điều 22.",
+      "C": "Mệnh đề này đảo ngược cơ chế bảo vệ của pháp luật: người có khó khăn trong nhận thức, làm chủ hành vi mới được Tòa án chỉ định người giám hộ, còn người hạn chế năng lực hành vi có người đại diện theo pháp luật.",
+      "D": "Mệnh đề này sai vì giao dịch liên quan đến tài sản của người bị hạn chế năng lực hành vi dân sự phục vụ nhu cầu sinh hoạt hàng ngày vẫn có thể tự thực hiện, và người có khó khăn trong nhận thức vẫn có phạm vi quyền theo quyết định của Tòa án."
+    }
+  },
+  {
+    "prompt": "Khẳng định nào sau đây là ĐÚNG NHẤT (chính xác nhất) về hệ quả pháp lý khi một cá nhân bị Tòa án tuyên bố mất năng lực hành vi dân sự?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cá nhân đó mất toàn bộ tư cách chủ thể trong mọi quan hệ pháp luật và không thể tiếp tục đứng tên sở hữu bất kỳ tài sản nào đã có trước đó."
+      },
+      {
+        "key": "B",
+        "text": "Cá nhân đó chỉ mất quyền tham gia quan hệ pháp luật dân sự, còn trong lĩnh vực hôn nhân và gia đình hoặc lao động vẫn được tự mình ký kết hợp đồng."
+      },
+      {
+        "key": "C",
+        "text": "Cá nhân đó vẫn giữ nguyên năng lực pháp luật dân sự để hưởng các quyền và gánh chịu nghĩa vụ phát sinh, nhưng mất khả năng tự mình xác lập, thực hiện giao dịch dân sự."
+      },
+      {
+        "key": "D",
+        "text": "Mọi tài sản thuộc quyền sở hữu của cá nhân đó đương nhiên chuyển giao sang quyền sở hữu riêng của người đại diện theo pháp luật kể từ ngày quyết định có hiệu lực."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Năng lực pháp luật dân sự gắn liền với sự tồn tại sinh học của cá nhân từ khi sinh ra đến khi chết. Do đó, quyết định tuyên bố mất năng lực hành vi dân sự của Tòa án chỉ tước bỏ khả năng tự mình hành động xác lập, thực hiện quyền và nghĩa vụ của người đó, chứ không xóa bỏ năng lực pháp luật dân sự hay quyền sở hữu tài sản của họ.",
+    "optionExplanations": {
+      "A": "Nhận định này sai vì người mất năng lực hành vi dân sự vẫn là chủ sở hữu hợp pháp đối với tài sản của mình và vẫn là chủ thể hưởng quyền thông qua người đại diện.",
+      "B": "Nhận định này sai vì khi đã mất năng lực hành vi dân sự thì cá nhân đó không đủ điều kiện nhận thức, làm chủ hành vi để tự mình ký kết hợp đồng lao động hay kết hôn.",
+      "D": "Nhận định này sai vì người đại diện theo pháp luật chỉ quản lý và thực hiện giao dịch vì lợi ích của người được đại diện, không trở thành chủ sở hữu tài sản của họ."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là SAI (duy nhất SAI) về năng lực pháp luật và năng lực hành vi của cá nhân trong mối quan hệ với Nhà nước và pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Năng lực pháp luật dân sự của mọi cá nhân là như nhau về mặt nguyên tắc, nhưng năng lực hành vi dân sự của từng cá nhân lại có thể khác nhau tùy theo độ tuổi và tình trạng nhận thức."
+      },
+      {
+        "key": "B",
+        "text": "Người nước ngoài, người không quốc tịch cư trú tại Việt Nam có năng lực pháp luật dân sự như công dân Việt Nam, trừ trường hợp pháp luật Việt Nam có quy định khác."
+      },
+      {
+        "key": "C",
+        "text": "Cá nhân có thể có năng lực pháp luật mà không có năng lực hành vi, nhưng cá nhân không thể có năng lực hành vi nếu không có năng lực pháp luật."
+      },
+      {
+        "key": "D",
+        "text": "Năng lực pháp luật của cá nhân chỉ phát sinh khi cá nhân đó đạt đến độ tuổi đủ mười tám tuổi và có khả năng nhận thức, điều khiển hành vi bình thường."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Nhận định ở phương án này đã đánh đồng thời điểm phát sinh năng lực pháp luật với thời điểm cá nhân có năng lực hành vi dân sự đầy đủ. Trên thực tế, năng lực pháp luật của cá nhân có từ khi sinh ra, còn mốc đủ mười tám tuổi là thời điểm cá nhân có năng lực hành vi dân sự đầy đủ (trừ trường hợp bị Tòa án tuyên bố mất, hạn chế hoặc có khó khăn trong nhận thức).",
+    "optionExplanations": {
+      "A": "Mệnh đề này đúng vì năng lực pháp luật mang tính bình đẳng phổ quát cho mọi cá nhân, còn năng lực hành vi phụ thuộc vào sự phát triển thể chất, trí tuệ và độ tuổi.",
+      "B": "Mệnh đề này phản ánh đúng nguyên tắc đối xử quốc gia đối với người nước ngoài về năng lực pháp luật dân sự tại Việt Nam.",
+      "C": "Mệnh đề này đúng về mặt lý luận pháp lý bởi năng lực pháp luật là tiền đề, điều kiện cần để cá nhân có thể có năng lực hành vi."
+    }
+  },
+  {
+    "prompt": "Mệnh đề nào sau đây là ĐÚNG (duy nhất ĐÚNG) khi lý giải bản chất mối quan hệ giữa năng lực pháp luật và năng lực hành vi của cá nhân?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Năng lực pháp luật và năng lực hành vi của cá nhân là hai thuộc tính hoàn toàn đồng nhất, luôn xuất hiện cùng một lúc khi đứa trẻ chào đời và mất đi cùng lúc khi người đó chết."
+      },
+      {
+        "key": "B",
+        "text": "Năng lực hành vi là điều kiện cần để cá nhân được Nhà nước công nhận có năng lực pháp luật; nếu mất năng lực hành vi thì cá nhân không còn năng lực pháp luật."
+      },
+      {
+        "key": "C",
+        "text": "Năng lực pháp luật của cá nhân do các bên tự thỏa thuận xác lập trong hợp đồng dân sự, còn năng lực hành vi của cá nhân do Nhà nước quy định cứng nhắc theo độ tuổi."
+      },
+      {
+        "key": "D",
+        "text": "Năng lực pháp luật là khả năng được hưởng quyền và gánh chịu nghĩa vụ do pháp luật quy định, còn năng lực hành vi là khả năng tự mình thực hiện các quyền và nghĩa vụ đó."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Về mặt lý luận chung về nhà nước và pháp luật, năng lực chủ thể gồm hai thành tố: năng lực pháp luật (khả năng có quyền và nghĩa vụ pháp lý) và năng lực hành vi (khả năng bằng chính hành vi của mình xác lập, thực hiện quyền và nghĩa vụ đó). Cá nhân có năng lực pháp luật từ khi sinh ra nhưng năng lực hành vi chỉ hình thành và hoàn thiện dần theo độ tuổi và khả năng nhận thức.",
+    "optionExplanations": {
+      "A": "Mệnh đề này sai vì trẻ sơ sinh đã có năng lực pháp luật nhưng chưa có năng lực hành vi dân sự để tự mình xác lập giao dịch.",
+      "B": "Mệnh đề này đảo ngược mối quan hệ nhân quả: năng lực pháp luật mới là tiền đề của năng lực hành vi, và mất năng lực hành vi không làm mất năng lực pháp luật.",
+      "C": "Mệnh đề này sai vì cả năng lực pháp luật lẫn năng lực hành vi đều do Nhà nước quy định trong pháp luật, không phải do cá nhân tự thỏa thuận tạo ra."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là SAI (duy nhất SAI) về điều kiện để một tổ chức được công nhận là pháp nhân theo Điều 74 Bộ luật Dân sự năm 2015?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tổ chức đó phải được thành lập theo quy định của Bộ luật Dân sự hoặc luật khác có liên quan."
+      },
+      {
+        "key": "B",
+        "text": "Tổ chức đó phải có cơ cấu tổ chức theo quy định tại Điều 83 của Bộ luật Dân sự năm 2015."
+      },
+      {
+        "key": "C",
+        "text": "Tổ chức đó bắt buộc phải hoạt động vì mục tiêu tìm kiếm lợi nhuận và phân chia lợi nhuận cho các thành viên góp vốn."
+      },
+      {
+        "key": "D",
+        "text": "Tổ chức đó có tài sản độc lập với cá nhân, pháp nhân khác và tự chịu trách nhiệm bằng tài sản đó, đồng thời nhân danh mình tham gia quan hệ pháp luật một cách độc lập."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Điều 74 Bộ luật Dân sự năm 2015 quy định bốn điều kiện cần và đủ để một tổ chức có tư cách pháp nhân (thành lập hợp pháp, có cơ cấu tổ chức chặt chẽ, có tài sản độc lập và tự chịu trách nhiệm bằng tài sản đó, nhân danh mình tham gia quan hệ pháp luật độc lập). Pháp luật không bắt buộc pháp nhân phải có mục tiêu tìm kiếm lợi nhuận vì tồn tại rất nhiều pháp nhân phi thương mại như cơ quan nhà nước, đơn vị vũ trang, tổ chức chính trị, trường học công lập.",
+    "optionExplanations": {
+      "A": "Mệnh đề này nêu đúng điều kiện thứ nhất về tính hợp pháp trong việc thành lập tổ chức tại khoản 1 Điều 74 Bộ luật Dân sự năm 2015.",
+      "B": "Mệnh đề này nêu đúng điều kiện thứ hai về cơ cấu tổ chức tại khoản 1 Điều 74 Bộ luật Dân sự năm 2015.",
+      "D": "Mệnh đề này tổng hợp chính xác điều kiện thứ ba và thứ tư về tài sản độc lập và khả năng nhân danh mình tham gia quan hệ pháp luật tại Điều 74."
+    }
+  },
+  {
+    "prompt": "Khẳng định nào sau đây là ĐÚNG NHẤT (chính xác nhất) khi so sánh thời điểm phát sinh và chấm dứt năng lực chủ thể giữa cá nhân và pháp nhân?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cả cá nhân và pháp nhân đều có năng lực pháp luật phát sinh trước, sau một khoảng thời gian tích lũy điều kiện nhất định mới phát sinh năng lực hành vi."
+      },
+      {
+        "key": "B",
+        "text": "Ở cá nhân, năng lực pháp luật phát sinh từ khi sinh ra còn năng lực hành vi hình thành dần theo độ tuổi; ở pháp nhân, năng lực pháp luật và năng lực hành vi phát sinh đồng thời khi thành lập hợp pháp và chấm dứt đồng thời khi pháp nhân chấm dứt."
+      },
+      {
+        "key": "C",
+        "text": "Ở pháp nhân, năng lực hành vi phát sinh ngay khi các sáng lập viên ký thỏa thuận góp vốn, còn năng lực pháp luật chỉ phát sinh sau khi pháp nhân có lợi nhuận đầu tiên."
+      },
+      {
+        "key": "D",
+        "text": "Khi cá nhân bị mất năng lực hành vi thì năng lực pháp luật vẫn còn, tương tự khi pháp nhân bị giải thể thì pháp nhân vẫn còn năng lực pháp luật trong thời hạn mười năm tiếp theo."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Đây là sự khác biệt mang tính bản chất giữa chủ thể tự nhiên (cá nhân) và chủ thể nhân tạo (pháp nhân). Cá nhân cần thời gian phát triển thể chất và trí tuệ nên năng lực pháp luật có trước (từ khi sinh ra), năng lực hành vi có sau và tăng dần. Ngược lại, pháp nhân được thành lập với bộ máy nhân sự đại diện sẵn có nên năng lực pháp luật và năng lực hành vi phát sinh đồng thời từ thời điểm thành lập hợp pháp và chấm dứt đồng thời khi pháp nhân chấm dứt tồn tại.",
+    "optionExplanations": {
+      "A": "Nhận định này sai đối với pháp nhân, bởi pháp nhân không trải qua quá trình trưởng thành sinh học nên không có sự tách rời về thời điểm phát sinh hai loại năng lực.",
+      "C": "Nhận định này sai về cả hai mốc thời điểm: thỏa thuận góp vốn chưa làm phát sinh tư cách pháp nhân và năng lực pháp luật của pháp nhân không phụ thuộc vào việc có lợi nhuận.",
+      "D": "Nhận định này sai ở vế sau vì khi pháp nhân chấm dứt tồn tại (như hoàn tất thủ tục giải thể, phá sản) thì cả năng lực pháp luật và năng lực hành vi của pháp nhân đều chấm dứt."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là SAI (duy nhất SAI) khi phân biệt pháp nhân thương mại và pháp nhân phi thương mại theo Bộ luật Dân sự năm 2015?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pháp nhân phi thương mại tuyệt đối bị cấm thực hiện bất kỳ hoạt động sản xuất, kinh doanh hay cung ứng dịch vụ có thu phí nào trên thị trường."
+      },
+      {
+        "key": "B",
+        "text": "Pháp nhân thương mại là pháp nhân có mục tiêu chính là tìm kiếm lợi nhuận và lợi nhuận được chia cho các thành viên."
+      },
+      {
+        "key": "C",
+        "text": "Pháp nhân phi thương mại là pháp nhân không có mục tiêu chính là tìm kiếm lợi nhuận; nếu có lợi nhuận thì cũng không được phân chia cho các thành viên."
+      },
+      {
+        "key": "D",
+        "text": "Pháp nhân thương mại bao gồm doanh nghiệp và các tổ chức kinh tế khác đáp ứng đủ điều kiện pháp nhân theo quy định của pháp luật."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo Điều 76 Bộ luật Dân sự năm 2015, dấu hiệu phân biệt pháp nhân phi thương mại không phải là việc cấm hoạt động có thu hay cấm kinh doanh, mà là ở mục tiêu chính không nhằm tìm kiếm lợi nhuận và nếu có lợi nhuận phát sinh thì không được phân chia cho các thành viên (phải dùng để tái đầu tư cho mục tiêu hoạt động của tổ chức). Nhiều pháp nhân phi thương mại như trường đại học công lập, bệnh viện công lập vẫn có thể có hoạt động dịch vụ hợp pháp.",
+    "optionExplanations": {
+      "B": "Mệnh đề này trích dẫn chính xác định nghĩa pháp nhân thương mại tại khoản 1 Điều 75 Bộ luật Dân sự năm 2015.",
+      "C": "Mệnh đề này phản ánh đúng quy định tại khoản 1 Điều 76 Bộ luật Dân sự năm 2015 về bản chất của pháp nhân phi thương mại.",
+      "D": "Mệnh đề này phù hợp với khoản 2 Điều 75 Bộ luật Dân sự năm 2015 khi liệt kê phạm vi các loại hình pháp nhân thương mại."
+    }
+  },
+  {
+    "prompt": "Khẳng định nào sau đây là ĐÚNG (duy nhất ĐÚNG) về tư cách pháp nhân của doanh nghiệp tư nhân, hộ kinh doanh và chi nhánh của pháp nhân?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Doanh nghiệp tư nhân có tư cách pháp nhân vì có giấy chứng nhận đăng ký doanh nghiệp và có con dấu riêng do cơ quan có thẩm quyền cấp."
+      },
+      {
+        "key": "B",
+        "text": "Chi nhánh của một công ty trách nhiệm hữu hạn có tư cách pháp nhân độc lập nếu chi nhánh đó được đặt tại tỉnh, thành phố khác với trụ sở chính của công ty."
+      },
+      {
+        "key": "C",
+        "text": "Hộ kinh doanh có từ mười lao động trở lên và có đăng ký thuế đầy đủ sẽ tự động được Nhà nước công nhận có tư cách pháp nhân thương mại."
+      },
+      {
+        "key": "D",
+        "text": "Doanh nghiệp tư nhân, hộ kinh doanh và chi nhánh của pháp nhân đều không có tư cách pháp nhân theo quy định của pháp luật Việt Nam hiện hành."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Doanh nghiệp tư nhân không có sự tách bạch tài sản với chủ doanh nghiệp (chủ doanh nghiệp chịu trách nhiệm bằng toàn bộ tài sản của mình). Hộ kinh doanh cũng không đáp ứng điều kiện về tài sản độc lập và cơ cấu tổ chức của pháp nhân. Chi nhánh theo Điều 84 Bộ luật Dân sự năm 2015 là đơn vị phụ thuộc của pháp nhân, không phải là pháp nhân độc lập.",
+    "optionExplanations": {
+      "A": "Mệnh đề này sai vì việc có giấy chứng nhận đăng ký doanh nghiệp và con dấu không đồng nghĩa với việc có tư cách pháp nhân; doanh nghiệp tư nhân không có tài sản độc lập với chủ sở hữu.",
+      "B": "Mệnh đề này sai vì vị trí địa lý không tạo ra tư cách pháp nhân; theo Điều 84 Bộ luật Dân sự năm 2015, chi nhánh luôn là đơn vị phụ thuộc của pháp nhân.",
+      "C": "Mệnh đề này sai vì quy mô lao động hay nghĩa vụ thuế không phải là căn cứ chuyển hóa hộ kinh doanh thành pháp nhân theo Điều 74 Bộ luật Dân sự năm 2015."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là ĐÚNG NHẤT (chính xác nhất) về chế độ trách nhiệm dân sự của pháp nhân và thành viên của pháp nhân theo Điều 87 Bộ luật Dân sự năm 2015?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Khi pháp nhân bị phá sản và tài sản của pháp nhân không đủ trả nợ thì các thành viên góp vốn trong mọi loại hình pháp nhân phải dùng toàn bộ tài sản cá nhân để trả nợ thay."
+      },
+      {
+        "key": "B",
+        "text": "Pháp nhân chịu trách nhiệm dân sự bằng tài sản của mình và không chịu trách nhiệm thay cho người của pháp nhân đối với nghĩa vụ dân sự do người đó xác lập, thực hiện không nhân danh pháp nhân, trừ trường hợp luật có quy định khác."
+      },
+      {
+        "key": "C",
+        "text": "Người đứng đầu pháp nhân phải chịu trách nhiệm hình sự và dân sự thay cho pháp nhân đối với mọi hợp đồng kinh tế mà pháp nhân đã ký kết hợp pháp nhưng không có khả năng thanh toán."
+      },
+      {
+        "key": "D",
+        "text": "Thành viên của pháp nhân luôn phải liên đới chịu trách nhiệm dân sự đối với mọi khoản nợ phát sinh từ hoạt động giao dịch hợp pháp của pháp nhân đó."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Điều 87 Bộ luật Dân sự năm 2015 khẳng định nguyên tắc độc lập về tài sản và trách nhiệm của pháp nhân: pháp nhân tự chịu trách nhiệm dân sự bằng tài sản của mình; pháp nhân không chịu trách nhiệm thay cho người của pháp nhân đối với nghĩa vụ do người đó xác lập không nhân danh pháp nhân, và ngược lại người của pháp nhân không chịu trách nhiệm thay cho pháp nhân đối với nghĩa vụ do pháp nhân xác lập, trừ trường hợp luật có quy định khác.",
+    "optionExplanations": {
+      "A": "Nhận định này sai vì nguyên tắc phổ biến của pháp nhân là trách nhiệm hữu hạn bằng tài sản của chính pháp nhân đó, không buộc thành viên phải lấy tài sản riêng trả nợ thay trừ ngoại lệ luật định.",
+      "C": "Nhận định này sai vì hợp đồng do pháp nhân ký kết hợp pháp thì chính pháp nhân là chủ thể chịu trách nhiệm bằng tài sản của pháp nhân, không tự động chuyển sang cá nhân người đứng đầu.",
+      "D": "Nhận định này sai vì nếu thành viên luôn phải liên đới chịu trách nhiệm bằng tài sản riêng thì sẽ triệt tiêu đặc trưng tài sản độc lập của pháp nhân."
+    }
+  },
+  {
+    "prompt": "Mệnh đề nào sau đây là SAI (duy nhất SAI) khi so sánh phạm vi năng lực pháp luật dân sự giữa pháp nhân và cá nhân?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Năng lực pháp luật dân sự của pháp nhân không bị hạn chế, trừ trường hợp Bộ luật Dân sự hoặc luật khác có liên quan quy định khác."
+      },
+      {
+        "key": "B",
+        "text": "Pháp nhân có thể có các quyền tài sản như quyền sở hữu, quyền sử dụng tài sản và tham gia ký kết hợp đồng tương tự như cá nhân có đầy đủ năng lực hành vi."
+      },
+      {
+        "key": "C",
+        "text": "Pháp nhân có đầy đủ mọi quyền nhân thân gắn liền với đời sống sinh học như quyền kết hôn, quyền lập di chúc và quyền nhận làm cha, mẹ nuôi giống hệt như cá nhân."
+      },
+      {
+        "key": "D",
+        "text": "Năng lực pháp luật dân sự của pháp nhân có thể bị giới hạn bởi tính chất tổ chức nhân tạo và mục đích, phạm vi hoạt động được pháp luật quy định cho từng loại hình."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Mặc dù khoản 2 Điều 86 Bộ luật Dân sự năm 2015 quy định năng lực pháp luật dân sự của pháp nhân không bị hạn chế trừ trường hợp luật có quy định khác, nhưng xét về bản chất, pháp nhân là một thực thể pháp lý nhân tạo chứ không phải con người sinh học. Do đó, pháp nhân không thể có các quyền nhân thân đặc thù của cá nhân như quyền kết hôn, quyền lập di chúc hay quyền sống, quyền bất khả xâm phạm về thân thể.",
+    "optionExplanations": {
+      "A": "Mệnh đề này phản ánh đúng nội dung khoản 2 Điều 86 Bộ luật Dân sự năm 2015 về nguyên tắc không hạn chế năng lực pháp luật của pháp nhân.",
+      "B": "Mệnh đề này đúng vì pháp nhân là chủ thể độc lập có tài sản riêng nên hoàn toàn có các quyền tài sản và quyền giao kết hợp đồng.",
+      "D": "Mệnh đề này đúng vì pháp nhân không phải thực thể sinh học và trong một số lĩnh vực chuyên biệt như ngân hàng, bảo hiểm phải tuân thủ giới hạn hoạt động theo luật chuyên ngành."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là ĐÚNG (duy nhất ĐÚNG) về mối liên hệ giữa năng lực chủ thể và năng lực trách nhiệm pháp lý?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mọi cá nhân ngay từ khi sinh ra đã có năng lực pháp luật nên đều đương nhiên có đầy đủ năng lực trách nhiệm pháp lý đối với mọi hành vi trái pháp luật."
+      },
+      {
+        "key": "B",
+        "text": "Người đã bị Tòa án tuyên bố mất năng lực hành vi dân sự nếu thực hiện hành vi gây thiệt hại cho xã hội vẫn phải bị truy cứu trách nhiệm hình sự như người bình thường."
+      },
+      {
+        "key": "C",
+        "text": "Năng lực trách nhiệm pháp lý chỉ phụ thuộc vào việc cá nhân đó có quốc tịch Việt Nam hay không, không phụ thuộc vào độ tuổi hay khả năng nhận thức."
+      },
+      {
+        "key": "D",
+        "text": "Cá nhân có năng lực pháp luật nhưng chưa đạt độ tuổi luật định hoặc mất khả năng nhận thức, điều khiển hành vi thì không trở thành chủ thể của vi phạm pháp luật."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Để một hành vi trái pháp luật cấu thành vi phạm pháp luật và làm phát sinh trách nhiệm pháp lý đối với cá nhân, người thực hiện hành vi phải có năng lực trách nhiệm pháp lý (đạt độ tuổi theo quy định của từng ngành luật và có khả năng nhận thức, điều khiển hành vi tại thời điểm thực hiện hành vi). Nếu thiếu điều kiện này, họ không phải là chủ thể của vi phạm pháp luật dù vẫn có năng lực pháp luật.",
+    "optionExplanations": {
+      "A": "Mệnh đề này sai vì trẻ sơ sinh hay trẻ nhỏ có năng lực pháp luật nhưng chưa đạt độ tuổi và khả năng nhận thức để có năng lực trách nhiệm pháp lý.",
+      "B": "Mệnh đề này sai vì người đang mắc bệnh tâm thần làm mất khả năng nhận thức hoặc điều khiển hành vi không phải chịu trách nhiệm hình sự theo Điều 21 Bộ luật Hình sự.",
+      "C": "Mệnh đề này sai vì độ tuổi và trạng thái tâm thần là hai yếu tố cốt lõi quyết định năng lực trách nhiệm pháp lý trong mọi hệ thống pháp luật."
+    }
+  },
+  {
+    "prompt": "Mệnh đề nào sau đây là SAI (duy nhất SAI) về độ tuổi chịu trách nhiệm hình sự theo Bộ luật Hình sự hiện hành?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Người từ đủ mười bốn tuổi đến dưới mười sáu tuổi phải chịu trách nhiệm hình sự về mọi tội phạm, không phân biệt tội ít nghiêm trọng hay tội đặc biệt nghiêm trọng."
+      },
+      {
+        "key": "B",
+        "text": "Người từ đủ mười sáu tuổi trở lên phải chịu trách nhiệm hình sự về mọi tội phạm, trừ những tội phạm mà Bộ luật Hình sự có quy định khác."
+      },
+      {
+        "key": "C",
+        "text": "Người dưới mười bốn tuổi thực hiện hành vi có dấu hiệu của tội phạm thì không phải chịu trách nhiệm hình sự vì chưa đạt độ tuổi luật định."
+      },
+      {
+        "key": "D",
+        "text": "Người từ đủ mười bốn tuổi đến dưới mười sáu tuổi chỉ phải chịu trách nhiệm hình sự về tội phạm rất nghiêm trọng, tội phạm đặc biệt nghiêm trọng thuộc một số tội danh được liệt kê tại Điều 12 Bộ luật Hình sự."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo khoản 2 Điều 12 Bộ luật Hình sự năm 2015 (sửa đổi, bổ sung năm 2017), người từ đủ mười bốn tuổi đến dưới mười sáu tuổi không phải chịu trách nhiệm hình sự về mọi tội phạm; họ chỉ phải chịu trách nhiệm hình sự về tội phạm rất nghiêm trọng, tội phạm đặc biệt nghiêm trọng quy định tại một số điều luật cụ thể như giết người, cố ý gây thương tích, hiếp dâm, cướp tài sản.",
+    "optionExplanations": {
+      "B": "Mệnh đề này phản ánh chính xác nội dung khoản 1 Điều 12 Bộ luật Hình sự năm 2015 về độ tuổi chịu trách nhiệm hình sự chung.",
+      "C": "Mệnh đề này đúng vì pháp luật hình sự Việt Nam không truy cứu trách nhiệm hình sự đối với người dưới mười bốn tuổi.",
+      "D": "Mệnh đề này nêu đúng giới hạn độ tuổi và loại tội phạm chịu trách nhiệm hình sự quy định tại khoản 2 Điều 12 Bộ luật Hình sự."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là ĐÚNG NHẤT (chính xác nhất) về trách nhiệm bồi thường thiệt hại ngoài hợp đồng do người chưa đủ mười lăm tuổi hoặc người mất năng lực hành vi dân sự gây ra?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Người chưa đủ mười lăm tuổi và người mất năng lực hành vi dân sự phải trực tiếp dùng tài sản riêng của mình để bồi thường trước; nếu thiếu thì Nhà nước sẽ trích ngân sách hỗ trợ phần còn lại."
+      },
+      {
+        "key": "B",
+        "text": "Trong mọi trường hợp, cha, mẹ hoặc người giám hộ chỉ phải bồi thường tối đa một nửa giá trị thiệt hại thực tế xảy ra vì bản thân người gây thiệt hại không có lỗi."
+      },
+      {
+        "key": "C",
+        "text": "Người chưa đủ mười lăm tuổi gây thiệt hại mà còn cha, mẹ thì cha, mẹ phải bồi thường toàn bộ (nếu tài sản của cha, mẹ không đủ mới lấy tài sản của con chưa đủ mười lăm tuổi nếu có); còn người mất năng lực hành vi dân sự gây thiệt hại thì người giám hộ dùng tài sản của người được giám hộ để bồi thường, nếu không đủ thì người giám hộ dùng tài sản của mình để bồi thường phần còn thiếu trừ trường hợp chứng minh không có lỗi."
+      },
+      {
+        "key": "D",
+        "text": "Người bị thiệt hại không có quyền yêu cầu bất kỳ ai bồi thường thiệt hại về tài sản nếu người trực tiếp gây ra thiệt hại là trẻ em dưới sáu tuổi hoặc người mắc bệnh tâm thần."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Điều 586 Bộ luật Dân sự năm 2015 phân biệt rất rõ thứ tự tài sản dùng để bồi thường giữa hai nhóm đối tượng này: đối với người chưa đủ mười lăm tuổi còn cha, mẹ thì cha, mẹ phải bồi thường toàn bộ trước (chỉ lấy tài sản của con nếu tài sản cha, mẹ không đủ); đối với người mất năng lực hành vi dân sự có người giám hộ thì lấy tài sản của người được giám hộ để bồi thường trước, nếu không đủ thì người giám hộ phải dùng tài sản của mình để bồi thường phần còn thiếu (trừ khi chứng minh được mình không có lỗi trong việc giám hộ).",
+    "optionExplanations": {
+      "A": "Mệnh đề này sai vì Nhà nước không có nghĩa vụ dùng ngân sách bồi thường thay cho cá nhân trong các tranh chấp dân sự thông thường này.",
+      "B": "Mệnh đề này sai vì nguyên tắc bồi thường thiệt hại ngoài hợp đồng là thiệt hại thực tế phải được bồi thường toàn bộ và kịp thời.",
+      "D": "Mệnh đề này sai vì pháp luật vẫn bảo vệ quyền được bồi thường của người bị thiệt hại thông qua trách nhiệm của cha, mẹ hoặc người giám hộ."
+    }
+  },
+  {
+    "prompt": "Khẳng định nào sau đây là ĐÚNG (duy nhất ĐÚNG) về chủ thể bị xử phạt vi phạm hành chính theo Luật Xử lý vi phạm hành chính?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mọi cá nhân từ đủ mười hai tuổi trở lên đều bị xử phạt vi phạm hành chính đối với mọi hành vi vi phạm hành chính do lỗi vô ý hoặc cố ý."
+      },
+      {
+        "key": "B",
+        "text": "Người từ đủ mười bốn tuổi đến dưới mười sáu tuổi bị xử phạt vi phạm hành chính về vi phạm hành chính do cố ý; người từ đủ mười sáu tuổi trở lên bị xử phạt vi phạm hành chính về mọi vi phạm hành chính."
+      },
+      {
+        "key": "C",
+        "text": "Tổ chức không phải là chủ thể bị xử phạt vi phạm hành chính mà chỉ có cá nhân người đứng đầu tổ chức mới có thể bị xử phạt vi phạm hành chính."
+      },
+      {
+        "key": "D",
+        "text": "Người từ đủ mười bốn tuổi đến dưới mười sáu tuổi chỉ bị nhắc nhở tại gia đình chứ hoàn toàn không thể bị xử phạt vi phạm hành chính dưới bất kỳ hình thức nào."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Theo Điều 5 Luật Xử lý vi phạm hành chính năm 2012 (sửa đổi, bổ sung năm 2020), người từ đủ mười bốn tuổi đến dưới mười sáu tuổi bị xử phạt vi phạm hành chính về vi phạm hành chính do cố ý; người từ đủ mười sáu tuổi trở lên bị xử phạt vi phạm hành chính về mọi vi phạm hành chính. Ngoài ra, tổ chức cũng là đối tượng bị xử phạt về mọi vi phạm hành chính do mình gây ra.",
+    "optionExplanations": {
+      "A": "Mệnh đề này sai vì người từ đủ mười hai tuổi đến dưới mười bốn tuổi không bị xử phạt vi phạm hành chính mà chỉ có thể bị áp dụng biện pháp xử lý hành chính trong một số trường hợp đặc biệt.",
+      "C": "Mệnh đề này sai vì khoản 1 Điều 5 Luật Xử lý vi phạm hành chính quy định rõ tổ chức bị xử phạt vi phạm hành chính về mọi vi phạm hành chính do mình gây ra.",
+      "D": "Mệnh đề này sai vì người từ đủ mười bốn tuổi đến dưới mười sáu tuổi vẫn bị xử phạt vi phạm hành chính (như phạt cảnh cáo) nếu thực hiện hành vi vi phạm do lỗi cố ý."
+    }
+  },
+  {
+    "prompt": "Mệnh đề nào sau đây là SAI (duy nhất SAI) khi xét đến tình trạng không có năng lực trách nhiệm hình sự của người thực hiện hành vi nguy hiểm cho xã hội?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Người thực hiện hành vi nguy hiểm cho xã hội trong khi đang mắc bệnh tâm thần làm mất khả năng nhận thức hoặc khả năng điều khiển hành vi của mình thì không phải chịu trách nhiệm hình sự."
+      },
+      {
+        "key": "B",
+        "text": "Người thực hiện hành vi nguy hiểm cho xã hội trong khi đang mắc một bệnh khác làm mất khả năng nhận thức hoặc khả năng điều khiển hành vi của mình thì không phải chịu trách nhiệm hình sự."
+      },
+      {
+        "key": "C",
+        "text": "Người đang mắc bệnh tâm thần ở mức độ nhẹ, chỉ làm hạn chế phần nào nhưng chưa làm mất khả năng nhận thức và điều khiển hành vi vẫn có thể phải chịu trách nhiệm hình sự."
+      },
+      {
+        "key": "D",
+        "text": "Người phạm tội trong tình trạng mất khả năng nhận thức hoặc khả năng điều khiển hành vi do tự ý dùng rượu, bia hoặc chất kích thích mạnh khác thì được miễn hoàn toàn trách nhiệm hình sự."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Theo Điều 13 Bộ luật Hình sự năm 2015, người phạm tội trong tình trạng mất khả năng nhận thức hoặc khả năng điều khiển hành vi của mình do dùng rượu, bia hoặc chất kích thích mạnh khác thì vẫn phải chịu trách nhiệm hình sự. Quy định này ngăn chặn việc lợi dụng tình trạng say xỉn tự nguyện để trốn tránh trách nhiệm pháp lý.",
+    "optionExplanations": {
+      "A": "Mệnh đề này phản ánh đúng nội dung Điều 21 Bộ luật Hình sự năm 2015 về tình trạng không có năng lực trách nhiệm hình sự do bệnh tâm thần.",
+      "B": "Mệnh đề này cũng hoàn toàn chính xác theo Điều 21 Bộ luật Hình sự năm 2015 khi bao gồm cả bệnh lý khác ngoài bệnh tâm thần nếu làm mất khả năng nhận thức, điều khiển hành vi.",
+      "C": "Mệnh đề này đúng vì nếu chỉ bị hạn chế khả năng nhận thức chứ chưa mất hoàn toàn thì người phạm tội vẫn có năng lực trách nhiệm hình sự (nhưng có thể được xem xét tình tiết giảm nhẹ)."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là ĐÚNG (duy nhất ĐÚNG) khi tổng kết sự chuyển hóa giữa năng lực chủ thể quan hệ pháp luật và năng lực chủ thể vi phạm pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bất kỳ cá nhân nào có năng lực pháp luật dân sự đều tự động có đầy đủ năng lực trở thành chủ thể của mọi loại vi phạm pháp luật từ thời điểm sinh ra."
+      },
+      {
+        "key": "B",
+        "text": "Năng lực pháp luật dân sự của trẻ em dưới sáu tuổi luôn đi kèm với năng lực chịu trách nhiệm hình sự và trách nhiệm hành chính của chính trẻ em đó."
+      },
+      {
+        "key": "C",
+        "text": "Một cá nhân khi đã bị Tòa án tuyên bố mất năng lực hành vi dân sự thì đồng thời bị tước bỏ quyền được pháp luật bảo vệ tính mạng, sức khỏe và tài sản."
+      },
+      {
+        "key": "D",
+        "text": "Năng lực pháp luật giúp cá nhân có quyền hưởng các quyền cơ bản từ khi sinh ra, nhưng để trở thành chủ thể của vi phạm pháp luật thì cá nhân đó phải đạt độ tuổi luật định và có khả năng nhận thức, điều khiển hành vi."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Đây là ranh giới quan trọng nhất trong lý luận về chủ thể pháp luật: năng lực pháp luật mang tính thụ động, có từ khi sinh ra để cá nhân được hưởng quyền cơ bản (như quyền sống, quyền thừa kế), nhưng năng lực trở thành chủ thể của vi phạm pháp luật đòi hỏi yếu tố chủ động về lý trí và ý chí, tức là cá nhân phải đạt độ tuổi chịu trách nhiệm pháp lý và có khả năng nhận thức, điều khiển hành vi tại thời điểm vi phạm.",
+    "optionExplanations": {
+      "A": "Mệnh đề này sai vì trẻ sơ sinh có năng lực pháp luật dân sự nhưng hoàn toàn không thể là chủ thể của vi phạm pháp luật.",
+      "B": "Mệnh đề này sai vì trẻ em dưới sáu tuổi không phải chịu trách nhiệm hình sự và không bị xử phạt vi phạm hành chính.",
+      "C": "Mệnh đề này sai vì người mất năng lực hành vi dân sự vẫn còn nguyên năng lực pháp luật và luôn được pháp luật bảo vệ quyền nhân thân, quyền tài sản."
+    }
+  }
+]
