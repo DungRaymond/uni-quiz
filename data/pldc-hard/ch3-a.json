@@ -1,0 +1,842 @@
+[
+  {
+    "prompt": "Nhận định nào sau đây là ĐÚNG NHẤT khi phân biệt giữa quy phạm pháp luật và điều luật trong hệ thống pháp luật Việt Nam?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Một quy phạm pháp luật luôn phải được trình bày trọn vẹn trong một điều luật độc lập để bảo đảm tính xác định chặt chẽ về hình thức."
+      },
+      {
+        "key": "B",
+        "text": "Một điều luật có thể chứa nhiều quy phạm pháp luật, hoặc một quy phạm pháp luật có thể nằm rải rác ở nhiều điều luật, thậm chí nhiều văn bản quy phạm pháp luật khác nhau."
+      },
+      {
+        "key": "C",
+        "text": "Điều luật là nội dung quy tắc xử sự mang tính bắt buộc chung, còn quy phạm pháp luật là hình thức thể hiện bên ngoài của điều luật đó trong văn bản."
+      },
+      {
+        "key": "D",
+        "text": "Mọi điều luật đều phải có đủ ba bộ phận giả định, quy định và chế tài thì mới có giá trị pháp lý bắt buộc thực hiện."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Quy phạm pháp luật là tế bào cơ bản về mặt nội dung (quy tắc xử sự chung), còn điều luật là đơn vị cấu trúc kỹ thuật của văn bản quy phạm pháp luật. Để tránh trùng lặp và bảo đảm tính hệ thống, nhà làm luật có thể đặt nhiều quy phạm trong một điều luật, hoặc tách các bộ phận của một quy phạm sang nhiều điều luật, nhiều văn bản khác nhau.",
+    "optionExplanations": {
+      "A": "Nhận định này sai vì kỹ thuật lập pháp thường tách phần giả định, quy định ở luật nội dung và phần chế tài ở bộ luật hình sự hoặc nghị định xử phạt vi phạm hành chính.",
+      "C": "Nhận định này đảo ngược hai khái niệm vì quy phạm pháp luật mới là nội dung quy tắc xử sự, còn điều luật là hình thức thể hiện trong văn bản.",
+      "D": "Nhiều điều luật chỉ nêu khái niệm pháp lý hoặc chỉ nêu giả định và quy định mà không nêu chế tài trực tiếp tại chỗ nhưng vẫn có đầy đủ hiệu lực pháp lý."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là DUY NHẤT SAI về đặc điểm của quy phạm pháp luật so với các quy phạm xã hội khác như quy phạm đạo đức hay tập quán?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quy phạm pháp luật có tính quy phạm phổ biến, là thước đo hành vi chung cho nhiều chủ thể trong những hoàn cảnh giống nhau."
+      },
+      {
+        "key": "B",
+        "text": "Quy phạm pháp luật được nhà nước bảo đảm thực hiện bằng nhiều biện pháp, trong đó có sức mạnh cưỡng chế nhà nước."
+      },
+      {
+        "key": "C",
+        "text": "Mọi quy phạm pháp luật đều chỉ do cơ quan lập pháp duy nhất là Quốc hội ban hành theo trình tự luật định."
+      },
+      {
+        "key": "D",
+        "text": "Quy phạm pháp luật có tính xác định chặt chẽ về mặt hình thức, ngôn ngữ thể hiện chính xác và một nghĩa."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Quy phạm pháp luật không chỉ do Quốc hội ban hành mà còn do các cơ quan nhà nước có thẩm quyền khác như Ủy ban thường vụ Quốc hội, Chính phủ, Thủ tướng Chính phủ, Bộ trưởng hoặc chính quyền địa phương ban hành trong phạm vi thẩm quyền luật định.",
+    "optionExplanations": {
+      "A": "Tính quy phạm phổ biến là đặc điểm cơ bản giúp pháp luật điều chỉnh hành vi lặp đi lặp lại của đông đảo chủ thể trong xã hội.",
+      "B": "Nhà nước sử dụng kết hợp giáo dục, thuyết phục và cưỡng chế nhà nước để bảo đảm quy phạm pháp luật được thi hành nghiêm chỉnh.",
+      "D": "Ngôn ngữ pháp lý đòi hỏi sự chính xác, rõ ràng, tránh đa nghĩa để mọi chủ thể đều hiểu và áp dụng thống nhất."
+    }
+  },
+  {
+    "prompt": "Một điều luật trong Bộ luật Dân sự có hai khoản: khoản 1 quy định bên bán có nghĩa vụ giao tài sản đúng chất lượng và thời hạn đã thỏa thuận; khoản 2 quy định nếu bên bán vi phạm nghĩa vụ giao tài sản thì bên mua có quyền hủy bỏ hợp đồng và yêu cầu bồi thường thiệt hại. Nhận xét nào sau đây phản ánh chính xác nhất mối quan hệ giữa điều luật này và quy phạm pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Điều luật này chứa nhiều quy phạm pháp luật khác nhau, trong đó khoản 1 và khoản 2 thể hiện các quy tắc xử sự ở những tình huống pháp lý kế tiếp nhau."
+      },
+      {
+        "key": "B",
+        "text": "Điều luật này chỉ chứa duy nhất một quy phạm pháp luật hoàn chỉnh với khoản 1 là giả định và khoản 2 là chế tài."
+      },
+      {
+        "key": "C",
+        "text": "Khoản 1 không phải là quy phạm pháp luật vì thiếu chế tài, chỉ có khoản 2 mới được coi là quy phạm pháp luật độc lập."
+      },
+      {
+        "key": "D",
+        "text": "Điều luật này là văn bản áp dụng pháp luật vì chỉ điều chỉnh quan hệ giữa hai chủ thể cụ thể là bên bán và bên mua."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Trong điều luật trên, khoản 1 chứa quy phạm quy định nghĩa vụ thực hiện hợp đồng của bên bán; khoản 2 chứa quy phạm trao quyền hủy hợp đồng và yêu cầu bồi thường thiệt hại cho bên mua khi phát sinh sự kiện vi phạm. Do đó, một điều luật có thể chứa nhiều quy phạm pháp luật.",
+    "optionExplanations": {
+      "C": "Một quy phạm pháp luật không nhất thiết phải trình bày bộ phận chế tài ngay trong cùng một khoản thì mới có tư cách là quy phạm pháp luật.",
+      "D": "Cụm từ bên bán và bên mua ở đây mang tính khái quát cho mọi giao dịch mua bán chứ không phải tên cá nhân cụ thể trong một vụ việc đơn lẻ.",
+      "B": "Khoản 1 đã có chủ thể, hoàn cảnh và nghĩa vụ xử sự cụ thể chứ không chỉ đóng vai trò làm phần giả định thuần túy cho khoản 2."
+    }
+  },
+  {
+    "prompt": "Trong một bản án hình sự sơ thẩm, Tòa án nhân dân quận tuyên phạt bị cáo Nguyễn Văn An hai năm tù về tội trộm cắp tài sản. Quyết định trong bản án này khác với quy phạm pháp luật ở điểm căn bản nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quyết định trong bản án không được bảo đảm thực hiện bằng sức mạnh cưỡng chế của nhà nước như quy phạm pháp luật."
+      },
+      {
+        "key": "B",
+        "text": "Quyết định trong bản án không có tính xác định chặt chẽ về hình thức như quy phạm pháp luật."
+      },
+      {
+        "key": "C",
+        "text": "Quyết định trong bản án là quy phạm pháp luật bảo vệ có hiệu lực hẹp, chỉ áp dụng trong phạm vi địa bàn của một quận."
+      },
+      {
+        "key": "D",
+        "text": "Quyết định trong bản án chỉ áp dụng một lần đối với cá nhân cụ thể là bị cáo, còn quy phạm pháp luật áp dụng lặp đi lặp lại nhiều lần cho mọi đối tượng thuộc diện điều chỉnh."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Bản án là văn bản áp dụng pháp luật mang tính cá biệt, giải quyết một vụ việc cụ thể đối với chủ thể xác định và chấm dứt hiệu lực sau khi thi hành xong. Ngược lại, quy phạm pháp luật là quy tắc xử sự chung, tác động liên tục và lặp lại mỗi khi xuất hiện điều kiện giả định.",
+    "optionExplanations": {
+      "A": "Bản án có hiệu lực pháp luật vẫn được bảo đảm thi hành nghiêm ngặt bằng lực lượng cưỡng chế thi hành án của nhà nước.",
+      "C": "Bản án không phải là quy phạm pháp luật ở bất kỳ phạm vi lãnh thổ nào vì nó không đặt ra quy tắc xử sự chung cho xã hội.",
+      "B": "Bản án cũng phải tuân thủ mẫu biểu, thể thức tố tụng và ngôn ngữ pháp lý chặt chẽ theo quy định của luật tố tụng."
+    }
+  },
+  {
+    "prompt": "Xét quy định tại Bộ luật Hình sự: \"Người nào giết người thuộc một trong các trường hợp sau đây, thì bị phạt tù từ mười hai năm đến hai mươi năm, tù chung thân hoặc tử hình\". Khi phân tích cấu trúc lôgic của quy phạm pháp luật này, nhận định nào sau đây là ĐÚNG NHẤT?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quy phạm này bị khuyết mất bộ phận giả định vì không nêu thời gian và địa điểm thực hiện hành vi."
+      },
+      {
+        "key": "B",
+        "text": "Quy phạm này chỉ có hai bộ phận là giả định và chế tài trên mặt chữ, còn bộ phận quy định được hiểu ẩn là cấm thực hiện hành vi giết người."
+      },
+      {
+        "key": "C",
+        "text": "Cụm từ mô tả hành vi giết người chính là bộ phận quy định vì nó nêu rõ hành vi mà chủ thể đã thực hiện."
+      },
+      {
+        "key": "D",
+        "text": "Toàn bộ câu văn trên chỉ là bộ phận chế tài vì đây là điều luật thuộc ngành luật hình sự."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Trên bề mặt câu chữ của các điều luật phần các tội phạm trong Bộ luật Hình sự thường chỉ thể hiện bộ phận giả định (người nào thực hiện hành vi...) và bộ phận chế tài (hình phạt tương ứng). Bộ phận quy định mang tính chất cấm đoán (không được giết người) được ẩn đi vì tính hiển nhiên của mệnh lệnh cấm.",
+    "optionExplanations": {
+      "A": "Bộ phận giả định đã được thể hiện rõ qua chủ thể là bất kỳ người nào có năng lực trách nhiệm hình sự và hoàn cảnh thực hiện hành vi giết người.",
+      "C": "Phần mô tả hành vi vi phạm làm điều kiện phát sinh trách nhiệm hình sự thuộc bộ phận giả định chứ không phải cách xử sự hợp pháp mà quy phạm hướng tới.",
+      "D": "Một điều luật hình sự vẫn tuân theo cấu trúc ba bộ phận của quy phạm pháp luật chứ không thể chỉ toàn bộ phận chế tài."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là ĐÚNG NHẤT về trường hợp một quy phạm pháp luật bị khuyết ẩn một bộ phận trên mặt chữ của điều luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bộ phận bị khuyết ẩn trên mặt chữ đồng nghĩa với việc quy phạm đó mất hoàn toàn bộ phận ấy về mặt lôgic pháp lý."
+      },
+      {
+        "key": "B",
+        "text": "Khi một điều luật khuyết phần chế tài thì cơ quan nhà nước không được phép xử lý người vi phạm điều luật đó."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ có bộ phận giả định mới có thể bị khuyết ẩn trên mặt chữ, còn quy định và chế tài bắt buộc luôn phải viết đầy đủ."
+      },
+      {
+        "key": "D",
+        "text": "Việc khuyết ẩn một bộ phận trên mặt chữ là kỹ thuật trình bày nhằm tránh lặp lại, bộ phận đó vẫn tồn tại ở điều luật khác, văn bản khác hoặc được hiểu ngầm."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Về cấu trúc lôgic, một quy phạm pháp luật điều chỉnh chuẩn mực thường hàm chứa đủ ba bộ phận. Tuy nhiên, khi diễn đạt thành điều luật cụ thể, nhà làm luật thường ẩn bớt bộ phận hiển nhiên (như quy định cấm trong luật hình sự) hoặc dẫn chiếu chế tài sang nghị định xử phạt hành chính hay bộ luật khác.",
+    "optionExplanations": {
+      "A": "Sự lược bỏ chỉ diễn ra ở hình thức ngôn ngữ trình bày trong một điều luật đơn lẻ chứ không xóa bỏ logic nội tại của quy phạm.",
+      "C": "Trên thực tế, bộ phận quy định và bộ phận chế tài lại là hai bộ phận thường xuyên được ẩn hoặc đặt tách sang điều luật khác nhiều hơn cả.",
+      "B": "Chế tài đối với hành vi vi phạm thường được quy định tập trung tại các văn bản về xử phạt vi phạm hành chính, dân sự hoặc hình sự nên vẫn bị xử lý bình thường."
+    }
+  },
+  {
+    "prompt": "Điều nào sau đây giải thích CHÍNH XÁC NHẤT lý do vì sao tính xác định chặt chẽ về mặt hình thức của quy phạm pháp luật lại gắn liền với yêu cầu về ngôn ngữ pháp lý?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vì quy phạm pháp luật cần sử dụng nhiều biện pháp tu từ và ẩn dụ để phù hợp với mọi tầng lớp nhân dân."
+      },
+      {
+        "key": "B",
+        "text": "Vì quy phạm pháp luật chỉ có thể được ban hành dưới hình thức duy nhất là văn bản luật do Quốc hội thông qua."
+      },
+      {
+        "key": "C",
+        "text": "Vì quy phạm pháp luật phải diễn đạt rõ ràng, chính xác, một nghĩa nhằm ngăn ngừa sự suy diễn tùy tiện khi thực hiện và áp dụng pháp luật."
+      },
+      {
+        "key": "D",
+        "text": "Vì ngôn ngữ pháp lý càng phức tạp và trừu tượng thì quyền lực của cơ quan nhà nước càng được bảo đảm."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Tính xác định chặt chẽ về hình thức đòi hỏi quy phạm pháp luật phải được thể hiện trong đúng loại văn bản quy phạm pháp luật có hiệu lực, với ngôn từ chuẩn xác, đơn nghĩa, logic, giúp mọi chủ thể hiểu thống nhất và hạn chế lạm quyền trong quá trình áp dụng.",
+    "optionExplanations": {
+      "A": "Ngôn ngữ pháp lý tuyệt đối tránh biện pháp tu từ, ẩn dụ hay cách nói bóng bẩy vì dễ gây hiểu lầm và áp dụng sai lệch.",
+      "D": "Pháp luật hiện đại yêu cầu ngôn ngữ dễ hiểu, minh bạch để công dân tiếp cận và tuân thủ, không cổ vũ sự phức tạp khó hiểu.",
+      "B": "Văn bản quy phạm pháp luật bao gồm nhiều cấp độ từ Hiến pháp, luật cho đến nghị định, thông tư, nghị quyết chứ không chỉ riêng luật."
+    }
+  },
+  {
+    "prompt": "Xét quy phạm: \"Khi có bão, lũ hoặc thiên tai khác xảy ra trên địa bàn, Chủ tịch Ủy ban nhân dân cấp xã có trách nhiệm huy động lực lượng dân quân tự vệ để tham gia cứu hộ, cứu nạn.\" Bộ phận giả định của quy phạm này bao gồm nội dung nào sau đây?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ bao gồm cụm từ \"Khi có bão, lũ hoặc thiên tai khác xảy ra trên địa bàn\"."
+      },
+      {
+        "key": "B",
+        "text": "Bao gồm cả hoàn cảnh \"Khi có bão, lũ hoặc thiên tai khác xảy ra trên địa bàn\" và chủ thể \"Chủ tịch Ủy ban nhân dân cấp xã\"."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ bao gồm chủ thể \"Chủ tịch Ủy ban nhân dân cấp xã\", còn phần thời điểm thiên tai thuộc bộ phận quy định."
+      },
+      {
+        "key": "D",
+        "text": "Bao gồm cụm từ \"để tham gia cứu hộ, cứu nạn\" vì đây là điều kiện phát sinh trách nhiệm."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Bộ phận giả định trả lời cho câu hỏi: Ai? Khi nào? Trong điều kiện, hoàn cảnh nào? Do đó, cả tình huống thực tế (có bão, lũ hoặc thiên tai khác trên địa bàn) và đối tượng chịu sự tác động (Chủ tịch Ủy ban nhân dân cấp xã) đều nằm trong bộ phận giả định.",
+    "optionExplanations": {
+      "A": "Nếu bỏ qua chủ thể thì chưa xác định được ai là người chịu sự điều chỉnh của quy phạm trong hoàn cảnh thiên tai đó.",
+      "C": "Hoàn cảnh thiên tai là điều kiện khách quan làm phát sinh nghĩa vụ chứ không phải cách thức xử sự mà chủ thể phải làm.",
+      "D": "Cụm từ tham gia cứu hộ, cứu nạn là mục đích gắn với hành vi huy động lực lượng nằm trong bộ phận quy định của quy phạm."
+    }
+  },
+  {
+    "prompt": "Xét quy định: \"Công dân Việt Nam đủ mười tám tuổi trở lên có quyền bầu cử và đủ hai mươi mốt tuổi trở lên có quyền ứng cử vào Quốc hội, Hội đồng nhân dân các cấp.\" Cấu trúc thể hiện trực tiếp trên mặt chữ của điều luật này gồm những bộ phận nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ có bộ phận giả định và bộ phận quy định, không thể hiện trực tiếp bộ phận chế tài."
+      },
+      {
+        "key": "B",
+        "text": "Có đầy đủ cả ba bộ phận là giả định, quy định và chế tài."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ có bộ phận quy định vì toàn bộ câu văn nói về quyền chính trị của công dân."
+      },
+      {
+        "key": "D",
+        "text": "Có bộ phận giả định và bộ phận chế tài đối với những người chưa đủ tuổi quy định."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Điều luật xác định điều kiện về quốc tịch và độ tuổi (công dân Việt Nam đủ mười tám tuổi hoặc hai mươi mốt tuổi trở lên) là bộ phận giả định; xác định quyền được lựa chọn thực hiện (có quyền bầu cử, quyền ứng cử) là bộ phận quy định. Bộ phận chế tài đối với hành vi cản trở quyền này được quy định ở các văn bản pháp luật khác.",
+    "optionExplanations": {
+      "B": "Trong câu văn trích dẫn hoàn toàn không xuất hiện bất kỳ biện pháp xử lý bất lợi nào đối với hành vi vi phạm.",
+      "C": "Điều luật có nêu rõ giới hạn đối tượng và điều kiện độ tuổi áp dụng nên không thể chỉ có mỗi bộ phận quy định.",
+      "D": "Việc chưa đủ tuổi chỉ là không thỏa mãn điều kiện của giả định để hưởng quyền chứ không phải là một biện pháp chế tài trừng phạt."
+    }
+  },
+  {
+    "prompt": "Xét điều luật: \"Người lao động làm việc theo hợp đồng lao động không xác định thời hạn, hợp đồng lao động xác định thời hạn có thời hạn từ đủ mười hai tháng trở lên mà bị chấm dứt hợp đồng lao động trái pháp luật hoặc tự ý bỏ việc không có lý do chính đáng từ năm ngày làm việc liên tục trở lên thì không được hưởng trợ cấp thôi việc.\" Nhận định nào sau đây ĐÚNG NHẤT về bộ phận giả định của quy phạm này?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đây là giả định giản đơn vì chỉ hướng tới một nhóm đối tượng duy nhất là người lao động."
+      },
+      {
+        "key": "B",
+        "text": "Đây là giả định phức tạp đòi hỏi người lao động phải đồng thời vừa bị chấm dứt hợp đồng trái pháp luật vừa tự ý bỏ việc mới chịu tác động."
+      },
+      {
+        "key": "C",
+        "text": "Phần \"không được hưởng trợ cấp thôi việc\" là bộ phận giả định vì xác định tình trạng thu nhập của người lao động."
+      },
+      {
+        "key": "D",
+        "text": "Đây là giả định phức tạp vì kết hợp nhiều điều kiện về loại hợp đồng và nhiều tình huống hành vi nối với nhau."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Giả định phức tạp là giả định nêu lên nhiều điều kiện, hoàn cảnh khác nhau có mối liên hệ điều kiện hoặc lựa chọn với nhau. Ở đây vừa có điều kiện về chủ thể và loại hợp đồng, vừa có các tình huống lựa chọn nối bằng từ \"hoặc\".",
+    "optionExplanations": {
+      "A": "Giả định giản đơn chỉ nêu một điều kiện, hoàn cảnh duy nhất; trong khi quy phạm này chứa nhiều điều kiện lồng ghép về thời hạn hợp đồng và hành vi.",
+      "C": "Phần không được hưởng trợ cấp thôi việc là hệ quả pháp lý áp dụng khi điều kiện giả định xảy ra, không phải điều kiện giả định.",
+      "B": "Từ nối giữa hai tình huống là từ \"hoặc\", nghĩa là chỉ cần rơi vào một trong các trường hợp đó chứ không đòi hỏi xảy ra đồng thời."
+    }
+  },
+  {
+    "prompt": "Điểm khác biệt cốt lõi giữa \"quy định tùy nghi\" và \"quy định không dứt khoát\" trong lý luận về quy phạm pháp luật là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quy định tùy nghi chỉ xuất hiện trong luật hình sự, còn quy định không dứt khoát chỉ xuất hiện trong luật dân sự."
+      },
+      {
+        "key": "B",
+        "text": "Quy định tùy nghi cho phép chủ thể thích làm gì cũng được mà không cần tuân thủ pháp luật, còn quy định không dứt khoát buộc phải xin phép cơ quan nhà nước."
+      },
+      {
+        "key": "C",
+        "text": "Quy định tùy nghi cho phép các bên tự thỏa thuận xác định cách xử sự (chỉ áp dụng mẫu của luật nếu không có thỏa thuận khác), còn quy định không dứt khoát đưa ra sẵn một số phương án hoặc khung giới hạn để chủ thể lựa chọn một trong số đó."
+      },
+      {
+        "key": "D",
+        "text": "Quy định tùy nghi không có bộ phận giả định đi kèm, còn quy định không dứt khoát luôn có đầy đủ cả ba bộ phận."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Quy định tùy nghi đề cao quyền tự do thỏa thuận của các bên trong khuôn khổ pháp luật (thường gắn với cụm từ \"trừ trường hợp có thỏa thuận khác\"). Trong khi đó, quy định không dứt khoát không cho tự tạo ra phương án ngoài luật mà chỉ mở ra nhiều phương án hoặc một biên độ nhất định để lựa chọn.",
+    "optionExplanations": {
+      "A": "Thực tế ngược lại, quy định tùy nghi phổ biến nhất trong luật dân sự và thương mại, còn luật hình sự chủ yếu dùng mệnh lệnh dứt khoát ở phần quy định và không dứt khoát ở khung hình phạt.",
+      "D": "Cả hai loại quy định này đều cần bộ phận giả định để xác định đối tượng và hoàn cảnh áp dụng.",
+      "B": "Tự do thỏa thuận trong quy định tùy nghi vẫn phải tôn trọng điều cấm của luật và đạo đức xã hội chứ không phải muốn làm gì cũng được."
+    }
+  },
+  {
+    "prompt": "Xét điều luật trong Bộ luật Dân sự: \"Các bên có thể thỏa thuận về địa điểm giao tài sản; nếu không có thỏa thuận thì địa điểm giao tài sản là nơi có bất động sản, nếu tài sản là bất động sản, hoặc nơi cư trú của bên có quyền, nếu tài sản là động sản.\" Phần quy định cho phép các bên tự xác định địa điểm giao tài sản thể hiện tính chất gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quy định bắt buộc tuyệt đối không cho phép ngoại lệ."
+      },
+      {
+        "key": "B",
+        "text": "Quy định tùy nghi cho phép các bên tự do thỏa thuận và chỉ áp dụng quy tắc dự phòng khi không thỏa thuận được."
+      },
+      {
+        "key": "C",
+        "text": "Quy định cấm đoán nhằm bảo vệ trật tự giao dịch dân sự."
+      },
+      {
+        "key": "D",
+        "text": "Quy định hướng dẫn mang tính khuyến nghị đạo đức, không có giá trị pháp lý nếu các bên không thỏa thuận."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Quy định này trao quyền ưu tiên cho sự tự thỏa thuận của các bên tham gia hợp đồng. Chỉ khi các bên không thỏa thuận thì quy tắc mặc định của nhà nước mới phát huy tác dụng, đây chính là dấu hiệu điển hình của quy phạm tùy nghi.",
+    "optionExplanations": {
+      "A": "Điều luật mở đầu bằng khả năng tự thỏa thuận của các bên nên hoàn toàn không phải mệnh lệnh bắt buộc cứng nhắc.",
+      "D": "Nếu các bên không thỏa thuận thì phần quy tắc dự phòng vẫn bắt buộc áp dụng để giải quyết tranh chấp chứ không mất giá trị pháp lý.",
+      "C": "Trong điều luật không có bất kỳ nội dung nào ngăn cấm chủ thể thực hiện hành vi giao nhận tài sản."
+    }
+  },
+  {
+    "prompt": "Xét quy định pháp luật về giao thông đường bộ: \"Người điều khiển xe mô tô hai bánh, xe gắn máy không được buông cả hai tay, đi xe bằng một bánh đối với xe hai bánh.\" Căn cứ vào cách thức xử sự nêu trong bộ phận quy định, đây thuộc loại quy định nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quy định bắt buộc, yêu cầu chủ thể phải thực hiện hành vi tích cực là giữ chặt tay lái."
+      },
+      {
+        "key": "B",
+        "text": "Quy định khuyến nghị, khuyên người tham gia giao thông hạn chế các hành vi mạo hiểm."
+      },
+      {
+        "key": "C",
+        "text": "Quy định cho phép, trao quyền lựa chọn tư thế điều khiển phương tiện an toàn."
+      },
+      {
+        "key": "D",
+        "text": "Quy định cấm đoán, buộc chủ thể phải kiềm chế không thực hiện những hành vi nguy hiểm bị liệt kê."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Cụm từ \"không được\" thể hiện trực tiếp mệnh lệnh cấm đoán của nhà nước, đòi hỏi chủ thể không được thực hiện các hành vi bị ngăn cấm. Nếu thực hiện hành vi đó sẽ bị coi là vi phạm pháp luật.",
+    "optionExplanations": {
+      "A": "Quy định bắt buộc sử dụng mệnh lệnh yêu cầu làm hành vi cụ thể như \"phải đội mũ bảo hiểm\", khác với cấu trúc ngăn cấm \"không được\" ở đây.",
+      "C": "Điều luật không trao quyền tự do lựa chọn mà đặt ra giới hạn tuyệt đối không được vượt qua.",
+      "B": "Đây là quy tắc an toàn giao thông có chế tài xử phạt hành chính đi kèm chứ không phải lời khuyên mang tính khuyến khích."
+    }
+  },
+  {
+    "prompt": "Xét điều luật: \"Trong thời hạn mười lăm ngày kể từ ngày nhận đủ hồ sơ hợp lệ, cơ quan đăng ký kinh doanh phải xem xét và cấp giấy chứng nhận đăng ký doanh nghiệp cho người thành lập doanh nghiệp.\" Bộ phận quy định trong câu này thuộc loại nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quy định bắt buộc đối với cơ quan nhà nước có thẩm quyền."
+      },
+      {
+        "key": "B",
+        "text": "Quy định cho phép đối với cơ quan đăng ký kinh doanh."
+      },
+      {
+        "key": "C",
+        "text": "Quy định tùy nghi về thời gian giải quyết hồ sơ."
+      },
+      {
+        "key": "D",
+        "text": "Quy định cấm đoán đối với người nộp hồ sơ thành lập doanh nghiệp."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Chủ thể chịu tác động trực tiếp ở đây là cơ quan đăng ký kinh doanh và từ khóa \"phải xem xét và cấp\" ấn định nghĩa vụ hành động bắt buộc đúng thời hạn mười lăm ngày, không được tự ý trì hoãn hay từ chối trái luật.",
+    "optionExplanations": {
+      "B": "Cơ quan nhà nước không có quyền tự ý chọn cấp hay không cấp khi hồ sơ đã hợp lệ mà bắt buộc phải giải quyết.",
+      "C": "Thời hạn mười lăm ngày là mốc tối đa cố định theo luật, không phải để cơ quan và công dân tự thỏa thuận thay đổi.",
+      "D": "Câu văn điều chỉnh trách nhiệm công vụ của cơ quan đăng ký kinh doanh chứ không đặt ra điều cấm đối với người nộp hồ sơ."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là ĐÚNG NHẤT về vai trò và vị trí của bộ phận giả định trong quy phạm pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bộ phận giả định bắt buộc luôn phải đứng ở vị trí đầu tiên của câu văn trong mọi điều luật."
+      },
+      {
+        "key": "B",
+        "text": "Bộ phận giả định chỉ nêu các sự kiện thiên tai bất khả kháng mà không bao gồm hành vi của con người."
+      },
+      {
+        "key": "C",
+        "text": "Bộ phận giả định xác định phạm vi tác động của quy phạm pháp luật về đối tượng, hoàn cảnh, điều kiện và có thể đứng ở đầu câu, giữa câu hoặc cuối câu tùy theo cấu trúc ngữ pháp."
+      },
+      {
+        "key": "D",
+        "text": "Bộ phận giả định là phần nêu lên hậu quả bất lợi mà chủ thể phải gánh chịu khi vi phạm quy định."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Giả định là phần định vị ranh giới tác động của quy phạm pháp luật (ai, khi nào, trong điều kiện nào). Về mặt diễn đạt ngôn ngữ, phần giả định hoàn toàn có thể đặt sau phần quy định (ví dụ: \"Mọi người có quyền tự do kinh doanh trong những ngành, nghề mà pháp luật không cấm\").",
+    "optionExplanations": {
+      "A": "Nhiều điều luật đặt chủ thể và quyền ở đầu câu rồi mới nêu điều kiện giả định ở vế sau bằng các từ \"nếu\", \"khi\", \"trong trường hợp\".",
+      "D": "Phần nêu hậu quả bất lợi đối với người vi phạm là bộ phận chế tài, không phải bộ phận giả định.",
+      "B": "Hoàn cảnh trong giả định có thể là sự kiện tự nhiên, mốc thời gian, trạng thái nhân thân hoặc chính hành vi của con người."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là DUY NHẤT SAI về bộ phận chế tài của quy phạm pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chế tài là bộ phận nêu lên những biện pháp tác động bất lợi dự kiến áp dụng đối với chủ thể không thực hiện đúng mệnh lệnh của bộ phận quy định."
+      },
+      {
+        "key": "B",
+        "text": "Mọi loại chế tài trong hệ thống pháp luật đều chỉ nhằm mục đích trừng phạt nghiêm khắc và chỉ áp dụng đối với người phạm tội."
+      },
+      {
+        "key": "C",
+        "text": "Chế tài có thể quy định một mức cố định hoặc một khung giới hạn để cơ quan có thẩm quyền cân nhắc áp dụng."
+      },
+      {
+        "key": "D",
+        "text": "Chế tài vừa bảo đảm tính cưỡng chế vừa có tác dụng giáo dục, răn đe và phòng ngừa vi phạm chung cho xã hội."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Chế tài không chỉ dành riêng cho tội phạm (chế tài hình sự) mà còn áp dụng cho vi phạm hành chính, vi phạm dân sự và vi phạm kỷ luật. Đặc biệt, chế tài dân sự chủ yếu hướng tới mục đích khôi phục lại lợi ích vật chất bị xâm hại (bồi thường thiệt hại, buộc thực hiện đúng hợp đồng) chứ không mang tính trừng phạt hình sự.",
+    "optionExplanations": {
+      "A": "Đây là định nghĩa chuẩn xác về bản chất và chức năng của bộ phận chế tài trong cấu trúc quy phạm pháp luật.",
+      "C": "Thực tế có cả chế tài cố định lẫn chế tài có khung biên độ từ mức tối thiểu đến tối đa để cá thể hóa trách nhiệm.",
+      "D": "Bên cạnh xử lý người vi phạm, sự hiện diện của chế tài giúp răn đe và nâng cao ý thức tuân thủ pháp luật của cộng đồng."
+    }
+  },
+  {
+    "prompt": "Ông Tuấn tự ý chặt phá hàng cây ăn quả trong vườn nhà hàng xóm là bà Lan gây thiệt hại mười lăm triệu đồng. Hành vi chưa đến mức truy cứu trách nhiệm hình sự. Chủ tịch Ủy ban nhân dân xã đã ra quyết định xử phạt ông Tuấn hai triệu đồng về hành vi hủy hoại tài sản của người khác; đồng thời Tòa án giải quyết buộc ông Tuấn phải bồi thường mười lăm triệu đồng cho bà Lan. Hai biện pháp mà ông Tuấn phải chịu thuộc loại chế tài nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Khoản tiền phạt hai triệu đồng nộp ngân sách nhà nước là chế tài hành chính, còn nghĩa vụ bồi thường mười lăm triệu đồng cho bà Lan là chế tài dân sự."
+      },
+      {
+        "key": "B",
+        "text": "Cả hai biện pháp đều là chế tài hành chính vì hành vi chưa đến mức cấu thành tội phạm hình sự."
+      },
+      {
+        "key": "C",
+        "text": "Cả hai biện pháp đều là chế tài dân sự vì đều liên quan đến thiệt hại tài sản bằng tiền."
+      },
+      {
+        "key": "D",
+        "text": "Khoản tiền phạt hai triệu đồng là chế tài kỷ luật địa phương, còn bồi thường mười lăm triệu đồng là chế tài hình sự."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Một hành vi vi phạm có thể đồng thời làm phát sinh nhiều loại trách nhiệm pháp lý. Khoản tiền phạt do Chủ tịch Ủy ban nhân dân xã áp dụng nộp vào ngân sách nhà nước nhằm trật tự quản lý hành chính là chế tài hành chính; khoản bồi thường bù đắp tổn thất trực tiếp cho bà Lan là chế tài dân sự.",
+    "optionExplanations": {
+      "B": "Việc không cấu thành tội phạm không loại trừ nghĩa vụ bồi thường thiệt hại dân sự cho chủ sở hữu tài sản bị xâm phạm.",
+      "D": "Chủ tịch Ủy ban nhân dân xã xử phạt công dân ngoài bộ máy công vụ là thực hiện thẩm quyền hành chính, không phải kỷ luật nội bộ.",
+      "C": "Tiền phạt hành chính không phải để bù đắp thiệt hại cho nạn nhân mà nộp vào ngân sách nhà nước do xâm phạm trật tự quản lý nhà nước."
+    }
+  },
+  {
+    "prompt": "Trong hợp đồng mua bán hàng hóa giữa Công ty Bình Minh và Công ty Rạng Đông có thỏa thuận mức phạt vi phạm hợp đồng là tám phần trăm giá trị phần nghĩa vụ hợp đồng bị vi phạm. Do giao hàng chậm, Công ty Bình Minh phải trả cho Công ty Rạng Đông năm mươi triệu đồng tiền phạt vi phạm hợp đồng. Khoản tiền phạt này thuộc loại chế tài nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chế tài hành chính vì có chữ \"phạt\" bằng một khoản tiền cụ thể."
+      },
+      {
+        "key": "B",
+        "text": "Chế tài hình sự vì gây thiệt hại kinh tế lớn cho đối tác."
+      },
+      {
+        "key": "C",
+        "text": "Chế tài kỷ luật vì vi phạm nội quy giao hàng giữa hai doanh nghiệp."
+      },
+      {
+        "key": "D",
+        "text": "Chế tài dân sự vì phát sinh từ thỏa thuận bình đẳng trong giao dịch dân sự, thương mại và nộp cho bên bị vi phạm."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Phạt vi phạm hợp đồng là một biện pháp chế tài dân sự (bao gồm cả quan hệ thương mại) được các bên thỏa thuận dựa trên quy định của pháp luật. Số tiền này được trả trực tiếp cho bên bị vi phạm để bảo vệ quyền lợi hợp đồng, khác hoàn toàn với tiền phạt hành chính nộp ngân sách nhà nước.",
+    "optionExplanations": {
+      "A": "Không thể chỉ dựa vào từ \"phạt\" để quy kết là hành chính vì cơ quan nhà nước không đứng ra thu khoản tiền này vào ngân sách.",
+      "C": "Chế tài kỷ luật chỉ áp dụng trong quan hệ nội bộ giữa người sử dụng lao động với người lao động hoặc giữa cơ quan với cán bộ, công chức, viên chức.",
+      "B": "Tranh chấp chậm giao hàng theo hợp đồng thương mại thông thường không phải là tội phạm và không áp dụng hình phạt hình sự."
+    }
+  },
+  {
+    "prompt": "Anh Nam là viên chức tại một bệnh viện công lập, do nhiều lần tự ý bỏ trực không lý do nên bị Giám đốc bệnh viện ra quyết định xử lý bằng hình thức cảnh cáo. Cùng ngày, anh Nam đi xe máy vượt đèn đỏ và bị Cảnh sát giao thông lập biên bản xử phạt bằng hình thức cảnh cáo theo thẩm quyền. Điểm khác biệt bản chất giữa hai hình thức \"cảnh cáo\" này là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cả hai đều là chế tài hành chính vì bệnh viện công lập cũng là đơn vị của nhà nước."
+      },
+      {
+        "key": "B",
+        "text": "Cảnh cáo của Giám đốc bệnh viện là chế tài dân sự, còn cảnh cáo của Cảnh sát giao thông là chế tài hình sự."
+      },
+      {
+        "key": "C",
+        "text": "Cảnh cáo của Giám đốc bệnh viện là chế tài kỷ luật phát sinh từ quan hệ công vụ nội bộ, còn cảnh cáo của Cảnh sát giao thông là chế tài hành chính bảo vệ trật tự quản lý xã hội."
+      },
+      {
+        "key": "D",
+        "text": "Cảnh cáo của Cảnh sát giao thông là chế tài kỷ luật giao thông, còn cảnh cáo của Giám đốc bệnh viện chỉ là nhắc nhở đạo đức nghề nghiệp."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Dù cùng tên gọi là cảnh cáo, nhưng quyết định của Giám đốc bệnh viện đối với viên chức thuộc quyền quản lý trực tiếp về nội quy công vụ là chế tài kỷ luật. Ngược lại, quyết định của Cảnh sát giao thông đối với người tham gia giao thông vi phạm quy tắc trật tự công cộng là chế tài hành chính.",
+    "optionExplanations": {
+      "B": "Vi phạm nội quy trực bệnh viện không phải tranh chấp dân sự, và vượt đèn đỏ thông thường không phải là tội phạm hình sự.",
+      "D": "Cảnh cáo theo Luật Viên chức là hình thức kỷ luật có hồ sơ pháp lý và ảnh hưởng đến đánh giá thi đua, lương thưởng chứ không chỉ là lời nhắc nhở đạo đức.",
+      "A": "Quan hệ giữa thủ trưởng đơn vị sự nghiệp công lập và viên chức trong việc thi hành nội quy làm việc là quan hệ lao động, công vụ chứ không phải xử phạt hành chính."
+    }
+  },
+  {
+    "prompt": "Tòa án tuyên phạt bị cáo Hoàng Văn Hùng sáu năm tù về tội vi phạm quy định về tham gia giao thông đường bộ, đồng thời áp dụng hình phạt cấm hành nghề lái xe trong thời hạn ba năm kể từ ngày chấp hành xong hình phạt tù. Biện pháp \"cấm hành nghề lái xe\" trong bản án này thuộc loại chế tài nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chế tài hành chính tương tự như việc thu hồi giấy phép lái xe ngoài đường."
+      },
+      {
+        "key": "B",
+        "text": "Chế tài kỷ luật đối với người hành nghề vận tải."
+      },
+      {
+        "key": "C",
+        "text": "Chế tài dân sự nhằm bảo đảm an toàn cho hành khách sau này."
+      },
+      {
+        "key": "D",
+        "text": "Chế tài hình sự vì đây là hình phạt bổ sung được quy định trong Bộ luật Hình sự và do Tòa án tuyên trong bản án hình sự."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Trong Bộ luật Hình sự, hệ thống hình phạt bao gồm hình phạt chính và hình phạt bổ sung. Cấm đảm nhiệm chức vụ, cấm hành nghề hoặc làm công việc nhất định là một loại hình phạt bổ sung do Tòa án áp dụng kèm theo hình phạt chính nên hoàn toàn thuộc chế tài hình sự.",
+    "optionExplanations": {
+      "A": "Cảnh sát giao thông tước quyền sử dụng giấy phép lái xe mới là xử phạt hành chính, còn biện pháp do Tòa án tuyên kèm bản án tội phạm là hình phạt bổ sung.",
+      "B": "Tòa án xét xử tội phạm không đóng vai trò là người sử dụng lao động để ra quyết định kỷ luật đối với bị cáo.",
+      "C": "Chế tài dân sự chỉ giải quyết nghĩa vụ tài sản hoặc nhân thân giữa các bên bị thiệt hại chứ không tước quyền hành nghề bằng bản án hình sự."
+    }
+  },
+  {
+    "prompt": "Phân biệt chính xác nhất giữa quy phạm pháp luật \"hướng dẫn (khuyến nghị)\" và quy phạm pháp luật \"cho phép (trao quyền)\" theo lý luận chung về nhà nước và pháp luật là ở điểm nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quy phạm hướng dẫn khuyên chủ thể nên làm một việc có ích và không quy định chế tài nếu không làm theo; còn quy phạm cho phép trao cho chủ thể một quyền năng pháp lý cụ thể được nhà nước bảo vệ khi chủ thể thực hiện."
+      },
+      {
+        "key": "B",
+        "text": "Quy phạm hướng dẫn bắt buộc mọi người phải thực hiện theo đúng lộ trình, còn quy phạm cho phép chỉ áp dụng cho cơ quan nhà nước."
+      },
+      {
+        "key": "C",
+        "text": "Quy phạm hướng dẫn chỉ nằm trong văn bản của Chính phủ, còn quy phạm cho phép chỉ nằm trong Hiến pháp."
+      },
+      {
+        "key": "D",
+        "text": "Quy phạm cho phép không cần bộ phận giả định, còn quy phạm hướng dẫn bắt buộc phải có bộ phận chế tài."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Quy phạm khuyến nghị (hướng dẫn) thường dùng các từ như \"khuyến khích\", \"tạo điều kiện\", định hướng hành vi tích cực mà không ép buộc. Ngược lại, quy phạm cho phép (trao quyền) xác lập một quyền chủ thể hợp pháp (như quyền khiếu nại, quyền tự do kinh doanh), nếu ai cản trở quyền đó sẽ bị xử lý.",
+    "optionExplanations": {
+      "B": "Quy phạm hướng dẫn không mang tính cưỡng chế bắt buộc, và quy phạm trao quyền áp dụng rộng rãi cho cả công dân, tổ chức chứ không riêng cơ quan nhà nước.",
+      "C": "Cả hai loại quy phạm này đều xuất hiện ở nhiều cấp độ văn bản quy phạm pháp luật từ Hiến pháp đến các đạo luật và văn bản dưới luật.",
+      "D": "Quy phạm cho phép vẫn cần giả định để xác định ai được hưởng quyền, còn quy phạm hướng dẫn thường không có chế tài ép buộc thực hiện."
+    }
+  },
+  {
+    "prompt": "Xét quy định trong Bộ luật Lao động: \"Người lao động làm việc theo hợp đồng lao động xác định thời hạn có thời hạn từ mười hai tháng đến ba mươi sáu tháng có quyền đơn phương chấm dứt hợp đồng lao động trước thời hạn nhưng phải báo trước cho người sử dụng lao động ít nhất ba mươi ngày.\" Nếu phân loại theo cách thức xử sự và cách thể hiện nội dung, quy phạm này có đặc điểm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đây là quy phạm định nghĩa kết hợp với quy phạm bảo vệ."
+      },
+      {
+        "key": "B",
+        "text": "Đây là quy phạm điều chỉnh, vừa chứa yếu tố cho phép (trao quyền đơn phương chấm dứt) vừa gắn liền với nghĩa vụ bắt buộc (phải báo trước ít nhất ba mươi ngày)."
+      },
+      {
+        "key": "C",
+        "text": "Đây là quy phạm cấm đoán người lao động nghỉ việc giữa chừng."
+      },
+      {
+        "key": "D",
+        "text": "Đây là quy phạm khuyến nghị vì người lao động có quyền chọn nghỉ hoặc không nghỉ."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Xét theo chức năng nội dung, điều luật thiết lập quy tắc ứng xử hợp pháp trong quan hệ lao động nên là quy phạm điều chỉnh. Về cách thức xử sự, điều luật trao quyền chủ động nghỉ việc cho người lao động (cho phép) nhưng ràng buộc điều kiện thủ tục bắt buộc phải báo trước ít nhất ba mươi ngày.",
+    "optionExplanations": {
+      "A": "Điều luật không giải thích khái niệm nào và cũng không quy định hình thức chế tài xử lý vi phạm nên không phải quy phạm định nghĩa hay bảo vệ.",
+      "C": "Pháp luật công nhận quyền đơn phương chấm dứt hợp đồng hợp pháp của người lao động chứ không cấm đoán họ nghỉ việc.",
+      "D": "Quyền đơn phương chấm dứt là quyền năng pháp lý được bảo vệ chứ không phải lời khuyên khuyến khích, và nghĩa vụ báo trước là bắt buộc."
+    }
+  },
+  {
+    "prompt": "Điều 105 Bộ luật Dân sự năm 2015 quy định: \"Tài sản là vật, tiền, giấy tờ có giá và quyền tài sản.\" Căn cứ vào cách thể hiện nội dung (chức năng của quy phạm pháp luật), quy định này thuộc loại nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quy phạm bảo vệ vì nhằm bảo vệ quyền sở hữu của công dân."
+      },
+      {
+        "key": "B",
+        "text": "Quy phạm bắt buộc vì ép buộc mọi vật chất đều phải coi là tài sản."
+      },
+      {
+        "key": "C",
+        "text": "Quy phạm định nghĩa vì giải thích nội hàm khái niệm pháp lý làm cơ sở thống nhất để áp dụng các quy phạm khác."
+      },
+      {
+        "key": "D",
+        "text": "Quy phạm tùy nghi vì cho phép chủ thể tự chọn loại tài sản để giao dịch."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Quy phạm định nghĩa không trực tiếp đặt ra mệnh lệnh hành động, không quy định chế tài mà xác định rõ khái niệm pháp lý (ở đây là khái niệm tài sản) nhằm bảo đảm sự hiểu thống nhất khi giải thích và áp dụng toàn bộ các quy phạm điều chỉnh, bảo vệ khác.",
+    "optionExplanations": {
+      "A": "Quy phạm bảo vệ phải quy định các biện pháp cưỡng chế nhà nước khi có hành vi xâm hại quan hệ xã hội, không chỉ dừng ở việc nêu khái niệm.",
+      "D": "Các chủ thể không được tự ý thỏa thuận mở rộng hoặc thu hẹp khái niệm tài sản trái với định nghĩa luật định.",
+      "B": "Câu văn chỉ mô tả phạm trù pháp lý của tài sản chứ không đặt ra nghĩa vụ hành động cụ thể nào cho chủ thể."
+    }
+  },
+  {
+    "prompt": "Xét điều luật trong Bộ luật Hình sự quy định: \"Người nào trộm cắp tài sản của người khác trị giá từ hai triệu đồng đến dưới năm mươi triệu đồng thì bị phạt cải tạo không giam giữ đến ba năm hoặc phạt tù từ sáu tháng đến ba năm.\" Căn cứ vào cách thể hiện nội dung (tính chất chức năng), quy phạm này thuộc nhóm nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quy phạm định nghĩa về tội trộm cắp tài sản."
+      },
+      {
+        "key": "B",
+        "text": "Quy phạm điều chỉnh vì hướng dẫn người dân cách bảo quản tài sản."
+      },
+      {
+        "key": "C",
+        "text": "Quy phạm hướng dẫn vì Tòa án được chọn một trong hai loại hình phạt."
+      },
+      {
+        "key": "D",
+        "text": "Quy phạm bảo vệ vì xác định các biện pháp cưỡng chế hình sự của nhà nước áp dụng khi trật tự sở hữu bị xâm hại."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Theo cách thể hiện nội dung, quy phạm bảo vệ có chức năng xác định trách nhiệm pháp lý và các biện pháp cưỡng chế nhà nước nhằm trừng trị, răn đe và khôi phục trật tự khi có hành vi vi phạm pháp luật xảy ra. Các quy phạm quy định hình phạt trong Bộ luật Hình sự là điển hình của quy phạm bảo vệ.",
+    "optionExplanations": {
+      "A": "Điều luật không định nghĩa thế nào là tài sản hay thế nào là chiếm đoạt mà ấn định hậu quả hình phạt cho hành vi phạm tội.",
+      "B": "Nội dung điều luật không hướng dẫn quy trình giao dịch hay bảo quản tài sản hợp pháp hàng ngày mà xử lý hành vi đã xâm phạm pháp luật.",
+      "C": "Việc cho phép Tòa án lựa chọn giữa cải tạo không giam giữ và phạt tù là tính chất không dứt khoát của chế tài, không phải quy phạm hướng dẫn khuyến nghị."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là ĐÚNG NHẤT về quy phạm pháp luật mang tính mệnh lệnh dứt khoát?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quy phạm dứt khoát ấn định chính xác, duy nhất một cách xử sự hoặc một mức chế tài cố định, không cho phép chủ thể lựa chọn hay tự ý thay đổi."
+      },
+      {
+        "key": "B",
+        "text": "Chỉ những quy phạm bắt buộc thực hiện hành vi tích cực mới là quy phạm dứt khoát, còn quy phạm cấm đoán là không dứt khoát."
+      },
+      {
+        "key": "C",
+        "text": "Quy phạm dứt khoát là quy phạm không có bộ phận giả định vì mệnh lệnh áp dụng cho mọi trường hợp."
+      },
+      {
+        "key": "D",
+        "text": "Mọi quy phạm trong Bộ luật Hình sự đều là quy phạm dứt khoát tuyệt đối ở cả phần quy định và phần chế tài."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Tiêu chí của quy phạm dứt khoát theo tính chất mệnh lệnh là tính đơn nhất, dứt điểm của phương án xử sự hoặc hậu quả pháp lý: không có sự lựa chọn giữa nhiều phương án, không có khung dao động và không cho phép thỏa thuận khác.",
+    "optionExplanations": {
+      "C": "Mọi quy phạm dứt khoát vẫn cần xác định rõ chủ thể và hoàn cảnh áp dụng thông qua bộ phận giả định.",
+      "D": "Phần chế tài của hầu hết các tội danh trong Bộ luật Hình sự quy định khung hình phạt có mức tối thiểu và tối đa nên mang tính không dứt khoát tương đối để Tòa án cá thể hóa.",
+      "B": "Quy phạm cấm đoán đặt ra ranh giới tuyệt đối không được thực hiện hành vi vi phạm cũng mang tính chất mệnh lệnh dứt khoát."
+    }
+  },
+  {
+    "prompt": "Luật Bảo vệ môi trường có quy định: \"Nhà nước khuyến khích tổ chức, cá nhân đầu tư nghiên cứu khoa học, phát triển công nghệ thân thiện với môi trường.\" Phân loại quy phạm này theo tính chất mệnh lệnh và đánh giá hệ quả pháp lý nếu một doanh nghiệp không đầu tư nghiên cứu công nghệ xanh như thế nào cho đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Là quy phạm bắt buộc; nếu doanh nghiệp không đầu tư sẽ bị xử phạt vi phạm hành chính."
+      },
+      {
+        "key": "B",
+        "text": "Là quy phạm không dứt khoát; doanh nghiệp buộc phải chọn đầu tư vào khoa học hoặc đầu tư vào công nghệ."
+      },
+      {
+        "key": "C",
+        "text": "Là quy phạm hướng dẫn (khuyến nghị); nếu doanh nghiệp không đầu tư sẽ không bị áp dụng chế tài cưỡng chế vì đây là sự động viên, định hướng của nhà nước."
+      },
+      {
+        "key": "D",
+        "text": "Là quy phạm cấm đoán đối với việc sử dụng công nghệ cũ."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Quy phạm hướng dẫn (khuyến nghị) sử dụng biện pháp tác động mềm nhằm khích lệ chủ thể thực hiện những hành vi có lợi cho xã hội (như ưu đãi thuế, khen thưởng). Nếu chủ thể không thực hiện theo lời khuyên này thì không bị coi là vi phạm pháp luật và không bị cưỡng chế.",
+    "optionExplanations": {
+      "A": "Từ khóa \"khuyến khích\" cho thấy nhà nước không áp đặt nghĩa vụ cưỡng chế buộc doanh nghiệp phải bỏ vốn đầu tư.",
+      "D": "Điều luật không đề cập đến việc ngăn cấm công nghệ cũ mà chỉ định hướng phát triển công nghệ thân thiện môi trường.",
+      "B": "Doanh nghiệp hoàn toàn có quyền không thực hiện cả hai hoạt động đầu tư đó chứ không bị buộc phải chọn một trong hai."
+    }
+  },
+  {
+    "prompt": "Trong giảng dạy lý luận pháp luật, điểm phân biệt tinh tế nhất giữa \"quy phạm cho phép (trao quyền)\" và \"quy phạm tùy nghi\" nằm ở khía cạnh nào sau đây?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hai khái niệm này thực chất hoàn toàn đồng nhất về mọi phương diện, chỉ khác tên gọi theo từng tác giả."
+      },
+      {
+        "key": "B",
+        "text": "Quy phạm cho phép chỉ áp dụng cho cá nhân, còn quy phạm tùy nghi chỉ áp dụng cho pháp nhân."
+      },
+      {
+        "key": "C",
+        "text": "Quy phạm cho phép có tính cưỡng chế cao hơn quy phạm tùy nghi."
+      },
+      {
+        "key": "D",
+        "text": "Quy phạm cho phép xác định chủ thể có quyền thực hiện hoặc không thực hiện một hành vi pháp lý nhất định; còn quy phạm tùy nghi cho phép các bên tự thỏa thuận xác lập quy tắc xử sự thay cho quy tắc dự phòng của luật."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Quy phạm cho phép (trao quyền) tập trung vào việc công nhận quyền chủ thể (ví dụ quyền khiếu nại, quyền lập di chúc), không phụ thuộc vào sự thỏa thuận của bên đối tác. Quy phạm tùy nghi lại nhấn mạnh cơ chế tự do thỏa thuận giữa các bên, trong đó quy định của pháp luật đóng vai trò dự phòng nếu các bên không thỏa thuận.",
+    "optionExplanations": {
+      "B": "Cả cá nhân lẫn pháp nhân đều có thể là chủ thể của quy phạm trao quyền và quy phạm tùy nghi trong các giao dịch phù hợp.",
+      "C": "Cả hai loại quy phạm đều được bảo đảm bằng sức mạnh nhà nước khi chủ thể đã sử dụng quyền hoặc xác lập thỏa thuận hợp pháp.",
+      "A": "Dù có sự giao thoa nhất định trong nhóm quy phạm điều chỉnh mở, hai khái niệm này phân biệt theo hai căn cứ khác nhau là cách thức xử sự và tính chất mệnh lệnh thỏa thuận."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là DUY NHẤT SAI khi phân loại quy phạm pháp luật theo các căn cứ khoa học pháp lý?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mọi quy phạm điều chỉnh bắt buộc phải có bộ phận chế tài viết ngay trong cùng điều luật, nếu thiếu chế tài thì tự động chuyển thành quy phạm định nghĩa."
+      },
+      {
+        "key": "B",
+        "text": "Căn cứ vào cách thể hiện nội dung, quy phạm pháp luật thường được chia thành quy phạm định nghĩa, quy phạm điều chỉnh và quy phạm bảo vệ."
+      },
+      {
+        "key": "C",
+        "text": "Một quy phạm pháp luật cụ thể có thể được phân loại đồng thời theo nhiều căn cứ khác nhau như tính chất mệnh lệnh, cách thức xử sự và cách thể hiện nội dung."
+      },
+      {
+        "key": "D",
+        "text": "Quy phạm bắt buộc và quy phạm cấm đoán đều thuộc nhóm quy phạm quy định nghĩa vụ xử sự cho chủ thể."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Quy phạm điều chỉnh là quy phạm trực tiếp xác định quyền và nghĩa vụ của các chủ thể trong quan hệ pháp luật bình thường. Việc chế tài nằm ở điều luật khác hoặc văn bản khác không làm mất đi bản chất điều chỉnh của quy phạm và càng không biến nó thành quy phạm định nghĩa.",
+    "optionExplanations": {
+      "B": "Đây là cách phân loại phổ biến dựa trên vai trò chức năng của quy phạm trong cơ chế điều chỉnh pháp luật.",
+      "D": "Cả nghĩa vụ phải làm một việc nhất định và nghĩa vụ phải kiềm chế không làm điều bị cấm đều là nghĩa vụ pháp lý của chủ thể.",
+      "C": "Các căn cứ phân loại soi chiếu những góc độ khác nhau của cùng một quy phạm nên việc phân loại đồng thời là hoàn toàn hợp lý."
+    }
+  },
+  {
+    "prompt": "Xét quy định trong Bộ luật Dân sự: \"Giao dịch dân sự được thể hiện bằng lời nói, bằng văn bản hoặc bằng hành vi cụ thể, trừ trường hợp luật có quy định giao dịch dân sự phải được thể hiện bằng văn bản có công chứng, chứng thực hoặc đăng ký.\" Phân loại quy phạm này theo tính chất mệnh lệnh như thế nào là chính xác nhất?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hoàn toàn là quy phạm dứt khoát vì chỉ liệt kê đúng ba hình thức giao dịch."
+      },
+      {
+        "key": "B",
+        "text": "Là quy phạm không dứt khoát cho phép chủ thể lựa chọn một trong ba hình thức giao dịch, đồng thời đặt ra giới hạn ngoại lệ bắt buộc nếu luật chuyên ngành quy định hình thức riêng."
+      },
+      {
+        "key": "C",
+        "text": "Là quy phạm bảo vệ nhằm trừng phạt các giao dịch bằng lời nói."
+      },
+      {
+        "key": "D",
+        "text": "Là quy phạm khuyến nghị, khuyên người dân nên dùng văn bản thay vì lời nói."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Phần đầu mở ra ba phương án hình thức (lời nói, văn bản, hành vi cụ thể) để chủ thể lựa chọn nên mang tính không dứt khoát (trao quyền lựa chọn). Phần sau đặt ra ngoại lệ cứng đối với các giao dịch mà luật bắt buộc phải công chứng, chứng thực hoặc đăng ký (như mua bán nhà đất).",
+    "optionExplanations": {
+      "A": "Quy phạm dứt khoát chỉ cho phép duy nhất một cách xử sự, trong khi điều luật này cho phép chọn một trong ba hình thức phổ biến.",
+      "C": "Giao dịch bằng lời nói vẫn hoàn toàn hợp pháp trong nhiều trường hợp thông thường và không hề bị trừng phạt.",
+      "D": "Điều luật xác lập giá trị pháp lý ngang nhau cho các hình thức hợp lệ chứ không đưa ra lời khuyên ưu tiên hình thức văn bản."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là ĐÚNG NHẤT về mối liên hệ giữa cấu trúc ba bộ phận của quy phạm pháp luật với việc phân loại quy phạm pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quy phạm bảo vệ chỉ tồn tại khi bộ phận quy định mang tính cho phép."
+      },
+      {
+        "key": "B",
+        "text": "Việc phân loại quy phạm định nghĩa hay quy phạm điều chỉnh hoàn toàn dựa vào độ dài của bộ phận giả định."
+      },
+      {
+        "key": "C",
+        "text": "Việc phân loại theo cách thức xử sự (bắt buộc, cấm đoán, cho phép) chủ yếu dựa vào nội dung thể hiện ở bộ phận quy định của quy phạm pháp luật."
+      },
+      {
+        "key": "D",
+        "text": "Tính chất mệnh lệnh dứt khoát hay không dứt khoát chỉ có thể đánh giá ở bộ phận giả định mà không thể xem xét ở bộ phận quy định hay chế tài."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Bộ phận quy định là phần nêu lên mô hình hành vi mà nhà nước yêu cầu, ngăn cấm hoặc cho phép chủ thể thực hiện. Do đó, căn cứ vào cách thức xử sự chính là nhìn thẳng vào tính chất mệnh lệnh hành vi được đặt ra trong bộ phận quy định.",
+    "optionExplanations": {
+      "B": "Phân loại định nghĩa hay điều chỉnh dựa trên chức năng nội dung của quy phạm chứ không phụ thuộc vào số lượng từ ngữ của giả định.",
+      "D": "Tính chất dứt khoát hay không dứt khoát thể hiện rõ nhất ở bộ phận quy định (một hay nhiều cách xử sự) và bộ phận chế tài (mức phạt cố định hay theo khung).",
+      "A": "Quy phạm bảo vệ gắn chặt với bộ phận chế tài để xử lý vi phạm đối với cả quy định bắt buộc, cấm đoán lẫn hành vi cản trở quyền hợp pháp."
+    }
+  }
+]

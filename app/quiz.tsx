@@ -4,7 +4,7 @@ import type { Attempt, OptionKey } from '../lib/types';
 import RichText from './rich-text';
 import Home from './home';
 import { readCache, readSeenIds, refreshCache, sampleUnseenQuestions, type CachedBank } from '../lib/question-cache.mjs';
-import { DEFAULT_SUBJECT, PLDC_CHAPTERS, SUBJECTS, getPldcChapter, getSubject, isValidSubject, type SubjectId } from '../lib/subjects.mjs';
+import { DEFAULT_SUBJECT, SUBJECTS, getSubject, getSubjectChapters, isValidChapterForSubject, isValidSubject, type SubjectId } from '../lib/subjects.mjs';
 
 function createMemoryStorage(): Storage {
   const map = new Map<string, string>();
@@ -52,21 +52,24 @@ export default function Quiz() {
   const answered = Object.keys(picks).length;
   const question = attempt?.questions[index];
   const attemptSize = attempt?.questions.length ?? 0;
+  const subjectChapters = getSubjectChapters(subject);
   const counts: Partial<Record<SubjectId, number>> = {
     'ly-duoc': banks['ly-duoc']?.questions.length ?? 0,
     pldc: banks.pldc?.questions.length ?? 0,
+    'pldc-hard': banks['pldc-hard']?.questions.length ?? 0,
   };
   const chapterCounts: Record<string, number> = {};
-  for (const item of banks.pldc?.questions ?? []) {
+  for (const item of activeBank?.questions ?? []) {
     if (item.chapterId) chapterCounts[item.chapterId] = (chapterCounts[item.chapterId] ?? 0) + 1;
   }
 
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
     const param = params.get('subject');
+    const initialSubject = isValidSubject(param) ? param : DEFAULT_SUBJECT;
     if (isValidSubject(param)) setSubject(param);
     const chapterParam = params.get('chapter');
-    if (chapterParam && getPldcChapter(chapterParam)) setChapter(chapterParam);
+    if (chapterParam && isValidChapterForSubject(initialSubject, chapterParam)) setChapter(chapterParam);
 
     let mounted = true;
     let storage: Storage;
@@ -131,11 +134,13 @@ export default function Quiz() {
   function selectSubject(next: SubjectId) {
     setSubject(next);
     setActionError('');
+    const nextChapter = chapter !== 'all' && isValidChapterForSubject(next, chapter) ? chapter : 'all';
+    if (nextChapter !== chapter) setChapter(nextChapter);
     const url = new URL(window.location.href);
     if (next === DEFAULT_SUBJECT) url.searchParams.delete('subject');
     else url.searchParams.set('subject', next);
-    if (next !== 'pldc' || chapter === 'all') url.searchParams.delete('chapter');
-    else url.searchParams.set('chapter', chapter);
+    if (nextChapter === 'all') url.searchParams.delete('chapter');
+    else url.searchParams.set('chapter', nextChapter);
     window.history.replaceState(null, '', url.pathname + url.search);
   }
 
@@ -155,7 +160,7 @@ export default function Quiz() {
       if (!activeBank) throw new Error(errorsRef.current[subject] || 'Ngân hàng câu hỏi đang tải. Hãy thử lại.');
       const storage = storageRef.current ?? createMemoryStorage();
       storageRef.current = storage;
-      const scopeKey = subject === 'pldc' && chapter !== 'all' ? chapter : '';
+      const scopeKey = subjectChapters.length > 0 && chapter !== 'all' ? chapter : '';
       const pool = scopeKey
         ? activeBank.questions.filter((item) => item.chapterId === scopeKey)
         : activeBank.questions;
@@ -186,7 +191,7 @@ export default function Quiz() {
   const isExhausted = Boolean(question && !isSolved && wrongCount >= 2);
   const isLocked = isSolved || isExhausted;
   const wrongExplanation = question && lastPick && !isSolved ? question.optionExplanations?.[lastPick] : undefined;
-  const activeChapterInfo = subject === 'pldc' && chapter !== 'all' ? getPldcChapter(chapter) : null;
+  const activeChapterInfo = chapter !== 'all' ? (subjectChapters.find((item) => item.id === chapter) ?? null) : null;
 
   function selectOption(key: OptionKey) {
     if (!question || busy || isLocked || questionPicks.includes(key)) return;
@@ -213,7 +218,7 @@ export default function Quiz() {
           onSelectSubject={selectSubject}
           counts={counts}
           seenCounts={seenCounts}
-          chapters={PLDC_CHAPTERS}
+          chapters={subjectChapters}
           selectedChapter={chapter}
           onSelectChapter={selectChapter}
           chapterCounts={chapterCounts}

@@ -1,0 +1,842 @@
+[
+  {
+    "prompt": "Nhận định nào sau đây là DUY NHẤT ĐÚNG khi bàn về dấu hiệu hành vi của vi phạm pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vi phạm pháp luật chỉ có thể tồn tại dưới dạng hành động tích cực làm thay đổi trạng thái của thế giới khách quan."
+      },
+      {
+        "key": "B",
+        "text": "Vi phạm pháp luật có thể được thể hiện dưới dạng hành động hoặc không hành động, miễn là đã biểu hiện ra bên ngoài thế giới khách quan."
+      },
+      {
+        "key": "C",
+        "text": "Mọi suy nghĩ trái với quy định của pháp luật và đạo đức xã hội đều bị coi là vi phạm pháp luật nếu có động cơ vụ lợi."
+      },
+      {
+        "key": "D",
+        "text": "Không hành động chỉ bị coi là vi phạm pháp luật khi chủ thể cố ý trực tiếp mong muốn hậu quả thiệt hại xảy ra."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Theo lý luận chung về nhà nước và pháp luật, vi phạm pháp luật trước hết phải là hành vi xác định của con người (bao gồm hành động hoặc không hành động khi pháp luật buộc phải hành động) đã biểu hiện ra thế giới khách quan để pháp luật có thể nhận biết và điều chỉnh.",
+    "optionExplanations": {
+      "A": "Nhận định này sai vì vi phạm pháp luật không chỉ là hành động làm những điều pháp luật cấm mà còn bao gồm cả việc không hành động khi pháp luật bắt buộc phải làm.",
+      "C": "Nhận định này sai vì pháp luật không điều chỉnh tư tưởng, suy nghĩ thuần túy bên trong nếu chưa được thể hiện thành hành vi cụ thể ra bên ngoài.",
+      "D": "Nhận định này sai vì hành vi không hành động vẫn cấu thành vi phạm pháp luật ngay cả khi chủ thể thực hiện với lỗi vô ý, không đòi hỏi phải có lỗi cố ý trực tiếp."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là DUY NHẤT SAI về mối quan hệ giữa hành vi trái pháp luật và vi phạm pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mọi vi phạm pháp luật đều là hành vi trái pháp luật, xâm phạm hoặc đe dọa xâm phạm các quan hệ xã hội được pháp luật bảo vệ."
+      },
+      {
+        "key": "B",
+        "text": "Một hành vi có tính chất trái pháp luật nhưng không có lỗi của chủ thể thì không bị coi là vi phạm pháp luật."
+      },
+      {
+        "key": "C",
+        "text": "Mọi hành vi trái pháp luật gây ra thiệt hại vật chất thực tế cho người khác đều đương nhiên là vi phạm pháp luật."
+      },
+      {
+        "key": "D",
+        "text": "Hành vi trái pháp luật do người mất hoàn toàn khả năng nhận thức và điều khiển hành vi thực hiện không phải là vi phạm pháp luật."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Hành vi trái pháp luật mới chỉ là điều kiện cần chứ chưa phải điều kiện đủ của vi phạm pháp luật. Nếu hành vi trái pháp luật gây thiệt hại nhưng rơi vào trường hợp không có lỗi (như sự kiện bất ngờ) hoặc chủ thể không có năng lực trách nhiệm pháp lý thì không phải là vi phạm pháp luật.",
+    "optionExplanations": {
+      "A": "Nhận định này đúng vì tính trái pháp luật là một trong bốn dấu hiệu bắt buộc của mọi vi phạm pháp luật.",
+      "B": "Nhận định này đúng vì lỗi là dấu hiệu bắt buộc; thiếu lỗi thì hành vi trái pháp luật không thể cấu thành vi phạm pháp luật.",
+      "D": "Nhận định này đúng vì người mất khả năng nhận thức và điều khiển hành vi không có năng lực trách nhiệm pháp lý nên không thể có lỗi."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là ĐÚNG NHẤT về yếu tố lỗi trong cấu thành vi phạm pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Lỗi là trạng thái tâm lý bên trong của chủ thể phản ánh thái độ tiêu cực đối với hành vi trái pháp luật và hậu quả của hành vi đó."
+      },
+      {
+        "key": "B",
+        "text": "Lỗi là mức độ thiệt hại thực tế về vật chất hoặc tinh thần mà hành vi trái pháp luật đã gây ra cho xã hội."
+      },
+      {
+        "key": "C",
+        "text": "Lỗi chỉ tồn tại khi chủ thể nhận thức được hành vi của mình là vi phạm điều cấm cụ thể trong văn bản quy phạm pháp luật."
+      },
+      {
+        "key": "D",
+        "text": "Lỗi chỉ là yếu tố phụ thuộc vào mức độ hậu quả, không ảnh hưởng đến việc xác định có hay không có vi phạm pháp luật."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Lỗi là yếu tố thuộc mặt chủ quan, thể hiện thái độ tâm lý (lý trí và ý chí) của chủ thể đối với hành vi trái pháp luật của mình và đối với hậu quả nguy hiểm cho xã hội do hành vi đó gây ra.",
+    "optionExplanations": {
+      "B": "Nhận định này nhầm lẫn giữa yếu tố tâm lý thuộc mặt chủ quan với hậu quả thiệt hại thuộc mặt khách quan của vi phạm pháp luật.",
+      "C": "Nhận định này sai vì trong trường hợp lỗi vô ý do cẩu thả, chủ thể không nhận thức được trước hậu quả nhưng vẫn bị coi là có lỗi do phải thấy trước và có thể thấy trước.",
+      "D": "Nhận định này sai vì lỗi là dấu hiệu pháp lý bắt buộc; nếu hoàn toàn không có lỗi thì không thể kết luận có vi phạm pháp luật."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là DUY NHẤT ĐÚNG về năng lực trách nhiệm pháp lý của chủ thể vi phạm pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bất kỳ cá nhân nào đạt độ tuổi theo quy định của pháp luật đều đương nhiên có năng lực trách nhiệm pháp lý trong mọi hoàn cảnh."
+      },
+      {
+        "key": "B",
+        "text": "Chỉ cần có khả năng nhận thức được đúng sai là đủ để xác định chủ thể có năng lực trách nhiệm pháp lý, không cần khả năng điều khiển hành vi."
+      },
+      {
+        "key": "C",
+        "text": "Người bị hạn chế khả năng điều khiển hành vi do say rượu tự nguyện sẽ được miễn hoàn toàn năng lực trách nhiệm pháp lý."
+      },
+      {
+        "key": "D",
+        "text": "Năng lực trách nhiệm pháp lý đòi hỏi chủ thể phải đạt độ tuổi luật định đồng thời có khả năng nhận thức và điều khiển hành vi của mình."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Năng lực trách nhiệm pháp lý của cá nhân được xác lập trên hai tiêu chí song hành: đạt đến độ tuổi nhất định do pháp luật quy định và có trạng thái tâm sinh lý bình thường (có khả năng nhận thức và khả năng điều khiển hành vi) tại thời điểm thực hiện hành vi.",
+    "optionExplanations": {
+      "A": "Nhận định này sai vì người đã đủ tuổi nhưng mắc bệnh tâm thần hoặc bệnh khác làm mất khả năng nhận thức, điều khiển hành vi thì không có năng lực trách nhiệm pháp lý.",
+      "B": "Nhận định này sai vì năng lực trách nhiệm pháp lý bao gồm cả hai khả năng là nhận thức và điều khiển hành vi; thiếu một trong hai yếu tố này do bệnh lý đều loại trừ năng lực.",
+      "C": "Nhận định này sai vì người tự đặt mình vào tình trạng say rượu dẫn đến mất khả năng kiểm soát vẫn phải chịu trách nhiệm pháp lý đối với hành vi đã thực hiện."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là DUY NHẤT SAI khi xác định khách thể của vi phạm pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Khách thể của vi phạm pháp luật là những quan hệ xã hội được pháp luật bảo vệ nhưng bị hành vi vi phạm pháp luật xâm hại."
+      },
+      {
+        "key": "B",
+        "text": "Tính chất và tầm quan trọng của khách thể bị xâm hại là căn cứ quan trọng để đánh giá mức độ nguy hiểm cho xã hội của hành vi."
+      },
+      {
+        "key": "C",
+        "text": "Một hành vi vi phạm pháp luật có thể đồng thời xâm phạm đến nhiều khách thể khác nhau trong cùng một thời điểm."
+      },
+      {
+        "key": "D",
+        "text": "Khách thể của vi phạm pháp luật chính là tài sản vật chất hoặc thân thể con người bị hành vi trái pháp luật tác động trực tiếp."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Tài sản vật chất cụ thể hoặc thân thể con người bị tác động trực tiếp là đối tượng tác động của vi phạm pháp luật, không phải khách thể. Khách thể phải là quan hệ xã hội (như quan hệ sở hữu, quyền bất khả xâm phạm về tính mạng, sức khỏe) được pháp luật bảo vệ.",
+    "optionExplanations": {
+      "A": "Nhận định này đúng theo khái niệm chuẩn mực về khách thể trong cấu thành vi phạm pháp luật.",
+      "B": "Nhận định này đúng vì quan hệ xã hội bị xâm hại càng quan trọng (như tính mạng, an ninh quốc gia) thì tính chất nguy hiểm của hành vi càng cao.",
+      "C": "Nhận định này đúng vì trên thực tế một hành vi như cướp tài sản vừa xâm phạm quan hệ sở hữu vừa xâm phạm quan hệ nhân thân."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là ĐÚNG NHẤT để phân biệt lỗi cố ý gián tiếp với lỗi vô ý vì quá tự tin?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ở lỗi cố ý gián tiếp chủ thể thấy trước hậu quả có thể xảy ra, còn ở lỗi vô ý vì quá tự tin chủ thể hoàn toàn không thấy trước hậu quả."
+      },
+      {
+        "key": "B",
+        "text": "Cả hai hình thái lỗi đều thấy trước hậu quả có thể xảy ra và không mong muốn, nhưng một bên có ý thức để mặc còn bên kia tin rằng hậu quả sẽ không xảy ra."
+      },
+      {
+        "key": "C",
+        "text": "Ở lỗi cố ý gián tiếp chủ thể mong muốn hậu quả xảy ra ở mức độ nhẹ, còn ở lỗi vô ý vì quá tự tin chủ thể hoàn toàn bỏ mặc hậu quả."
+      },
+      {
+        "key": "D",
+        "text": "Sự khác biệt duy nhất giữa hai hình thái lỗi này nằm ở độ tuổi và trình độ hiểu biết pháp luật của người thực hiện hành vi."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Điểm giống nhau dễ gây nhầm lẫn là cả hai trường hợp chủ thể đều thấy trước hậu quả nguy hiểm có thể xảy ra và đều không mong muốn hậu quả đó. Tuy nhiên, người có lỗi cố ý gián tiếp có thái độ bỏ mặc (xảy ra cũng chấp nhận), còn người vô ý vì quá tự tin lại tin tưởng có căn cứ hoặc chủ quan rằng hậu quả sẽ không xảy ra hoặc có thể ngăn ngừa được.",
+    "optionExplanations": {
+      "A": "Nhận định này sai vì trong lỗi vô ý vì quá tự tin, chủ thể vẫn thấy trước khả năng xảy ra hậu quả chứ không phải hoàn toàn không thấy trước.",
+      "C": "Nhận định này mô tả ngược bản chất ý chí: cố ý gián tiếp không mong muốn mà để mặc, còn vô ý vì quá tự tin không bỏ mặc mà tin vào khả năng ngăn ngừa.",
+      "D": "Nhận định này sai vì tiêu chí phân biệt hai hình thái lỗi nằm ở thái độ tâm lý (ý chí) đối với hậu quả chứ không nằm ở độ tuổi hay trình độ."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là DUY NHẤT ĐÚNG khi phân biệt lỗi vô ý do cẩu thả với sự kiện bất ngờ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Trong lỗi vô ý do cẩu thả chủ thể không thấy trước hậu quả dù phải thấy trước và có thể thấy trước, còn trong sự kiện bất ngờ chủ thể không thể thấy trước hậu quả."
+      },
+      {
+        "key": "B",
+        "text": "Trong lỗi vô ý do cẩu thả chủ thể có lỗi với hậu quả nhẹ, còn trong sự kiện bất ngờ chủ thể chỉ phải chịu trách nhiệm khi hậu quả đặc biệt nghiêm trọng."
+      },
+      {
+        "key": "C",
+        "text": "Cả lỗi vô ý do cẩu thả và sự kiện bất ngờ đều bị coi là vi phạm pháp luật nhưng được giảm nhẹ hình phạt như nhau."
+      },
+      {
+        "key": "D",
+        "text": "Trong sự kiện bất ngờ chủ thể thấy trước hậu quả nhưng không ngăn cản được, còn trong lỗi vô ý do cẩu thả chủ thể thấy trước nhưng bỏ mặc."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Điểm giao nhau giữa lỗi vô ý do cẩu thả và sự kiện bất ngờ là chủ thể đều không thấy trước hậu quả nguy hiểm cho xã hội. Ranh giới quyết định nằm ở chỗ: với lỗi vô ý do cẩu thả thì chủ thể có nghĩa vụ phải thấy trước và có điều kiện để thấy trước; còn với sự kiện bất ngờ thì chủ thể không thể thấy trước hoặc không buộc phải thấy trước.",
+    "optionExplanations": {
+      "B": "Nhận định này sai vì sự kiện bất ngờ là trường hợp không có lỗi nên không phải chịu trách nhiệm pháp lý bất kể hậu quả nặng hay nhẹ.",
+      "C": "Nhận định này sai vì sự kiện bất ngờ không phải là vi phạm pháp luật, chỉ lỗi vô ý do cẩu thả mới cấu thành vi phạm pháp luật.",
+      "D": "Nhận định này sai hoàn toàn về mặt lý trí vì cả hai trường hợp đều có đặc điểm chung là chủ thể không thấy trước hậu quả."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là DUY NHẤT SAI về động cơ và mục đích trong mặt chủ quan của vi phạm pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Động cơ là cái thúc đẩy bên trong khiến chủ thể thực hiện hành vi, còn mục đích là kết quả cuối cùng mà chủ thể mong muốn đạt tới."
+      },
+      {
+        "key": "B",
+        "text": "Mục đích của vi phạm pháp luật thường xuất hiện rõ nét trong các vi phạm được thực hiện với lỗi cố ý trực tiếp."
+      },
+      {
+        "key": "C",
+        "text": "Trong cấu thành của mọi vi phạm pháp luật, động cơ và mục đích đều là dấu hiệu bắt buộc phải có giống như yếu tố lỗi."
+      },
+      {
+        "key": "D",
+        "text": "Động cơ và mục đích tuy không bắt buộc trong mọi trường hợp nhưng có ý nghĩa quan trọng khi quyết định mức độ trách nhiệm pháp lý."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Trong mặt chủ quan của vi phạm pháp luật, chỉ có lỗi là dấu hiệu bắt buộc trong mọi cấu thành. Động cơ và mục đích chỉ là dấu hiệu bắt buộc đối với một số vi phạm cụ thể mà pháp luật có quy định riêng (ví dụ mục đích chiếm đoạt tài sản, mục đích chống chính quyền).",
+    "optionExplanations": {
+      "A": "Nhận định này đúng về bản chất lý luận phân biệt động cơ (nguyên nhân tâm lý bên trong) và mục đích (kết quả hướng tới).",
+      "B": "Nhận định này đúng vì khi cố ý trực tiếp, chủ thể mong muốn hậu quả xảy ra nên hành vi luôn gắn liền với một mục đích nhất định.",
+      "D": "Nhận định này đúng vì việc xác định động cơ đê hèn hay mục đích vụ lợi ảnh hưởng trực tiếp đến việc tăng nặng hoặc giảm nhẹ chế tài."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là ĐÚNG NHẤT khi so sánh phòng vệ chính đáng với tình thế cấp thiết?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cả hai trường hợp đều gây ra thiệt hại nhưng không phải vi phạm pháp luật; phòng vệ chính đáng chống trả hành vi đang xâm hại của con người, còn tình thế cấp thiết gây thiệt hại nhỏ hơn để tránh nguy cơ lớn hơn."
+      },
+      {
+        "key": "B",
+        "text": "Phòng vệ chính đáng chỉ được thực hiện để bảo vệ tính mạng của bản thân, còn tình thế cấp thiết chỉ được áp dụng để bảo vệ tài sản của nhà nước."
+      },
+      {
+        "key": "C",
+        "text": "Trong cả phòng vệ chính đáng và tình thế cấp thiết, thiệt hại gây ra bắt buộc phải nhỏ hơn thiệt hại cần ngăn ngừa mới được loại trừ trách nhiệm."
+      },
+      {
+        "key": "D",
+        "text": "Tình thế cấp thiết là trường hợp vi phạm pháp luật có lỗi vô ý, còn phòng vệ chính đáng là trường hợp không có hành vi trái pháp luật."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Phòng vệ chính đáng là hành vi chống trả cần thiết đối với người đang có hành vi xâm phạm lợi ích hợp pháp (không bắt buộc thiệt hại gây ra cho kẻ tấn công phải nhỏ hơn thiệt hại mà kẻ đó định gây ra, miễn là cần thiết). Tình thế cấp thiết cho phép gây một thiệt hại nhỏ hơn để ngăn ngừa một nguy cơ thiệt hại lớn hơn đang đe dọa thực tế.",
+    "optionExplanations": {
+      "B": "Nhận định này sai vì cả phòng vệ chính đáng và tình thế cấp thiết đều có thể nhằm bảo vệ lợi ích của nhà nước, tổ chức, của chính mình hoặc của người khác.",
+      "C": "Nhận định này sai vì điều kiện thiệt hại gây ra phải nhỏ hơn thiệt hại cần ngăn ngừa là yêu cầu đặc thù của tình thế cấp thiết, không bắt buộc tuyệt đối với phòng vệ chính đáng.",
+      "D": "Nhận định này sai vì cả tình thế cấp thiết và phòng vệ chính đáng đều là những trường hợp được pháp luật cho phép nên không phải là vi phạm pháp luật."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là DUY NHẤT ĐÚNG về mặt khách quan của vi phạm pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hậu quả thiệt hại vật chất thực tế là yếu tố bắt buộc phải có trong mặt khách quan của mọi vi phạm pháp luật."
+      },
+      {
+        "key": "B",
+        "text": "Hành vi trái pháp luật là dấu hiệu bắt buộc trong mặt khách quan của mọi vi phạm pháp luật, còn hậu quả thực tế có thể không bắt buộc đối với vi phạm cấu thành hình thức."
+      },
+      {
+        "key": "C",
+        "text": "Công cụ, phương tiện, thời gian và địa điểm thực hiện hành vi là những yếu tố bắt buộc phải chứng minh trong mọi vi phạm pháp luật."
+      },
+      {
+        "key": "D",
+        "text": "Mối quan hệ nhân quả giữa hành vi và hậu quả chỉ cần xác định trong mặt chủ quan thông qua lời khai nhận tội của chủ thể."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Trong mặt khách quan, hành vi trái pháp luật là dấu hiệu bắt buộc của mọi vi phạm pháp luật. Nhiều vi phạm (như vượt đèn đỏ, tàng trữ trái phép chất ma túy) đã cấu thành vi phạm pháp luật ngay khi thực hiện hành vi mà không đòi hỏi phải có hậu quả thiệt hại thực tế xảy ra.",
+    "optionExplanations": {
+      "A": "Nhận định này sai vì nhiều vi phạm pháp luật có cấu thành hình thức chỉ cần thực hiện hành vi trái pháp luật là đã hoàn thành vi phạm, chưa cần hậu quả vật chất.",
+      "C": "Nhận định này sai vì thời gian, địa điểm, công cụ, phương tiện chỉ là những dấu hiệu tùy nghi, không bắt buộc trong mọi cấu thành vi phạm.",
+      "D": "Nhận định này sai vì mối quan hệ nhân quả là liên kết khách quan thuộc mặt khách quan, phải được chứng minh bằng chứng cứ thực tế chứ không chỉ dựa vào lời khai."
+    }
+  },
+  {
+    "prompt": "Bác sĩ trực cấp cứu tại một bệnh viện công lập thấy bệnh nhân đang trong tình trạng nguy kịch cần can thiệp ngay nhưng vì bực tức thái độ của người nhà bệnh nhân nên cố tình bỏ mặc không cấp cứu, dẫn đến bệnh nhân tử vong. Hành vi của bác sĩ này được đánh giá như thế nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Không phải vi phạm pháp luật vì bác sĩ không thực hiện bất kỳ hành động trực tiếp nào tác động lên cơ thể bệnh nhân."
+      },
+      {
+        "key": "B",
+        "text": "Chỉ là vi phạm quy tắc đạo đức nghề nghiệp y khoa, không thể cấu thành vi phạm pháp luật."
+      },
+      {
+        "key": "C",
+        "text": "Là vi phạm pháp luật dưới dạng không hành động vì bác sĩ có nghĩa vụ pháp lý phải cứu chữa nhưng đã không thực hiện."
+      },
+      {
+        "key": "D",
+        "text": "Là sự kiện bất ngờ vì bác sĩ không thể lường trước được diễn biến tử vong của bệnh nhân."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Vi phạm pháp luật có thể thể hiện dưới dạng không hành động khi pháp luật buộc chủ thể phải thực hiện một nghĩa vụ nhất định. Bác sĩ đang trong ca trực có nghĩa vụ pháp lý phải cấp cứu bệnh nhân nguy kịch; việc cố tình bỏ mặc là hành vi trái pháp luật dưới dạng không hành động.",
+    "optionExplanations": {
+      "A": "Kết luận này sai vì pháp luật xác định hành vi bao gồm cả hành động tích cực lẫn việc không thực hiện nghĩa vụ phải làm.",
+      "B": "Kết luận này sai vì nghĩa vụ cấp cứu người bệnh trong ca trực được pháp luật về khám bệnh, chữa bệnh và pháp luật hình sự quy định bắt buộc, không chỉ là đạo đức.",
+      "D": "Kết luận này sai vì bác sĩ có chuyên môn y khoa hoàn toàn có khả năng nhận thức được hậu quả chết người nếu bỏ mặc bệnh nhân nguy kịch."
+    }
+  },
+  {
+    "prompt": "Anh A do nợ nần nhiều nên đã viết vào cuốn nhật ký cá nhân kế hoạch chi tiết về việc sẽ đột nhập vào kho hàng của công ty để trộm cắp tài sản vào cuối tháng. Tuy nhiên, anh A chưa hề chuẩn bị công cụ hay tiếp cận kho hàng thì bị người cùng phòng đọc được nhật ký và tố giác. Nhận định nào sau đây đúng với tình huống này?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Anh A đã thực hiện hành vi vi phạm pháp luật dưới dạng hành động viết nhật ký để chuẩn bị phạm tội."
+      },
+      {
+        "key": "B",
+        "text": "Anh A chưa vi phạm pháp luật vì ý định trộm cắp mới chỉ dừng lại ở suy nghĩ nội tâm, chưa biểu hiện thành hành vi xâm phạm ra bên ngoài."
+      },
+      {
+        "key": "C",
+        "text": "Anh A vẫn bị coi là vi phạm pháp luật với lỗi cố ý trực tiếp vì đã có mục đích chiếm đoạt tài sản rõ ràng."
+      },
+      {
+        "key": "D",
+        "text": "Anh A chỉ không vi phạm pháp luật nếu chứng minh được mình viết nhật ký trong trạng thái mất năng lực nhận thức."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Dấu hiệu đầu tiên của vi phạm pháp luật là phải có hành vi xác định biểu hiện ra thế giới khách quan xâm hại hoặc đe dọa xâm hại quan hệ xã hội được bảo vệ. Việc ghi chép ý định cá nhân vào nhật ký mà chưa có bất kỳ hoạt động chuẩn bị vật chất hay thực hiện nào bên ngoài mới chỉ là biểu lộ tư tưởng, chưa cấu thành vi phạm pháp luật.",
+    "optionExplanations": {
+      "A": "Lập luận này sai vì viết nhật ký riêng tư chưa phải là hành vi xâm phạm quyền sở hữu hay tạo ra công cụ, phương tiện thực hiện hành vi trái pháp luật.",
+      "C": "Lập luận này sai vì yếu tố lỗi hay mục đích chỉ có ý nghĩa cấu thành vi phạm pháp luật khi đi kèm với một hành vi trái pháp luật xác định.",
+      "D": "Lập luận này sai vì ngay cả khi anh A hoàn toàn tỉnh táo và có đủ năng lực trách nhiệm pháp lý thì suy nghĩ chưa hành động vẫn không bị xử lý."
+    }
+  },
+  {
+    "prompt": "Ông B bị bệnh tâm thần phân liệt lâu năm. Trong một cơn phát bệnh cấp tính làm mất hoàn toàn khả năng nhận thức và khả năng điều khiển hành vi, ông B cầm gậy sắt đập vỡ kính chiếc xe ô tô trị giá hàng trăm triệu đồng của hàng xóm. Nhận định nào sau đây chính xác nhất?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hành vi của ông B là vi phạm pháp luật hình sự vì đã gây ra thiệt hại tài sản đặc biệt lớn cho người khác."
+      },
+      {
+        "key": "B",
+        "text": "Hành vi của ông B là phòng vệ chính đáng trong trạng thái kích động tinh thần mạnh."
+      },
+      {
+        "key": "C",
+        "text": "Hành vi của ông B là vi phạm pháp luật dân sự với lỗi vô ý do cẩu thả vì gia đình không quản lý chặt chẽ."
+      },
+      {
+        "key": "D",
+        "text": "Hành vi của ông B là hành vi trái pháp luật nhưng không phải là vi phạm pháp luật do ông B không có năng lực trách nhiệm pháp lý và không có lỗi."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Việc đập phá tài sản người khác là hành vi trái pháp luật về mặt khách quan. Tuy nhiên, tại thời điểm thực hiện hành vi, ông B đang mất hoàn toàn khả năng nhận thức và điều khiển hành vi do bệnh tâm thần, tức là không có năng lực trách nhiệm pháp lý và không thể có lỗi, nên không phải là vi phạm pháp luật.",
+    "optionExplanations": {
+      "A": "Nhận định này sai vì thiệt hại tài sản lớn không thể thay thế cho dấu hiệu năng lực trách nhiệm pháp lý và lỗi của chủ thể.",
+      "B": "Nhận định này sai vì phòng vệ chính đáng đòi hỏi phải có hành vi đang xâm hại từ người khác, trong khi chiếc xe ô tô không tấn công ông B.",
+      "C": "Nhận định này sai vì ông B không có lỗi; trách nhiệm bồi thường thiệt hại dân sự nếu có sẽ phát sinh đối với người giám hộ theo quy định dân sự chứ không biến hành vi của ông B thành vi phạm có lỗi."
+    }
+  },
+  {
+    "prompt": "Anh C lẻn vào nhà chị D lấy trộm một chiếc xe máy trị giá bốn mươi triệu đồng. Trong cấu thành vi phạm pháp luật của anh C, yếu tố nào sau đây được xác định là khách thể của vi phạm pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chiếc xe máy trị giá bốn mươi triệu đồng của chị D."
+      },
+      {
+        "key": "B",
+        "text": "Thiệt hại tài sản bốn mươi triệu đồng mà chị D phải gánh chịu."
+      },
+      {
+        "key": "C",
+        "text": "Quyền sở hữu tài sản hợp pháp của chị D được pháp luật bảo vệ."
+      },
+      {
+        "key": "D",
+        "text": "Hành vi lén lút lấy tài sản của anh C tại nhà chị D."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Khách thể của vi phạm pháp luật là quan hệ xã hội được pháp luật bảo vệ bị hành vi vi phạm xâm hại, ở đây chính là quan hệ sở hữu (quyền sở hữu tài sản của chị D). Chiếc xe máy chỉ là đối tượng tác động cụ thể.",
+    "optionExplanations": {
+      "A": "Chiếc xe máy là đối tượng tác động vật chất của hành vi trộm cắp, thường bị nhầm lẫn với khách thể.",
+      "B": "Thiệt hại tài sản trị giá bốn mươi triệu đồng là yếu tố hậu quả thuộc mặt khách quan của vi phạm pháp luật.",
+      "D": "Hành vi lén lút lấy tài sản là yếu tố hành vi trái pháp luật thuộc mặt khách quan của vi phạm pháp luật."
+    }
+  },
+  {
+    "prompt": "Do mâu thuẫn tranh chấp đất đai kéo dài, anh E mang theo một con dao sắc nhọn tìm đến nhà ông G, chém nhiều nhát vào vùng đầu và cổ ông G với ý muốn tước đoạt mạng sống của ông G. Ông G may mắn được đưa đi cấp cứu kịp thời nên thoát chết nhưng bị thương tật nặng. Hình thái lỗi của anh E đối với hậu quả chết người có thể xảy ra là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Lỗi cố ý trực tiếp vì anh E nhận thức rõ tính nguy hiểm, thấy trước hậu quả chết người và mong muốn hậu quả đó xảy ra."
+      },
+      {
+        "key": "B",
+        "text": "Lỗi cố ý gián tiếp vì trên thực tế ông G không chết."
+      },
+      {
+        "key": "C",
+        "text": "Lỗi vô ý vì quá tự tin vì anh E tin rằng nạn nhân sẽ được cấp cứu kịp thời."
+      },
+      {
+        "key": "D",
+        "text": "Lỗi vô ý do cẩu thả vì anh E không kiểm soát được lực chém của mình."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Phân loại lỗi dựa vào thái độ tâm lý của chủ thể tại thời điểm thực hiện hành vi, không phụ thuộc vào việc hậu quả mong muốn có đạt được trên thực tế hay không. Anh E dùng hung khí nguy hiểm tấn công vùng trọng yếu với ý muốn tước đoạt tính mạng nạn nhân là biểu hiện điển hình của lỗi cố ý trực tiếp.",
+    "optionExplanations": {
+      "B": "Nhận định này sai vì việc nạn nhân thoát chết là yếu tố khách quan ngoài ý muốn của anh E, không làm thay đổi bản chất lỗi cố ý trực tiếp.",
+      "C": "Nhận định này sai vì anh E chủ động tấn công vùng trọng yếu nhằm tước đoạt mạng sống chứ không hề mong muốn ngăn ngừa cái chết.",
+      "D": "Nhận định này sai vì hành vi mang dao đến chém nhiều nhát vào đầu và cổ là hành động có chủ đích rõ ràng, không phải sự bất cẩn."
+    }
+  },
+  {
+    "prompt": "Để chống trộm vào vườn thanh long vào ban đêm, anh H tự ý kéo dây điện trần trần trụi đấu thẳng vào nguồn điện sinh hoạt giăng quanh hàng rào vườn nhà mình. Anh H biết rõ nếu có người đi ngang qua chạm phải sẽ bị điện giật chết, tuy không mong muốn chết người nhưng anh H nghĩ mặc kệ ai vào trộm thì ráng chịu. Đêm đó một người hàng xóm đi tìm bò bị lạc đã chạm vào dây điện và tử vong. Hình thái lỗi của anh H là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Lỗi cố ý trực tiếp vì anh H chủ động đấu nối nguồn điện sinh hoạt."
+      },
+      {
+        "key": "B",
+        "text": "Lỗi cố ý gián tiếp vì anh H thấy trước hậu quả chết người có thể xảy ra, tuy không mong muốn nhưng có ý thức để mặc cho hậu quả xảy ra."
+      },
+      {
+        "key": "C",
+        "text": "Lỗi vô ý vì quá tự tin vì anh H tin rằng người hàng xóm sẽ không đi vào vườn nhà mình."
+      },
+      {
+        "key": "D",
+        "text": "Sự kiện bất ngờ vì anh H không thể lường trước việc hàng xóm đi tìm bò vào ban đêm."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Anh H nhận thức rõ tính nguy hiểm của việc giăng dây điện trần, thấy trước hậu quả chết người có thể xảy ra. Dù không mong muốn giết người, anh H đã không có biện pháp ngăn ngừa hiệu quả mà có thái độ bỏ mặc, chấp nhận hậu quả xảy ra, đây là dấu hiệu đặc trưng của lỗi cố ý gián tiếp.",
+    "optionExplanations": {
+      "A": "Nhận định này sai vì anh H không đặt mục đích hay mong muốn tước đoạt tính mạng người khác khi giăng dây điện.",
+      "C": "Nhận định này sai vì anh H có thái độ bỏ mặc ('ai vào thì ráng chịu') chứ không hề tin tưởng rằng hậu quả chết người chắc chắn sẽ không xảy ra.",
+      "D": "Nhận định này sai vì anh H hoàn toàn thấy trước được khả năng có người chạm vào dây điện bị giật chết."
+    }
+  },
+  {
+    "prompt": "Tài xế K điều khiển xe khách vượt qua một xe tải khác ngay tại đoạn đường đèo quanh co, khuất tầm nhìn và có biển cấm vượt. Anh K nhận thức được khả năng có xe đi ngược chiều gây tai nạn, nhưng tin rằng với kinh nghiệm lái xe mười lăm năm và phản xạ nhanh của mình thì sẽ kịp đánh lái tránh được. Kết quả xe của anh K đâm trực diện vào xe máy đi ngược chiều làm người điều khiển xe máy tử vong. Hình thái lỗi của anh K là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Lỗi cố ý gián tiếp vì anh K biết rõ đoạn đường cấm vượt nhưng vẫn cố tình vượt xe tải."
+      },
+      {
+        "key": "B",
+        "text": "Lỗi cố ý trực tiếp đối với hành vi vượt ẩu và không có lỗi đối với hậu quả chết người."
+      },
+      {
+        "key": "C",
+        "text": "Lỗi vô ý do cẩu thả vì anh K không quan sát kỹ đoạn đường đèo khuất tầm nhìn."
+      },
+      {
+        "key": "D",
+        "text": "Lỗi vô ý vì quá tự tin vì anh K thấy trước hậu quả có thể xảy ra nhưng tin rằng mình có thể ngăn ngừa được."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Đây là tình huống kinh điển của lỗi vô ý vì quá tự tin: anh K thấy trước hậu quả tai nạn có thể xảy ra khi vượt ẩu, nhưng không mong muốn và cũng không bỏ mặc hậu quả, mà dựa vào kinh nghiệm lái xe để chủ quan tin rằng mình sẽ xử lý tránh được tai nạn.",
+    "optionExplanations": {
+      "A": "Nhận định này sai vì sự cố ý vượt xe ở mặt hành vi không đồng nghĩa với lỗi cố ý gián tiếp đối với hậu quả chết người; anh K không có thái độ bỏ mặc tai nạn xảy ra.",
+      "B": "Nhận định này sai vì thái độ tâm lý đối với hậu quả chết người mới là cơ sở xác định hình thái lỗi cho vi phạm gây tai nạn giao thông nghiêm trọng.",
+      "C": "Nhận định này sai vì trong lỗi vô ý do cẩu thả chủ thể không thấy trước hậu quả, còn anh K đã nhận thức được khả năng có xe ngược chiều gây tai nạn."
+    }
+  },
+  {
+    "prompt": "Điều dưỡng viên M khi thực hiện tiêm thuốc cho bệnh nhân đã vội vàng lấy lọ thuốc trên khay mà không thực hiện bước đối chiếu nhãn thuốc và tên bệnh nhân theo quy trình bắt buộc của bệnh viện. Hậu quả là điều dưỡng viên M đã tiêm nhầm thuốc gây sốc phản vệ làm bệnh nhân tử vong. Hình thái lỗi của điều dưỡng viên M là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Lỗi vô ý vì quá tự tin vì điều dưỡng viên M tin rằng mình nhớ chính xác vị trí các lọ thuốc."
+      },
+      {
+        "key": "B",
+        "text": "Lỗi cố ý gián tiếp vì điều dưỡng viên M bỏ mặc quy trình an toàn của bệnh viện."
+      },
+      {
+        "key": "C",
+        "text": "Lỗi vô ý do cẩu thả vì điều dưỡng viên M không thấy trước hậu quả mặc dù theo quy trình bắt buộc phải thấy trước và có thể thấy trước."
+      },
+      {
+        "key": "D",
+        "text": "Sự kiện bất ngờ vì bệnh nhân bị sốc phản vệ là phản ứng sinh học ngoài khả năng dự đoán."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Do vội vàng không kiểm tra nhãn thuốc, điều dưỡng viên M đã không nghĩ đến khả năng tiêm nhầm thuốc gây chết người (không thấy trước hậu quả). Tuy nhiên, với tư cách là nhân viên y tế đã được đào tạo và có quy trình đối chiếu bắt buộc, điều dưỡng viên M có nghĩa vụ phải thấy trước và hoàn toàn có điều kiện thấy trước hậu quả nếu kiểm tra kỹ. Đây là lỗi vô ý do cẩu thả.",
+    "optionExplanations": {
+      "A": "Nhận định này sai vì tình huống cho thấy sự thiếu sót do vội vàng bỏ qua bước kiểm tra chứ không phải chủ thể đã thấy trước nguy cơ nhầm thuốc rồi tự tin bác bỏ.",
+      "B": "Nhận định này sai vì điều dưỡng viên M không thấy trước việc tiêm nhầm thuốc chết người và càng không có ý thức để mặc bệnh nhân tử vong.",
+      "D": "Nhận định này sai vì sốc phản vệ trong tình huống này bắt nguồn từ việc tiêm nhầm thuốc do thiếu kiểm tra, hoàn toàn có thể thấy trước và phòng tránh được."
+    }
+  },
+  {
+    "prompt": "Anh N đang điều khiển xe ô tô đi đúng làn đường, đúng tốc độ quy định và hệ thống phanh hoạt động bình thường. Bất ngờ một người đàn ông từ trên cầu vượt dành cho người đi bộ nhảy thẳng xuống mặt đường ngay sát đầu xe của anh N ở khoảng cách chưa đầy hai mét khiến anh N không kịp phản ứng và đâm trúng làm người này tử vong. Nhận định nào sau đây chính xác?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đây là sự kiện bất ngờ, anh N không có lỗi nên không phải là vi phạm pháp luật."
+      },
+      {
+        "key": "B",
+        "text": "Anh N có lỗi vô ý vì quá tự tin vì cho rằng đi đúng luật thì sẽ không bao giờ xảy ra tai nạn."
+      },
+      {
+        "key": "C",
+        "text": "Anh N có lỗi vô ý do cẩu thả vì đã không quan sát từ xa để xử lý kịp thời."
+      },
+      {
+        "key": "D",
+        "text": "Anh N vẫn thực hiện hành vi vi phạm pháp luật giao thông nhưng được miễn toàn bộ trách nhiệm."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Anh N tuân thủ đầy đủ quy tắc giao thông, không thể thấy trước và cũng không buộc phải thấy trước việc có người tự ý nhảy từ trên cầu vượt xuống sát đầu xe ở khoảng cách bất khả kháng. Do không có lỗi nên hành vi của anh N thuộc trường hợp sự kiện bất ngờ, không phải vi phạm pháp luật.",
+    "optionExplanations": {
+      "B": "Nhận định này sai vì anh N hoàn toàn không thấy trước khả năng xảy ra tình huống bất thường này.",
+      "C": "Nhận định này sai vì người lái xe tuân thủ luật giao thông không có nghĩa vụ và cũng không có khả năng dự liệu một người bất ngờ nhảy từ cầu vượt xuống sát đầu xe.",
+      "D": "Nhận định này sai vì thiếu yếu tố lỗi thì không cấu thành vi phạm pháp luật ngay từ đầu, chứ không phải có vi phạm rồi mới được miễn trách nhiệm."
+    }
+  },
+  {
+    "prompt": "Thợ hàn P nhận sửa chữa khung sắt ngay sát khu vực bồn chứa dung môi dễ cháy. Anh P biết rõ tia lửa hàn có thể bắn sang gây cháy nổ, nhưng chủ quan nghĩ rằng mình đã dựng một tấm tôn mỏng che chắn tạm bợ thì tia lửa sẽ không thể lọt qua được. Trong lúc hàn, tia lửa bắn qua khe hở làm bốc cháy toàn bộ nhà xưởng. Hình thái lỗi của anh P đối với vụ cháy là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Lỗi cố ý gián tiếp vì anh P biết rõ gần bồn chứa dung môi rất dễ cháy nổ nhưng vẫn tiến hành hàn."
+      },
+      {
+        "key": "B",
+        "text": "Lỗi vô ý vì quá tự tin vì anh P thấy trước nguy cơ cháy nổ nhưng tin rằng tấm tôn che chắn tạm sẽ ngăn ngừa được hậu quả."
+      },
+      {
+        "key": "C",
+        "text": "Lỗi vô ý do cẩu thả vì anh P hoàn toàn không biết dung môi là chất dễ cháy nổ."
+      },
+      {
+        "key": "D",
+        "text": "Lỗi cố ý trực tiếp vì anh P trực tiếp tạo ra nguồn lửa gây cháy nhà xưởng."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Đây là tình huống bẫy phân biệt cố ý gián tiếp và vô ý vì quá tự tin. Anh P thấy trước nguy cơ cháy nổ (lý trí giống cố ý gián tiếp), nhưng anh P không bỏ mặc hậu quả mà đã dựng tấm tôn và tin tưởng chủ quan rằng biện pháp che chắn đó đủ để ngăn ngừa cháy nổ (ý chí đặc trưng của lỗi vô ý vì quá tự tin).",
+    "optionExplanations": {
+      "A": "Nhận định này sai vì việc anh P dựng tấm tôn che chắn và tin rằng lửa không lọt qua được chứng tỏ anh P không có ý thức để mặc cho vụ cháy xảy ra.",
+      "C": "Nhận định này sai vì dữ kiện nêu rõ anh P biết rõ tia lửa hàn có thể bắn sang gây cháy nổ.",
+      "D": "Nhận định này sai vì anh P hoàn toàn không mong muốn nhà xưởng bị cháy."
+    }
+  },
+  {
+    "prompt": "Chị Q đang đi bộ qua đoạn đường vắng vào buổi tối thì bị một tên cướp dùng dao kề vào cổ khống chế để giật túi xách. Trong lúc giằng co thoát thân, chị Q vớ được khúc gỗ bên đường đánh mạnh vào tay cầm dao của tên cướp làm gãy xương tay kẻ này rồi bỏ chạy tìm người giúp đỡ. Hành vi của chị Q được pháp luật đánh giá như thế nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Là vi phạm pháp luật cố ý gây thương tích nhưng được giảm nhẹ hình phạt vì bị kích động."
+      },
+      {
+        "key": "B",
+        "text": "Là vượt quá giới hạn phòng vệ chính đáng vì tên cướp mới chỉ đe dọa chứ chưa đâm chị Q."
+      },
+      {
+        "key": "C",
+        "text": "Là tình thế cấp thiết vì chị Q buộc phải hy sinh sức khỏe của tên cướp để bảo vệ túi xách."
+      },
+      {
+        "key": "D",
+        "text": "Là phòng vệ chính đáng, không bị coi là vi phạm pháp luật vì đã chống trả cần thiết đối với người đang có hành vi xâm phạm trái pháp luật."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Chị Q thực hiện hành vi đánh vào tay cầm dao của kẻ đang dùng hung khí nguy hiểm tấn công, đe dọa trực tiếp tính mạng và tài sản của mình. Mức độ chống trả là cần thiết để gạt bỏ nguy cơ đang hiện hữu nên đây là phòng vệ chính đáng, không phải vi phạm pháp luật.",
+    "optionExplanations": {
+      "A": "Nhận định này sai vì hành vi phòng vệ chính đáng được pháp luật cho phép và không cấu thành vi phạm pháp luật.",
+      "B": "Nhận định này sai vì hành vi kề dao vào cổ đòi cướp đã là sự xâm phạm đang diễn ra thực tế, việc đánh vào tay cầm dao là hoàn toàn tương xứng và cần thiết.",
+      "C": "Nhận định này sai vì tình thế cấp thiết thường gây thiệt hại cho lợi ích hợp pháp của người thứ ba hoặc tài sản chung, còn ở đây chị Q đánh trả trực tiếp vào chính kẻ đang tấn công mình."
+    }
+  },
+  {
+    "prompt": "Vì ganh ghét việc đồng nghiệp T vừa được lãnh đạo khen thưởng và đề bạt lên chức trưởng phòng, anh V đã lén sử dụng mật khẩu quản trị để xóa toàn bộ dữ liệu báo cáo tài chính quan trọng do anh T phụ trách, nhằm khiến anh T bị mất uy tín và bị kỷ luật sa thải. Trong cấu thành vi phạm pháp luật của anh V, đâu là động cơ và đâu là mục đích?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Động cơ là muốn anh T bị kỷ luật sa thải; mục đích là sự ganh ghét với đồng nghiệp."
+      },
+      {
+        "key": "B",
+        "text": "Động cơ là hành vi lén sử dụng mật khẩu quản trị; mục đích là toàn bộ dữ liệu báo cáo tài chính."
+      },
+      {
+        "key": "C",
+        "text": "Động cơ là sự ganh ghét đồng nghiệp được khen thưởng, đề bạt; mục đích là làm anh T mất uy tín và bị kỷ luật sa thải."
+      },
+      {
+        "key": "D",
+        "text": "Động cơ và mục đích trong tình huống này là đồng nhất với nhau và đều thuộc mặt khách quan."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Động cơ trả lời cho câu hỏi 'vì sao làm' (động lực tâm lý thúc đẩy bên trong là lòng ganh ghét, đố kỵ). Mục đích trả lời cho câu hỏi 'làm để đạt kết quả gì' (kết quả trong ý thức mà anh V hướng tới là khiến anh T mất uy tín và bị sa thải).",
+    "optionExplanations": {
+      "A": "Phương án này đảo ngược hoàn toàn khái niệm động cơ và mục đích trong tâm lý chủ quan của người vi phạm.",
+      "B": "Phương án này nhầm lẫn động cơ với hành vi thuộc mặt khách quan và nhầm mục đích với đối tượng tác động.",
+      "D": "Phương án này sai vì động cơ và mục đích là hai khái niệm độc lập với nhau và cùng nằm trong mặt chủ quan, không thuộc mặt khách quan."
+    }
+  },
+  {
+    "prompt": "Điểm khác biệt cốt lõi nhất khiến khái niệm 'hành vi trái pháp luật' có phạm vi rộng hơn khái niệm 'vi phạm pháp luật' nằm ở yếu tố nào sau đây?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hành vi trái pháp luật chỉ xét đến sự xung đột bề ngoài với quy định pháp luật, còn vi phạm pháp luật đòi hỏi thêm yếu tố lỗi và năng lực trách nhiệm pháp lý của chủ thể."
+      },
+      {
+        "key": "B",
+        "text": "Hành vi trái pháp luật không nhất thiết phải gây ra thiệt hại vật chất, còn vi phạm pháp luật luôn phải có thiệt hại vật chất."
+      },
+      {
+        "key": "C",
+        "text": "Hành vi trái pháp luật chỉ do người chưa thành niên thực hiện, còn vi phạm pháp luật chỉ do người đã thành niên thực hiện."
+      },
+      {
+        "key": "D",
+        "text": "Hành vi trái pháp luật chỉ tồn tại trong lĩnh vực dân sự, còn vi phạm pháp luật chỉ tồn tại trong lĩnh vực hình sự và hành chính."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Mọi vi phạm pháp luật đều phải là hành vi trái pháp luật. Tuy nhiên, một hành vi chỉ bị coi là trái pháp luật khi đối chiếu thấy đi ngược lại yêu cầu của quy phạm pháp luật, nhưng để trở thành vi phạm pháp luật thì hành vi đó bắt buộc phải có lỗi của chủ thể có đủ năng lực trách nhiệm pháp lý.",
+    "optionExplanations": {
+      "B": "Nhận định này sai vì nhiều vi phạm pháp luật cấu thành hình thức vẫn không đòi hỏi phải có thiệt hại vật chất thực tế.",
+      "C": "Nhận định này sai vì người thành niên mắc bệnh tâm thần hoặc gặp sự kiện bất ngờ vẫn có thể thực hiện hành vi trái pháp luật mà không bị coi là vi phạm pháp luật.",
+      "D": "Nhận định này sai vì cả hai khái niệm đều xuất hiện trong mọi ngành luật như hình sự, dân sự, hành chính, lao động."
+    }
+  },
+  {
+    "prompt": "Khi phân tích cấu thành vi phạm pháp luật, tiêu chí chuẩn xác nhất để phân biệt 'khách thể của vi phạm pháp luật' với 'đối tượng tác động của vi phạm pháp luật' là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Khách thể là giá trị quy đổi thành tiền của tài sản, còn đối tượng tác động là chủ sở hữu của tài sản đó."
+      },
+      {
+        "key": "B",
+        "text": "Khách thể là quan hệ xã hội được pháp luật bảo vệ bị xâm hại, còn đối tượng tác động là sự vật cụ thể hoặc con người chịu sự tác động trực tiếp của hành vi."
+      },
+      {
+        "key": "C",
+        "text": "Khách thể luôn là một bộ phận của mặt khách quan, còn đối tượng tác động luôn là một bộ phận của mặt chủ quan."
+      },
+      {
+        "key": "D",
+        "text": "Khách thể chỉ tồn tại trong các vi phạm có lỗi cố ý, còn đối tượng tác động chỉ tồn tại trong các vi phạm có lỗi vô ý."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Khách thể mang tính trừu tượng pháp lý, chỉ các quan hệ xã hội được pháp luật bảo vệ (như quyền sở hữu, trật tự an toàn giao thông). Đối tượng tác động là bộ phận cụ thể của thế giới vật chất hoặc con người mà hành vi trái pháp luật tác động trực tiếp vào để qua đó xâm hại khách thể.",
+    "optionExplanations": {
+      "A": "Nhận định này sai vì giá trị quy đổi thành tiền thuộc về yếu tố hậu quả thiệt hại, không phải khách thể.",
+      "C": "Nhận định này sai vì khách thể là một trong bốn yếu tố độc lập của cấu thành vi phạm pháp luật, còn đối tượng tác động gắn với mặt khách quan.",
+      "D": "Nhận định này sai vì sự phân biệt khách thể và đối tượng tác động không phụ thuộc vào hình thái lỗi cố ý hay vô ý."
+    }
+  },
+  {
+    "prompt": "Trong một vụ tai nạn lao động làm hư hỏng dây chuyền sản xuất trị giá hai trăm triệu đồng do công nhân sơ ý vận hành sai quy trình, sự phân định nào sau đây giữa 'mặt khách quan' và 'mặt chủ quan' là chính xác nhất?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hành vi vận hành sai quy trình và sự sơ ý của công nhân thuộc mặt chủ quan; thiệt hại hai trăm triệu đồng thuộc mặt khách quan."
+      },
+      {
+        "key": "B",
+        "text": "Thiệt hại hai trăm triệu đồng thuộc mặt chủ quan vì xuất phát từ lỗi của công nhân; dây chuyền sản xuất thuộc mặt khách quan."
+      },
+      {
+        "key": "C",
+        "text": "Hành vi vận hành sai quy trình và thiệt hại hai trăm triệu đồng thuộc mặt khách quan; thái độ tâm lý sơ ý (lỗi vô ý) của công nhân thuộc mặt chủ quan."
+      },
+      {
+        "key": "D",
+        "text": "Toàn bộ diễn biến vụ tai nạn lao động đều thuộc mặt khách quan, còn mặt chủ quan chỉ là bản tường trình của công nhân."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Mặt khách quan gồm những biểu hiện ra bên ngoài thế giới thực tại (hành vi vận hành sai quy trình, hậu quả hư hỏng trị giá hai trăm triệu đồng, mối quan hệ nhân quả). Mặt chủ quan là diễn biến tâm lý bên trong của chủ thể đối với hành vi và hậu quả (thái độ lỗi vô ý do sơ ý).",
+    "optionExplanations": {
+      "A": "Nhận định này sai vì hành vi vận hành sai quy trình là biểu hiện vật chất bên ngoài nên phải thuộc mặt khách quan, không thuộc mặt chủ quan.",
+      "B": "Nhận định này sai vì thiệt hại vật chất thực tế luôn là yếu tố thuộc mặt khách quan, dù nguyên nhân xuất phát từ lỗi tâm lý bên trong.",
+      "D": "Nhận định này sai vì bản tường trình chỉ là tài liệu chứng cứ, không phải là yếu tố tâm lý thuộc mặt chủ quan."
+    }
+  },
+  {
+    "prompt": "So sánh khái niệm 'chủ thể của vi phạm pháp luật' và 'chủ thể của quan hệ pháp luật', nhận định nào sau đây phản ánh đúng nhất sự khác biệt về mặt năng lực?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chủ thể quan hệ pháp luật bắt buộc phải có năng lực hành vi đầy đủ, còn chủ thể vi phạm pháp luật không cần năng lực hành vi."
+      },
+      {
+        "key": "B",
+        "text": "Hai khái niệm này hoàn toàn đồng nhất với nhau vì chỉ những người có khả năng vi phạm pháp luật mới được tham gia quan hệ pháp luật."
+      },
+      {
+        "key": "C",
+        "text": "Tổ chức có thể là chủ thể của quan hệ pháp luật nhưng tuyệt đối không thể trở thành chủ thể của bất kỳ vi phạm pháp luật nào."
+      },
+      {
+        "key": "D",
+        "text": "Mọi chủ thể vi phạm pháp luật đều phải có năng lực trách nhiệm pháp lý tại thời điểm thực hiện hành vi, còn một số chủ thể quan hệ pháp luật (như trẻ sơ sinh hưởng thừa kế) chưa cần có năng lực hành vi."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Trẻ sơ sinh hoặc người mất năng lực hành vi dân sự vẫn có thể là chủ thể của quan hệ pháp luật (ví dụ hưởng quyền thừa kế thông qua người đại diện) vì chỉ cần năng lực pháp luật. Ngược lại, để là chủ thể của vi phạm pháp luật thì bắt buộc phải tự mình có năng lực trách nhiệm pháp lý tại thời điểm thực hiện hành vi.",
+    "optionExplanations": {
+      "A": "Nhận định này mô tả ngược bản chất: chủ thể quan hệ pháp luật không nhất thiết phải tự mình có năng lực hành vi đầy đủ, trong khi chủ thể vi phạm pháp luật phải có năng lực trách nhiệm pháp lý.",
+      "B": "Nhận định này sai vì phạm vi chủ thể quan hệ pháp luật rộng hơn nhiều so với chủ thể vi phạm pháp luật.",
+      "C": "Nhận định này sai vì tổ chức (pháp nhân) hoàn toàn có thể là chủ thể của vi phạm hành chính, vi phạm dân sự và cả tội phạm đối với pháp nhân thương mại."
+    }
+  },
+  {
+    "prompt": "Khi đối chiếu hai khái niệm 'lỗi cố ý gián tiếp' và 'lỗi vô ý vì quá tự tin' về phương diện lý trí và ý chí, điểm phân định rạch ròi nhất nằm ở đâu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Khác nhau ở mặt lý trí: một bên thấy trước hậu quả chắc chắn xảy ra, bên kia hoàn toàn không thấy trước hậu quả."
+      },
+      {
+        "key": "B",
+        "text": "Giống nhau ở mặt lý trí là đều thấy trước hậu quả có thể xảy ra, nhưng khác nhau ở mặt ý chí: một bên chấp nhận để mặc, còn bên kia loại trừ và tin rằng hậu quả sẽ không xảy ra."
+      },
+      {
+        "key": "C",
+        "text": "Khác nhau ở mặt ý chí: một bên mong muốn hậu quả xảy ra, còn bên kia để mặc hậu quả tự diễn biến."
+      },
+      {
+        "key": "D",
+        "text": "Giống nhau ở mặt ý chí là đều mong muốn hậu quả nhẹ, nhưng khác nhau ở công cụ thực hiện hành vi."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Về lý trí, cả người có lỗi cố ý gián tiếp và người có lỗi vô ý vì quá tự tin đều thấy trước hậu quả nguy hiểm có thể xảy ra (không phải chắc chắn xảy ra). Điểm tách biệt hoàn toàn nằm ở ý chí: người cố ý gián tiếp chấp nhận/để mặc hậu quả, còn người vô ý vì quá tự tin không chấp nhận mà tin tưởng hậu quả sẽ không xảy ra hoặc có thể ngăn ngừa được.",
+    "optionExplanations": {
+      "A": "Nhận định này sai vì cả hai hình thái lỗi đều thấy trước khả năng có thể xảy ra hậu quả, không bên nào hoàn toàn không thấy trước.",
+      "C": "Nhận định này mô tả sự khác biệt giữa cố ý trực tiếp và cố ý gián tiếp, không phải giữa cố ý gián tiếp và vô ý vì quá tự tin.",
+      "D": "Nhận định này sai vì không có bên nào trong hai hình thái lỗi này mong muốn hậu quả nguy hiểm xảy ra."
+    }
+  },
+  {
+    "prompt": "Tiêu chuẩn pháp lý nào được sử dụng để phân biệt 'lỗi vô ý do cẩu thả' với 'sự kiện bất ngờ' khi cả hai trường hợp chủ thể đều không thấy trước hậu quả nguy hiểm đã xảy ra?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Căn cứ vào mức độ thiệt hại tài sản lớn hay nhỏ sau khi sự việc kết thúc."
+      },
+      {
+        "key": "B",
+        "text": "Căn cứ vào việc chủ thể có trình độ học vấn cao hay thấp để suy đoán khả năng nhận thức."
+      },
+      {
+        "key": "C",
+        "text": "Căn cứ vào việc chủ thể có nghĩa vụ phải thấy trước và có khả năng thực tế để thấy trước hậu quả hay không tại thời điểm hành động."
+      },
+      {
+        "key": "D",
+        "text": "Căn cứ vào thái độ hối cải và bồi thường thiệt hại của chủ thể sau khi hậu quả xảy ra."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Để xác định lỗi vô ý do cẩu thả hay sự kiện bất ngờ, cơ quan có thẩm quyền phải đánh giá hai tiêu chí: tiêu chí khách quan (nghĩa vụ pháp lý hoặc quy tắc an toàn thông thường buộc chủ thể phải thấy trước) và tiêu chí chủ quan (trong hoàn cảnh cụ thể đó, chủ thể có đủ điều kiện, khả năng để thấy trước hay không). Nếu thiếu nghĩa vụ và khả năng này thì là sự kiện bất ngờ.",
+    "optionExplanations": {
+      "A": "Tiêu chí này sai vì sự kiện bất ngờ vẫn có thể gây thiệt hại rất lớn mà không có lỗi, trong khi lỗi vô ý do cẩu thả có thể gây thiệt hại nhỏ hơn.",
+      "B": "Tiêu chí này sai vì việc đánh giá khả năng thấy trước phải dựa trên tổng thể hoàn cảnh, quy tắc nghề nghiệp và điều kiện cụ thể chứ không chỉ dựa vào bằng cấp học vấn.",
+      "D": "Tiêu chí này sai vì lỗi phải được xác định tại thời điểm thực hiện hành vi, không dựa vào thái độ khắc phục hậu quả về sau."
+    }
+  },
+  {
+    "prompt": "Trong tâm lý học pháp lý về mặt chủ quan của vi phạm pháp luật, sự phân biệt chuẩn xác nhất giữa 'động cơ' và 'mục đích' là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Động cơ là yếu tố kích thích bên trong trả lời cho câu hỏi vì sao chủ thể thực hiện hành vi, còn mục đích là kết quả trong ý thức trả lời cho câu hỏi chủ thể làm để đạt được điều gì."
+      },
+      {
+        "key": "B",
+        "text": "Động cơ là kết quả thực tế đã xảy ra, còn mục đích là ý định ban đầu chưa thực hiện."
+      },
+      {
+        "key": "C",
+        "text": "Động cơ chỉ có ở lỗi vô ý, còn mục đích chỉ có ở lỗi cố ý."
+      },
+      {
+        "key": "D",
+        "text": "Động cơ luôn mang tính chất phạm tội, còn mục đích luôn mang tính chất hợp pháp."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Động cơ là động lực tinh thần bên trong (như lòng tham, sự thù hận, ghen tuông) thúc đẩy chủ thể hành động ('vì sao làm'). Mục đích là mô hình kết quả trong tương lai mà chủ thể vạch ra trong ý thức và mong muốn đạt tới thông qua hành vi ('làm để đạt kết quả gì').",
+    "optionExplanations": {
+      "B": "Nhận định này sai vì cả động cơ và mục đích đều là yếu tố tâm lý bên trong, không đồng nhất với kết quả thực tế ở mặt khách quan.",
+      "C": "Nhận định này sai vì động cơ có thể tồn tại ngay cả trong hành vi cố ý (như động cơ vụ lợi, động cơ trả thù) chứ không chỉ ở lỗi vô ý.",
+      "D": "Nhận định này sai vì cả động cơ và mục đích của vi phạm pháp luật đều gắn với hành vi trái pháp luật chứ không phân chia thiện ác máy móc như vậy."
+    }
+  },
+  {
+    "prompt": "Về mặt nguồn nguy hiểm và giới hạn thiệt hại cho phép, 'tình thế cấp thiết' khác với 'phòng vệ chính đáng' ở điểm nào sau đây?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tình thế cấp thiết chỉ được áp dụng cho lực lượng vũ trang, còn phòng vệ chính đáng áp dụng cho mọi công dân."
+      },
+      {
+        "key": "B",
+        "text": "Nguồn nguy hiểm trong tình thế cấp thiết chỉ xuất phát từ hành vi tấn công của con người, và thiệt hại gây ra được phép lớn hơn thiệt hại cần ngăn ngừa."
+      },
+      {
+        "key": "C",
+        "text": "Phòng vệ chính đáng cho phép gây thiệt hại cho tài sản của người thứ ba hoàn toàn vô can, còn tình thế cấp thiết thì tuyệt đối cấm."
+      },
+      {
+        "key": "D",
+        "text": "Nguồn nguy hiểm trong tình thế cấp thiết có thể xuất phát từ thiên tai, sự cố kỹ thuật hoặc súc vật, và thiệt hại gây ra bắt buộc phải nhỏ hơn thiệt hại cần ngăn ngừa."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Trong phòng vệ chính đáng, nguồn nguy hiểm chỉ đến từ hành vi xâm phạm trái pháp luật của con người và hành vi chống trả tác động trực tiếp lên chính người đó. Trong tình thế cấp thiết, nguồn nguy hiểm rất đa dạng (thiên tai, cháy nổ, thú dữ, hoặc con người) và để bảo vệ lợi ích lớn hơn, người hành động buộc phải gây ra một thiệt hại nhỏ hơn cho một lợi ích hợp pháp khác.",
+    "optionExplanations": {
+      "A": "Nhận định này sai vì cả tình thế cấp thiết và phòng vệ chính đáng đều là quyền áp dụng chung cho mọi chủ thể theo quy định pháp luật.",
+      "B": "Nhận định này mô tả ngược hoàn toàn cả về nguồn nguy hiểm lẫn nguyên tắc cân đối thiệt hại của tình thế cấp thiết.",
+      "C": "Nhận định này sai vì tình thế cấp thiết mới là trường hợp có thể phải hy sinh lợi ích nhỏ hơn của người khác để cứu lợi ích lớn hơn, còn phòng vệ chính đáng chỉ hướng vào kẻ tấn công."
+    }
+  }
+]

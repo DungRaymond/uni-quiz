@@ -1,0 +1,842 @@
+[
+  {
+    "prompt": "Theo quan điểm của chủ nghĩa Mác – Lênin, nhận định nào sau đây là duy nhất đúng về nguyên nhân trực tiếp dẫn đến sự ra đời của Nhà nước?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chế độ tư hữu xuất hiện dẫn đến phân hóa xã hội thành các giai cấp có lợi ích đối kháng không thể điều hòa được bằng quyền lực thị tộc."
+      },
+      {
+        "key": "B",
+        "text": "Sự phát triển của lực lượng sản xuất làm nảy sinh chế độ tư hữu, từ đó tất yếu dẫn ngay đến sự xuất hiện của Nhà nước mà không cần qua trung gian."
+      },
+      {
+        "key": "C",
+        "text": "Nhu cầu tổ chức trị thủy, chống giặc ngoại xâm và quản lý các công trình công cộng quy mô lớn khiến các thị tộc tự nguyện sáp nhập thành Nhà nước."
+      },
+      {
+        "key": "D",
+        "text": "Sự bùng nổ dân số sau ba lần phân công lao động xã hội làm cho bộ máy thị tộc không đủ nhân sự để duy trì trật tự cộng đồng nguyên thủy."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo học thuyết Mác – Lênin, nguyên nhân sâu xa là sự phát triển của lực lượng sản xuất dẫn đến chế độ tư hữu, còn nguyên nhân trực tiếp là sự phân hóa giai cấp và đấu tranh giai cấp không thể điều hòa được, đòi hỏi phải có một bộ máy quyền lực đặc biệt đứng trên xã hội để duy trì trật tự.",
+    "optionExplanations": {
+      "B": "Nhận định này bỏ qua khâu trung gian mang tính quyết định là sự phân hóa xã hội thành các giai cấp đối kháng và cuộc đấu tranh giai cấp.",
+      "C": "Đây là cách tiếp cận nhấn mạnh yếu tố quản lý xã hội và hoàn cảnh tự nhiên, không phản ánh đúng nguyên nhân trực tiếp mang tính giai cấp theo học thuyết Mác – Lênin.",
+      "D": "Vấn đề không nằm ở số lượng nhân sự của thị tộc mà ở bản chất quyền lực thị tộc dựa trên huyết thống và sự tự nguyện, không thể giải quyết mâu thuẫn đối kháng giai cấp."
+    }
+  },
+  {
+    "prompt": "Khi phân tích ba lần phân công lao động xã hội lớn trong lịch sử theo tác phẩm của Phăng-ghen, điểm khác biệt căn bản về hệ quả xã hội của lần phân công lao động thứ ba so với hai lần trước đó là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Lần đầu tiên tạo ra sản phẩm dư thừa thường xuyên trong cộng đồng thị tộc, làm xuất hiện khái niệm trao đổi hàng hóa giữa các bộ lạc."
+      },
+      {
+        "key": "B",
+        "text": "Tách thủ công nghiệp ra khỏi nông nghiệp, dẫn đến sự ra đời của nền sản xuất hàng hóa và hình thức nô lệ phụ thuộc hoàn toàn vào chủ nô."
+      },
+      {
+        "key": "C",
+        "text": "Làm xuất hiện tầng lớp thương nhân không trực tiếp tham gia sản xuất nhưng lại nắm giữ quyền chi phối kinh tế, đẩy nhanh sự phân hóa giàu nghèo."
+      },
+      {
+        "key": "D",
+        "text": "Xóa bỏ hoàn toàn chế độ công hữu nguyên thủy về tư liệu sản xuất, xác lập ngay lập tức quyền sở hữu tư nhân tuyệt đối về ruộng đất trên toàn xã hội."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Lần phân công lao động xã hội thứ ba tách thương nghiệp ra thành một ngành độc lập, làm xuất hiện tầng lớp thương nhân — những người không trực tiếp tạo ra sản phẩm vật chất nhưng chiếm đoạt phần lớn giá trị thông qua lưu thông, khiến sự phân hóa giàu nghèo và mâu thuẫn giai cấp trở nên gay gắt, thúc đẩy sự tan rã hoàn toàn của thị tộc.",
+    "optionExplanations": {
+      "A": "Sản phẩm dư thừa và sự trao đổi hàng hóa sơ khai giữa các bộ lạc đã bắt đầu xuất hiện từ lần phân công lao động xã hội thứ nhất khi chăn nuôi tách khỏi trồng trọt.",
+      "B": "Việc tách thủ công nghiệp ra khỏi nông nghiệp là nội dung cốt lõi của lần phân công lao động xã hội thứ hai, không phải lần thứ ba.",
+      "D": "Quá trình chuyển hóa từ công hữu sang tư hữu diễn ra dần dần qua cả ba lần phân công lao động; ruộng đất ban đầu vẫn thuộc sở hữu chung của công xã trước khi tư hữu hóa hoàn toàn."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là duy nhất đúng khi đánh giá về giá trị lịch sử và hạn chế của thuyết Khế ước xã hội trong việc giải thích nguồn gốc Nhà nước?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Thuyết này phản ánh chính xác tiến trình lịch sử hình thành Nhà nước cổ đại thông qua các hội nghị toàn dân ký kết văn bản lập hiến."
+      },
+      {
+        "key": "B",
+        "text": "Thuyết này mang tính tiến bộ vì khẳng định quyền lực Nhà nước thuộc về nhân dân, nhưng hạn chế ở chỗ xem sự ra đời của Nhà nước là kết quả của một thỏa thuận ý chí thuần túy."
+      },
+      {
+        "key": "C",
+        "text": "Thuyết này phủ nhận hoàn toàn vai trò của pháp luật trong việc ràng buộc trách nhiệm giữa công dân và cơ quan công quyền."
+      },
+      {
+        "key": "D",
+        "text": "Thuyết này có hạn chế lớn nhất là bảo vệ quyền lực tuyệt đối, bất khả xâm phạm của nhà vua thông qua lý luận về sự ủy quyền vĩnh viễn từ thần linh."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Thuyết Khế ước xã hội có giá trị tiến bộ to lớn trong cuộc đấu tranh chống chế độ phong kiến chuyên chế khi khẳng định chủ quyền thuộc về nhân dân và nhân dân có quyền lật đổ Nhà nước nếu Nhà nước vi phạm khế ước; tuy nhiên, thuyết này duy tâm vì tách rời sự ra đời của Nhà nước khỏi cơ sở kinh tế và đấu tranh giai cấp.",
+    "optionExplanations": {
+      "A": "Trong lịch sử thực tế, không hề tồn tại một cuộc ký kết khế ước mang tính toàn dân nào để khai sinh ra Nhà nước cổ đại đầu tiên.",
+      "C": "Ngược lại, thuyết Khế ước xã hội đề cao pháp luật như công cụ ghi nhận giới hạn quyền lực của Nhà nước và bảo vệ các quyền tự nhiên của con người.",
+      "D": "Việc bảo vệ quyền lực tuyệt đối của nhà vua dựa trên sự ủy quyền của thần linh là nội dung của thuyết Thần học, không phải thuyết Khế ước xã hội."
+    }
+  },
+  {
+    "prompt": "Một học giả lập luận rằng: 'Trong lịch sử, khi một bộ lạc chiến thắng áp đặt quyền cai trị lên bộ lạc chiến bại, bộ máy dùng để trấn áp kẻ thua trận và thu cống nạp chính là hình thái đầu tiên của Nhà nước'. Lập luận này phản ánh trực tiếp học thuyết nào và bộc lộ hạn chế cốt lõi gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Thuyết Gia trưởng; hạn chế ở chỗ đồng nhất quyền lực chính trị công cộng với quyền uy tự nhiên của người đứng đầu gia đình."
+      },
+      {
+        "key": "B",
+        "text": "Thuyết Mác – Lênin; hạn chế ở chỗ chỉ chú trọng yếu tố cưỡng bức quân sự mà bỏ qua vai trò của ba lần phân công lao động xã hội."
+      },
+      {
+        "key": "C",
+        "text": "Thuyết Tâm lý; hạn chế ở chỗ quy giản sự phục tùng quyền lực Nhà nước về bản năng sợ hãi và phụ thuộc của kẻ yếu đối với thủ lĩnh."
+      },
+      {
+        "key": "D",
+        "text": "Thuyết Bạo lực; hạn chế ở chỗ xem chiến tranh và bạo lực bên ngoài là nguyên nhân sinh ra Nhà nước thay vì những mâu thuẫn kinh tế nội tại."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Lập luận trên là nội dung đặc trưng của thuyết Bạo lực (tiêu biểu là Gumplowicz và Đuy-rinh), coi Nhà nước ra đời từ sự chinh phục bằng bạo lực giữa các thị tộc. Hạn chế cốt lõi của thuyết này là xem bạo lực như nguyên nhân tự thân mà không thấy rằng bạo lực chỉ có thể tạo ra Nhà nước khi xã hội đã có tiền đề kinh tế là chế độ tư hữu và sự phân hóa giai cấp.",
+    "optionExplanations": {
+      "A": "Thuyết Gia trưởng cho rằng Nhà nước phát triển từ gia đình và quyền gia trưởng, không lấy sự chinh phục quân sự giữa các bộ lạc làm khởi nguồn.",
+      "B": "Học thuyết Mác – Lênin không giải thích nguồn gốc Nhà nước từ chiến tranh chinh phục giữa các bộ lạc, mà từ sự vận động nội tại của lực lượng sản xuất và quan hệ sản xuất.",
+      "C": "Thuyết Tâm lý giải thích nguồn gốc Nhà nước dựa trên tâm lý tôn sùng thủ lĩnh hoặc thầy cúng của người nguyên thủy, không dựa trên chiến tranh chinh phục."
+    }
+  },
+  {
+    "prompt": "So sánh giữa thuyết Thần học và thuyết Gia trưởng về nguồn gốc Nhà nước, điểm tương đồng sâu sắc nhất về mặt mục đích chính trị của hai học thuyết này trong lịch sử là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cả hai đều khẳng định quyền lực Nhà nước có tính chất vĩnh cửu, tự nhiên và đòi hỏi sự phục tùng vô điều kiện của thần dân đối với người cai trị."
+      },
+      {
+        "key": "B",
+        "text": "Cả hai đều lý giải Nhà nước ra đời từ một bản hợp đồng xã hội mang tính tự nguyện nhằm bảo vệ quyền tự do cá nhân."
+      },
+      {
+        "key": "C",
+        "text": "Cả hai đều thừa nhận Nhà nước chỉ tồn tại trong một giai đoạn lịch sử nhất định và sẽ tự tiêu vong khi giai cấp biến mất."
+      },
+      {
+        "key": "D",
+        "text": "Cả hai đều đề cao vai trò của lực lượng vũ trang thường trực trong việc chinh phục và đồng hóa các bộ lạc lân cận."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Dù khác nhau về xuất phát điểm (ý chí của Thượng đế hay quyền lực của người gia trưởng), cả thuyết Thần học và thuyết Gia trưởng đều nhằm hợp thức hóa tính chính danh vĩnh cửu của quyền lực quân chủ, buộc nhân dân phải phục tùng tuyệt đối như phục tùng đấng tối cao hoặc người cha trong gia đình.",
+    "optionExplanations": {
+      "B": "Quan điểm về hợp đồng xã hội tự nguyện nhằm bảo vệ quyền tự do cá nhân thuộc về thuyết Khế ước xã hội, hoàn toàn đối lập với thuyết Thần học và Gia trưởng.",
+      "C": "Quan điểm về tính lịch sử và sự tiêu vong của Nhà nước thuộc về học thuyết Mác – Lênin, trái ngược với tư tưởng vĩnh cửu hóa Nhà nước của hai thuyết trên.",
+      "D": "Việc lấy chinh phục quân sự và lực lượng vũ trang làm trung tâm là đặc điểm của thuyết Bạo lực, không phải điểm chung của thuyết Thần học và Gia trưởng."
+    }
+  },
+  {
+    "prompt": "Trong một buổi thảo luận học thuật, sinh viên X phát biểu: 'Thực chất, quy trình hình thành Nhà nước Giéc-manh cổ đại không trải qua đấu tranh giai cấp nội bộ mà hình thành trực tiếp sau khi người Giéc-manh chinh phục Đế chế La Mã, điều này chứng minh thuyết Bạo lực đúng hơn học thuyết Mác – Lênin'. Phản biện nào sau đây là sắc bén và chính xác nhất về mặt lý luận?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nhà nước Giéc-manh thực chất là một liên minh thị tộc chứ chưa phải Nhà nước thực sự, vì không có hệ thống pháp luật thành văn."
+      },
+      {
+        "key": "B",
+        "text": "Người Giéc-manh đã ký kết một khế ước xã hội với tầng lớp quý tộc La Mã để cùng chia sẻ quyền lực cai trị hòa bình."
+      },
+      {
+        "key": "C",
+        "text": "Cuộc chinh phục La Mã chỉ đóng vai trò chất xúc tác bên ngoài; chính sự phân hóa giàu nghèo và nhu cầu quản lý vùng lãnh thổ rộng lớn có phân chia giai cấp mới biến tổ chức thị tộc Giéc-manh thành Nhà nước."
+      },
+      {
+        "key": "D",
+        "text": "Học thuyết Mác – Lênin chỉ áp dụng để giải thích nguồn gốc Nhà nước A-ten, hoàn toàn không giải thích được trường hợp Nhà nước Giéc-manh."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Theo Phăng-ghen, Nhà nước Giéc-manh hình thành trên đống đổ nát của Đế chế La Mã. Chiến tranh chinh phục chỉ đẩy nhanh quá trình tan rã của thị tộc, còn nguyên nhân quyết định vẫn là sự xuất hiện của chế độ tư hữu, phân hóa tầng lớp trong lòng xã hội Giéc-manh và nhu cầu cai trị một lãnh thổ rộng lớn nơi tổ chức thị tộc bất lực.",
+    "optionExplanations": {
+      "A": "Nhà nước Giéc-manh là một trong ba hình thức xuất hiện Nhà nước điển hình ở châu Âu được Phăng-ghen phân tích, không phải liên minh thị tộc; hơn nữa pháp luật thành văn không phải điều kiện duy nhất xác định Nhà nước.",
+      "B": "Lịch sử hình thành các vương quốc Giéc-manh sau khi Đế chế Tây La Mã sụp đổ diễn ra bằng chinh phục quân sự và cải biến bộ máy, không phải một khế ước xã hội toàn dân.",
+      "D": "Phăng-ghen đã trực tiếp phân tích cả ba con đường điển hình hình thành Nhà nước ở châu Âu là A-ten, La Mã và Giéc-manh để chứng minh tính phổ quát của học thuyết Mác – Lênin."
+    }
+  },
+  {
+    "prompt": "Điểm khác biệt căn bản nhất giữa quyền lực trong tổ chức thị tộc cộng sản nguyên thủy và quyền lực Nhà nước nằm ở tiêu chí nào sau đây?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quyền lực thị tộc được thực thi bằng bạo lực vũ trang thường trực, còn quyền lực Nhà nước chỉ dựa vào thuyết phục đạo đức."
+      },
+      {
+        "key": "B",
+        "text": "Quyền lực thị tộc do người đứng đầu nắm giữ suốt đời và truyền cho con trưởng, còn quyền lực Nhà nước luôn được bầu cử định kỳ."
+      },
+      {
+        "key": "C",
+        "text": "Quyền lực thị tộc chỉ áp dụng đối với nam giới trưởng thành, còn quyền lực Nhà nước áp dụng bình đẳng cho mọi cư dân không phân biệt địa vị."
+      },
+      {
+        "key": "D",
+        "text": "Quyền lực thị tộc gắn liền trực tiếp với cộng đồng dân cư, dựa trên uy tín và tập quán tự nguyện; quyền lực Nhà nước tách rời khỏi xã hội và được bảo đảm bằng bộ máy cưỡng chế chuyên nghiệp."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Quyền lực thị tộc là quyền lực xã hội thuần túy, hòa nhập vào dân cư, không có bộ máy cưỡng chế riêng (tù trưởng không có cảnh sát, nhà tù, quân đội tách rời dân chúng). Ngược lại, quyền lực Nhà nước là quyền lực công cộng đặc biệt, tách khỏi lực lượng vũ trang tự vệ của nhân dân để thiết lập bộ máy chuyên nghiệp nhằm duy trì trật tự.",
+    "optionExplanations": {
+      "A": "Nhận định này đảo ngược hoàn toàn thực tế lý luận: thị tộc không có lực lượng vũ trang chuyên nghiệp thường trực, còn Nhà nước sử dụng bộ máy cưỡng chế chuyên nghiệp.",
+      "B": "Trong thị tộc, tù trưởng có thể bị bãi miễn bất cứ lúc nào nếu mất uy tín; ngược lại, trong Nhà nước quân chủ chuyên chế, quyền lực lại được cha truyền con nối suốt đời.",
+      "C": "Trong các Nhà nước bóc lột (chủ nô, phong kiến), quyền lực Nhà nước không hề áp dụng bình đẳng cho mọi cư dân mà phân biệt đẳng cấp sâu sắc."
+    }
+  },
+  {
+    "prompt": "Vì sao trong tác phẩm nghiên cứu về nguồn gốc Nhà nước, các nhà kinh điển Mác – Lênin khẳng định hình thái Nhà nước A-ten là 'hình thức thuần túy và cổ điển nhất'?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vì Nhà nước A-ten là Nhà nước đầu tiên trên thế giới ban hành Hiến pháp thành văn và xóa bỏ hoàn toàn chế độ nô lệ."
+      },
+      {
+        "key": "B",
+        "text": "Vì Nhà nước A-ten nảy sinh trực tiếp và chủ yếu từ những đối kháng giai cấp phát triển ngay trong lòng xã hội thị tộc, không có sự can thiệp bạo lực từ bên ngoài."
+      },
+      {
+        "key": "C",
+        "text": "Vì Nhà nước A-ten hình thành thông qua cuộc đấu tranh của tầng lớp bình dân chống lại quý tộc La Mã xâm lược."
+      },
+      {
+        "key": "D",
+        "text": "Vì Nhà nước A-ten được xây dựng trên cơ sở mô hình công xã nông thôn phương Đông kết hợp với chế độ dân chủ trực tiếp."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Phăng-ghen đánh giá A-ten là hình thức thuần túy nhất vì Nhà nước ra đời trực tiếp từ sự phát triển nội tại của kinh tế hàng hóa, sự phân hóa giai cấp (chủ nô và nô lệ, quý tộc và bình dân) ngay bên trong xã hội thị tộc mà không có yếu tố ngoại xâm hay xung đột sắc tộc từ bên ngoài tác động vào như ở La Mã hay Giéc-manh.",
+    "optionExplanations": {
+      "A": "Nhà nước A-ten cổ đại là một Nhà nước chiếm hữu nô lệ điển hình, không hề xóa bỏ chế độ nô lệ và cũng không có Hiến pháp thành văn theo nghĩa hiện đại.",
+      "C": "Cuộc đấu tranh của bình dân chống quý tộc diễn ra trong nội bộ xã hội La Mã hoặc A-ten, không phải chống lại quý tộc La Mã xâm lược để lập ra Nhà nước A-ten.",
+      "D": "Mô hình công xã nông thôn gắn với trị thủy và chống ngoại xâm là đặc điểm hình thành Nhà nước phương Đông cổ đại, không phải trường hợp A-ten."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là đúng nhất khi phân tích mối quan hệ giữa tính giai cấp và tính xã hội trong bản chất của Nhà nước?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tính giai cấp và tính xã hội tồn tại song song, độc lập với nhau; tùy từng thời kỳ mà Nhà nước có thể chỉ mang tính giai cấp hoặc chỉ mang tính xã hội."
+      },
+      {
+        "key": "B",
+        "text": "Tính xã hội chỉ xuất hiện ở Nhà nước xã hội chủ nghĩa và Nhà nước tư sản hiện đại, còn Nhà nước chủ nô và phong kiến chỉ có tính giai cấp thuần túy."
+      },
+      {
+        "key": "C",
+        "text": "Bất kỳ Nhà nước nào cũng là sự thống nhất biện chứng giữa tính giai cấp và tính xã hội, trong đó hai thuộc tính này tác động qua lại và không thể tách rời tuyệt đối."
+      },
+      {
+        "key": "D",
+        "text": "Khi Nhà nước thực hiện các công trình phúc lợi công cộng cho toàn dân thì lúc đó bản chất giai cấp của Nhà nước đã bị xóa bỏ hoàn toàn."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Bản chất Nhà nước luôn bao gồm hai thuộc tính cơ bản là tính giai cấp và tính xã hội, thống nhất biện chứng với nhau. Không có Nhà nước nào chỉ có tính giai cấp thuần túy (vì không thể cai trị nếu xã hội sụp đổ) và cũng không có Nhà nước nào chỉ có tính xã hội thuần túy (vì Nhà nước luôn là công cụ của giai cấp thống trị).",
+    "optionExplanations": {
+      "A": "Hai thuộc tính này không tồn tại độc lập hay triệt tiêu nhau hoàn toàn; ngay cả trong cùng một hoạt động quản lý của Nhà nước, cả hai tính chất thường đan xen vào nhau.",
+      "B": "Ngay từ Nhà nước chủ nô và phong kiến cổ đại, Nhà nước vẫn phải thực hiện chức năng xã hội như trị thủy, bảo vệ trật tự an ninh chung, xây dựng đường sá để duy trì sự tồn tại của cộng đồng.",
+      "D": "Việc thực hiện phúc lợi công cộng thể hiện tính xã hội nhưng vẫn phục vụ mục tiêu ổn định trật tự để bảo vệ địa vị và lợi ích lâu dài của giai cấp cầm quyền."
+    }
+  },
+  {
+    "prompt": "Tại sao một Nhà nước của giai cấp bóc lột (như Nhà nước chủ nô hoặc Nhà nước phong kiến) dù đàn áp rất khốc liệt giai cấp bị trị nhưng vẫn bắt buộc phải thực hiện các hoạt động mang tính xã hội?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vì pháp luật quốc tế thời cổ đại và trung đại quy định nghĩa vụ nhân đạo bắt buộc đối với mọi quốc gia có chủ quyền."
+      },
+      {
+        "key": "B",
+        "text": "Vì bộ máy Nhà nước khi đó hoàn toàn tách rời khỏi giai cấp bóc lột và hoạt động như một tổ chức từ thiện trung lập."
+      },
+      {
+        "key": "C",
+        "text": "Vì giai cấp thống trị muốn tự nguyện từ bỏ đặc quyền kinh tế để chia sẻ bình đẳng thành quả lao động với tầng lớp nô lệ và nông dân."
+      },
+      {
+        "key": "D",
+        "text": "Vì nếu không duy trì điều kiện sống tối thiểu và trật tự chung cho toàn xã hội thì nền tảng sản xuất vật chất sẽ sụp đổ, kéo theo sự diệt vong của chính giai cấp thống trị."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Giai cấp thống trị chỉ có thể duy trì sự thống trị và khai thác giá trị thặng dư khi xã hội nói chung còn tồn tại và vận hành ổn định. Do đó, Nhà nước buộc phải giải quyết các công việc chung (chống thiên tai, làm thủy lợi, giữ gìn an ninh trật tự, phòng chống dịch bệnh) nhằm bảo vệ chính cơ sở tồn tại của giai cấp cầm quyền.",
+    "optionExplanations": {
+      "A": "Thời cổ đại và trung đại chưa tồn tại hệ thống pháp luật quốc tế hiện đại về quyền con người hay nghĩa vụ nhân đạo bắt buộc như ngày nay.",
+      "B": "Nhà nước không phải tổ chức trung lập đứng ngoài giai cấp, mà là bộ máy quyền lực do giai cấp thống trị nắm giữ để bảo vệ lợi ích của mình.",
+      "C": "Giai cấp bóc lột không bao giờ tự nguyện từ bỏ đặc quyền kinh tế; các nhượng bộ mang tính xã hội chỉ là giải pháp tình thế hoặc điều kiện duy trì sự ổn định."
+    }
+  },
+  {
+    "prompt": "Trong lý luận về bản chất Nhà nước, nhận định nào sau đây là duy nhất sai?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mức độ thể hiện giữa tính giai cấp và tính xã hội của Nhà nước là bất biến, giữ nguyên tỷ lệ trong mọi kiểu Nhà nước và mọi giai đoạn lịch sử."
+      },
+      {
+        "key": "B",
+        "text": "Tính giai cấp của Nhà nước thể hiện ở sự thống trị về mặt kinh tế, chính trị và tư tưởng của giai cấp cầm quyền."
+      },
+      {
+        "key": "C",
+        "text": "Nhà nước là một bộ máy trấn áp đặc biệt của giai cấp này đối với giai cấp khác, đồng thời là tổ chức quản lý các công việc chung của xã hội."
+      },
+      {
+        "key": "D",
+        "text": "Sự thống trị về kinh tế giữ vai trò quyết định đối với sự thống trị về chính trị và tư tưởng của giai cấp cầm quyền."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Mức độ và tỷ trọng thể hiện giữa tính giai cấp và tính xã hội không hề bất biến mà thay đổi tùy thuộc vào kiểu Nhà nước, tương quan lực lượng giai cấp, trình độ phát triển kinh tế – xã hội và bối cảnh lịch sử cụ thể (ví dụ trong Nhà nước pháp quyền hiện đại, tính xã hội ngày càng mở rộng).",
+    "optionExplanations": {
+      "B": "Đây là nội dung hoàn toàn chính xác về ba phương diện thể hiện quyền lực thống trị giai cấp của Nhà nước.",
+      "C": "Nhận định này khái quát đúng hai mặt bản chất giai cấp và bản chất xã hội của Nhà nước theo quan điểm khoa học pháp lý.",
+      "D": "Theo chủ nghĩa duy vật lịch sử, giai cấp nắm giữ tư liệu sản xuất chủ yếu (thống trị kinh tế) sẽ nắm quyền lực Nhà nước (thống trị chính trị) và chi phối hệ tư tưởng."
+    }
+  },
+  {
+    "prompt": "Chính phủ một quốc gia tư bản phát triển ban hành chính sách đánh thuế thu nhập lũy tiến cao đối với giới siêu giàu để tài trợ cho hệ thống bảo hiểm y tế toàn dân và trợ cấp thất nghiệp. Dưới góc độ lý luận về bản chất Nhà nước, hiện tượng này được lý giải như thế nào là chính xác nhất?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nhà nước tư sản này đã chuyển hóa hoàn toàn thành Nhà nước phi giai cấp, đứng trên lợi ích của cả giai cấp tư sản và giai cấp công nhân."
+      },
+      {
+        "key": "B",
+        "text": "Đây là sự mở rộng tính xã hội của Nhà nước nhằm xoa dịu mâu thuẫn giai cấp và tái sản xuất sức lao động, qua đó bảo vệ sự tồn tại ổn định của chế độ tư bản."
+      },
+      {
+        "key": "C",
+        "text": "Giai cấp tư sản đã mất quyền kiểm soát đối với bộ máy Nhà nước và bị giai cấp công nhân áp đặt ý chí thông qua Quốc hội."
+      },
+      {
+        "key": "D",
+        "text": "Chính sách phúc lợi xã hội chứng minh rằng bản chất Nhà nước chỉ phụ thuộc vào đạo đức của người đứng đầu Chính phủ chứ không phụ thuộc vào cơ sở kinh tế."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Trong bối cảnh hiện đại, Nhà nước tư sản mở rộng các chính sách phúc lợi công cộng để thể hiện rõ nét tính xã hội. Tuy nhiên, xét về bản chất sâu xa, đây vẫn là sự điều tiết cần thiết để hạn chế xung đột xã hội, duy trì nguồn nhân lực chất lượng và bảo đảm trật tự cho sự phát triển bền vững của chủ nghĩa tư bản.",
+    "optionExplanations": {
+      "A": "Không tồn tại Nhà nước phi giai cấp; chính sách phúc lợi không làm mất đi quyền sở hữu tư nhân tư bản chủ nghĩa về tư liệu sản xuất chủ yếu.",
+      "C": "Việc đánh thuế lũy tiến và trợ cấp nằm trong giới hạn chấp nhận được của hệ thống tư bản, không đồng nghĩa với việc giai cấp công nhân đã giành được chính quyền.",
+      "D": "Các chính sách an sinh xã hội bắt nguồn từ yêu cầu khách quan của nền kinh tế phát triển và áp lực đấu tranh của người lao động, không phải chỉ từ đạo đức cá nhân."
+    }
+  },
+  {
+    "prompt": "Khi phân tích tính giai cấp của Nhà nước, một doanh nghiệp tư nhân lớn có quyền lực kinh tế chi phối toàn bộ thị trường lao động địa phương nhưng lại không được coi là mang 'quyền lực chính trị của Nhà nước'. Điểm phân biệt cốt lõi về mặt bản chất ở đây là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Doanh nghiệp không có lực lượng bảo vệ riêng để giữ gìn an ninh trật tự trong khuôn viên nhà máy của mình."
+      },
+      {
+        "key": "B",
+        "text": "Doanh nghiệp chỉ hoạt động vì mục tiêu lợi nhuận, còn Nhà nước không bao giờ được phép tham gia vào các hoạt động kinh tế."
+      },
+      {
+        "key": "C",
+        "text": "Doanh nghiệp không có trụ sở cố định và không có bộ máy quản lý hành chính theo cấp bậc từ trên xuống dưới."
+      },
+      {
+        "key": "D",
+        "text": "Quyền lực kinh tế của doanh nghiệp chỉ tạo ra sự phụ thuộc trong quan hệ dân sự – lao động tự nguyện, chưa phải quyền lực công cộng có khả năng áp đặt ý chí bắt buộc chung lên toàn xã hội bằng pháp luật."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Giai cấp thống trị nắm quyền lực kinh tế nhưng để biến ý chí giai cấp thành ý chí chung của cả xã hội, họ phải thông qua bộ máy Nhà nước. Doanh nghiệp chỉ có quyền quản lý nội bộ đối với người lao động trên cơ sở hợp đồng, không có quyền ban hành pháp luật hay áp đặt cưỡng chế công quyền lên mọi công dân trên lãnh thổ.",
+    "optionExplanations": {
+      "A": "Nhiều tập đoàn kinh tế lớn vẫn thuê lực lượng bảo vệ hợp pháp trong phạm vi tài sản của mình, nhưng lực lượng này không phải quyền lực công cộng của Nhà nước.",
+      "B": "Nhà nước vẫn có thể tham gia điều tiết hoặc đầu tư kinh tế (như doanh nghiệp nhà nước) để phục vụ mục tiêu công cộng hoặc định hướng phát triển.",
+      "C": "Các tập đoàn lớn đều có trụ sở cố định và bộ máy quản trị phân cấp rất chặt chẽ, nên đây không phải điểm phân biệt bản chất."
+    }
+  },
+  {
+    "prompt": "Trong bản chất của Nhà nước xã hội chủ nghĩa Việt Nam, sự thống nhất giữa tính giai cấp và tính xã hội được thể hiện ở đặc điểm nào mang tính bước ngoặt so với các kiểu Nhà nước bóc lột trước đây?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tính giai cấp bị triệt tiêu hoàn toàn ngay sau khi cách mạng thành công để chỉ còn lại tính xã hội thuần túy."
+      },
+      {
+        "key": "B",
+        "text": "Nhà nước từ bỏ hoàn toàn chức năng trấn áp tội phạm và bảo vệ an ninh quốc gia để tập trung vào giáo dục."
+      },
+      {
+        "key": "C",
+        "text": "Lợi ích của giai cấp công nhân thống nhất căn bản với lợi ích của nhân dân lao động và toàn dân tộc, làm cho tính giai cấp và tính xã hội hòa quyện chặt chẽ nhất."
+      },
+      {
+        "key": "D",
+        "text": "Mọi quyết định quản lý của Nhà nước đều được thông qua bằng trưng cầu ý dân trực tiếp thay cho hoạt động của Quốc hội."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Ở các kiểu Nhà nước bóc lột, lợi ích của giai cấp thống trị đối kháng với lợi ích của đa số nhân dân lao động. Ngược lại, trong Nhà nước xã hội chủ nghĩa, giai cấp công nhân cùng nhân dân lao động là đại đa số trong xã hội và có mục tiêu chung là xóa bỏ áp bức bóc lột, nên tính giai cấp và tính nhân dân, tính xã hội thống nhất sâu sắc với nhau.",
+    "optionExplanations": {
+      "A": "Nhà nước xã hội chủ nghĩa vẫn mang bản chất giai cấp công nhân, không phải Nhà nước phi giai cấp; tính giai cấp chỉ tiêu vong cùng với sự tiêu vong của Nhà nước.",
+      "B": "Nhà nước xã hội chủ nghĩa vẫn phải sử dụng chức năng trấn áp đối với các hành vi xâm phạm an ninh quốc gia, trật tự an toàn xã hội và quyền lợi của nhân dân.",
+      "D": "Quốc hội vẫn là cơ quan đại biểu cao nhất của nhân dân thực hiện quyền lập pháp; trưng cầu ý dân chỉ áp dụng đối với những vấn đề trọng đại theo luật định."
+    }
+  },
+  {
+    "prompt": "Phân biệt 'tính giai cấp' và 'tính xã hội' của Nhà nước trong tình huống sau: Cơ quan có thẩm quyền ban hành lệnh phong tỏa khẩn cấp một khu vực dân cư để dập tắt dịch bệnh truyền nhiễm nguy hiểm và đồng thời xử phạt nghiêm khắc các hành vi tung tin giả gây hoang mang dư luận. Khẳng định nào sau đây là chính xác nhất?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hoạt động này thể hiện trực tiếp tính xã hội trong việc bảo vệ sức khỏe cộng đồng, đồng thời gắn liền với tính giai cấp thông qua việc duy trì trật tự pháp lý và uy tín của bộ máy cầm quyền."
+      },
+      {
+        "key": "B",
+        "text": "Cả hai biện pháp đều chỉ thể hiện tính giai cấp vì sử dụng đến quyền lực cưỡng chế của cơ quan hành chính."
+      },
+      {
+        "key": "C",
+        "text": "Lệnh phong tỏa chỉ mang tính xã hội, còn việc xử phạt người tung tin giả chỉ mang tính giai cấp."
+      },
+      {
+        "key": "D",
+        "text": "Đây là hoạt động thuần túy mang tính chuyên môn y tế, hoàn toàn không liên quan đến bản chất chính trị – pháp lý của Nhà nước."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Trong thực tiễn hoạt động của Nhà nước, tính xã hội và tính giai cấp thường lồng ghép vào nhau. Bảo vệ tính mạng, sức khỏe nhân dân trước dịch bệnh là biểu hiện rõ nét của tính xã hội; nhưng cách thức tổ chức thực hiện bằng mệnh lệnh hành chính, chế tài xử phạt và bảo vệ ổn định xã hội cũng góp phần củng cố trật tự chính trị của Nhà nước.",
+    "optionExplanations": {
+      "B": "Việc sử dụng quyền lực cưỡng chế không đồng nghĩa với việc mất đi tính xã hội; cưỡng chế có thể được dùng để bảo vệ lợi ích chung của cả cộng đồng.",
+      "C": "Không thể tách rời cơ học như vậy vì xử phạt tin giả cũng nhằm bảo vệ công tác phòng dịch cho cộng đồng, và lệnh phong tỏa cũng thể hiện quyền uy công quyền.",
+      "D": "Việc ban hành lệnh phong tỏa hạn chế quyền tự do đi lại và áp dụng chế tài pháp lý là hoạt động mang đậm tính quyền lực Nhà nước, không phải chuyên môn y tế đơn thuần."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là duy nhất đúng về đặc trưng 'Nhà nước thiết lập quyền lực công cộng đặc biệt'?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quyền lực này hoàn toàn hòa nhập với toàn thể dân cư và không cần đến tầng lớp người chuyên làm nhiệm vụ quản lý."
+      },
+      {
+        "key": "B",
+        "text": "Quyền lực này chỉ có hiệu lực thi hành đối với những công dân tự nguyện đăng ký gia nhập tổ chức Nhà nước."
+      },
+      {
+        "key": "C",
+        "text": "Quyền lực này chỉ thuộc về lực lượng quân đội và công an, không bao gồm quyền lực của các cơ quan lập pháp và hành chính."
+      },
+      {
+        "key": "D",
+        "text": "Quyền lực này tách rời khỏi xã hội, không còn hòa nhập trực tiếp với dân cư như trong thị tộc và sử dụng bộ máy cưỡng chế chuyên nghiệp."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Đặc trưng đầu tiên của Nhà nước là thiết lập quyền lực công cộng đặc biệt: quyền lực này không còn hòa nhập với dân cư như tổ chức vũ trang tự vệ trong thị tộc mà tách ra thành một bộ máy riêng gồm đội ngũ công chức chuyên nghiệp cùng các công cụ bạo lực vật chất (quân đội, cảnh sát, tòa án, nhà tù) để quản lý và cưỡng chế.",
+    "optionExplanations": {
+      "A": "Quyền lực hòa nhập với dân cư và không có tầng lớp quản lý chuyên nghiệp là đặc điểm của quyền lực xã hội trong chế độ cộng sản nguyên thủy.",
+      "B": "Quyền lực Nhà nước có tính bắt buộc chung đối với mọi cá nhân, tổ chức trong phạm vi lãnh thổ, không phụ thuộc vào sự tự nguyện gia nhập như hội đoàn.",
+      "C": "Quyền lực công cộng đặc biệt của Nhà nước bao gồm toàn bộ hệ thống cơ quan từ lập pháp, hành pháp đến tư pháp và lực lượng vũ trang, không chỉ riêng quân đội hay công an."
+    }
+  },
+  {
+    "prompt": "Một công dân mang quốc tịch của quốc gia A phạm tội trộm cắp tài sản khi đang đi du lịch tại quốc gia B. Cảnh sát quốc gia B tiến hành bắt giữ và tòa án quốc gia B xét xử người này theo pháp luật hình sự của quốc gia B. Tình huống này minh họa trực tiếp cho sự kết hợp của những đặc trưng nào của Nhà nước?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phân chia dân cư theo lãnh thổ và quyền thu thuế bắt buộc."
+      },
+      {
+        "key": "B",
+        "text": "Phân chia dân cư theo lãnh thổ và ban hành pháp luật có hiệu lực bắt buộc chung trên phạm vi lãnh thổ."
+      },
+      {
+        "key": "C",
+        "text": "Quyền lực dựa trên quan hệ huyết thống và quy định tập quán bộ lạc."
+      },
+      {
+        "key": "D",
+        "text": "Quyền ban hành điều lệ nội bộ và kết nạp hội viên tự nguyện."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Nhà nước phân chia và quản lý dân cư theo đơn vị hành chính – lãnh thổ chứ không theo huyết thống. Mọi cá nhân hiện diện trên lãnh thổ quốc gia B (dù là công dân nước ngoài) đều phải tuân thủ pháp luật của quốc gia B và chịu sự tài phán của quyền lực công cộng đặc biệt thuộc quốc gia B (trừ trường hợp hưởng quyền miễn trừ ngoại giao).",
+    "optionExplanations": {
+      "A": "Tình huống trên liên quan đến việc bắt giữ và xét xử hành vi phạm tội hình sự, không đề cập đến nghĩa vụ nộp thuế vào ngân sách.",
+      "C": "Quản lý theo huyết thống và tập quán bộ lạc là đặc điểm của tổ chức thị tộc thời nguyên thủy, trái ngược hoàn toàn với nguyên tắc lãnh thổ của Nhà nước.",
+      "D": "Điều lệ nội bộ và kết nạp hội viên tự nguyện là đặc điểm của tổ chức chính trị – xã hội hoặc hội nghề nghiệp, không phải đặc trưng của Nhà nước."
+    }
+  },
+  {
+    "prompt": "Khi so sánh giữa Nhà nước và một tổ chức chính trị – xã hội (như Công đoàn hoặc Đoàn Thanh niên), nhận định nào sau đây là duy nhất sai?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nhà nước có quyền ban hành pháp luật mang tính bắt buộc chung cho toàn xã hội, còn tổ chức chính trị – xã hội chỉ ban hành điều lệ áp dụng cho hội viên của mình."
+      },
+      {
+        "key": "B",
+        "text": "Nhà nước quy định và thực hiện thu thuế bắt buộc, còn tổ chức chính trị – xã hội duy trì hoạt động chủ yếu từ hội phí tự nguyện và các nguồn tài trợ hợp pháp."
+      },
+      {
+        "key": "C",
+        "text": "Cả Nhà nước và tổ chức chính trị – xã hội đều có chủ quyền quốc gia độc lập để đại diện cho toàn thể dân tộc trong quan hệ đối ngoại với các nước khác."
+      },
+      {
+        "key": "D",
+        "text": "Nhà nước quản lý dân cư theo đơn vị hành chính – lãnh thổ, còn tổ chức chính trị – xã hội tập hợp thành viên theo nghề nghiệp, độ tuổi hoặc mục đích chính trị."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Chủ quyền quốc gia là đặc trưng riêng có và độc quyền của Nhà nước, thể hiện quyền tối cao trong đối nội và độc lập trong đối ngoại. Các tổ chức chính trị – xã hội không có chủ quyền quốc gia và không thể thay mặt quốc gia ký kết điều ước quốc tế nhân danh Nhà nước.",
+    "optionExplanations": {
+      "A": "Phân biệt giữa pháp luật (bắt buộc chung) và điều lệ (bắt buộc nội bộ hội viên) là điểm khác biệt hoàn toàn chính xác giữa Nhà nước và tổ chức xã hội.",
+      "B": "Quyền thu thuế cưỡng chế là đặc quyền duy nhất của Nhà nước; hội phí của các tổ chức xã hội không mang tính chất thuế công quyền.",
+      "D": "Nhà nước quản lý theo địa bàn lãnh thổ, trong khi tổ chức chính trị – xã hội liên kết thành viên theo dấu hiệu nghề nghiệp, lứa tuổi, giới tính hoặc lý tưởng."
+    }
+  },
+  {
+    "prompt": "Một hiệp hội nghề nghiệp quy định trong điều lệ: 'Tất cả hội viên phải đóng hội phí hàng năm đúng hạn; nếu không đóng sẽ bị khai trừ khỏi hiệp hội'. Biện pháp thu hội phí này khác với việc Nhà nước thu thuế ở điểm căn bản nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hội phí dựa trên sự tự nguyện gia nhập tổ chức và chế tài cao nhất chỉ là kỷ luật nội bộ, còn thuế mang tính bắt buộc đối với toàn xã hội và được bảo đảm bằng cưỡng chế Nhà nước."
+      },
+      {
+        "key": "B",
+        "text": "Hội phí được thu bằng tiền mặt, còn thuế của Nhà nước chỉ được thu bằng hiện vật."
+      },
+      {
+        "key": "C",
+        "text": "Hội phí được dùng để trả lương cho nhân viên hiệp hội, còn thuế của Nhà nước không bao giờ được dùng để trả lương cho cán bộ, công chức."
+      },
+      {
+        "key": "D",
+        "text": "Hiệp hội không có bộ máy kế toán thu chi minh bạch như cơ quan thuế của Nhà nước."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Thuế là khoản đóng góp bắt buộc theo quy định pháp luật của Nhà nước đối với cá nhân, tổ chức có nghĩa vụ, không phụ thuộc vào việc họ có muốn hay không và được bảo đảm bằng các biện pháp cưỡng chế hành chính hoặc hình sự. Trong khi đó, hội phí chỉ phát sinh khi cá nhân tự nguyện tham gia hội và chế tài chỉ giới hạn trong khuôn khổ điều lệ hội.",
+    "optionExplanations": {
+      "B": "Thuế hiện đại được thu chủ yếu bằng tiền, không phải bằng hiện vật; đây không phải điểm phân biệt đúng.",
+      "C": "Ngược lại, một trong những mục đích quan trọng của thuế là tạo nguồn ngân sách để nuôi sống bộ máy Nhà nước, bao gồm trả lương cho cán bộ, công chức.",
+      "D": "Các hiệp hội hợp pháp vẫn phải có bộ máy kế toán và kiểm toán minh bạch theo quy định pháp luật; đây không phải tiêu chí bản chất."
+    }
+  },
+  {
+    "prompt": "Công ty cổ phần Z có hàng chục nghìn nhân viên làm việc tại nhiều tỉnh thành, có lực lượng bảo vệ chuyên nghiệp, ban hành nội quy lao động rất chặt chẽ và trích lập các quỹ phúc lợi nội bộ. Dù có quy mô lớn như vậy, vì sao Công ty cổ phần Z vẫn không phải là một Nhà nước?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vì Công ty cổ phần Z chưa được Liên Hợp Quốc công nhận tư cách thành viên."
+      },
+      {
+        "key": "B",
+        "text": "Vì Công ty cổ phần Z không có trụ sở chính đặt tại thủ đô của quốc gia."
+      },
+      {
+        "key": "C",
+        "text": "Vì nhân viên của Công ty cổ phần Z không có mối quan hệ huyết thống với nhau."
+      },
+      {
+        "key": "D",
+        "text": "Vì Công ty cổ phần Z thiếu các đặc trưng cốt lõi của Nhà nước như chủ quyền quốc gia, quyền lực công cộng tối cao đối với toàn dân cư trên lãnh thổ, quyền ban hành pháp luật và quyền thu thuế."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Một doanh nghiệp dù có quy mô lớn đến đâu cũng chỉ là một pháp nhân hoạt động trong khuôn khổ pháp luật của Nhà nước. Doanh nghiệp không có chủ quyền quốc gia, nội quy lao động không phải là pháp luật bắt buộc chung cho mọi công dân, lực lượng bảo vệ không phải quân đội hay cảnh sát công quyền, và quỹ nội bộ không phải là thuế.",
+    "optionExplanations": {
+      "A": "Sự công nhận của Liên Hợp Quốc không phải là yếu tố tạo nên bản chất của Nhà nước (có những quốc gia tồn tại trước khi Liên Hợp Quốc ra đời); doanh nghiệp không thể trở thành Nhà nước dù được công nhận hay không.",
+      "B": "Vị trí đặt trụ sở không quyết định tư cách Nhà nước; một công ty đặt trụ sở tại thủ đô vẫn chỉ là doanh nghiệp.",
+      "C": "Nhà nước cũng quản lý dân cư theo lãnh thổ chứ không theo huyết thống, nên việc nhân viên không có quan hệ huyết thống không phải lý do phân biệt."
+    }
+  },
+  {
+    "prompt": "Trong một quốc gia liên bang, các bang thành viên có Hiến pháp riêng, cơ quan lập pháp riêng và tòa án riêng. Tuy nhiên, xét trên bình diện luật quốc tế và lý luận về đặc trưng Nhà nước, vì sao các bang thành viên này không có chủ quyền quốc gia đầy đủ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vì các bang thành viên không được phép tổ chức lực lượng cảnh sát địa phương."
+      },
+      {
+        "key": "B",
+        "text": "Vì chủ quyền quốc gia tối cao và đại diện duy nhất trong quan hệ đối ngoại độc lập thuộc về Nhà nước liên bang, các bang vẫn phải phục tùng Hiến pháp liên bang."
+      },
+      {
+        "key": "C",
+        "text": "Vì các bang thành viên không được phép thu bất kỳ loại thuế địa phương nào từ người dân."
+      },
+      {
+        "key": "D",
+        "text": "Vì dân cư của các bang thành viên được phân chia theo dòng họ và bộ lạc thay vì lãnh thổ."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Chủ quyền quốc gia mang tính tối cao và không thể chia cắt hoàn toàn ở cấp độ quốc tế. Trong Nhà nước liên bang, dù các bang có quyền tự trị rộng rãi về đối nội, nhưng quyền lực tối cao về quốc phòng, ngoại giao, tiền tệ và tính tối thượng của Hiến pháp thuộc về Nhà nước liên bang; chỉ Nhà nước liên bang mới có chủ quyền quốc gia trọn vẹn.",
+    "optionExplanations": {
+      "A": "Các bang trong Nhà nước liên bang vẫn thường có lực lượng cảnh sát bang để giữ gìn trật tự nội bộ tại địa phương.",
+      "C": "Các bang thành viên trong mô hình liên bang vẫn có thẩm quyền thu một số loại thuế bang theo phân cấp ngân sách.",
+      "D": "Các bang thành viên đều phân chia dân cư theo ranh giới địa lý – hành chính rõ ràng, không phải theo dòng họ."
+    }
+  },
+  {
+    "prompt": "Quốc gia X ban hành một đạo luật quy định mọi tàu thuyền nước ngoài đi qua vùng biển thuộc chủ quyền của quốc gia X phải tuân thủ quy trình kiểm tra an ninh hàng hải. Hành động này thể hiện trực tiếp những đặc trưng nào của Nhà nước?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đặc trưng thu thuế bắt buộc và đặc trưng quản lý theo huyết thống."
+      },
+      {
+        "key": "B",
+        "text": "Đặc trưng liên minh tự nguyện giữa các doanh nghiệp vận tải biển."
+      },
+      {
+        "key": "C",
+        "text": "Đặc trưng chủ quyền quốc gia và đặc trưng ban hành pháp luật có hiệu lực bắt buộc chung trên phạm vi lãnh thổ."
+      },
+      {
+        "key": "D",
+        "text": "Đặc trưng thỏa thuận dân sự bình đẳng giữa quốc gia X và chủ tàu nước ngoài."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Việc quy định chế độ pháp lý đối với vùng biển thuộc chủ quyền thể hiện quyền tối cao của Nhà nước đối với lãnh thổ quốc gia (chủ quyền quốc gia), đồng thời được thực hiện thông qua công cụ đặc thù là ban hành pháp luật mang tính bắt buộc chung đối với mọi chủ thể hiện diện trong phạm vi lãnh thổ đó.",
+    "optionExplanations": {
+      "A": "Kiểm tra an ninh hàng hải không phải là hoạt động thu thuế, và Nhà nước không quản lý tàu thuyền theo huyết thống.",
+      "B": "Đây là mệnh lệnh đơn phương mang tính quyền lực công của Nhà nước, không phải sự thỏa thuận tự nguyện của hiệp hội doanh nghiệp.",
+      "D": "Quan hệ giữa cơ quan công quyền kiểm tra an ninh và tàu thuyền là quan hệ quản lý hành chính bất bình đẳng về ý chí, không phải thỏa thuận dân sự bình đẳng."
+    }
+  },
+  {
+    "prompt": "Giả sử một nhóm cư dân sinh sống trên một hòn đảo biệt lập tự bầu ra một hội đồng tự quản, tự đặt ra quy tắc sinh hoạt chung và quyên góp lương thực tự nguyện để giúp đỡ người già yếu. Nhóm cư dân này chưa được coi là một Nhà nước hoàn chỉnh chủ yếu vì lý do nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vì chưa hình thành bộ máy quyền lực công cộng đặc biệt tách rời dân cư để cưỡng chế, chưa có hệ thống pháp luật mang tính bắt buộc chung và chưa có cơ chế thu thuế bắt buộc."
+      },
+      {
+        "key": "B",
+        "text": "Vì quy mô dân số trên hòn đảo quá ít so với các quốc gia khác trên thế giới."
+      },
+      {
+        "key": "C",
+        "text": "Vì hội đồng tự quản được thành lập thông qua bầu cử chứ không phải cha truyền con nối."
+      },
+      {
+        "key": "D",
+        "text": "Vì nhóm cư dân này chưa sử dụng tiền tệ hiện đại trong giao dịch hàng ngày."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Tổ chức tự quản dựa trên quy tắc sinh hoạt tự nguyện và quyên góp thiện nguyện tương đồng với mô hình quản lý cộng đồng xã hội, thiếu vắng các dấu hiệu cốt lõi của Nhà nước như bộ máy cưỡng chế chuyên nghiệp tách rời dân cư, pháp luật được bảo đảm thi hành bằng quyền lực công và nghĩa vụ thuế bắt buộc.",
+    "optionExplanations": {
+      "B": "Lý luận về Nhà nước không quy định một con số dân số tối thiểu cố định để phân biệt Nhà nước với tổ chức tiền Nhà nước; có những quốc gia có dân số rất nhỏ.",
+      "C": "Hình thức bầu cử không làm mất tư cách Nhà nước; ngược lại nhiều Nhà nước hiện đại được tổ chức theo nguyên tắc bầu cử dân chủ.",
+      "D": "Việc sử dụng tiền tệ hiện đại không nằm trong năm đặc trưng cơ bản để xác định sự tồn tại của một Nhà nước."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là đúng nhất khi phân tích mối quan hệ giữa chức năng đối nội và chức năng đối ngoại của Nhà nước?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chức năng đối ngoại giữ vai trò quyết định đối với chức năng đối nội vì bối cảnh quốc tế luôn chi phối hoàn toàn tình hình trong nước."
+      },
+      {
+        "key": "B",
+        "text": "Trong thời kỳ toàn cầu hóa, chức năng đối nội đã bị thu hẹp hoàn toàn và nhường chỗ cho chức năng đối ngoại."
+      },
+      {
+        "key": "C",
+        "text": "Chức năng đối nội và chức năng đối ngoại hoàn toàn độc lập, không có sự tác động qua lại lẫn nhau trong quá trình hoạt động của Nhà nước."
+      },
+      {
+        "key": "D",
+        "text": "Chức năng đối nội giữ vai trò quyết định đối với chức năng đối ngoại; chức năng đối ngoại xuất phát từ chức năng đối nội và phục vụ trở lại cho việc thực hiện chức năng đối nội."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Chức năng đối nội là cơ sở, nền tảng quyết định phương hướng và mục tiêu của chức năng đối ngoại; một Nhà nước chỉ có thể đối ngoại vững mạnh khi tình hình kinh tế, chính trị, xã hội trong nước ổn định. Ngược lại, chức năng đối ngoại tạo môi trường hòa bình, thu hút nguồn lực bên ngoài để phục vụ đắc lực cho chức năng đối nội.",
+    "optionExplanations": {
+      "A": "Bối cảnh quốc tế có tác động lớn nhưng yếu tố nội tại bên trong quốc gia (chức năng đối nội) mới là nhân tố giữ vai trò quyết định.",
+      "B": "Toàn cầu hóa làm tăng cường hoạt động đối ngoại nhưng không làm mất đi vai trò trụ cột của chức năng đối nội như quản lý kinh tế, an ninh và an sinh xã hội.",
+      "C": "Hai chức năng này gắn bó mật thiết và tác động biện chứng lẫn nhau, đều hướng tới việc thực hiện mục tiêu và bản chất của Nhà nước."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là duy nhất sai về hình thức và phương pháp thực hiện chức năng của Nhà nước?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nhà nước thực hiện chức năng của mình thông qua ba hình thức pháp lý cơ bản là xây dựng pháp luật, tổ chức thực hiện pháp luật và bảo vệ pháp luật."
+      },
+      {
+        "key": "B",
+        "text": "Hai phương pháp cơ bản để thực hiện chức năng Nhà nước là phương pháp thuyết phục và phương pháp cưỡng chế."
+      },
+      {
+        "key": "C",
+        "text": "Phương pháp cưỡng chế chỉ được sử dụng trong chức năng đối ngoại, còn chức năng đối nội chỉ được phép sử dụng phương pháp thuyết phục."
+      },
+      {
+        "key": "D",
+        "text": "Trong Nhà nước pháp quyền hiện đại, phương pháp thuyết phục, giáo dục thường được ưu tiên áp dụng trước, nhưng phương pháp cưỡng chế vẫn là yếu tố không thể thiếu."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Phương pháp cưỡng chế và phương pháp thuyết phục đều được sử dụng linh hoạt trong cả chức năng đối nội lẫn chức năng đối ngoại. Ở mặt đối nội, Nhà nước vẫn phải dùng cưỡng chế đối với hành vi vi phạm pháp luật (xử phạt hành chính, truy cứu trách nhiệm hình sự) để giữ gìn kỷ cương.",
+    "optionExplanations": {
+      "A": "Xây dựng pháp luật, tổ chức thực hiện pháp luật và bảo vệ pháp luật chính là ba hình thức pháp lý cơ bản kinh điển để Nhà nước thực thi chức năng.",
+      "B": "Thuyết phục và cưỡng chế là hai phương pháp cơ bản song hành trong mọi hoạt động quản lý của Nhà nước.",
+      "D": "Xu hướng tiến bộ của Nhà nước hiện đại là đề cao thuyết phục, tuyên truyền pháp luật, kết hợp với cưỡng chế khi đối tượng cố tình không tuân thủ."
+    }
+  },
+  {
+    "prompt": "Chính phủ Việt Nam ký kết Hiệp định thương mại tự do thế hệ mới với Liên minh châu Âu nhằm mở rộng thị trường xuất khẩu cho hàng nông sản trong nước, qua đó tạo thêm việc làm và nâng cao thu nhập cho nông dân. Tình huống này phản ánh trực tiếp quy luật nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chức năng đối ngoại được thực hiện nhằm phục vụ cho mục tiêu phát triển của chức năng đối nội."
+      },
+      {
+        "key": "B",
+        "text": "Chức năng đối ngoại đã thay thế hoàn toàn vai trò điều hành kinh tế của chức năng đối nội."
+      },
+      {
+        "key": "C",
+        "text": "Nhà nước từ bỏ chủ quyền kinh tế quốc gia để nhường quyền quản lý nông nghiệp cho tổ chức quốc tế."
+      },
+      {
+        "key": "D",
+        "text": "Hoạt động đối ngoại của Nhà nước chỉ nhằm mục tiêu chính trị thuần túy mà không liên quan đến lợi ích kinh tế."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Việc đàm phán, ký kết hiệp định thương mại quốc tế là hoạt động thuộc chức năng đối ngoại (hợp tác kinh tế quốc tế). Tuy nhiên, mục đích cuối cùng của hoạt động này là thúc đẩy sản xuất trong nước, giải quyết việc làm và cải thiện đời sống nhân dân — tức là phục vụ trực tiếp cho chức năng đối nội.",
+    "optionExplanations": {
+      "B": "Hiệp định quốc tế chỉ tạo khung pháp lý mở cửa thị trường; việc tổ chức sản xuất, kiểm soát chất lượng và hỗ trợ nông dân vẫn thuộc chức năng đối nội.",
+      "C": "Ký kết hiệp định thương mại tự do là thực hiện chủ quyền quốc gia trên cơ sở bình đẳng và cùng có lợi, không phải từ bỏ chủ quyền.",
+      "D": "Hoạt động đối ngoại hiện đại gắn bó chặt chẽ với ngoại giao kinh tế nhằm phục vụ lợi ích phát triển kinh tế – xã hội trong nước."
+    }
+  },
+  {
+    "prompt": "Hoạt động nào sau đây của cơ quan Nhà nước được xếp vào nhóm chức năng đối nội?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cử lực lượng công binh tham gia lực lượng gìn giữ hòa bình của Liên Hợp Quốc tại châu Phi."
+      },
+      {
+        "key": "B",
+        "text": "Ban hành chính sách ưu đãi thuế để thu hút các tập đoàn công nghệ nước ngoài đầu tư xây dựng nhà máy tại các khu công nghiệp trong nước."
+      },
+      {
+        "key": "C",
+        "text": "Thiết lập quan hệ ngoại giao và mở đại sứ quán tại một quốc gia đối tác chiến lược."
+      },
+      {
+        "key": "D",
+        "text": "Đàm phán phân định ranh giới thềm lục địa và vùng đặc quyền kinh tế với quốc gia láng giềng."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Chức năng đối nội là những phương diện hoạt động chủ yếu của Nhà nước trong phạm vi nội bộ đất nước. Việc điều chỉnh chính sách thuế và quản lý các khu công nghiệp nhằm phát triển kinh tế trong nước thuộc chức năng đối nội (dù đối tượng thụ hưởng chính sách có bao gồm nhà đầu tư nước ngoài vào hoạt động trên lãnh thổ quốc gia).",
+    "optionExplanations": {
+      "A": "Tham gia lực lượng gìn giữ hòa bình quốc tế ở nước ngoài là biểu hiện điển hình của chức năng đối ngoại.",
+      "C": "Thiết lập quan hệ ngoại giao và mở cơ quan đại diện ở nước ngoài là hoạt động thuộc chức năng đối ngoại.",
+      "D": "Đàm phán phân định biên giới, vùng biển với quốc gia khác là hoạt động thuộc chức năng đối ngoại nhằm bảo vệ chủ quyền và hợp tác quốc tế."
+    }
+  },
+  {
+    "prompt": "Lực lượng Hải quân nhân dân Việt Nam tổ chức tuần tra, bảo vệ chủ quyền tại quần đảo Trường Sa và ngăn chặn tàu cá nước ngoài xâm phạm trái phép vùng biển thuộc chủ quyền Việt Nam. Hoạt động này thuộc chức năng nào của Nhà nước?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chức năng đối nội về quản lý tài nguyên môi trường biển."
+      },
+      {
+        "key": "B",
+        "text": "Chức năng tư pháp nhằm xét xử các tranh chấp dân sự trên biển."
+      },
+      {
+        "key": "C",
+        "text": "Chức năng xã hội thuần túy về cứu hộ cứu nạn hàng hải."
+      },
+      {
+        "key": "D",
+        "text": "Chức năng đối ngoại về bảo vệ Tổ quốc, bảo vệ vững chắc độc lập, chủ quyền và toàn vẹn lãnh thổ."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Theo lý luận Nhà nước và pháp luật, bảo vệ Tổ quốc, phòng thủ đất nước chống lại sự xâm phạm từ bên ngoài thuộc nhóm chức năng đối ngoại cơ bản của Nhà nước (dù hoạt động tuần tra diễn ra ngay trong vùng biển chủ quyền của quốc gia).",
+    "optionExplanations": {
+      "A": "Ngăn chặn tàu nước ngoài xâm phạm chủ quyền quốc gia mang tính chất quốc phòng và bảo vệ lãnh thổ trước yếu tố bên ngoài, không đơn thuần là quản lý môi trường nội địa.",
+      "B": "Lực lượng Hải quân thực hiện nhiệm vụ quốc phòng – an ninh trên biển, không phải cơ quan tòa án thực hiện chức năng tư pháp.",
+      "C": "Cứu hộ cứu nạn chỉ là một nhiệm vụ bổ trợ, mục tiêu cốt lõi của tuần tra hải quân là bảo vệ chủ quyền quốc gia."
+    }
+  },
+  {
+    "prompt": "Trong một hội thảo khoa học, có ý kiến cho rằng: 'Vì tình hình kinh tế trong nước đang gặp khó khăn và bất ổn xã hội gia tăng nên quốc gia K không thể duy trì vị thế đàm phán bình đẳng trên trường quốc tế'. Ý kiến này chứng minh trực tiếp luận điểm lý luận nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chức năng đối ngoại hoàn toàn không chịu sự chi phối của năng lực kinh tế và sự ổn định chính trị bên trong."
+      },
+      {
+        "key": "B",
+        "text": "Chức năng đối nội quyết định chức năng đối ngoại; sự yếu kém trong việc thực hiện chức năng đối nội sẽ làm suy giảm hiệu quả của chức năng đối ngoại."
+      },
+      {
+        "key": "C",
+        "text": "Quốc gia K cần xóa bỏ hoàn toàn chức năng đối ngoại để tập trung giải quyết khủng hoảng trong nước."
+      },
+      {
+        "key": "D",
+        "text": "Chức năng đối ngoại chỉ phụ thuộc vào số lượng cơ quan đại diện ngoại giao đặt ở nước ngoài."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Thực lực kinh tế và sự ổn định chính trị – xã hội bên trong (kết quả của chức năng đối nội) là điểm tựa quyết định sức mạnh và vị thế của một quốc gia trong quan hệ quốc tế (chức năng đối ngoại). Khi đối nội bất ổn, quốc gia dễ bị lệ thuộc và mất thế chủ động khi đối ngoại.",
+    "optionExplanations": {
+      "A": "Nhận định này trái ngược hoàn toàn với nội dung tình huống khi tình huống chỉ rõ bất ổn trong nước làm suy yếu vị thế đàm phán quốc tế.",
+      "C": "Không một quốc gia hiện đại nào có thể xóa bỏ hoàn toàn chức năng đối ngoại mà không tự cô lập và làm trầm trọng thêm khủng hoảng kinh tế.",
+      "D": "Vị thế ngoại giao phụ thuộc vào thực lực tổng hợp của quốc gia chứ không phụ thuộc vào số lượng đại sứ quán."
+    }
+  },
+  {
+    "prompt": "So sánh khái niệm 'Nhiệm vụ của Nhà nước' và 'Chức năng của Nhà nước', nhận định nào sau đây là chính xác nhất?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nhiệm vụ và chức năng là hai thuật ngữ đồng nhất tuyệt đối, có thể thay thế cho nhau trong mọi văn bản khoa học pháp lý."
+      },
+      {
+        "key": "B",
+        "text": "Chức năng của Nhà nước thay đổi liên tục theo từng năm tài chính, còn nhiệm vụ của Nhà nước là bất biến trong suốt lịch sử tồn tại của Nhà nước."
+      },
+      {
+        "key": "C",
+        "text": "Nhiệm vụ là những mục tiêu cụ thể mà Nhà nước cần giải quyết trong từng giai đoạn, còn chức năng là những phương diện hoạt động chủ yếu, thường xuyên nhằm thực hiện các nhiệm vụ đó."
+      },
+      {
+        "key": "D",
+        "text": "Nhiệm vụ chỉ áp dụng cho cơ quan hành chính, còn chức năng chỉ áp dụng cho cơ quan lập pháp và tòa án."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Nhiệm vụ của Nhà nước mang tính mục tiêu, chiến lược hoặc cấp bách đặt ra trong từng giai đoạn phát triển (ví dụ: nhiệm vụ chuyển đổi số, phòng chống dịch bệnh). Để hoàn thành các nhiệm vụ đó, Nhà nước phải triển khai các phương diện hoạt động cơ bản mang tính ổn định lâu dài gọi là chức năng của Nhà nước.",
+    "optionExplanations": {
+      "A": "Đây là hai khái niệm có quan hệ mật thiết nhưng không đồng nhất; nhiệm vụ trả lời câu hỏi 'làm gì để đạt mục tiêu gì', còn chức năng là 'các phương diện hoạt động cơ bản'.",
+      "B": "Nhận định này bị đảo ngược: chức năng mang tính ổn định tương đối lâu dài, trong khi nhiệm vụ có thể thay đổi linh hoạt theo từng thời kỳ cụ thể.",
+      "D": "Cả nhiệm vụ và chức năng của Nhà nước đều được thực hiện thông qua toàn bộ bộ máy Nhà nước từ lập pháp, hành pháp đến tư pháp."
+    }
+  }
+]

@@ -1,0 +1,842 @@
+[
+  {
+    "prompt": "Nhận định nào sau đây là ĐÚNG NHẤT về tính ý chí của quan hệ pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quan hệ pháp luật luôn thể hiện ý chí của Nhà nước và ý chí của các bên tham gia, trong đó ý chí của các bên luôn phải thống nhất với nhau trước khi quan hệ phát sinh."
+      },
+      {
+        "key": "B",
+        "text": "Quan hệ pháp luật luôn phản ánh ý chí của Nhà nước thông qua quy phạm pháp luật, đồng thời có thể phản ánh ý chí của các bên tham gia trong khuôn khổ pháp luật cho phép."
+      },
+      {
+        "key": "C",
+        "text": "Quan hệ pháp luật chỉ phản ánh ý chí của giai cấp thống trị và Nhà nước, hoàn toàn không phụ thuộc vào ý chí của cá nhân hay tổ chức tham gia."
+      },
+      {
+        "key": "D",
+        "text": "Trong mọi quan hệ pháp luật, ý chí của các bên tham gia giữ vai trò quyết định nội dung quyền và nghĩa vụ, còn Nhà nước chỉ đóng vai trò ghi nhận."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Quan hệ pháp luật phát sinh trên cơ sở quy phạm pháp luật nên luôn mang ý chí của Nhà nước. Tuy nhiên, tùy loại quan hệ pháp luật (như dân sự, lao động hay hành chính, hình sự) mà có thể có hoặc không có sự thỏa thuận ý chí của các bên tham gia trong giới hạn pháp luật.",
+    "optionExplanations": {
+      "A": "Trong các quan hệ pháp luật hành chính hoặc hình sự, quan hệ vẫn phát sinh theo ý chí đơn phương của cơ quan nhà nước có thẩm quyền mà không cần sự thống nhất ý chí của người vi phạm.",
+      "C": "Nhận định này phủ nhận hoàn toàn vai trò tự do thỏa thuận ý chí của các chủ thể trong những lĩnh vực như dân sự, thương mại hay lao động.",
+      "D": "Ý chí của các bên không thể vượt quá giới hạn pháp luật và trong nhiều quan hệ pháp luật công, nội dung quyền và nghĩa vụ do pháp luật ấn định trực tiếp."
+    }
+  },
+  {
+    "prompt": "Anh Minh và chị Lan yêu nhau được ba năm, dọn về sống chung như vợ chồng tại một căn hộ thuê nhưng chưa làm thủ tục đăng ký kết hôn. Giữa hai người phát sinh nhiều thỏa thuận về chi tiêu sinh hoạt hằng ngày. Dưới góc độ lý luận về quan hệ pháp luật, nhận định nào sau đây là chính xác?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quan hệ tình yêu và chung sống giữa anh Minh và chị Lan chỉ là quan hệ xã hội thông thường, không làm phát sinh quyền và nghĩa vụ pháp lý của vợ chồng."
+      },
+      {
+        "key": "B",
+        "text": "Quan hệ chung sống giữa anh Minh và chị Lan là quan hệ pháp luật hôn nhân và gia đình vì đã có sự tự nguyện và chung sống công khai."
+      },
+      {
+        "key": "C",
+        "text": "Quan hệ giữa anh Minh và chị Lan là quan hệ pháp luật dân sự đặc biệt, được Nhà nước bảo đảm thực hiện nghĩa vụ chung thủy và cấp dưỡng như vợ chồng."
+      },
+      {
+        "key": "D",
+        "text": "Mọi quan hệ xã hội tồn tại giữa hai công dân đã thành niên và có năng lực hành vi dân sự đầy đủ đều tự động trở thành quan hệ pháp luật."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo Luật Hôn nhân và Gia đình Việt Nam, nam nữ chung sống với nhau như vợ chồng mà không đăng ký kết hôn thì không làm phát sinh quyền, nghĩa vụ giữa vợ và chồng. Do đó, quan hệ tình cảm và chung sống này chỉ là quan hệ xã hội thông thường, chưa trở thành quan hệ pháp luật hôn nhân.",
+    "optionExplanations": {
+      "B": "Sự tự nguyện và chung sống công khai không thể thay thế điều kiện bắt buộc về mặt hình thức là đăng ký kết hôn tại cơ quan nhà nước có thẩm quyền.",
+      "C": "Pháp luật không công nhận nghĩa vụ chung thủy hay cấp dưỡng vợ chồng đối với trường hợp chung sống như vợ chồng không đăng ký kết hôn.",
+      "D": "Chỉ những quan hệ xã hội được quy phạm pháp luật điều chỉnh và gắn với sự kiện pháp lý tương ứng mới trở thành quan hệ pháp luật."
+    }
+  },
+  {
+    "prompt": "Trong tiệc sinh nhật của bạn thân là Bình, Hùng nói lớn trước mặt mọi người: \"Tháng sau nhận lương mình nhất định tặng bạn một chiếc đồng hồ trị giá năm triệu đồng\". Đến hạn, Hùng đổi ý không tặng nữa. Bình có quyền khởi kiện yêu cầu Tòa án buộc Hùng phải giao chiếc đồng hồ không?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Không, vì pháp luật dân sự Việt Nam tuyệt đối không công nhận hợp đồng tặng cho tài sản bằng lời nói trong mọi trường hợp."
+      },
+      {
+        "key": "B",
+        "text": "Có, vì lời hứa miệng trước sự chứng kiến của nhiều người tự động hình thành hợp đồng tặng cho tài sản có hiệu lực bắt buộc thực hiện."
+      },
+      {
+        "key": "C",
+        "text": "Có, vì mọi lời hứa liên quan đến tài sản có giá trị từ hai triệu đồng trở lên đều bị pháp luật cưỡng chế thi hành như nghĩa vụ dân sự."
+      },
+      {
+        "key": "D",
+        "text": "Không, vì đây chỉ là lời hứa xã giao trong quan hệ bạn bè, không phải hợp đồng tặng cho tài sản có hiệu lực ràng buộc về mặt pháp lý nếu không có căn cứ xác lập giao dịch dân sự rõ ràng."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Lời hứa tặng quà trong sinh hoạt bạn bè chỉ là quan hệ xã hội thông thường mang tính đạo đức, xã giao. Hơn nữa, theo Bộ luật Dân sự 2015, hợp đồng tặng cho động sản không phải đăng ký quyền sở hữu chỉ có hiệu lực kể từ thời điểm bên được tặng cho nhận tài sản.",
+    "optionExplanations": {
+      "A": "Bộ luật Dân sự vẫn công nhận hợp đồng tặng cho động sản không phải đăng ký được xác lập bằng lời nói nếu bên tặng cho đã giao tài sản cho bên nhận.",
+      "B": "Việc có người làm chứng không biến một lời hứa xã giao thành hợp đồng tặng cho có hiệu lực khi tài sản chưa được chuyển giao.",
+      "C": "Pháp luật không căn cứ vào ngưỡng giá trị hai triệu đồng để biến lời hứa miệng thành nghĩa vụ dân sự có thể cưỡng chế."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là ĐÚNG NHẤT về điều kiện làm phát sinh một quan hệ pháp luật cụ thể?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ cần có quy phạm pháp luật điều chỉnh và sự kiện pháp lý xảy ra trong thực tế thì quan hệ pháp luật sẽ tự động phát sinh."
+      },
+      {
+        "key": "B",
+        "text": "Chỉ cần có sự thỏa thuận tự nguyện giữa hai chủ thể có năng lực hành vi dân sự đầy đủ thì quan hệ pháp luật luôn phát sinh."
+      },
+      {
+        "key": "C",
+        "text": "Quan hệ pháp luật chỉ phát sinh khi có đủ ba yếu tố: quy phạm pháp luật điều chỉnh, chủ thể có năng lực chủ thể phù hợp và sự kiện pháp lý tương ứng."
+      },
+      {
+        "key": "D",
+        "text": "Quan hệ pháp luật chỉ phát sinh khi có quyết định áp dụng pháp luật bằng văn bản của cơ quan nhà nước có thẩm quyền."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Để một quan hệ pháp luật cụ thể phát sinh, thay đổi hoặc chấm dứt trong thực tế cần hội tụ đủ ba điều kiện: có quy phạm pháp luật điều chỉnh quan hệ xã hội đó, có chủ thể mang năng lực chủ thể phù hợp và có sự kiện pháp lý thực tế xảy ra.",
+    "optionExplanations": {
+      "A": "Thiếu chủ thể có năng lực chủ thể phù hợp thì không thể hình thành quyền và nghĩa vụ pháp lý giữa các bên.",
+      "B": "Thỏa thuận tự nguyện vi phạm điều cấm của luật hoặc không thuộc lĩnh vực pháp luật điều chỉnh sẽ không làm phát sinh quan hệ pháp luật hợp pháp như các bên mong muốn.",
+      "D": "Nhiều quan hệ pháp luật dân sự, thương mại, lao động phát sinh trực tiếp từ hợp đồng hoặc hành vi pháp lý của các bên mà không cần văn bản áp dụng pháp luật của cơ quan nhà nước."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là duy nhất SAI khi bàn về đặc điểm của quan hệ pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quan hệ pháp luật là quan hệ xã hội có tính ý chí, được điều chỉnh bởi các quy phạm pháp luật."
+      },
+      {
+        "key": "B",
+        "text": "Các bên tham gia quan hệ pháp luật luôn có địa vị pháp lý bình đẳng với nhau trong mọi lĩnh vực."
+      },
+      {
+        "key": "C",
+        "text": "Nội dung của quan hệ pháp luật được biểu hiện thành các quyền và nghĩa vụ pháp lý cụ thể của các chủ thể."
+      },
+      {
+        "key": "D",
+        "text": "Việc thực hiện quyền và nghĩa vụ trong quan hệ pháp luật được bảo đảm bằng sức mạnh cưỡng chế của Nhà nước."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Chỉ trong một số lĩnh vực như dân sự, kinh doanh thương mại hay lao động các bên mới bình đẳng về địa vị pháp lý; còn trong quan hệ pháp luật hành chính hoặc hình sự, một bên là cơ quan nhà nước mang quyền lực công có địa vị bất bình đẳng với bên kia.",
+    "optionExplanations": {
+      "A": "Tính ý chí và sự điều chỉnh của quy phạm pháp luật là dấu hiệu cơ bản giúp phân biệt quan hệ pháp luật với quan hệ xã hội thông thường.",
+      "C": "Quyền và nghĩa vụ pháp lý của các bên tạo thành nội dung cốt lõi của mọi quan hệ pháp luật.",
+      "D": "Khả năng bảo đảm thực hiện bằng biện pháp cưỡng chế nhà nước là đặc trưng không thể thiếu của quan hệ pháp luật."
+    }
+  },
+  {
+    "prompt": "Ông Tuấn và ông Hùng ký một văn bản thỏa thuận mua bán hai bánh heroin với giá một tỷ đồng, trong đó ghi rõ thời hạn giao hàng và phương thức thanh toán. Dưới góc độ khoa học pháp lý, thỏa thuận này tạo ra hệ quả gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Làm phát sinh quan hệ pháp luật dân sự hợp pháp về mua bán tài sản vì hai bên hoàn toàn tự nguyện giao kết bằng văn bản."
+      },
+      {
+        "key": "B",
+        "text": "Làm phát sinh quan hệ pháp luật dân sự có hiệu lực tạm thời cho đến khi một trong hai bên yêu cầu Tòa án hủy bỏ."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ là quan hệ xã hội thông thường mang tính chất đạo đức, hoàn toàn không liên quan đến bất kỳ quan hệ pháp luật nào."
+      },
+      {
+        "key": "D",
+        "text": "Không làm phát sinh quan hệ pháp luật mua bán tài sản hợp pháp, mà là sự kiện pháp lý làm phát sinh quan hệ pháp luật hình sự giữa Nhà nước và các cá nhân vi phạm."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Mua bán trái phép chất ma túy vi phạm điều cấm của luật nên không thể làm phát sinh quan hệ pháp luật dân sự hợp pháp. Hành vi này đồng thời là hành vi vi phạm pháp luật hình sự, đóng vai trò là sự kiện pháp lý làm phát sinh quan hệ pháp luật hình sự.",
+    "optionExplanations": {
+      "A": "Sự tự nguyện giao kết bằng văn bản không thể hợp pháp hóa một đối tượng bị pháp luật nghiêm cấm lưu thông.",
+      "B": "Giao dịch vi phạm điều cấm của luật bị vô hiệu tuyệt đối ngay từ thời điểm xác lập chứ không có hiệu lực tạm thời.",
+      "C": "Hành vi mua bán chất ma túy bị pháp luật hình sự điều chỉnh nghiêm khắc nên không thể xem là quan hệ xã hội thông thường."
+    }
+  },
+  {
+    "prompt": "Vì sao trong lý luận về quan hệ pháp luật, Nhà nước được xác định là chủ thể đặc biệt?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vì Nhà nước là tổ chức duy nhất có tài sản riêng và có khả năng tham gia vào tất cả các hợp đồng mua bán hàng hóa thông thường."
+      },
+      {
+        "key": "B",
+        "text": "Vì Nhà nước luôn đứng trên pháp luật và không bao giờ phải gánh chịu bất kỳ nghĩa vụ pháp lý nào khi tham gia quan hệ pháp luật."
+      },
+      {
+        "key": "C",
+        "text": "Vì Nhà nước vừa là chủ thể ban hành pháp luật quy định khuôn khổ cho các quan hệ pháp luật, vừa trực tiếp tham gia một số quan hệ pháp luật trọng yếu với tư cách người nắm quyền lực công."
+      },
+      {
+        "key": "D",
+        "text": "Vì Nhà nước bắt buộc phải trực tiếp ký tên vào mọi quan hệ pháp luật dân sự của công dân thì quan hệ đó mới có hiệu lực."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Nhà nước giữ vị trí đặc biệt bởi vừa tạo lập hành lang pháp lý thông qua hoạt động lập pháp, vừa là chủ thể trực tiếp trong các quan hệ pháp luật quan trọng như hình sự, hành chính, hiến pháp hay phát hành công trái với quyền lực công đặc thù.",
+    "optionExplanations": {
+      "A": "Mọi pháp nhân thương mại và phi thương mại đều có tài sản riêng và có thể tham gia hợp đồng mua bán, không phải nét đặc thù riêng của Nhà nước.",
+      "B": "Trong Nhà nước pháp quyền, Nhà nước cũng chịu sự ràng buộc của pháp luật và có nghĩa vụ pháp lý tương ứng khi tham gia các quan hệ pháp luật.",
+      "D": "Công dân tự mình xác lập các quan hệ pháp luật dân sự hợp pháp mà không cần Nhà nước trực tiếp ký tên tham gia vào từng giao dịch."
+    }
+  },
+  {
+    "prompt": "Trong tình huống nào dưới đây, Nhà nước tham gia quan hệ pháp luật với tư cách là chủ thể đặc biệt chứ không phải thông qua một cơ quan hành chính với tư cách pháp nhân dân sự thông thường?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nhà nước thực hiện quyền công tố và xét xử một bị cáo phạm tội tham ô tài sản để áp dụng hình phạt tù."
+      },
+      {
+        "key": "B",
+        "text": "Một trường đại học công lập ký hợp đồng thuê đơn vị bảo vệ trông giữ khuôn viên trường."
+      },
+      {
+        "key": "C",
+        "text": "Ủy ban nhân dân một quận ký hợp đồng mua mười bộ máy tính văn phòng từ một công ty tin học."
+      },
+      {
+        "key": "D",
+        "text": "Một bệnh viện công lập ký hợp đồng mua thiết bị y tế với một doanh nghiệp tư nhân."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Trong quan hệ pháp luật hình sự, Nhà nước đại diện cho lợi ích công cộng thực hiện quyền lực công để truy cứu trách nhiệm hình sự và áp dụng hình phạt đối với người phạm tội, thể hiện rõ tư cách chủ thể đặc biệt.",
+    "optionExplanations": {
+      "B": "Trường đại học công lập thuê dịch vụ bảo vệ là giao dịch dân sự bình đẳng giữa hai bên có tư cách pháp nhân.",
+      "C": "Việc mua sắm máy tính văn phòng là quan hệ hợp đồng dân sự thông thường, trong đó cơ quan nhà nước tham gia bình đẳng như một pháp nhân.",
+      "D": "Hợp đồng mua thiết bị y tế đặt bệnh viện công lập vào vị trí bình đẳng về quyền và nghĩa vụ hợp đồng với bên bán."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là ĐÚNG NHẤT khi so sánh năng lực pháp luật của công dân Việt Nam với người nước ngoài và người không quốc tịch cư trú tại Việt Nam?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Công dân Việt Nam, người nước ngoài và người không quốc tịch đều có năng lực pháp luật hoàn toàn giống nhau trong mọi lĩnh vực từ dân sự đến bầu cử, ứng cử."
+      },
+      {
+        "key": "B",
+        "text": "Người nước ngoài và người không quốc tịch không có năng lực pháp luật tại Việt Nam, chỉ được bảo vệ thông qua đại sứ quán nước ngoài."
+      },
+      {
+        "key": "C",
+        "text": "Người không quốc tịch chỉ có năng lực hành vi mà hoàn toàn không có năng lực pháp luật khi sinh sống tại Việt Nam."
+      },
+      {
+        "key": "D",
+        "text": "Công dân Việt Nam có năng lực pháp luật đầy đủ trên mọi lĩnh vực, còn người nước ngoài và người không quốc tịch có năng lực pháp luật rộng rãi về dân sự nhưng bị hạn chế một số quyền chính trị và quyền đặc thù theo luật Việt Nam."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Pháp luật Việt Nam thừa nhận quyền dân sự rộng rãi cho người nước ngoài và người không quốc tịch, nhưng một số quyền chính trị như bầu cử, ứng cử đại biểu Quốc hội hoặc quyền sở hữu đất đai, làm công chức nhà nước vẫn được giới hạn riêng cho công dân Việt Nam.",
+    "optionExplanations": {
+      "A": "Các quyền chính trị cốt lõi như bầu cử, ứng cử hay làm việc trong lực lượng vũ trang không áp dụng đồng nhất cho người nước ngoài và người không quốc tịch.",
+      "B": "Người nước ngoài và người không quốc tịch vẫn có năng lực pháp luật dân sự tại Việt Nam và được pháp luật Việt Nam công nhận, bảo vệ.",
+      "C": "Không một cá nhân nào có thể có năng lực hành vi mà lại không có năng lực pháp luật vì năng lực pháp luật là tiền đề không thể tách rời."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là ĐÚNG NHẤT về mối quan hệ giữa năng lực pháp luật và năng lực hành vi trong cấu thành năng lực chủ thể của cá nhân?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Năng lực hành vi luôn xuất hiện trước năng lực pháp luật và là tiền đề để Nhà nước trao năng lực pháp luật cho cá nhân."
+      },
+      {
+        "key": "B",
+        "text": "Năng lực pháp luật là điều kiện cần để cá nhân có quyền và nghĩa vụ, còn năng lực hành vi là điều kiện đủ để cá nhân tự mình xác lập và thực hiện các quyền, nghĩa vụ đó."
+      },
+      {
+        "key": "C",
+        "text": "Nếu cá nhân bị mất năng lực hành vi dân sự thì năng lực pháp luật của cá nhân đó cũng tự động chấm dứt hoàn toàn."
+      },
+      {
+        "key": "D",
+        "text": "Năng lực pháp luật và năng lực hành vi của cá nhân chỉ là hai cách gọi khác nhau của cùng một khái niệm pháp lý."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Năng lực pháp luật mang tính thụ động, là khả năng được hưởng quyền và gánh vác nghĩa vụ (điều kiện cần). Năng lực hành vi mang tính chủ động, thể hiện khả năng tự thực hiện bằng hành vi của chính mình (điều kiện đủ).",
+    "optionExplanations": {
+      "A": "Cá nhân có năng lực pháp luật ngay từ khi sinh ra, còn năng lực hành vi chỉ hình thành và hoàn thiện dần theo độ tuổi và nhận thức.",
+      "C": "Người bị mất năng lực hành vi dân sự vẫn giữ nguyên năng lực pháp luật và thực hiện quyền, nghĩa vụ thông qua người giám hộ.",
+      "D": "Đây là hai bộ phận độc lập nhưng gắn bó chặt chẽ của năng lực chủ thể, khác nhau về thời điểm phát sinh và bản chất."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là duy nhất SAI về tư cách chủ thể quan hệ pháp luật của cá nhân?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Trẻ sơ sinh mới một ngày tuổi vẫn có thể trở thành chủ thể của quan hệ pháp luật thừa kế hoặc sở hữu tài sản."
+      },
+      {
+        "key": "B",
+        "text": "Người chưa có năng lực hành vi dân sự đầy đủ vẫn có thể tham gia quan hệ pháp luật thông qua người đại diện theo pháp luật."
+      },
+      {
+        "key": "C",
+        "text": "Cá nhân chỉ có thể trở thành chủ thể của bất kỳ quan hệ pháp luật nào kể từ khi đủ mười tám tuổi trở lên."
+      },
+      {
+        "key": "D",
+        "text": "Người bị hạn chế năng lực hành vi dân sự vẫn giữ nguyên tư cách chủ thể trong các quan hệ pháp luật dân sự."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Cá nhân có năng lực pháp luật từ khi sinh ra nên trẻ em hoặc người chưa đủ mười tám tuổi vẫn có thể là chủ thể của nhiều quan hệ pháp luật (như sở hữu, thừa kế, khám chữa bệnh, học tập) thông qua người đại diện hoặc trong phạm vi độ tuổi luật định.",
+    "optionExplanations": {
+      "A": "Trẻ sơ sinh đã có năng lực pháp luật dân sự nên hoàn toàn có quyền hưởng thừa kế và đứng tên quyền sở hữu tài sản.",
+      "B": "Cơ chế đại diện theo pháp luật giúp người chưa đủ năng lực hành vi tham gia vào các quan hệ pháp luật để bảo vệ quyền lợi của họ.",
+      "D": "Việc bị hạn chế năng lực hành vi dân sự chỉ giới hạn khả năng tự thực hiện một số giao dịch tài sản, không làm mất tư cách chủ thể."
+    }
+  },
+  {
+    "prompt": "Ông Nam qua đời đột ngột khi vợ ông đang mang thai ở tháng thứ năm. Bốn tháng sau, người vợ sinh hạ một bé trai khỏe mạnh. Hỏi theo Bộ luật Dân sự 2015, thời điểm phát sinh năng lực pháp luật dân sự của bé trai và quyền hưởng di sản thừa kế của bé được xác định như thế nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Năng lực pháp luật dân sự của bé trai chỉ phát sinh khi bé được sinh ra và còn sống, nhưng phần di sản của ông Nam vẫn được pháp luật bảo lưu để dành cho bé hưởng."
+      },
+      {
+        "key": "B",
+        "text": "Năng lực pháp luật dân sự của bé trai phát sinh từ khi được thụ thai nên bé đương nhiên được hưởng thừa kế ngay từ thời điểm ông Nam qua đời."
+      },
+      {
+        "key": "C",
+        "text": "Vì tại thời điểm ông Nam qua đời bé chưa sinh ra và chưa có năng lực pháp luật nên bé hoàn toàn không được chia di sản thừa kế của ông Nam."
+      },
+      {
+        "key": "D",
+        "text": "Năng lực pháp luật dân sự của bé trai chỉ phát sinh khi gia đình hoàn tất thủ tục đăng ký khai sinh tại Ủy ban nhân dân xã."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo Điều 16 Bộ luật Dân sự 2015, năng lực pháp luật dân sự của cá nhân có từ khi người đó sinh ra và chấm dứt khi người đó chết. Tuy nhiên, Điều 613 quy định thai nhi đã thành thai trước khi người để lại di sản chết vẫn có quyền thừa kế nếu sinh ra và còn sống.",
+    "optionExplanations": {
+      "B": "Pháp luật Việt Nam không công nhận năng lực pháp luật dân sự phát sinh từ thời điểm thụ thai; nếu thai nhi chết lưu thì không phát sinh quyền thừa kế.",
+      "C": "Bộ luật Dân sự có quy định ngoại lệ nhằm bảo vệ quyền lợi của người thừa kế đã thành thai trước thời điểm mở thừa kế.",
+      "D": "Giấy khai sinh chỉ là văn bản hành chính ghi nhận sự kiện sinh ra, không phải thời điểm làm phát sinh năng lực pháp luật dân sự."
+    }
+  },
+  {
+    "prompt": "Anh Dũng bị mắc bệnh tâm thần nặng và đã bị Tòa án ra quyết định tuyên bố mất năng lực hành vi dân sự. Sau đó, cha mẹ anh Dũng qua đời để lại cho anh một căn nhà theo di chúc hợp pháp. Nhận định nào sau đây là chính xác?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Anh Dũng không được đứng tên quyền sở hữu căn nhà vì người mất năng lực hành vi dân sự đồng thời bị mất năng lực pháp luật dân sự."
+      },
+      {
+        "key": "B",
+        "text": "Người giám hộ của anh Dũng sẽ trở thành chủ sở hữu hợp pháp của căn nhà thay cho anh Dũng."
+      },
+      {
+        "key": "C",
+        "text": "Phần di sản căn nhà sẽ thuộc về Nhà nước vì người mất năng lực hành vi dân sự không thể làm chủ thể quan hệ pháp luật sở hữu."
+      },
+      {
+        "key": "D",
+        "text": "Anh Dũng vẫn có năng lực pháp luật dân sự nên vẫn được hưởng thừa kế và trở thành chủ sở hữu căn nhà, mọi giao dịch liên quan do người giám hộ xác lập, thực hiện."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Tuyên bố mất năng lực hành vi dân sự chỉ làm mất khả năng tự mình xác lập, thực hiện giao dịch chứ không làm mất năng lực pháp luật dân sự. Anh Dũng vẫn có quyền hưởng thừa kế và sở hữu tài sản thông qua người đại diện là người giám hộ.",
+    "optionExplanations": {
+      "A": "Năng lực pháp luật dân sự của cá nhân chỉ chấm dứt khi người đó chết, không mất đi khi bị bệnh tâm thần.",
+      "B": "Người giám hộ chỉ đại diện quản lý, bảo vệ tài sản cho người được giám hộ chứ không trở thành chủ sở hữu tài sản đó.",
+      "C": "Di sản chỉ thuộc về Nhà nước khi không có người thừa kế hoặc người thừa kế từ chối, không phải vì người thừa kế mất năng lực hành vi."
+    }
+  },
+  {
+    "prompt": "Bé Khoa năm tuổi tự ý lấy tiền tiết kiệm trong ống heo đi sang cửa hàng tạp hóa đầu ngõ mua một bộ đồ chơi xếp hình trị giá năm mươi nghìn đồng. Theo Bộ luật Dân sự 2015, giao dịch mua đồ chơi này có giá trị pháp lý như thế nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Có hiệu lực pháp luật vì giá trị giao dịch nhỏ và phục vụ nhu cầu sinh hoạt, vui chơi hằng ngày phù hợp với lứa tuổi của bé."
+      },
+      {
+        "key": "B",
+        "text": "Không có giá trị pháp lý (vô hiệu) vì giao dịch dân sự của người chưa đủ sáu tuổi phải do người đại diện theo pháp luật của người đó xác lập, thực hiện."
+      },
+      {
+        "key": "C",
+        "text": "Có hiệu lực tạm thời và tự động trở thành hợp đồng hợp pháp nếu người bán hàng không biết bé Khoa mới năm tuổi."
+      },
+      {
+        "key": "D",
+        "text": "Chỉ vô hiệu nếu giá trị món đồ chơi vượt quá mức lương cơ sở do Nhà nước quy định."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Theo khoản 2 Điều 21 Bộ luật Dân sự 2015, mọi giao dịch dân sự của người chưa đủ sáu tuổi đều phải do người đại diện theo pháp luật của người đó xác lập, thực hiện. Quy định cho phép tự xác lập giao dịch phục vụ nhu cầu sinh hoạt hằng ngày chỉ áp dụng từ đủ sáu tuổi trở lên.",
+    "optionExplanations": {
+      "A": "Ngoại lệ về giao dịch phục vụ nhu cầu sinh hoạt hằng ngày phù hợp lứa tuổi chỉ bắt đầu áp dụng đối với người từ đủ sáu tuổi đến chưa đủ mười lăm tuổi.",
+      "C": "Sự không biết của bên bán không thể làm phát sinh năng lực hành vi dân sự cho trẻ chưa đủ sáu tuổi.",
+      "D": "Luật không đặt ra hạn mức giá trị bằng mức lương cơ sở cho giao dịch của trẻ dưới sáu tuổi."
+    }
+  },
+  {
+    "prompt": "Em Huy mười bốn tuổi tự ý lấy toàn bộ tiền lì xì của mình mua một chiếc máy tính bảng trị giá mười hai triệu đồng tại cửa hàng điện máy mà không hỏi ý kiến cha mẹ. Khi phát hiện, cha mẹ Huy yêu cầu trả lại máy và nhận lại tiền. Chủ cửa hàng từ chối vì cho rằng Huy đã lớn và tự nguyện trả đủ tiền. Ai đúng theo Bộ luật Dân sự 2015?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chủ cửa hàng đúng vì người từ đủ sáu tuổi đến chưa đủ mười lăm tuổi được tự mình thực hiện mọi giao dịch mua bán bằng tiền riêng."
+      },
+      {
+        "key": "B",
+        "text": "Chủ cửa hàng đúng vì tiền lì xì là tài sản riêng của Huy nên Huy có toàn quyền định đoạt không cần sự đồng ý của cha mẹ."
+      },
+      {
+        "key": "C",
+        "text": "Cha mẹ Huy đúng vì người từ đủ sáu tuổi đến chưa đủ mười lăm tuổi khi xác lập giao dịch không nhằm phục vụ nhu cầu sinh hoạt hằng ngày phù hợp lứa tuổi phải được người đại diện theo pháp luật đồng ý."
+      },
+      {
+        "key": "D",
+        "text": "Cha mẹ Huy sai vì ở độ tuổi mười bốn, Huy đã có đầy đủ năng lực hành vi dân sự đối với động sản không phải đăng ký quyền sở hữu."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Theo khoản 3 Điều 21 Bộ luật Dân sự 2015, người từ đủ sáu tuổi đến chưa đủ mười lăm tuổi khi xác lập, thực hiện giao dịch dân sự phải được người đại diện theo pháp luật đồng ý, trừ giao dịch dân sự phục vụ nhu cầu sinh hoạt hằng ngày phù hợp với lứa tuổi. Mua máy tính bảng trị giá lớn không thuộc ngoại lệ này.",
+    "optionExplanations": {
+      "A": "Luật chỉ miễn sự đồng ý của người đại diện đối với giao dịch phục vụ nhu cầu sinh hoạt hằng ngày phù hợp với lứa tuổi, không áp dụng cho mọi giao dịch.",
+      "B": "Dù tiền lì xì thuộc quyền sở hữu của con nhưng việc thực hiện quyền định đoạt tài sản có giá trị lớn ở độ tuổi mười bốn vẫn bị giới hạn bởi năng lực hành vi.",
+      "D": "Năng lực hành vi dân sự đầy đủ chỉ có từ đủ mười tám tuổi trở lên, không phải ở tuổi mười bốn."
+    }
+  },
+  {
+    "prompt": "Bạn Linh mười bảy tuổi, đã nghỉ học và đi làm thêm tại một quán cà phê với thu nhập ổn định. Linh tự mình đến đại lý ký hợp đồng mua một chiếc xe gắn máy đứng tên mình bằng chính số tiền lương tự kiếm được mà không thông báo cho cha mẹ. Giao dịch mua xe gắn máy của Linh có giá trị pháp lý thế nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hoàn toàn có hiệu lực vì người từ đủ mười lăm tuổi đến chưa đủ mười tám tuổi tự mình xác lập mọi giao dịch nếu sử dụng thu nhập do chính mình làm ra."
+      },
+      {
+        "key": "B",
+        "text": "Vô hiệu tuyệt đối không thể khắc phục kể cả khi cha mẹ Linh sau đó biết chuyện và đồng ý bổ sung."
+      },
+      {
+        "key": "C",
+        "text": "Hoàn toàn có hiệu lực vì Linh đã có thu nhập ổn định nên được pháp luật coi như người đã thành niên."
+      },
+      {
+        "key": "D",
+        "text": "Phải được người đại diện theo pháp luật đồng ý vì xe gắn máy là động sản phải đăng ký quyền sở hữu theo quy định của pháp luật."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Theo khoản 4 Điều 21 Bộ luật Dân sự 2015, người từ đủ mười lăm tuổi đến chưa đủ mười tám tuổi tự mình xác lập, thực hiện giao dịch dân sự, trừ giao dịch dân sự liên quan đến bất động sản, động sản phải đăng ký và giao dịch dân sự khác theo quy định của luật phải được người đại diện theo pháp luật đồng ý.",
+    "optionExplanations": {
+      "A": "Ngay cả khi dùng tiền tự kiếm được, giao dịch liên quan đến động sản phải đăng ký quyền sở hữu như xe gắn máy vẫn bắt buộc phải có sự đồng ý của người đại diện.",
+      "B": "Giao dịch do người chưa thành niên xác lập khi thiếu sự đồng ý của người đại diện có thể có hiệu lực nếu sau đó người đại diện đồng ý hoặc người đó xác lập lại khi đủ tuổi.",
+      "C": "Pháp luật Việt Nam quy định độ tuổi thành niên là từ đủ mười tám tuổi trở lên, không xét theo việc có thu nhập hay chưa."
+    }
+  },
+  {
+    "prompt": "Điểm khác biệt cốt lõi giữa \"người có khó khăn trong nhận thức, làm chủ hành vi\" và \"người mất năng lực hành vi dân sự\" theo Bộ luật Dân sự 2015 là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Người có khó khăn trong nhận thức, làm chủ hành vi là người thành niên nhưng tình trạng thể chất hoặc tinh thần khiến không đủ khả năng nhận thức, làm chủ hành vi nhưng chưa đến mức mất năng lực hành vi dân sự."
+      },
+      {
+        "key": "B",
+        "text": "Người có khó khăn trong nhận thức, làm chủ hành vi không cần có quyết định của Tòa án, còn người mất năng lực hành vi dân sự bắt buộc phải có quyết định của Tòa án."
+      },
+      {
+        "key": "C",
+        "text": "Người có khó khăn trong nhận thức, làm chủ hành vi vẫn bị mất toàn bộ năng lực pháp luật dân sự trong suốt thời gian điều trị bệnh."
+      },
+      {
+        "key": "D",
+        "text": "Người mất năng lực hành vi dân sự không cần người giám hộ, còn người có khó khăn trong nhận thức, làm chủ hành vi bắt buộc phải có người giám hộ toàn phần."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo Điều 23 Bộ luật Dân sự 2015, người có khó khăn trong nhận thức, làm chủ hành vi vẫn còn một phần khả năng nhận thức và làm chủ hành vi nhưng không đầy đủ như người bình thường, chưa đến mức mất hoàn toàn khả năng nhận thức như quy định tại Điều 22.",
+    "optionExplanations": {
+      "B": "Cả hai tình trạng pháp lý này đều bắt buộc phải do Tòa án ra quyết định tuyên bố trên cơ sở kết luận giám định pháp y tâm thần.",
+      "C": "Không có bất kỳ chủ thể cá nhân còn sống nào bị mất năng lực pháp luật dân sự do tình trạng bệnh lý.",
+      "D": "Người mất năng lực hành vi dân sự bắt buộc phải có người giám hộ đại diện toàn bộ, còn đối với người có khó khăn trong nhận thức thì Tòa án chỉ định người giám hộ và xác định rõ phạm vi quyền, nghĩa vụ của người giám hộ."
+    }
+  },
+  {
+    "prompt": "Ông Thành nghiện ma túy nặng, thường xuyên bán đồ đạc trong nhà để mua ma túy sử dụng, dẫn đến phá tán tài sản của gia đình. Theo yêu cầu của vợ ông Thành, Tòa án đã ra quyết định tuyên bố ông Thành bị hạn chế năng lực hành vi dân sự. Sau quyết định này, giao dịch nào sau đây ông Thành vẫn được tự mình thực hiện?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tự mình ký hợp đồng bán chiếc xe máy đứng tên riêng của ông Thành để lấy tiền tiêu xài cá nhân."
+      },
+      {
+        "key": "B",
+        "text": "Tự mình xác lập giao dịch mua thức ăn, nước uống phục vụ nhu cầu sinh hoạt hằng ngày."
+      },
+      {
+        "key": "C",
+        "text": "Tự mình đứng ra bảo lãnh vay vốn ngân hàng cho bạn thân với tài sản bảo đảm là sổ tiết kiệm."
+      },
+      {
+        "key": "D",
+        "text": "Tự mình tặng cho toàn bộ quyền sử dụng mảnh đất thừa kế của riêng ông Thành cho người khác."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Theo khoản 2 Điều 24 Bộ luật Dân sự 2015, giao dịch dân sự liên quan đến tài sản của người bị Tòa án tuyên bố hạn chế năng lực hành vi dân sự phải có sự đồng ý của người đại diện theo pháp luật, trừ giao dịch nhằm phục vụ nhu cầu sinh hoạt hằng ngày.",
+    "optionExplanations": {
+      "A": "Bán xe máy là giao dịch liên quan đến tài sản nên bắt buộc phải có sự đồng ý của người đại diện theo pháp luật.",
+      "C": "Bảo lãnh bằng sổ tiết kiệm là giao dịch liên quan đến tài sản, vượt quá phạm vi nhu cầu sinh hoạt hằng ngày.",
+      "D": "Tặng cho quyền sử dụng đất là hành vi định đoạt tài sản có giá trị lớn nên không thể tự mình thực hiện khi đang bị hạn chế năng lực hành vi dân sự."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là ĐÚNG NHẤT khi so sánh thời điểm xuất hiện năng lực pháp luật và năng lực hành vi giữa cá nhân và pháp nhân?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ở cá nhân và pháp nhân, năng lực pháp luật và năng lực hành vi luôn xuất hiện đồng thời ngay tại thời điểm hình thành."
+      },
+      {
+        "key": "B",
+        "text": "Ở pháp nhân, năng lực hành vi xuất hiện trước năng lực pháp luật vì phải có nhân sự điều hành trước khi đăng ký thành lập."
+      },
+      {
+        "key": "C",
+        "text": "Ở cá nhân, năng lực pháp luật có trước và năng lực hành vi hoàn thiện dần sau đó; còn ở pháp nhân, năng lực pháp luật và năng lực hành vi xuất hiện đồng thời kể từ thời điểm thành lập hợp pháp."
+      },
+      {
+        "key": "D",
+        "text": "Ở cả cá nhân và pháp nhân, năng lực hành vi đều xuất hiện sau năng lực pháp luật một khoảng thời gian nhất định."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Cá nhân khi mới sinh ra chỉ có năng lực pháp luật mà chưa có năng lực hành vi, phải phát triển theo độ tuổi và nhận thức. Ngược lại, pháp nhân có cơ cấu tổ chức và người đại diện sẵn có nên năng lực pháp luật và năng lực hành vi phát sinh đồng thời khi được thành lập hợp pháp và chấm dứt đồng thời khi giải thể, phá sản.",
+    "optionExplanations": {
+      "A": "Trẻ sơ sinh chưa có năng lực hành vi dù đã có năng lực pháp luật từ khi sinh ra.",
+      "B": "Trước khi thành lập hợp pháp, tổ chức chưa tồn tại với tư cách pháp nhân nên chưa có cả năng lực pháp luật lẫn năng lực hành vi của pháp nhân.",
+      "D": "Pháp nhân không trải qua giai đoạn phát triển sinh học như con người nên không có khoảng trễ giữa năng lực pháp luật và năng lực hành vi."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là duy nhất SAI về năng lực pháp luật dân sự của cá nhân theo Bộ luật Dân sự 2015?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tòa án có quyền ra quyết định tuyên bố một công dân mất hoàn toàn năng lực pháp luật dân sự nếu người đó phạm tội đặc biệt nghiêm trọng."
+      },
+      {
+        "key": "B",
+        "text": "Năng lực pháp luật dân sự của cá nhân không bị hạn chế, trừ trường hợp Bộ luật Dân sự hoặc luật khác có quy định khác."
+      },
+      {
+        "key": "C",
+        "text": "Mọi cá nhân đều có năng lực pháp luật dân sự như nhau."
+      },
+      {
+        "key": "D",
+        "text": "Năng lực pháp luật dân sự của cá nhân chấm dứt khi người đó chết."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Pháp luật Việt Nam không cho phép Tòa án tước bỏ hay tuyên bố một cá nhân mất hoàn toàn năng lực pháp luật dân sự. Kể cả người đang chấp hành án phạt tù chung thân vẫn giữ năng lực pháp luật dân sự và chỉ bị hạn chế một số quyền nhất định theo bản án hoặc luật định.",
+    "optionExplanations": {
+      "B": "Đây là nội dung được quy định chính xác tại Điều 18 Bộ luật Dân sự 2015 về việc không hạn chế năng lực pháp luật dân sự của cá nhân.",
+      "C": "Khoản 2 Điều 16 Bộ luật Dân sự 2015 khẳng định nguyên tắc bình đẳng: mọi cá nhân đều có năng lực pháp luật dân sự như nhau.",
+      "D": "Thời điểm chấm dứt năng lực pháp luật dân sự của cá nhân gắn với sự kiện chết sinh học hoặc chết theo tuyên bố của Tòa án."
+    }
+  },
+  {
+    "prompt": "Ông Bình bị tai nạn giao thông nghiêm trọng dẫn đến chấn thương sọ não và rơi vào trạng thái sống thực vật tại bệnh viện. Gia đình muốn bán căn hộ đứng tên riêng của ông Bình để lấy tiền chữa bệnh nhưng chưa làm thủ tục yêu cầu Tòa án tuyên bố ông Bình mất năng lực hành vi dân sự. Nhận định nào sau đây là chính xác?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ông Bình đương nhiên trở thành người mất năng lực hành vi dân sự ngay tại thời điểm bác sĩ kết luận ông sống thực vật, nên vợ ông tự động là người đại diện bán nhà."
+      },
+      {
+        "key": "B",
+        "text": "Trạng thái sống thực vật đồng nghĩa với việc chấm dứt năng lực pháp luật dân sự của ông Bình nên căn hộ được chia thừa kế ngay lập tức."
+      },
+      {
+        "key": "C",
+        "text": "Bệnh viện nơi ông Bình điều trị có thẩm quyền cấp giấy xác nhận mất năng lực hành vi dân sự để gia đình làm thủ tục chuyển nhượng căn hộ."
+      },
+      {
+        "key": "D",
+        "text": "Về mặt pháp lý, ông Bình chỉ được coi là người mất năng lực hành vi dân sự khi có quyết định của Tòa án tuyên bố trên cơ sở kết luận giám định pháp y tâm thần."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Theo Điều 22 Bộ luật Dân sự 2015, một người chỉ bị coi là mất năng lực hành vi dân sự khi có quyết định tuyên bố của Tòa án dựa trên kết luận giám định pháp y tâm thần. Tình trạng bệnh lý thực tế chưa tự động tạo ra hậu quả pháp lý này nếu thiếu phán quyết của Tòa án.",
+    "optionExplanations": {
+      "A": "Bệnh án của bác sĩ không thể thay thế thẩm quyền tuyên bố mất năng lực hành vi dân sự của Tòa án.",
+      "B": "Người sống thực vật vẫn còn sống nên năng lực pháp luật dân sự chưa chấm dứt và chưa phát sinh quan hệ thừa kế.",
+      "C": "Bệnh viện không có thẩm quyền pháp lý tuyên bố một công dân mất năng lực hành vi dân sự."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là ĐÚNG NHẤT về độ tuổi hình thành năng lực hành vi của cá nhân trong các ngành luật khác nhau tại Việt Nam?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mốc đủ mười tám tuổi là độ tuổi duy nhất để cá nhân có đầy đủ năng lực hành vi trong mọi ngành luật từ dân sự, lao động, hình sự đến bầu cử và ứng cử."
+      },
+      {
+        "key": "B",
+        "text": "Năng lực hành vi của cá nhân có độ tuổi tối thiểu khác nhau tùy từng ngành luật, phản ánh tính chất đặc thù của từng loại quan hệ pháp luật."
+      },
+      {
+        "key": "C",
+        "text": "Người dưới mười tám tuổi hoàn toàn chưa có năng lực hành vi trong cả lĩnh vực lao động lẫn lĩnh vực trách nhiệm hình sự."
+      },
+      {
+        "key": "D",
+        "text": "Công dân đủ mười tám tuổi có đầy đủ năng lực hành vi để tham gia bầu cử và ứng cử đại biểu Quốc hội."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Mỗi ngành luật quy định độ tuổi năng lực hành vi khác nhau: dân sự đầy đủ từ đủ 18 tuổi, lao động phổ thông từ đủ 15 tuổi, trách nhiệm hình sự từ đủ 14 tuổi (với một số tội) và đủ 16 tuổi (với mọi tội), bầu cử từ đủ 18 tuổi và ứng cử từ đủ 21 tuổi.",
+    "optionExplanations": {
+      "A": "Quyền ứng cử đại biểu Quốc hội và Hội đồng nhân dân đòi hỏi công dân phải từ đủ hai mươi mốt tuổi trở lên.",
+      "C": "Người từ đủ mười bốn tuổi trở lên đã có thể phải chịu trách nhiệm hình sự và người từ đủ mười lăm tuổi đã có thể giao kết hợp đồng lao động.",
+      "D": "Đủ mười tám tuổi mới có quyền bầu cử, còn quyền ứng cử yêu cầu công dân phải từ đủ hai mươi mốt tuổi trở lên."
+    }
+  },
+  {
+    "prompt": "Theo Điều 74 Bộ luật Dân sự 2015, nhận định nào sau đây liệt kê ĐÚNG NHẤT bốn điều kiện để một tổ chức được công nhận là pháp nhân?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Được thành lập hợp pháp; có cơ cấu tổ chức chặt chẽ; có tài sản độc lập và tự chịu trách nhiệm bằng tài sản đó; nhân danh mình tham gia quan hệ pháp luật một cách độc lập."
+      },
+      {
+        "key": "B",
+        "text": "Được thành lập hợp pháp; có trụ sở ổn định; có vốn điều lệ tối thiểu theo ngành nghề; có con dấu riêng do cơ quan công an cấp."
+      },
+      {
+        "key": "C",
+        "text": "Có giấy chứng nhận đăng ký doanh nghiệp; có ít nhất hai thành viên góp vốn; có tài khoản ngân hàng riêng; hoạt động nhằm mục tiêu lợi nhuận."
+      },
+      {
+        "key": "D",
+        "text": "Được thành lập hợp pháp; có cơ cấu tổ chức chặt chẽ; chủ sở hữu chịu trách nhiệm vô hạn bằng toàn bộ tài sản; có mã số thuế riêng."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Điều 74 Bộ luật Dân sự 2015 quy định chính xác bốn điều kiện của pháp nhân gồm: thành lập theo quy định của pháp luật; có cơ cấu tổ chức; có tài sản độc lập với cá nhân, pháp nhân khác và tự chịu trách nhiệm bằng tài sản đó; nhân danh mình tham gia quan hệ pháp luật một cách độc lập.",
+    "optionExplanations": {
+      "B": "Vốn điều lệ tối thiểu chỉ áp dụng với một số ngành nghề kinh doanh có điều kiện, không phải điều kiện chung của mọi pháp nhân như trường học hay cơ quan nhà nước.",
+      "C": "Nhiều pháp nhân phi thương mại như trường đại học công lập hay tổ chức chính trị xã hội không hoạt động vì mục tiêu lợi nhuận và không có giấy đăng ký doanh nghiệp.",
+      "D": "Pháp nhân tự chịu trách nhiệm bằng tài sản độc lập của mình chứ không phải chủ sở hữu chịu trách nhiệm vô hạn."
+    }
+  },
+  {
+    "prompt": "Ông Hải thành lập Doanh nghiệp tư nhân Minh Hải, có trụ sở khang trang, con dấu riêng, tài khoản ngân hàng mang tên doanh nghiệp và hoạt động kinh doanh hợp pháp nhiều năm. Khi doanh nghiệp lâm vào nợ nần mất khả năng thanh toán, chủ nợ yêu cầu kê biên cả căn nhà riêng của gia đình ông Hải. Yêu cầu này có phù hợp pháp luật không và Doanh nghiệp tư nhân Minh Hải có tư cách pháp nhân không?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Có tư cách pháp nhân vì đã đăng ký kinh doanh hợp pháp và có con dấu riêng, nên chủ nợ không được kê biên tài sản riêng của ông Hải."
+      },
+      {
+        "key": "B",
+        "text": "Có tư cách pháp nhân nhưng ông Hải vẫn phải chịu trách nhiệm liên đới nếu tài sản doanh nghiệp không đủ trả nợ."
+      },
+      {
+        "key": "C",
+        "text": "Không có tư cách pháp nhân vì không có sự tách bạch tài sản; ông Hải phải chịu trách nhiệm bằng toàn bộ tài sản của mình đối với mọi hoạt động của doanh nghiệp."
+      },
+      {
+        "key": "D",
+        "text": "Không có tư cách pháp nhân nhưng chủ nợ vẫn chỉ được kê biên tài sản đăng ký tại trụ sở doanh nghiệp chứ không được đụng đến tài sản gia đình."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Theo Luật Doanh nghiệp 2020, doanh nghiệp tư nhân không có tư cách pháp nhân vì tài sản của doanh nghiệp không độc lập với tài sản của chủ doanh nghiệp tư nhân. Chủ doanh nghiệp tư nhân tự chịu trách nhiệm bằng toàn bộ tài sản của mình.",
+    "optionExplanations": {
+      "A": "Con dấu và giấy chứng nhận đăng ký doanh nghiệp không làm phát sinh tư cách pháp nhân nếu thiếu tính độc lập về tài sản.",
+      "B": "Luật Doanh nghiệp khẳng định dứt khoát doanh nghiệp tư nhân không có tư cách pháp nhân.",
+      "D": "Vì không có tư cách pháp nhân và phải chịu trách nhiệm vô hạn, chủ doanh nghiệp tư nhân phải dùng cả tài sản dân sự ngoài kinh doanh để trả nợ."
+    }
+  },
+  {
+    "prompt": "Chi nhánh tại Đà Nẵng của Công ty trách nhiệm hữu hạn Ánh Dương (trụ sở chính tại Hà Nội) ký hợp đồng mua nguyên liệu trị giá năm trăm triệu đồng với Công ty cổ phần Bình Minh. Sau đó chi nhánh chậm thanh toán. Chủ thể nào phải chịu trách nhiệm pháp lý cuối cùng đối với khoản nợ này?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chi nhánh tại Đà Nẵng tự chịu trách nhiệm độc lập vì chi nhánh có con dấu riêng và trực tiếp ký hợp đồng."
+      },
+      {
+        "key": "B",
+        "text": "Hợp đồng bị vô hiệu ngay từ đầu vì chi nhánh không có tư cách pháp nhân nên không được phép ký hợp đồng kinh tế."
+      },
+      {
+        "key": "C",
+        "text": "Giám đốc chi nhánh tại Đà Nẵng phải chịu trách nhiệm bằng toàn bộ tài sản cá nhân của mình."
+      },
+      {
+        "key": "D",
+        "text": "Công ty trách nhiệm hữu hạn Ánh Dương phải chịu trách nhiệm thực hiện nghĩa vụ dân sự phát sinh từ giao dịch do chi nhánh xác lập, thực hiện."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Theo Điều 84 Bộ luật Dân sự 2015, chi nhánh là đơn vị phụ thuộc của pháp nhân, không phải là pháp nhân. Pháp nhân có quyền, nghĩa vụ dân sự phát sinh từ giao dịch dân sự do chi nhánh xác lập, thực hiện.",
+    "optionExplanations": {
+      "A": "Chi nhánh không có tài sản độc lập và không có tư cách pháp nhân nên không thể tự chịu trách nhiệm độc lập trước pháp luật.",
+      "B": "Chi nhánh vẫn được nhân danh pháp nhân thực hiện giao dịch theo ủy quyền hợp pháp dù bản thân chi nhánh không có tư cách pháp nhân.",
+      "C": "Khi ký hợp đồng đúng phạm vi ủy quyền của pháp nhân mẹ, người đứng đầu chi nhánh không phải bỏ tài sản cá nhân ra gánh nợ thay công ty."
+    }
+  },
+  {
+    "prompt": "Tiêu chí nào sau đây giúp phân biệt chính xác nhất giữa pháp nhân thương mại và pháp nhân phi thương mại theo Bộ luật Dân sự 2015?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pháp nhân thương mại được phép thực hiện hoạt động có thu tiền, còn pháp nhân phi thương mại tuyệt đối không được thực hiện bất kỳ hoạt động nào có thu."
+      },
+      {
+        "key": "B",
+        "text": "Pháp nhân thương mại có mục tiêu chính là tìm kiếm lợi nhuận và lợi nhuận được chia cho các thành viên, còn pháp nhân phi thương mại không có mục tiêu chính là tìm kiếm lợi nhuận và nếu có lợi nhuận cũng không phân chia cho các thành viên."
+      },
+      {
+        "key": "C",
+        "text": "Pháp nhân thương mại do tư nhân thành lập, còn pháp nhân phi thương mại bắt buộc phải do Nhà nước thành lập và cấp ngân sách."
+      },
+      {
+        "key": "D",
+        "text": "Pháp nhân thương mại phải đóng thuế cho Nhà nước, còn pháp nhân phi thương mại được miễn mọi loại thuế và lệ phí."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Điều 75 và Điều 76 Bộ luật Dân sự 2015 phân biệt hai loại pháp nhân dựa trên hai dấu hiệu kép: mục tiêu hoạt động chính có nhằm tìm kiếm lợi nhuận hay không và lợi nhuận (nếu có) có được phân chia cho các thành viên hay không.",
+    "optionExplanations": {
+      "A": "Pháp nhân phi thương mại vẫn có thể có hoạt động dịch vụ tạo nguồn thu để phục vụ mục tiêu hoạt động chung của tổ chức.",
+      "C": "Tư nhân vẫn có thể thành lập pháp nhân phi thương mại như quỹ xã hội, quỹ từ thiện hoặc trường học tư thục hoạt động không vì lợi nhuận.",
+      "D": "Pháp nhân phi thương mại vẫn có nghĩa vụ nộp thuế theo quy định của pháp luật thuế đối với các khoản thu nhập chịu thuế."
+    }
+  },
+  {
+    "prompt": "Tổ chức nào sau đây CÓ tư cách pháp nhân theo quy định của pháp luật Việt Nam hiện hành?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Doanh nghiệp tư nhân."
+      },
+      {
+        "key": "B",
+        "text": "Văn phòng đại diện của công ty nước ngoài tại Việt Nam."
+      },
+      {
+        "key": "C",
+        "text": "Công ty hợp danh."
+      },
+      {
+        "key": "D",
+        "text": "Hộ gia đình sản xuất nông nghiệp."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Theo Luật Doanh nghiệp 2020, công ty hợp danh có tư cách pháp nhân kể từ ngày được cấp Giấy chứng nhận đăng ký doanh nghiệp (dù thành viên hợp danh vẫn chịu trách nhiệm vô hạn). Các tổ chức còn lại đều không có tư cách pháp nhân.",
+    "optionExplanations": {
+      "A": "Doanh nghiệp tư nhân không có sự tách bạch tài sản với chủ doanh nghiệp nên không có tư cách pháp nhân.",
+      "B": "Văn phòng đại diện chỉ là đơn vị phụ thuộc thực hiện chức năng đại diện theo ủy quyền, không phải là pháp nhân.",
+      "D": "Theo Bộ luật Dân sự 2015, hộ gia đình chỉ là một dạng chủ thể tham gia quan hệ dân sự thông qua các thành viên chứ không có tư cách pháp nhân."
+    }
+  },
+  {
+    "prompt": "Trường Đại học Công lập Thành phố X tổ chức mở căng tin, nhà sách và trung tâm đào tạo ngắn hạn có thu học phí. Lợi nhuận thu được hằng năm đều được nhà trường giữ lại toàn bộ để tái đầu tư phòng thí nghiệm và cấp học bổng cho sinh viên. Dưới góc độ Bộ luật Dân sự 2015, Trường Đại học Công lập Thành phố X thuộc loại chủ thể nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pháp nhân phi thương mại vì mục tiêu chính không phải tìm kiếm lợi nhuận và lợi nhuận thu được không phân chia cho các thành viên."
+      },
+      {
+        "key": "B",
+        "text": "Pháp nhân thương mại vì nhà trường có tổ chức kinh doanh dịch vụ và thu được lợi nhuận hằng năm."
+      },
+      {
+        "key": "C",
+        "text": "Tổ chức không có tư cách pháp nhân vì là đơn vị sự nghiệp công lập trực thuộc cơ quan quản lý nhà nước."
+      },
+      {
+        "key": "D",
+        "text": "Chủ thể hỗn hợp vừa là pháp nhân thương mại đối với hoạt động căng tin, vừa là pháp nhân phi thương mại đối với hoạt động giảng dạy."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Trường đại học công lập đáp ứng đủ 4 điều kiện của pháp nhân và hoạt động vì mục tiêu giáo dục, đào tạo. Việc có thu lợi nhuận từ dịch vụ phụ trợ nhưng không chia cho các thành viên phù hợp hoàn toàn với định nghĩa pháp nhân phi thương mại tại Điều 76 Bộ luật Dân sự 2015.",
+    "optionExplanations": {
+      "B": "Có hoạt động tạo ra lợi nhuận chưa đủ để trở thành pháp nhân thương mại nếu lợi nhuận đó không dùng để chia cho thành viên.",
+      "C": "Trường đại học công lập có tài sản độc lập, cơ cấu tổ chức chặt chẽ và tự nhân danh mình tham gia quan hệ pháp luật nên có đầy đủ tư cách pháp nhân.",
+      "D": "Pháp luật dân sự không quy định một pháp nhân duy nhất có thể đồng thời mang hai tư cách pháp nhân thương mại và phi thương mại."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là duy nhất SAI về trách nhiệm dân sự của pháp nhân theo Bộ luật Dân sự 2015?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pháp nhân phải chịu trách nhiệm dân sự về việc thực hiện quyền, nghĩa vụ dân sự do người đại diện xác lập, thực hiện nhân danh pháp nhân."
+      },
+      {
+        "key": "B",
+        "text": "Pháp nhân chịu trách nhiệm dân sự bằng tài sản của mình, không chịu trách nhiệm thay cho người của pháp nhân đối với nghĩa vụ dân sự do người của pháp nhân xác lập không nhân danh pháp nhân."
+      },
+      {
+        "key": "C",
+        "text": "Pháp nhân chịu trách nhiệm dân sự về nghĩa vụ do sáng lập viên xác lập để thành lập, đăng ký pháp nhân nếu có thỏa thuận hoặc luật có quy định khác."
+      },
+      {
+        "key": "D",
+        "text": "Thành viên của pháp nhân phải luôn chịu trách nhiệm dân sự thay cho pháp nhân bằng toàn bộ tài sản riêng của mình đối với nghĩa vụ của pháp nhân."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Theo khoản 3 Điều 87 Bộ luật Dân sự 2015, người của pháp nhân không chịu trách nhiệm dân sự thay cho pháp nhân đối với nghĩa vụ dân sự do pháp nhân xác lập, thực hiện, trừ trường hợp luật có quy định khác (như thành viên hợp danh trong công ty hợp danh).",
+    "optionExplanations": {
+      "A": "Đây là nguyên tắc đại diện hợp pháp được ghi nhận tại khoản 1 Điều 87 Bộ luật Dân sự 2015.",
+      "B": "Khi cá nhân tự giao dịch vì lợi ích riêng và không nhân danh pháp nhân thì pháp nhân không phải gánh chịu trách nhiệm thay.",
+      "C": "Khoản 1 Điều 87 cho phép pháp nhân gánh vác nghĩa vụ từ giai đoạn thành lập nếu các bên thỏa thuận hoặc pháp luật quy định."
+    }
+  },
+  {
+    "prompt": "Mười hộ nông dân tại một xã cùng ký hợp đồng hợp tác góp vốn và công sức để thành lập một tổ hợp tác trồng cây ăn quả, có chứng thực tại Ủy ban nhân dân xã. Sau một vụ mùa thất bát, tổ hợp tác nợ nhà cung cấp phân bón số tiền lớn hơn tài sản chung hiện có. Nhận định nào sau đây là chính xác về tư cách pháp lý và trách nhiệm trả nợ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tổ hợp tác có tư cách pháp nhân nhờ có hợp đồng chứng thực tại Ủy ban nhân dân xã, nên chỉ trả nợ trong phạm vi tài sản chung."
+      },
+      {
+        "key": "B",
+        "text": "Ủy ban nhân dân xã nơi chứng thực hợp đồng hợp tác phải chịu trách nhiệm trả thay phần nợ còn thiếu cho nhà cung cấp."
+      },
+      {
+        "key": "C",
+        "text": "Tổ hợp tác không có tư cách pháp nhân; nếu tài sản chung không đủ trả nợ thì các thành viên phải chịu trách nhiệm liên đới bằng tài sản riêng theo phần tương ứng với phần đóng góp, trừ trường hợp có thỏa thuận khác."
+      },
+      {
+        "key": "D",
+        "text": "Chỉ một mình tổ trưởng tổ hợp tác phải chịu trách nhiệm trả toàn bộ số nợ thiếu bằng tài sản riêng của cá nhân tổ trưởng."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Theo Điều 101 và Điều 103 Bộ luật Dân sự 2015, tổ hợp tác không có tư cách pháp nhân. Nghĩa vụ chung được thanh toán bằng tài sản chung của các thành viên; nếu không đủ thì các thành viên chịu trách nhiệm liên đới bằng tài sản riêng theo tỷ lệ phần đóng góp (trừ khi có thỏa thuận khác).",
+    "optionExplanations": {
+      "A": "Thủ tục chứng thực hợp đồng hợp tác tại Ủy ban nhân dân xã không biến tổ hợp tác thành một pháp nhân độc lập.",
+      "B": "Cơ quan chứng thực chỉ xác nhận tính xác thực của chữ ký, hợp đồng chứ không bảo lãnh nghĩa vụ tài chính cho các bên.",
+      "D": "Trách nhiệm tài sản đối với nghĩa vụ chung thuộc về tất cả các thành viên tham gia hợp đồng hợp tác chứ không dồn riêng lên tổ trưởng."
+    }
+  }
+]

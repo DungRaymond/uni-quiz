@@ -1,0 +1,842 @@
+[
+  {
+    "prompt": "Nhận định nào sau đây là ĐÚNG NHẤT khi xác định tiêu chí cơ bản để phân chia các kiểu pháp luật trong lịch sử theo quan điểm của chủ nghĩa Mác - Lênin?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dựa vào trình độ kỹ thuật lập pháp và mức độ hoàn thiện của hệ thống văn bản quy phạm pháp luật ở mỗi quốc gia."
+      },
+      {
+        "key": "B",
+        "text": "Dựa vào hình thức chính thể của nhà nước là quân chủ hay cộng hòa trong từng giai đoạn phát triển lịch sử."
+      },
+      {
+        "key": "C",
+        "text": "Dựa vào nguồn gốc hình thành của pháp luật là tập quán pháp, tiền lệ pháp hay văn bản quy phạm pháp luật."
+      },
+      {
+        "key": "D",
+        "text": "Dựa vào cơ sở kinh tế - xã hội tương ứng với một hình thái kinh tế - xã hội nhất định và bản chất giai cấp của pháp luật."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Kiểu pháp luật là tổng thể các dấu hiệu cơ bản, đặc thù của pháp luật, thể hiện bản chất giai cấp và những điều kiện tồn tại, phát triển của pháp luật trong một hình thái kinh tế - xã hội nhất định. Do đó, cơ sở kinh tế - xã hội và bản chất giai cấp là tiêu chí quyết định để phân biệt bốn kiểu pháp luật: chủ nô, phong kiến, tư sản và xã hội chủ nghĩa.",
+    "optionExplanations": {
+      "A": "Trình độ kỹ thuật lập pháp chỉ phản ánh mức độ phát triển về mặt hình thức, không quyết định bản chất giai cấp hay kiểu pháp luật.",
+      "B": "Hình thức chính thể thuộc về phạm trù hình thức nhà nước; nhiều quốc gia có chính thể khác nhau vẫn có thể thuộc cùng một kiểu pháp luật.",
+      "C": "Nguồn gốc hình thành và cách thức thể hiện quy phạm là tiêu chí để phân loại hình thức pháp luật bên ngoài chứ không phải kiểu pháp luật."
+    }
+  },
+  {
+    "prompt": "Điểm khác biệt bản chất nhất giữa khái niệm \"kiểu pháp luật\" và khái niệm \"hình thức pháp luật\" là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kiểu pháp luật thay đổi liên tục theo từng nhiệm kỳ chính phủ; còn hình thức pháp luật luôn giữ nguyên bất biến qua các thời kỳ lịch sử."
+      },
+      {
+        "key": "B",
+        "text": "Kiểu pháp luật chỉ tồn tại trong các nhà nước có hiến pháp thành văn; còn hình thức pháp luật tồn tại ở mọi nhà nước trong lịch sử."
+      },
+      {
+        "key": "C",
+        "text": "Kiểu pháp luật là sự sắp xếp các ngành luật trong một quốc gia; còn hình thức pháp luật là toàn bộ các văn bản luật do nghị viện ban hành."
+      },
+      {
+        "key": "D",
+        "text": "Kiểu pháp luật phản ánh nội dung, bản chất giai cấp gắn với hình thái kinh tế - xã hội; còn hình thức pháp luật phản ánh phương thức tồn tại và biểu hiện ra bên ngoài của pháp luật."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Trong lý luận chung về nhà nước và pháp luật, kiểu pháp luật trả lời câu hỏi pháp luật mang bản chất của giai cấp nào và phục vụ cho cơ sở kinh tế nào. Trong khi đó, hình thức pháp luật trả lời câu hỏi ý chí nhà nước được thể hiện ra bên ngoài dưới dạng nào (tập quán pháp, tiền lệ pháp hay văn bản quy phạm pháp luật).",
+    "optionExplanations": {
+      "A": "Kiểu pháp luật chỉ thay đổi khi có sự thay thế hình thái kinh tế - xã hội thông qua cách mạng xã hội, không thay đổi theo từng nhiệm kỳ chính phủ.",
+      "B": "Mọi nhà nước trong lịch sử đều có kiểu pháp luật tương ứng với hình thái kinh tế - xã hội của nó, không phụ thuộc vào việc có hiến pháp thành văn hay không.",
+      "C": "Sự sắp xếp các ngành luật và chế định pháp luật trong một quốc gia là khái niệm cấu trúc bên trong của hệ thống pháp luật, không phải kiểu pháp luật."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là SAI khi so sánh đặc điểm giữa pháp luật phong kiến và pháp luật tư sản?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pháp luật phong kiến công khai thừa nhận sự bất bình đẳng và đặc quyền, đặc lợi của giai cấp địa chủ, quý tộc."
+      },
+      {
+        "key": "B",
+        "text": "Pháp luật tư sản tuyên bố nguyên tắc mọi công dân đều bình đẳng trước pháp luật về mặt hình thức pháp lý."
+      },
+      {
+        "key": "C",
+        "text": "Pháp luật tư sản xóa bỏ hoàn toàn sự bất bình đẳng về kinh tế và bảo vệ lợi ích ngang nhau cho mọi tầng lớp dân cư."
+      },
+      {
+        "key": "D",
+        "text": "Cả pháp luật phong kiến và pháp luật tư sản đều bảo vệ chế độ tư hữu về tư liệu sản xuất của giai cấp thống trị."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Pháp luật tư sản là bước tiến lịch sử khi xóa bỏ đặc quyền đẳng cấp phong kiến và ghi nhận quyền bình đẳng về mặt pháp lý, nhưng trên thực tế vẫn duy trì và bảo vệ sự bất bình đẳng về kinh tế thông qua việc bảo vệ tuyệt đối quyền sở hữu tư nhân tư bản chủ nghĩa đối với tư liệu sản xuất.",
+    "optionExplanations": {
+      "A": "Nhận định này chính xác vì pháp luật phong kiến phân chia xã hội thành các đẳng cấp với quyền lợi và hình phạt khác nhau một cách công khai.",
+      "B": "Nhận định này chính xác vì tuyên ngôn bình đẳng trước pháp luật là nguyên tắc nền tảng trong hệ thống pháp luật tư sản.",
+      "D": "Nhận định này chính xác vì cả hai kiểu pháp luật đều thuộc nhóm pháp luật bóc lột, đặt nền tảng trên chế độ tư hữu về tư liệu sản xuất."
+    }
+  },
+  {
+    "prompt": "Quốc gia X trải qua một cuộc cách mạng xã hội làm sụp đổ hoàn toàn chế độ phong kiến và thiết lập nhà nước của giai cấp tư sản, nhưng trong giai đoạn đầu nhà nước mới vẫn tạm thời giữ lại một số quy định cũ về thương mại để điều chỉnh quan hệ xã hội. Hiện tượng này phản ánh đặc điểm nào của sự phát triển kiểu pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sự thay thế kiểu pháp luật diễn ra hoàn toàn tự phát mà không cần thông qua cuộc cách mạng xã hội."
+      },
+      {
+        "key": "B",
+        "text": "Tính kế thừa trong phát triển pháp luật, nhưng các quy định cũ được giữ lại phải phục vụ cho bản chất của kiểu pháp luật mới."
+      },
+      {
+        "key": "C",
+        "text": "Hai kiểu pháp luật đối lập về bản chất giai cấp có thể tồn tại song song lâu dài với tư cách bình đẳng trong một nhà nước."
+      },
+      {
+        "key": "D",
+        "text": "Kiểu pháp luật mới chưa hình thành nên nhà nước tư sản vẫn mang bản chất của kiểu pháp luật phong kiến."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Sự thay thế kiểu pháp luật cũ bằng kiểu pháp luật mới diễn ra tất yếu thông qua cách mạng xã hội, nhưng không phải là sự phủ định sạch trơn. Nhà nước mới có thể kế thừa những yếu tố kỹ thuật pháp lý hoặc quy phạm tiến bộ của pháp luật cũ, cải tạo chúng để phục vụ ý chí và lợi ích của giai cấp thống trị mới.",
+    "optionExplanations": {
+      "A": "Sự thay thế kiểu pháp luật luôn gắn liền với cuộc cách mạng xã hội làm thay đổi bản chất nhà nước và hình thái kinh tế - xã hội, không diễn ra tự phát.",
+      "C": "Trong một nhà nước thống nhất, pháp luật chỉ mang bản chất của giai cấp đang nắm giữ quyền lực nhà nước, không thể tồn tại hai kiểu pháp luật ngang hàng.",
+      "D": "Khi nhà nước tư sản đã được thiết lập, pháp luật do nhà nước đó thừa nhận và bảo đảm thực hiện mang bản chất của kiểu pháp luật tư sản."
+    }
+  },
+  {
+    "prompt": "Đặc điểm nào sau đây thể hiện rõ nhất sự khác biệt về bản chất của kiểu pháp luật xã hội chủ nghĩa so với ba kiểu pháp luật trước đó trong lịch sử?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pháp luật xã hội chủ nghĩa là kiểu pháp luật đầu tiên sử dụng hình thức văn bản quy phạm pháp luật làm nguồn luật chủ yếu."
+      },
+      {
+        "key": "B",
+        "text": "Pháp luật xã hội chủ nghĩa không cần sử dụng biện pháp cưỡng chế nhà nước mà chỉ dựa vào sự tự giác của công dân."
+      },
+      {
+        "key": "C",
+        "text": "Pháp luật xã hội chủ nghĩa chỉ điều chỉnh các quan hệ kinh tế mà không can thiệp vào lĩnh vực đời sống tinh thần và đạo đức."
+      },
+      {
+        "key": "D",
+        "text": "Pháp luật xã hội chủ nghĩa thể hiện ý chí của giai cấp công nhân và đại đa số nhân dân lao động, hướng tới xóa bỏ áp bức, bóc lột."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Ba kiểu pháp luật chủ nô, phong kiến, tư sản đều phản ánh ý chí của thiểu số giai cấp bóc lột nhằm duy trì sự thống trị đối với đa số nhân dân. Ngược lại, pháp luật xã hội chủ nghĩa mang bản chất giai cấp công nhân, thể hiện ý chí của nhân dân lao động chiếm đa số trong xã hội, hướng tới công bằng và giải phóng con người.",
+    "optionExplanations": {
+      "A": "Văn bản quy phạm pháp luật đã xuất hiện từ thời cổ đại và phát triển rất mạnh trong kiểu pháp luật tư sản, không phải đặc quyền riêng của kiểu xã hội chủ nghĩa.",
+      "B": "Cưỡng chế nhà nước vẫn là thuộc tính bắt buộc của mọi kiểu pháp luật để bảo đảm tính nghiêm minh khi có hành vi vi phạm xảy ra.",
+      "C": "Pháp luật xã hội chủ nghĩa điều chỉnh nhiều lĩnh vực rộng lớn của đời sống xã hội, đồng thời có mối quan hệ mật thiết với đạo đức xã hội chủ nghĩa."
+    }
+  },
+  {
+    "prompt": "Trong thực tiễn lịch sử pháp luật Việt Nam, Bộ luật Hồng Đức (Quốc triều hình luật) thời nhà Lê sơ có nhiều quy định tiến bộ bảo vệ quyền lợi của phụ nữ, nhưng vẫn quy định hình phạt nặng hơn đối với thường dân xâm phạm quan lại so với trường hợp ngược lại. Điều này chứng tỏ Bộ luật Hồng Đức thuộc kiểu pháp luật nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kiểu pháp luật chủ nô vì vẫn còn quy định về tầng lớp nô tỳ trong xã hội."
+      },
+      {
+        "key": "B",
+        "text": "Kiểu pháp luật tư sản vì đã bước đầu ghi nhận quyền tài sản của người phụ nữ."
+      },
+      {
+        "key": "C",
+        "text": "Kiểu pháp luật phong kiến vì bản chất vẫn bảo vệ trật tự đẳng cấp và đặc quyền của giai cấp địa chủ, quan lại."
+      },
+      {
+        "key": "D",
+        "text": "Kiểu pháp luật hỗn hợp giữa phong kiến và xã hội chủ nghĩa vì có tính nhân đạo cao."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Dù chứa đựng nhiều giá trị nhân văn và kỹ thuật lập pháp tiến bộ, Quốc triều hình luật vẫn đặt nền tảng trên chế độ sở hữu ruộng đất phong kiến và nguyên tắc \"bát nghị\" bảo vệ đặc quyền đẳng cấp của hoàng tộc, quan lại. Do đó, xét về cơ sở kinh tế và bản chất giai cấp, đây là điển hình của kiểu pháp luật phong kiến.",
+    "optionExplanations": {
+      "A": "Sự tồn tại tàn dư của nô tỳ trong gia đình quý tộc không làm thay đổi hình thái kinh tế - xã hội chủ đạo là chế độ phong kiến.",
+      "B": "Việc ghi nhận một số quyền cho phụ nữ xuất phát từ truyền thống văn hóa dân tộc chứ không dựa trên phương thức sản xuất tư bản chủ nghĩa.",
+      "D": "Trong lý luận pháp luật không tồn tại kiểu pháp luật hỗn hợp; kiểu pháp luật xã hội chủ nghĩa chỉ hình thành sau khi có nhà nước xã hội chủ nghĩa."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là ĐÚNG khi phân biệt giữa \"kiểu pháp luật\" và \"hệ thống pháp luật\"?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Các quốc gia có cùng một kiểu pháp luật luôn có hệ thống pháp luật giống hệt nhau về tên gọi và số lượng các ngành luật."
+      },
+      {
+        "key": "B",
+        "text": "Một quốc gia có thể thay đổi hoàn toàn hệ thống pháp luật nhưng không bao giờ thay đổi kiểu pháp luật của mình."
+      },
+      {
+        "key": "C",
+        "text": "Kiểu pháp luật là khái niệm chỉ dùng cho luật quốc tế; còn hệ thống pháp luật là khái niệm chỉ dùng cho luật quốc gia."
+      },
+      {
+        "key": "D",
+        "text": "Hệ thống pháp luật phản ánh cấu trúc bên trong gồm các ngành luật, chế định pháp luật của một quốc gia cụ thể; còn kiểu pháp luật phản ánh bản chất chung của pháp luật gắn với một hình thái kinh tế - xã hội."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Kiểu pháp luật là sự khái quát hóa theo hình thái kinh tế - xã hội (ví dụ nhiều nước tư bản đều thuộc kiểu pháp luật tư sản). Trong khi đó, hệ thống pháp luật mang tính đặc thù quốc gia hoặc truyền thống pháp lý, thể hiện qua cấu trúc các quy phạm, chế định, ngành luật và hệ thống văn bản của nước đó.",
+    "optionExplanations": {
+      "A": "Các quốc gia cùng kiểu pháp luật tư sản như Pháp và Hoa Kỳ vẫn có hệ thống pháp luật và cấu trúc ngành luật rất khác nhau.",
+      "B": "Khi có cách mạng xã hội làm thay đổi hình thái kinh tế - xã hội, kiểu pháp luật của quốc gia đó tất yếu sẽ thay đổi theo.",
+      "C": "Cả hai khái niệm đều được sử dụng phổ biến khi nghiên cứu pháp luật quốc gia trong lý luận chung về nhà nước và pháp luật."
+    }
+  },
+  {
+    "prompt": "Vì sao pháp luật xã hội chủ nghĩa được coi là kiểu pháp luật có tính nhân dân sâu sắc nhưng vẫn mang tính giai cấp?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vì pháp luật xã hội chủ nghĩa chỉ bảo vệ quyền lợi của công nhân và tước bỏ mọi quyền công dân của các tầng lớp khác."
+      },
+      {
+        "key": "B",
+        "text": "Vì pháp luật xã hội chủ nghĩa phản ánh ý chí của giai cấp công nhân, mà lợi ích căn bản của giai cấp này thống nhất với lợi ích của nhân dân lao động."
+      },
+      {
+        "key": "C",
+        "text": "Vì pháp luật xã hội chủ nghĩa do toàn thể nhân dân trực tiếp soạn thảo và biểu quyết thông qua đối với từng văn bản luật."
+      },
+      {
+        "key": "D",
+        "text": "Vì trong xã hội xã hội chủ nghĩa không còn bất kỳ sự khác biệt nào về giai cấp, tầng lớp hay lợi ích kinh tế."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Bất kỳ kiểu pháp luật nào cũng mang tính giai cấp. Ở kiểu pháp luật xã hội chủ nghĩa, tính giai cấp thể hiện ở việc bảo vệ lợi ích và địa vị lãnh đạo của giai cấp công nhân; đồng thời lợi ích của giai cấp công nhân phù hợp với lợi ích của nông dân, trí thức và đông đảo nhân dân lao động nên pháp luật mang tính nhân dân rộng rãi.",
+    "optionExplanations": {
+      "A": "Pháp luật xã hội chủ nghĩa bảo vệ quyền và lợi ích hợp pháp của mọi công dân, không tước bỏ quyền công dân của các tầng lớp nhân dân khác.",
+      "C": "Nhân dân thực hiện quyền lực chủ yếu thông qua cơ quan đại diện là Quốc hội, không trực tiếp soạn thảo từng văn bản luật.",
+      "D": "Trong thời kỳ quá độ lên chủ nghĩa xã hội vẫn còn sự tồn tại của nhiều giai cấp, tầng lớp và các thành phần kinh tế khác nhau."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là ĐÚNG NHẤT về khái niệm \"hình thức bên ngoài của pháp luật\" (nguồn của pháp luật)?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Là sự liên kết giữa các quy phạm pháp luật, chế định pháp luật và ngành luật tạo nên cấu trúc chỉnh thể của pháp luật."
+      },
+      {
+        "key": "B",
+        "text": "Là các nguyên tắc đạo đức, phong tục truyền thống được cộng đồng dân cư tự giác tuân theo mà không cần sự thừa nhận của nhà nước."
+      },
+      {
+        "key": "C",
+        "text": "Là toàn bộ các văn bản áp dụng pháp luật do cơ quan hành chính và tòa án ban hành để giải quyết các vụ việc cụ thể."
+      },
+      {
+        "key": "D",
+        "text": "Là cách thức mà giai cấp thống trị sử dụng để nâng ý chí của mình lên thành pháp luật, biểu hiện ra bên ngoài dưới dạng tập quán pháp, tiền lệ pháp hoặc văn bản quy phạm pháp luật."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Hình thức bên ngoài của pháp luật (thường gọi là nguồn pháp luật) là phương thức tồn tại và biểu hiện ra bên ngoài của các quy phạm pháp luật, giúp chủ thể nhận biết và thực hiện pháp luật. Trong lịch sử có ba hình thức cơ bản là tập quán pháp, tiền lệ pháp và văn bản quy phạm pháp luật.",
+    "optionExplanations": {
+      "A": "Sự liên kết giữa quy phạm, chế định và ngành luật là khái niệm hình thức bên trong (cấu trúc của hệ thống pháp luật), không phải hình thức bên ngoài.",
+      "B": "Phong tục truyền thống chưa được nhà nước thừa nhận chỉ là quy phạm xã hội thông thường, chưa trở thành hình thức của pháp luật.",
+      "C": "Văn bản áp dụng pháp luật là văn bản cá biệt chỉ áp dụng một lần cho đối tượng cụ thể, không phải là hình thức chứa đựng quy phạm pháp luật chung."
+    }
+  },
+  {
+    "prompt": "Ở một vùng đồng bào dân tộc thiểu số tại Việt Nam có tập quán truyền thống giải quyết tranh chấp đất đai bằng cách phạt vạ gia súc và chia lại đất theo phán quyết của già làng, trái với quy định về thẩm quyền giải quyết tranh chấp của Luật Đất đai. Tập quán này có thể được thừa nhận là tập quán pháp để Tòa án áp dụng hay không?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Có thể áp dụng nếu tập quán đó đã tồn tại ổn định qua nhiều thế hệ và được cả hai bên tranh chấp đồng ý."
+      },
+      {
+        "key": "B",
+        "text": "Có thể áp dụng nếu già làng lập văn bản xác nhận nội dung tập quán gửi cho Ủy ban nhân dân cấp xã."
+      },
+      {
+        "key": "C",
+        "text": "Không thể áp dụng vì tập quán muốn được thừa nhận thành pháp luật ở Việt Nam không được trái với các nguyên tắc cơ bản của pháp luật hiện hành."
+      },
+      {
+        "key": "D",
+        "text": "Không thể áp dụng vì pháp luật Việt Nam tuyệt đối cấm sử dụng bất kỳ tập quán nào trong xét xử dân sự."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Theo Bộ luật Dân sự và lý luận pháp luật Việt Nam, tập quán chỉ được áp dụng khi pháp luật không có quy định, các bên không có thỏa thuận và tập quán đó không trái với các nguyên tắc cơ bản của pháp luật. Tập quán phạt vạ và tự chia đất trái thẩm quyền là trái với nguyên tắc pháp chế và quy định bắt buộc của Luật Đất đai nên không được thừa nhận.",
+    "optionExplanations": {
+      "A": "Sự tồn tại lâu đời và sự đồng thuận của các bên không thể hợp pháp hóa một tập quán trái với nguyên tắc cơ bản của pháp luật nhà nước.",
+      "B": "Già làng và Ủy ban nhân dân cấp xã không có thẩm quyền công nhận tập quán trái luật thành nguồn pháp luật để giải quyết tranh chấp.",
+      "D": "Pháp luật Việt Nam vẫn cho phép áp dụng tập quán trong một số lĩnh vực như dân sự, hôn nhân và gia đình nếu đáp ứng đủ điều kiện luật định."
+    }
+  },
+  {
+    "prompt": "Đặc điểm nào giúp phân biệt rõ ràng nhất giữa \"tập quán thông thường\" và \"tập quán pháp\"?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tập quán pháp có lịch sử hình thành lâu đời hơn tập quán thông thường và chỉ tồn tại ở vùng nông thôn."
+      },
+      {
+        "key": "B",
+        "text": "Tập quán pháp chỉ điều chỉnh các quan hệ về hôn nhân gia đình; còn tập quán thông thường điều chỉnh mọi lĩnh vực đời sống."
+      },
+      {
+        "key": "C",
+        "text": "Tập quán pháp luôn được ghi chép thành văn bản luật do Quốc hội thông qua; còn tập quán thông thường chỉ truyền miệng."
+      },
+      {
+        "key": "D",
+        "text": "Tập quán pháp được nhà nước thừa nhận và bảo đảm thực hiện bằng sức mạnh cưỡng chế nhà nước; còn tập quán thông thường chỉ được bảo đảm bằng dư luận xã hội."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Tập quán pháp vốn xuất phát từ tập quán xã hội, nhưng điểm chuyển hóa về chất là sự thừa nhận của nhà nước (nâng lên thành quy tắc xử sự chung có tính bắt buộc). Nhờ sự thừa nhận đó, tập quán pháp mang tính quyền lực nhà nước và được bảo đảm thực hiện bằng biện pháp cưỡng chế nhà nước.",
+    "optionExplanations": {
+      "A": "Tập quán pháp hình thành từ tập quán thông thường nên không thể có lịch sử lâu đời hơn và cũng có thể tồn tại ở cả đô thị hay thương mại quốc tế.",
+      "B": "Tập quán pháp có thể xuất hiện trong nhiều lĩnh vực như dân sự, thương mại, hàng hải chứ không chỉ giới hạn ở hôn nhân gia đình.",
+      "C": "Tập quán pháp về bản chất là hình thức pháp luật bất thành văn hoặc được dẫn chiếu áp dụng, không đồng nhất với văn bản luật của Quốc hội."
+    }
+  },
+  {
+    "prompt": "Trong hệ thống pháp luật Việt Nam hiện nay, chủ thể nào có thẩm quyền lựa chọn và công bố án lệ để các Tòa án nghiên cứu, áp dụng trong xét xử?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ủy ban Thường vụ Quốc hội lựa chọn và Chủ tịch Quốc hội ký quyết định công bố."
+      },
+      {
+        "key": "B",
+        "text": "Hội đồng Thẩm phán Tòa án nhân dân tối cao lựa chọn và Chánh án Tòa án nhân dân tối cao công bố."
+      },
+      {
+        "key": "C",
+        "text": "Bộ trưởng Bộ Tư pháp lựa chọn và Thủ tướng Chính phủ ký nghị định ban hành."
+      },
+      {
+        "key": "D",
+        "text": "Viện trưởng Viện kiểm sát nhân dân tối cao lựa chọn và Hội đồng Thẩm phán Tòa án nhân dân tối cao công bố."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Theo quy định của Luật Tổ chức Tòa án nhân dân và Nghị quyết của Hội đồng Thẩm phán Tòa án nhân dân tối cao về quy trình lựa chọn, công bố và áp dụng án lệ, Hội đồng Thẩm phán Tòa án nhân dân tối cao có thẩm quyền thông qua và lựa chọn án lệ, sau đó Chánh án Tòa án nhân dân tối cao là người công bố án lệ.",
+    "optionExplanations": {
+      "A": "Ủy ban Thường vụ Quốc hội có thẩm quyền giải thích Hiến pháp, luật, pháp lệnh, không trực tiếp lựa chọn và công bố án lệ của ngành Tòa án.",
+      "C": "Bộ Tư pháp và Chính phủ thuộc nhánh hành pháp, không có thẩm quyền lựa chọn và công bố án lệ từ các bản án, quyết định của Tòa án.",
+      "D": "Viện kiểm sát nhân dân tối cao chỉ có quyền đề xuất bản án, quyết định để xem xét phát triển thành án lệ chứ không có thẩm quyền lựa chọn."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là ĐÚNG về vị trí và điều kiện áp dụng án lệ trong thực tiễn xét xử tại Việt Nam?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Án lệ có giá trị pháp lý cao hơn Hiến pháp và luật nếu án lệ đó giải quyết vụ việc mới phát sinh."
+      },
+      {
+        "key": "B",
+        "text": "Mọi bản án sơ thẩm đã có hiệu lực của Tòa án nhân dân cấp huyện đều tự động trở thành án lệ bắt buộc áp dụng toàn quốc."
+      },
+      {
+        "key": "C",
+        "text": "Án lệ được nghiên cứu, áp dụng trong xét xử nhằm bảo đảm những vụ việc có tình huống pháp lý tương tự nhau thì phải được giải quyết như nhau."
+      },
+      {
+        "key": "D",
+        "text": "Khi đã có quy định rõ ràng trong văn bản quy phạm pháp luật và án lệ có nội dung khác với văn bản đó, Tòa án bắt buộc phải ưu tiên áp dụng án lệ."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Án lệ ở Việt Nam là những lập luận, phán quyết trong bản án, quyết định đã có hiệu lực pháp luật của Tòa án về một vụ việc cụ thể được Hội đồng Thẩm phán Tòa án nhân dân tối cao lựa chọn và Chánh án Tòa án nhân dân tối cao công bố để các Tòa án nghiên cứu, áp dụng khi giải quyết các vụ việc tương tự, bảo đảm tính thống nhất.",
+    "optionExplanations": {
+      "A": "Trong hệ thống nguồn pháp luật Việt Nam, văn bản quy phạm pháp luật giữ vị trí chủ đạo; án lệ không bao giờ có giá trị cao hơn Hiến pháp và luật.",
+      "B": "Không phải mọi bản án có hiệu lực đều là án lệ; bản án phải trải qua quy trình rà soát, lựa chọn và công bố chính thức mới trở thành án lệ.",
+      "D": "Án lệ chỉ đóng vai trò bổ trợ, làm rõ quy định pháp luật hoặc lấp khoảng trống; văn bản quy phạm pháp luật vẫn là nguồn ưu tiên hàng đầu."
+    }
+  },
+  {
+    "prompt": "Một thẩm phán Tòa án nhân dân tỉnh K giải quyết một vụ án tranh chấp hợp đồng dân sự phức tạp. Dù đã có án lệ số 05 do Chánh án Tòa án nhân dân tối cao công bố có tình tiết tương tự, thẩm phán vẫn không viện dẫn án lệ mà tự giải thích luật theo hướng ngược lại với án lệ mà không nêu lý do. Hành vi này vi phạm nguyên tắc nào trong áp dụng án lệ tại Việt Nam?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vi phạm nguyên tắc chỉ có Tòa án nhân dân tối cao mới được quyền viện dẫn án lệ trong bản án."
+      },
+      {
+        "key": "B",
+        "text": "Vi phạm nguyên tắc Tòa án nhân dân cấp tỉnh không có quyền giải thích luật khi xét xử sơ thẩm."
+      },
+      {
+        "key": "C",
+        "text": "Vi phạm nguyên tắc mọi bản án dân sự bắt buộc phải trích dẫn ít nhất một án lệ thì mới có hiệu lực thi hành."
+      },
+      {
+        "key": "D",
+        "text": "Vi phạm nguyên tắc khi xét xử vụ việc có tình huống pháp lý tương tự mà không áp dụng án lệ thì Tòa án phải nêu rõ lý do trong bản án, quyết định."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Theo quy chế áp dụng án lệ tại Việt Nam, khi xét xử vụ việc có tình huống pháp lý tương tự với án lệ đã được công bố, Tòa án phải nghiên cứu, áp dụng án lệ; trường hợp không áp dụng án lệ thì phải phân tích, lập luận nêu rõ lý do trong bản án, quyết định của mình.",
+    "optionExplanations": {
+      "A": "Tòa án các cấp đều có quyền và trách nhiệm nghiên cứu, viện dẫn áp dụng án lệ đã được công bố trong quá trình xét xử.",
+      "B": "Thẩm phán có quyền áp dụng và nhận định pháp luật đối với vụ án cụ thể; vấn đề ở đây là bỏ qua án lệ tương tự mà không giải trình.",
+      "C": "Nếu vụ việc đã có quy phạm pháp luật rõ ràng và không có tình huống tương tự án lệ, bản án không bắt buộc phải trích dẫn án lệ."
+    }
+  },
+  {
+    "prompt": "Trong ba hình thức pháp luật cơ bản, vì sao văn bản quy phạm pháp luật được coi là hình thức pháp luật chủ yếu và tiến bộ nhất tại Việt Nam hiện nay?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vì văn bản quy phạm pháp luật ra đời sớm nhất trong lịch sử loài người và có tính ổn định tuyệt đối."
+      },
+      {
+        "key": "B",
+        "text": "Vì văn bản quy phạm pháp luật có thể dự liệu được toàn bộ mọi tình huống phát sinh trong tương lai mà không bao giờ có lỗ hổng."
+      },
+      {
+        "key": "C",
+        "text": "Vì văn bản quy phạm pháp luật cho phép mọi công dân tự do sửa đổi nội dung quy phạm cho phù hợp với từng địa phương."
+      },
+      {
+        "key": "D",
+        "text": "Vì văn bản quy phạm pháp luật thể hiện tính thành văn, rõ ràng, chính xác, thống nhất, dễ phổ biến và dễ áp dụng rộng rãi trong thực tiễn."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Văn bản quy phạm pháp luật được ban hành theo trình tự, thủ tục và thẩm quyền chặt chẽ, sử dụng ngôn ngữ pháp lý chuẩn xác, thành văn nên bảo đảm tính minh bạch, thống nhất, dễ tiếp cận và dễ thực hiện trên phạm vi toàn quốc hoặc địa phương.",
+    "optionExplanations": {
+      "A": "Hình thức pháp luật ra đời sớm nhất trong lịch sử là tập quán pháp, không phải văn bản quy phạm pháp luật.",
+      "B": "Dù ưu việt, văn bản quy phạm pháp luật vẫn có thể tồn tại khoảng trống hoặc lạc hậu so với sự phát triển nhanh của đời sống xã hội.",
+      "C": "Chỉ những cơ quan, người có thẩm quyền theo luật định mới có quyền ban hành, sửa đổi văn bản quy phạm pháp luật, công dân không tự sửa đổi được."
+    }
+  },
+  {
+    "prompt": "Văn bản nào sau đây KHÔNG phải là văn bản quy phạm pháp luật trong hệ thống pháp luật Việt Nam?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nghị định của Chính phủ quy định chi tiết một số điều của Luật Bảo vệ môi trường."
+      },
+      {
+        "key": "B",
+        "text": "Thông tư của Bộ trưởng Bộ Giáo dục và Đào tạo ban hành Quy chế tuyển sinh đại học."
+      },
+      {
+        "key": "C",
+        "text": "Quyết định của Chủ tịch Ủy ban nhân dân thành phố Hà Nội về việc bổ nhiệm Giám đốc Sở Nội vụ."
+      },
+      {
+        "key": "D",
+        "text": "Nghị quyết của Hội đồng nhân dân tỉnh Quảng Ninh quy định mức thu phí tham quan danh lam thắng cảnh."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Quyết định bổ nhiệm Giám đốc Sở Nội vụ chỉ áp dụng một lần đối với một cá nhân cụ thể, không chứa quy tắc xử sự chung áp dụng nhiều lần đối với nhiều đối tượng nên đây là văn bản áp dụng pháp luật (văn bản cá biệt), không phải văn bản quy phạm pháp luật.",
+    "optionExplanations": {
+      "A": "Nghị định của Chính phủ chứa quy tắc xử sự chung, áp dụng nhiều lần trên phạm vi cả nước nên là văn bản quy phạm pháp luật.",
+      "B": "Thông tư của Bộ trưởng ban hành quy chế áp dụng chung cho các cơ sở đào tạo và thí sinh là văn bản quy phạm pháp luật.",
+      "D": "Nghị quyết của Hội đồng nhân dân cấp tỉnh quy định mức thu phí áp dụng chung tại địa phương là văn bản quy phạm pháp luật."
+    }
+  },
+  {
+    "prompt": "Điểm khác biệt cơ bản giữa \"tiền lệ pháp\" (án lệ) và \"tập quán pháp\" là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tiền lệ pháp hình thành từ hoạt động xét xử hoặc giải quyết vụ việc cụ thể của Tòa án hoặc cơ quan hành chính có thẩm quyền; còn tập quán pháp hình thành từ thói quen xử sự lâu đời trong đời sống xã hội được nhà nước thừa nhận."
+      },
+      {
+        "key": "B",
+        "text": "Tiền lệ pháp chỉ áp dụng cho người nước ngoài; còn tập quán pháp chỉ áp dụng cho công dân Việt Nam tại vùng miền núi."
+      },
+      {
+        "key": "C",
+        "text": "Tiền lệ pháp không có giá trị bắt buộc; còn tập quán pháp có giá trị bắt buộc cao hơn cả Hiến pháp."
+      },
+      {
+        "key": "D",
+        "text": "Tiền lệ pháp do cơ quan lập pháp ban hành theo quy trình ba kỳ họp; còn tập quán pháp do cơ quan hành pháp ban hành."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Nguồn gốc hình thành của tiền lệ pháp là các quyết định, bản án đã có hiệu lực của cơ quan nhà nước (chủ yếu là Tòa án) khi giải quyết một vụ việc cụ thể rồi được thừa nhận làm mẫu cho các vụ việc tương tự về sau. Trong khi đó, tập quán pháp bắt nguồn từ các quy tắc xử sự truyền thống trong cộng đồng dân cư.",
+    "optionExplanations": {
+      "B": "Cả hai hình thức pháp luật này đều không phân biệt đối tượng áp dụng dựa trên tiêu chí quốc tịch hay chỉ giới hạn ở vùng miền núi.",
+      "C": "Khi đã được nhà nước thừa nhận, cả hai đều có tính bắt buộc áp dụng nhất định và đều không thể cao hơn Hiến pháp.",
+      "D": "Cơ quan lập pháp ban hành văn bản luật, không phải tiền lệ pháp; tập quán pháp cũng không do cơ quan hành pháp tự sáng tạo ra."
+    }
+  },
+  {
+    "prompt": "Anh Minh điều khiển xe máy lưu thông trên đường, khi thấy tín hiệu đèn giao thông chuyển sang màu đỏ tại ngã tư, anh Minh đã chủ động giảm tốc độ và dừng xe trước vạch dừng. Hành vi dừng xe trước đèn đỏ của anh Minh thuộc hình thức thực hiện pháp luật nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Thi hành pháp luật vì anh Minh đã chủ động thực hiện nghĩa vụ dừng xe theo quy định."
+      },
+      {
+        "key": "B",
+        "text": "Tuân thủ pháp luật vì anh Minh đã kiềm chế không thực hiện hành vi vượt đèn đỏ mà pháp luật cấm."
+      },
+      {
+        "key": "C",
+        "text": "Sử dụng pháp luật vì anh Minh có quyền lựa chọn dừng xe hoặc đi tiếp tùy theo tình trạng đường vắng."
+      },
+      {
+        "key": "D",
+        "text": "Áp dụng pháp luật vì anh Minh đang thực hiện mệnh lệnh điều hành của hệ thống đèn tín hiệu giao thông."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Đây là tình huống dễ gây nhầm lẫn giữa tuân thủ và thi hành pháp luật. Quy phạm pháp luật giao thông quy định cấm hành vi không chấp hành hiệu lệnh đèn tín hiệu (cấm vượt đèn đỏ). Việc anh Minh dừng xe thực chất là sự kiềm chế, không thực hiện điều pháp luật cấm nên thuộc hình thức tuân thủ pháp luật.",
+    "optionExplanations": {
+      "A": "Thi hành pháp luật gắn với quy phạm bắt buộc chủ thể phải thực hiện hành vi tích cực cụ thể, không phải sự kiềm chế trước điều cấm.",
+      "C": "Chấp hành tín hiệu đèn đỏ là yêu cầu bắt buộc đối với mọi người tham gia giao thông, không phải quyền tùy nghi lựa chọn.",
+      "D": "Áp dụng pháp luật chỉ do cơ quan nhà nước hoặc chủ thể có thẩm quyền thực hiện; công dân tham gia giao thông không phải chủ thể áp dụng pháp luật."
+    }
+  },
+  {
+    "prompt": "Chị Lan làm việc tại một doanh nghiệp tư nhân và có thu nhập đến mức phải đóng thuế thu nhập cá nhân. Cuối năm, chị Lan chủ động thực hiện nghĩa vụ kê khai và nộp đầy đủ số tiền thuế vào ngân sách nhà nước, đồng thời nộp hồ sơ đề nghị giảm trừ gia cảnh cho con nhỏ. Hai hành vi này của chị Lan lần lượt là những hình thức thực hiện pháp luật nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nộp thuế là tuân thủ pháp luật; đề nghị giảm trừ gia cảnh là thi hành pháp luật."
+      },
+      {
+        "key": "B",
+        "text": "Nộp thuế là áp dụng pháp luật; đề nghị giảm trừ gia cảnh là tuân thủ pháp luật."
+      },
+      {
+        "key": "C",
+        "text": "Nộp thuế là thi hành pháp luật; đề nghị giảm trừ gia cảnh là sử dụng pháp luật."
+      },
+      {
+        "key": "D",
+        "text": "Cả hai hành vi đều là sử dụng pháp luật vì chị Lan tự nguyện thực hiện."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Đóng thuế là nghĩa vụ hiến định bắt buộc đối với người có thu nhập chịu thuế, đòi hỏi chủ thể phải chủ động hành động để làm điều pháp luật bắt buộc nên là thi hành pháp luật. Trong khi đó, đề nghị giảm trừ gia cảnh là quyền lợi pháp luật trao cho người nộp thuế (có thể thực hiện hoặc không) nên là sử dụng pháp luật.",
+    "optionExplanations": {
+      "A": "Nộp thuế là thực hiện nghĩa vụ bắt buộc bằng hành động tích cực chứ không phải kiềm chế điều cấm; giảm trừ gia cảnh là quyền chứ không phải nghĩa vụ.",
+      "B": "Người nộp thuế là công dân nên không thể là chủ thể thực hiện hoạt động áp dụng pháp luật mang tính quyền lực nhà nước.",
+      "D": "Việc nộp thuế mang tính chất bắt buộc theo luật định chứ không phải quyền tùy nghi muốn đóng hay không."
+    }
+  },
+  {
+    "prompt": "Ông Hùng là một người dân đủ điều kiện tham gia bầu cử đại biểu Quốc hội. Đến ngày bầu cử, vì bận công việc gia đình đột xuất nên ông Hùng quyết định không đến điểm bỏ phiếu để thực hiện quyền bầu cử của mình. Hành vi không đi bỏ phiếu của ông Hùng được xếp vào hình thức thực hiện pháp luật nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sử dụng pháp luật vì bầu cử là quyền của công dân nên chủ thể có thể lựa chọn thực hiện hoặc không thực hiện."
+      },
+      {
+        "key": "B",
+        "text": "Vi phạm pháp luật hành chính vì công dân không thực hiện nghĩa vụ chính trị đối với nhà nước."
+      },
+      {
+        "key": "C",
+        "text": "Tuân thủ pháp luật vì ông Hùng đã không làm điều gì gây rối trật tự tại khu vực bỏ phiếu."
+      },
+      {
+        "key": "D",
+        "text": "Không thực hiện pháp luật dưới bất kỳ hình thức nào vì ông Hùng đã từ chối tham gia quan hệ pháp luật."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Sử dụng pháp luật là hình thức thực hiện pháp luật gắn với quy phạm trao quyền, trong đó chủ thể có quyền tự do lựa chọn thực hiện hoặc không thực hiện quyền mà pháp luật cho phép. Theo Hiến pháp và pháp luật Việt Nam, bầu cử là quyền của công dân, không phải nghĩa vụ bắt buộc phải đi bỏ phiếu.",
+    "optionExplanations": {
+      "B": "Vì pháp luật không quy định đi bầu cử là nghĩa vụ bắt buộc có chế tài xử phạt tại Việt Nam nên hành vi này không phải vi phạm pháp luật.",
+      "C": "Tuân thủ pháp luật là kiềm chế không làm điều pháp luật cấm; việc không đi bầu cử liên quan đến quy phạm trao quyền chứ không phải quy phạm cấm đoán.",
+      "D": "Trong lý luận pháp luật, việc chủ thể lựa chọn không thực hiện một quyền được trao vẫn được tính là biểu hiện của hình thức sử dụng pháp luật."
+    }
+  },
+  {
+    "prompt": "Tình huống nào sau đây là hoạt động \"áp dụng pháp luật\" đúng nghĩa theo lý luận chung về nhà nước và pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Giám đốc một công ty trách nhiệm hữu hạn tư nhân ra quyết định khen thưởng nhân viên có thành tích xuất sắc cuối năm."
+      },
+      {
+        "key": "B",
+        "text": "Chiến sĩ Cảnh sát giao thông đang làm nhiệm vụ lập biên bản và ra quyết định xử phạt vi phạm hành chính đối với người chạy quá tốc độ."
+      },
+      {
+        "key": "C",
+        "text": "Hai công dân đến văn phòng công chứng để ký kết hợp đồng chuyển nhượng quyền sử dụng đất ở."
+      },
+      {
+        "key": "D",
+        "text": "Một sinh viên luật chủ động đọc và chấp hành đúng nội quy phòng thi trong kỳ thi kết thúc học phần."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Áp dụng pháp luật là hình thức thực hiện pháp luật đặc biệt, chỉ do cơ quan nhà nước, nhà chức trách hoặc tổ chức xã hội được nhà nước trao quyền thực hiện theo trình tự chặt chẽ, nhằm cá biệt hóa quy phạm pháp luật vào trường hợp cụ thể. Cảnh sát giao thông xử phạt vi phạm hành chính là hoạt động áp dụng pháp luật điển hình.",
+    "optionExplanations": {
+      "A": "Giám đốc doanh nghiệp tư nhân không phải cơ quan nhà nước hay chủ thể mang quyền lực công; việc khen thưởng nội bộ là sử dụng pháp luật lao động.",
+      "C": "Hai công dân ký hợp đồng chuyển nhượng tài sản là hình thức sử dụng pháp luật, thực hiện quyền tự do giao kết hợp đồng dân sự.",
+      "D": "Sinh viên chấp hành nội quy thi là thực hiện nghĩa vụ và kiềm chế điều cấm, thuộc hình thức thi hành hoặc tuân thủ pháp luật."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là ĐÚNG NHẤT khi phân biệt giữa \"tuân thủ pháp luật\" và \"thi hành pháp luật\"?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tuân thủ pháp luật thể hiện dưới dạng hành vi thụ động (kiềm chế không làm điều pháp luật cấm); còn thi hành pháp luật thể hiện dưới dạng hành vi tích cực (chủ động làm điều pháp luật bắt buộc)."
+      },
+      {
+        "key": "B",
+        "text": "Tuân thủ pháp luật chỉ áp dụng đối với công dân; còn thi hành pháp luật chỉ áp dụng đối với cơ quan nhà nước và cán bộ, công chức."
+      },
+      {
+        "key": "C",
+        "text": "Tuân thủ pháp luật luôn gắn với quy phạm trao quyền; còn thi hành pháp luật luôn gắn với quy phạm cấm đoán."
+      },
+      {
+        "key": "D",
+        "text": "Tuân thủ pháp luật nếu vi phạm sẽ không bị xử lý; còn thi hành pháp luật nếu vi phạm sẽ bị truy cứu trách nhiệm hình sự."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Cả tuân thủ và thi hành pháp luật đều mang tính bắt buộc đối với chủ thể, nhưng khác nhau ở tính chất hành vi và loại quy phạm tương ứng. Tuân thủ pháp luật gắn với quy phạm cấm đoán (không hành động trái cấm), còn thi hành pháp luật gắn với quy phạm bắt buộc (phải hành động theo yêu cầu).",
+    "optionExplanations": {
+      "B": "Cả công dân, tổ chức và cơ quan nhà nước đều phải thực hiện đồng thời cả hai hình thức tuân thủ pháp luật và thi hành pháp luật.",
+      "C": "Quy phạm trao quyền gắn với hình thức sử dụng pháp luật; quy phạm cấm đoán mới gắn với hình thức tuân thủ pháp luật.",
+      "D": "Vi phạm nghĩa vụ ở cả hai hình thức đều có thể dẫn đến trách nhiệm pháp lý tương ứng (hành chính, dân sự, kỷ luật hoặc hình sự tùy mức độ)."
+    }
+  },
+  {
+    "prompt": "Ông A là người điều khiển xe ô tô chở hàng. Khi qua trạm kiểm soát, ông A thực hiện hai việc: thứ nhất là đội ngũ bảo hộ và mang đầy đủ giấy tờ xe theo quy định bắt buộc; thứ hai là không đưa tiền hối lộ cho lực lượng chức năng. Hãy xác định đúng hình thức thực hiện pháp luật của hai việc trên?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mang đầy đủ giấy tờ xe là sử dụng pháp luật; không đưa tiền hối lộ là thi hành pháp luật."
+      },
+      {
+        "key": "B",
+        "text": "Mang đầy đủ giấy tờ xe là thi hành pháp luật; không đưa tiền hối lộ là tuân thủ pháp luật."
+      },
+      {
+        "key": "C",
+        "text": "Cả hai việc đều là tuân thủ pháp luật vì ông A không gây thiệt hại cho ai."
+      },
+      {
+        "key": "D",
+        "text": "Mang đầy đủ giấy tờ xe là áp dụng pháp luật; không đưa tiền hối lộ là sử dụng pháp luật."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Pháp luật giao thông đường bộ bắt buộc người lái xe khi tham gia giao thông phải mang theo các loại giấy tờ hợp lệ, đây là nghĩa vụ đòi hỏi hành động chủ động nên là thi hành pháp luật. Pháp luật hình sự và hành chính nghiêm cấm hành vi đưa hối lộ, nên việc kiềm chế không đưa hối lộ là tuân thủ pháp luật.",
+    "optionExplanations": {
+      "A": "Mang giấy tờ xe là nghĩa vụ bắt buộc chứ không phải quyền tự do lựa chọn; không đưa hối lộ là kiềm chế điều cấm chứ không phải thực hiện nghĩa vụ tích cực.",
+      "C": "Hai hành vi tương ứng với hai loại quy phạm khác nhau là quy phạm bắt buộc và quy phạm cấm đoán nên không thể xếp chung vào một hình thức.",
+      "D": "Ông A là cá nhân tham gia giao thông, không có thẩm quyền ban hành văn bản cá biệt nên không thể thực hiện hoạt động áp dụng pháp luật."
+    }
+  },
+  {
+    "prompt": "Trong một phiên tòa hình sự, Thẩm phán chủ tọa phiên tòa đọc bản án tuyên phạt bị cáo 3 năm tù về tội trộm cắp tài sản; trong khi đó, công dân B ngồi dự khán tại phòng xử án đã tắt chuông điện thoại và giữ trật tự theo nội quy phiên tòa. Hoạt động của Thẩm phán và công dân B lần lượt là hình thức nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Thẩm phán thực hiện áp dụng pháp luật; công dân B thực hiện thi hành và tuân thủ pháp luật."
+      },
+      {
+        "key": "B",
+        "text": "Thẩm phán thực hiện thi hành pháp luật; công dân B thực hiện sử dụng pháp luật."
+      },
+      {
+        "key": "C",
+        "text": "Cả Thẩm phán và công dân B đều đang thực hiện hình thức áp dụng pháp luật tố tụng hình sự."
+      },
+      {
+        "key": "D",
+        "text": "Thẩm phán thực hiện sử dụng pháp luật; công dân B thực hiện áp dụng pháp luật."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Thẩm phán nhân danh Nhà nước ra bản án áp dụng chế tài hình sự đối với bị cáo là hoạt động áp dụng pháp luật điển hình. Công dân B chủ động tắt chuông điện thoại (làm điều bắt buộc) và không gây mất trật tự (kiềm chế điều cấm) là thực hiện thi hành và tuân thủ pháp luật.",
+    "optionExplanations": {
+      "B": "Thẩm phán ra bản án là hoạt động áp dụng quyền lực nhà nước chứ không đơn thuần là thi hành nghĩa vụ cá nhân; giữ trật tự phòng xử là bắt buộc chứ không phải quyền tùy nghi.",
+      "C": "Công dân dự khán phiên tòa không có tư cách chủ thể có thẩm quyền để tiến hành hoạt động áp dụng pháp luật.",
+      "D": "Việc xét xử là chức năng quyền lực nhà nước bắt buộc của Thẩm phán khi được phân công, không phải quyền tự do lựa chọn của cá nhân."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là SAI về đặc điểm của hình thức \"áp dụng pháp luật\"?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Áp dụng pháp luật là hoạt động mang tính tổ chức, thể hiện quyền lực nhà nước và được bảo đảm bằng cưỡng chế nhà nước."
+      },
+      {
+        "key": "B",
+        "text": "Áp dụng pháp luật phải được tiến hành theo đúng trình tự, thủ tục chặt chẽ do pháp luật quy định."
+      },
+      {
+        "key": "C",
+        "text": "Sản phẩm trực tiếp của hoạt động áp dụng pháp luật là việc ban hành văn bản quy phạm pháp luật mới để điều chỉnh chung."
+      },
+      {
+        "key": "D",
+        "text": "Áp dụng pháp luật có tính sáng tạo, đòi hỏi chủ thể có thẩm quyền phải phân tích cụ thể từng sự kiện thực tế."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Sản phẩm của hoạt động áp dụng pháp luật là văn bản áp dụng pháp luật (văn bản cá biệt) như bản án, quyết định xử phạt, quyết định bổ nhiệm, giấy phép..., chỉ có hiệu lực đối với đối tượng và vụ việc cụ thể. Việc ban hành văn bản quy phạm pháp luật thuộc hoạt động xây dựng pháp luật (lập pháp, lập quy).",
+    "optionExplanations": {
+      "A": "Nhận định này đúng vì áp dụng pháp luật luôn gắn với quyền lực công của nhà nước và có tính bắt buộc thi hành đối với đối tượng liên quan.",
+      "B": "Nhận định này đúng vì mọi hoạt động áp dụng pháp luật đều phải tuân thủ nghiêm ngặt thẩm quyền, trình tự và thủ tục luật định.",
+      "D": "Nhận định này đúng vì người có thẩm quyền phải đánh giá chứng cứ, hoàn cảnh thực tế để lựa chọn và cá biệt hóa quy phạm cho phù hợp."
+    }
+  },
+  {
+    "prompt": "Trường hợp nào sau đây KHÔNG bắt buộc phải có sự can thiệp bằng hoạt động \"áp dụng pháp luật\" của cơ quan nhà nước?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Khi cần truy cứu trách nhiệm pháp lý và áp dụng chế tài đối với người thực hiện hành vi phạm tội."
+      },
+      {
+        "key": "B",
+        "text": "Khi hai bên trong hợp đồng mua bán hàng hóa thông thường tự nguyện giao hàng và thanh toán tiền đầy đủ theo đúng thỏa thuận."
+      },
+      {
+        "key": "C",
+        "text": "Khi xảy ra tranh chấp về quyền sử dụng đất mà các bên không tự hòa giải được và yêu cầu Tòa án giải quyết."
+      },
+      {
+        "key": "D",
+        "text": "Khi nhà nước cần kiểm tra, giám sát hoặc xác nhận sự tồn tại của một sự kiện pháp lý như cấp giấy chứng nhận kết hôn."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Áp dụng pháp luật chỉ cần thiết trong bốn trường hợp cơ bản: truy cứu trách nhiệm pháp lý; giải quyết tranh chấp không tự thỏa thuận được; quyền và nghĩa vụ không thể tự phát sinh nếu thiếu sự can thiệp của nhà nước; hoặc cần kiểm tra, giám sát tính hợp pháp. Giao dịch dân sự tự nguyện thông thường chỉ cần các bên sử dụng và thi hành pháp luật.",
+    "optionExplanations": {
+      "A": "Việc áp dụng chế tài hình sự bắt buộc phải thông qua hoạt động xét xử và tuyên án của Tòa án có thẩm quyền.",
+      "C": "Tranh chấp không thể tự giải quyết đòi hỏi Tòa án hoặc cơ quan có thẩm quyền phải can thiệp bằng quyết định áp dụng pháp luật.",
+      "D": "Quan hệ hôn nhân hợp pháp không thể tự xác lập nếu thiếu hành vi đăng ký và cấp giấy chứng nhận của cơ quan nhà nước có thẩm quyền."
+    }
+  },
+  {
+    "prompt": "Trình tự các giai đoạn của quá trình áp dụng pháp luật diễn ra theo thứ tự logic nào sau đây?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ban hành văn bản áp dụng pháp luật; lựa chọn quy phạm pháp luật; phân tích vụ việc thực tế; tổ chức thực hiện văn bản."
+      },
+      {
+        "key": "B",
+        "text": "Phân tích, đánh giá đúng và chính xác các tình tiết của sự kiện thực tế; lựa chọn quy phạm pháp luật phù hợp và kiểm tra hiệu lực; ban hành văn bản áp dụng pháp luật; tổ chức thực hiện văn bản đó."
+      },
+      {
+        "key": "C",
+        "text": "Lựa chọn quy phạm pháp luật trước; tổ chức cưỡng chế thi hành; phân tích tình tiết vụ việc; ban hành văn bản áp dụng pháp luật."
+      },
+      {
+        "key": "D",
+        "text": "Tổ chức thực hiện trên thực tế; ban hành văn bản áp dụng pháp luật; kiểm tra hiệu lực quy phạm; phân tích chứng cứ."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Quá trình áp dụng pháp luật gồm 4 giai đoạn chặt chẽ: trước hết phải làm rõ sự thật khách quan của vụ việc; sau đó tìm đúng quy phạm điều chỉnh còn hiệu lực; tiếp theo là ra văn bản cá biệt ghi nhận kết quả giải quyết; và cuối cùng là tổ chức thi hành văn bản đó để bảo đảm quyết định đi vào đời sống.",
+    "optionExplanations": {
+      "A": "Không thể ban hành văn bản áp dụng pháp luật trước khi điều tra, phân tích tình tiết vụ việc và lựa chọn quy phạm pháp luật.",
+      "C": "Việc cưỡng chế thi hành chỉ có thể tiến hành sau khi đã có văn bản áp dụng pháp luật hợp pháp được ban hành.",
+      "D": "Phân tích chứng cứ và kiểm tra hiệu lực quy phạm là tiền đề bắt buộc phải làm trước khi ra quyết định giải quyết vụ việc."
+    }
+  },
+  {
+    "prompt": "Trong một vụ án dân sự về đòi bồi thường thiệt hại ngoài hợp đồng, Tòa án nhận thấy pháp luật hiện hành chưa có quy phạm nào điều chỉnh trực tiếp tình huống mới phát sinh này, các bên cũng không có thỏa thuận và không có tập quán phù hợp. Tòa án đã vận dụng quy phạm pháp luật điều chỉnh một quan hệ dân sự gần giống để giải quyết. Hoạt động này gọi là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Áp dụng tương tự quy phạm pháp luật."
+      },
+      {
+        "key": "B",
+        "text": "Áp dụng tập quán pháp địa phương."
+      },
+      {
+        "key": "C",
+        "text": "Ban hành văn bản quy phạm pháp luật mới tại phiên tòa."
+      },
+      {
+        "key": "D",
+        "text": "Áp dụng pháp luật nước ngoài theo nguyên tắc tự do lựa chọn."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Áp dụng tương tự quy phạm pháp luật là việc giải quyết một vụ việc cụ thể dựa trên quy phạm pháp luật đang có hiệu lực điều chỉnh một vụ việc khác có nội dung gần giống, khi vụ việc cần giải quyết chưa có quy phạm trực tiếp điều chỉnh và không có thỏa thuận hay tập quán phù hợp.",
+    "optionExplanations": {
+      "B": "Đề bài đã nêu rõ không có tập quán phù hợp nên Tòa án không thể áp dụng tập quán pháp trong tình huống này.",
+      "C": "Tòa án là cơ quan xét xử, không có thẩm quyền ban hành văn bản quy phạm pháp luật ngay tại phiên tòa để điều chỉnh vụ việc.",
+      "D": "Pháp luật nước ngoài chỉ được áp dụng trong các quan hệ dân sự có yếu tố nước ngoài theo quy định của tư pháp quốc tế, không áp dụng tùy tiện."
+    }
+  },
+  {
+    "prompt": "Cơ quan thuế ra quyết định xử phạt hành chính đối với công ty cổ phần Y vì hành vi trốn thuế. Tuy nhiên, nếu xét riêng hành vi không trốn thuế của công ty cổ phần Z (đối thủ của công ty Y), thì việc công ty Z kê khai trung thực và nộp đủ tiền thuế theo định kỳ là biểu hiện của hình thức thực hiện pháp luật nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tuân thủ pháp luật đối với việc không trốn thuế và thi hành pháp luật đối với việc kê khai, nộp đủ tiền thuế."
+      },
+      {
+        "key": "B",
+        "text": "Áp dụng pháp luật vì công ty cổ phần Z là một tổ chức kinh tế có tư cách pháp nhân đầy đủ."
+      },
+      {
+        "key": "C",
+        "text": "Sử dụng pháp luật vì công ty cổ phần Z tự do lựa chọn mức thuế đóng góp cho ngân sách nhà nước."
+      },
+      {
+        "key": "D",
+        "text": "Chỉ là tuân thủ pháp luật vì mọi hành vi không vi phạm đều được gọi chung là tuân thủ pháp luật."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Trong thực tế, một chủ thể thường thực hiện đan xen nhiều hình thức. Công ty Z kiềm chế không thực hiện hành vi trốn thuế bị pháp luật nghiêm cấm là tuân thủ pháp luật; đồng thời chủ động làm nghĩa vụ kê khai và nộp đủ thuế là thi hành pháp luật.",
+    "optionExplanations": {
+      "B": "Tư cách pháp nhân của doanh nghiệp không làm cho doanh nghiệp trở thành cơ quan công quyền có thẩm quyền áp dụng pháp luật.",
+      "C": "Mức thuế và nghĩa vụ nộp thuế do luật định bắt buộc, doanh nghiệp không có quyền tự do lựa chọn có nộp thuế hay không.",
+      "D": "Cần phân biệt rạch ròi giữa không làm điều cấm (tuân thủ) và chủ động làm điều bắt buộc (thi hành), không gộp chung mọi hành vi hợp pháp."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là ĐÚNG NHẤT về mối quan hệ giữa bốn hình thức thực hiện pháp luật (tuân thủ, thi hành, sử dụng, áp dụng pháp luật)?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Áp dụng pháp luật có thể đồng thời là kết quả của việc cơ quan nhà nước thi hành nghĩa vụ giải quyết vụ việc thuộc thẩm quyền của mình."
+      },
+      {
+        "key": "B",
+        "text": "Sử dụng pháp luật là hình thức duy nhất mà người dân có thể thực hiện, còn ba hình thức kia chỉ dành cho cơ quan nhà nước."
+      },
+      {
+        "key": "C",
+        "text": "Trong một quan hệ pháp luật cụ thể, mỗi chủ thể chỉ được phép thực hiện duy nhất một hình thức trong suốt quá trình tham gia."
+      },
+      {
+        "key": "D",
+        "text": "Áp dụng pháp luật không đòi hỏi chủ thể thực hiện phải tuân thủ pháp luật và thi hành pháp luật trong quá trình giải quyết vụ việc."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Bốn hình thức thực hiện pháp luật có mối liên hệ chặt chẽ với nhau. Đối với người có thẩm quyền (như Thẩm phán, cán bộ hành chính), việc tiến hành áp dụng pháp luật để giải quyết yêu cầu của công dân vừa là hoạt động áp dụng pháp luật (xét về tính chất quyền lực nhà nước), vừa là việc họ thi hành nghĩa vụ công vụ của mình.",
+    "optionExplanations": {
+      "B": "Công dân thực hiện cả ba hình thức là tuân thủ, thi hành và sử dụng pháp luật; chỉ riêng áp dụng pháp luật mới dành cho chủ thể có thẩm quyền.",
+      "C": "Một chủ thể trong cùng một quá trình có thể thực hiện nhiều hình thức đan xen nhau tùy theo từng quyền, nghĩa vụ hoặc điều cấm cụ thể.",
+      "D": "Chủ thể có thẩm quyền khi áp dụng pháp luật vẫn phải tuyệt đối tuân thủ các quy định cấm (như cấm nhận hối lộ) và thi hành đúng trình tự luật định."
+    }
+  }
+]

@@ -53,6 +53,16 @@ try {
   assert.ok(pldcPayload.questions.every((q) => q.chapterId && q.chapterName));
   const cachedPldc = validateCache({ ...pldcPayload, questions: pldcPayload.questions.map((question) => ({ ...question, ...pldcPayload.answerKeys.find((item) => item.id === question.id) })) });
   assert.equal(sampleCachedQuestions(cachedPldc).length, 40);
+
+  const hardResponse = await fetch(base + '/api/quiz/bank?subject=pldc-hard');
+  assert.equal(hardResponse.status, 200);
+  const hardPayload = await hardResponse.json();
+  assert.equal(hardPayload.questions.length, 300);
+  assert.equal(hardPayload.answerKeys.length, 300);
+  const cachedHard = validateCache({ ...hardPayload, questions: hardPayload.questions.map((question) => ({ ...question, ...hardPayload.answerKeys.find((item) => item.id === question.id) })) });
+  assert.equal(sampleCachedQuestions(cachedHard).length, 40);
+  assert.ok(!html.includes(hardPayload.questions[0].prompt), 'SSR must not expose PLDC hard questions.');
+
   assert.equal((await fetch(base + '/api/quiz/bank?subject=invalid')).status, 400);
 
   const mindmapResponse = await fetch(base + '/pldc/mindmap');
@@ -74,6 +84,7 @@ try {
     const code = await readFile(path.join(staticDir, name), 'utf8');
     assert.ok(!code.includes(bank[0].explanation), `Answer bank leaked into client bundle: ${name}`);
     assert.ok(!code.includes(pldcPayload.questions[0].prompt), `PLDC bank leaked into client bundle: ${name}`);
+    assert.ok(!code.includes(hardPayload.questions[0].prompt), `PLDC hard bank leaked into client bundle: ${name}`);
   }
   for (const question of bank) {
     const texts = [question.prompt, question.explanation, ...question.options.map((option) => option.text)];

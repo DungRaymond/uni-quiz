@@ -1,0 +1,842 @@
+[
+  {
+    "prompt": "Nhận định nào sau đây là ĐÚNG NHẤT khi bàn về mối quan hệ giữa vi phạm pháp luật và trách nhiệm pháp lý?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mọi hành vi vi phạm pháp luật khi bị cơ quan nhà nước có thẩm quyền phát hiện đều bắt buộc phải bị áp dụng một loại trách nhiệm pháp lý tương ứng."
+      },
+      {
+        "key": "B",
+        "text": "Vi phạm pháp luật là cơ sở thực tế duy nhất làm phát sinh trách nhiệm pháp lý, nhưng không phải mọi vi phạm pháp luật đều dẫn đến việc truy cứu trách nhiệm pháp lý."
+      },
+      {
+        "key": "C",
+        "text": "Trách nhiệm pháp lý có thể phát sinh từ vi phạm pháp luật hoặc từ các sự biến pháp lý gây thiệt hại đặc biệt nghiêm trọng cho lợi ích công cộng."
+      },
+      {
+        "key": "D",
+        "text": "Cơ sở pháp lý duy nhất làm phát sinh trách nhiệm pháp lý đối với một cá nhân là bản án hoặc quyết định xử phạt có hiệu lực của cơ quan nhà nước."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Theo lý luận chung về nhà nước và pháp luật, vi phạm pháp luật là cơ sở thực tế (điều kiện cần) để truy cứu trách nhiệm pháp lý; tuy nhiên, trong thực tế có những trường hợp đã có vi phạm pháp luật nhưng không truy cứu trách nhiệm pháp lý như đã hết thời hiệu truy cứu, người vi phạm đã chết hoặc thuộc trường hợp được miễn trách nhiệm pháp lý.",
+    "optionExplanations": {
+      "A": "Nhận định này sai vì ngay cả khi bị phát hiện, người vi phạm vẫn có thể không bị truy cứu trách nhiệm pháp lý nếu đã hết thời hiệu truy cứu, người vi phạm đã chết hoặc được miễn trách nhiệm theo quy định.",
+      "C": "Nhận định này sai vì sự biến pháp lý không có yếu tố hành vi và lỗi của chủ thể nên không thể làm phát sinh trách nhiệm pháp lý, dù hậu quả thiệt hại có nghiêm trọng đến đâu.",
+      "D": "Nhận định này sai vì bản án hoặc quyết định xử phạt là văn bản áp dụng pháp luật ghi nhận việc truy cứu trách nhiệm pháp lý, không phải cơ sở thực tế làm phát sinh trách nhiệm pháp lý."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là duy nhất ĐÚNG về nguyên tắc áp dụng nhiều loại trách nhiệm pháp lý đối với một hành vi vi phạm pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Một hành vi vi phạm pháp luật có thể đồng thời làm phát sinh nhiều loại trách nhiệm pháp lý khác nhau, nhưng không được xử phạt hành chính hai lần đối với cùng một hành vi."
+      },
+      {
+        "key": "B",
+        "text": "Một hành vi vi phạm pháp luật chỉ có thể bị áp dụng tối đa một loại trách nhiệm pháp lý để bảo đảm nguyên tắc công bằng và không trừng phạt hai lần."
+      },
+      {
+        "key": "C",
+        "text": "Một người gây tai nạn giao thông làm chết người nếu đã bị Tòa án áp dụng trách nhiệm hình sự thì không phải chịu trách nhiệm bồi thường thiệt hại dân sự."
+      },
+      {
+        "key": "D",
+        "text": "Một công chức nhận hối lộ nếu đã bị cơ quan quản lý kỷ luật buộc thôi việc thì không thể tiếp tục bị truy cứu trách nhiệm hình sự về cùng hành vi đó."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Nguyên tắc không trừng phạt hai lần áp dụng trong cùng một loại trách nhiệm công (ví dụ không xử phạt vi phạm hành chính hai lần hoặc không kết án hai lần cho cùng một hành vi). Tuy nhiên, một hành vi có thể đồng thời xâm phạm nhiều quan hệ pháp luật nên có thể vừa chịu trách nhiệm hình sự, vừa chịu trách nhiệm dân sự hoặc kỷ luật.",
+    "optionExplanations": {
+      "B": "Nhận định này sai vì một hành vi có thể xâm hại đồng thời nhiều quan hệ xã hội được các ngành luật khác nhau bảo vệ, dẫn đến phát sinh đồng thời trách nhiệm hình sự, dân sự hoặc kỷ luật.",
+      "C": "Nhận định này sai vì trách nhiệm hình sự mang tính trừng phạt công quyền, còn trách nhiệm dân sự nhằm bù đắp thiệt hại cho gia đình nạn nhân nên hai loại trách nhiệm này tồn tại song song.",
+      "D": "Nhận định này sai vì xử lý kỷ luật buộc thôi việc là trách nhiệm kỷ luật trong quan hệ công vụ, hoàn toàn không loại trừ việc truy cứu trách nhiệm hình sự nếu hành vi cấu thành tội phạm."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là duy nhất SAI khi phân biệt trách nhiệm pháp lý với các biện pháp cưỡng chế nhà nước không phải là trách nhiệm pháp lý?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Trách nhiệm pháp lý chỉ được áp dụng khi có hành vi vi phạm pháp luật xảy ra trên thực tế, còn các biện pháp cưỡng chế khác có thể áp dụng ngay cả khi không có vi phạm pháp luật."
+      },
+      {
+        "key": "B",
+        "text": "Bắt buộc chữa bệnh đối với người mắc bệnh tâm thần thực hiện hành vi nguy hiểm cho xã hội trong trạng thái mất khả năng nhận thức không phải là trách nhiệm pháp lý."
+      },
+      {
+        "key": "C",
+        "text": "Việc Nhà nước cưỡng chế thu hồi đất vì mục đích quốc phòng, an ninh theo đúng trình tự luật định không phải là chế tài của trách nhiệm pháp lý."
+      },
+      {
+        "key": "D",
+        "text": "Quyết định cách ly y tế bắt buộc đối với người mắc bệnh truyền nhiễm nhóm đặc biệt nguy hiểm là một dạng trách nhiệm hành chính nhằm ngăn ngừa thiệt hại cho cộng đồng."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Cách ly y tế bắt buộc đối với người mắc bệnh truyền nhiễm là biện pháp cưỡng chế nhà nước mang tính phòng ngừa, bảo vệ sức khỏe cộng đồng khi không hề có hành vi vi phạm pháp luật có lỗi, do đó không phải là trách nhiệm hành chính. Các nhận định còn lại đều chính xác.",
+    "optionExplanations": {
+      "A": "Nhận định này đúng vì trách nhiệm pháp lý gắn liền với vi phạm pháp luật có lỗi, trong khi cưỡng chế phòng dịch hoặc thu hồi đất vì lợi ích công cộng không xuất phát từ lỗi vi phạm.",
+      "B": "Nhận định này đúng vì người mất khả năng nhận thức tại thời điểm thực hiện hành vi không có lỗi nên không cấu thành vi phạm pháp luật và không phải chịu trách nhiệm pháp lý.",
+      "C": "Nhận định này đúng vì thu hồi đất vì mục đích quốc phòng, an ninh là biện pháp hành chính phục vụ lợi ích công cộng và người bị thu hồi được bồi thường, hỗ trợ theo luật định."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là ĐÚNG NHẤT về ranh giới giữa vi phạm hành chính và tội phạm hình sự trong pháp luật Việt Nam?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mọi hành vi vi phạm quy định về trật tự an toàn giao thông đường bộ đều chỉ là vi phạm hành chính, trừ trường hợp người điều khiển phương tiện cố ý đâm vào người khác."
+      },
+      {
+        "key": "B",
+        "text": "Sự khác biệt giữa vi phạm hành chính và tội phạm chủ yếu nằm ở mức độ nguy hiểm cho xã hội của hành vi, được thể hiện qua hậu quả, giá trị tài sản hoặc yếu tố tái phạm."
+      },
+      {
+        "key": "C",
+        "text": "Vi phạm hành chính và tội phạm hoàn toàn không có sự giao thoa về loại hành vi khách quan vì được quy định trong các văn bản pháp luật hoàn toàn khác nhau."
+      },
+      {
+        "key": "D",
+        "text": "Một hành vi sau khi đã bị xử phạt vi phạm hành chính thì trong mọi trường hợp không thể bị chuyển hóa thành tội phạm ngay cả khi chủ thể tiếp tục tái phạm."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Nhiều hành vi vi phạm hành chính và tội phạm có cùng tính chất khách quan (như trộm cắp tài sản, gây rối trật tự công cộng, vi phạm giao thông, kinh doanh trái phép), nhưng ranh giới phân định nằm ở mức độ nguy hiểm cho xã hội thông qua định lượng thiệt hại, hậu quả chết người, thương tích hoặc đã bị xử phạt hành chính mà còn vi phạm.",
+    "optionExplanations": {
+      "A": "Nhận định này sai vì hành vi vi phạm giao thông với lỗi vô ý nhưng gây hậu quả chết người hoặc thương tích nặng, thiệt hại tài sản lớn vẫn cấu thành tội phạm hình sự.",
+      "C": "Nhận định này sai vì rất nhiều hành vi có biểu hiện khách quan giống nhau nhưng tùy mức độ nguy hiểm mà thuộc phạm vi điều chỉnh của xử phạt hành chính hoặc truy cứu hình sự.",
+      "D": "Nhận định này sai vì nhiều tội danh trong Bộ luật Hình sự quy định tình tiết đã bị xử phạt vi phạm hành chính về hành vi đó mà còn vi phạm là dấu hiệu định tội."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là duy nhất ĐÚNG khi phân biệt vi phạm dân sự và vi phạm kỷ luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vi phạm kỷ luật chỉ xảy ra trong quan hệ giữa người lao động với người sử dụng lao động tại doanh nghiệp tư nhân, còn vi phạm của công chức là vi phạm hành chính."
+      },
+      {
+        "key": "B",
+        "text": "Trách nhiệm dân sự và trách nhiệm kỷ luật đều chỉ do Tòa án nhân dân có thẩm quyền áp dụng thông qua một bản án hoặc quyết định giải quyết tranh chấp."
+      },
+      {
+        "key": "C",
+        "text": "Mọi hành vi gây thiệt hại về tài sản cho cơ quan nơi mình đang làm việc đều chỉ bị xử lý bằng trách nhiệm kỷ luật mà không phải bồi thường thiệt hại dân sự."
+      },
+      {
+        "key": "D",
+        "text": "Vi phạm dân sự xâm phạm các quan hệ tài sản và nhân thân bình đẳng, còn vi phạm kỷ luật xâm phạm trật tự quản lý nội bộ trong cơ quan, tổ chức hoặc trường học."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Vi phạm dân sự xảy ra trong các quan hệ bình đẳng về tài sản và nhân thân giữa các chủ thể, còn vi phạm kỷ luật là hành vi xâm phạm nội quy, quy chế, kỷ luật nội bộ của cơ quan nhà nước, đơn vị sự nghiệp, doanh nghiệp hoặc cơ sở giáo dục.",
+    "optionExplanations": {
+      "A": "Nhận định này sai vì công chức, viên chức, sinh viên vi phạm nội quy, quy chế của cơ quan, trường học cũng là vi phạm kỷ luật, không phải vi phạm hành chính.",
+      "B": "Nhận định này sai vì trách nhiệm kỷ luật do người đứng đầu cơ quan, tổ chức hoặc người sử dụng lao động áp dụng trực tiếp, không phải do Tòa án nhân dân tuyên.",
+      "C": "Nhận định này sai vì ngoài việc bị xử lý kỷ luật nội bộ, người làm hư hỏng hoặc mất mát tài sản của cơ quan còn có thể phải bồi thường thiệt hại theo quy định pháp luật."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là duy nhất SAI về thẩm quyền và hình thức truy cứu trách nhiệm pháp lý?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Trách nhiệm hình sự là loại trách nhiệm pháp lý nghiêm khắc nhất và chỉ có Tòa án nhân dân mới có thẩm quyền tuyên áp dụng đối với người phạm tội hoặc pháp nhân thương mại phạm tội."
+      },
+      {
+        "key": "B",
+        "text": "Trách nhiệm hành chính có thể do nhiều cơ quan quản lý hành chính nhà nước có thẩm quyền áp dụng như Ủy ban nhân dân, Công an nhân dân, Thanh tra chuyên ngành hoặc Tòa án trong một số trường hợp luật định."
+      },
+      {
+        "key": "C",
+        "text": "Trách nhiệm dân sự luôn mang tính chất tài sản, còn trách nhiệm hình sự chỉ áp dụng các hình phạt tước tự do hoặc tước quyền sống của người phạm tội."
+      },
+      {
+        "key": "D",
+        "text": "Trách nhiệm kỷ luật có thể bao gồm các hình thức như khiển trách, cảnh cáo, hạ bậc lương, cách chức hoặc buộc thôi việc tùy thuộc vào đối tượng là cán bộ, công chức hay người lao động."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Trách nhiệm dân sự không chỉ mang tính tài sản mà còn có biện pháp phi tài sản như buộc xin lỗi, cải chính công khai; đồng thời trách nhiệm hình sự ngoài tù có thời hạn, chung thân, tử hình còn có hình phạt tiền, cải tạo không giam giữ, cảnh cáo.",
+    "optionExplanations": {
+      "A": "Nhận định này đúng vì theo quy định tố tụng hình sự Việt Nam, chỉ Tòa án mới có quyền kết tội và quyết định hình phạt đối với người hoặc pháp nhân thương mại phạm tội.",
+      "B": "Nhận định này đúng vì Luật Xử lý vi phạm hành chính trao quyền xử phạt cho nhiều chức danh hành chính và cả Tòa án đối với một số biện pháp xử lý hành chính.",
+      "D": "Nhận định này đúng vì hệ thống chế tài kỷ luật được quy định phân hóa theo từng nhóm chủ thể như công chức, viên chức, người lao động theo hợp đồng hoặc học sinh, sinh viên."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là ĐÚNG NHẤT khi xác định trường hợp không truy cứu trách nhiệm pháp lý dù đã có hành vi vi phạm pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Người thực hiện hành vi trộm cắp tài sản trị giá lớn nhưng sau đó tự nguyện trả lại toàn bộ tài sản cho bị hại thì đương nhiên không bị coi là vi phạm pháp luật."
+      },
+      {
+        "key": "B",
+        "text": "Người thực hiện hành vi vi phạm hành chính nhưng đã hết thời hiệu xử phạt theo quy định của pháp luật thì không bị ra quyết định xử phạt vi phạm hành chính."
+      },
+      {
+        "key": "C",
+        "text": "Người gây thiệt hại do vi phạm hợp đồng dân sự nhưng chứng minh được mình gặp khó khăn về tài chính thì được miễn hoàn toàn trách nhiệm bồi thường thiệt hại."
+      },
+      {
+        "key": "D",
+        "text": "Người lái xe gây tai nạn làm chết người nếu đã đạt được thỏa thuận bồi thường và được gia đình nạn nhân làm đơn bãi nại thì đương nhiên được miễn truy cứu trách nhiệm hình sự."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Khi đã hết thời hiệu xử phạt vi phạm hành chính, hành vi vi phạm pháp luật vẫn đã xảy ra trên thực tế nhưng cơ quan có thẩm quyền không được ra quyết định xử phạt hành chính nữa (dù vẫn có thể áp dụng biện pháp khắc phục hậu quả trong một số trường hợp).",
+    "optionExplanations": {
+      "A": "Nhận định này sai vì hành vi trộm cắp đã hoàn thành vẫn là vi phạm pháp luật; việc tự nguyện trả lại tài sản chỉ là tình tiết giảm nhẹ, không làm mất đi tính chất vi phạm.",
+      "C": "Nhận định này sai vì khó khăn về tài chính không phải là sự kiện bất khả kháng theo quy định dân sự nên không làm phát sinh căn cứ miễn trách nhiệm bồi thường.",
+      "D": "Nhận định này sai vì tội vi phạm quy định về tham gia giao thông đường bộ gây chết người không thuộc trường hợp khởi tố theo yêu cầu bị hại, nên đơn bãi nại chỉ là tình tiết giảm nhẹ."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là duy nhất ĐÚNG về trách nhiệm pháp lý của pháp nhân thương mại theo pháp luật Việt Nam hiện hành?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pháp nhân thương mại chỉ có thể phải chịu trách nhiệm hành chính và trách nhiệm dân sự, tuyệt đối không phải chịu trách nhiệm hình sự vì không có tâm lý lỗi như cá nhân."
+      },
+      {
+        "key": "B",
+        "text": "Mọi tổ chức có tư cách pháp nhân như cơ quan nhà nước, tổ chức chính trị, doanh nghiệp tư nhân đều là chủ thể của trách nhiệm hình sự đối với pháp nhân."
+      },
+      {
+        "key": "C",
+        "text": "Khi pháp nhân thương mại bị truy cứu trách nhiệm hình sự về một tội phạm cụ thể thì mọi cá nhân là người đại diện theo pháp luật của pháp nhân đó được miễn trách nhiệm hình sự."
+      },
+      {
+        "key": "D",
+        "text": "Pháp nhân thương mại có thể đồng thời bị truy cứu trách nhiệm hình sự và trách nhiệm dân sự nếu thực hiện tội phạm được Bộ luật Hình sự quy định và gây thiệt hại."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Bộ luật Hình sự Việt Nam quy định trách nhiệm hình sự đối với pháp nhân thương mại ở một số tội danh nhất định (như buôn lậu, trốn thuế, gây ô nhiễm môi trường), đồng thời pháp nhân vẫn phải bồi thường thiệt hại dân sự nếu gây thiệt hại.",
+    "optionExplanations": {
+      "A": "Nhận định này sai vì pháp luật hình sự Việt Nam đã ghi nhận pháp nhân thương mại là chủ thể của trách nhiệm hình sự đối với nhóm tội phạm kinh tế và môi trường.",
+      "B": "Nhận định này sai vì chỉ pháp nhân thương mại mới chịu trách nhiệm hình sự; cơ quan nhà nước, tổ chức chính trị hoặc doanh nghiệp tư nhân không có tư cách pháp nhân thương mại.",
+      "C": "Nhận định này sai vì việc truy cứu trách nhiệm hình sự đối với pháp nhân thương mại không loại trừ trách nhiệm hình sự của cá nhân trực tiếp thực hiện tội phạm."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là duy nhất SAI về bản chất của trách nhiệm dân sự ngoài hợp đồng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Trách nhiệm bồi thường thiệt hại ngoài hợp đồng có thể phát sinh ngay cả khi người gây thiệt hại không có lỗi nếu nguồn nguy hiểm cao độ do họ sở hữu gây ra thiệt hại."
+      },
+      {
+        "key": "B",
+        "text": "Trách nhiệm bồi thường thiệt hại ngoài hợp đồng cho phép các bên tự thỏa thuận về mức bồi thường, hình thức bồi thường bằng tiền, bằng hiện vật hoặc thực hiện một công việc."
+      },
+      {
+        "key": "C",
+        "text": "Trách nhiệm bồi thường thiệt hại ngoài hợp đồng chỉ phát sinh khi giữa người gây thiệt hại và người bị thiệt hại đã ký kết một văn bản cam kết bồi thường từ trước."
+      },
+      {
+        "key": "D",
+        "text": "Người bị thiệt hại không được bồi thường nếu thiệt hại xảy ra hoàn toàn do lỗi của chính người bị thiệt hại, trừ trường hợp pháp luật có quy định khác."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Tên gọi ngoài hợp đồng đã thể hiện rõ loại trách nhiệm dân sự này phát sinh trực tiếp từ hành vi xâm phạm tính mạng, sức khỏe, danh dự, tài sản của người khác mà giữa các bên không cần có hợp đồng hoặc cam kết từ trước.",
+    "optionExplanations": {
+      "A": "Nhận định này đúng vì Bộ luật Dân sự quy định chủ sở hữu hoặc người chiếm hữu nguồn nguy hiểm cao độ phải bồi thường thiệt hại ngay cả khi không có lỗi, trừ trường hợp bất khả kháng hoặc lỗi hoàn toàn của người bị thiệt hại.",
+      "B": "Nhận định này đúng vì nguyên tắc tự do thỏa thuận trong pháp luật dân sự cho phép các bên tự định đoạt phương thức và mức độ bồi thường thiệt hại.",
+      "D": "Nhận định này đúng vì khi thiệt hại xảy ra hoàn toàn do lỗi của chính bên bị thiệt hại thì bên còn lại không có căn cứ phát sinh trách nhiệm bồi thường."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là ĐÚNG NHẤT khi so sánh vi phạm kỷ luật của sinh viên với vi phạm hành chính của công dân?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sinh viên gian lận trong thi cử tại trường đại học là hành vi vi phạm quy chế đào tạo nên bị xử lý kỷ luật nhà trường, không phải là vi phạm hành chính."
+      },
+      {
+        "key": "B",
+        "text": "Sinh viên đi xe máy vượt đèn đỏ trên đường phố bị Cảnh sát giao thông lập biên bản xử phạt là vi phạm kỷ luật đối với công dân cư trú trên địa bàn."
+      },
+      {
+        "key": "C",
+        "text": "Một sinh viên nếu đã bị nhà trường ra quyết định kỷ luật cảnh cáo vì đánh nhau trong ký túc xá thì không thể bị Công an xử phạt hành chính về hành vi gây rối trật tự công cộng."
+      },
+      {
+        "key": "D",
+        "text": "Hình thức kỷ luật buộc thôi học đối với sinh viên là một biện pháp xử lý vi phạm hành chính do Hiệu trưởng thực hiện theo ủy quyền của Ủy ban nhân dân."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Gian lận trong thi cử xâm phạm trật tự quản lý đào tạo nội bộ của cơ sở giáo dục đại học, thuộc phạm vi điều chỉnh của quy chế đào tạo và quy chế công tác sinh viên, nên cấu thành vi phạm kỷ luật chứ không phải vi phạm hành chính.",
+    "optionExplanations": {
+      "B": "Nhận định này sai vì hành vi vượt đèn đỏ xâm phạm trật tự an toàn giao thông đường bộ do Nhà nước quản lý chung nên là vi phạm hành chính.",
+      "C": "Nhận định này sai vì đánh nhau có thể vừa vi phạm nội quy ký túc xá vừa xâm phạm trật tự công cộng, nên chủ thể vẫn có thể vừa bị kỷ luật vừa bị xử phạt hành chính.",
+      "D": "Nhận định này sai vì buộc thôi học là hình thức trách nhiệm kỷ luật nội bộ của cơ sở giáo dục, hoàn toàn không phải biện pháp xử lý hành chính của chính quyền địa phương."
+    }
+  },
+  {
+    "prompt": "Anh Minh điều khiển xe mô tô vượt đèn đỏ tại ngã tư nhưng may mắn không va chạm với ai và bị Cảnh sát giao thông dừng xe lập biên bản. Hành vi của anh Minh thuộc loại vi phạm pháp luật nào và phải chịu trách nhiệm pháp lý gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vi phạm hình sự ở giai đoạn phạm tội chưa đạt và phải chịu trách nhiệm hình sự với hình phạt tiền."
+      },
+      {
+        "key": "B",
+        "text": "Vi phạm kỷ luật giao thông và chỉ bị nhắc nhở tại chỗ vì chưa gây ra hậu quả thiệt hại thực tế cho xã hội."
+      },
+      {
+        "key": "C",
+        "text": "Vi phạm dân sự vì đã đe dọa đến sự an toàn tài sản của người tham gia giao thông khác và phải bồi thường thiệt hại."
+      },
+      {
+        "key": "D",
+        "text": "Vi phạm hành chính và phải chịu trách nhiệm hành chính với hình thức phạt tiền, tước quyền sử dụng giấy phép lái xe nếu luật định."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Hành vi vượt đèn đỏ xâm phạm quy tắc quản lý nhà nước về trật tự an toàn giao thông đường bộ nhưng chưa gây ra hậu quả nghiêm trọng để cấu thành tội phạm, do đó là vi phạm hành chính và bị áp dụng trách nhiệm hành chính.",
+    "optionExplanations": {
+      "A": "Phương án này sai vì hành vi vượt đèn đỏ chưa gây thiệt hại về tính mạng, sức khỏe hoặc tài sản ở mức độ tội phạm và tội vi phạm giao thông thường là tội phạm có cấu thành vật chất với lỗi vô ý.",
+      "B": "Phương án này sai vì không tồn tại khái niệm vi phạm kỷ luật giao thông và vi phạm hành chính có cấu thành hình thức nên vẫn bị xử phạt dù chưa xảy ra tai nạn.",
+      "C": "Phương án này sai vì chưa có thiệt hại thực tế phát sinh đối với cá nhân hay tổ chức cụ thể nào nên không phát sinh trách nhiệm bồi thường thiệt hại dân sự."
+    }
+  },
+  {
+    "prompt": "Ông Hùng tự ý xây dựng thêm hai tầng nhà ở đô thị mà không xin giấy phép xây dựng theo quy định. Thanh tra xây dựng đã lập biên bản, xử phạt tiền và buộc tháo dỡ phần công trình sai phép. Việc ông Hùng phải chịu biện pháp nêu trên thuộc loại trách nhiệm pháp lý nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Trách nhiệm dân sự, vì hành vi xây dựng không phép có nguy cơ làm nứt tường hoặc lún móng nhà hàng xóm xung quanh."
+      },
+      {
+        "key": "B",
+        "text": "Trách nhiệm hình sự, vì hành vi xây dựng không phép xâm phạm nghiêm trọng quy hoạch kiến trúc đô thị của Nhà nước."
+      },
+      {
+        "key": "C",
+        "text": "Trách nhiệm hành chính, vì hành vi xây dựng không phép xâm phạm trật tự quản lý nhà nước trong lĩnh vực xây dựng."
+      },
+      {
+        "key": "D",
+        "text": "Không phải trách nhiệm pháp lý mà chỉ là biện pháp cưỡng chế hành chính phục vụ chỉnh trang đô thị của chính quyền."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Xây dựng công trình không có giấy phép khi pháp luật buộc phải có giấy phép là hành vi vi phạm hành chính trong lĩnh vực trật tự xây dựng; việc phạt tiền và buộc tháo dỡ là hình thức xử phạt và biện pháp khắc phục hậu quả thuộc trách nhiệm hành chính.",
+    "optionExplanations": {
+      "A": "Phương án này sai vì tình huống chưa đề cập đến thiệt hại thực tế đối với nhà hàng xóm, và chủ thể xử lý ở đây là Thanh tra xây dựng nhân danh quyền lực công.",
+      "B": "Phương án này sai vì xây dựng nhà ở không phép thông thường chỉ bị xử phạt hành chính, chưa đủ yếu tố cấu thành tội phạm hình sự.",
+      "D": "Phương án này sai vì ông Hùng có hành vi vi phạm pháp luật có lỗi nên việc phạt tiền và buộc tháo dỡ chính là truy cứu trách nhiệm hành chính, khác với thu hồi đất vì lợi ích công."
+    }
+  },
+  {
+    "prompt": "Chị Lan mở cửa hàng kinh doanh thực phẩm chức năng nhưng không đăng ký kinh doanh và không có giấy phép đủ điều kiện theo quy định. Sau khi bị Quản lý thị trường kiểm tra và xử phạt vi phạm hành chính, chị Lan vẫn tiếp tục bán hàng không phép và còn bán hàng giả gây ngộ độc nghiêm trọng cho nhiều người tiêu dùng. Trách nhiệm pháp lý áp dụng với chị Lan ở giai đoạn sau là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ bị xử phạt vi phạm hành chính lần thứ hai với mức phạt tiền tăng nặng gấp đôi vì hành vi ban đầu là vi phạm hành chính."
+      },
+      {
+        "key": "B",
+        "text": "Có thể bị truy cứu trách nhiệm hình sự về tội sản xuất, buôn bán hàng giả là thực phẩm, đồng thời phải bồi thường thiệt hại dân sự cho người bị ngộ độc."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ phải chịu trách nhiệm bồi thường thiệt hại dân sự cho người tiêu dùng vì mục đích kinh doanh của chị Lan là giao dịch dân sự tự nguyện."
+      },
+      {
+        "key": "D",
+        "text": "Bị Tòa án xử lý kỷ luật thu hồi giấy phép kinh doanh vĩnh viễn và buộc phải đóng cửa cơ sở kinh doanh."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Khi hành vi chuyển sang buôn bán hàng giả là thực phẩm gây hậu quả ngộ độc nghiêm trọng cho người tiêu dùng, mức độ nguy hiểm đã vượt qua ranh giới vi phạm hành chính để cấu thành tội phạm hình sự, đồng thời phát sinh trách nhiệm bồi thường dân sự cho nạn nhân.",
+    "optionExplanations": {
+      "A": "Phương án này sai vì hành vi buôn bán hàng giả là thực phẩm và gây hậu quả nghiêm trọng đến sức khỏe người tiêu dùng đã cấu thành tội phạm hình sự, không còn dừng ở xử phạt hành chính.",
+      "C": "Phương án này sai vì việc bán hàng giả gây nguy hại đến sức khỏe cộng đồng xâm phạm trật tự quản lý kinh tế và tính mạng, sức khỏe công dân nên không chỉ giải quyết bằng dân sự.",
+      "D": "Phương án này sai vì chị Lan chưa từng có giấy phép kinh doanh để thu hồi và Tòa án không áp dụng chế tài kỷ luật đối với hộ kinh doanh cá thể."
+    }
+  },
+  {
+    "prompt": "Anh Tuấn vay của anh Dũng số tiền hai trăm triệu đồng có viết giấy vay nợ, hẹn sau sáu tháng sẽ trả cả gốc và lãi theo lãi suất thỏa thuận hợp pháp. Đến hạn, dù có khả năng trả nợ nhưng anh Tuấn cố tình trốn tránh, không thanh toán tiền cho anh Dũng. Hành vi của anh Tuấn là loại vi phạm pháp luật nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vi phạm hình sự về tội lạm dụng tín nhiệm chiếm đoạt tài sản ngay tại thời điểm hết hạn hợp đồng vay."
+      },
+      {
+        "key": "B",
+        "text": "Vi phạm hành chính trong lĩnh vực tiền tệ và ngân hàng vì không thực hiện đúng nghĩa vụ thanh toán."
+      },
+      {
+        "key": "C",
+        "text": "Vi phạm dân sự do không thực hiện đúng nghĩa vụ trả nợ theo hợp đồng vay tài sản giữa hai cá nhân."
+      },
+      {
+        "key": "D",
+        "text": "Vi phạm kỷ luật hợp đồng nên Ủy ban nhân dân xã nơi cư trú có quyền cưỡng chế kê biên tài sản của anh Tuấn."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Quan hệ vay tiền giữa hai cá nhân là hợp đồng vay tài sản trong lĩnh vực dân sự. Việc đến hạn không trả nợ mà chưa có thủ đoạn gian dối hoặc bỏ trốn nhằm chiếm đoạt tài sản là vi phạm dân sự (vi phạm nghĩa vụ hợp đồng).",
+    "optionExplanations": {
+      "A": "Phương án này sai vì theo pháp luật hình sự, chỉ khi có dấu hiệu bỏ trốn để chiếm đoạt hoặc dùng tài sản vào mục đích bất hợp pháp dẫn đến mất khả năng trả nợ mới cấu thành tội phạm; chậm trả nợ thông thường là tranh chấp dân sự.",
+      "B": "Phương án này sai vì giao dịch vay mượn giữa hai cá nhân không phải hoạt động quản lý hành chính nhà nước trong lĩnh vực ngân hàng.",
+      "D": "Phương án này sai vì không có khái niệm vi phạm kỷ luật hợp đồng và Ủy ban nhân dân xã không có thẩm quyền kê biên tài sản để giải quyết tranh chấp hợp đồng vay."
+    }
+  },
+  {
+    "prompt": "Chị Mai là nhân viên kế toán của một công ty cổ phần. Do bất cẩn khi làm việc, chị Mai tự ý đi muộn liên tiếp năm ngày không có lý do chính đáng, vi phạm nội quy lao động của công ty. Cùng tuần đó, chị Mai còn làm vỡ bình hoa trang trí tại sảnh công ty khi đùa nghịch. Giám đốc công ty có thể áp dụng những loại trách nhiệm pháp lý nào đối với chị Mai?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ có thể áp dụng trách nhiệm hành chính đối với cả hai hành vi vì công ty không có quyền yêu cầu bồi thường thiệt hại dân sự."
+      },
+      {
+        "key": "B",
+        "text": "Đề nghị Tòa án nhân dân xét xử trách nhiệm hình sự về tội hủy hoại tài sản đối với hành vi vô ý làm vỡ bình hoa tại sảnh công ty."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ được chọn một trong hai loại trách nhiệm là kỷ luật lao động hoặc bồi thường thiệt hại vì một nhân viên không thể chịu hai trách nhiệm trong cùng một tuần."
+      },
+      {
+        "key": "D",
+        "text": "Áp dụng trách nhiệm kỷ luật lao động đối với hành vi đi muộn và yêu cầu bồi thường thiệt hại dân sự hoặc trách nhiệm vật chất đối với bình hoa bị vỡ."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Hành vi đi muộn trái nội quy lao động làm phát sinh trách nhiệm kỷ luật lao động. Hành vi vô ý làm vỡ tài sản của công ty gây thiệt hại về tài sản làm phát sinh trách nhiệm bồi thường thiệt hại (trách nhiệm vật chất trong lao động hoặc bồi thường dân sự).",
+    "optionExplanations": {
+      "A": "Phương án này sai vì Giám đốc doanh nghiệp là chủ thể tư nhân không có thẩm quyền áp dụng trách nhiệm hành chính đối với người lao động.",
+      "B": "Phương án này sai vì tội hủy hoại tài sản đòi hỏi lỗi cố ý và giá trị tài sản đủ định lượng tối thiểu theo Bộ luật Hình sự, không áp dụng với hành vi vô ý làm vỡ bình hoa.",
+      "C": "Phương án này sai vì hai hành vi khác nhau xâm phạm các quan hệ khác nhau (kỷ luật thời gian làm việc và tài sản công ty) nên hoàn toàn có thể bị xử lý đồng thời."
+    }
+  },
+  {
+    "prompt": "Ông Bình là Trưởng phòng Tài nguyên và Môi trường của một huyện, đã nhận tiền hối lộ một tỷ đồng để làm sai lệch hồ sơ cấp giấy chứng nhận quyền sử dụng đất. Khi vụ việc bị phát hiện, cơ quan có thẩm quyền xử lý như thế nào về mặt trách nhiệm pháp lý?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ xử lý kỷ luật buộc thôi việc đối với ông Bình vì ông là cán bộ, công chức nhà nước nên chịu sự điều chỉnh riêng của pháp luật công vụ."
+      },
+      {
+        "key": "B",
+        "text": "Chỉ truy cứu trách nhiệm hình sự đối với ông Bình, đồng thời không được xử lý kỷ luật để tránh việc trừng phạt hai lần cho một hành vi."
+      },
+      {
+        "key": "C",
+        "text": "Ông Bình vừa bị truy cứu trách nhiệm hình sự về tội nhận hối lộ, vừa bị xử lý kỷ luật theo quy định đối với cán bộ, công chức."
+      },
+      {
+        "key": "D",
+        "text": "Ông Bình chỉ bị xử phạt vi phạm hành chính và buộc trả lại số tiền đã nhận cho người đưa hối lộ theo quy định dân sự."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Hành vi nhận hối lộ một tỷ đồng cấu thành tội phạm đặc biệt nghiêm trọng theo Bộ luật Hình sự, đồng thời vi phạm nghiêm trọng nghĩa vụ, đạo đức công vụ của cán bộ, công chức nên ông Bình phải chịu đồng thời cả trách nhiệm hình sự và trách nhiệm kỷ luật (buộc thôi việc khi bản án có hiệu lực).",
+    "optionExplanations": {
+      "A": "Phương án này sai vì xử lý kỷ luật công chức không thay thế được trách nhiệm hình sự đối với tội phạm tham nhũng.",
+      "B": "Phương án này sai vì trách nhiệm hình sự và trách nhiệm kỷ luật là hai loại trách nhiệm pháp lý khác nhau về bản chất và mục đích, có thể áp dụng song song.",
+      "D": "Phương án này sai vì nhận hối lộ một tỷ đồng là tội phạm hình sự, không phải vi phạm hành chính và tiền hối lộ bị tịch thu sung công quỹ nhà nước chứ không trả lại cho người đưa hối lộ."
+    }
+  },
+  {
+    "prompt": "Anh Khoa lái xe ô tô trong tình trạng say rượu, đi lấn làn đường và tông chết một người đi xe máy, làm hư hỏng hoàn toàn chiếc xe máy trị giá bốn mươi triệu đồng. Trong trường hợp này, anh Khoa có thể phải chịu những loại trách nhiệm pháp lý nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vừa chịu trách nhiệm hình sự về tội vi phạm quy định về tham gia giao thông đường bộ, vừa chịu trách nhiệm dân sự bồi thường thiệt hại tính mạng và tài sản cho gia đình nạn nhân."
+      },
+      {
+        "key": "B",
+        "text": "Vừa chịu trách nhiệm hình sự, vừa bị Cảnh sát giao thông ra quyết định xử phạt vi phạm hành chính bằng tiền đối với chính hành vi gây tai nạn chết người đó."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ chịu trách nhiệm hình sự nếu gia đình nạn nhân không yêu cầu bồi thường, và nếu đã đi tù thì đương nhiên được miễn bồi thường dân sự."
+      },
+      {
+        "key": "D",
+        "text": "Chỉ chịu trách nhiệm hành chính và trách nhiệm dân sự vì anh Khoa không có lỗi cố ý muốn tước đoạt mạng sống của nạn nhân."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Hành vi điều khiển phương tiện trong tình trạng có nồng độ cồn gây chết người cấu thành tội phạm hình sự với lỗi vô ý, đồng thời gây thiệt hại về tính mạng và tài sản cho nạn nhân nên làm phát sinh cả trách nhiệm hình sự và trách nhiệm bồi thường thiệt hại dân sự.",
+    "optionExplanations": {
+      "B": "Phương án này sai vì theo Luật Xử lý vi phạm hành chính, khi hành vi có dấu hiệu tội phạm và đã khởi tố hình sự thì không xử phạt vi phạm hành chính đối với cùng hành vi đó.",
+      "C": "Phương án này sai vì việc chấp hành hình phạt tù không thay thế cho nghĩa vụ bồi thường thiệt hại về vật chất và tinh thần cho gia đình nạn nhân.",
+      "D": "Phương án này sai vì tội vi phạm quy định về tham gia giao thông đường bộ có lỗi vô ý (vô ý vì quá tự tin hoặc cẩu thả) nhưng hậu quả chết người vẫn đủ căn cứ truy cứu trách nhiệm hình sự."
+    }
+  },
+  {
+    "prompt": "Năm 2020, anh Sơn thực hiện một hành vi vi phạm hành chính trong lĩnh vực thuế có thời hiệu xử phạt là hai năm. Đến năm 2024, cơ quan thuế mới phát hiện ra hành vi vi phạm này và anh Sơn cũng chưa từng trốn tránh, cản trở việc kiểm tra. Cơ quan thuế phải xử lý như thế nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vẫn ra quyết định xử phạt tiền anh Sơn như bình thường vì hành vi vi phạm pháp luật đã xảy ra trên thực tế và gây thất thu ngân sách."
+      },
+      {
+        "key": "B",
+        "text": "Chuyển toàn bộ hồ sơ sang Cơ quan điều tra để truy cứu trách nhiệm hình sự thay cho xử phạt hành chính vì đã quá thời hiệu hành chính."
+      },
+      {
+        "key": "C",
+        "text": "Không ra quyết định xử phạt vi phạm hành chính do đã hết thời hiệu xử phạt, nhưng vẫn có thể áp dụng biện pháp khắc phục hậu quả buộc nộp đủ số tiền thuế trốn hoặc thiếu."
+      },
+      {
+        "key": "D",
+        "text": "Tuyên bố hành vi năm 2020 của anh Sơn không còn là hành vi vi phạm pháp luật nên anh Sơn không phải nộp lại số tiền thuế còn thiếu."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Theo Luật Xử lý vi phạm hành chính, khi hết thời hiệu xử phạt (từ 2020 đến 2024 là quá hai năm và không có tình tiết kéo dài thời hiệu), cơ quan có thẩm quyền không được ra quyết định xử phạt hành chính, nhưng vẫn được áp dụng biện pháp khắc phục hậu quả theo luật định (như nộp đủ tiền thuế).",
+    "optionExplanations": {
+      "A": "Phương án này sai vì pháp luật nghiêm cấm ra quyết định xử phạt vi phạm hành chính khi đã hết thời hiệu xử phạt.",
+      "B": "Phương án này sai vì việc hết thời hiệu xử phạt hành chính không phải là căn cứ để chuyển hóa một vi phạm hành chính thành tội phạm hình sự.",
+      "D": "Phương án này sai vì hết thời hiệu chỉ làm chấm dứt quyền xử phạt của cơ quan nhà nước, không xóa bỏ tính chất trái pháp luật của hành vi hay nghĩa vụ nộp đủ thuế còn thiếu."
+    }
+  },
+  {
+    "prompt": "Ông Nam thực hiện hành vi lừa đảo chiếm đoạt tài sản của nhiều người. Trong quá trình cơ quan công an đang điều tra vụ án thì ông Nam đột ngột qua đời vì bệnh nặng. Về nguyên tắc truy cứu trách nhiệm pháp lý, trường hợp này được giải quyết như thế nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vẫn tiếp tục truy cứu trách nhiệm hình sự và chuyển hình phạt tù sang phạt tiền đối với người thừa kế hợp pháp của ông Nam."
+      },
+      {
+        "key": "B",
+        "text": "Đình chỉ việc truy cứu trách nhiệm hình sự đối với ông Nam do người thực hiện hành vi phạm tội đã chết; phần nghĩa vụ trả lại tài sản được giải quyết theo quy định dân sự trong phạm vi di sản để lại."
+      },
+      {
+        "key": "C",
+        "text": "Tòa án vẫn mở phiên tòa xét xử vắng mặt và tuyên án tử hình hoặc chung thân đối với ông Nam để bảo đảm tính răn đe của pháp luật."
+      },
+      {
+        "key": "D",
+        "text": "Người thân trong gia đình ông Nam phải liên đới chịu trách nhiệm hình sự thay cho ông Nam nếu không trả đủ tiền cho các bị hại."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Trách nhiệm hình sự mang tính cá nhân gắn liền với người phạm tội nên khi người phạm tội đã chết, cơ quan tố tụng phải đình chỉ điều tra, đình chỉ vụ án (trừ trường hợp tái thẩm theo hướng có lợi). Tuy nhiên, nghĩa vụ hoàn trả tài sản chiếm đoạt vẫn được giải quyết theo pháp luật dân sự trong phạm vi di sản của người chết.",
+    "optionExplanations": {
+      "A": "Phương án này sai vì trách nhiệm hình sự không thể chuyển giao hoặc thừa kế cho người khác dưới bất kỳ hình thức hình phạt nào.",
+      "C": "Phương án này sai vì người đã chết không còn năng lực chủ thể tố tụng hình sự để bị xét xử và tuyên án kết tội.",
+      "D": "Phương án này sai vì pháp luật hình sự hiện đại tuyệt đối không áp dụng nguyên tắc liên đới trách nhiệm hình sự đối với người thân không tham gia phạm tội."
+    }
+  },
+  {
+    "prompt": "Trong đợt bùng phát dịch bệnh truyền nhiễm nguy hiểm nhóm A, anh Hải trở về từ vùng dịch và được cơ quan y tế đưa đi cách ly tập trung mười bốn ngày dù anh không có triệu chứng bệnh và luôn chấp hành mọi quy định khai báo y tế. Biện pháp cách ly áp dụng với anh Hải là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Là một hình thức xử phạt vi phạm hành chính bổ sung tương tự như biện pháp đưa vào cơ sở giáo dục bắt buộc."
+      },
+      {
+        "key": "B",
+        "text": "Là trách nhiệm pháp lý đặc biệt áp dụng cho hành vi vi phạm pháp luật với lỗi vô ý của công dân khi đi qua vùng dịch."
+      },
+      {
+        "key": "C",
+        "text": "Là hình thức trách nhiệm kỷ luật công dân do Ủy ban nhân dân địa phương áp dụng trong tình trạng khẩn cấp."
+      },
+      {
+        "key": "D",
+        "text": "Là biện pháp cưỡng chế nhà nước mang tính phòng ngừa y tế, không phải trách nhiệm pháp lý vì anh Hải không có hành vi vi phạm pháp luật."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Anh Hải chấp hành đúng quy định khai báo y tế và không có hành vi vi phạm pháp luật nào. Việc cách ly y tế bắt buộc là biện pháp cưỡng chế hành chính phòng ngừa dịch bệnh vì lợi ích công cộng, hoàn toàn không phải là trách nhiệm pháp lý.",
+    "optionExplanations": {
+      "A": "Phương án này sai vì xử phạt vi phạm hành chính bổ sung chỉ áp dụng kèm theo xử phạt chính đối với chủ thể đã có hành vi vi phạm hành chính.",
+      "B": "Phương án này sai vì việc đi qua vùng dịch trước khi có lệnh phong tỏa hoặc chấp hành đúng quy định y tế không phải là hành vi trái pháp luật có lỗi.",
+      "C": "Phương án này sai vì không tồn tại khái niệm trách nhiệm kỷ luật công dân trong hệ thống phân loại trách nhiệm pháp lý."
+    }
+  },
+  {
+    "prompt": "Gia đình bà Hoa có quyền sử dụng đất nông nghiệp hợp pháp. Để xây dựng tuyến đường cao tốc phục vụ an ninh quốc phòng và phát triển kinh tế, Ủy ban nhân dân cấp có thẩm quyền ra quyết định thu hồi đất của bà Hoa và thực hiện bồi thường, hỗ trợ tái định cư theo quy định. Do bà Hoa không bàn giao mặt bằng đúng hạn, chính quyền đã tổ chức cưỡng chế thu hồi đất. Việc cưỡng chế thu hồi đất này có phải là trách nhiệm pháp lý không?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Là trách nhiệm hình sự vì hành vi chậm bàn giao đất cản trở dự án trọng điểm quốc gia."
+      },
+      {
+        "key": "B",
+        "text": "Là trách nhiệm hành chính đối với hành vi sử dụng đất sai mục đích của gia đình bà Hoa."
+      },
+      {
+        "key": "C",
+        "text": "Là biện pháp cưỡng chế hành chính để thực hiện quyết định thu hồi đất vì mục đích quốc phòng, an ninh và lợi ích công cộng, không phải chế tài trách nhiệm pháp lý về vi phạm đất đai."
+      },
+      {
+        "key": "D",
+        "text": "Là trách nhiệm dân sự do bà Hoa vi phạm hợp đồng chuyển nhượng quyền sử dụng đất cho Nhà nước."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Thu hồi đất vì mục đích quốc phòng, an ninh là quyết định hành chính phục vụ lợi ích công cộng khi người dân sử dụng đất hợp pháp và được bồi thường. Việc cưỡng chế thực hiện quyết định thu hồi đất là biện pháp cưỡng chế hành chính bảo đảm thi hành quyết định quản lý nhà nước, không phải chế tài trừng phạt vi phạm pháp luật.",
+    "optionExplanations": {
+      "A": "Phương án này sai vì chỉ Tòa án mới áp dụng trách nhiệm hình sự và việc thu hồi đất không phải là truy cứu tội phạm.",
+      "B": "Phương án này sai vì bà Hoa sử dụng đất nông nghiệp hợp pháp, không có hành vi sử dụng đất sai mục đích để bị xử phạt vi phạm hành chính.",
+      "D": "Phương án này sai vì thu hồi đất là quyết định đơn phương mang tính quyền lực nhà nước, không phải giao dịch hợp đồng chuyển nhượng dân sự."
+    }
+  },
+  {
+    "prompt": "Em Tùng (mười lăm tuổi, nhận thức bình thường) đi xe đạp điện không đội mũ bảo hiểm và vượt đèn đỏ, va chạm làm gãy chân một người đi bộ. Về trách nhiệm pháp lý, nhận định nào sau đây là ĐÚNG NHẤT đối với tình huống này?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Em Tùng chưa đủ mười sáu tuổi nên hoàn toàn không bị xử phạt vi phạm hành chính đối với mọi hành vi, nhưng cha mẹ của Tùng phải bồi thường thiệt hại dân sự theo quy định."
+      },
+      {
+        "key": "B",
+        "text": "Em Tùng bị phạt cảnh cáo về hành vi vi phạm hành chính do từ đủ mười bốn đến dưới mười sáu tuổi thực hiện hành vi với lỗi cố ý, đồng thời phát sinh nghĩa vụ bồi thường thiệt hại dân sự."
+      },
+      {
+        "key": "C",
+        "text": "Em Tùng phải chịu trách nhiệm hình sự về tội cố ý gây thương tích và tự mình đi lao động để bồi thường thiệt hại cho người bị nạn."
+      },
+      {
+        "key": "D",
+        "text": "Do em Tùng là học sinh phổ thông nên chỉ bị nhà trường xử lý kỷ luật hạ hạnh kiểm, không phát sinh bất kỳ trách nhiệm hành chính hay dân sự nào."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Theo Luật Xử lý vi phạm hành chính, người từ đủ 14 tuổi đến dưới 16 tuổi bị xử phạt vi phạm hành chính (bằng hình thức cảnh cáo) đối với hành vi vi phạm hành chính do cố ý (cố ý không đội mũ bảo hiểm, cố ý vượt đèn đỏ). Đồng thời, thiệt hại sức khỏe gây ra cho người đi bộ làm phát sinh trách nhiệm bồi thường thiệt hại dân sự (do cha mẹ bồi thường nếu Tùng không có tài sản riêng).",
+    "optionExplanations": {
+      "A": "Phương án này sai vì người từ đủ 14 tuổi đến dưới 16 tuổi vẫn bị xử phạt vi phạm hành chính (hình thức cảnh cáo) nếu thực hiện hành vi với lỗi cố ý.",
+      "C": "Phương án này sai vì Tùng không cố ý gây thương tích cho người đi bộ mà lỗi đối với hậu quả là vô ý, và ở tuổi 15 chỉ chịu trách nhiệm hình sự về tội rất nghiêm trọng hoặc đặc biệt nghiêm trọng do cố ý.",
+      "D": "Phương án này sai vì việc Tùng là học sinh không loại trừ trách nhiệm hành chính khi vi phạm luật giao thông và trách nhiệm bồi thường thiệt hại dân sự ngoài hợp đồng."
+    }
+  },
+  {
+    "prompt": "Trong hệ thống phân loại trách nhiệm pháp lý, tiêu chí cốt lõi nhất để phân biệt trách nhiệm hình sự với trách nhiệm hành chính là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Trách nhiệm hình sự chỉ áp dụng đối với công dân Việt Nam, còn trách nhiệm hành chính áp dụng cho cả người nước ngoài."
+      },
+      {
+        "key": "B",
+        "text": "Trách nhiệm hình sự chỉ phát sinh khi có đơn yêu cầu khởi tố của người bị hại, còn trách nhiệm hành chính do cơ quan nhà nước tự động thực hiện."
+      },
+      {
+        "key": "C",
+        "text": "Trách nhiệm hình sự luôn gắn với hình phạt tù giam, còn trách nhiệm hành chính chỉ bao gồm hình thức phạt tiền và cảnh cáo."
+      },
+      {
+        "key": "D",
+        "text": "Trách nhiệm hình sự chỉ do Tòa án áp dụng đối với chủ thể thực hiện tội phạm được quy định trong Bộ luật Hình sự, còn trách nhiệm hành chính do cơ quan hành chính hoặc Tòa án áp dụng đối với vi phạm hành chính."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Cơ sở pháp lý, cơ quan áp dụng và tính chất hành vi là điểm phân biệt cốt lõi: trách nhiệm hình sự gắn với tội phạm theo Bộ luật Hình sự và chỉ do Tòa án nhân dân tuyên áp dụng, còn trách nhiệm hành chính gắn với vi phạm hành chính và chủ yếu do cơ quan hành chính nhà nước áp dụng.",
+    "optionExplanations": {
+      "A": "Phương án này sai vì người nước ngoài phạm tội trên lãnh thổ Việt Nam vẫn phải chịu trách nhiệm hình sự theo pháp luật Việt Nam (trừ trường hợp miễn trừ ngoại giao).",
+      "B": "Phương án này sai vì phần lớn các tội phạm hình sự được khởi tố theo nguyên tắc công tố của Nhà nước mà không phụ thuộc vào đơn yêu cầu của người bị hại.",
+      "C": "Phương án này sai vì trách nhiệm hình sự có cả hình phạt tiền, cảnh cáo, cải tạo không giam giữ; còn trách nhiệm hành chính có cả tước quyền sử dụng giấy phép, tịch thu tang vật, trục xuất."
+    }
+  },
+  {
+    "prompt": "Điểm khác biệt căn bản về mặt mục đích giữa trách nhiệm dân sự với trách nhiệm hình sự và trách nhiệm hành chính là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Trách nhiệm dân sự chủ yếu nhằm khôi phục tình trạng ban đầu và bù đắp thiệt hại cho bên bị xâm phạm, còn trách nhiệm hình sự và hành chính mang tính trừng phạt công quyền của Nhà nước."
+      },
+      {
+        "key": "B",
+        "text": "Trách nhiệm dân sự nhằm trừng trị người phạm tội bằng các biện pháp tước tự do, còn trách nhiệm hành chính chỉ nhằm giáo dục thuyết phục."
+      },
+      {
+        "key": "C",
+        "text": "Trách nhiệm dân sự chỉ áp dụng cho tổ chức kinh tế, còn trách nhiệm hình sự và hành chính chỉ áp dụng cho cá nhân."
+      },
+      {
+        "key": "D",
+        "text": "Trách nhiệm dân sự không bao giờ được áp dụng đồng thời với trách nhiệm hình sự trong cùng một vụ việc."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Trách nhiệm dân sự thuộc lĩnh vực luật tư, tập trung vào việc khôi phục quyền lợi và bù đắp tổn thất vật chất, tinh thần cho chủ thể bị thiệt hại. Ngược lại, trách nhiệm hình sự và hành chính thuộc lĩnh vực luật công, thể hiện sự trừng phạt của Nhà nước đối với hành vi xâm hại trật tự công.",
+    "optionExplanations": {
+      "B": "Phương án này sai vì trách nhiệm dân sự tuyệt đối không có biện pháp tước tự do cá nhân.",
+      "C": "Phương án này sai vì cá nhân cũng là chủ thể phổ biến của trách nhiệm dân sự, và tổ chức cũng có thể chịu trách nhiệm hành chính hoặc hình sự.",
+      "D": "Phương án này sai vì trách nhiệm dân sự thường xuyên được giải quyết kết hợp ngay trong vụ án hình sự để buộc bị cáo bồi thường thiệt hại cho bị hại."
+    }
+  },
+  {
+    "prompt": "Ngày 01 tháng 01 năm 2024, anh Đức thực hiện một hành vi vi phạm hành chính. Thời điểm đó, Nghị định cũ quy định mức phạt tiền đối với hành vi này là từ năm triệu đến mười triệu đồng. Đến ngày 01 tháng 02 năm 2024, Nghị định mới có hiệu lực quy định mức phạt nhẹ hơn là từ hai triệu đến bốn triệu đồng. Ngày 15 tháng 02 năm 2024, cơ quan có thẩm quyền mới lập biên bản và ra quyết định xử phạt anh Đức. Mức phạt tiền nào được áp dụng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Áp dụng mức phạt từ năm triệu đến mười triệu đồng theo Nghị định cũ vì phải căn cứ vào thời điểm xảy ra hành vi vi phạm."
+      },
+      {
+        "key": "B",
+        "text": "Áp dụng mức phạt từ hai triệu đến bốn triệu đồng theo Nghị định mới vì văn bản mới quy định trách nhiệm pháp lý nhẹ hơn được áp dụng hồi tố có lợi cho người vi phạm."
+      },
+      {
+        "key": "C",
+        "text": "Không áp dụng cả hai Nghị định mà miễn xử phạt hoàn toàn cho anh Đức vì pháp luật có sự thay đổi trong thời gian ngắn."
+      },
+      {
+        "key": "D",
+        "text": "Lấy mức trung bình cộng của cả hai Nghị định để bảo đảm tính công bằng giữa lợi ích nhà nước và người vi phạm."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Theo nguyên tắc hiệu lực trở về trước của văn bản quy phạm pháp luật (hồi tố có lợi), nếu văn bản mới quy định trách nhiệm pháp lý nhẹ hơn hoặc không quy định trách nhiệm pháp lý đối với hành vi đã xảy ra trước ngày văn bản có hiệu lực thì áp dụng văn bản mới.",
+    "optionExplanations": {
+      "A": "Phương án này sai vì nguyên tắc không hồi tố có ngoại lệ nhân đạo là cho phép áp dụng hồi tố đối với quy định có lợi cho người vi phạm.",
+      "C": "Phương án này sai vì hành vi của anh Đức vẫn bị coi là vi phạm hành chính theo cả hai văn bản, chỉ thay đổi mức độ chế tài nhẹ hơn.",
+      "D": "Phương án này sai vì cơ quan áp dụng pháp luật phải tuân thủ đúng văn bản có hiệu lực được phép áp dụng, không được tự ý tính trung bình cộng mức phạt."
+    }
+  },
+  {
+    "prompt": "Xét về mặt sự kiện pháp lý và lỗi trong trách nhiệm pháp lý: một trận bão lớn bất ngờ làm đổ cây xanh cổ thụ trên vỉa hè đè bẹp xe ô tô của anh Long đang đỗ đúng nơi quy định. Sự kiện trận bão làm đổ cây này có làm phát sinh trách nhiệm pháp lý đối với cơ quan quản lý cây xanh nếu cơ quan này đã thực hiện đầy đủ việc cắt tỉa, kiểm tra an toàn định kỳ hay không?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Có phát sinh trách nhiệm bồi thường thiệt hại dân sự vì cây xanh thuộc quyền quản lý của cơ quan đó nên phải chịu trách nhiệm trong mọi trường hợp."
+      },
+      {
+        "key": "B",
+        "text": "Có phát sinh trách nhiệm hành chính đối với cơ quan quản lý cây xanh vì đã để xảy ra hậu quả thiệt hại tài sản cho công dân."
+      },
+      {
+        "key": "C",
+        "text": "Không phát sinh trách nhiệm pháp lý vì đây là sự biến pháp lý và là trường hợp bất khả kháng, cơ quan quản lý cây xanh không có lỗi."
+      },
+      {
+        "key": "D",
+        "text": "Có phát sinh trách nhiệm hình sự đối với người đứng đầu cơ quan quản lý cây xanh về tội thiếu trách nhiệm gây hậu quả nghiêm trọng."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Trận bão lớn bất ngờ là sự biến pháp lý (sự kiện bất khả kháng). Khi cơ quan quản lý cây xanh đã làm hết trách nhiệm kiểm tra, cắt tỉa định kỳ và không có lỗi, thì không có hành vi vi phạm pháp luật nên không phát sinh trách nhiệm pháp lý (Bộ luật Dân sự cũng loại trừ trách nhiệm bồi thường trong trường hợp bất khả kháng).",
+    "optionExplanations": {
+      "A": "Phương án này sai vì theo Bộ luật Dân sự, chủ sở hữu hoặc người được giao quản lý cây cối được miễn trách nhiệm bồi thường thiệt hại nếu thiệt hại xảy ra hoàn toàn do sự kiện bất khả kháng.",
+      "B": "Phương án này sai vì không có hành vi vi phạm hành chính có lỗi của cơ quan quản lý cây xanh.",
+      "D": "Phương án này sai vì cơ quan quản lý đã thực hiện đầy đủ nghĩa vụ kiểm tra định kỳ nên không có hành vi thiếu trách nhiệm và không có lỗi."
+    }
+  },
+  {
+    "prompt": "Bà Lan bị Tòa án tuyên bố mất năng lực hành vi dân sự do mắc bệnh tâm thần. Trong một lần phát bệnh, bà Lan cầm gạch ném vỡ kính ô tô của hàng xóm gây thiệt hại mười triệu đồng. Nhận định nào sau đây là ĐÚNG NHẤT về hành vi và trách nhiệm pháp lý trong tình huống này?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hành vi của bà Lan không cấu thành vi phạm pháp luật vì bà mất năng lực nhận thức và điều khiển hành vi nên không có lỗi; người giám hộ dùng tài sản của bà Lan để bồi thường thiệt hại dân sự."
+      },
+      {
+        "key": "B",
+        "text": "Hành vi của bà Lan là vi phạm pháp luật dân sự nên bà Lan bị xử phạt vi phạm hành chính và tự chịu trách nhiệm hình sự."
+      },
+      {
+        "key": "C",
+        "text": "Do bà Lan không có lỗi nên không ai phải bồi thường thiệt hại chiếc kính ô tô cho người hàng xóm."
+      },
+      {
+        "key": "D",
+        "text": "Cơ quan công an phải khởi tố vụ án hình sự đối với người giám hộ của bà Lan về tội cố ý làm hư hỏng tài sản."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Người mất năng lực hành vi dân sự khi phát bệnh không có khả năng nhận thức và làm chủ hành vi nên không có yếu tố lỗi, do đó hành vi không cấu thành vi phạm pháp luật hình sự hay hành chính. Tuy nhiên, để bảo vệ quyền lợi người bị thiệt hại, Bộ luật Dân sự quy định dùng tài sản của người mất năng lực hành vi dân sự (do người giám hộ đại diện) để bồi thường.",
+    "optionExplanations": {
+      "B": "Phương án này sai vì người mắc bệnh tâm thần mất khả năng nhận thức không phải chịu trách nhiệm hình sự hoặc trách nhiệm hành chính.",
+      "C": "Phương án này sai vì pháp luật dân sự vẫn buộc người giám hộ dùng tài sản của người được giám hộ để bồi thường thiệt hại nhằm bảo đảm công bằng cho nạn nhân.",
+      "D": "Phương án này sai vì người giám hộ không trực tiếp thực hiện hành vi ném gạch nên không thể bị truy cứu trách nhiệm hình sự về tội cố ý làm hư hỏng tài sản."
+    }
+  },
+  {
+    "prompt": "Một công ty trách nhiệm hữu hạn xả nước thải chưa qua xử lý vượt quy chuẩn kỹ thuật ra sông lớn nhiều lần với khối lượng đặc biệt lớn, gây chết cá hàng loạt của người dân nuôi trồng thủy sản. Kết hợp kiến thức về chủ thể và trách nhiệm pháp lý, công ty này có thể phải chịu những trách nhiệm pháp lý nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ chịu trách nhiệm hành chính vì công ty là pháp nhân nên không thể là chủ thể của tội phạm hình sự."
+      },
+      {
+        "key": "B",
+        "text": "Công ty có thể bị truy cứu trách nhiệm hình sự đối với pháp nhân thương mại về tội gây ô nhiễm môi trường, đồng thời phải chịu trách nhiệm dân sự bồi thường thiệt hại cho người dân."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ Giám đốc công ty chịu trách nhiệm hình sự, còn tài sản của công ty hoàn toàn không liên quan đến việc nộp phạt hay bồi thường thiệt hại."
+      },
+      {
+        "key": "D",
+        "text": "Công ty chỉ phải chịu trách nhiệm kỷ luật trước Ủy ban nhân dân tỉnh và cam kết không tái phạm."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Công ty trách nhiệm hữu hạn là pháp nhân thương mại. Bộ luật Hình sự quy định pháp nhân thương mại phải chịu trách nhiệm hình sự về tội gây ô nhiễm môi trường nếu đủ dấu hiệu định tội, đồng thời công ty phải bồi thường thiệt hại ngoài hợp đồng cho người dân bị thiệt hại.",
+    "optionExplanations": {
+      "A": "Phương án này sai vì Bộ luật Hình sự Việt Nam đã quy định trách nhiệm hình sự của pháp nhân thương mại đối với tội gây ô nhiễm môi trường.",
+      "C": "Phương án này sai vì pháp nhân thương mại chịu trách nhiệm bằng chính tài sản của pháp nhân đối với cả hình phạt tiền và nghĩa vụ bồi thường thiệt hại dân sự.",
+      "D": "Phương án này sai vì Ủy ban nhân dân tỉnh không áp dụng trách nhiệm kỷ luật đối với một doanh nghiệp độc lập và hành vi gây thiệt hại nghiêm trọng không thể chỉ xử lý bằng cam kết."
+    }
+  },
+  {
+    "prompt": "Sự khác biệt quan trọng nhất giữa lỗi cố ý gián tiếp và lỗi vô ý vì quá tự tin khi đánh giá mặt chủ quan của hành vi vi phạm pháp luật là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ở lỗi cố ý gián tiếp, chủ thể có ý thức để mặc cho hậu quả xảy ra; còn ở lỗi vô ý vì quá tự tin, chủ thể tin rằng hậu quả sẽ không xảy ra hoặc có thể ngăn ngừa được."
+      },
+      {
+        "key": "B",
+        "text": "Ở lỗi cố ý gián tiếp, chủ thể không thấy trước hậu quả; còn ở lỗi vô ý vì quá tự tin, chủ thể thấy trước hậu quả chắc chắn xảy ra."
+      },
+      {
+        "key": "C",
+        "text": "Lỗi cố ý gián tiếp chỉ tồn tại trong vi phạm hành chính, còn lỗi vô ý vì quá tự tin chỉ tồn tại trong vi phạm dân sự."
+      },
+      {
+        "key": "D",
+        "text": "Người có lỗi vô ý vì quá tự tin luôn được miễn toàn bộ trách nhiệm pháp lý nếu chứng minh được mình không mong muốn hậu quả xảy ra."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Cả hai loại lỗi đều có điểm chung là chủ thể nhận thức được hành vi có thể gây hậu quả nguy hiểm, nhưng khác nhau ở thái độ ý chí: người có lỗi cố ý gián tiếp bỏ mặc cho hậu quả xảy ra, còn người vô ý vì quá tự tin tin chắc hậu quả sẽ không xảy ra.",
+    "optionExplanations": {
+      "B": "Phương án này sai vì cả hai loại lỗi đều có yếu tố nhận thức trước khả năng gây hậu quả, chỉ khác ở mức độ tin tưởng và thái độ bỏ mặc.",
+      "C": "Phương án này sai vì cả hai loại lỗi đều xuất hiện phổ biến trong pháp luật hình sự, hành chính và dân sự.",
+      "D": "Phương án này sai vì lỗi vô ý vì quá tự tin vẫn là một hình thức lỗi cấu thành vi phạm pháp luật và vẫn phải chịu trách nhiệm pháp lý theo quy định."
+    }
+  },
+  {
+    "prompt": "Khi so sánh giữa trường hợp được miễn trách nhiệm pháp lý với trường hợp chưa đủ tuổi chịu trách nhiệm pháp lý, điểm khác biệt pháp lý nào sau đây là CHÍNH XÁC NHẤT?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Người chưa đủ tuổi chịu trách nhiệm pháp lý thì hành vi của họ không cấu thành vi phạm pháp luật do thiếu năng lực chủ thể; còn người được miễn trách nhiệm pháp lý thì đã thực hiện hành vi vi phạm pháp luật nhưng được cơ quan có thẩm quyền miễn truy cứu theo điều kiện luật định."
+      },
+      {
+        "key": "B",
+        "text": "Người được miễn trách nhiệm pháp lý là người không có lỗi khi thực hiện hành vi, còn người chưa đủ tuổi luôn bị coi là có lỗi cố ý."
+      },
+      {
+        "key": "C",
+        "text": "Cả hai trường hợp đều bắt buộc phải bị Tòa án tuyên án tù nhưng cho hưởng án treo để răn đe."
+      },
+      {
+        "key": "D",
+        "text": "Người chưa đủ tuổi chịu trách nhiệm pháp lý vẫn có thể bị xử phạt vi phạm hành chính bằng hình thức phạt tiền nếu cha mẹ đồng ý nộp thay."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Năng lực trách nhiệm pháp lý là điều kiện bắt buộc của chủ thể vi phạm pháp luật; người chưa đủ tuổi luật định thiếu năng lực chủ thể nên không cấu thành vi phạm pháp luật. Ngược lại, miễn trách nhiệm pháp lý đặt ra khi đã có đủ yếu tố cấu thành vi phạm pháp luật nhưng vì chính sách nhân đạo hoặc điều kiện luật định mà Nhà nước miễn truy cứu.",
+    "optionExplanations": {
+      "B": "Phương án này sai vì người được miễn trách nhiệm pháp lý vẫn là người có lỗi và đã vi phạm pháp luật, còn người chưa đủ tuổi chưa có khả năng nhận thức đầy đủ về tính chất pháp lý.",
+      "C": "Phương án này sai vì án treo vẫn là một hình thức chấp hành trách nhiệm hình sự, không phải miễn trách nhiệm và không áp dụng cho người chưa đủ tuổi chịu trách nhiệm hình sự.",
+      "D": "Phương án này sai vì trách nhiệm hành chính không cho phép xử phạt người chưa đủ tuổi luật định dù cha mẹ có tự nguyện nộp tiền thay."
+    }
+  }
+]

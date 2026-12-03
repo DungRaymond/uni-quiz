@@ -29,11 +29,12 @@ export default function Home({
   start,
 }: Props) {
   const totalBankSize = counts[selectedSubject] ?? 0;
-  const activePoolSize = selectedSubject === 'pldc' && selectedChapter !== 'all'
+  const hasChapters = chapters.length > 0;
+  const activePoolSize = hasChapters && selectedChapter !== 'all'
     ? (chapterCounts[selectedChapter] ?? 0)
     : totalBankSize;
   const drawSize = Math.min(40, activePoolSize);
-  const canStart = selectedSubject === 'pldc' ? activePoolSize > 0 : activePoolSize >= 40;
+  const canStart = hasChapters ? activePoolSize > 0 : activePoolSize >= 40;
 
   return <section className="home-simple" aria-labelledby="home-title">
     <h1 id="home-title">Chọn môn luyện tập</h1>
@@ -55,7 +56,7 @@ export default function Home({
         </button>;
       })}
     </div>
-    {selectedSubject === 'pldc' && chapters.length > 0 && onSelectChapter && (
+    {hasChapters && onSelectChapter && (
       <div className="chapter-picker" role="radiogroup" aria-label="Chủ đề chương Pháp luật đại cương">
         <button
           type="button"
@@ -91,7 +92,7 @@ export default function Home({
       <button className="button primary" onClick={start} disabled={busy || !canStart}>
         {busy ? 'Đang chuẩn bị…' : 'Bắt đầu luyện'} <span aria-hidden="true">→</span>
       </button>
-      {selectedSubject === 'pldc' && (
+      {(selectedSubject === 'pldc' || selectedSubject === 'pldc-hard') && (
         <Link className="button secondary" href="/pldc/mindmap">
           Sơ đồ tư duy hướng đối tượng
         </Link>

@@ -1,0 +1,842 @@
+[
+  {
+    "prompt": "Nhận định nào sau đây là ĐÚNG NHẤT khi phân tích về nội dung của quan hệ pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quyền chủ thể trong quan hệ pháp luật là khả năng xử sự được pháp luật cho phép, còn nghĩa vụ pháp lý là sự bắt buộc xử sự do chủ thể tự nguyện thỏa thuận không cần pháp luật bảo đảm."
+      },
+      {
+        "key": "B",
+        "text": "Quyền chủ thể bao gồm khả năng tự mình thực hiện hành vi, yêu cầu chủ thể khác thực hiện hoặc kiềm chế thực hiện hành vi, và yêu cầu cơ quan nhà nước có thẩm quyền bảo vệ khi quyền bị xâm phạm."
+      },
+      {
+        "key": "C",
+        "text": "Trong mọi quan hệ pháp luật, mỗi bên chủ thể bắt buộc phải vừa có quyền chủ thể vừa có nghĩa vụ pháp lý tương ứng ngang bằng nhau về giá trị kinh tế."
+      },
+      {
+        "key": "D",
+        "text": "Nghĩa vụ pháp lý của chủ thể chỉ thể hiện dưới hình thức bắt buộc phải tích cực thực hiện một hành vi nhất định theo yêu cầu của bên có quyền."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Theo lý luận chung về nhà nước và pháp luật, quyền chủ thể trong quan hệ pháp luật thể hiện ở ba khả năng xử sự cơ bản: tự mình thực hiện hành vi theo quy định của pháp luật; yêu cầu chủ thể bên kia thực hiện nghĩa vụ hoặc kiềm chế hành vi nhất định; và yêu cầu cơ quan nhà nước có thẩm quyền bảo vệ quyền, lợi ích hợp pháp của mình khi bị xâm phạm.",
+    "optionExplanations": {
+      "A": "Nghĩa vụ pháp lý không chỉ dựa trên sự tự nguyện thuần túy mà luôn được bảo đảm thực hiện bằng sức mạnh cưỡng chế của Nhà nước khi có hành vi vi phạm.",
+      "C": "Trong quan hệ pháp luật đơn vụ như tặng cho tài sản không kèm điều kiện, một bên chỉ có quyền và bên kia chỉ có nghĩa vụ, chứ không phải mọi quan hệ đều có quyền và nghĩa vụ ngang bằng.",
+      "D": "Nghĩa vụ pháp lý bao gồm cả việc bắt buộc thực hiện hành vi nhất định lẫn việc bắt buộc kiềm chế không thực hiện hành vi bị cấm hoặc bị hạn chế."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là DUY NHẤT ĐÚNG khi so sánh giữa quyền chủ thể trong quan hệ pháp luật và năng lực pháp luật của cá nhân?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Năng lực pháp luật là khả năng xử sự cụ thể phát sinh sau khi có sự kiện pháp lý, còn quyền chủ thể là tiền đề chung có từ khi cá nhân mới sinh ra."
+      },
+      {
+        "key": "B",
+        "text": "Quyền chủ thể và năng lực pháp luật là hai khái niệm đồng nhất vì đều do pháp luật quy định cho cá nhân được phép thực hiện các hành vi hợp pháp."
+      },
+      {
+        "key": "C",
+        "text": "Năng lực pháp luật là khả năng hưởng quyền ở trạng thái tĩnh mang tính tiền đề chung, còn quyền chủ thể là khả năng xử sự thực tế phát sinh trong một quan hệ pháp luật cụ thể."
+      },
+      {
+        "key": "D",
+        "text": "Cá nhân có năng lực pháp luật thì mặc nhiên sở hữu đầy đủ mọi quyền chủ thể trong tất cả các quan hệ pháp luật mà không cần tham gia vào quan hệ nào."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Năng lực pháp luật là khả năng chung, trừu tượng do Nhà nước thừa nhận cho mọi chủ thể làm tiền đề để tham gia quan hệ pháp luật; còn quyền chủ thể chỉ xuất hiện cụ thể khi có sự kiện pháp lý làm phát sinh một quan hệ pháp luật xác định giữa các bên.",
+    "optionExplanations": {
+      "A": "Nhận định này đảo ngược hoàn toàn bản chất hai khái niệm: năng lực pháp luật của cá nhân có từ khi sinh ra, còn quyền chủ thể mới phát sinh gắn với sự kiện pháp lý cụ thể.",
+      "B": "Hai khái niệm này khác nhau về cấp độ: một bên là tiền đề pháp lý chung cho mọi người, một bên là quyền năng cụ thể gắn với từng quan hệ pháp luật xác định.",
+      "D": "Việc có năng lực pháp luật chỉ tạo ra khả năng hưởng quyền nói chung; để có quyền chủ thể thực tế, cá nhân phải thông qua sự kiện pháp lý xác lập quan hệ pháp luật."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là DUY NHẤT SAI về mối quan hệ giữa quyền chủ thể và nghĩa vụ pháp lý trong quan hệ pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Trong quan hệ pháp luật song vụ như hợp đồng mua bán tài sản, quyền của bên bán thường tương ứng với nghĩa vụ của bên mua và ngược lại."
+      },
+      {
+        "key": "B",
+        "text": "Trong quan hệ pháp luật đơn vụ như hợp đồng tặng cho tài sản không kèm điều kiện, bên được tặng cho có quyền nhận tài sản mà không phải thực hiện nghĩa vụ đối ứng về tài sản."
+      },
+      {
+        "key": "C",
+        "text": "Chủ thể có quyền được phép lựa chọn thực hiện hoặc không thực hiện quyền của mình trong phạm vi pháp luật cho phép, trừ trường hợp quyền đó đồng thời là nghĩa vụ công vụ."
+      },
+      {
+        "key": "D",
+        "text": "Chủ thể có nghĩa vụ pháp lý luôn được quyền tự do lựa chọn giữa việc thực hiện nghĩa vụ hoặc từ bỏ nghĩa vụ nếu thấy việc thực hiện gây bất lợi cho mình."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Nghĩa vụ pháp lý mang tính bắt buộc nghiêm ngặt; chủ thể mang nghĩa vụ không có quyền tự ý từ bỏ nghĩa vụ chỉ vì lý do bất lợi cho bản thân, trừ khi pháp luật cho phép miễn trừ hoặc các bên có thỏa thuận hợp pháp khác.",
+    "optionExplanations": {
+      "A": "Đây là đặc trưng đúng của quan hệ pháp luật song vụ, trong đó quyền và nghĩa vụ của hai bên đan xen và làm tiền đề tương ứng cho nhau.",
+      "B": "Hợp đồng tặng cho tài sản không điều kiện là ví dụ điển hình cho quan hệ đơn vụ khi bên tặng cho có nghĩa vụ giao tài sản còn bên nhận chỉ có quyền nhận.",
+      "C": "Về nguyên tắc, quyền chủ thể mang tính tùy nghi cho phép chủ thể lựa chọn thực hiện hay không, ngoại trừ các thẩm quyền công vụ gắn liền với trách nhiệm nhà nước."
+    }
+  },
+  {
+    "prompt": "Ông Minh ký hợp đồng cho anh Tuấn vay năm mươi triệu đồng không tính lãi trong thời hạn sáu tháng, đến hạn anh Tuấn không trả nợ dù có khả năng thanh toán. Hành vi nào của ông Minh sau đây thể hiện khả năng xử sự thứ ba trong nội dung quyền chủ thể của ông?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ông Minh trực tiếp đến nhà anh Tuấn để nhắc nhở và yêu cầu anh Tuấn hoàn trả đầy đủ số tiền đã vay theo đúng thỏa thuận."
+      },
+      {
+        "key": "B",
+        "text": "Ông Minh thỏa thuận gia hạn thêm ba tháng nữa cho anh Tuấn với điều kiện anh Tuấn phải viết giấy cam kết trả nợ đúng hạn mới."
+      },
+      {
+        "key": "C",
+        "text": "Ông Minh tự ý giữ lại chiếc xe máy của anh Tuấn đang đậu ngoài sân để trừ vào khoản nợ năm mươi triệu đồng chưa được thanh toán."
+      },
+      {
+        "key": "D",
+        "text": "Ông Minh nộp đơn khởi kiện tại Tòa án nhân dân có thẩm quyền để buộc anh Tuấn thực hiện nghĩa vụ trả nợ theo quy định pháp luật."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Khả năng xử sự thứ ba của quyền chủ thể là quyền yêu cầu cơ quan nhà nước có thẩm quyền áp dụng các biện pháp bảo vệ quyền và lợi ích hợp pháp của mình khi bị chủ thể bên kia xâm phạm, thể hiện rõ qua việc khởi kiện ra Tòa án.",
+    "optionExplanations": {
+      "A": "Việc trực tiếp yêu cầu anh Tuấn trả nợ thuộc khả năng xử sự thứ hai của quyền chủ thể, tức là yêu cầu chủ thể có nghĩa vụ thực hiện hành vi tương ứng.",
+      "B": "Việc thỏa thuận gia hạn nợ thể hiện khả năng thứ nhất của quyền chủ thể là tự mình thực hiện hành vi định đoạt quyền lợi hợp pháp trong phạm vi luật cho phép.",
+      "C": "Việc tự ý chiếm giữ tài sản của người khác khi chưa có thỏa thuận cầm cố hay quyết định của cơ quan có thẩm quyền là hành vi tự xử trái pháp luật, không phải quyền chủ thể."
+    }
+  },
+  {
+    "prompt": "Chị Lan ký hợp đồng lao động với một công ty phần mềm, trong đó có điều khoản chị Lan không được tiết lộ bí mật kinh doanh của công ty trong thời gian làm việc. Xét về nội dung quan hệ pháp luật lao động, nghĩa vụ bảo mật của chị Lan thuộc dạng xử sự nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nghĩa vụ pháp lý dưới dạng bắt buộc kiềm chế không thực hiện những hành vi mà pháp luật và hợp đồng không cho phép."
+      },
+      {
+        "key": "B",
+        "text": "Quyền chủ thể dưới dạng tự do lựa chọn giữ bí mật hoặc công khai thông tin nội bộ tùy theo đánh giá cá nhân."
+      },
+      {
+        "key": "C",
+        "text": "Nghĩa vụ pháp lý dưới dạng bắt buộc phải tích cực hành động để tạo ra sản phẩm phần mềm mới cho công ty."
+      },
+      {
+        "key": "D",
+        "text": "Trách nhiệm pháp lý hình sự phát sinh ngay tại thời điểm chị Lan ký kết hợp đồng lao động với công ty."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Nghĩa vụ pháp lý tồn tại dưới hai dạng xử sự cơ bản: bắt buộc thực hiện hành vi tích cực và bắt buộc kiềm chế không thực hiện hành vi nhất định. Cam kết không tiết lộ bí mật kinh doanh là nghĩa vụ kiềm chế hành vi tiết lộ thông tin.",
+    "optionExplanations": {
+      "B": "Bảo mật thông tin kinh doanh theo cam kết hợp đồng là sự ràng buộc bắt buộc đối với người lao động chứ không phải quyền tự do lựa chọn.",
+      "C": "Việc tạo ra sản phẩm phần mềm là nghĩa vụ hành động tích cực, còn nghĩa vụ không tiết lộ bí mật lại đòi hỏi sự kiềm chế không thực hiện hành vi công bố thông tin.",
+      "D": "Trách nhiệm pháp lý chỉ phát sinh khi có hành vi vi phạm pháp luật xảy ra trên thực tế, không phát sinh ngay tại thời điểm giao kết hợp đồng hợp pháp."
+    }
+  },
+  {
+    "prompt": "Bà Hoa lập di chúc hợp pháp để lại toàn bộ ngôi nhà thuộc sở hữu riêng của bà cho người cháu trai tên Dũng, sau đó bà Hoa qua đời. Xét quan hệ pháp luật thừa kế phát sinh từ di chúc này, nhận định nào sau đây phản ánh đúng nhất tính chất quyền và nghĩa vụ của các bên?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đây là quan hệ pháp luật song vụ vì anh Dũng muốn nhận ngôi nhà thì bắt buộc phải trả lại cho bà Hoa một khoản tiền tương ứng."
+      },
+      {
+        "key": "B",
+        "text": "Quan hệ thừa kế theo di chúc chỉ phát sinh từ thời điểm bà Hoa viết xong bản di chúc chứ không phụ thuộc vào thời điểm bà Hoa qua đời."
+      },
+      {
+        "key": "C",
+        "text": "Đây là quan hệ pháp luật mang tính đơn vụ về phía người nhận di sản, trong đó anh Dũng có quyền nhận hoặc từ chối nhận di sản mà không phải trả giá đối ứng cho người lập di chúc."
+      },
+      {
+        "key": "D",
+        "text": "Anh Dũng không có quyền từ chối nhận di sản vì việc nhận thừa kế theo di chúc là nghĩa vụ pháp lý bắt buộc đối với người được chỉ định."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Thừa kế theo di chúc là sự định đoạt đơn phương tài sản của người để lại di sản cho người thừa kế không kèm nghĩa vụ trả giá đối ứng; người thừa kế có quyền nhận hoặc từ chối nhận di sản theo quy định của pháp luật dân sự.",
+    "optionExplanations": {
+      "A": "Di chúc không phải hợp đồng trao đổi ngang giá nên người nhận di sản không có nghĩa vụ thanh toán tiền mua lại tài sản cho người đã khuất.",
+      "B": "Việc lập di chúc chỉ là sự thể hiện ý chí đơn phương; quan hệ pháp luật thừa kế chỉ chính thức phát sinh tại thời điểm mở thừa kế khi người lập di chúc qua đời.",
+      "D": "Nhận di sản là quyền chủ thể chứ không phải nghĩa vụ bắt buộc, trừ trường hợp pháp luật có quy định hạn chế việc từ chối nhằm trốn tránh nghĩa vụ tài sản với người khác."
+    }
+  },
+  {
+    "prompt": "Anh Nam ký hợp đồng mua một chiếc máy tính xách tay tại cửa hàng điện máy với giá hai mươi triệu đồng. Trong quan hệ pháp luật mua bán tài sản này, cặp quyền và nghĩa vụ tương ứng nào sau đây được xác lập chính xác?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cửa hàng có nghĩa vụ giao máy nhưng không có quyền yêu cầu anh Nam thanh toán tiền nếu anh Nam gặp khó khăn về tài chính."
+      },
+      {
+        "key": "B",
+        "text": "Cửa hàng có quyền giữ lại máy tính mãi mãi dù anh Nam đã thanh toán đủ tiền, còn anh Nam chỉ có nghĩa vụ nộp tiền đúng hạn."
+      },
+      {
+        "key": "C",
+        "text": "Anh Nam chỉ có quyền nhận máy mà không có bất kỳ nghĩa vụ nào vì hợp đồng mua bán là quan hệ pháp luật đơn vụ có lợi cho người tiêu dùng."
+      },
+      {
+        "key": "D",
+        "text": "Anh Nam có quyền yêu cầu giao máy tính đúng chất lượng, tương ứng với nghĩa vụ của cửa hàng phải giao máy và bảo đảm quyền sở hữu cho anh Nam."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Hợp đồng mua bán tài sản là quan hệ pháp luật song vụ điển hình: quyền của bên mua được giao tài sản đúng thỏa thuận tương ứng trực tiếp với nghĩa vụ giao tài sản của bên bán, và ngược lại quyền thu tiền của bên bán tương ứng với nghĩa vụ trả tiền của bên mua.",
+    "optionExplanations": {
+      "A": "Khó khăn tài chính cá nhân của người mua không làm mất đi quyền yêu cầu thanh toán tiền của bên bán trong hợp đồng mua bán thông thường.",
+      "B": "Khi người mua đã thực hiện nghĩa vụ thanh toán theo hợp đồng, bên bán có nghĩa vụ chuyển giao tài sản chứ không được quyền giữ lại tài sản vô thời hạn.",
+      "C": "Hợp đồng mua bán là quan hệ song vụ có đền bù, trong đó người mua vừa có quyền nhận tài sản vừa mang nghĩa vụ thanh toán tiền mua."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là ĐÚNG NHẤT khi phân biệt giữa nghĩa vụ pháp lý với trách nhiệm pháp lý trong nội dung của quan hệ pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nghĩa vụ pháp lý và trách nhiệm pháp lý luôn xuất hiện đồng thời ngay từ khi các bên ký kết một hợp đồng dân sự hợp pháp."
+      },
+      {
+        "key": "B",
+        "text": "Trách nhiệm pháp lý là tên gọi khác của nghĩa vụ pháp lý trong lĩnh vực pháp luật hành chính và hình sự."
+      },
+      {
+        "key": "C",
+        "text": "Nghĩa vụ pháp lý là xử sự bắt buộc trong quan hệ pháp luật bình thường, còn trách nhiệm pháp lý là hậu quả bất lợi chỉ phát sinh khi chủ thể vi phạm nghĩa vụ hoặc vi phạm pháp luật."
+      },
+      {
+        "key": "D",
+        "text": "Một chủ thể đã chịu trách nhiệm pháp lý do vi phạm hợp đồng thì mặc nhiên không cần thực hiện bất kỳ nghĩa vụ nào khác trong hợp đồng đó nữa."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Nghĩa vụ pháp lý tồn tại ngay trong các quan hệ pháp luật hợp pháp thông thường để định hướng hành vi bắt buộc của chủ thể; trong khi đó, trách nhiệm pháp lý chỉ nảy sinh trong quan hệ pháp luật bảo vệ khi có hành vi vi phạm pháp luật hoặc vi phạm nghĩa vụ.",
+    "optionExplanations": {
+      "A": "Khi mới ký kết hợp đồng hợp pháp và chưa có hành vi vi phạm nào xảy ra, các bên chỉ mới phát sinh quyền và nghĩa vụ chứ chưa phát sinh trách nhiệm pháp lý.",
+      "B": "Hai khái niệm này khác nhau về bản chất và thời điểm phát sinh trong mọi ngành luật chứ không phải chỉ là cách gọi khác nhau theo ngành luật.",
+      "D": "Trong nhiều trường hợp vi phạm hợp đồng, bên vi phạm vừa phải chịu chế tài như phạt vi phạm hoặc bồi thường thiệt hại, vừa vẫn phải tiếp tục thực hiện nghĩa vụ chính."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là ĐÚNG NHẤT về khái niệm khách thể của quan hệ pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Khách thể của quan hệ pháp luật luôn phải là những tài sản vật chất hữu hình có thể cân, đong, đo, đếm được trên thực tế."
+      },
+      {
+        "key": "B",
+        "text": "Khách thể của quan hệ pháp luật là những lợi ích vật chất, lợi ích tinh thần hoặc hành vi xử sự nhất định mà các chủ thể mong muốn đạt được khi tham gia quan hệ pháp luật."
+      },
+      {
+        "key": "C",
+        "text": "Khách thể của quan hệ pháp luật chính là các cá nhân hoặc tổ chức trực tiếp tham gia vào quan hệ pháp luật đó với tư cách bên có quyền."
+      },
+      {
+        "key": "D",
+        "text": "Khách thể của quan hệ pháp luật đồng nhất hoàn toàn với khách thể của vi phạm pháp luật vì đều chỉ đối tượng bị thiệt hại."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Khách thể của quan hệ pháp luật là cái mà các chủ thể hướng tới, mong muốn đạt được nhằm thỏa mãn nhu cầu của mình khi tham gia quan hệ pháp luật, bao gồm ba nhóm chính: lợi ích vật chất, lợi ích tinh thần và hành vi của chủ thể khác.",
+    "optionExplanations": {
+      "A": "Ngoài tài sản vật chất hữu hình, khách thể của quan hệ pháp luật còn có thể là lợi ích tinh thần như danh dự, nhân phẩm hoặc hành vi cung ứng dịch vụ.",
+      "C": "Cá nhân và tổ chức tham gia quan hệ pháp luật với tư cách bên có quyền hoặc bên có nghĩa vụ thuộc yếu tố chủ thể, không phải khách thể.",
+      "D": "Khách thể của quan hệ pháp luật là lợi ích các bên hướng tới, còn khách thể của vi phạm pháp luật là quan hệ xã hội được pháp luật bảo vệ bị hành vi vi phạm xâm hại."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là DUY NHẤT ĐÚNG khi phân biệt giữa khách thể của quan hệ pháp luật và khách thể của vi phạm pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Khách thể của quan hệ pháp luật là lợi ích hoặc hành vi các bên hướng tới trong quan hệ pháp luật, còn khách thể của vi phạm pháp luật là quan hệ xã hội được pháp luật bảo vệ bị hành vi trái pháp luật xâm hại."
+      },
+      {
+        "key": "B",
+        "text": "Khách thể của quan hệ pháp luật chỉ tồn tại trong pháp luật dân sự, còn khách thể của vi phạm pháp luật chỉ tồn tại trong pháp luật hình sự."
+      },
+      {
+        "key": "C",
+        "text": "Khách thể của vi phạm pháp luật chính là tài sản bị trộm cắp, còn khách thể của quan hệ pháp luật chính là tên trộm thực hiện hành vi."
+      },
+      {
+        "key": "D",
+        "text": "Cả hai khái niệm đều dùng để chỉ những văn bản quy phạm pháp luật do cơ quan nhà nước có thẩm quyền ban hành."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Đây là hai khái niệm dễ bị nhầm lẫn nhất trong lý luận pháp luật: khách thể của quan hệ pháp luật là mục tiêu, lợi ích vật chất, tinh thần hoặc hành vi mà chủ thể hướng tới; còn khách thể của vi phạm pháp luật là các quan hệ xã hội được pháp luật bảo vệ nhưng bị xâm hại bởi hành vi vi phạm.",
+    "optionExplanations": {
+      "B": "Mọi quan hệ pháp luật ở tất cả các ngành luật đều có khách thể, và mọi vi phạm pháp luật từ hành chính, dân sự đến hình sự đều xâm hại tới khách thể nhất định.",
+      "C": "Tài sản bị trộm cắp là đối tượng tác động của hành vi trộm cắp, còn người trộm cắp là chủ thể thực hiện vi phạm pháp luật, không phải khách thể.",
+      "D": "Văn bản quy phạm pháp luật là hình thức pháp luật bên ngoài chứ không phải khách thể của quan hệ pháp luật hay khách thể của vi phạm pháp luật."
+    }
+  },
+  {
+    "prompt": "Anh Hùng ký hợp đồng mua một chiếc ô tô cũ của anh Bình với giá năm trăm triệu đồng. Trong quan hệ pháp luật mua bán này, nếu xét chiếc ô tô cụ thể đó so với khái niệm khách thể của quan hệ pháp luật, cách xác định nào sau đây là chính xác nhất?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chiếc ô tô là chủ thể đặc biệt của quan hệ pháp luật vì mọi quyền và nghĩa vụ đều xoay quanh chiếc xe."
+      },
+      {
+        "key": "B",
+        "text": "Chiếc ô tô là đối tượng vật chất tác động, còn khách thể của quan hệ pháp luật là lợi ích vật chất gắn với quyền sở hữu chiếc ô tô và số tiền năm trăm triệu đồng mà hai bên hướng tới."
+      },
+      {
+        "key": "C",
+        "text": "Chiếc ô tô là khách thể của vi phạm pháp luật vì các bên đang chuyển giao tài sản có giá trị lớn."
+      },
+      {
+        "key": "D",
+        "text": "Chiếc ô tô là sự kiện pháp lý làm phát sinh hợp đồng mua bán giữa anh Hùng và anh Bình."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Trong khoa học pháp lý, cần phân biệt vật chất cụ thể (đối tượng tác động) với lợi ích mà chủ thể hướng tới (khách thể). Ở hợp đồng mua bán, bên mua hướng tới lợi ích từ quyền sở hữu chiếc xe, bên bán hướng tới lợi ích từ số tiền thanh toán.",
+    "optionExplanations": {
+      "A": "Chiếc ô tô là tài sản vô tri, không có năng lực pháp luật hay năng lực hành vi nên không bao giờ có thể trở thành chủ thể của quan hệ pháp luật.",
+      "C": "Giao dịch mua bán ô tô hợp pháp không có hành vi vi phạm nào xảy ra nên không thể tồn tại khách thể của vi phạm pháp luật.",
+      "D": "Sự kiện pháp lý làm phát sinh quan hệ mua bán ở đây là hành vi pháp lý giao kết hợp đồng giữa hai bên, không phải bản thân chiếc ô tô."
+    }
+  },
+  {
+    "prompt": "Chị Mai bị một tài khoản mạng xã hội đăng bài viết bịa đặt làm ảnh hưởng nghiêm trọng đến uy tín và danh dự, nên chị Mai khởi kiện yêu cầu người đăng bài phải công khai xin lỗi và gỡ bỏ thông tin sai sự thật. Khách thể trong quan hệ pháp luật dân sự về bảo vệ danh dự, nhân phẩm mà chị Mai hướng tới thuộc nhóm nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Lợi ích vật chất thuần túy vì mọi tranh chấp tại Tòa án đều chỉ nhằm mục đích đòi tiền bồi thường."
+      },
+      {
+        "key": "B",
+        "text": "Thiết bị điện thoại và máy tính mà người kia đã sử dụng để đăng tải bài viết lên mạng."
+      },
+      {
+        "key": "C",
+        "text": "Hành vi phạm tội hình sự của người sử dụng tài khoản mạng xã hội."
+      },
+      {
+        "key": "D",
+        "text": "Lợi ích tinh thần, cụ thể là uy tín, danh dự và nhân phẩm của chị Mai được pháp luật bảo vệ và khôi phục."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Khách thể của quan hệ pháp luật gồm ba nhóm: lợi ích vật chất, lợi ích tinh thần và hành vi của chủ thể khác. Khi chị Mai khởi kiện yêu cầu gỡ bài và xin lỗi để bảo vệ uy tín, danh dự, lợi ích cốt lõi hướng tới thuộc nhóm lợi ích tinh thần.",
+    "optionExplanations": {
+      "A": "Pháp luật bảo vệ cả các giá trị nhân thân phi tài sản; không phải mọi vụ kiện dân sự đều chỉ xoay quanh lợi ích vật chất bằng tiền.",
+      "B": "Thiết bị điện tử chỉ là công cụ hoặc phương tiện thực hiện hành vi vi phạm, không phải khách thể của quan hệ pháp luật bảo vệ danh dự.",
+      "C": "Hành vi trái pháp luật của người đăng bài là nguyên nhân làm phát sinh quan hệ bảo vệ pháp luật, không phải lợi ích đích mà chị Mai hướng tới."
+    }
+  },
+  {
+    "prompt": "Ông Tâm ký hợp đồng thuê một công ty bảo vệ cử nhân viên túc trực trông coi kho hàng vào ban đêm với mức phí cố định hàng tháng. Khách thể trực tiếp của quan hệ pháp luật dịch vụ bảo vệ này thuộc nhóm nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hành vi xử sự của chủ thể khác, thể hiện qua hoạt động cung ứng dịch vụ trông coi, bảo vệ an toàn kho hàng và hành vi thanh toán phí dịch vụ."
+      },
+      {
+        "key": "B",
+        "text": "Quyền sở hữu đối với toàn bộ hàng hóa bên trong kho được chuyển giao từ ông Tâm sang cho công ty bảo vệ."
+      },
+      {
+        "key": "C",
+        "text": "Lợi ích tinh thần thuần túy về tình cảm đồng nghiệp giữa ông Tâm và các nhân viên bảo vệ."
+      },
+      {
+        "key": "D",
+        "text": "Mặt bằng nhà kho nơi công ty bảo vệ thực hiện nhiệm vụ trực ban đêm."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Trong các quan hệ pháp luật dịch vụ như bảo vệ, khám chữa bệnh, vận chuyển hay tư vấn pháp lý, khách thể mà bên thuê hướng tới là hành vi xử sự chuyên môn của chủ thể cung ứng dịch vụ, còn bên cung ứng hướng tới khoản thù lao dịch vụ.",
+    "optionExplanations": {
+      "B": "Hợp đồng dịch vụ bảo vệ chỉ giao nhiệm vụ trông coi chứ không chuyển quyền sở hữu hàng hóa sang cho công ty bảo vệ.",
+      "C": "Mối quan hệ giữa hai bên được xác lập trên cơ sở hợp đồng dịch vụ thương mại hoặc dân sự, không phải quan hệ tình cảm tinh thần thuần túy.",
+      "D": "Mặt bằng nhà kho chỉ là không gian địa điểm thực hiện công việc, không phải khách thể mà các bên hướng tới khi ký hợp đồng."
+    }
+  },
+  {
+    "prompt": "Anh Khoa đến phòng khám nha khoa để thực hiện dịch vụ nhổ răng khôn và thanh toán viện phí theo bảng giá niêm yết. Khi phân tích các yếu tố của quan hệ pháp luật khám chữa bệnh này, nhận định nào sau đây là ĐÚNG NHẤT?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chiếc răng khôn bị nhổ bỏ là chủ thể phụ trong quan hệ pháp luật giữa anh Khoa và phòng khám."
+      },
+      {
+        "key": "B",
+        "text": "Khách thể của quan hệ pháp luật chỉ bao gồm dụng cụ y tế và thuốc gây tê mà phòng khám đã sử dụng."
+      },
+      {
+        "key": "C",
+        "text": "Khách thể của quan hệ pháp luật là hành vi chuyên môn khám, nhổ răng an toàn của bác sĩ nhằm bảo vệ sức khỏe cho anh Khoa và khoản tiền viện phí."
+      },
+      {
+        "key": "D",
+        "text": "Quan hệ này không có khách thể vì không có tài sản hữu hình nào được mua bán hay chuyển giao quyền sở hữu."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Quan hệ khám chữa bệnh có khách thể là hành vi dịch vụ y tế của cơ sở khám chữa bệnh gắn với lợi ích sức khỏe của bệnh nhân và lợi ích vật chất từ khoản chi phí khám chữa bệnh.",
+    "optionExplanations": {
+      "A": "Một bộ phận cơ thể người không phải cá nhân độc lập nên không thể là chủ thể của quan hệ pháp luật.",
+      "B": "Dụng cụ y tế và thuốc chỉ là phương tiện hỗ trợ thực hiện dịch vụ chuyên môn chứ không phải khách thể trọn vẹn của quan hệ khám chữa bệnh.",
+      "D": "Mọi quan hệ pháp luật đều có khách thể; khách thể không bắt buộc phải là tài sản chuyển giao quyền sở hữu mà có thể là hành vi dịch vụ."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là DUY NHẤT SAI về vai trò của khách thể trong một quan hệ pháp luật cụ thể?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Khách thể là yếu tố phản ánh mục đích, động lực thúc đẩy các chủ thể tham gia vào quan hệ pháp luật."
+      },
+      {
+        "key": "B",
+        "text": "Một đối tượng vật chất duy nhất như một ngôi nhà có thể gắn với nhiều loại khách thể khác nhau trong các quan hệ pháp luật mua bán, thuê hoặc thế chấp."
+      },
+      {
+        "key": "C",
+        "text": "Nếu thiếu hoàn toàn khách thể thì quan hệ pháp luật vẫn phát sinh bình thường miễn là hai chủ thể có đầy đủ năng lực hành vi."
+      },
+      {
+        "key": "D",
+        "text": "Xác định đúng khách thể giúp phân biệt bản chất của từng loại quan hệ pháp luật khác nhau trong đời sống xã hội."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Cấu thành của một quan hệ pháp luật bao gồm ba yếu tố không thể thiếu: chủ thể, nội dung và khách thể. Nếu không có bất kỳ lợi ích hay hành vi nào để các bên hướng tới thì quan hệ pháp luật không có mục đích xác lập và không thể tồn tại.",
+    "optionExplanations": {
+      "A": "Chủ thể tham gia quan hệ pháp luật luôn xuất phát từ nhu cầu đạt được một lợi ích vật chất, tinh thần hoặc hành vi nào đó, chính là khách thể.",
+      "B": "Cùng một ngôi nhà nhưng trong hợp đồng mua bán hướng tới quyền sở hữu, trong hợp đồng thuê hướng tới quyền sử dụng, còn trong thế chấp hướng tới bảo đảm nghĩa vụ.",
+      "D": "Việc nhận diện khách thể là căn cứ quan trọng để phân loại quan hệ tài sản, quan hệ nhân thân hay quan hệ dịch vụ."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là ĐÚNG NHẤT khi phân biệt giữa sự kiện thực tế thông thường và sự kiện pháp lý?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mọi sự kiện tự nhiên hoặc hành vi xảy ra trong đời sống xã hội đều tự động trở thành sự kiện pháp lý ngay tại thời điểm phát sinh."
+      },
+      {
+        "key": "B",
+        "text": "Sự kiện thực tế chỉ trở thành sự kiện pháp lý khi được quy phạm pháp luật gắn với hệ quả làm phát sinh, thay đổi hoặc chấm dứt một quan hệ pháp luật cụ thể."
+      },
+      {
+        "key": "C",
+        "text": "Sự kiện pháp lý chỉ bao gồm những hành vi có chủ đích của con người, còn các hiện tượng thiên nhiên luôn chỉ là sự kiện thực tế thông thường."
+      },
+      {
+        "key": "D",
+        "text": "Sự kiện thực tế thông thường chỉ xảy ra ở vùng nông thôn, còn sự kiện pháp lý chỉ phát sinh tại các cơ quan nhà nước."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Sự kiện pháp lý thực chất là những sự kiện thực tế nhưng có ý nghĩa pháp lý vì được quy phạm pháp luật dự liệu và gắn liền với hậu quả làm phát sinh, thay đổi hoặc chấm dứt quan hệ pháp luật.",
+    "optionExplanations": {
+      "A": "Rất nhiều sự kiện hàng ngày như trời nắng, đi dạo công viên hay ăn sáng không được pháp luật gắn với hậu quả pháp lý nào nên chỉ là sự kiện thực tế thông thường.",
+      "C": "Các hiện tượng thiên nhiên như bão lũ, động đất hay cái chết tự nhiên vẫn trở thành sự kiện pháp lý dưới dạng sự biến nếu pháp luật gắn chúng với hậu quả pháp lý.",
+      "D": "Sự kiện pháp lý có thể phát sinh ở bất kỳ đâu trong đời sống xã hội miễn là thỏa mãn điều kiện do quy phạm pháp luật quy định."
+    }
+  },
+  {
+    "prompt": "Tình huống nào sau đây minh họa rõ nét nhất cho một sự kiện thực tế thông thường KHÔNG phải là sự kiện pháp lý?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bà Ngọc và ông Sơn đến cơ quan đăng ký hộ tịch có thẩm quyền để làm thủ tục đăng ký kết hôn hợp pháp."
+      },
+      {
+        "key": "B",
+        "text": "Một trận lũ lịch sử cuốn trôi toàn bộ lô hàng đang vận chuyển, khiến bên vận chuyển không thể giao hàng đúng hạn và được xem xét miễn trách nhiệm do sự kiện bất khả kháng."
+      },
+      {
+        "key": "C",
+        "text": "Anh Hải đủ mười tám tuổi vào ngày sinh nhật, qua đó xác lập năng lực hành vi dân sự đầy đủ theo quy định của pháp luật."
+      },
+      {
+        "key": "D",
+        "text": "Một cơn mưa rào buổi chiều làm người đi đường phải trú mưa dưới mái hiên trong mười lăm phút rồi tiếp tục di chuyển bình thường mà không gây thiệt hại gì."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Cơn mưa rào thông thường chỉ làm người đi đường tạm dừng chân mà không làm phát sinh, thay đổi hay chấm dứt bất kỳ quan hệ pháp luật nào, nên đây thuần túy là sự kiện thực tế thông thường.",
+    "optionExplanations": {
+      "A": "Việc đăng ký kết hôn là hành vi pháp lý hợp pháp làm phát sinh quan hệ hôn nhân và gia đình giữa hai người.",
+      "B": "Trận lũ gây thiệt hại và tạo căn cứ miễn trách nhiệm do bất khả kháng làm thay đổi hoặc chấm dứt nghĩa vụ hợp đồng nên là sự kiện pháp lý.",
+      "C": "Việc công dân đạt đến độ tuổi mười tám làm thay đổi tình trạng năng lực hành vi dân sự theo luật định nên là sự kiện pháp lý."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là DUY NHẤT ĐÚNG khi phân biệt sự biến pháp lý tuyệt đối và sự biến pháp lý tương đối?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sự biến tuyệt đối là hành vi hợp pháp của cơ quan nhà nước, còn sự biến tương đối là hành vi vi phạm pháp luật của công dân."
+      },
+      {
+        "key": "B",
+        "text": "Sự biến tuyệt đối phát sinh hoàn toàn không phụ thuộc vào ý chí con người, còn sự biến tương đối bắt nguồn từ hành vi của con người nhưng hậu quả pháp lý lại phát sinh ngoài ý chí của chủ thể trong quan hệ pháp luật đó."
+      },
+      {
+        "key": "C",
+        "text": "Sự biến tuyệt đối luôn làm phát sinh quan hệ pháp luật mới, còn sự biến tương đối chỉ có thể làm chấm dứt quan hệ pháp luật cũ."
+      },
+      {
+        "key": "D",
+        "text": "Sự biến tương đối chỉ xảy ra khi có sự tác động của thiên tai như bão, động đất hoặc sóng thần."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Điểm cốt lõi phân biệt hai loại sự biến nằm ở nguồn gốc phát sinh: sự biến tuyệt đối hoàn toàn tách rời ý chí con người (thiên tai, cái chết tự nhiên), còn sự biến tương đối khởi nguồn từ hành vi của một người khác nhưng tác động làm phát sinh, thay đổi hay chấm dứt quan hệ pháp luật ngoài ý chí của các chủ thể đang tham gia quan hệ đó.",
+    "optionExplanations": {
+      "A": "Cả hành vi hợp pháp của cơ quan nhà nước lẫn hành vi vi phạm của công dân đều thuộc nhóm hành vi pháp lý chứ không phải sự biến pháp lý.",
+      "C": "Cả hai loại sự biến đều có thể làm phát sinh, thay đổi hoặc chấm dứt quan hệ pháp luật tùy theo từng tình huống cụ thể.",
+      "D": "Thiên tai như bão, động đất, sóng thần không do ý chí con người tạo ra nên thuộc nhóm sự biến pháp lý tuyệt đối."
+    }
+  },
+  {
+    "prompt": "Kho hàng của công ty may mặc bị cháy rụi hoàn toàn do một người hàng xóm bất cẩn đốt rác gần tường rào khiến lửa cháy lan sang, làm toàn bộ số vải mà công ty nhận gia công cho đối tác bị tiêu hủy. Xét trong quan hệ hợp đồng gia công giữa công ty may mặc và đối tác, vụ cháy này được phân loại là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hành vi pháp lý hợp pháp của công ty may mặc nhằm chấm dứt hợp đồng gia công trước thời hạn."
+      },
+      {
+        "key": "B",
+        "text": "Sự biến pháp lý tuyệt đối vì mọi vụ cháy nổ đều hoàn toàn tách rời khỏi hoạt động của con người."
+      },
+      {
+        "key": "C",
+        "text": "Sự kiện thực tế thông thường không làm ảnh hưởng đến quyền và nghĩa vụ giao hàng gia công của công ty."
+      },
+      {
+        "key": "D",
+        "text": "Sự biến pháp lý tương đối vì xuất phát từ hành vi bất cẩn của người thứ ba nhưng xảy ra ngoài ý chí của hai bên trong hợp đồng gia công."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Nguyên nhân vụ cháy bắt nguồn từ hành vi đốt rác của người hàng xóm (có yếu tố hành vi con người), nhưng đối với quan hệ hợp đồng gia công giữa công ty và đối tác thì đây là sự cố xảy ra hoàn toàn ngoài ý chí của họ, do đó thuộc loại sự biến pháp lý tương đối.",
+    "optionExplanations": {
+      "A": "Công ty may mặc không hề mong muốn hay cố ý đốt kho hàng nên đây không phải hành vi pháp lý có chủ đích của công ty.",
+      "B": "Sự biến tuyệt đối không có bất kỳ sự tham gia nào của hành vi con người, trong khi vụ cháy này do người hàng xóm đốt rác gây ra.",
+      "C": "Việc nguyên liệu gia công bị tiêu hủy ảnh hưởng trực tiếp đến khả năng thực hiện và nghĩa vụ bồi thường trong hợp đồng nên chắc chắn là sự kiện pháp lý."
+    }
+  },
+  {
+    "prompt": "Một trận động đất mạnh xảy ra bất ngờ làm sập cầu cảng, khiến tàu chở hàng không thể cập bến giao hàng đúng thời hạn quy định trong hợp đồng vận chuyển biển. Trong quan hệ hợp đồng vận chuyển này, trận động đất là loại sự kiện pháp lý nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sự biến pháp lý tuyệt đối vì phát sinh hoàn toàn từ tự nhiên, không phụ thuộc vào ý chí của bất kỳ con người nào."
+      },
+      {
+        "key": "B",
+        "text": "Hành vi pháp lý bất hợp pháp dưới dạng không hành động của thuyền trưởng con tàu."
+      },
+      {
+        "key": "C",
+        "text": "Sự biến pháp lý tương đối vì có sự tham gia của bên vận chuyển hàng hóa trên biển."
+      },
+      {
+        "key": "D",
+        "text": "Hành vi pháp lý hợp pháp của cảng vụ hàng hải trong việc đóng cửa bến cảng."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Động đất là hiện tượng địa chất tự nhiên xảy ra hoàn toàn độc lập với ý chí và hành vi của con người, đồng thời làm phát sinh hậu quả pháp lý đối với hợp đồng vận chuyển, nên đây là sự biến pháp lý tuyệt đối.",
+    "optionExplanations": {
+      "B": "Thuyền trưởng không thể kiểm soát động đất nên sự kiện sập cầu cảng không phải hành vi vi phạm dưới dạng không hành động của thuyền trưởng.",
+      "C": "Sự biến tương đối phải có nguồn gốc từ hành vi của con người, còn động đất hoàn toàn do quy luật tự nhiên gây ra.",
+      "D": "Câu hỏi xác định bản chất của bản thân trận động đất chứ không phải quyết định hành chính của cảng vụ."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là ĐÚNG NHẤT khi phân loại hành vi pháp lý không hành động?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hành vi không hành động chỉ tồn tại dưới dạng hợp pháp, không bao giờ bị coi là vi phạm pháp luật."
+      },
+      {
+        "key": "B",
+        "text": "Hành vi không hành động có thể là hành vi hợp pháp như kiềm chế không xâm phạm tài sản người khác, hoặc hành vi bất hợp pháp như trốn tránh nghĩa vụ nộp thuế theo luật định."
+      },
+      {
+        "key": "C",
+        "text": "Hành vi không hành động luôn đồng nghĩa với sự biến pháp lý vì chủ thể không thực hiện thao tác tay chân nào."
+      },
+      {
+        "key": "D",
+        "text": "Pháp luật chỉ điều chỉnh và xử phạt hành vi hành động tích cực, còn mọi trường hợp không hành động đều được miễn trừ trách nhiệm."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Hành vi pháp lý bao gồm cả hành động và không hành động. Việc không thực hiện điều bị cấm là không hành động hợp pháp; ngược lại, việc không thực hiện nghĩa vụ mà pháp luật buộc phải làm như nộp thuế hoặc cứu giúp người đang nguy hiểm đến tính mạng khi có điều kiện là không hành động bất hợp pháp.",
+    "optionExplanations": {
+      "A": "Nhiều tội phạm và vi phạm hành chính được thực hiện bằng hình thức không hành động, ví dụ không cứu giúp người đang ở trong tình trạng nguy hiểm đến tính mạng.",
+      "C": "Không hành động vẫn là biểu hiện ý chí chủ quan của con người lựa chọn không làm một việc gì đó, hoàn toàn khác với sự biến xảy ra ngoài ý chí.",
+      "D": "Pháp luật quy định rất nhiều nghĩa vụ bắt buộc phải làm; nếu chủ thể cố tình hoặc vô ý không thực hiện sẽ phải chịu chế tài nghiêm khắc."
+    }
+  },
+  {
+    "prompt": "Anh Đạt phát hiện một người bị tai nạn giao thông nằm bất tỉnh trên đoạn đường vắng trong khi anh có đầy đủ điều kiện hỗ trợ, nhưng anh lại bỏ mặc lái xe đi thẳng dẫn đến nạn nhân tử vong vì không được cấp cứu kịp thời. Hành vi của anh Đạt thuộc loại sự kiện pháp lý nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sự biến pháp lý tuyệt đối vì vụ tai nạn giao thông xảy ra ngoài ý muốn của anh Đạt."
+      },
+      {
+        "key": "B",
+        "text": "Hành vi pháp lý hợp pháp vì anh Đạt không phải là người trực tiếp gây ra vụ tai nạn giao thông đó."
+      },
+      {
+        "key": "C",
+        "text": "Hành vi pháp lý bất hợp pháp dưới dạng không hành động, làm phát sinh quan hệ trách nhiệm pháp lý đối với anh Đạt."
+      },
+      {
+        "key": "D",
+        "text": "Sự kiện thực tế thông thường không gây ra bất kỳ hệ quả pháp lý nào cho anh Đạt."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Pháp luật buộc công dân phải cứu giúp người đang ở trong tình trạng nguy hiểm đến tính mạng khi có điều kiện. Việc anh Đạt cố ý bỏ mặc không cứu giúp là hành vi bất hợp pháp thể hiện dưới dạng không hành động.",
+    "optionExplanations": {
+      "A": "Dù vụ tai nạn ban đầu xảy ra ngoài ý muốn của anh Đạt, nhưng quyết định bỏ mặc không cứu giúp lại là lựa chọn có ý chí của anh nên thuộc hành vi pháp lý.",
+      "B": "Việc không phải người trực tiếp đâm va không miễn trừ nghĩa vụ cứu giúp người bị nạn khi bản thân có đủ điều kiện thực hiện.",
+      "D": "Hành vi không cứu giúp người nguy hiểm đến tính mạng dẫn đến hậu quả chết người có thể bị truy cứu trách nhiệm hình sự, không phải sự kiện thông thường."
+    }
+  },
+  {
+    "prompt": "Anh Long đang có vợ là chị Thu và đang làm việc theo hợp đồng lao động không xác định thời hạn tại một công ty xây dựng. Không may anh Long qua đời vì một cơn đột quỵ. Xét tác động đồng thời của sự kiện anh Long qua đời đối với các quan hệ pháp luật liên quan, nhận định nào sau đây là ĐÚNG NHẤT?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sự kiện này chỉ làm chấm dứt quan hệ hợp đồng lao động chứ không ảnh hưởng đến quan hệ hôn nhân hay tài sản."
+      },
+      {
+        "key": "B",
+        "text": "Sự kiện này chỉ làm phát sinh quan hệ thừa kế, còn hợp đồng lao động sẽ tự động chuyển giao sang cho chị Thu tiếp tục đi làm thay."
+      },
+      {
+        "key": "C",
+        "text": "Sự kiện này đồng thời làm chấm dứt quan hệ hôn nhân, chấm dứt hợp đồng lao động và làm phát sinh quan hệ pháp luật thừa kế đối với di sản của anh Long."
+      },
+      {
+        "key": "D",
+        "text": "Sự kiện này làm thay đổi chủ thể của quan hệ hôn nhân từ anh Long sang người thân khác trong gia đình."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Một sự kiện pháp lý duy nhất trong thực tế có thể đồng thời tạo ra nhiều hệ quả pháp lý khác nhau trên nhiều lĩnh vực: cái chết của anh Long làm chấm dứt quan hệ hôn nhân, chấm dứt hợp đồng lao động mang tính gắn liền với nhân thân và làm phát sinh quan hệ thừa kế.",
+    "optionExplanations": {
+      "A": "Cái chết của một bên vợ hoặc chồng cũng chấm dứt tư cách chủ thể trong quan hệ hôn nhân và mở ra quan hệ thừa kế tài sản.",
+      "B": "Hợp đồng lao động gắn liền với năng lực và nhân thân người lao động nên sẽ chấm dứt khi người lao động chết chứ không thể chuyển giao cho vợ đi làm thay.",
+      "D": "Quan hệ hôn nhân mang tính nhân thân tuyệt đối, không thể chuyển giao tư cách vợ hoặc chồng sang cho người khác khi một bên qua đời."
+    }
+  },
+  {
+    "prompt": "Ông Phong đang vay một khoản tiền tại ngân hàng và đồng thời đang làm giám đốc một doanh nghiệp tư nhân. Sau đó, ông Phong phạm tội tham ô tài sản và bị Tòa án tuyên phạt mười năm tù giam bằng một bản án đã có hiệu lực pháp luật. Bản án có hiệu lực này tác động như thế nào đến các quan hệ pháp luật của ông Phong?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bản án đồng thời làm phát sinh quan hệ chấp hành hình phạt tù và làm chấm dứt hoặc thay đổi tư cách quản lý doanh nghiệp, nhưng không làm xóa bỏ nghĩa vụ trả nợ ngân hàng."
+      },
+      {
+        "key": "B",
+        "text": "Bản án mặc nhiên xóa bỏ toàn bộ mọi khoản nợ dân sự mà ông Phong đã vay ngân hàng trước khi phạm tội."
+      },
+      {
+        "key": "C",
+        "text": "Bản án chỉ làm phát sinh quan hệ chấp hành án hình sự mà không tác động đến bất kỳ vị trí công việc nào của ông Phong."
+      },
+      {
+        "key": "D",
+        "text": "Bản án làm phát sinh quyền được hưởng thừa kế sớm của các con ông Phong đối với toàn bộ tài sản của ông."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Bản án hình sự có hiệu lực làm phát sinh quan hệ thi hành án phạt tù, làm chấm dứt hoặc hạn chế quyền quản lý doanh nghiệp theo luật định, nhưng nghĩa vụ tài sản dân sự hợp pháp với ngân hàng vẫn tiếp tục tồn tại chứ không bị xóa bỏ.",
+    "optionExplanations": {
+      "B": "Việc bị kết án tù không phải căn cứ chấm dứt nghĩa vụ trả nợ dân sự; ngân hàng vẫn có quyền yêu cầu thanh toán từ tài sản của người vay.",
+      "C": "Người đang chấp hành án phạt tù không đủ điều kiện pháp lý để tiếp tục giữ chức danh quản lý doanh nghiệp theo quy định pháp luật.",
+      "D": "Quan hệ thừa kế chỉ phát sinh khi một người chết hoặc bị Tòa án tuyên bố là đã chết, không phát sinh khi bị phạt tù giam."
+    }
+  },
+  {
+    "prompt": "Vợ chồng anh Kiên và chị Thảo có một con chung năm tuổi và đang cùng đứng tên sở hữu một căn hộ chung cư. Tòa án ra quyết định công nhận thuận tình ly hôn giữa hai người và giao con cho chị Thảo trực tiếp nuôi dưỡng, anh Kiên có nghĩa vụ cấp dưỡng hàng tháng. Quyết định ly hôn này đã tạo ra hệ quả pháp lý nào sau đây?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Làm chấm dứt quyền sở hữu của cả hai người đối với căn hộ chung cư và sung công quỹ nhà nước."
+      },
+      {
+        "key": "B",
+        "text": "Chấm dứt hoàn toàn quan hệ cha con giữa anh Kiên và đứa trẻ năm tuổi kể từ ngày quyết định ly hôn có hiệu lực."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ làm thay đổi địa chỉ cư trú của hai người mà không làm chấm dứt quan hệ vợ chồng về mặt pháp lý."
+      },
+      {
+        "key": "D",
+        "text": "Chấm dứt quan hệ nhân thân vợ chồng giữa anh Kiên và chị Thảo, đồng thời làm thay đổi phương thức thực hiện quyền và nghĩa vụ nuôi dưỡng con chung bằng việc phát sinh nghĩa vụ cấp dưỡng."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Quyết định ly hôn có hiệu lực vừa làm chấm dứt quan hệ hôn nhân giữa vợ và chồng, vừa làm thay đổi việc thực hiện quyền nghĩa vụ chăm sóc con chung sang chế độ một người trực tiếp nuôi dưỡng và người kia thực hiện nghĩa vụ cấp dưỡng.",
+    "optionExplanations": {
+      "A": "Tài sản chung của vợ chồng khi ly hôn được chia theo thỏa thuận hoặc theo phán quyết của Tòa án chứ không bị sung công quỹ.",
+      "B": "Ly hôn chỉ chấm dứt quan hệ vợ chồng chứ không bao giờ chấm dứt quan hệ huyết thống cũng như quyền, nghĩa vụ làm cha mẹ đối với con cái.",
+      "C": "Quyết định công nhận thuận tình ly hôn có hiệu lực pháp luật trực tiếp chấm dứt quan hệ hôn nhân giữa hai vợ chồng."
+    }
+  },
+  {
+    "prompt": "Chị Linh vay của chị Hạnh ba trăm triệu đồng với thời hạn một năm. Đúng ngày đến hạn, chị Linh đã chuyển khoản trả đầy đủ cả tiền gốc lẫn tiền lãi theo đúng thỏa thuận và được chị Hạnh xác nhận đã nhận đủ. Hành vi trả nợ đúng hạn của chị Linh là sự kiện pháp lý có tác dụng gì đối với quan hệ vay tài sản này?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Làm phát sinh một quan hệ vay tài sản mới với số tiền tương đương."
+      },
+      {
+        "key": "B",
+        "text": "Làm thay đổi chủ thể có quyền đòi nợ từ chị Hạnh sang ngân hàng trung gian chuyển khoản."
+      },
+      {
+        "key": "C",
+        "text": "Làm chấm dứt quan hệ pháp luật vay tài sản giữa chị Linh và chị Hạnh do nghĩa vụ đã được hoàn thành."
+      },
+      {
+        "key": "D",
+        "text": "Không tạo ra bất kỳ thay đổi pháp lý nào vì hai bên chưa đến văn phòng công chứng để hủy bỏ hợp đồng."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Khi bên có nghĩa vụ thực hiện xong toàn bộ nghĩa vụ tài sản đúng thời hạn và được bên có quyền xác nhận, mục đích của quan hệ pháp luật đã đạt được và quan hệ hợp đồng vay tài sản giữa hai bên chính thức chấm dứt.",
+    "optionExplanations": {
+      "A": "Việc hoàn trả xong nợ khép lại giao dịch vay cũ chứ không tạo ra khoản vay mới nào.",
+      "B": "Ngân hàng chỉ là tổ chức cung ứng dịch vụ thanh toán trung gian, không trở thành chủ nợ thay thế cho chị Hạnh.",
+      "D": "Theo pháp luật dân sự, hợp đồng chấm dứt khi nghĩa vụ đã được hoàn thành mà không bắt buộc phải ra công chứng làm thủ tục hủy bỏ."
+    }
+  },
+  {
+    "prompt": "Anh Tú đang thuê mặt bằng kinh doanh của bà Cúc theo hợp đồng có thời hạn hai năm với giá thuê mười lăm triệu đồng mỗi tháng. Hết năm thứ nhất, hai bên ký thêm một phụ lục hợp đồng thống nhất giữ nguyên thời hạn thuê còn lại nhưng điều chỉnh mức giá thuê lên mười tám triệu đồng mỗi tháng. Việc ký phụ lục hợp đồng này là sự kiện pháp lý có tác dụng gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Làm thay đổi nội dung của quan hệ pháp luật thuê tài sản đang tồn tại giữa anh Tú và bà Cúc."
+      },
+      {
+        "key": "B",
+        "text": "Làm chấm dứt vĩnh viễn quan hệ thuê mặt bằng và buộc anh Tú phải trả lại mặt bằng ngay lập tức."
+      },
+      {
+        "key": "C",
+        "text": "Làm phát sinh quan hệ pháp luật mua bán quyền sử dụng đất giữa hai bên."
+      },
+      {
+        "key": "D",
+        "text": "Làm thay đổi chủ thể cho thuê từ bà Cúc sang một người khác hoàn toàn xa lạ."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Phụ lục hợp đồng sửa đổi mức giá thuê không hủy bỏ hợp đồng cũ hay tạo ra loại hợp đồng khác, mà trực tiếp điều chỉnh quyền yêu cầu trả tiền và nghĩa vụ thanh toán tiền thuê, tức là làm thay đổi nội dung quan hệ pháp luật đang tồn tại.",
+    "optionExplanations": {
+      "B": "Hai bên vẫn tiếp tục duy trì thời hạn thuê còn lại chứ không hề thỏa thuận chấm dứt hợp đồng hay bàn giao lại mặt bằng.",
+      "C": "Điều chỉnh giá thuê mặt bằng vẫn nằm trong khuôn khổ quan hệ thuê tài sản, không chuyển hóa thành giao dịch mua bán đất đai.",
+      "D": "Chủ thể tham gia ký phụ lục vẫn là anh Tú và bà Cúc nên không có sự thay đổi chủ thể nào diễn ra."
+    }
+  },
+  {
+    "prompt": "Anh Hoàng đang làm việc theo hợp đồng lao động với một công ty vận tải và được công ty cử đi học nâng cao nghiệp vụ trong sáu tháng, đồng thời hai bên ký thỏa thuận tạm hoãn thực hiện hợp đồng lao động trong thời gian đi học. Sự kiện ký thỏa thuận tạm hoãn này tác động như thế nào đến quan hệ pháp luật lao động?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Làm chấm dứt hoàn toàn quan hệ lao động khiến anh Hoàng mất tư cách nhân viên của công ty vĩnh viễn."
+      },
+      {
+        "key": "B",
+        "text": "Làm thay đổi trạng thái thực hiện quyền và nghĩa vụ trong quan hệ lao động theo hướng tạm dừng trong thời gian xác định."
+      },
+      {
+        "key": "C",
+        "text": "Làm phát sinh quan hệ pháp luật hình sự giữa anh Hoàng và cơ sở đào tạo nghiệp vụ."
+      },
+      {
+        "key": "D",
+        "text": "Biến hợp đồng lao động có thời hạn thành quan hệ hợp đồng tặng cho tài sản."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Tạm hoãn thực hiện hợp đồng lao động không làm chấm dứt hẳn quan hệ lao động mà làm thay đổi trạng thái thực hiện quyền và nghĩa vụ của hai bên trong khoảng thời gian tạm hoãn trước khi quay trở lại làm việc bình thường.",
+    "optionExplanations": {
+      "A": "Khác với chấm dứt hợp đồng lao động, tạm hoãn vẫn giữ nguyên sự tồn tại của hợp đồng để người lao động tiếp tục làm việc sau khi hết thời hạn hoãn.",
+      "C": "Thỏa thuận cử đi học và tạm hoãn hợp đồng lao động là giao dịch hợp pháp trong lĩnh vực lao động, không liên quan đến pháp luật hình sự.",
+      "D": "Bản chất quan hệ lao động không thể chuyển đổi thành quan hệ tặng cho tài sản chỉ bằng thỏa thuận tạm hoãn."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là DUY NHẤT ĐÚNG khi phân tích cấu trúc của sự kiện pháp lý phức tạp trong thực tiễn áp dụng pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mọi quan hệ pháp luật đều chỉ được phát sinh từ một sự kiện đơn lẻ duy nhất mà không bao giờ cần đến chuỗi nhiều sự kiện kết hợp."
+      },
+      {
+        "key": "B",
+        "text": "Một số quan hệ pháp luật chỉ phát sinh hoặc chấm dứt khi hội tụ đủ một tổ hợp nhiều sự kiện pháp lý liên tiếp nhau theo trình tự luật định."
+      },
+      {
+        "key": "C",
+        "text": "Sự kiện pháp lý phức tạp là sự kết hợp bắt buộc giữa một hành vi phạm tội và một trận thiên tai xảy ra cùng một ngày."
+      },
+      {
+        "key": "D",
+        "text": "Nếu thiếu một sự kiện trong tổ hợp sự kiện pháp lý phức tạp thì quan hệ pháp luật vẫn phát sinh bình thường để tạo thuận lợi cho người dân."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Trong thực tế có những quan hệ pháp luật đòi hỏi một tổ hợp sự kiện pháp lý phức tạp mới phát sinh hiệu lực, ví dụ hưởng lương hưu cần đủ tuổi nghỉ hưu, đủ thời gian đóng bảo hiểm xã hội và có quyết định nghỉ việc hưởng chế độ hưu trí.",
+    "optionExplanations": {
+      "A": "Nhiều quan hệ pháp luật như hưởng lương hưu, thừa kế theo di chúc hay nhận con nuôi cần nhiều sự kiện kết hợp mới phát sinh đầy đủ hiệu lực.",
+      "C": "Sự kiện pháp lý phức tạp có thể gồm các hành vi hợp pháp và sự biến thông thường theo quy định luật chứ không phải kết hợp giữa tội phạm và thiên tai.",
+      "D": "Khi luật quy định phải hội tụ đủ tổ hợp điều kiện thì việc thiếu một mắt xích sẽ khiến hệ quả pháp lý chưa thể phát sinh."
+    }
+  },
+  {
+    "prompt": "Ông Nghĩa lập di chúc hợp pháp để lại tài sản cho con trai cả, nhưng ba năm sau ông Nghĩa tự tay xé hủy bản di chúc cũ và lập một bản di chúc mới để lại toàn bộ tài sản đó cho cháu nội. Xét chuỗi sự kiện pháp lý này, nhận định nào sau đây là chính xác nhất?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hành vi lập di chúc mới hợp pháp của ông Nghĩa làm thay đổi nội dung ý chí định đoạt tài sản trước đó, còn quan hệ thừa kế vẫn chỉ phát sinh khi ông Nghĩa qua đời."
+      },
+      {
+        "key": "B",
+        "text": "Hành vi xé hủy di chúc cũ là hành vi vi phạm pháp luật dân sự vì người con trai cả đã có quyền sở hữu ngay từ ba năm trước."
+      },
+      {
+        "key": "C",
+        "text": "Người cháu nội ngay lập tức trở thành chủ sở hữu hợp pháp đối với toàn bộ tài sản kể từ giây phút ông Nghĩa ký vào bản di chúc mới."
+      },
+      {
+        "key": "D",
+        "text": "Cả hai bản di chúc đều có giá trị ngang nhau nên tài sản bắt buộc phải chia đôi cho người con trai cả và người cháu nội."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Người lập di chúc có quyền sửa đổi, bổ sung, thay thế hoặc hủy bỏ di chúc đã lập bất cứ lúc nào khi còn minh mẫn; di chúc sau hợp pháp sẽ thay thế phần nội dung trái với di chúc trước, và quan hệ thừa kế chỉ thực sự phát sinh tại thời điểm người lập di chúc qua đời.",
+    "optionExplanations": {
+      "B": "Khi người lập di chúc còn sống, người được chỉ định trong di chúc chưa có quyền sở hữu tài sản nên việc hủy di chúc là quyền hợp pháp của chủ tài sản.",
+      "C": "Di chúc chỉ phát sinh hiệu lực từ thời điểm mở thừa kế khi người lập di chúc chết, không chuyển giao quyền sở hữu khi người đó còn sống.",
+      "D": "Khi di chúc cũ đã bị hủy bỏ và thay thế bằng di chúc mới hợp pháp thì di chúc cũ không còn hiệu lực để chia tài sản."
+    }
+  }
+]

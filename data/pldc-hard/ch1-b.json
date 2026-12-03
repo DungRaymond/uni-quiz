@@ -1,0 +1,842 @@
+[
+  {
+    "prompt": "Nhận định nào sau đây là ĐÚNG NHẤT khi bàn về cơ sở phân chia các kiểu Nhà nước trong học thuyết Mác - Lênin?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kiểu Nhà nước được xác định chủ yếu dựa trên trình độ phát triển khoa học kỹ thuật và quy mô dân số của quốc gia đó."
+      },
+      {
+        "key": "B",
+        "text": "Kiểu Nhà nước được phân định căn cứ vào hình thức tổ chức quyền lực tối cao và phương pháp cai trị của giai cấp thống trị."
+      },
+      {
+        "key": "C",
+        "text": "Kiểu Nhà nước là tổng thể các dấu hiệu cơ bản thể hiện bản chất giai cấp, vai trò xã hội và điều kiện tồn tại trong một hình thái kinh tế - xã hội nhất định."
+      },
+      {
+        "key": "D",
+        "text": "Kiểu Nhà nước phụ thuộc hoàn toàn vào ý chí chủ quan của người đứng đầu bộ máy nhà nước qua từng thời kỳ lịch sử."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Theo học thuyết Mác - Lênin, kiểu Nhà nước gắn liền với một hình thái kinh tế - xã hội nhất định, phản ánh bản chất giai cấp, cơ sở kinh tế và vai trò xã hội của Nhà nước trong giai đoạn lịch sử tương ứng, tạo nên bốn kiểu Nhà nước: chủ nô, phong kiến, tư sản và xã hội chủ nghĩa.",
+    "optionExplanations": {
+      "A": "Trình độ kỹ thuật và quy mô dân số chỉ là yếu tố điều kiện tự nhiên - xã hội, không phải tiêu chí xác định bản chất giai cấp của kiểu Nhà nước.",
+      "B": "Hình thức tổ chức quyền lực tối cao và phương pháp cai trị là nội dung thuộc khái niệm hình thức Nhà nước, không phải kiểu Nhà nước.",
+      "D": "Sự tồn tại và biến đổi của kiểu Nhà nước tuân theo quy luật khách quan của quan hệ sản xuất, không phụ thuộc vào ý chí chủ quan cá nhân."
+    }
+  },
+  {
+    "prompt": "Trong lịch sử phát triển của nhân loại, sự thay thế giữa các kiểu Nhà nước diễn ra theo quy luật nào sau đây?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mọi quốc gia trên thế giới đều bắt buộc phải trải qua tuần tự đầy đủ cả bốn kiểu Nhà nước từ chủ nô đến xã hội chủ nghĩa."
+      },
+      {
+        "key": "B",
+        "text": "Một kiểu Nhà nước cũ tự động biến mất ngay khi lực lượng sản xuất mới xuất hiện mà không cần thông qua đấu tranh giai cấp."
+      },
+      {
+        "key": "C",
+        "text": "Kiểu Nhà nước mới chỉ có thể ra đời thông qua con đường cải lương hòa bình và thỏa hiệp tuyệt đối giữa các giai cấp đối kháng."
+      },
+      {
+        "key": "D",
+        "text": "Sự thay thế các kiểu Nhà nước mang tính tất yếu khách quan theo sự vận động của các hình thái kinh tế - xã hội, nhưng từng quốc gia cụ thể có thể bỏ qua một hoặc vài kiểu."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Xét trên phạm vi toàn nhân loại, sự thay thế từ kiểu Nhà nước chủ nô, phong kiến, tư sản đến xã hội chủ nghĩa là tất yếu khách quan gắn với mâu thuẫn giữa lực lượng sản xuất và quan hệ sản xuất; tuy nhiên, tùy điều kiện lịch sử cụ thể mà một quốc gia có thể bỏ qua một số kiểu Nhà nước trung gian (như Việt Nam bỏ qua chế độ tư bản chủ nghĩa).",
+    "optionExplanations": {
+      "A": "Thực tiễn lịch sử chứng minh nhiều quốc gia như Mỹ không trải qua kiểu Nhà nước phong kiến, hoặc Việt Nam bỏ qua kiểu Nhà nước tư sản.",
+      "B": "Giai cấp thống trị cũ không tự nguyện từ bỏ quyền lực nhà nước nếu thiếu sự đấu tranh quyết liệt của giai cấp đại diện cho phương thức sản xuất mới.",
+      "C": "Sự chuyển hóa giữa các kiểu Nhà nước thường gắn với cách mạng xã hội, không chỉ giới hạn ở con đường cải lương hòa bình."
+    }
+  },
+  {
+    "prompt": "Điểm khác biệt căn bản nhất về bản chất giữa kiểu Nhà nước xã hội chủ nghĩa với các kiểu Nhà nước chủ nô, phong kiến và tư sản là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nhà nước xã hội chủ nghĩa là công cụ chuyên chính của tuyệt đại đa số nhân dân lao động đối với thiểu số giai cấp bóc lột đã bị đánh đổ."
+      },
+      {
+        "key": "B",
+        "text": "Nhà nước xã hội chủ nghĩa hoàn toàn không sử dụng sức mạnh cưỡng chế và không còn bất kỳ bộ máy hành chính nào."
+      },
+      {
+        "key": "C",
+        "text": "Nhà nước xã hội chủ nghĩa chỉ thực hiện chức năng tổ chức kinh tế mà loại bỏ hoàn toàn chức năng bảo vệ an ninh quốc phòng."
+      },
+      {
+        "key": "D",
+        "text": "Nhà nước xã hội chủ nghĩa là kiểu Nhà nước duy nhất có hệ thống pháp luật thành văn được áp dụng thống nhất trên toàn lãnh thổ."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Ba kiểu Nhà nước bóc lột (chủ nô, phong kiến, tư sản) đều là công cụ thống trị của thiểu số giai cấp bóc lột đối với đa số nhân dân lao động; trái lại, Nhà nước xã hội chủ nghĩa là công cụ thực hiện quyền làm chủ của đa số nhân dân lao động, trấn áp sự phản kháng của thiểu số thế lực thù địch.",
+    "optionExplanations": {
+      "B": "Nhà nước xã hội chủ nghĩa vẫn là một bộ máy quyền lực công cộng đặc biệt, vẫn cần sức mạnh cưỡng chế hợp pháp để bảo vệ trật tự xã hội.",
+      "C": "Mọi Nhà nước có chủ quyền đều phải thực hiện chức năng đối nội và đối ngoại, bao gồm cả bảo vệ Tổ quốc và an ninh quốc gia.",
+      "D": "Pháp luật thành văn thống nhất đã tồn tại phổ biến ở kiểu Nhà nước tư sản và cả trong một số nhà nước phong kiến, chủ nô."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là ĐÚNG về bản chất của kiểu Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam hiện nay theo Hiến pháp năm 2013?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nhà nước Việt Nam hiện nay thuộc kiểu Nhà nước tư sản có định hướng phúc lợi xã hội cao."
+      },
+      {
+        "key": "B",
+        "text": "Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam là Nhà nước pháp quyền xã hội chủ nghĩa của Nhân dân, do Nhân dân, vì Nhân dân."
+      },
+      {
+        "key": "C",
+        "text": "Nhà nước Việt Nam hiện nay là một kiểu Nhà nước hỗn hợp vừa mang bản chất phong kiến vừa mang bản chất xã hội chủ nghĩa."
+      },
+      {
+        "key": "D",
+        "text": "Nhà nước Việt Nam chỉ đại diện cho lợi ích riêng biệt của giai cấp công nhân, không đại diện cho nông dân và đội ngũ trí thức."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Điều 2 Hiến pháp năm 2013 khẳng định Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam là Nhà nước pháp quyền xã hội chủ nghĩa của Nhân dân, do Nhân dân, vì Nhân dân; tất cả quyền lực nhà nước thuộc về Nhân dân mà nền tảng là liên minh giữa giai cấp công nhân với giai cấp nông dân và đội ngũ trí thức.",
+    "optionExplanations": {
+      "A": "Việt Nam kiên định con đường xã hội chủ nghĩa, không thuộc kiểu Nhà nước tư sản dù phát triển kinh tế thị trường định hướng xã hội chủ nghĩa.",
+      "C": "Không tồn tại kiểu Nhà nước hỗn hợp giữa phong kiến và xã hội chủ nghĩa trong phân loại khoa học pháp lý Mác - Lênin.",
+      "D": "Nhà nước Việt Nam mang bản chất giai cấp công nhân nhưng có tính nhân dân và tính dân tộc sâu sắc, dựa trên liên minh công - nông - trí thức."
+    }
+  },
+  {
+    "prompt": "Một sinh viên nhận xét rằng: 'Vì Nhà nước tư sản đã xóa bỏ đẳng cấp phong kiến và ghi nhận quyền bình đẳng trước pháp luật nên đây không còn là kiểu Nhà nước bóc lột'. Nhận định này sai ở điểm cốt lõi nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nhà nước tư sản thực chất vẫn duy trì chế độ chiếm hữu nô lệ công khai trong các văn bản hiến pháp hiện hành."
+      },
+      {
+        "key": "B",
+        "text": "Nhà nước tư sản hoàn toàn không thực hiện bất kỳ chính sách an sinh xã hội hay điều tiết kinh tế nào."
+      },
+      {
+        "key": "C",
+        "text": "Nhà nước tư sản không có hiến pháp thành văn và không tổ chức bầu cử nghị viện định kỳ."
+      },
+      {
+        "key": "D",
+        "text": "Quyền bình đẳng trong Nhà nước tư sản mang tính hình thức pháp lý, còn về thực chất kinh tế vẫn dựa trên chế độ tư hữu tư bản chủ nghĩa và sự bóc lột giá trị thặng dư."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Dù tiến bộ hơn nhiều so với Nhà nước chủ nô và phong kiến về mặt dân chủ hình thức, Nhà nước tư sản vẫn đặt trên nền tảng chế độ tư hữu tư bản chủ nghĩa về tư liệu sản xuất, bảo vệ lợi ích của giai cấp tư sản và duy trì quan hệ bóc lột giá trị thặng dư đối với giai cấp công nhân.",
+    "optionExplanations": {
+      "A": "Nhà nước tư sản tuyên bố xóa bỏ chế độ nô lệ và sự lệ thuộc thân phận đẳng cấp phong kiến về mặt pháp lý.",
+      "B": "Nhà nước tư sản hiện đại có thực hiện nhiều chính sách phúc lợi xã hội để xoa dịu mâu thuẫn giai cấp và duy trì ổn định.",
+      "C": "Hiến pháp thành văn và chế độ bầu cử nghị viện là những thiết chế đặc trưng phổ biến của Nhà nước tư sản."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là DUY NHẤT SAI khi so sánh Nhà nước chủ nô với Nhà nước phong kiến?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Trong Nhà nước chủ nô, người nô lệ bị coi là tài sản, công cụ biết nói thuộc sở hữu của chủ nô và không có quyền công dân."
+      },
+      {
+        "key": "B",
+        "text": "Trong Nhà nước phong kiến, người nông dân lệ thuộc vào địa chủ thông qua quan hệ sở hữu ruộng đất và chế độ đẳng cấp khắt khe."
+      },
+      {
+        "key": "C",
+        "text": "Cả Nhà nước chủ nô và Nhà nước phong kiến đều thừa nhận công khai sự bất bình đẳng xã hội ngay trong các quy định pháp luật."
+      },
+      {
+        "key": "D",
+        "text": "Nhà nước chủ nô hoàn toàn chỉ tồn tại dưới hình thức chính thể quân chủ tuyệt đối, còn Nhà nước phong kiến chỉ tồn tại dưới hình thức cộng hòa."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Trong lịch sử, Nhà nước chủ nô từng tồn tại dưới cả hình thức quân chủ (như Ai Cập cổ đại) lẫn cộng hòa (như cộng hòa dân chủ chủ nô Aten hay cộng hòa quý tộc chủ nô La Mã); trong khi đó, Nhà nước phong kiến chủ yếu tồn tại dưới hình thức chính thể quân chủ.",
+    "optionExplanations": {
+      "A": "Đặc trưng kinh tế - pháp lý của chế độ chiếm hữu nô lệ là coi nô lệ như vật sở hữu, không được thừa nhận tư cách chủ thể quyền.",
+      "B": "Nền tảng kinh tế của Nhà nước phong kiến là sở hữu ruộng đất của địa chủ, quý tộc gắn với sự bóc lột địa tô đối với nông dân.",
+      "C": "Khác với Nhà nước tư sản tuyên bố bình đẳng hình thức, pháp luật chủ nô và phong kiến công khai bảo vệ đặc quyền đẳng cấp."
+    }
+  },
+  {
+    "prompt": "Khi phân tích hình thức Nhà nước, ba yếu tố cấu thành bắt buộc phải xem xét đầy đủ gồm những yếu tố nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hình thức chính thể, hình thức cấu trúc nhà nước và chế độ chính trị."
+      },
+      {
+        "key": "B",
+        "text": "Bản chất giai cấp, chức năng đối nội và chức năng đối ngoại của nhà nước."
+      },
+      {
+        "key": "C",
+        "text": "Cơ quan lập pháp, cơ quan hành pháp và cơ quan tư pháp ở trung ương."
+      },
+      {
+        "key": "D",
+        "text": "Hệ thống pháp luật, quy phạm pháp luật và quan hệ pháp luật hiện hành."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo lý luận chung về Nhà nước và pháp luật, hình thức Nhà nước là cách thức tổ chức quyền lực nhà nước và phương pháp thực hiện quyền lực đó, được hợp thành bởi ba yếu tố: hình thức chính thể, hình thức cấu trúc nhà nước và chế độ chính trị.",
+    "optionExplanations": {
+      "B": "Bản chất và chức năng là các nội dung thuộc phương diện bản chất và hoạt động của Nhà nước, không phải yếu tố hợp thành hình thức Nhà nước.",
+      "C": "Lập pháp, hành pháp và tư pháp là ba nhánh quyền lực thuộc bộ máy nhà nước, chỉ phản ánh một phần của cách thức tổ chức quyền lực tối cao.",
+      "D": "Hệ thống pháp luật, quy phạm và quan hệ pháp luật thuộc phạm trù lý luận về pháp luật, không phải cấu trúc của hình thức Nhà nước."
+    }
+  },
+  {
+    "prompt": "Trong một quốc gia giả định, quyền lực tối cao tập trung vào một vị Quốc vương theo nguyên tắc thế tập, nhưng Quốc vương phải chia sẻ quyền lập pháp với một Nghị viện do dân bầu và không có quyền tự ý ban hành luật thuế mới. Quốc gia này có hình thức chính thể nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quân chủ tuyệt đối vì Quốc vương vẫn nắm giữ ngai vàng suốt đời theo huyết thống."
+      },
+      {
+        "key": "B",
+        "text": "Cộng hòa lưỡng tính vì quyền lực có sự chia sẻ giữa người đứng đầu nhà nước và nghị viện."
+      },
+      {
+        "key": "C",
+        "text": "Quân chủ hạn chế (quân chủ lập hiến) vì quyền lực của Quốc vương bị giới hạn bởi Hiến pháp và Nghị viện."
+      },
+      {
+        "key": "D",
+        "text": "Nhà nước liên bang vì quyền lực nhà nước được phân chia giữa nhiều chủ thể khác nhau."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Dấu hiệu nhận diện chính thể quân chủ hạn chế (quân chủ lập hiến) là nguyên thủ quốc gia vẫn là vua/quốc vương lên ngôi theo thế tập, nhưng quyền lực bị hạn chế bởi Hiến pháp và các cơ quan quyền lực khác như Nghị viện hoặc Chính phủ.",
+    "optionExplanations": {
+      "A": "Trong quân chủ tuyệt đối, nhà vua nắm trọn vẹn cả quyền lập pháp, hành pháp và tư pháp mà không bị nghị viện hạn chế.",
+      "B": "Chính thể cộng hòa đòi hỏi nguyên thủ quốc gia được hình thành thông qua bầu cử theo nhiệm kỳ, không phải theo con đường thế tập.",
+      "D": "Nhà nước liên bang là khái niệm thuộc hình thức cấu trúc lãnh thổ, hoàn toàn không phải tên gọi của hình thức chính thể."
+    }
+  },
+  {
+    "prompt": "Điểm phân biệt cốt lõi giữa hình thức chính thể quân chủ nhị nguyên và quân chủ đại nghị nằm ở mối quan hệ quyền lực nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Trong quân chủ nhị nguyên, nhà vua trực tiếp thành lập và kiểm soát Chính phủ hành pháp; còn trong quân chủ đại nghị, Chính phủ hình thành từ phe đa số trong Nghị viện và chịu trách nhiệm trước Nghị viện."
+      },
+      {
+        "key": "B",
+        "text": "Quân chủ nhị nguyên là nhà nước liên bang có hai cấp chính quyền, còn quân chủ đại nghị bắt buộc phải là nhà nước đơn nhất."
+      },
+      {
+        "key": "C",
+        "text": "Trong quân chủ nhị nguyên, nhà vua được bầu theo nhiệm kỳ 5 năm, còn trong quân chủ đại nghị, nhà vua lên ngôi theo chế độ cha truyền con nối."
+      },
+      {
+        "key": "D",
+        "text": "Quân chủ đại nghị không có Hiến pháp, còn quân chủ nhị nguyên có Hiến pháp bất thành văn."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Cả hai đều là biến thể của quân chủ hạn chế, nhưng trong quân chủ nhị nguyên, quyền lực chia đôi rõ rệt: Nghị viện nắm lập pháp còn Nhà vua nắm hành pháp (trực tiếp bổ nhiệm Chính phủ); trong quân chủ đại nghị (như Anh, Nhật), Nhà vua chỉ mang tính tượng trưng, Chính phủ do đảng chiếm đa số ở Nghị viện lập ra và chịu trách nhiệm trước Nghị viện.",
+    "optionExplanations": {
+      "B": "Chính thể quân chủ đại nghị vẫn có thể kết hợp với cấu trúc liên bang như trường hợp của Malaysia hoặc Canada, Australia.",
+      "C": "Ở cả quân chủ nhị nguyên và quân chủ đại nghị, ngôi vua đều truyền theo thế tập, không phải bầu cử theo nhiệm kỳ.",
+      "D": "Cả hai mô hình này đều là quân chủ lập hiến nên đều tồn tại Hiến pháp (thành văn hoặc bất thành văn như ở Vương quốc Anh)."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là ĐÚNG NHẤT khi phân biệt chính thể Cộng hòa tổng thống với chính thể Cộng hòa đại nghị?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ở Cộng hòa tổng thống, Tổng thống vừa là nguyên thủ quốc gia vừa đứng đầu Chính phủ và do cử tri bầu (trực tiếp hoặc qua đại cử tri), không có chức danh Thủ tướng."
+      },
+      {
+        "key": "B",
+        "text": "Ở Cộng hòa đại nghị, Tổng thống nắm thực quyền hành pháp cao nhất và có quyền tự ý phủ quyết vĩnh viễn mọi đạo luật của Nghị viện."
+      },
+      {
+        "key": "C",
+        "text": "Ở Cộng hòa tổng thống, Chính phủ chịu trách nhiệm chính trị trước Nghị viện và có thể bị Nghị viện bỏ phiếu bất tín nhiệm để giải tán."
+      },
+      {
+        "key": "D",
+        "text": "Ở Cộng hòa đại nghị, Tổng thống do nhân dân trực tiếp bầu ra theo phổ thông đầu phiếu và đứng đầu nhánh hành pháp."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Đặc trưng điển hình của Cộng hòa tổng thống (như Hoa Kỳ) là áp dụng thuyết tam quyền phân lập cứng rắn: Tổng thống do dân bầu (qua đại cử tri), vừa là nguyên thủ quốc gia vừa là người đứng đầu cơ quan hành pháp, tự bổ nhiệm các bộ trưởng chịu trách nhiệm trước mình và không tồn tại chức danh Thủ tướng.",
+    "optionExplanations": {
+      "B": "Trong Cộng hòa đại nghị (như Đức, Ý), Tổng thống thường chỉ mang vai trò tượng trưng, thực quyền hành pháp nằm trong tay Thủ tướng và Nội các.",
+      "C": "Trong Cộng hòa tổng thống, Chính phủ không chịu trách nhiệm chính trị trước Nghị viện; Nghị viện không thể bỏ phiếu bất tín nhiệm lật đổ Chính phủ (trừ thủ tục luận tội vi phạm pháp luật).",
+      "D": "Trong Cộng hòa đại nghị, Tổng thống thường do Nghị viện (hoặc đại hội đồng bầu cử) bầu ra và không đứng đầu nhánh hành pháp."
+    }
+  },
+  {
+    "prompt": "Quốc gia X có Tổng thống do nhân dân trực tiếp bầu ra và nắm quyền lực thực tế rất lớn về đối ngoại, quốc phòng, đồng thời có quyền giải tán Hạ viện; bên cạnh đó vẫn có Thủ tướng đứng đầu Chính phủ nhưng Chính phủ phải chịu trách nhiệm trước cả Tổng thống và Nghị viện. Quốc gia X thuộc mô hình chính thể nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cộng hòa tổng thống thuần túy."
+      },
+      {
+        "key": "B",
+        "text": "Cộng hòa đại nghị cổ điển."
+      },
+      {
+        "key": "C",
+        "text": "Cộng hòa lưỡng tính (cộng hòa hỗn hợp)."
+      },
+      {
+        "key": "D",
+        "text": "Cộng hòa quý tộc."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Đây là mô tả chính xác về chính thể Cộng hòa lưỡng tính (tiêu biểu là Cộng hòa Pháp hiện nay và Liên bang Nga): kết hợp yếu tố của cộng hòa tổng thống (Tổng thống dân bầu, có thực quyền lớn, có quyền giải tán nghị viện) và cộng hòa đại nghị (có Thủ tướng đứng đầu Chính phủ, Chính phủ chịu trách nhiệm trước Nghị viện).",
+    "optionExplanations": {
+      "A": "Cộng hòa tổng thống thuần túy không có chức danh Thủ tướng và Tổng thống không có quyền giải tán Nghị viện.",
+      "B": "Cộng hòa đại nghị cổ điển không trao thực quyền hành pháp lớn cho Tổng thống và Tổng thống thường không do dân bầu trực tiếp.",
+      "D": "Cộng hòa quý tộc là mô hình cổ đại - trung đại chỉ cho phép tầng lớp quý tộc tham gia bầu cử và nắm giữ cơ quan quyền lực."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là DUY NHẤT ĐÚNG khi phân loại các quốc gia hiện đại theo hình thức cấu trúc nhà nước?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hoa Kỳ, Đức, Liên bang Nga, Ấn Độ, Malaysia và Thụy Sĩ là những quốc gia có hình thức cấu trúc nhà nước liên bang."
+      },
+      {
+        "key": "B",
+        "text": "Pháp, Nhật Bản và Trung Quốc là các nhà nước liên bang vì có nhiều vùng lãnh thổ rộng lớn hoặc nhiều dân tộc sinh sống."
+      },
+      {
+        "key": "C",
+        "text": "Mọi nhà nước có hình thức chính thể quân chủ đại nghị đều bắt buộc phải tổ chức theo cấu trúc nhà nước đơn nhất."
+      },
+      {
+        "key": "D",
+        "text": "Trong nhà nước đơn nhất, các tỉnh hoặc thành phố trực thuộc trung ương đều có Hiến pháp riêng và chủ quyền quốc gia độc lập."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Hoa Kỳ, Cộng hòa Liên bang Đức, Liên bang Nga, Ấn Độ, Malaysia và Thụy Sĩ đều được cấu thành từ các bang (hoặc tiểu bang, cộng hòa tự trị) có hệ thống cơ quan và thẩm quyền hiến định riêng, là các ví dụ tiêu biểu của nhà nước liên bang.",
+    "optionExplanations": {
+      "B": "Pháp, Nhật Bản, Trung Quốc và Việt Nam đều là các nhà nước đơn nhất, có một chủ quyền duy nhất và một hệ thống pháp luật thống nhất.",
+      "C": "Chính thể quân chủ đại nghị hoàn toàn có thể kết hợp với cấu trúc nhà nước liên bang, ví dụ như Malaysia, Australia hoặc Canada.",
+      "D": "Chỉ các bang thành viên trong nhà nước liên bang mới có hiến pháp riêng (hoặc đạo luật cơ bản riêng); đơn vị hành chính của nhà nước đơn nhất không có hiến pháp riêng."
+    }
+  },
+  {
+    "prompt": "Dấu hiệu pháp lý nào sau đây phân biệt CHÍNH XÁC NHẤT giữa nhà nước liên bang và nhà nước đơn nhất?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nhà nước liên bang có diện tích lãnh thổ lớn hơn và số lượng dân cư đông hơn so với mọi nhà nước đơn nhất."
+      },
+      {
+        "key": "B",
+        "text": "Nhà nước liên bang có hai hệ thống cơ quan nhà nước tối cao (của liên bang và của các bang thành viên) cùng hai hệ thống pháp luật song song tồn tại."
+      },
+      {
+        "key": "C",
+        "text": "Nhà nước đơn nhất không cho phép thành lập chính quyền địa phương ở các tỉnh, thành phố."
+      },
+      {
+        "key": "D",
+        "text": "Nhà nước liên bang không có quân đội thống nhất mà mỗi bang tự quyết định chiến tranh đối ngoại độc lập."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Đặc trưng pháp lý cốt lõi của nhà nước liên bang là sự tồn tại song song của hai cấp hệ thống cơ quan lập pháp, hành pháp, tư pháp (cấp liên bang và cấp bang) cùng hai hệ thống pháp luật (hiến pháp, luật liên bang và hiến pháp, luật của từng bang thành viên).",
+    "optionExplanations": {
+      "A": "Diện tích hay dân số không quyết định cấu trúc nhà nước; Trung Quốc là nhà nước đơn nhất nhưng lớn và đông dân hơn nhiều nước liên bang như Thụy Sĩ hay Đức.",
+      "C": "Nhà nước đơn nhất vẫn có các cấp chính quyền địa phương nhưng chúng không mang tính chủ quyền quốc gia độc lập và không có hiến pháp riêng.",
+      "D": "Quốc phòng, an ninh và đối ngoại là thẩm quyền chung thuộc về nhà nước liên bang nhằm bảo đảm chủ quyền thống nhất trên trường quốc tế."
+    }
+  },
+  {
+    "prompt": "Một người cho rằng: 'Hễ quốc gia nào có hình thức chính thể cộng hòa thì chắc chắn chế độ chính trị của quốc gia đó là dân chủ, còn hình thức chính thể quân chủ thì chắc chắn là phản dân chủ'. Nhận định này mắc sai lầm lý luận nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đồng nhất hình thức chính thể với chế độ chính trị; thực tế có những nước quân chủ đại nghị rất dân chủ (như Anh, Nhật) và có những nước cộng hòa mang chế độ độc tài, phát xít."
+      },
+      {
+        "key": "B",
+        "text": "Chế độ chính trị không nằm trong nội hàm của khái niệm hình thức Nhà nước mà thuộc về kiểu Nhà nước."
+      },
+      {
+        "key": "C",
+        "text": "Chính thể quân chủ ngày nay đã bị xóa bỏ hoàn toàn trên toàn thế giới nên không thể so sánh với chính thể cộng hòa."
+      },
+      {
+        "key": "D",
+        "text": "Trong mọi nhà nước cộng hòa, người dân đều được trực tiếp biểu quyết thông qua tất cả các đạo luật mà không cần nghị viện."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Hình thức chính thể phản ánh cách thức tổ chức và nguồn gốc hình thành cơ quan quyền lực tối cao, còn chế độ chính trị phản ánh phương pháp thực hiện quyền lực (dân chủ hay phản dân chủ). Thực tế, Anh, Nhật Bản, Thụy Điển theo chính thể quân chủ đại nghị nhưng có chế độ chính trị dân chủ, ngược lại nhiều chế độ độc tài quân sự lại mang danh nghĩa cộng hòa.",
+    "optionExplanations": {
+      "B": "Chế độ chính trị là một trong ba yếu tố cấu thành trực tiếp của hình thức Nhà nước bên cạnh hình thức chính thể và hình thức cấu trúc.",
+      "C": "Hiện nay vẫn còn hàng chục quốc gia trên thế giới duy trì hình thức chính thể quân chủ, chủ yếu là quân chủ đại nghị hoặc nhị nguyên.",
+      "D": "Đa số các nhà nước cộng hòa hiện đại thực hiện dân chủ đại diện thông qua nghị viện được bầu, không phải dân chủ trực tiếp cho mọi đạo luật."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là ĐÚNG về chế độ chính trị trong lý luận hình thức Nhà nước?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chế độ chính trị là tổng thể các phương pháp, thủ đoạn mà các cơ quan nhà nước sử dụng để thực hiện quyền lực nhà nước."
+      },
+      {
+        "key": "B",
+        "text": "Chế độ chính trị chỉ phản ánh số lượng các đảng phái chính trị hợp pháp được phép hoạt động tại một quốc gia."
+      },
+      {
+        "key": "C",
+        "text": "Phương pháp dân chủ có nghĩa là nhà nước không bao giờ được áp dụng bất kỳ biện pháp cưỡng chế nào đối với công dân vi phạm."
+      },
+      {
+        "key": "D",
+        "text": "Chế độ chính trị hoàn toàn độc lập, không chịu ảnh hưởng bởi bản chất giai cấp của Nhà nước."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Chế độ chính trị là yếu tố thứ ba của hình thức Nhà nước, biểu thị tổng thể các phương pháp, cách thức, thủ đoạn mà giai cấp thống trị và bộ máy nhà nước sử dụng để thực hiện quyền lực nhà nước (chia thành hai nhóm lớn: phương pháp dân chủ và phương pháp phản dân chủ).",
+    "optionExplanations": {
+      "B": "Số lượng đảng phái chỉ là một khía cạnh của đời sống chính trị, không đồng nhất với khái niệm phương pháp thực hiện quyền lực nhà nước.",
+      "C": "Ngay cả trong chế độ chính trị dân chủ, nhà nước vẫn phải sử dụng cưỡng chế hợp pháp để bảo vệ pháp luật và quyền lợi chung.",
+      "D": "Bản chất giai cấp quy định nội dung và xu hướng lựa chọn các phương pháp thực hiện quyền lực của chế độ chính trị."
+    }
+  },
+  {
+    "prompt": "Theo Hiến pháp năm 2013, nguyên tắc tổ chức quyền lực trong bộ máy Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam được quy định chính xác nhất như thế nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Áp dụng triệt để học thuyết tam quyền phân lập tuyệt đối, tách rời hoàn toàn ba cơ quan lập pháp, hành pháp và tư pháp."
+      },
+      {
+        "key": "B",
+        "text": "Quốc hội, Chính phủ và Tòa án nhân dân tối cao có địa vị pháp lý ngang hàng tuyệt đối và hoàn toàn không chịu sự giám sát lẫn nhau."
+      },
+      {
+        "key": "C",
+        "text": "Toàn bộ quyền lập pháp, hành pháp và tư pháp đều tập trung trực tiếp vào Chính phủ để bảo đảm điều hành nhanh chóng."
+      },
+      {
+        "key": "D",
+        "text": "Quyền lực nhà nước là thống nhất, có sự phân công, phối hợp, kiểm soát giữa các cơ quan nhà nước trong việc thực hiện các quyền lập pháp, hành pháp, tư pháp."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Khoản 3 Điều 2 Hiến pháp năm 2013 khẳng định quyền lực nhà nước là thống nhất (thuộc về Nhân dân), có sự phân công, phối hợp, kiểm soát giữa các cơ quan nhà nước trong việc thực hiện các quyền lập pháp, hành pháp, tư pháp (bổ sung yếu tố 'kiểm soát' so với Hiến pháp năm 1992).",
+    "optionExplanations": {
+      "A": "Việt Nam không áp dụng mô hình tam quyền phân lập đối trọng tuyệt đối kiểu Hoa Kỳ mà thực hiện nguyên tắc tập trung quyền lực thống nhất có phân công, phối hợp và kiểm soát.",
+      "B": "Quốc hội là cơ quan quyền lực nhà nước cao nhất, thực hiện quyền giám sát tối cao đối với hoạt động của Chính phủ và Tòa án nhân dân tối cao.",
+      "C": "Chính phủ chỉ là cơ quan hành chính nhà nước cao nhất thực hiện quyền hành pháp, không nắm quyền lập pháp và xét xử."
+    }
+  },
+  {
+    "prompt": "Trong hệ thống bộ máy Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam theo Hiến pháp năm 2013, cơ quan nào có vị trí là 'cơ quan đại biểu cao nhất của Nhân dân, cơ quan quyền lực nhà nước cao nhất'?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam."
+      },
+      {
+        "key": "B",
+        "text": "Chủ tịch nước Cộng hòa xã hội chủ nghĩa Việt Nam."
+      },
+      {
+        "key": "C",
+        "text": "Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam."
+      },
+      {
+        "key": "D",
+        "text": "Ủy ban Thường vụ Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Điều 69 Hiến pháp năm 2013 quy định rõ: Quốc hội là cơ quan đại biểu cao nhất của Nhân dân, cơ quan quyền lực nhà nước cao nhất của nước Cộng hòa xã hội chủ nghĩa Việt Nam, thực hiện quyền lập hiến, quyền lập pháp, quyết định các vấn đề quan trọng của đất nước và giám sát tối cao.",
+    "optionExplanations": {
+      "A": "Chính phủ là cơ quan hành chính nhà nước cao nhất, thực hiện quyền hành pháp, là cơ quan chấp hành của Quốc hội.",
+      "B": "Chủ tịch nước là người đứng đầu Nhà nước, thay mặt nước Cộng hòa xã hội chủ nghĩa Việt Nam về đối nội và đối ngoại.",
+      "D": "Ủy ban Thường vụ Quốc hội chỉ là cơ quan thường trực của Quốc hội, không có vị trí là cơ quan quyền lực nhà nước cao nhất."
+    }
+  },
+  {
+    "prompt": "Theo Hiến pháp năm 2013, quy định nào sau đây là ĐÚNG về nhiệm kỳ của Quốc hội và trường hợp kéo dài nhiệm kỳ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nhiệm kỳ của mỗi khóa Quốc hội là 5 năm; trong trường hợp đặc biệt, nếu được ít nhất hai phần ba tổng số đại biểu Quốc hội biểu quyết tán thành thì Quốc hội quyết định rút ngắn hoặc kéo dài nhiệm kỳ theo đề nghị của Ủy ban Thường vụ Quốc hội."
+      },
+      {
+        "key": "B",
+        "text": "Nhiệm kỳ của Quốc hội là 4 năm và không được phép rút ngắn hay kéo dài dưới bất kỳ hoàn cảnh nào."
+      },
+      {
+        "key": "C",
+        "text": "Chủ tịch nước có toàn quyền ban hành lệnh kéo dài nhiệm kỳ Quốc hội thêm 24 tháng khi xảy ra thiên tai trên diện rộng."
+      },
+      {
+        "key": "D",
+        "text": "Nhiệm kỳ của Quốc hội là 5 năm và có thể kéo dài không giới hạn thời gian chỉ cần có quá nửa tổng số đại biểu đồng ý."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Điều 71 Hiến pháp năm 2013 quy định nhiệm kỳ của mỗi khóa Quốc hội là 5 năm; trường hợp đặc biệt, theo đề nghị của Ủy ban Thường vụ Quốc hội và được ít nhất 2/3 tổng số đại biểu Quốc hội biểu quyết tán thành thì quyết định rút ngắn hoặc kéo dài nhiệm kỳ (việc kéo dài không quá 12 tháng, trừ trường hợp có chiến tranh).",
+    "optionExplanations": {
+      "B": "Nhiệm kỳ Quốc hội Việt Nam là 5 năm và Hiến pháp cho phép rút ngắn hoặc kéo dài trong trường hợp đặc biệt theo thủ tục chặt chẽ.",
+      "C": "Thẩm quyền quyết định rút ngắn hay kéo dài nhiệm kỳ thuộc về chính Quốc hội theo đề nghị của Ủy ban Thường vụ Quốc hội, không thuộc về Chủ tịch nước.",
+      "D": "Việc kéo dài nhiệm kỳ đòi hỏi tỷ lệ tối thiểu 2/3 tổng số đại biểu và bị giới hạn không quá 12 tháng, trừ trường hợp có chiến tranh."
+    }
+  },
+  {
+    "prompt": "Đại biểu Quốc hội K đang trên đường di chuyển đến kỳ họp thì bị cơ quan công an địa phương phát hiện điều khiển xe ô tô gây tai nạn giao thông nghiêm trọng rồi bỏ trốn. Theo Hiến pháp năm 2013, cơ quan công an có thể bắt, giam, giữ đại biểu Quốc hội K trong trường hợp nào sau đây?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tuyệt đối không được phép bắt, giam, giữ trong mọi tình huống vì đại biểu Quốc hội được hưởng quyền bất khả xâm phạm tuyệt đối."
+      },
+      {
+        "key": "B",
+        "text": "Không được bắt, giam, giữ, khởi tố nếu không có sự đồng ý của Quốc hội hoặc trong thời gian Quốc hội không họp, không có sự đồng ý của Ủy ban Thường vụ Quốc hội; trường hợp phạm tội quả tang thì được tạm giữ nhưng phải lập tức báo cáo để Quốc hội hoặc Ủy ban Thường vụ Quốc hội xem xét, quyết định."
+      },
+      {
+        "key": "C",
+        "text": "Phải xin phép Chủ tịch nước trước khi tiến hành bất kỳ biện pháp ngăn chặn nào đối với đại biểu Quốc hội."
+      },
+      {
+        "key": "D",
+        "text": "Cơ quan điều tra có quyền tự ý bắt tạm giam ngay lập tức như công dân bình thường mà không cần báo cáo Quốc hội."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Điều 81 Hiến pháp năm 2013 quy định rõ cơ chế bảo đảm quyền miễn trừ của đại biểu Quốc hội: không được bắt, giam, giữ, khởi tố nếu không có sự đồng ý của Quốc hội (hoặc Ủy ban Thường vụ Quốc hội khi Quốc hội không họp); nếu phạm tội quả tang mà bị tạm giữ thì cơ quan tạm giữ phải lập tức báo cáo để Quốc hội hoặc Ủy ban Thường vụ Quốc hội xem xét, quyết định.",
+    "optionExplanations": {
+      "A": "Quyền bất khả xâm phạm của đại biểu Quốc hội không đồng nghĩa với miễn trừ trách nhiệm hình sự tuyệt đối khi có sự đồng ý của Quốc hội hoặc phạm tội quả tang.",
+      "C": "Chủ tịch nước không phải là cơ quan có thẩm quyền phê chuẩn việc bắt, giam, giữ đại biểu Quốc hội.",
+      "D": "Đại biểu Quốc hội có quy chế bảo vệ đặc biệt về thủ tục tố tụng nhằm bảo đảm hoạt động đại diện cho nhân dân không bị cản trở tùy tiện."
+    }
+  },
+  {
+    "prompt": "Trong kỳ họp Quốc hội, Quốc hội tiến hành bỏ phiếu tín nhiệm đối với một Bộ trưởng và kết quả cho thấy người này có quá nửa tổng số đại biểu Quốc hội đánh giá không tín nhiệm. Theo quy định pháp luật hiện hành, hệ quả pháp lý tiếp theo là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bộ trưởng đó đương nhiên bị cách chức ngay lập tức ngay tại phiên họp mà không cần bất kỳ thủ tục nào khác."
+      },
+      {
+        "key": "B",
+        "text": "Chính phủ bắt buộc phải giải tán toàn bộ và tổ chức tổng tuyển cử bầu lại Quốc hội khóa mới."
+      },
+      {
+        "key": "C",
+        "text": "Bộ trưởng đó được giữ nguyên chức vụ đến hết nhiệm kỳ vì kết quả bỏ phiếu tín nhiệm chỉ mang tính tham khảo."
+      },
+      {
+        "key": "D",
+        "text": "Người được bỏ phiếu tín nhiệm có quá nửa tổng số đại biểu Quốc hội đánh giá không tín nhiệm có thể xin từ chức; trường hợp không xin từ chức thì cơ quan hoặc người có thẩm quyền giới thiệu người đó để Quốc hội bầu hoặc phê chuẩn có trách nhiệm trình Quốc hội xem xét, quyết định việc miễn nhiệm hoặc phê chuẩn đề nghị miễn nhiệm."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Theo Hiến pháp năm 2013 và Luật Hoạt động giám sát của Quốc hội và Hội đồng nhân dân, khi người giữ chức vụ do Quốc hội bầu hoặc phê chuẩn bị quá nửa tổng số đại biểu đánh giá không tín nhiệm tại lần bỏ phiếu tín nhiệm thì có thể xin từ chức; nếu không từ chức thì cơ quan hoặc người có thẩm quyền đề nghị trình Quốc hội xem xét miễn nhiệm hoặc phê chuẩn đề nghị miễn nhiệm.",
+    "optionExplanations": {
+      "A": "Pháp luật Việt Nam vẫn đòi hỏi quy trình từ chức hoặc trình Quốc hội xem xét, quyết định miễn nhiệm/phê chuẩn đề nghị miễn nhiệm chứ không tự động mất chức tức thời.",
+      "B": "Việc một cá nhân Bộ trưởng không được tín nhiệm không dẫn đến giải tán toàn bộ Chính phủ hay tổng tuyển cử bầu lại Quốc hội.",
+      "C": "Kết quả bỏ phiếu tín nhiệm tạo ra hệ quả pháp lý trực tiếp về nhân sự, không đơn thuần chỉ mang tính tham khảo."
+    }
+  },
+  {
+    "prompt": "Giữa hai kỳ họp Quốc hội, một đạo luật vừa ban hành có một điều khoản gây cách hiểu khác nhau giữa cơ quan áp dụng pháp luật ở địa phương và bộ chuyên ngành. Theo Hiến pháp năm 2013, cơ quan nào có thẩm quyền giải thích chính thức đạo luật này?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tòa án nhân dân tối cao."
+      },
+      {
+        "key": "B",
+        "text": "Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam."
+      },
+      {
+        "key": "C",
+        "text": "Ủy ban Thường vụ Quốc hội."
+      },
+      {
+        "key": "D",
+        "text": "Viện kiểm sát nhân dân tối cao."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Khoản 2 Điều 74 Hiến pháp năm 2013 quy định Ủy ban Thường vụ Quốc hội là cơ quan duy nhất có thẩm quyền giải thích Hiến pháp, luật và pháp lệnh.",
+    "optionExplanations": {
+      "A": "Tòa án nhân dân tối cao có quyền tổng kết thực tiễn xét xử và ban hành nghị quyết hướng dẫn áp dụng thống nhất pháp luật trong xét xử, không có quyền giải thích chính thức luật.",
+      "B": "Chính phủ ban hành nghị định quy định chi tiết thi hành luật, không có thẩm quyền giải thích Hiến pháp, luật, pháp lệnh.",
+      "D": "Viện kiểm sát nhân dân tối cao thực hành quyền công tố và kiểm sát hoạt động tư pháp, không có thẩm quyền giải thích luật."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là ĐÚNG về thẩm quyền ban hành văn bản quy phạm pháp luật của Ủy ban Thường vụ Quốc hội theo Hiến pháp năm 2013?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ủy ban Thường vụ Quốc hội có quyền ban hành Hiến pháp sửa đổi khi Quốc hội không thể họp."
+      },
+      {
+        "key": "B",
+        "text": "Ủy ban Thường vụ Quốc hội có quyền ban hành Luật thay mặt Quốc hội đối với các lĩnh vực kinh tế cấp bách."
+      },
+      {
+        "key": "C",
+        "text": "Ủy ban Thường vụ Quốc hội ra pháp lệnh về những vấn đề được Quốc hội giao và ban hành nghị quyết để thực hiện nhiệm vụ, quyền hạn của mình."
+      },
+      {
+        "key": "D",
+        "text": "Ủy ban Thường vụ Quốc hội ban hành nghị định và thông tư liên tịch để điều hành công tác hành chính nhà nước."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Theo Điều 74 Hiến pháp năm 2013, Ủy ban Thường vụ Quốc hội là cơ quan thường trực của Quốc hội, có thẩm quyền ra pháp lệnh về những vấn đề được Quốc hội giao và ban hành nghị quyết; quyền làm Hiến pháp và làm luật thuộc duy nhất về Quốc hội.",
+    "optionExplanations": {
+      "A": "Quyền lập hiến thuộc duy nhất về Quốc hội, không thể ủy quyền cho Ủy ban Thường vụ Quốc hội.",
+      "B": "Ủy ban Thường vụ Quốc hội chỉ được ban hành pháp lệnh, tuyệt đối không có quyền ban hành Luật.",
+      "D": "Nghị định là văn bản của Chính phủ, còn thông tư liên tịch là văn bản phối hợp giữa các cơ quan hành pháp hoặc tư pháp, không phải của Ủy ban Thường vụ Quốc hội."
+    }
+  },
+  {
+    "prompt": "Theo Hiến pháp năm 2013, khi nhận được pháp lệnh do Ủy ban Thường vụ Quốc hội thông qua để công bố, Chủ tịch nước có quyền hành động như thế nào nếu không đồng ý với nội dung pháp lệnh đó?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chủ tịch nước có quyền tự mình sửa đổi trực tiếp các điều khoản của pháp lệnh trước khi ký lệnh công bố."
+      },
+      {
+        "key": "B",
+        "text": "Chủ tịch nước có quyền đề nghị Ủy ban Thường vụ Quốc hội xem xét lại pháp lệnh trong thời hạn 10 ngày kể từ ngày pháp lệnh được thông qua; nếu pháp lệnh đó vẫn được Ủy ban Thường vụ Quốc hội biểu quyết tán thành mà Chủ tịch nước vẫn không nhất trí thì Chủ tịch nước trình Quốc hội quyết định tại kỳ họp gần nhất."
+      },
+      {
+        "key": "C",
+        "text": "Chủ tịch nước có quyền phủ quyết vĩnh viễn và hủy bỏ hiệu lực pháp lệnh ngay lập tức."
+      },
+      {
+        "key": "D",
+        "text": "Chủ tịch nước bắt buộc phải ký công bố vô điều kiện trong vòng 24 giờ và không được có ý kiến phản hồi."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Khoản 1 Điều 88 Hiến pháp năm 2013 trao cho Chủ tịch nước cơ chế kiểm soát đối với pháp lệnh: đề nghị Ủy ban Thường vụ Quốc hội xem xét lại trong thời hạn 10 ngày; nếu Ủy ban Thường vụ Quốc hội vẫn giữ nguyên biểu quyết tán thành mà Chủ tịch nước vẫn không nhất trí thì trình Quốc hội quyết định tại kỳ họp gần nhất.",
+    "optionExplanations": {
+      "A": "Chủ tịch nước không có quyền lập pháp hay tự ý sửa đổi nội dung văn bản do Ủy ban Thường vụ Quốc hội thông qua.",
+      "C": "Quyền của Chủ tịch nước đối với pháp lệnh là quyền yêu cầu xem xét lại mang tính trì hoãn và chuyển lên Quốc hội quyết định, không phải quyền phủ quyết tuyệt đối.",
+      "D": "Hiến pháp quy định Chủ tịch nước có quyền đề nghị xem xét lại đối với pháp lệnh (khác với Hiến pháp và luật đã được Quốc hội thông qua)."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây là DUY NHẤT SAI về vị trí, chức năng và thẩm quyền của Chủ tịch nước theo Hiến pháp năm 2013?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chủ tịch nước là người đứng đầu Nhà nước, thay mặt nước Cộng hòa xã hội chủ nghĩa Việt Nam về đối nội và đối ngoại."
+      },
+      {
+        "key": "B",
+        "text": "Chủ tịch nước thống lĩnh lực lượng vũ trang nhân dân, giữ chức Chủ tịch Hội đồng quốc phòng và an ninh."
+      },
+      {
+        "key": "C",
+        "text": "Chủ tịch nước do Quốc hội bầu trong số đại biểu Quốc hội và chịu trách nhiệm, báo cáo công tác trước Quốc hội."
+      },
+      {
+        "key": "D",
+        "text": "Chủ tịch nước đồng thời là người đứng đầu Chính phủ, trực tiếp chỉ đạo mọi hoạt động hành chính nhà nước hàng ngày."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Theo Hiến pháp năm 2013, Chủ tịch nước là nguyên thủ quốc gia, thay mặt Nhà nước về đối nội, đối ngoại và thống lĩnh lực lượng vũ trang nhân dân; người đứng đầu Chính phủ và chỉ đạo hoạt động hành chính nhà nước là Thủ tướng Chính phủ, không phải Chủ tịch nước.",
+    "optionExplanations": {
+      "A": "Điều 86 Hiến pháp năm 2013 quy định chính xác vai trò nguyên thủ quốc gia của Chủ tịch nước về đối nội và đối ngoại.",
+      "B": "Khoản 5 Điều 88 Hiến pháp năm 2013 khẳng định Chủ tịch nước thống lĩnh lực lượng vũ trang nhân dân và giữ chức Chủ tịch Hội đồng quốc phòng và an ninh.",
+      "C": "Điều 87 Hiến pháp năm 2013 quy định Chủ tịch nước do Quốc hội bầu trong số đại biểu Quốc hội và chịu trách nhiệm trước Quốc hội."
+    }
+  },
+  {
+    "prompt": "Khi thành lập Chính phủ nhiệm kỳ mới theo Hiến pháp năm 2013, điều kiện bắt buộc về tư cách đại biểu Quốc hội được áp dụng đối với chức danh nào sau đây?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tất cả Thủ tướng, các Phó Thủ tướng và toàn bộ các Bộ trưởng đều bắt buộc phải là đại biểu Quốc hội."
+      },
+      {
+        "key": "B",
+        "text": "Chỉ có Bộ trưởng Bộ Quốc phòng và Bộ trưởng Bộ Công an mới bắt buộc phải là đại biểu Quốc hội."
+      },
+      {
+        "key": "C",
+        "text": "Thủ tướng Chính phủ không cần là đại biểu Quốc hội vì Chính phủ là cơ quan hành pháp độc lập với Quốc hội."
+      },
+      {
+        "key": "D",
+        "text": "Thủ tướng Chính phủ bắt buộc phải do Quốc hội bầu trong số đại biểu Quốc hội; còn Phó Thủ tướng, Bộ trưởng và Thủ trưởng cơ quan ngang bộ không nhất thiết phải là đại biểu Quốc hội."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Khoản 7 Điều 70 và Điều 98 Hiến pháp năm 2013 quy định Quốc hội bầu Thủ tướng Chính phủ trong số đại biểu Quốc hội theo đề nghị của Chủ tịch nước; còn đối với Phó Thủ tướng, Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Quốc hội phê chuẩn đề nghị bổ nhiệm của Thủ tướng mà không bắt buộc họ phải là đại biểu Quốc hội.",
+    "optionExplanations": {
+      "A": "Thực tiễn và quy định Hiến pháp cho phép bổ nhiệm các Phó Thủ tướng hoặc Bộ trưởng không phải là đại biểu Quốc hội để bảo đảm chuyên môn điều hành.",
+      "B": "Hiến pháp không đặt ra quy định phân biệt điều kiện đại biểu Quốc hội riêng cho hai bộ này so với các bộ khác.",
+      "C": "Thủ tướng Chính phủ bắt buộc phải được bầu trong số các đại biểu Quốc hội đương nhiệm."
+    }
+  },
+  {
+    "prompt": "Nhận định nào sau đây phản ánh CHÍNH XÁC NHẤT hai tư cách pháp lý song hành của Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam theo Hiến pháp năm 2013?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chính phủ là cơ quan quyền lực nhà nước cao nhất và là cơ quan đại biểu cao nhất của Nhân dân."
+      },
+      {
+        "key": "B",
+        "text": "Chính phủ là cơ quan hành chính nhà nước cao nhất, thực hiện quyền hành pháp, đồng thời là cơ quan chấp hành của Quốc hội."
+      },
+      {
+        "key": "C",
+        "text": "Chính phủ là cơ quan thực hiện quyền tư pháp cao nhất và kiểm sát hoạt động của các cơ quan hành chính địa phương."
+      },
+      {
+        "key": "D",
+        "text": "Chính phủ là cơ quan thường trực của Quốc hội trong thời gian Quốc hội không họp và thay mặt Quốc hội ban hành luật."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Điều 94 Hiến pháp năm 2013 xác định rõ vị trí hai mặt của Chính phủ: là cơ quan hành chính nhà nước cao nhất của nước Cộng hòa xã hội chủ nghĩa Việt Nam, thực hiện quyền hành pháp, và là cơ quan chấp hành của Quốc hội.",
+    "optionExplanations": {
+      "A": "Cơ quan quyền lực nhà nước cao nhất và cơ quan đại biểu cao nhất của Nhân dân là Quốc hội, không phải Chính phủ.",
+      "C": "Quyền tư pháp thuộc về Tòa án nhân dân, còn chức năng kiểm sát hoạt động tư pháp thuộc về Viện kiểm sát nhân dân.",
+      "D": "Cơ quan thường trực của Quốc hội là Ủy ban Thường vụ Quốc hội, và không cơ quan nào được thay Quốc hội ban hành luật."
+    }
+  },
+  {
+    "prompt": "Trong một vụ án hình sự, bị cáo A cho rằng cơ quan điều tra đã ép cung nên yêu cầu Hội đồng xét xử xem xét lại tính hợp pháp của bản cung. Theo Hiến pháp năm 2013, cơ quan nào là chủ thể duy nhất có quyền xét xử và ra bản án kết tội hoặc tuyên bố bị cáo A vô tội?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Viện kiểm sát nhân dân có quyền ra bản án kết tội nếu thấy hồ sơ truy tố đã rõ ràng."
+      },
+      {
+        "key": "B",
+        "text": "Cơ quan cảnh sát điều tra phối hợp cùng Ủy ban nhân dân cùng cấp ra quyết định xử phạt thay cho bản án."
+      },
+      {
+        "key": "C",
+        "text": "Tòa án nhân dân là cơ quan xét xử, thực hiện quyền tư pháp và là cơ quan duy nhất có quyền ra bản án xét xử."
+      },
+      {
+        "key": "D",
+        "text": "Chủ tịch Ủy ban nhân dân tỉnh có quyền xét xử sơ thẩm đối với các vụ án xảy ra trên địa bàn tỉnh."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Điều 102 Hiến pháp năm 2013 khẳng định Tòa án nhân dân là cơ quan xét xử của nước Cộng hòa xã hội chủ nghĩa Việt Nam, thực hiện quyền tư pháp; không một ai bị coi là có tội khi chưa có bản án kết tội của Tòa án đã có hiệu lực pháp luật (Điều 31).",
+    "optionExplanations": {
+      "A": "Viện kiểm sát nhân dân thực hành quyền công tố và kiểm sát hoạt động tư pháp, chỉ có quyền truy tố chứ không có quyền xét xử hay tuyên án.",
+      "B": "Cơ quan điều tra và Ủy ban nhân dân không có thẩm quyền xét xử vụ án hình sự và không thể thay thế bản án của Tòa án.",
+      "D": "Chủ tịch Ủy ban nhân dân thuộc hệ thống cơ quan hành chính nhà nước, hoàn toàn không có chức năng xét xử."
+    }
+  },
+  {
+    "prompt": "Điểm phân biệt cốt lõi về chức năng giữa Tòa án nhân dân và Viện kiểm sát nhân dân theo Hiến pháp năm 2013 là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tòa án nhân dân chỉ giải quyết án dân sự, còn Viện kiểm sát nhân dân trực tiếp xét xử toàn bộ các vụ án hình sự."
+      },
+      {
+        "key": "B",
+        "text": "Tòa án nhân dân thực hiện chức năng xét xử và quyền tư pháp; còn Viện kiểm sát nhân dân thực hành quyền công tố và kiểm sát hoạt động tư pháp."
+      },
+      {
+        "key": "C",
+        "text": "Viện kiểm sát nhân dân là cơ quan cấp trên trực tiếp chỉ đạo Thẩm phán Tòa án nhân dân phải tuyên mức án cụ thể."
+      },
+      {
+        "key": "D",
+        "text": "Tòa án nhân dân là cơ quan trực thuộc Chính phủ, còn Viện kiểm sát nhân dân trực thuộc Quốc hội."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Theo Điều 102 và Điều 107 Hiến pháp năm 2013, Tòa án nhân dân là cơ quan xét xử, thực hiện quyền tư pháp; trong khi Viện kiểm sát nhân dân thực hành quyền công tố (buộc tội nhân danh Nhà nước) và kiểm sát hoạt động tư pháp nhằm bảo đảm pháp luật được chấp hành nghiêm chỉnh và thống nhất.",
+    "optionExplanations": {
+      "A": "Tòa án nhân dân xét xử cả án hình sự, dân sự, hành chính, kinh tế, lao động; Viện kiểm sát không có quyền xét xử.",
+      "C": "Khi xét xử, Thẩm phán và Hội thẩm độc lập và chỉ tuân theo pháp luật, nghiêm cấm mọi cơ quan hay cá nhân can thiệp.",
+      "D": "Cả Tòa án nhân dân tối cao và Viện kiểm sát nhân dân tối cao đều chịu sự giám sát của Quốc hội, không trực thuộc Chính phủ."
+    }
+  },
+  {
+    "prompt": "Trong hệ thống chính quyền địa phương ở Việt Nam theo Hiến pháp năm 2013, mối quan hệ hình thành và chịu trách nhiệm giữa Nhân dân địa phương, Hội đồng nhân dân và Ủy ban nhân dân được xác lập như thế nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nhân dân địa phương trực tiếp bầu ra cả Hội đồng nhân dân và Chủ tịch Ủy ban nhân dân cùng cấp."
+      },
+      {
+        "key": "B",
+        "text": "Hội đồng nhân dân do Nhân dân địa phương trực tiếp bầu ra; còn Ủy ban nhân dân do Hội đồng nhân dân cùng cấp bầu, là cơ quan chấp hành của Hội đồng nhân dân và là cơ quan hành chính nhà nước ở địa phương."
+      },
+      {
+        "key": "C",
+        "text": "Ủy ban nhân dân là cơ quan quyền lực nhà nước ở địa phương, có quyền bãi nhiệm toàn bộ đại biểu Hội đồng nhân dân cùng cấp."
+      },
+      {
+        "key": "D",
+        "text": "Hội đồng nhân dân và Ủy ban nhân dân đều do Thủ tướng Chính phủ trực tiếp bổ nhiệm để bảo đảm tính thống nhất từ trung ương."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Theo Điều 113 và Điều 114 Hiến pháp năm 2013, Hội đồng nhân dân là cơ quan quyền lực nhà nước ở địa phương do cử tri địa phương trực tiếp bầu ra; Ủy ban nhân dân do Hội đồng nhân dân cùng cấp bầu là cơ quan chấp hành của Hội đồng nhân dân, đồng thời là cơ quan hành chính nhà nước ở địa phương.",
+    "optionExplanations": {
+      "A": "Cử tri địa phương chỉ trực tiếp bầu đại biểu Hội đồng nhân dân, không trực tiếp bỏ phiếu bầu Chủ tịch Ủy ban nhân dân.",
+      "C": "Hội đồng nhân dân mới là cơ quan quyền lực nhà nước ở địa phương và có quyền bãi nhiệm các chức danh của Ủy ban nhân dân cùng cấp.",
+      "D": "Thủ tướng Chính phủ chỉ phê chuẩn kết quả bầu, miễn nhiệm, bãi nhiệm Chủ tịch và Phó Chủ tịch Ủy ban nhân dân cấp tỉnh chứ không tự ý bổ nhiệm Hội đồng nhân dân."
+    }
+  },
+  {
+    "prompt": "Chủ tịch Ủy ban nhân dân tỉnh X nhận được một nghị quyết của Hội đồng nhân dân tỉnh X có nội dung trái với nghị định của Chính phủ, đồng thời cấp dưới là Ủy ban nhân dân huyện Y ban hành một quyết định hành chính trái pháp luật. Xét theo nguyên tắc song trùng trực thuộc và thẩm quyền giám sát hành chính, nhận định nào sau đây là ĐÚNG?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ủy ban nhân dân chỉ chịu trách nhiệm trước Hội đồng nhân dân cùng cấp mà hoàn toàn không chịu sự chỉ đạo của cơ quan hành chính nhà nước cấp trên."
+      },
+      {
+        "key": "B",
+        "text": "Ủy ban nhân dân chịu trách nhiệm trước Nhân dân địa phương, Hội đồng nhân dân cùng cấp và cơ quan hành chính nhà nước cấp trên; Thủ tướng Chính phủ có quyền đình chỉ việc thi hành nghị quyết của Hội đồng nhân dân cấp tỉnh trái với Hiến pháp, luật và văn bản của cơ quan nhà nước cấp trên và đề nghị Ủy ban Thường vụ Quốc hội bãi bỏ."
+      },
+      {
+        "key": "C",
+        "text": "Chủ tịch Ủy ban nhân dân tỉnh X có toàn quyền tự mình ký quyết định bãi bỏ ngay lập tức nghị quyết của Hội đồng nhân dân tỉnh X."
+      },
+      {
+        "key": "D",
+        "text": "Hội đồng nhân dân cấp tỉnh có quyền bãi bỏ mọi nghị định của Chính phủ nếu thấy không phù hợp với đặc thù kinh tế của địa phương."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Theo Hiến pháp năm 2013, Ủy ban nhân dân chịu trách nhiệm trước Nhân dân địa phương, Hội đồng nhân dân cùng cấp và cơ quan hành chính nhà nước cấp trên (Điều 114); đối với nghị quyết của Hội đồng nhân dân cấp tỉnh trái với Hiến pháp, luật và văn bản cấp trên, Thủ tướng Chính phủ có quyền đình chỉ việc thi hành và đề nghị Ủy ban Thường vụ Quốc hội bãi bỏ (Điều 98).",
+    "optionExplanations": {
+      "A": "Ủy ban nhân dân hoạt động theo nguyên tắc trực thuộc hai chiều, vừa chịu trách nhiệm trước Hội đồng nhân dân cùng cấp vừa chịu sự chỉ đạo của cơ quan hành chính cấp trên.",
+      "C": "Chủ tịch Ủy ban nhân dân tỉnh là người đứng đầu cơ quan chấp hành của Hội đồng nhân dân tỉnh nên không có quyền tự mình bãi bỏ nghị quyết của Hội đồng nhân dân tỉnh.",
+      "D": "Văn bản của chính quyền địa phương tuyệt đối không được trái với văn bản quy phạm pháp luật của cơ quan nhà nước trung ương."
+    }
+  }
+]

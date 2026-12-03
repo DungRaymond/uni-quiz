@@ -13,6 +13,8 @@
     "check:questions": "node scripts/import-questions.mjs --check",
     "import:pldc": "node scripts/import-pldc.mjs",
     "check:pldc": "node scripts/import-pldc.mjs --check",
+    "build:pldc-hard": "node scripts/build-pldc-hard.mjs",
+    "check:pldc-hard": "node scripts/build-pldc-hard.mjs --check",
     "sync:supabase": "node scripts/sync-supabase.mjs",
     "check:supabase": "node scripts/check-supabase.mjs"
   },

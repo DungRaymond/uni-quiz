@@ -3,7 +3,8 @@ import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { parseQuestions, createSeed, source } from '../scripts/import-questions.mjs';
 import { buildPldcSheetBank, createPldcSeed, pldcArchivePath, pldcOutputPath, pldcSheetCurationPath, pldcSheetSourcePath } from '../scripts/import-pldc.mjs';
-import { PLDC_CHAPTERS } from '../lib/subjects.mjs';
+import { ABBR_RE, buildPldcHardBank, pldcHardOutputPath } from '../scripts/build-pldc-hard.mjs';
+import { PLDC_CHAPTERS, PLDC_HARD_CHAPTERS } from '../lib/subjects.mjs';
 import { validateBank, sampleQuestions, publicQuestion, bankVersion, signAttempt, verifyAttempt, signBankVersion, verifyCachedAttempt, gradeQuestions, TOKEN_TTL } from '../lib/quiz-core.mjs';
 
 const markdown = await readFile(source, 'utf8');
@@ -158,4 +159,37 @@ test('PLDC bank JSON matches Phenikaa Google Sheet 5 chapters with full explanat
   const seedSql = createPldcSeed({ bank: pldcJson, archived: archiveJson });
   assert.ok(seedSql.includes('public.archived_questions'));
   assert.ok(seedSql.includes('public.questions'));
+});
+
+test('PLDC hard bank JSON has 300 tricky questions (60/chapter), balanced keys, non-spoiler explanations, zero abbreviations', async () => {
+  const hardJson = JSON.parse(await readFile(pldcHardOutputPath, 'utf8'));
+  assert.equal(hardJson.length, 300);
+  assert.equal(validateBank(hardJson), hardJson);
+  assert.deepEqual(hardJson, await buildPldcHardBank());
+
+  for (const chapter of PLDC_HARD_CHAPTERS) {
+    const count = hardJson.filter((q) => q.chapterId === chapter.id).length;
+    assert.equal(count, 60, `Expected 60 questions for ${chapter.id}, got ${count}`);
+  }
+
+  const keyCounts = { A: 0, B: 0, C: 0, D: 0 };
+  for (const q of hardJson) {
+    keyCounts[q.correctKey]++;
+    assert.equal(q.options.length, 4);
+    assert.ok(q.explanation.length >= 35);
+    assert.ok(q.optionExplanations);
+    for (const opt of q.options) {
+      if (opt.key !== q.correctKey) {
+        const wrongExp = q.optionExplanations[opt.key];
+        assert.ok(wrongExp && wrongExp.length >= 25, `Missing wrong explanation for ${q.id}.${opt.key}`);
+        assert.equal(/đáp án đúng là|phương án đúng là|chọn đáp án [A-E]/i.test(wrongExp), false);
+      }
+    }
+    const texts = [q.prompt, ...q.options.map((o) => o.text), q.explanation, ...Object.values(q.optionExplanations)];
+    for (const text of texts) {
+      assert.equal(ABBR_RE.test(text), false, `Abbreviation in ${q.id}: ${text}`);
+    }
+  }
+  assert.ok(Object.values(keyCounts).every((n) => n >= 55 && n <= 95), `Unbalanced keys: ${JSON.stringify(keyCounts)}`);
+  assert.equal(sampleQuestions(hardJson).length, 40);
 });
