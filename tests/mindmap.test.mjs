@@ -50,12 +50,15 @@ test('PLDC OOP mind map prose contains zero abbreviations', () => {
   }
 
   for (const node of MINDMAP_NODES) {
+    for (const attr of node.attributes) {
+      assert.equal(attr.type.includes(', ') || attr.type.includes('|'), false, `Inline list in type ${node.id}.${attr.name}: ${attr.type}`);
+    }
     const texts = [
       node.name,
       node.summary,
-      ...node.attributes.flatMap((a) => [a.name, a.type, a.note]),
-      ...node.methods.flatMap((m) => [m.signature, m.effect]),
-      ...node.invariants,
+      ...node.attributes.flatMap((a) => [a.name, a.type, a.note, ...(a.items ?? [])]),
+      ...node.methods.flatMap((m) => [m.signature, m.effect, ...(m.items ?? [])]),
+      ...node.invariants.flatMap((inv) => (typeof inv === 'string' ? [inv] : [inv.text, ...inv.items])),
     ];
     for (const text of texts) {
       assert.equal(abbrRe.test(text), false, `Abbreviation in ${node.id}: ${text}`);

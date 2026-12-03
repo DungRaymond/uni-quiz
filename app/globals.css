@@ -150,22 +150,24 @@ body{font-size:16px;line-height:1.75}
 .inspector-summary{font-size:13.5px;line-height:1.65;color:var(--ink);margin:0 0 16px}
 .inspector-section{border-top:1px solid var(--line);padding-top:14px;margin-top:14px}
 .inspector-section h3{font-size:13px;letter-spacing:.3px;color:var(--green);margin:0 0 10px;text-transform:uppercase}
-.inspector-list,.inspector-invariants{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.inspector-list{margin:0;padding:0 0 0 18px;list-style:disc;display:grid;gap:10px}
 .inspector-list li p{margin:3px 0 0;font-size:12.5px;color:var(--muted);line-height:1.55}
+.inspector-sublist{margin:6px 0 0;padding:0 0 0 18px;list-style:circle;display:grid;gap:4px;font-size:12.5px;color:var(--muted);line-height:1.55}
 .inspector-sig{font-size:12.5px;line-height:1.45;word-break:break-word}
 .inspector-sig code{color:var(--ink);font-weight:600}
 .inspector-ref-row{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
 .inline-node-link{border:1px solid var(--green);background:var(--light);color:var(--green);border-radius:6px;padding:2px 8px;font-size:11.5px;font-weight:600}
 .inline-node-link:hover{background:var(--green);color:#fff}
-.inspector-invariants{padding-left:16px;list-style:disc;gap:6px}
-.inspector-invariants li{font-size:12.5px;line-height:1.55;color:var(--ink)}
+.inspector-invariants{margin:0;padding-left:18px;list-style:disc;display:grid;gap:6px}
+.inspector-invariants>li{font-size:12.5px;line-height:1.55;color:var(--ink)}
 .closure-links{display:grid;gap:8px}
 .closure-edge-btn{display:flex;flex-direction:column;align-items:flex-start;gap:2px;width:100%;text-align:left;padding:9px 11px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);font-size:12px}
 .closure-edge-btn:hover{background:#f0f4e9;border-color:var(--green)}
 .closure-edge-btn small{font-size:10px;color:var(--muted);font-weight:600}
 .closure-edge-btn strong{font-size:13px;color:var(--green)}
 .inspector-footer{margin-top:18px;padding-top:14px;border-top:1px solid var(--line)}
-.mindmap-legend{margin-top:16px;padding:14px 18px;display:flex;flex-wrap:wrap;gap:12px 22px;font-size:12.5px;color:var(--muted)}
+.mindmap-legend{margin-top:16px;padding:16px 20px;font-size:12.5px;color:var(--muted)}
+.mindmap-legend-list{margin:0;padding-left:18px;list-style:disc;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:8px 24px}
 .mindmap-legend strong{color:var(--ink)}
 
 @media(max-width:1040px){

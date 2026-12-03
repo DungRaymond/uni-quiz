@@ -23,6 +23,7 @@ export interface MindmapAttribute {
   type: string;
   refNodeId?: string;
   note: string;
+  items?: string[];
 }
 
 export interface MindmapMethod {
@@ -30,7 +31,10 @@ export interface MindmapMethod {
   signature: string;
   refNodeIds?: string[];
   effect: string;
+  items?: string[];
 }
+
+export type MindmapInvariant = string | { text: string; items: string[] };
 
 export interface MindmapNode {
   id: string;
@@ -43,7 +47,7 @@ export interface MindmapNode {
   summary: string;
   attributes: MindmapAttribute[];
   methods: MindmapMethod[];
-  invariants: string[];
+  invariants: MindmapInvariant[];
   x: number;
   y: number;
   w: number;

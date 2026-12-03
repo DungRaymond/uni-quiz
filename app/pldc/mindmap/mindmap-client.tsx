@@ -1123,6 +1123,33 @@ export default function PldcMindmapClient() {
                           <code>{attr.visibility} {attr.name}: {attr.type}</code>
                         </div>
                         <p>{attr.note}</p>
+                        {attr.items && attr.items.length > 0 && (
+                          <ul className="inspector-sublist">
+                            {attr.items.map((item) => (
+                              <li key={item}>{item}</li>
+                            ))}
+                          </ul>
+                        )}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+                <div className="inspector-section">
+                  <h3>Phương thức hành vi ({selectedClosure.node.methods.length})</h3>
+                  <ul className="inspector-list">
+                    {selectedClosure.node.methods.map((method) => (
+                      <li key={method.signature}>
+                        <div className="inspector-sig">
+                          <code>{method.visibility} {method.signature}</code>
+                        </div>
+                        <p>{method.effect}</p>
+                        {method.items && method.items.length > 0 && (
+                          <ul className="inspector-sublist">
+                            {method.items.map((item) => (
+                              <li key={item}>{item}</li>
+                            ))}
+                          </ul>
+                        )}
                       </li>
                     ))}
                   </ul>
@@ -1131,7 +1158,18 @@ export default function PldcMindmapClient() {
                   <h3>Quy tắc bất biến khép kín</h3>
                   <ul className="inspector-invariants">
                     {selectedClosure.node.invariants.map((inv, idx) => (
-                      <li key={idx}>{inv}</li>
+                      typeof inv === 'string' ? (
+                        <li key={idx}>{inv}</li>
+                      ) : (
+                        <li key={idx}>
+                          {inv.text}
+                          <ul className="inspector-sublist">
+                            {inv.items.map((item) => (
+                              <li key={item}>{item}</li>
+                            ))}
+                          </ul>
+                        </li>
+                      )
                     ))}
                   </ul>
                 </div>
@@ -1185,6 +1223,13 @@ export default function PldcMindmapClient() {
                           )}
                         </div>
                         <p>{attr.note}</p>
+                        {attr.items && attr.items.length > 0 && (
+                          <ul className="inspector-sublist">
+                            {attr.items.map((item) => (
+                              <li key={item}>{item}</li>
+                            ))}
+                          </ul>
+                        )}
                       </li>
                     ))}
                   </ul>
@@ -1199,6 +1244,13 @@ export default function PldcMindmapClient() {
                           <code>{method.visibility} {method.signature}</code>
                         </div>
                         <p>{method.effect}</p>
+                        {method.items && method.items.length > 0 && (
+                          <ul className="inspector-sublist">
+                            {method.items.map((item) => (
+                              <li key={item}>{item}</li>
+                            ))}
+                          </ul>
+                        )}
                         {method.refNodeIds && method.refNodeIds.length > 0 && (
                           <div className="inspector-ref-row">
                             {method.refNodeIds.map((refId) => (
@@ -1222,7 +1274,18 @@ export default function PldcMindmapClient() {
                   <h3>Quy tắc bất biến khép kín</h3>
                   <ul className="inspector-invariants">
                     {selectedClosure.node.invariants.map((inv, idx) => (
-                      <li key={idx}>{inv}</li>
+                      typeof inv === 'string' ? (
+                        <li key={idx}>{inv}</li>
+                      ) : (
+                        <li key={idx}>
+                          {inv.text}
+                          <ul className="inspector-sublist">
+                            {inv.items.map((item) => (
+                              <li key={item}>{item}</li>
+                            ))}
+                          </ul>
+                        </li>
+                      )
                     ))}
                   </ul>
                 </div>
@@ -1299,13 +1362,16 @@ export default function PldcMindmapClient() {
         </section>
 
         <section className="card mindmap-legend" aria-label="Chú giải ký hiệu hướng đối tượng">
-          <span><strong>◆ Hợp thành:</strong> Vòng đời phụ thuộc chặt vào lớp cha</span>
-          <span><strong>◇ Tập hợp:</strong> Cấu thành từ các đơn vị độc lập</span>
-          <span><strong>▷ Kế thừa:</strong> Chuyên biệt hóa từ lớp trừu tượng hoặc lớp cha</span>
-          <span><strong>→ Liên kết:</strong> Quan hệ tác động trực tiếp</span>
-          <span><strong>⇢ Phụ thuộc:</strong> Kích hoạt hoặc điều kiện tham chiếu</span>
-          <span><strong>Công khai / Nội bộ:</strong> Chỉ lớp <code>Công khai</code> mới được giao tiếp qua biên miền</span>
-          <span><strong>Thao tác:</strong> Kéo để di chuyển · Chụm hoặc giãn 2 ngón tay để thu phóng</span>
+          <ul className="mindmap-legend-list">
+            <li><strong>◆ Hợp thành:</strong> Vòng đời phụ thuộc chặt vào lớp cha</li>
+            <li><strong>◇ Tập hợp:</strong> Cấu thành từ các đơn vị độc lập</li>
+            <li><strong>▷ Kế thừa:</strong> Chuyên biệt hóa từ lớp trừu tượng hoặc lớp cha</li>
+            <li><strong>→ Liên kết:</strong> Quan hệ tác động trực tiếp</li>
+            <li><strong>⇢ Phụ thuộc:</strong> Kích hoạt hoặc điều kiện tham chiếu</li>
+            <li><strong>Công khai / Nội bộ:</strong> Chỉ lớp <code>Công khai</code> mới được giao tiếp qua biên miền</li>
+            <li><strong>Di chuyển:</strong> Kéo một ngón hoặc chuột để dịch chuyển sơ đồ</li>
+            <li><strong>Thu phóng:</strong> Chụm hoặc giãn hai ngón tay để phóng to và thu nhỏ</li>
+          </ul>
         </section>
       </main>
     </>
