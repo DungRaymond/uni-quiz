@@ -94,3 +94,32 @@ export const MINDMAP_NODES: MindmapNode[];
 export const MINDMAP_EDGES: MindmapEdge[];
 export function validateMindmapClosure(): MindmapClosureReport;
 export function getNodeClosure(nodeId: string): NodeClosure | null;
+
+export interface MindmapViewBox {
+  x: number;
+  y: number;
+  w: number;
+  h: number;
+}
+
+export interface MindmapRect {
+  left: number;
+  top: number;
+  width: number;
+  height: number;
+}
+
+export interface MindmapPoint {
+  x: number;
+  y: number;
+}
+
+export function clampMindmapViewBox(next: MindmapViewBox): MindmapViewBox;
+export function computePinchViewBox(params: {
+  origViewBox: MindmapViewBox;
+  rect: MindmapRect;
+  startMid: MindmapPoint;
+  curMid: MindmapPoint;
+  startDist: number;
+  curDist: number;
+}): MindmapViewBox;

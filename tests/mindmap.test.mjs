@@ -1,9 +1,11 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
+  CANVAS,
   MINDMAP_EDGES,
   MINDMAP_MODULES,
   MINDMAP_NODES,
+  computePinchViewBox,
   getNodeClosure,
   validateMindmapClosure,
 } from '../lib/pldc-mindmap.mjs';
@@ -65,4 +67,42 @@ test('PLDC OOP mind map prose contains zero abbreviations', () => {
     assert.equal(abbrRe.test(edge.label), false, `Abbreviation in edge ${edge.id}: ${edge.label}`);
     assert.equal(abbrRe.test(edge.explanation), false, `Abbreviation in edge ${edge.id}: ${edge.explanation}`);
   }
+});
+
+test('computePinchViewBox zooms around focal midpoint and clamps bounds', () => {
+  const origViewBox = { x: 0, y: 0, w: CANVAS.width, h: CANVAS.height };
+  const rect = { left: 0, top: 0, width: 990, height: 660 };
+  const mid = { x: 495, y: 330 };
+
+  const zoomedIn = computePinchViewBox({
+    origViewBox,
+    rect,
+    startMid: mid,
+    curMid: mid,
+    startDist: 100,
+    curDist: 200,
+  });
+  assert.equal(Math.round(zoomedIn.w), CANVAS.width / 2);
+  assert.equal(Math.round(zoomedIn.x + zoomedIn.w / 2), CANVAS.width / 2);
+  assert.equal(Math.round(zoomedIn.y + zoomedIn.h / 2), CANVAS.height / 2);
+
+  const zoomedOut = computePinchViewBox({
+    origViewBox: zoomedIn,
+    rect,
+    startMid: mid,
+    curMid: mid,
+    startDist: 200,
+    curDist: 100,
+  });
+  assert.equal(Math.round(zoomedOut.w), CANVAS.width);
+
+  const maxZoomIn = computePinchViewBox({
+    origViewBox,
+    rect,
+    startMid: mid,
+    curMid: mid,
+    startDist: 100,
+    curDist: 10000,
+  });
+  assert.equal(maxZoomIn.w, 540);
 });

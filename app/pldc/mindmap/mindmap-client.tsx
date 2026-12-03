@@ -7,6 +7,8 @@ import {
   MINDMAP_EDGES,
   MINDMAP_MODULES,
   MINDMAP_NODES,
+  clampMindmapViewBox,
+  computePinchViewBox,
   getNodeClosure,
   validateMindmapClosure,
   type MindmapEdge,
@@ -170,14 +172,38 @@ export default function PldcMindmapClient() {
   const svgRef = useRef<SVGSVGElement>(null);
   const stageRef = useRef<HTMLDivElement>(null);
   const usedNativeFsRef = useRef(false);
+  const viewBoxRef = useRef<ViewBoxState>(FULL_VIEWBOX);
+  const activePointersRef = useRef<Map<number, { x: number; y: number }>>(new Map());
+  const pinchRef = useRef<{
+    active: boolean;
+    startDist: number;
+    startMid: { x: number; y: number };
+    origViewBox: ViewBoxState;
+  } | null>(null);
+  const suppressClickRef = useRef(false);
   const dragRef = useRef<{
     active: boolean;
+    pointerId: number | null;
+    onNodeCard: boolean;
     startX: number;
     startY: number;
     origX: number;
     origY: number;
     moved: boolean;
-  }>({ active: false, startX: 0, startY: 0, origX: 0, origY: 0, moved: false });
+  }>({
+    active: false,
+    pointerId: null,
+    onNodeCard: false,
+    startX: 0,
+    startY: 0,
+    origX: 0,
+    origY: 0,
+    moved: false,
+  });
+
+  useEffect(() => {
+    viewBoxRef.current = viewBox;
+  }, [viewBox]);
 
   useEffect(() => {
     const onFullscreenChange = () => {
@@ -241,23 +267,13 @@ export default function PldcMindmapClient() {
 
   const zoomPercent = Math.round((CANVAS.width / viewBox.w) * 100);
 
-  function clampViewBox(next: ViewBoxState): ViewBoxState {
-    const minW = 540;
-    const maxW = CANVAS.width * 1.15;
-    const w = Math.max(minW, Math.min(maxW, next.w));
-    const h = (w / CANVAS.width) * CANVAS.height;
-    const x = Math.max(-180, Math.min(CANVAS.width - w + 180, next.x));
-    const y = Math.max(-140, Math.min(CANVAS.height - h + 140, next.y));
-    return { x, y, w, h };
-  }
-
   function zoomBy(factor: number) {
     setViewBox((prev) => {
       const nextW = prev.w * factor;
       const nextH = (nextW / CANVAS.width) * CANVAS.height;
       const cx = prev.x + prev.w / 2;
       const cy = prev.y + prev.h / 2;
-      return clampViewBox({ x: cx - nextW / 2, y: cy - nextH / 2, w: nextW, h: nextH });
+      return clampMindmapViewBox({ x: cx - nextW / 2, y: cy - nextH / 2, w: nextW, h: nextH });
     });
   }
 
@@ -277,7 +293,7 @@ export default function PldcMindmapClient() {
     else h = w / aspect;
     const cx = mod.x + mod.w / 2;
     const cy = mod.y + mod.h / 2;
-    setViewBox(clampViewBox({ x: cx - w / 2, y: cy - h / 2, w, h }));
+    setViewBox(clampMindmapViewBox({ x: cx - w / 2, y: cy - h / 2, w, h }));
   }
 
   function selectNode(nodeId: string) {
@@ -316,50 +332,161 @@ export default function PldcMindmapClient() {
     return Boolean(edge.isCoreLoop);
   }
 
+  function getTwoPointerMetrics() {
+    const pts = [...activePointersRef.current.values()];
+    if (pts.length < 2) return null;
+    const [p1, p2] = pts;
+    const dist = Math.hypot(p2.x - p1.x, p2.y - p1.y);
+    const mid = { x: (p1.x + p2.x) / 2, y: (p1.y + p2.y) / 2 };
+    return { dist, mid };
+  }
+
   function handlePointerDown(e: React.PointerEvent<SVGSVGElement>) {
-    if (e.button !== 0) return;
-    if ((e.target as HTMLElement).closest('[data-node-card="true"]')) return;
-    dragRef.current = {
-      active: true,
-      startX: e.clientX,
-      startY: e.clientY,
-      origX: viewBox.x,
-      origY: viewBox.y,
-      moved: false,
-    };
-    e.currentTarget.setPointerCapture(e.pointerId);
+    if (e.pointerType === 'mouse' && e.button !== 0) return;
+    activePointersRef.current.set(e.pointerId, { x: e.clientX, y: e.clientY });
+
+    if (activePointersRef.current.size === 2) {
+      const metrics = getTwoPointerMetrics();
+      if (metrics) {
+        dragRef.current.active = false;
+        suppressClickRef.current = true;
+        pinchRef.current = {
+          active: true,
+          startDist: Math.max(10, metrics.dist),
+          startMid: metrics.mid,
+          origViewBox: viewBoxRef.current,
+        };
+      }
+      try {
+        if (!e.currentTarget.hasPointerCapture(e.pointerId)) {
+          e.currentTarget.setPointerCapture(e.pointerId);
+        }
+      } catch { /* ignore unsupported capture */ }
+      return;
+    }
+
+    if (activePointersRef.current.size === 1) {
+      const onNodeCard = Boolean((e.target as HTMLElement).closest('[data-node-card="true"]'));
+      dragRef.current = {
+        active: true,
+        pointerId: e.pointerId,
+        onNodeCard,
+        startX: e.clientX,
+        startY: e.clientY,
+        origX: viewBoxRef.current.x,
+        origY: viewBoxRef.current.y,
+        moved: false,
+      };
+      if (!onNodeCard) {
+        try { e.currentTarget.setPointerCapture(e.pointerId); } catch { /* ignore */ }
+      }
+    }
   }
 
   function handlePointerMove(e: React.PointerEvent<SVGSVGElement>) {
-    if (!dragRef.current.active || !svgRef.current) return;
+    if (activePointersRef.current.has(e.pointerId)) {
+      activePointersRef.current.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    }
+    if (!svgRef.current) return;
     const rect = svgRef.current.getBoundingClientRect();
     if (rect.width === 0 || rect.height === 0) return;
-    const dxPx = e.clientX - dragRef.current.startX;
-    const dyPx = e.clientY - dragRef.current.startY;
-    if (Math.abs(dxPx) > 4 || Math.abs(dyPx) > 4) dragRef.current.moved = true;
-    const scaleX = viewBox.w / rect.width;
-    const scaleY = viewBox.h / rect.height;
-    setViewBox((prev) =>
-      clampViewBox({
-        ...prev,
-        x: dragRef.current.origX - dxPx * scaleX,
-        y: dragRef.current.origY - dyPx * scaleY,
-      }),
-    );
+
+    if (pinchRef.current?.active && activePointersRef.current.size >= 2) {
+      const metrics = getTwoPointerMetrics();
+      if (!metrics) return;
+      const next = computePinchViewBox({
+        origViewBox: pinchRef.current.origViewBox,
+        rect: { left: rect.left, top: rect.top, width: rect.width, height: rect.height },
+        startMid: pinchRef.current.startMid,
+        curMid: metrics.mid,
+        startDist: pinchRef.current.startDist,
+        curDist: metrics.dist,
+      });
+      viewBoxRef.current = next;
+      setViewBox(next);
+      return;
+    }
+
+    if (dragRef.current.active && dragRef.current.pointerId === e.pointerId) {
+      const dxPx = e.clientX - dragRef.current.startX;
+      const dyPx = e.clientY - dragRef.current.startY;
+      if (!dragRef.current.moved && Math.hypot(dxPx, dyPx) > 6) {
+        dragRef.current.moved = true;
+        suppressClickRef.current = true;
+        try {
+          if (!e.currentTarget.hasPointerCapture(e.pointerId)) {
+            e.currentTarget.setPointerCapture(e.pointerId);
+          }
+        } catch { /* ignore */ }
+      }
+      if (!dragRef.current.moved && dragRef.current.onNodeCard) return;
+
+      const cur = viewBoxRef.current;
+      const scale = Math.min(rect.width / cur.w, rect.height / cur.h);
+      const next = clampMindmapViewBox({
+        ...cur,
+        x: dragRef.current.origX - dxPx / scale,
+        y: dragRef.current.origY - dyPx / scale,
+      });
+      viewBoxRef.current = next;
+      setViewBox(next);
+    }
   }
 
   function handlePointerUp(e: React.PointerEvent<SVGSVGElement>) {
-    if (!dragRef.current.active) return;
-    dragRef.current.active = false;
-    if (e.currentTarget.hasPointerCapture(e.pointerId)) {
-      e.currentTarget.releasePointerCapture(e.pointerId);
+    activePointersRef.current.delete(e.pointerId);
+    try {
+      if (e.currentTarget.hasPointerCapture(e.pointerId)) {
+        e.currentTarget.releasePointerCapture(e.pointerId);
+      }
+    } catch { /* ignore */ }
+
+    if (pinchRef.current?.active && activePointersRef.current.size < 2) {
+      pinchRef.current = null;
+      if (activePointersRef.current.size === 1) {
+        const [remId, remPos] = [...activePointersRef.current.entries()][0];
+        dragRef.current = {
+          active: true,
+          pointerId: remId,
+          onNodeCard: false,
+          startX: remPos.x,
+          startY: remPos.y,
+          origX: viewBoxRef.current.x,
+          origY: viewBoxRef.current.y,
+          moved: true,
+        };
+        return;
+      }
+    }
+
+    if (activePointersRef.current.size === 0) {
+      dragRef.current.active = false;
+      dragRef.current.pointerId = null;
+      if (suppressClickRef.current) {
+        window.setTimeout(() => { suppressClickRef.current = false; }, 0);
+      }
     }
   }
 
   function handleWheel(e: React.WheelEvent<SVGSVGElement>) {
     if (!e.ctrlKey && !e.metaKey) return;
     e.preventDefault();
-    zoomBy(e.deltaY > 0 ? 1.12 : 0.89);
+    if (!svgRef.current) {
+      zoomBy(e.deltaY > 0 ? 1.12 : 0.89);
+      return;
+    }
+    const rect = svgRef.current.getBoundingClientRect();
+    const cursor = { x: e.clientX, y: e.clientY };
+    const next = computePinchViewBox({
+      origViewBox: viewBoxRef.current,
+      rect: { left: rect.left, top: rect.top, width: rect.width, height: rect.height },
+      startMid: cursor,
+      curMid: cursor,
+      startDist: 100,
+      curDist: e.deltaY > 0 ? 89 : 112,
+    });
+    viewBoxRef.current = next;
+    setViewBox(next);
   }
 
   const selectedModule = selectedClosure?.module ?? null;
@@ -627,6 +754,7 @@ export default function PldcMindmapClient() {
               onPointerMove={handlePointerMove}
               onPointerUp={handlePointerUp}
               onPointerCancel={handlePointerUp}
+              onLostPointerCapture={handlePointerUp}
               onWheel={handleWheel}
             >
               <defs>
@@ -823,7 +951,10 @@ export default function PldcMindmapClient() {
                     opacity={highlighted ? 1 : 0.25}
                     style={{ cursor: 'pointer' }}
                     filter={isSelected ? 'url(#node-shadow)' : undefined}
-                    onClick={() => selectNode(node.id)}
+                    onClick={() => {
+                      if (suppressClickRef.current) return;
+                      selectNode(node.id);
+                    }}
                     onKeyDown={(e) => {
                       if (e.key === 'Enter' || e.key === ' ') {
                         e.preventDefault();
@@ -1174,6 +1305,7 @@ export default function PldcMindmapClient() {
           <span><strong>→ Liên kết:</strong> Quan hệ tác động trực tiếp</span>
           <span><strong>⇢ Phụ thuộc:</strong> Kích hoạt hoặc điều kiện tham chiếu</span>
           <span><strong>Công khai / Nội bộ:</strong> Chỉ lớp <code>Công khai</code> mới được giao tiếp qua biên miền</span>
+          <span><strong>Thao tác:</strong> Kéo để di chuyển · Chụm hoặc giãn 2 ngón tay để thu phóng</span>
         </section>
       </main>
     </>
