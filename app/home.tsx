@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import type { PldcChapterInfo, SubjectId, SubjectInfo } from '../lib/subjects.mjs';
 
 type Props = {
@@ -86,8 +87,15 @@ export default function Home({
       {activePoolSize ? `${activePoolSize} câu trong phần đã chọn` : 'Đang tải câu hỏi…'}
       {drawSize > 0 ? ` · Mỗi lượt ${drawSize} câu ngẫu nhiên` : ''}
     </p>
-    <button className="button primary" onClick={start} disabled={busy || !canStart}>
-      {busy ? 'Đang chuẩn bị…' : 'Bắt đầu luyện'} <span aria-hidden="true">→</span>
-    </button>
+    <div className="home-actions">
+      <button className="button primary" onClick={start} disabled={busy || !canStart}>
+        {busy ? 'Đang chuẩn bị…' : 'Bắt đầu luyện'} <span aria-hidden="true">→</span>
+      </button>
+      {selectedSubject === 'pldc' && (
+        <Link className="button secondary" href="/pldc/mindmap">
+          Sơ đồ tư duy OOP
+        </Link>
+      )}
+    </div>
   </section>;
 }

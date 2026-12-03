@@ -1,0 +1,96 @@
+export type MindmapSide = 'top' | 'right' | 'bottom' | 'left';
+export type MindmapVisibility = 'public' | 'internal';
+export type MindmapStereotype = 'Class' | 'Abstract' | 'Component' | 'Enum' | 'Event';
+export type MindmapEdgeKind = 'composition' | 'aggregation' | 'inheritance' | 'association' | 'dependency';
+
+export interface MindmapModule {
+  id: string;
+  label: string;
+  shortLabel: string;
+  quizChapterId: string;
+  color: string;
+  tint: string;
+  description: string;
+  x: number;
+  y: number;
+  w: number;
+  h: number;
+}
+
+export interface MindmapAttribute {
+  visibility: '+' | '-' | '#';
+  name: string;
+  type: string;
+  refNodeId?: string;
+  note: string;
+}
+
+export interface MindmapMethod {
+  visibility: '+' | '-' | '#';
+  signature: string;
+  refNodeIds?: string[];
+  effect: string;
+}
+
+export interface MindmapNode {
+  id: string;
+  moduleId: string;
+  stereotype: MindmapStereotype;
+  visibility: MindmapVisibility;
+  isCoreLoop?: boolean;
+  name: string;
+  codeName: string;
+  summary: string;
+  attributes: MindmapAttribute[];
+  methods: MindmapMethod[];
+  invariants: string[];
+  x: number;
+  y: number;
+  w: number;
+  h: number;
+}
+
+export interface MindmapEdge {
+  id: string;
+  from: string;
+  to: string;
+  fromSide: MindmapSide;
+  toSide: MindmapSide;
+  kind: MindmapEdgeKind;
+  label: string;
+  isCoreLoop?: boolean;
+  curveOffset?: number;
+  waypoints?: [number, number][];
+  explanation: string;
+}
+
+export interface MindmapClosureReport {
+  ok: boolean;
+  errors: string[];
+  stats: {
+    moduleCount: number;
+    nodeCount: number;
+    publicCount: number;
+    internalCount: number;
+    edgeCount: number;
+    crossModuleEdges: number;
+    boundaryLeaks: number;
+    coreLoopModules: number;
+  };
+}
+
+export interface NodeClosure {
+  node: MindmapNode;
+  module: MindmapModule | null;
+  incoming: MindmapEdge[];
+  outgoing: MindmapEdge[];
+  neighborIds: string[];
+  internalPeers: MindmapNode[];
+}
+
+export const CANVAS: { width: number; height: number };
+export const MINDMAP_MODULES: MindmapModule[];
+export const MINDMAP_NODES: MindmapNode[];
+export const MINDMAP_EDGES: MindmapEdge[];
+export function validateMindmapClosure(): MindmapClosureReport;
+export function getNodeClosure(nodeId: string): NodeClosure | null;

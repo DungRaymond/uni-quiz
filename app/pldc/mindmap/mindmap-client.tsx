@@ -1,0 +1,940 @@
+'use client';
+
+import Link from 'next/link';
+import { useMemo, useRef, useState } from 'react';
+import {
+  CANVAS,
+  MINDMAP_EDGES,
+  MINDMAP_MODULES,
+  MINDMAP_NODES,
+  getNodeClosure,
+  validateMindmapClosure,
+  type MindmapEdge,
+  type MindmapEdgeKind,
+  type MindmapNode,
+  type MindmapSide,
+} from '../../../lib/pldc-mindmap.mjs';
+
+type ViewMode = 'all' | 'core-loop' | 'boundary';
+
+interface ViewBoxState {
+  x: number;
+  y: number;
+  w: number;
+  h: number;
+}
+
+const FULL_VIEWBOX: ViewBoxState = { x: 0, y: 0, w: CANVAS.width, h: CANVAS.height };
+
+const EDGE_KIND_LABELS: Record<MindmapEdgeKind, string> = {
+  composition: 'Hợp thành (◆)',
+  aggregation: 'Tập hợp (◇)',
+  inheritance: 'Kế thừa (▷)',
+  association: 'Liên kết (→)',
+  dependency: 'Phụ thuộc (⇢)',
+};
+
+const CORE_LOOP_IDS = [
+  'NhaNuoc',
+  'PhapLuat',
+  'QuyPhamPhapLuat',
+  'QuanHePhapLuat',
+  'ViPhamPhapLuat',
+  'TrachNhiemPhapLy',
+];
+
+function anchorPoint(node: MindmapNode, side: MindmapSide): [number, number] {
+  if (side === 'top') return [node.x + node.w / 2, node.y];
+  if (side === 'right') return [node.x + node.w, node.y + node.h / 2];
+  if (side === 'bottom') return [node.x + node.w / 2, node.y + node.h];
+  return [node.x, node.y + node.h / 2];
+}
+
+function buildEdgeGeometry(
+  edge: MindmapEdge,
+  nodeMap: Map<string, MindmapNode>,
+): { d: string; labelX: number; labelY: number } {
+  const fromNode = nodeMap.get(edge.from);
+  const toNode = nodeMap.get(edge.to);
+  if (!fromNode || !toNode) return { d: '', labelX: 0, labelY: 0 };
+
+  const [x1, y1] = anchorPoint(fromNode, edge.fromSide);
+  const [x2, y2] = anchorPoint(toNode, edge.toSide);
+
+  if (edge.waypoints && edge.waypoints.length > 0) {
+    const pts: [number, number][] = [[x1, y1], ...edge.waypoints, [x2, y2]];
+    let d = `M ${pts[0][0]} ${pts[0][1]}`;
+    for (let i = 1; i < pts.length; i++) {
+      const [px, py] = pts[i - 1];
+      const [cx, cy] = pts[i];
+      const mx = (px + cx) / 2;
+      const my = (py + cy) / 2;
+      if (i === 1) {
+        d += ` Q ${px} ${py} ${mx} ${my}`;
+      } else {
+        d += ` T ${mx} ${my}`;
+      }
+    }
+    const last = pts[pts.length - 1];
+    d += ` L ${last[0]} ${last[1]}`;
+    const mid = pts[Math.floor(pts.length / 2)];
+    return { d, labelX: mid[0], labelY: mid[1] };
+  }
+
+  const dx = x2 - x1;
+  const dy = y2 - y1;
+  const dist = Math.hypot(dx, dy) || 1;
+  const pull = Math.min(130, Math.max(46, dist * 0.36));
+
+  const dir = (side: MindmapSide): [number, number] => {
+    if (side === 'top') return [0, -1];
+    if (side === 'right') return [1, 0];
+    if (side === 'bottom') return [0, 1];
+    return [-1, 0];
+  };
+
+  const [d1x, d1y] = dir(edge.fromSide);
+  const [d2x, d2y] = dir(edge.toSide);
+  const offset = edge.curveOffset ?? 0;
+  const nx = -dy / dist;
+  const ny = dx / dist;
+
+  const c1x = x1 + d1x * pull + nx * offset;
+  const c1y = y1 + d1y * pull + ny * offset;
+  const c2x = x2 + d2x * pull + nx * offset;
+  const c2y = y2 + d2y * pull + ny * offset;
+
+  const labelX = 0.125 * x1 + 0.375 * c1x + 0.375 * c2x + 0.125 * x2;
+  const labelY = 0.125 * y1 + 0.375 * c1y + 0.375 * c2y + 0.125 * y2;
+
+  return {
+    d: `M ${x1} ${y1} C ${c1x} ${c1y}, ${c2x} ${c2y}, ${x2} ${y2}`,
+    labelX,
+    labelY,
+  };
+}
+
+function wrapText(text: string, maxChars: number, maxLines: number): string[] {
+  const words = text.trim().split(/\s+/);
+  const lines: string[] = [];
+  let current = '';
+  for (const word of words) {
+    const candidate = current ? `${current} ${word}` : word;
+    if (candidate.length <= maxChars || !current) {
+      current = candidate;
+    } else {
+      lines.push(current);
+      current = word;
+      if (lines.length === maxLines - 1) break;
+    }
+  }
+  if (current && lines.length < maxLines) {
+    const usedWords = lines.join(' ').split(/\s+/).filter(Boolean).length;
+    const rest = words.slice(usedWords).join(' ');
+    lines.push(rest.length > maxChars + 2 ? `${rest.slice(0, maxChars - 1)}…` : rest);
+  }
+  return lines;
+}
+
+function truncateLine(text: string, maxChars: number): string {
+  return text.length > maxChars ? `${text.slice(0, maxChars - 1)}…` : text;
+}
+
+export default function PldcMindmapClient() {
+  const closureReport = useMemo(() => validateMindmapClosure(), []);
+  const moduleMap = useMemo(() => new Map(MINDMAP_MODULES.map((m) => [m.id, m])), []);
+  const nodeMap = useMemo(() => new Map(MINDMAP_NODES.map((n) => [n.id, n])), []);
+
+  const [selectedNodeId, setSelectedNodeId] = useState<string | null>('NhaNuoc');
+  const [activeModuleId, setActiveModuleId] = useState<string | null>(null);
+  const [viewMode, setViewMode] = useState<ViewMode>('all');
+  const [viewBox, setViewBox] = useState<ViewBoxState>(FULL_VIEWBOX);
+
+  const svgRef = useRef<SVGSVGElement>(null);
+  const dragRef = useRef<{
+    active: boolean;
+    startX: number;
+    startY: number;
+    origX: number;
+    origY: number;
+    moved: boolean;
+  }>({ active: false, startX: 0, startY: 0, origX: 0, origY: 0, moved: false });
+
+  const selectedClosure = useMemo(
+    () => (selectedNodeId ? getNodeClosure(selectedNodeId) : null),
+    [selectedNodeId],
+  );
+
+  const zoomPercent = Math.round((CANVAS.width / viewBox.w) * 100);
+
+  function clampViewBox(next: ViewBoxState): ViewBoxState {
+    const minW = 540;
+    const maxW = CANVAS.width * 1.15;
+    const w = Math.max(minW, Math.min(maxW, next.w));
+    const h = (w / CANVAS.width) * CANVAS.height;
+    const x = Math.max(-180, Math.min(CANVAS.width - w + 180, next.x));
+    const y = Math.max(-140, Math.min(CANVAS.height - h + 140, next.y));
+    return { x, y, w, h };
+  }
+
+  function zoomBy(factor: number) {
+    setViewBox((prev) => {
+      const nextW = prev.w * factor;
+      const nextH = (nextW / CANVAS.width) * CANVAS.height;
+      const cx = prev.x + prev.w / 2;
+      const cy = prev.y + prev.h / 2;
+      return clampViewBox({ x: cx - nextW / 2, y: cy - nextH / 2, w: nextW, h: nextH });
+    });
+  }
+
+  function focusModule(moduleId: string | null) {
+    setActiveModuleId(moduleId);
+    if (!moduleId) {
+      setViewBox(FULL_VIEWBOX);
+      return;
+    }
+    const mod = moduleMap.get(moduleId);
+    if (!mod) return;
+    const pad = 70;
+    const aspect = CANVAS.width / CANVAS.height;
+    let w = mod.w + pad * 2;
+    let h = mod.h + pad * 2;
+    if (w / h < aspect) w = h * aspect;
+    else h = w / aspect;
+    const cx = mod.x + mod.w / 2;
+    const cy = mod.y + mod.h / 2;
+    setViewBox(clampViewBox({ x: cx - w / 2, y: cy - h / 2, w, h }));
+  }
+
+  function selectNode(nodeId: string) {
+    setSelectedNodeId(nodeId);
+  }
+
+  function isNodeHighlighted(node: MindmapNode): boolean {
+    if (viewMode === 'core-loop') return Boolean(node.isCoreLoop);
+    if (viewMode === 'boundary') return node.visibility === 'public';
+    if (activeModuleId) return node.moduleId === activeModuleId;
+    if (selectedClosure) {
+      return (
+        node.id === selectedClosure.node.id ||
+        selectedClosure.neighborIds.includes(node.id)
+      );
+    }
+    return true;
+  }
+
+  function isEdgeHighlighted(edge: MindmapEdge): boolean {
+    if (viewMode === 'core-loop') return Boolean(edge.isCoreLoop);
+    if (viewMode === 'boundary') {
+      const fromNode = nodeMap.get(edge.from);
+      const toNode = nodeMap.get(edge.to);
+      return Boolean(fromNode && toNode && fromNode.moduleId !== toNode.moduleId);
+    }
+    if (activeModuleId) {
+      const fromNode = nodeMap.get(edge.from);
+      const toNode = nodeMap.get(edge.to);
+      return fromNode?.moduleId === activeModuleId || toNode?.moduleId === activeModuleId;
+    }
+    if (selectedNodeId) {
+      return edge.from === selectedNodeId || edge.to === selectedNodeId;
+    }
+    return Boolean(edge.isCoreLoop);
+  }
+
+  function handlePointerDown(e: React.PointerEvent<SVGSVGElement>) {
+    if (e.button !== 0) return;
+    if ((e.target as HTMLElement).closest('[data-node-card="true"]')) return;
+    dragRef.current = {
+      active: true,
+      startX: e.clientX,
+      startY: e.clientY,
+      origX: viewBox.x,
+      origY: viewBox.y,
+      moved: false,
+    };
+    e.currentTarget.setPointerCapture(e.pointerId);
+  }
+
+  function handlePointerMove(e: React.PointerEvent<SVGSVGElement>) {
+    if (!dragRef.current.active || !svgRef.current) return;
+    const rect = svgRef.current.getBoundingClientRect();
+    if (rect.width === 0 || rect.height === 0) return;
+    const dxPx = e.clientX - dragRef.current.startX;
+    const dyPx = e.clientY - dragRef.current.startY;
+    if (Math.abs(dxPx) > 4 || Math.abs(dyPx) > 4) dragRef.current.moved = true;
+    const scaleX = viewBox.w / rect.width;
+    const scaleY = viewBox.h / rect.height;
+    setViewBox((prev) =>
+      clampViewBox({
+        ...prev,
+        x: dragRef.current.origX - dxPx * scaleX,
+        y: dragRef.current.origY - dyPx * scaleY,
+      }),
+    );
+  }
+
+  function handlePointerUp(e: React.PointerEvent<SVGSVGElement>) {
+    if (!dragRef.current.active) return;
+    dragRef.current.active = false;
+    if (e.currentTarget.hasPointerCapture(e.pointerId)) {
+      e.currentTarget.releasePointerCapture(e.pointerId);
+    }
+  }
+
+  function handleWheel(e: React.WheelEvent<SVGSVGElement>) {
+    if (!e.ctrlKey && !e.metaKey) return;
+    e.preventDefault();
+    zoomBy(e.deltaY > 0 ? 1.12 : 0.89);
+  }
+
+  const selectedModule = selectedClosure?.module ?? null;
+
+  return (
+    <>
+      <header className="container header">
+        <Link className="brand" href="/?subject=pldc">
+          <div className="brand-mark" aria-hidden="true">U<span>.</span></div>
+          <div className="brand-name">Uni<span>Pháp luật đại cương · OOP Mind Map</span></div>
+        </Link>
+        <div className="header-right">
+          <span className="subject-badge">
+            <i className="dot" />
+            {closureReport.ok
+              ? `Closure hợp lệ · ${closureReport.stats.boundaryLeaks} rò rỉ biên`
+              : 'Kiểm tra closure'}
+          </span>
+          <Link className="button secondary" href="/?subject=pldc">
+            Luyện trắc nghiệm →
+          </Link>
+        </div>
+      </header>
+
+      <main className="container mindmap-shell">
+        <section className="mindmap-hero">
+          <div>
+            <p className="eyebrow">HƯỚNG ĐỐI TƯỢNG (OOP) &amp; BAO ĐÓNG (CLOSURE) CHẶT CHẼ</p>
+            <h1>Sơ đồ tư duy Pháp luật đại cương</h1>
+            <p className="muted mindmap-subtitle">
+              Mỗi chương là một miền bao đóng (<code>public</code> giao diện ngoài biên,{' '}
+              <code>internal</code> chi tiết đóng gói bên trong), kết nối thành vòng nhân quả
+              khép kín 5 miền theo đúng ngân hàng Phenikaa.
+            </p>
+          </div>
+          <div className="closure-summary-card">
+            <div className="closure-stat">
+              <strong>{closureReport.stats.nodeCount}</strong>
+              <span>Lớp OOP</span>
+            </div>
+            <div className="closure-stat">
+              <strong>{closureReport.stats.moduleCount}</strong>
+              <span>Miền đóng</span>
+            </div>
+            <div className="closure-stat">
+              <strong>{closureReport.stats.edgeCount}</strong>
+              <span>Quan hệ UML</span>
+            </div>
+            <div className="closure-stat">
+              <strong>{closureReport.stats.boundaryLeaks}</strong>
+              <span>Rò rỉ biên</span>
+            </div>
+          </div>
+        </section>
+
+        <section className="mindmap-toolbar card" aria-label="Điều khiển sơ đồ">
+          <div className="mindmap-filter-row">
+            <button
+              type="button"
+              className={`chapter-pill${viewMode === 'all' && !activeModuleId ? ' active' : ''}`}
+              onClick={() => {
+                setViewMode('all');
+                focusModule(null);
+              }}
+            >
+              Toàn bộ ({closureReport.stats.nodeCount})
+            </button>
+            <button
+              type="button"
+              className={`chapter-pill${viewMode === 'core-loop' ? ' active' : ''}`}
+              onClick={() => {
+                setViewMode('core-loop');
+                setActiveModuleId(null);
+                setViewBox(FULL_VIEWBOX);
+              }}
+            >
+              Vòng khép kín cốt lõi (6)
+            </button>
+            <button
+              type="button"
+              className={`chapter-pill${viewMode === 'boundary' ? ' active' : ''}`}
+              onClick={() => {
+                setViewMode('boundary');
+                setActiveModuleId(null);
+                setViewBox(FULL_VIEWBOX);
+              }}
+            >
+              Biên giao tiếp công khai ({closureReport.stats.publicCount})
+            </button>
+            {MINDMAP_MODULES.map((mod) => (
+              <button
+                key={mod.id}
+                type="button"
+                className={`chapter-pill${activeModuleId === mod.id ? ' active' : ''}`}
+                onClick={() => {
+                  setViewMode('all');
+                  focusModule(activeModuleId === mod.id ? null : mod.id);
+                }}
+              >
+                {mod.shortLabel}
+              </button>
+            ))}
+          </div>
+
+          <div className="mindmap-zoom-row">
+            <label className="sr-only" htmlFor="mindmap-jump">Chọn nhanh lớp OOP</label>
+            <select
+              id="mindmap-jump"
+              className="mindmap-select"
+              value={selectedNodeId ?? ''}
+              onChange={(e) => {
+                const id = e.target.value;
+                if (id) {
+                  setViewMode('all');
+                  setActiveModuleId(null);
+                  selectNode(id);
+                }
+              }}
+            >
+              <option value="">Chọn nhanh lớp khái niệm…</option>
+              {MINDMAP_NODES.map((node) => (
+                <option key={node.id} value={node.id}>
+                  {node.name} ({node.codeName})
+                </option>
+              ))}
+            </select>
+
+            <div className="zoom-controls">
+              <button type="button" className="zoom-btn" onClick={() => zoomBy(1.18)} aria-label="Thu nhỏ">
+                −
+              </button>
+              <span className="zoom-label">{zoomPercent}%</span>
+              <button type="button" className="zoom-btn" onClick={() => zoomBy(0.84)} aria-label="Phóng to">
+                +
+              </button>
+              <button
+                type="button"
+                className="zoom-btn zoom-reset"
+                onClick={() => {
+                  setActiveModuleId(null);
+                  setViewBox(FULL_VIEWBOX);
+                }}
+              >
+                Vừa khung
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <section className="mindmap-workspace">
+          <div className="card mindmap-stage">
+            <svg
+              ref={svgRef}
+              className="mindmap-svg"
+              viewBox={`${viewBox.x} ${viewBox.y} ${viewBox.w} ${viewBox.h}`}
+              role="img"
+              aria-label="Sơ đồ tư duy hướng đối tượng môn Pháp luật đại cương gồm 5 miền bao đóng và 21 lớp khái niệm"
+              onPointerDown={handlePointerDown}
+              onPointerMove={handlePointerMove}
+              onPointerUp={handlePointerUp}
+              onPointerCancel={handlePointerUp}
+              onWheel={handleWheel}
+            >
+              <defs>
+                <filter id="node-shadow" x="-8%" y="-8%" width="116%" height="120%">
+                  <feDropShadow dx="0" dy="6" stdDeviation="6" floodColor="#182f27" floodOpacity="0.14" />
+                </filter>
+
+                {/* Filled arrow: association */}
+                <marker id="arrow-muted" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+                  <path d="M 1 2 L 10 6 L 1 10 z" fill="#718076" />
+                </marker>
+                <marker id="arrow-active" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+                  <path d="M 1 2 L 10 6 L 1 10 z" fill="#174b37" />
+                </marker>
+
+                {/* Open arrow: dependency */}
+                <marker id="dep-muted" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+                  <path d="M 2 2 L 10 6 L 2 10" fill="none" stroke="#718076" strokeWidth="1.8" />
+                </marker>
+                <marker id="dep-active" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+                  <path d="M 2 2 L 10 6 L 2 10" fill="none" stroke="#8f2d34" strokeWidth="2" />
+                </marker>
+
+                {/* Hollow triangle: inheritance */}
+                <marker id="inh-muted" viewBox="0 0 14 14" refX="12" refY="7" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+                  <path d="M 2 2 L 12 7 L 2 12 z" fill="#fffefa" stroke="#718076" strokeWidth="1.8" />
+                </marker>
+                <marker id="inh-active" viewBox="0 0 14 14" refX="12" refY="7" markerWidth="11" markerHeight="11" orient="auto-start-reverse">
+                  <path d="M 2 2 L 12 7 L 2 12 z" fill="#fffefa" stroke="#1f5c6b" strokeWidth="2" />
+                </marker>
+
+                {/* Filled diamond: composition (start) */}
+                <marker id="comp-muted" viewBox="0 0 16 12" refX="2" refY="6" markerWidth="11" markerHeight="9" orient="auto">
+                  <path d="M 1 6 L 7 2 L 14 6 L 7 10 z" fill="#718076" />
+                </marker>
+                <marker id="comp-active" viewBox="0 0 16 12" refX="2" refY="6" markerWidth="12" markerHeight="10" orient="auto">
+                  <path d="M 1 6 L 7 2 L 14 6 L 7 10 z" fill="#174b37" />
+                </marker>
+
+                {/* Hollow diamond: aggregation (start) */}
+                <marker id="agg-muted" viewBox="0 0 16 12" refX="2" refY="6" markerWidth="11" markerHeight="9" orient="auto">
+                  <path d="M 1 6 L 7 2 L 14 6 L 7 10 z" fill="#fffefa" stroke="#718076" strokeWidth="1.6" />
+                </marker>
+                <marker id="agg-active" viewBox="0 0 16 12" refX="2" refY="6" markerWidth="12" markerHeight="10" orient="auto">
+                  <path d="M 1 6 L 7 2 L 14 6 L 7 10 z" fill="#fffefa" stroke="#174b37" strokeWidth="1.8" />
+                </marker>
+              </defs>
+
+              <rect x={0} y={0} width={CANVAS.width} height={CANVAS.height} fill="#f9f7f0" />
+
+              {/* LAYER 1: 5 MODULE CLOSURE HULLS */}
+              {MINDMAP_MODULES.map((mod) => {
+                const dim = activeModuleId !== null && activeModuleId !== mod.id;
+                return (
+                  <g key={mod.id} opacity={dim ? 0.32 : 1}>
+                    <rect
+                      x={mod.x}
+                      y={mod.y}
+                      width={mod.w}
+                      height={mod.h}
+                      rx={18}
+                      fill={mod.tint}
+                      stroke={mod.color}
+                      strokeWidth={activeModuleId === mod.id ? 2.8 : 1.8}
+                      strokeDasharray="8 6"
+                    />
+                    <g
+                      style={{ cursor: 'pointer' }}
+                      onClick={() => {
+                        setViewMode('all');
+                        focusModule(activeModuleId === mod.id ? null : mod.id);
+                      }}
+                    >
+                      <rect
+                        x={mod.x + 14}
+                        y={mod.y + 10}
+                        width={276}
+                        height={28}
+                        rx={8}
+                        fill={mod.color}
+                      />
+                      <text
+                        x={mod.x + 26}
+                        y={mod.y + 29}
+                        fill="#ffffff"
+                        fontSize={13}
+                        fontWeight={700}
+                      >
+                        {mod.label}
+                      </text>
+                    </g>
+                  </g>
+                );
+              })}
+
+              {/* LAYER 2: TYPED UML EDGES */}
+              {MINDMAP_EDGES.map((edge) => {
+                const { d, labelX, labelY } = buildEdgeGeometry(edge, nodeMap);
+                const highlighted = isEdgeHighlighted(edge);
+                const active = highlighted;
+                const strokeColor = !active
+                  ? '#9aa89e'
+                  : edge.kind === 'dependency'
+                    ? '#8f2d34'
+                    : edge.kind === 'inheritance'
+                      ? '#1f5c6b'
+                      : '#174b37';
+
+                const markerEnd =
+                  edge.kind === 'dependency'
+                    ? `url(#dep-${active ? 'active' : 'muted'})`
+                    : edge.kind === 'inheritance'
+                      ? `url(#inh-${active ? 'active' : 'muted'})`
+                      : edge.kind === 'association'
+                        ? `url(#arrow-${active ? 'active' : 'muted'})`
+                        : undefined;
+
+                const markerStart =
+                  edge.kind === 'composition'
+                    ? `url(#comp-${active ? 'active' : 'muted'})`
+                    : edge.kind === 'aggregation'
+                      ? `url(#agg-${active ? 'active' : 'muted'})`
+                      : undefined;
+
+                const showLabel =
+                  active &&
+                  (viewMode === 'core-loop' ||
+                    viewMode === 'boundary' ||
+                    selectedNodeId === edge.from ||
+                    selectedNodeId === edge.to ||
+                    edge.isCoreLoop);
+
+                return (
+                  <g key={edge.id} opacity={active ? 1 : 0.28}>
+                    <path
+                      d={d}
+                      fill="none"
+                      stroke={strokeColor}
+                      strokeWidth={active ? (edge.isCoreLoop ? 3 : 2.3) : 1.5}
+                      strokeDasharray={edge.kind === 'dependency' ? '6 5' : undefined}
+                      markerEnd={markerEnd}
+                      markerStart={markerStart}
+                    />
+                    {showLabel && (
+                      <g transform={`translate(${labelX}, ${labelY})`}>
+                        <rect
+                          x={-Math.min(104, edge.label.length * 3.7 + 14)}
+                          y={-12}
+                          width={Math.min(208, edge.label.length * 7.4 + 28)}
+                          height={22}
+                          rx={11}
+                          fill="#fffefa"
+                          stroke={strokeColor}
+                          strokeWidth={1.2}
+                        />
+                        <text
+                          x={0}
+                          y={3}
+                          textAnchor="middle"
+                          fontSize={11}
+                          fontWeight={600}
+                          fill={strokeColor}
+                        >
+                          {edge.label}
+                        </text>
+                      </g>
+                    )}
+                  </g>
+                );
+              })}
+
+              {/* LAYER 3: 21 OOP CLASS CARDS */}
+              {MINDMAP_NODES.map((node) => {
+                const mod = moduleMap.get(node.moduleId);
+                const color = mod?.color ?? '#174b37';
+                const isSelected = selectedNodeId === node.id;
+                const highlighted = isNodeHighlighted(node);
+                const isPublic = node.visibility === 'public';
+                const titleLines = wrapText(node.name, Math.max(16, Math.floor((node.w - 32) / 9)), 2);
+                const headerH = titleLines.length > 1 ? 66 : 52;
+                const attrTop = headerH + 14;
+                const maxAttrs = Math.min(3, node.attributes.length);
+                const methodTop = attrTop + maxAttrs * 18 + 14;
+                const maxLineChars = Math.max(22, Math.floor((node.w - 28) / 7));
+
+                return (
+                  <g
+                    key={node.id}
+                    data-node-card="true"
+                    role="button"
+                    tabIndex={0}
+                    aria-label={`${node.name} (${node.visibility})`}
+                    aria-pressed={isSelected}
+                    opacity={highlighted ? 1 : 0.25}
+                    style={{ cursor: 'pointer' }}
+                    filter={isSelected ? 'url(#node-shadow)' : undefined}
+                    onClick={() => selectNode(node.id)}
+                    onKeyDown={(e) => {
+                      if (e.key === 'Enter' || e.key === ' ') {
+                        e.preventDefault();
+                        selectNode(node.id);
+                      }
+                    }}
+                  >
+                    <rect
+                      x={node.x}
+                      y={node.y}
+                      width={node.w}
+                      height={node.h}
+                      rx={12}
+                      fill="#fffefa"
+                      stroke={isSelected ? '#a66b23' : color}
+                      strokeWidth={isSelected ? 3.2 : isPublic ? 2 : 1.4}
+                      strokeDasharray={isPublic ? undefined : '5 3'}
+                    />
+
+                    {/* Header compartment */}
+                    <rect
+                      x={node.x}
+                      y={node.y}
+                      width={node.w}
+                      height={headerH}
+                      rx={12}
+                      fill={isPublic ? color : mod?.tint ?? '#eef5f0'}
+                    />
+                    <rect
+                      x={node.x}
+                      y={node.y + headerH - 12}
+                      width={node.w}
+                      height={12}
+                      fill={isPublic ? color : mod?.tint ?? '#eef5f0'}
+                    />
+                    <line
+                      x1={node.x}
+                      y1={node.y + headerH}
+                      x2={node.x + node.w}
+                      y2={node.y + headerH}
+                      stroke={color}
+                      strokeWidth={1.2}
+                    />
+
+                    <text
+                      x={node.x + 12}
+                      y={node.y + 18}
+                      fontSize={10.5}
+                      fontWeight={600}
+                      fill={isPublic ? '#d8e8bd' : color}
+                    >
+                      {`«${node.stereotype}»`}
+                    </text>
+
+                    {/* Visibility badge */}
+                    <rect
+                      x={node.x + node.w - 66}
+                      y={node.y + 7}
+                      width={54}
+                      height={16}
+                      rx={8}
+                      fill={isPublic ? 'rgba(255,255,255,0.2)' : '#ffffff'}
+                      stroke={isPublic ? 'rgba(255,255,255,0.4)' : color}
+                      strokeWidth={0.9}
+                    />
+                    <text
+                      x={node.x + node.w - 39}
+                      y={node.y + 18.5}
+                      textAnchor="middle"
+                      fontSize={9.5}
+                      fontWeight={700}
+                      fill={isPublic ? '#ffffff' : color}
+                    >
+                      {node.visibility}
+                    </text>
+
+                    {titleLines.map((line, i) => (
+                      <text
+                        key={i}
+                        x={node.x + 12}
+                        y={node.y + 38 + i * 18}
+                        fontSize={14.5}
+                        fontWeight={700}
+                        fill={isPublic ? '#ffffff' : '#182f27'}
+                      >
+                        {line}
+                      </text>
+                    ))}
+
+                    {/* Attributes compartment */}
+                    {node.attributes.slice(0, maxAttrs).map((attr, idx) => (
+                      <text
+                        key={attr.name}
+                        x={node.x + 12}
+                        y={node.y + attrTop + idx * 18}
+                        fontSize={11.5}
+                        fontFamily="ui-monospace, SFMono-Regular, Consolas, monospace"
+                        fill="#223f36"
+                      >
+                        {truncateLine(`${attr.visibility} ${attr.name}: ${attr.type}`, maxLineChars)}
+                      </text>
+                    ))}
+
+                    {/* Divider between attributes and methods */}
+                    <line
+                      x1={node.x + 10}
+                      y1={node.y + methodTop - 12}
+                      x2={node.x + node.w - 10}
+                      y2={node.y + methodTop - 12}
+                      stroke="#dce4d8"
+                      strokeWidth={1}
+                    />
+
+                    {/* Methods compartment */}
+                    {node.methods.slice(0, 2).map((method, idx) => (
+                      <text
+                        key={method.signature}
+                        x={node.x + 12}
+                        y={node.y + methodTop + 4 + idx * 18}
+                        fontSize={11.5}
+                        fontFamily="ui-monospace, SFMono-Regular, Consolas, monospace"
+                        fill={color}
+                      >
+                        {truncateLine(`${method.visibility} ${method.signature}`, maxLineChars)}
+                      </text>
+                    ))}
+                  </g>
+                );
+              })}
+            </svg>
+          </div>
+
+          <aside className="card mindmap-inspector" aria-live="polite">
+            {selectedClosure ? (
+              <>
+                <div className="inspector-head">
+                  <div className="inspector-badges">
+                    {selectedModule && (
+                      <span
+                        className="uml-chip"
+                        style={{ backgroundColor: selectedModule.tint, color: selectedModule.color, borderColor: selectedModule.color }}
+                      >
+                        {selectedModule.label}
+                      </span>
+                    )}
+                    <span className={`uml-chip ${selectedClosure.node.visibility === 'public' ? 'is-public' : 'is-internal'}`}>
+                      {selectedClosure.node.visibility} · «{selectedClosure.node.stereotype}»
+                    </span>
+                  </div>
+                  <h2>{selectedClosure.node.name}</h2>
+                  <p className="inspector-codename">class {selectedClosure.node.codeName}</p>
+                  <p className="inspector-summary">{selectedClosure.node.summary}</p>
+                </div>
+
+                <div className="inspector-section">
+                  <h3>Thuộc tính đóng gói ({selectedClosure.node.attributes.length})</h3>
+                  <ul className="inspector-list">
+                    {selectedClosure.node.attributes.map((attr) => (
+                      <li key={attr.name}>
+                        <div className="inspector-sig">
+                          <code>{attr.visibility} {attr.name}:</code>{' '}
+                          {attr.refNodeId ? (
+                            <button
+                              type="button"
+                              className="inline-node-link"
+                              onClick={() => selectNode(attr.refNodeId!)}
+                            >
+                              {attr.type}
+                            </button>
+                          ) : (
+                            <code>{attr.type}</code>
+                          )}
+                        </div>
+                        <p>{attr.note}</p>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+
+                <div className="inspector-section">
+                  <h3>Phương thức hành vi ({selectedClosure.node.methods.length})</h3>
+                  <ul className="inspector-list">
+                    {selectedClosure.node.methods.map((method) => (
+                      <li key={method.signature}>
+                        <div className="inspector-sig">
+                          <code>{method.visibility} {method.signature}</code>
+                        </div>
+                        <p>{method.effect}</p>
+                        {method.refNodeIds && method.refNodeIds.length > 0 && (
+                          <div className="inspector-ref-row">
+                            {method.refNodeIds.map((refId) => (
+                              <button
+                                key={refId}
+                                type="button"
+                                className="inline-node-link"
+                                onClick={() => selectNode(refId)}
+                              >
+                                → {nodeMap.get(refId)?.name ?? refId}
+                              </button>
+                            ))}
+                          </div>
+                        )}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+
+                <div className="inspector-section">
+                  <h3>Bất biến khép kín (Invariants)</h3>
+                  <ul className="inspector-invariants">
+                    {selectedClosure.node.invariants.map((inv, idx) => (
+                      <li key={idx}>{inv}</li>
+                    ))}
+                  </ul>
+                </div>
+
+                <div className="inspector-section">
+                  <h3>Biên liên kết ({selectedClosure.incoming.length} vào · {selectedClosure.outgoing.length} ra)</h3>
+                  <div className="closure-links">
+                    {selectedClosure.incoming.map((edge) => (
+                      <button
+                        key={edge.id}
+                        type="button"
+                        className="closure-edge-btn"
+                        onClick={() => selectNode(edge.from)}
+                        title={edge.explanation}
+                      >
+                        <small>{EDGE_KIND_LABELS[edge.kind]}</small>
+                        <strong>{nodeMap.get(edge.from)?.name ?? edge.from}</strong>
+                        <span>→ {edge.label}</span>
+                      </button>
+                    ))}
+                    {selectedClosure.outgoing.map((edge) => (
+                      <button
+                        key={edge.id}
+                        type="button"
+                        className="closure-edge-btn"
+                        onClick={() => selectNode(edge.to)}
+                        title={edge.explanation}
+                      >
+                        <small>{EDGE_KIND_LABELS[edge.kind]}</small>
+                        <span>{edge.label} →</span>
+                        <strong>{nodeMap.get(edge.to)?.name ?? edge.to}</strong>
+                      </button>
+                    ))}
+                  </div>
+                </div>
+
+                {selectedModule && (
+                  <div className="inspector-footer">
+                    <Link
+                      className="button primary full"
+                      href={`/?subject=pldc&chapter=${selectedModule.quizChapterId}`}
+                    >
+                      Luyện trắc nghiệm chương này →
+                    </Link>
+                  </div>
+                )}
+              </>
+            ) : (
+              <div className="inspector-head">
+                <h2>Vòng nhân quả khép kín 5 miền</h2>
+                <p className="inspector-summary">
+                  Chọn một lớp trên sơ đồ SVG để xem thuộc tính, phương thức, bất biến và các liên kết đóng kín của lớp đó.
+                </p>
+                <div className="closure-links">
+                  {CORE_LOOP_IDS.map((id) => (
+                    <button
+                      key={id}
+                      type="button"
+                      className="closure-edge-btn"
+                      onClick={() => selectNode(id)}
+                    >
+                      <strong>{nodeMap.get(id)?.name ?? id}</strong>
+                      <span>class {id}</span>
+                    </button>
+                  ))}
+                </div>
+              </div>
+            )}
+          </aside>
+        </section>
+
+        <section className="card mindmap-legend" aria-label="Chú giải ký hiệu hướng đối tượng">
+          <span><strong>◆ Hợp thành (Composition):</strong> Vòng đời phụ thuộc chặt vào lớp cha</span>
+          <span><strong>◇ Tập hợp (Aggregation):</strong> Cấu thành từ các đơn vị độc lập</span>
+          <span><strong>▷ Kế thừa (Inheritance):</strong> Chuyên biệt hóa từ lớp trừu tượng/cha</span>
+          <span><strong>→ Liên kết (Association):</strong> Quan hệ tác động trực tiếp</span>
+          <span><strong>⇢ Phụ thuộc (Dependency):</strong> Kích hoạt hoặc điều kiện tham chiếu</span>
+          <span><strong>public / internal:</strong> Chỉ lớp <code>public</code> mới giao tiếp qua biên miền</span>
+        </section>
+      </main>
+    </>
+  );
+}

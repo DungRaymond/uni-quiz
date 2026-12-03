@@ -55,6 +55,13 @@ try {
   assert.equal(sampleCachedQuestions(cachedPldc).length, 40);
   assert.equal((await fetch(base + '/api/quiz/bank?subject=invalid')).status, 400);
 
+  const mindmapResponse = await fetch(base + '/pldc/mindmap');
+  assert.equal(mindmapResponse.status, 200);
+  const mindmapHtml = await mindmapResponse.text();
+  assert.ok(mindmapHtml.includes('Sơ đồ tư duy'));
+  assert.ok(mindmapHtml.includes('<svg'));
+  assert.ok(mindmapHtml.includes('Nhà nước'));
+
   assert.ok(!html.includes(bank[0].explanation), 'SSR must not expose cached bank contents.');
   assert.ok(!html.includes(pldcPayload.questions[0].prompt), 'SSR must not expose PLDC questions.');
   assert.equal((await fetch(base + '/api/quiz', { method: 'POST' })).status, 404);
