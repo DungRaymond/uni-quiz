@@ -13,6 +13,8 @@ import {
   type MindmapEdgeKind,
   type MindmapNode,
   type MindmapSide,
+  type MindmapStereotype,
+  type MindmapVisibility,
 } from '../../../lib/pldc-mindmap.mjs';
 
 type ViewMode = 'all' | 'core-loop' | 'boundary';
@@ -32,6 +34,19 @@ const EDGE_KIND_LABELS: Record<MindmapEdgeKind, string> = {
   inheritance: 'Kế thừa (▷)',
   association: 'Liên kết (→)',
   dependency: 'Phụ thuộc (⇢)',
+};
+
+const STEREOTYPE_LABELS: Record<MindmapStereotype, string> = {
+  Class: 'Lớp đối tượng',
+  Abstract: 'Lớp trừu tượng',
+  Component: 'Thành phần',
+  Enum: 'Phân loại',
+  Event: 'Sự kiện',
+};
+
+const VISIBILITY_LABELS: Record<MindmapVisibility, string> = {
+  public: 'Công khai',
+  internal: 'Nội bộ',
 };
 
 const CORE_LOOP_IDS = [
@@ -294,14 +309,14 @@ export default function PldcMindmapClient() {
       <header className="container header">
         <Link className="brand" href="/?subject=pldc">
           <div className="brand-mark" aria-hidden="true">U<span>.</span></div>
-          <div className="brand-name">Uni<span>Pháp luật đại cương · OOP Mind Map</span></div>
+          <div className="brand-name">Uni<span>Pháp luật đại cương · Sơ đồ tư duy</span></div>
         </Link>
         <div className="header-right">
           <span className="subject-badge">
             <i className="dot" />
             {closureReport.ok
-              ? `Closure hợp lệ · ${closureReport.stats.boundaryLeaks} rò rỉ biên`
-              : 'Kiểm tra closure'}
+              ? `Bao đóng hợp lệ · ${closureReport.stats.boundaryLeaks} rò rỉ biên`
+              : 'Kiểm tra bao đóng'}
           </span>
           <Link className="button secondary" href="/?subject=pldc">
             Luyện trắc nghiệm →
@@ -312,26 +327,26 @@ export default function PldcMindmapClient() {
       <main className="container mindmap-shell">
         <section className="mindmap-hero">
           <div>
-            <p className="eyebrow">HƯỚNG ĐỐI TƯỢNG (OOP) &amp; BAO ĐÓNG (CLOSURE) CHẶT CHẼ</p>
+            <p className="eyebrow">PHƯƠNG PHÁP HƯỚNG ĐỐI TƯỢNG &amp; BAO ĐÓNG CHẶT CHẼ</p>
             <h1>Sơ đồ tư duy Pháp luật đại cương</h1>
             <p className="muted mindmap-subtitle">
-              Mỗi chương là một miền bao đóng (<code>public</code> giao diện ngoài biên,{' '}
-              <code>internal</code> chi tiết đóng gói bên trong), kết nối thành vòng nhân quả
+              Mỗi chương là một miền bao đóng (<code>Công khai</code> giao diện ngoài biên,{' '}
+              <code>Nội bộ</code> chi tiết đóng gói bên trong), kết nối thành vòng nhân quả
               khép kín 5 miền theo đúng ngân hàng Phenikaa.
             </p>
           </div>
           <div className="closure-summary-card">
             <div className="closure-stat">
               <strong>{closureReport.stats.nodeCount}</strong>
-              <span>Lớp OOP</span>
+              <span>Lớp khái niệm</span>
             </div>
             <div className="closure-stat">
               <strong>{closureReport.stats.moduleCount}</strong>
-              <span>Miền đóng</span>
+              <span>Miền bao đóng</span>
             </div>
             <div className="closure-stat">
               <strong>{closureReport.stats.edgeCount}</strong>
-              <span>Quan hệ UML</span>
+              <span>Quan hệ liên kết</span>
             </div>
             <div className="closure-stat">
               <strong>{closureReport.stats.boundaryLeaks}</strong>
@@ -390,7 +405,7 @@ export default function PldcMindmapClient() {
           </div>
 
           <div className="mindmap-zoom-row">
-            <label className="sr-only" htmlFor="mindmap-jump">Chọn nhanh lớp OOP</label>
+            <label className="sr-only" htmlFor="mindmap-jump">Chọn nhanh lớp khái niệm</label>
             <select
               id="mindmap-jump"
               className="mindmap-select"
@@ -407,7 +422,7 @@ export default function PldcMindmapClient() {
               <option value="">Chọn nhanh lớp khái niệm…</option>
               {MINDMAP_NODES.map((node) => (
                 <option key={node.id} value={node.id}>
-                  {node.name} ({node.codeName})
+                  {node.name}
                 </option>
               ))}
             </select>
@@ -629,7 +644,7 @@ export default function PldcMindmapClient() {
                 const attrTop = headerH + 14;
                 const maxAttrs = Math.min(3, node.attributes.length);
                 const methodTop = attrTop + maxAttrs * 18 + 14;
-                const maxLineChars = Math.max(22, Math.floor((node.w - 28) / 7));
+                const maxLineChars = Math.max(24, Math.floor((node.w - 28) / 6.3));
 
                 return (
                   <g
@@ -637,7 +652,7 @@ export default function PldcMindmapClient() {
                     data-node-card="true"
                     role="button"
                     tabIndex={0}
-                    aria-label={`${node.name} (${node.visibility})`}
+                    aria-label={`${node.name} (${VISIBILITY_LABELS[node.visibility]})`}
                     aria-pressed={isSelected}
                     opacity={highlighted ? 1 : 0.25}
                     style={{ cursor: 'pointer' }}
@@ -694,14 +709,14 @@ export default function PldcMindmapClient() {
                       fontWeight={600}
                       fill={isPublic ? '#d8e8bd' : color}
                     >
-                      {`«${node.stereotype}»`}
+                      {`«${STEREOTYPE_LABELS[node.stereotype]}»`}
                     </text>
 
                     {/* Visibility badge */}
                     <rect
-                      x={node.x + node.w - 66}
+                      x={node.x + node.w - 82}
                       y={node.y + 7}
-                      width={54}
+                      width={70}
                       height={16}
                       rx={8}
                       fill={isPublic ? 'rgba(255,255,255,0.2)' : '#ffffff'}
@@ -709,14 +724,14 @@ export default function PldcMindmapClient() {
                       strokeWidth={0.9}
                     />
                     <text
-                      x={node.x + node.w - 39}
+                      x={node.x + node.w - 47}
                       y={node.y + 18.5}
                       textAnchor="middle"
                       fontSize={9.5}
                       fontWeight={700}
                       fill={isPublic ? '#ffffff' : color}
                     >
-                      {node.visibility}
+                      {VISIBILITY_LABELS[node.visibility]}
                     </text>
 
                     {titleLines.map((line, i) => (
@@ -739,7 +754,7 @@ export default function PldcMindmapClient() {
                         x={node.x + 12}
                         y={node.y + attrTop + idx * 18}
                         fontSize={11.5}
-                        fontFamily="ui-monospace, SFMono-Regular, Consolas, monospace"
+                        fontFamily="'Be Vietnam Pro', Arial, sans-serif"
                         fill="#223f36"
                       >
                         {truncateLine(`${attr.visibility} ${attr.name}: ${attr.type}`, maxLineChars)}
@@ -763,7 +778,8 @@ export default function PldcMindmapClient() {
                         x={node.x + 12}
                         y={node.y + methodTop + 4 + idx * 18}
                         fontSize={11.5}
-                        fontFamily="ui-monospace, SFMono-Regular, Consolas, monospace"
+                        fontFamily="'Be Vietnam Pro', Arial, sans-serif"
+                        fontWeight={500}
                         fill={color}
                       >
                         {truncateLine(`${method.visibility} ${method.signature}`, maxLineChars)}
@@ -789,11 +805,15 @@ export default function PldcMindmapClient() {
                       </span>
                     )}
                     <span className={`uml-chip ${selectedClosure.node.visibility === 'public' ? 'is-public' : 'is-internal'}`}>
-                      {selectedClosure.node.visibility} · «{selectedClosure.node.stereotype}»
+                      {VISIBILITY_LABELS[selectedClosure.node.visibility]} · «{STEREOTYPE_LABELS[selectedClosure.node.stereotype]}»
                     </span>
                   </div>
                   <h2>{selectedClosure.node.name}</h2>
-                  <p className="inspector-codename">class {selectedClosure.node.codeName}</p>
+                  <p className="inspector-codename">
+                    {selectedClosure.node.visibility === 'public'
+                      ? 'Phạm vi: Công khai ngoài biên miền'
+                      : 'Phạm vi: Đóng gói nội bộ trong miền'}
+                  </p>
                   <p className="inspector-summary">{selectedClosure.node.summary}</p>
                 </div>
 
@@ -851,7 +871,7 @@ export default function PldcMindmapClient() {
                 </div>
 
                 <div className="inspector-section">
-                  <h3>Bất biến khép kín (Invariants)</h3>
+                  <h3>Quy tắc bất biến khép kín</h3>
                   <ul className="inspector-invariants">
                     {selectedClosure.node.invariants.map((inv, idx) => (
                       <li key={idx}>{inv}</li>
@@ -906,20 +926,24 @@ export default function PldcMindmapClient() {
               <div className="inspector-head">
                 <h2>Vòng nhân quả khép kín 5 miền</h2>
                 <p className="inspector-summary">
-                  Chọn một lớp trên sơ đồ SVG để xem thuộc tính, phương thức, bất biến và các liên kết đóng kín của lớp đó.
+                  Chọn một lớp trên sơ đồ để xem thuộc tính, phương thức, quy tắc bất biến và các liên kết đóng kín của lớp đó.
                 </p>
                 <div className="closure-links">
-                  {CORE_LOOP_IDS.map((id) => (
-                    <button
-                      key={id}
-                      type="button"
-                      className="closure-edge-btn"
-                      onClick={() => selectNode(id)}
-                    >
-                      <strong>{nodeMap.get(id)?.name ?? id}</strong>
-                      <span>class {id}</span>
-                    </button>
-                  ))}
+                  {CORE_LOOP_IDS.map((id) => {
+                    const node = nodeMap.get(id);
+                    const mod = node ? moduleMap.get(node.moduleId) : null;
+                    return (
+                      <button
+                        key={id}
+                        type="button"
+                        className="closure-edge-btn"
+                        onClick={() => selectNode(id)}
+                      >
+                        <strong>{node?.name ?? id}</strong>
+                        <span>{mod?.label ?? ''}</span>
+                      </button>
+                    );
+                  })}
                 </div>
               </div>
             )}
@@ -927,12 +951,12 @@ export default function PldcMindmapClient() {
         </section>
 
         <section className="card mindmap-legend" aria-label="Chú giải ký hiệu hướng đối tượng">
-          <span><strong>◆ Hợp thành (Composition):</strong> Vòng đời phụ thuộc chặt vào lớp cha</span>
-          <span><strong>◇ Tập hợp (Aggregation):</strong> Cấu thành từ các đơn vị độc lập</span>
-          <span><strong>▷ Kế thừa (Inheritance):</strong> Chuyên biệt hóa từ lớp trừu tượng/cha</span>
-          <span><strong>→ Liên kết (Association):</strong> Quan hệ tác động trực tiếp</span>
-          <span><strong>⇢ Phụ thuộc (Dependency):</strong> Kích hoạt hoặc điều kiện tham chiếu</span>
-          <span><strong>public / internal:</strong> Chỉ lớp <code>public</code> mới giao tiếp qua biên miền</span>
+          <span><strong>◆ Hợp thành:</strong> Vòng đời phụ thuộc chặt vào lớp cha</span>
+          <span><strong>◇ Tập hợp:</strong> Cấu thành từ các đơn vị độc lập</span>
+          <span><strong>▷ Kế thừa:</strong> Chuyên biệt hóa từ lớp trừu tượng hoặc lớp cha</span>
+          <span><strong>→ Liên kết:</strong> Quan hệ tác động trực tiếp</span>
+          <span><strong>⇢ Phụ thuộc:</strong> Kích hoạt hoặc điều kiện tham chiếu</span>
+          <span><strong>Công khai / Nội bộ:</strong> Chỉ lớp <code>Công khai</code> mới được giao tiếp qua biên miền</span>
         </section>
       </main>
     </>

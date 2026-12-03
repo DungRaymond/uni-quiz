@@ -51,12 +51,13 @@ test('PLDC OOP mind map prose contains zero abbreviations', () => {
     const texts = [
       node.name,
       node.summary,
-      ...node.attributes.map((a) => a.note),
-      ...node.methods.map((m) => m.effect),
+      ...node.attributes.flatMap((a) => [a.name, a.type, a.note]),
+      ...node.methods.flatMap((m) => [m.signature, m.effect]),
       ...node.invariants,
     ];
     for (const text of texts) {
       assert.equal(abbrRe.test(text), false, `Abbreviation in ${node.id}: ${text}`);
+      assert.equal(/\b[A-Z]{2,}_[A-Z0-9_]+\b/.test(text), false, `Unlocalized SNAKE_CASE in ${node.id}: ${text}`);
     }
   }
 

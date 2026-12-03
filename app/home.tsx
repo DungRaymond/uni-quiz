@@ -93,7 +93,7 @@ export default function Home({
       </button>
       {selectedSubject === 'pldc' && (
         <Link className="button secondary" href="/pldc/mindmap">
-          Sơ đồ tư duy OOP
+          Sơ đồ tư duy hướng đối tượng
         </Link>
       )}
     </div>
