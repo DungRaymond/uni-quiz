@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import { useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import {
   CANVAS,
   MINDMAP_EDGES,
@@ -164,8 +164,12 @@ export default function PldcMindmapClient() {
   const [activeModuleId, setActiveModuleId] = useState<string | null>(null);
   const [viewMode, setViewMode] = useState<ViewMode>('all');
   const [viewBox, setViewBox] = useState<ViewBoxState>(FULL_VIEWBOX);
+  const [isFullscreen, setIsFullscreen] = useState(false);
+  const [showFsDrawer, setShowFsDrawer] = useState(false);
 
   const svgRef = useRef<SVGSVGElement>(null);
+  const stageRef = useRef<HTMLDivElement>(null);
+  const usedNativeFsRef = useRef(false);
   const dragRef = useRef<{
     active: boolean;
     startX: number;
@@ -174,6 +178,61 @@ export default function PldcMindmapClient() {
     origY: number;
     moved: boolean;
   }>({ active: false, startX: 0, startY: 0, origX: 0, origY: 0, moved: false });
+
+  useEffect(() => {
+    const onFullscreenChange = () => {
+      if (!document.fullscreenElement && usedNativeFsRef.current) {
+        usedNativeFsRef.current = false;
+        setIsFullscreen(false);
+        setShowFsDrawer(false);
+      } else if (document.fullscreenElement) {
+        usedNativeFsRef.current = true;
+      }
+    };
+    document.addEventListener('fullscreenchange', onFullscreenChange);
+    return () => document.removeEventListener('fullscreenchange', onFullscreenChange);
+  }, []);
+
+  useEffect(() => {
+    if (!isFullscreen) return;
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        setIsFullscreen(false);
+        setShowFsDrawer(false);
+        if (document.fullscreenElement) {
+          document.exitFullscreen().catch(() => {});
+        }
+      }
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => {
+      document.body.style.overflow = prevOverflow;
+      window.removeEventListener('keydown', onKeyDown);
+    };
+  }, [isFullscreen]);
+
+  function enterFullscreen() {
+    setIsFullscreen(true);
+    const el = stageRef.current;
+    if (el && typeof el.requestFullscreen === 'function' && !document.fullscreenElement) {
+      el.requestFullscreen().then(() => {
+        usedNativeFsRef.current = true;
+      }).catch(() => {
+        usedNativeFsRef.current = false;
+      });
+    }
+  }
+
+  function exitFullscreen() {
+    setIsFullscreen(false);
+    setShowFsDrawer(false);
+    usedNativeFsRef.current = false;
+    if (document.fullscreenElement && typeof document.exitFullscreen === 'function') {
+      document.exitFullscreen().catch(() => {});
+    }
+  }
 
   const selectedClosure = useMemo(
     () => (selectedNodeId ? getNodeClosure(selectedNodeId) : null),
@@ -223,6 +282,7 @@ export default function PldcMindmapClient() {
 
   function selectNode(nodeId: string) {
     setSelectedNodeId(nodeId);
+    if (isFullscreen) setShowFsDrawer(true);
   }
 
   function isNodeHighlighted(node: MindmapNode): boolean {
@@ -446,11 +506,117 @@ export default function PldcMindmapClient() {
                 Vừa khung
               </button>
             </div>
+
+            <button
+              type="button"
+              className="button secondary fullscreen-trigger"
+              onClick={enterFullscreen}
+              aria-label="Xem sơ đồ toàn màn hình"
+            >
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M2 6V2h4M10 2h4v4M14 10v4h-4M6 14H2v-4" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" />
+              </svg>
+              Toàn màn hình
+            </button>
           </div>
         </section>
 
         <section className="mindmap-workspace">
-          <div className="card mindmap-stage">
+          <div
+            ref={stageRef}
+            className={`card mindmap-stage${isFullscreen ? ' is-fullscreen' : ''}`}
+          >
+            {isFullscreen && (
+              <div className="mindmap-fs-bar" role="toolbar" aria-label="Điều khiển toàn màn hình">
+                <div className="mindmap-fs-filters">
+                  <button
+                    type="button"
+                    className={`chapter-pill${viewMode === 'all' && !activeModuleId ? ' active' : ''}`}
+                    onClick={() => {
+                      setViewMode('all');
+                      focusModule(null);
+                    }}
+                  >
+                    Toàn bộ
+                  </button>
+                  <button
+                    type="button"
+                    className={`chapter-pill${viewMode === 'core-loop' ? ' active' : ''}`}
+                    onClick={() => {
+                      setViewMode('core-loop');
+                      setActiveModuleId(null);
+                      setViewBox(FULL_VIEWBOX);
+                    }}
+                  >
+                    Vòng cốt lõi
+                  </button>
+                  <button
+                    type="button"
+                    className={`chapter-pill${viewMode === 'boundary' ? ' active' : ''}`}
+                    onClick={() => {
+                      setViewMode('boundary');
+                      setActiveModuleId(null);
+                      setViewBox(FULL_VIEWBOX);
+                    }}
+                  >
+                    Biên công khai
+                  </button>
+                  {MINDMAP_MODULES.map((mod) => (
+                    <button
+                      key={mod.id}
+                      type="button"
+                      className={`chapter-pill${activeModuleId === mod.id ? ' active' : ''}`}
+                      onClick={() => {
+                        setViewMode('all');
+                        focusModule(activeModuleId === mod.id ? null : mod.id);
+                      }}
+                    >
+                      {mod.shortLabel}
+                    </button>
+                  ))}
+                </div>
+
+                <div className="mindmap-fs-actions">
+                  <div className="zoom-controls">
+                    <button type="button" className="zoom-btn" onClick={() => zoomBy(1.18)} aria-label="Thu nhỏ">
+                      −
+                    </button>
+                    <span className="zoom-label">{zoomPercent}%</span>
+                    <button type="button" className="zoom-btn" onClick={() => zoomBy(0.84)} aria-label="Phóng to">
+                      +
+                    </button>
+                    <button
+                      type="button"
+                      className="zoom-btn zoom-reset"
+                      onClick={() => {
+                        setActiveModuleId(null);
+                        setViewBox(FULL_VIEWBOX);
+                      }}
+                    >
+                      Vừa khung
+                    </button>
+                  </div>
+
+                  {selectedClosure && (
+                    <button
+                      type="button"
+                      className={`chapter-pill${showFsDrawer ? ' active' : ''}`}
+                      onClick={() => setShowFsDrawer((prev) => !prev)}
+                    >
+                      Chi tiết lớp
+                    </button>
+                  )}
+
+                  <button
+                    type="button"
+                    className="button secondary fullscreen-exit-btn"
+                    onClick={exitFullscreen}
+                  >
+                    Thoát toàn màn hình
+                  </button>
+                </div>
+              </div>
+            )}
             <svg
               ref={svgRef}
               className="mindmap-svg"
@@ -789,6 +955,57 @@ export default function PldcMindmapClient() {
                 );
               })}
             </svg>
+
+            {isFullscreen && showFsDrawer && selectedClosure && (
+              <div className="card mindmap-fs-drawer" role="dialog" aria-label={`Chi tiết lớp ${selectedClosure.node.name}`}>
+                <div className="fs-drawer-top">
+                  <div className="inspector-badges">
+                    {selectedModule && (
+                      <span
+                        className="uml-chip"
+                        style={{ backgroundColor: selectedModule.tint, color: selectedModule.color, borderColor: selectedModule.color }}
+                      >
+                        {selectedModule.shortLabel}
+                      </span>
+                    )}
+                    <span className={`uml-chip ${selectedClosure.node.visibility === 'public' ? 'is-public' : 'is-internal'}`}>
+                      {VISIBILITY_LABELS[selectedClosure.node.visibility]} · «{STEREOTYPE_LABELS[selectedClosure.node.stereotype]}»
+                    </span>
+                  </div>
+                  <button
+                    type="button"
+                    className="fs-drawer-close"
+                    onClick={() => setShowFsDrawer(false)}
+                    aria-label="Đóng chi tiết lớp"
+                  >
+                    ×
+                  </button>
+                </div>
+                <h3>{selectedClosure.node.name}</h3>
+                <p className="inspector-summary">{selectedClosure.node.summary}</p>
+                <div className="inspector-section">
+                  <h3>Thuộc tính đóng gói ({selectedClosure.node.attributes.length})</h3>
+                  <ul className="inspector-list">
+                    {selectedClosure.node.attributes.map((attr) => (
+                      <li key={attr.name}>
+                        <div className="inspector-sig">
+                          <code>{attr.visibility} {attr.name}: {attr.type}</code>
+                        </div>
+                        <p>{attr.note}</p>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+                <div className="inspector-section">
+                  <h3>Quy tắc bất biến khép kín</h3>
+                  <ul className="inspector-invariants">
+                    {selectedClosure.node.invariants.map((inv, idx) => (
+                      <li key={idx}>{inv}</li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
+            )}
           </div>
 
           <aside className="card mindmap-inspector" aria-live="polite">

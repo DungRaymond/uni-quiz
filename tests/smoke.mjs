@@ -61,6 +61,7 @@ try {
   assert.ok(mindmapHtml.includes('Sơ đồ tư duy'));
   assert.ok(mindmapHtml.includes('<svg'));
   assert.ok(mindmapHtml.includes('Nhà nước'));
+  assert.ok(mindmapHtml.includes('Toàn màn hình'));
 
   assert.ok(!html.includes(bank[0].explanation), 'SSR must not expose cached bank contents.');
   assert.ok(!html.includes(pldcPayload.questions[0].prompt), 'SSR must not expose PLDC questions.');
