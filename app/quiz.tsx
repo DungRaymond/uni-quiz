@@ -55,6 +55,7 @@ export default function Quiz() {
   const subjectChapters = getSubjectChapters(subject);
   const counts: Partial<Record<SubjectId, number>> = {
     'ly-duoc': banks['ly-duoc']?.questions.length ?? 0,
+    'ly-duoc-hard': banks['ly-duoc-hard']?.questions.length ?? 0,
     pldc: banks.pldc?.questions.length ?? 0,
     'pldc-hard': banks['pldc-hard']?.questions.length ?? 0,
   };

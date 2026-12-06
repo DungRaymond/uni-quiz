@@ -63,6 +63,16 @@ try {
   assert.equal(sampleCachedQuestions(cachedHard).length, 40);
   assert.ok(!html.includes(hardPayload.questions[0].prompt), 'SSR must not expose PLDC hard questions.');
 
+  const ldHardResponse = await fetch(base + '/api/quiz/bank?subject=ly-duoc-hard');
+  assert.equal(ldHardResponse.status, 200);
+  const ldHardPayload = await ldHardResponse.json();
+  assert.equal(ldHardPayload.questions.length, 105);
+  assert.equal(ldHardPayload.answerKeys.length, 105);
+  assert.ok(ldHardPayload.questions.every((q) => q.chapterId && q.chapterName));
+  const cachedLdHard = validateCache({ ...ldHardPayload, questions: ldHardPayload.questions.map((question) => ({ ...question, ...ldHardPayload.answerKeys.find((item) => item.id === question.id) })) });
+  assert.equal(sampleCachedQuestions(cachedLdHard).length, 40);
+  assert.ok(!html.includes(ldHardPayload.questions[0].prompt), 'SSR must not expose Ly Duoc hard questions.');
+
   assert.equal((await fetch(base + '/api/quiz/bank?subject=invalid')).status, 400);
 
   const mindmapResponse = await fetch(base + '/pldc/mindmap');
@@ -85,8 +95,9 @@ try {
     assert.ok(!code.includes(bank[0].explanation), `Answer bank leaked into client bundle: ${name}`);
     assert.ok(!code.includes(pldcPayload.questions[0].prompt), `PLDC bank leaked into client bundle: ${name}`);
     assert.ok(!code.includes(hardPayload.questions[0].prompt), `PLDC hard bank leaked into client bundle: ${name}`);
+    assert.ok(!code.includes(ldHardPayload.questions[0].prompt), `Ly Duoc hard bank leaked into client bundle: ${name}`);
   }
-  for (const question of bank) {
+  for (const question of [...bank, ...cachedLdHard.questions]) {
     const texts = [question.prompt, question.explanation, ...question.options.map((option) => option.text)];
     for (const text of texts) {
       for (const [, formula] of text.matchAll(/\$([^$\n]+)\$/g)) katex.renderToString(formula, { throwOnError: true, trust: false, strict: 'ignore' });

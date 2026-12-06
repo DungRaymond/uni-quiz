@@ -4,7 +4,8 @@ import { readFile } from 'node:fs/promises';
 import { parseQuestions, createSeed, source } from '../scripts/import-questions.mjs';
 import { buildPldcSheetBank, createPldcSeed, pldcArchivePath, pldcOutputPath, pldcSheetCurationPath, pldcSheetSourcePath } from '../scripts/import-pldc.mjs';
 import { ABBR_RE, buildPldcHardBank, pldcHardOutputPath } from '../scripts/build-pldc-hard.mjs';
-import { PLDC_CHAPTERS, PLDC_HARD_CHAPTERS } from '../lib/subjects.mjs';
+import { buildLyDuocHardBank, lyDuocHardOutputPath } from '../scripts/build-ly-duoc-hard.mjs';
+import { LY_DUOC_HARD_CHAPTERS, PLDC_CHAPTERS, PLDC_HARD_CHAPTERS } from '../lib/subjects.mjs';
 import { validateBank, sampleQuestions, publicQuestion, bankVersion, signAttempt, verifyAttempt, signBankVersion, verifyCachedAttempt, gradeQuestions, TOKEN_TTL } from '../lib/quiz-core.mjs';
 
 const markdown = await readFile(source, 'utf8');
@@ -192,4 +193,33 @@ test('PLDC hard bank JSON has 500 tricky questions (100/chapter), balanced keys,
   }
   assert.ok(Object.values(keyCounts).every((n) => n >= 95 && n <= 155), `Unbalanced keys: ${JSON.stringify(keyCounts)}`);
   assert.equal(sampleQuestions(hardJson).length, 40);
+});
+
+test('Ly Duoc hard bank JSON has 105 tricky questions (15/chapter), balanced keys, valid KaTeX and non-spoiler explanations', async () => {
+  const ldHardJson = JSON.parse(await readFile(lyDuocHardOutputPath, 'utf8'));
+  assert.equal(ldHardJson.length, 105);
+  assert.equal(validateBank(ldHardJson), ldHardJson);
+  assert.deepEqual(ldHardJson, await buildLyDuocHardBank());
+
+  for (const chapter of LY_DUOC_HARD_CHAPTERS) {
+    const count = ldHardJson.filter((q) => q.chapterId === chapter.id).length;
+    assert.equal(count, 15, `Expected 15 questions for ${chapter.id}, got ${count}`);
+  }
+
+  const keyCounts = { A: 0, B: 0, C: 0, D: 0 };
+  for (const q of ldHardJson) {
+    keyCounts[q.correctKey]++;
+    assert.equal(q.options.length, 4);
+    assert.ok(q.explanation.length >= 35);
+    assert.ok(q.optionExplanations);
+    for (const opt of q.options) {
+      if (opt.key !== q.correctKey) {
+        const wrongExp = q.optionExplanations[opt.key];
+        assert.ok(wrongExp && wrongExp.length >= 25, `Missing wrong explanation for ${q.id}.${opt.key}`);
+        assert.equal(/đáp án đúng là|phương án đúng là|chọn đáp án [A-E]/i.test(wrongExp), false);
+      }
+    }
+  }
+  assert.ok(Object.values(keyCounts).every((n) => n >= 15 && n <= 40), `Unbalanced keys: ${JSON.stringify(keyCounts)}`);
+  assert.equal(sampleQuestions(ldHardJson).length, 40);
 });

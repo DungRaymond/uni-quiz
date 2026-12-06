@@ -1,0 +1,242 @@
+[
+  {
+    "prompt": "Một bơm tiêm điện truyền dung dịch thuốc (xem như chất lỏng Newton, dòng tầng ổn định) với lưu lượng thể tích $Q$ không đổi. Điều dưỡng đổi từ kim có bán kính trong $r_1 = 0{,}40\\text{ mm}$ sang kim mảnh hơn có cùng chiều dài nhưng bán kính $r_2 = 0{,}20\\text{ mm}$. Độ chênh áp $\\Delta p$ mà bơm phải tạo và số Reynolds $Re$ trong kim thay đổi thế nào?",
+    "options": [
+      { "key": "A", "text": "$\\Delta p$ tăng $16$ lần và $Re$ tăng $2$ lần." },
+      { "key": "B", "text": "$\\Delta p$ giảm $16$ lần và $Re$ giảm $2$ lần." },
+      { "key": "C", "text": "$\\Delta p$ tăng $16$ lần và $Re$ giảm $2$ lần." },
+      { "key": "D", "text": "$\\Delta p$ tăng $8$ lần và $Re$ tăng $4$ lần." }
+    ],
+    "correctKey": "A",
+    "explanation": "Vì bơm giữ $Q$ không đổi nên từ Poiseuille $\\Delta p = \\frac{8\\eta L Q}{\\pi r^4} \\propto r^{-4}$, khi $r$ giảm một nửa thì $\\Delta p$ tăng $16$ lần. Đồng thời $v = Q/(\\pi r^2) \\propto r^{-2}$ tăng $4$ lần nên $Re = \\frac{2\\rho Q}{\\pi \\eta r} \\propto r^{-1}$ tăng $2$ lần.",
+    "optionExplanations": {
+      "B": "Khi $Q$ cố định, ép cùng lưu lượng qua kim hẹp hơn đòi hỏi áp suất đẩy lớn hơn chứ không thể giảm $\\Delta p$.",
+      "C": "Số Reynolds tỷ lệ với tích $v \\cdot r$; vì $v$ tăng $4$ lần trong khi $r$ giảm $2$ lần nên $Re$ không thể giảm.",
+      "D": "Lũy thừa của bán kính trong sức cản Poiseuille là bậc $4$, không phải bậc $3$; còn vận tốc trung bình tăng $4$ lần nhưng $Re$ chỉ tăng $2$ lần."
+    }
+  },
+  {
+    "prompt": "Trong bài toán bơm tiêm điện giữ lưu lượng $Q$ không đổi khi bán kính kim giảm một nửa ($r_2 = r_1 / 2$), ứng suất trượt lên thành kim $\\tau_w = \\frac{4\\eta Q}{\\pi r^3}$ thay đổi bao nhiêu lần?",
+    "options": [
+      { "key": "A", "text": "Tăng $8$ lần, làm tăng nguy cơ vỡ hồng cầu hoặc biến tính sinh phẩm." },
+      { "key": "B", "text": "Tăng $16$ lần, tỷ lệ thuận với độ chênh áp $\\Delta p$." },
+      { "key": "C", "text": "Tăng $4$ lần, bằng mức tăng của vận tốc trung bình." },
+      { "key": "D", "text": "Giảm $8$ lần do diện tích thành kim tiếp xúc giảm." }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo công thức $\\tau_w = \\frac{4\\eta Q}{\\pi r^3}$, khi $Q$ không đổi và $r$ giảm $2$ lần thì $r^3$ giảm $8$ lần, nên ứng suất trượt tại thành kim tăng $8$ lần.",
+    "optionExplanations": {
+      "B": "Hệ số lũy thừa với $r$ của ứng suất trượt là $r^{-3}$, khác với lũy thừa $r^{-4}$ của độ chênh áp $\\Delta p$.",
+      "C": "Mức tăng $4$ lần là của vận tốc trung bình $v = Q/(\\pi r^2)$, chưa tính đến gradien vận tốc tăng thêm khi ống hẹp.",
+      "D": "Thành kim hẹp buộc lớp chất lỏng ở tâm trượt nhanh hơn nhiều sát vách ống, khiến lực cắt tăng mạnh chứ không giảm."
+    }
+  },
+  {
+    "prompt": "Phòng bào chế pha ba dung dịch nước ở $37\\ ^\\circ\\text{C}$: (1) $\\text{NaCl}\\ 0{,}9\\%$ ($M = 58{,}44\\text{ g/mol}, i \\approx 1{,}9$), (2) $\\text{CaCl}_2\\cdot 2\\text{H}_2\\text{O}\\ 0{,}9\\%$ ($M = 147{,}01\\text{ g/mol}, i \\approx 2{,}7$), (3) Ure $1{,}8\\%$ ($M = 60{,}06\\text{ g/mol}, i = 1$). Điều gì xảy ra với hồng cầu khi cho vào dung dịch (3)?",
+    "options": [
+      { "key": "A", "text": "Hồng cầu trương phồng và vỡ (tan huyết) dù dung dịch đẳng thẩm thấu ($300\\text{ mOsm/L}$)." },
+      { "key": "B", "text": "Hồng cầu giữ nguyên hình dạng vì nồng độ $300\\text{ mOsm/L}$ tương đương huyết tương." },
+      { "key": "C", "text": "Hồng cầu co nhăn lại do ure kéo nước ra ngoài màng tế bào." },
+      { "key": "D", "text": "Hồng cầu không đổi thể tích vì ure không phân ly thành ion." }
+    ],
+    "correctKey": "A",
+    "explanation": "Dung dịch ure $1{,}8\\%$ có nồng độ thẩm thấu $18/60{,}06 \\approx 300\\text{ mOsm/L}$ (đẳng thẩm thấu), nhưng ure thấm tự do qua màng hồng cầu ($\\sigma_{\\text{ure}} \\approx 0$), kéo nước đi vào nội bào gây trương vỡ (nhược trương sinh học).",
+    "optionExplanations": {
+      "B": "Đẳng thẩm thấu là khái niệm vật lý đo bằng áp suất thẩm thấu, không đồng nghĩa với đẳng trương sinh học nếu chất tan thấm qua màng.",
+      "C": "Ure đi từ ngoài vào trong tế bào theo gradien nồng độ nên kéo nước vào theo chứ không rút nước ra.",
+      "D": "Việc không phân ly chỉ làm hệ số $i = 1$, không ngăn được phân tử ure kích thước nhỏ đi xuyên qua màng hồng cầu."
+    }
+  },
+  {
+    "prompt": "So sánh nồng độ thẩm thấu của dung dịch $\\text{NaCl}\\ 0{,}9\\%$ ($M = 58{,}44\\text{ g/mol}, i \\approx 1{,}9$) và dung dịch $\\text{CaCl}_2\\cdot 2\\text{H}_2\\text{O}\\ 0{,}9\\%$ ($M = 147{,}01\\text{ g/mol}, i \\approx 2{,}7$) ở $37\\ ^\\circ\\text{C}$. Nhận định nào đúng?",
+    "options": [
+      { "key": "A", "text": "Dung dịch $\\text{CaCl}_2\\cdot 2\\text{H}_2\\text{O}\\ 0{,}9\\%$ là nhược trương ($\\approx 165\\text{ mOsm/L}$) so với huyết tương." },
+      { "key": "B", "text": "Hai dung dịch có cùng áp suất thẩm thấu vì có cùng nồng độ phần trăm khối lượng trên thể tích $0{,}9\\%$." },
+      { "key": "C", "text": "Dung dịch $\\text{CaCl}_2\\cdot 2\\text{H}_2\\text{O}\\ 0{,}9\\%$ ưu trương mạnh vì phân tử phân ly thành $3$ ion." },
+      { "key": "D", "text": "Dung dịch $\\text{NaCl}\\ 0{,}9\\%$ nhược trương hơn vì chỉ phân ly thành $2$ ion." }
+    ],
+    "correctKey": "A",
+    "explanation": "Cùng nồng độ $9\\text{ g/L}$, nhưng $\\text{CaCl}_2\\cdot 2\\text{H}_2\\text{O}$ có khối lượng mol lớn gấp hơn $2{,}5$ lần $\\text{NaCl}$, nên nồng độ thẩm thấu chỉ đạt $(9/147{,}01)\\times 2{,}7 \\approx 165\\text{ mOsm/L}$ (nhược trương), còn $\\text{NaCl}\\ 0{,}9\\%$ đạt $\\approx 293\\text{ mOsm/L}$ (đẳng trương).",
+    "optionExplanations": {
+      "B": "Áp suất thẩm thấu phụ thuộc nồng độ mol tiểu phân ($i \\cdot C_M$), không phụ thuộc trực tiếp nồng độ phần trăm khối lượng.",
+      "C": "Tuy hệ số phân ly lớn hơn, khối lượng mol rất lớn của dạng ngậm nước làm số mol chất tan trên một lít nhỏ hơn nhiều.",
+      "D": "Với khối lượng mol nhỏ ($58{,}44\\text{ g/mol}$), $9\\text{ g/L}$ $\\text{NaCl}$ tạo ra gần $300\\text{ mOsm/L}$, hoàn toàn đạt chuẩn đẳng trương."
+    }
+  },
+  {
+    "prompt": "Nhúng một ống mao quản thủy tinh đường kính trong $d = 1{,}0\\text{ mm}$ đã tráng lớp silicon kỵ nước vào nước tinh khiết ở $20\\ ^\\circ\\text{C}$ ($\\sigma = 0{,}0728\\text{ N/m}$, $\\rho = 998\\text{ kg/m}^3$, $g = 9{,}81\\text{ m/s}^2$). Góc tiếp xúc đo được là $\\theta = 110^\\circ$ ($\\cos 110^\\circ \\approx -0{,}342$). Mực nước trong ống so với mặt thoáng ngoài bình sẽ thế nào?",
+    "options": [
+      { "key": "A", "text": "Hạ xuống thấp hơn mặt thoáng bên ngoài khoảng $1{,}02\\text{ cm}$." },
+      { "key": "B", "text": "Dâng lên cao hơn mặt thoáng bên ngoài khoảng $1{,}02\\text{ cm}$." },
+      { "key": "C", "text": "Hạ xuống thấp hơn mặt thoáng bên ngoài khoảng $0{,}51\\text{ cm}$." },
+      { "key": "D", "text": "Ngang bằng mặt thoáng bên ngoài vì nước luôn thấm ướt thủy tinh." }
+    ],
+    "correctKey": "A",
+    "explanation": "Bán kính $r = d/2 = 0{,}5\\times 10^{-3}\\text{ m}$. Áp dụng Jurin: $h = \\frac{2\\sigma\\cos\\theta}{\\rho g r} = \\frac{2\\times 0{,}0728\\times (-0{,}342)}{998\\times 9{,}81\\times 0{,}5\\times 10^{-3}} \\approx -0{,}0102\\text{ m} = -1{,}02\\text{ cm}$. Dấu âm do thành ống kỵ nước ($\\theta > 90^\\circ$) làm mực nước hạ xuống.",
+    "optionExplanations": {
+      "B": "Khi $\\theta = 110^\\circ > 90^\\circ$, mặt khum lồi hướng lực mao dẫn xuống dưới nên nước không thể dâng lên.",
+      "C": "Giá trị $0{,}51\\text{ cm}$ xuất hiện do thay nhầm đường kính $d = 1{,}0\\text{ mm}$ thay vì bán kính $r = 0{,}5\\text{ mm}$ vào mẫu số công thức Jurin.",
+      "D": "Lớp tráng silicon đã làm thay đổi tính chất bề mặt từ ưa nước sang kỵ nước, không còn giữ góc tiếp xúc nhỏ của thủy tinh sạch."
+    }
+  },
+  {
+    "prompt": "Trong một đoạn động mạch bị phình giãn (bán kính tăng lên so với đoạn bình thường trước đó), xét gần đúng theo mô hình Bernoulli cho dòng chảy ổn định nằm ngang, điều gì xảy ra với vận tốc máu $v$, áp suất tĩnh $p$ và sức căng thành mạch $T = pR$ tại túi phình?",
+    "options": [
+      { "key": "A", "text": "$v$ giảm, $p$ tăng, $T$ tăng mạnh." },
+      { "key": "B", "text": "$v$ tăng, $p$ giảm, $T$ giảm." },
+      { "key": "C", "text": "$v$ tăng, $p$ tăng, $T$ tăng." },
+      { "key": "D", "text": "$v$ giảm, $p$ giảm, $T$ không đổi." }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo phương trình liên tục $A_1 v_1 = A_2 v_2$, tiết diện túi phình tăng làm vận tốc $v$ giảm. Theo Bernoulli $p + \\frac{1}{2}\\rho v^2 = \\text{const}$, $v$ giảm làm áp suất tĩnh $p$ tăng lên; kết hợp với bán kính $R$ lớn khiến sức căng thành $T = pR$ tăng kép, dễ gây vỡ túi phình.",
+    "optionExplanations": {
+      "B": "Khi tiết diện ống mở rộng, dòng chảy phải chậm lại chứ không tăng tốc; hơn nữa $R$ tăng không làm sức căng thành giảm.",
+      "C": "Trong dòng chất lưu ổn định nằm ngang, vận tốc và áp suất tĩnh biến thiên ngược chiều nhau theo Bernoulli nên không thể cùng tăng.",
+      "D": "Khi vận tốc giảm, động năng chuyển hóa thành áp suất tĩnh nên $p$ tăng, kéo theo $T = pR$ tăng mạnh."
+    }
+  },
+  {
+    "prompt": "Một hỗn dịch uống có đặc tính lý tưởng để ổn định không lắng cặn khi bảo quản và dễ rót, dễ đẩy qua kim khi sử dụng phải thuộc loại chất lỏng nào?",
+    "options": [
+      { "key": "A", "text": "Chất lỏng giả dẻo (pseudoplastic) có tính thixotropic." },
+      { "key": "B", "text": "Chất lỏng Newton có độ nhớt hằng định." },
+      { "key": "C", "text": "Chất lỏng giãn nở (dilatant) tăng độ nhớt khi lắc." },
+      { "key": "D", "text": "Chất khí lý tưởng nén được." }
+    ],
+    "correctKey": "A",
+    "explanation": "Chất lỏng giả dẻo có độ nhớt biểu kiến cao khi đứng yên (chống lắng cặn tiểu phân), giảm độ nhớt mạnh khi có lực cắt lúc lắc chai hoặc bơm qua kim, và tính thixotropic giúp cấu trúc gel hồi phục từ từ sau khi ngừng lắc.",
+    "optionExplanations": {
+      "B": "Chất lỏng Newton giữ nguyên độ nhớt dù lắc hay đứng yên; nếu đặc để chống lắng thì sẽ rất khó rót hoặc khó bơm qua kim.",
+      "C": "Chất lỏng giãn nở bị đặc cứng lại khi khuấy hoặc lắc mạnh, gây tắc kim tiêm và khó rót khỏi chai.",
+      "D": "Hỗn dịch dược phẩm là hệ phân tán rắn trong lỏng, không mang tính chất của chất khí lý tưởng."
+    }
+  },
+  {
+    "prompt": "So sánh độ chênh áp suất phụ Laplace giữa bên trong và bên ngoài của một giọt dầu hình cầu bán kính $R$ nằm trong nước và một bong bóng xà phòng bán kính $R$ trong không khí (giả sử cùng sức căng bề mặt $\\sigma$):",
+    "options": [
+      { "key": "A", "text": "Bong bóng xà phòng có độ chênh áp gấp đôi giọt dầu ($4\\sigma/R$ so với $2\\sigma/R$)." },
+      { "key": "B", "text": "Bằng nhau, đều bằng $2\\sigma/R$ vì cùng có bán kính $R$." },
+      { "key": "C", "text": "Giọt dầu có độ chênh áp gấp đôi bong bóng xà phòng." },
+      { "key": "D", "text": "Bằng nhau, đều bằng $4\\sigma/R$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Bong bóng xà phòng có hai mặt phân cách khí–lỏng (mặt trong và mặt ngoài) nên chịu hai lần áp suất phụ Laplace $\\Delta p = 4\\sigma/R$. Giọt dầu trong nước chỉ có một mặt phân cách lỏng–lỏng nên $\\Delta p = 2\\sigma/R$.",
+    "optionExplanations": {
+      "B": "Công thức $2\\sigma/R$ chỉ đúng cho mặt cầu có một mặt phân cách duy nhất như giọt lỏng hoặc bọt khí chìm trong lòng chất lỏng.",
+      "C": "Giọt lỏng đặc bên trong không có mặt thoáng thứ hai như màng xà phòng mỏng nên áp suất phụ chỉ bằng một nửa.",
+      "D": "Giọt dầu không có hai mặt phân cách khí–lỏng như bong bóng xà phòng nên không thể nhân hệ số $4$."
+    }
+  },
+  {
+    "prompt": "Hai bình A (hình trụ hẹp) và B (hình phễu loe rộng ở trên) chứa cùng một loại dung dịch có độ cao cột lỏng $h$ bằng nhau, đáy phẳng nằm ngang của hai bình có cùng diện tích $S$. Phát biểu nào đúng về áp suất đáy và áp lực chất lỏng lên đáy bình?",
+    "options": [
+      { "key": "A", "text": "Cả áp suất đáy và áp lực lên đáy hai bình đều bằng nhau." },
+      { "key": "B", "text": "Áp suất đáy B lớn hơn A vì bình B chứa khối lượng nước nhiều hơn." },
+      { "key": "C", "text": "Áp suất đáy bằng nhau, nhưng áp lực lên đáy B lớn hơn A." },
+      { "key": "D", "text": "Áp suất đáy A lớn hơn B vì cột nước bị nén bởi thành ống hẹp." }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo nghịch lý thủy tĩnh, áp suất tại đáy $p = p_0 + \\rho g h$ chỉ phụ thuộc khối lượng riêng và độ sâu $h$, không phụ thuộc hình dạng bình. Vì diện tích đáy $S$ như nhau nên áp lực lên đáy $F = pS$ cũng bằng nhau (phần trọng lượng dư của bình B do thành nghiêng nâng đỡ).",
+    "optionExplanations": {
+      "B": "Trọng lượng phần chất lỏng ở vùng phễu loe truyền lực trực tiếp lên thành bình nghiêng, không làm tăng áp suất tại đáy.",
+      "C": "Nếu áp suất $p$ và diện tích đáy phẳng $S$ đều bằng nhau thì lực $F = pS$ tác dụng lên đáy bắt buộc phải bằng nhau.",
+      "D": "Thành ống thẳng đứng hẹp không làm tăng áp suất thủy tĩnh ở trạng thái tĩnh học."
+    }
+  },
+  {
+    "prompt": "Theo phương trình Noyes–Whitney $\\frac{dM}{dt} = \\frac{DA}{h}(C_s - C)$, biện pháp nào sau đây KHÔNG làm tăng tốc độ hòa tan của viên thuốc ít tan?",
+    "options": [
+      { "key": "A", "text": "Tăng độ nhớt môi trường hòa tan lên gấp $5$ lần để giữ tiểu phân lơ lửng." },
+      { "key": "B", "text": "Nghiền hoạt chất thành bột siêu mịn để tăng diện tích tiếp xúc $A$." },
+      { "key": "C", "text": "Tăng tốc độ khuấy của máy thử độ hòa tan để giảm bề dày lớp khuếch tán $h$." },
+      { "key": "D", "text": "Dùng dạng muối hoặc đa hình có độ tan bão hòa $C_s$ cao hơn." }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo hệ thức Einstein–Stokes $D = \\frac{k_B T}{6\\pi\\eta r}$, tăng độ nhớt $\\eta$ làm giảm hệ số khuếch tán $D$ xuống $5$ lần, kéo theo tốc độ hòa tan $dM/dt$ bị giảm mạnh.",
+    "optionExplanations": {
+      "B": "Giảm kích thước tiểu phân giúp tăng tổng diện tích bề mặt riêng $A$, làm tăng tỷ lệ thuận tốc độ hòa tan.",
+      "C": "Khuấy trộn mạnh làm mỏng lớp biên khuếch tán $h$ quanh hạt thuốc, giúp gradien nồng độ dốc hơn và hòa tan nhanh hơn.",
+      "D": "Tăng độ tan bão hòa $C_s$ làm tăng động lực chênh lệch nồng độ $(C_s - C)$, thúc đẩy quá trình hòa tan."
+    }
+  },
+  {
+    "prompt": "Một bệnh nhân được truyền dịch bằng dây truyền có cùng chênh áp $\\Delta p$. Nếu thay dung dịch muối loãng bằng dung dịch có độ nhớt $\\eta$ tăng gấp $2$ lần và thay kim có bán kính giảm còn một nửa, lưu lượng chảy tự do theo Poiseuille sẽ thay đổi thế nào?",
+    "options": [
+      { "key": "A", "text": "Giảm $32$ lần." },
+      { "key": "B", "text": "Giảm $16$ lần." },
+      { "key": "C", "text": "Giảm $8$ lần." },
+      { "key": "D", "text": "Tăng $8$ lần." }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo định luật Poiseuille $Q = \\frac{\\pi r^4 \\Delta p}{8\\eta L}$, bán kính $r$ giảm $2$ lần làm $r^4$ giảm $16$ lần, đồng thời độ nhớt $\\eta$ tăng $2$ lần nằm ở mẫu số làm lưu lượng giảm thêm $2$ lần nữa, tổng cộng $Q$ giảm $16 \\times 2 = 32$ lần.",
+    "optionExplanations": {
+      "B": "Con số $16$ lần mới chỉ tính tác động của bán kính $r^4$ mà bỏ sót độ nhớt $\\eta$ tăng gấp đôi.",
+      "C": "Lũy thừa bán kính trong lưu lượng Poiseuille là $r^4$ chứ không phải $r^2$ hay $r^3$.",
+      "D": "Cả việc thu hẹp bán kính lẫn tăng độ nhớt đều làm tăng sức cản dòng chảy, nên lưu lượng không thể tăng."
+    }
+  },
+  {
+    "prompt": "Nhúng hai mao quản thủy tinh sạch vào nước: ống 1 có bán kính $r$, ống 2 có bán kính $2r$. Nếu cắt ngắn ống 1 xuống thấp hơn chiều cao dâng cực đại $h_1$ của nó thì nước ở đầu trên ống 1 sẽ:",
+    "options": [
+      { "key": "A", "text": "Dâng tới miệng ống và giảm độ cong mặt khum để cân bằng thủy tĩnh." },
+      { "key": "B", "text": "Phun trào liên tục ra ngoài như đài phun nước." },
+      { "key": "C", "text": "Tụt xuống ngang mực nước ngoài bình." },
+      { "key": "D", "text": "Tràn ra từng giọt đều đặn nhờ lực mao dẫn." }
+    ],
+    "correctKey": "A",
+    "explanation": "Nếu nước phun trào hoặc tràn ra ngoài liên tục sẽ tạo thành động cơ vĩnh cửu loại 1 vi phạm bảo toàn năng lượng. Thực tế khi tới miệng ống, mặt khum tự phẳng dần (tăng bán kính cong hiệu dụng $R_{\\text{khum}}$) để áp suất phụ Laplace vừa đúng cân bằng với cột nước thấp hơn.",
+    "optionExplanations": {
+      "B": "Lực mao dẫn không sinh công liên tục trong chu trình kín mà không có nguồn năng lượng ngoài cấp vào.",
+      "C": "Thành thủy tinh vẫn thấm ướt nước nên mặt khum vẫn giữ độ lõm nhất định nâng cột nước lên tới miệng ống.",
+      "D": "Không có cơ chế nào làm giọt nước tự tách rời rơi xuống liên tục từ miệng mao quản thấp hơn $h_1$."
+    }
+  },
+  {
+    "prompt": "Theo phương trình Einstein–Stokes $D = \\frac{k_B T}{6\\pi\\eta r}$, nếu tăng bán kính tiểu phân nano từ $25\\text{ nm}$ lên $100\\text{ nm}$ và giữ nguyên nhiệt độ, độ nhớt dung môi, thì hệ số khuếch tán $D$ sẽ:",
+    "options": [
+      { "key": "A", "text": "Giảm $4$ lần." },
+      { "key": "B", "text": "Giảm $16$ lần." },
+      { "key": "C", "text": "Tăng $4$ lần." },
+      { "key": "D", "text": "Không đổi." }
+    ],
+    "correctKey": "A",
+    "explanation": "Hệ số khuếch tán $D$ tỷ lệ nghịch với bậc nhất của bán kính thủy động học $r$. Khi $r$ tăng từ $25\\text{ nm}$ lên $100\\text{ nm}$ (tăng $4$ lần), $D$ giảm đúng $4$ lần.",
+    "optionExplanations": {
+      "B": "Lũy thừa của bán kính $r$ trong công thức Einstein–Stokes là bậc $1$, không phải bậc $2$ như trong tiết diện hình học.",
+      "C": "Tiểu phân càng lớn thì lực cản ma sát Stokes càng lớn nên khuếch tán càng chậm lại.",
+      "D": "Hệ số khuếch tán phụ thuộc trực tiếp vào kích thước tiểu phân và độ nhớt môi trường."
+    }
+  },
+  {
+    "prompt": "Tại sao một bình chứa hỗn dịch dược phẩm có thể bị hiện tượng đóng bánh cứng khó phân tán lại (caking) nếu dùng chất dẫn có tính chất giãn nở (dilatant) thay vì giả dẻo?",
+    "options": [
+      { "key": "A", "text": "Khi đứng yên độ nhớt thấp nên hạt lắng nhanh, nhưng khi lắc mạnh độ nhớt tăng vọt làm cản trở sự phân tán lại." },
+      { "key": "B", "text": "Chất lỏng giãn nở làm hạt thuốc tan hoàn toàn thành dung dịch thật rồi kết tinh lại." },
+      { "key": "C", "text": "Chất lỏng giãn nở làm giảm khối lượng riêng của tiểu phân xuống dưới nước." },
+      { "key": "D", "text": "Chất lỏng giãn nở tạo phản ứng hóa học đóng rắn với thành chai thủy tinh." }
+    ],
+    "correctKey": "A",
+    "explanation": "Chất lỏng giãn nở có độ nhớt rất thấp ở tốc độ trượt gần $0$ (lúc đứng yên trên kệ), khiến tiểu phân lắng xuống đáy nhanh; khi người dùng lắc mạnh để phân tán lại, tốc độ trượt tăng làm độ nhớt tăng vọt, khóa chặt lớp cặn.",
+    "optionExplanations": {
+      "B": "Tính chất lưu biến giãn nở là đặc tính cơ học dòng chảy, không làm thay đổi độ tan nhiệt động của hoạt chất.",
+      "C": "Khối lượng riêng của tiểu phân rắn không phụ thuộc vào đường cong độ nhớt của pha lỏng.",
+      "D": "Đóng bánh caking trong hỗn dịch là hiện tượng vật lý kết tụ tiểu phân, không phải phản ứng hóa học với vỏ chai."
+    }
+  },
+  {
+    "prompt": "Áp suất tĩnh mạch ngoại biên lớn hơn áp suất khí quyển khoảng $1{,}2\\text{ kPa}$. Giả sử dịch truyền có khối lượng riêng $\\rho = 1\\,010\\text{ kg/m}^3$ và $g = 9{,}81\\text{ m/s}^2$. Độ cao tối thiểu $h$ cần treo chai dịch so với vị trí kim để áp suất thủy tĩnh thắng được áp suất tĩnh mạch là:",
+    "options": [
+      { "key": "A", "text": "Khoảng $12{,}1\\text{ cm}$." },
+      { "key": "B", "text": "Khoảng $1{,}21\\text{ cm}$." },
+      { "key": "C", "text": "Khoảng $121\\text{ cm}$." },
+      { "key": "D", "text": "Khoảng $6{,}05\\text{ cm}$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Điều kiện thắng áp suất tĩnh mạch là $\\rho g h > 1\\,200\\text{ Pa}$, suy ra $h > \\frac{1\\,200}{1\\,010 \\times 9{,}81} \\approx 0{,}121\\text{ m} = 12{,}1\\text{ cm}$. Trên lâm sàng cần treo cao hơn ($60$–$100\\text{ cm}$) để thắng thêm sức cản dây truyền và kim.",
+    "optionExplanations": {
+      "B": "Kết quả $1{,}21\\text{ cm}$ bị sai lệch một bậc $10$ khi đổi từ mét sang centimet hoặc khi đổi $1{,}2\\text{ kPa}$ sang Pascal.",
+      "C": "Kết quả $121\\text{ cm}$ sai lệch một bậc $10$ (nhầm $1{,}2\\text{ m}$ thay vì $0{,}12\\text{ m}$).",
+      "D": "Không chia đôi công thức áp suất thủy tĩnh $p = \\rho gh$ vì đây không phải quãng đường khứ hồi."
+    }
+  }
+]

@@ -1,0 +1,242 @@
+[
+  {
+    "prompt": "Một đầu dò Doppler phát tần số $f_0 = 6{,}0\\text{ MHz}$ khảo sát một động mạch chạy song song với mặt da ($c_{\\text{mô}} = 1\\,540\\text{ m/s}$). Chùm siêu âm đặt nghiêng tạo góc $30^\\circ$ với mặt da. Nếu vận tốc dòng máu là $v = 0{,}50\\text{ m/s}$, độ lớn dịch tần $|\\Delta f|$ thu được xấp xỉ:",
+    "options": [
+      { "key": "A", "text": "$3\\,374\\text{ Hz}$." },
+      { "key": "B", "text": "$1\\,687\\text{ Hz}$." },
+      { "key": "C", "text": "$1\\,948\\text{ Hz}$." },
+      { "key": "D", "text": "$974\\text{ Hz}$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Vì mạch máu song song với mặt da, góc giữa chùm tia và mặt da ($30^\\circ$) chính là góc $\\theta$ giữa chùm tia và hướng dòng chảy. Theo công thức Doppler phản xạ: $|\\Delta f| = \\frac{2 f_0 v |\\cos 30^\\circ|}{c} = \\frac{2\\times 6{,}0\\times 10^6\\times 0{,}50\\times 0{,}866}{1\\,540} \\approx 3\\,374\\text{ Hz}$.",
+    "optionExplanations": {
+      "B": "Giá trị $1\\,687\\text{ Hz}$ bị thiếu hệ số $2$ của quá trình sóng đi tới hồng cầu và phản xạ ngược về đầu dò.",
+      "C": "Giá trị $1\\,948\\text{ Hz}$ là bẫy lấy nhầm $\\cos 60^\\circ = 0{,}5$ thay vì $\\cos 30^\\circ$ (nhầm góc với mặt da thành góc với pháp tuyến).",
+      "D": "Giá trị này vừa thiếu hệ số $2$ vừa thay nhầm góc $60^\\circ$."
+    }
+  },
+  {
+    "prompt": "Máy siêu âm B-mode mặc định vận tốc truyền âm là $c_{\\text{máy}} = 1\\,540\\text{ m/s}$. Một cấu trúc nằm ở độ sâu thật $d_{\\text{thật}} = 5{,}00\\text{ cm}$ bên dưới lớp mô mỡ dày có vận tốc truyền âm thực tế $c_{\\text{mỡ}} = 1\\,450\\text{ m/s}$. Máy siêu âm sẽ hiển thị cấu trúc đó ở độ sâu:",
+    "options": [
+      { "key": "A", "text": "$5{,}31\\text{ cm}$ (hiển thị sâu hơn vị trí thật)." },
+      { "key": "B", "text": "$4{,}71\\text{ cm}$ (hiển thị nông hơn vị trí thật)." },
+      { "key": "C", "text": "$5{,}00\\text{ cm}$ (không bị ảnh hưởng bởi lớp mỡ)." },
+      { "key": "D", "text": "$10{,}62\\text{ cm}$ (gấp đôi độ sâu do đi và về)." }
+    ],
+    "correctKey": "A",
+    "explanation": "Vì âm truyền trong mỡ chậm hơn ($1\\,450 < 1\\,540$), thời gian khứ hồi thực tế $t = 2d_{\\text{thật}}/c_{\\text{mỡ}}$ kéo dài hơn. Máy lấy $d_{\\text{hiển thị}} = c_{\\text{máy}} t / 2 = 5{,}00\\times (1\\,540/1\\,450) \\approx 5{,}31\\text{ cm}$ (ảnh giả sai vận tốc làm vật hiện sâu hơn thật).",
+    "optionExplanations": {
+      "B": "Nhiều người nhầm tốc độ chậm thì quãng đường ngắn lại, nhưng máy chỉ đo thời gian $t$ nên $t$ lớn hơn sẽ bị quy đổi thành sâu hơn.",
+      "C": "Máy chẩn đoán B-mode dùng một giá trị $c = 1\\,540\\text{ m/s}$ cố định nên luôn sai số khi đường truyền đi qua môi trường có $c$ lệch đáng kể.",
+      "D": "Phần mềm máy đã tự động chia đôi thời gian khứ hồi trong công thức $d = ct/2$."
+    }
+  },
+  {
+    "prompt": "Một bể rửa siêu âm trong xưởng bào chế tạo ra mức cường độ âm $L_1 = 80\\text{ dB}$ tại vị trí người vận hành. Nếu bật thêm một bể giống hệt (hai nguồn không kết hợp, cùng cường độ $I_1$ tại điểm đo), mức cường độ âm tổng cộng xấp xỉ:",
+    "options": [
+      { "key": "A", "text": "$83{,}0\\text{ dB}$." },
+      { "key": "B", "text": "$160{,}0\\text{ dB}$." },
+      { "key": "C", "text": "$86{,}0\\text{ dB}$." },
+      { "key": "D", "text": "$80{,}3\\text{ dB}$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Với hai nguồn không kết hợp, tổng cường độ là $I_{\\text{tổng}} = 2I_1$. Do thang decibel là logarit: $L_{\\text{tổng}} = 10\\log_{10}(2I_1/I_0) = L_1 + 10\\log_{10}(2) \\approx 80 + 3{,}01 = 83{,}0\\text{ dB}$.",
+    "optionExplanations": {
+      "B": "Không được cộng tuyến tính hai giá trị decibel ($80 + 80 = 160$) vì decibel là hàm logarit của cường độ.",
+      "C": "Mức tăng $+6\\text{ dB}$ chỉ xảy ra khi cường độ tăng $4$ lần (hoặc biên độ áp suất tăng $2$ lần của hai nguồn kết hợp đồng pha).",
+      "D": "Giá trị $+0{,}3\\text{ dB}$ là sai do quên nhân hệ số $10$ trước $\\log_{10}(2) \\approx 0{,}301$."
+    }
+  },
+  {
+    "prompt": "Tác dụng chính của gel siêu âm bôi lên da trước khi đặt đầu dò là gì?",
+    "options": [
+      { "key": "A", "text": "Đẩy lớp không khí ra để giảm chênh lệch trở kháng âm tại bề mặt da, giúp sóng truyền vào mô." },
+      { "key": "B", "text": "Làm tăng vận tốc truyền âm của chùm tia bên trong mô mềm." },
+      { "key": "C", "text": "Thay đổi tần số dao động của tinh thể áp điện để tăng độ phân giải." },
+      { "key": "D", "text": "Hấp thụ bớt tia X thứ cấp phát ra từ đầu dò." }
+    ],
+    "correctKey": "A",
+    "explanation": "Không khí có trở kháng âm cực nhỏ ($0{,}00043\\text{ MRayl}$) so với mô mềm ($\\approx 1{,}6\\text{ MRayl}$) nên phản xạ hơn $99{,}8\\%$ năng lượng ở mặt phân cách. Gel khớp trở kháng giúp năng lượng truyền qua da tốt hơn.",
+    "optionExplanations": {
+      "B": "Vận tốc âm trong mô do bản chất đàn hồi và khối lượng riêng của mô quyết định, gel trên da không làm âm đi nhanh hơn trong mô.",
+      "C": "Tần số phát hoàn toàn do bản tinh thể áp điện và mạch kích thích điện quy định.",
+      "D": "Siêu âm là sóng cơ học, hoàn toàn không phát ra tia X hay bức xạ ion hóa."
+    }
+  },
+  {
+    "prompt": "Chùm siêu âm truyền vuông góc qua mặt phân cách giữa môi trường 1 ($Z_1 = 1{,}5\\text{ MRayl}$) và môi trường 2 ($Z_2 = 1{,}7\\text{ MRayl}$). Nếu đảo chiều truyền từ môi trường 2 sang môi trường 1, hệ số phản xạ cường độ $R$ sẽ:",
+    "options": [
+      { "key": "A", "text": "Không đổi vì $R = \\left(\\frac{Z_2 - Z_1}{Z_2 + Z_1}\\right)^2$ là hàm đối xứng." },
+      { "key": "B", "text": "Tăng lên vì đi từ nơi trở kháng cao sang nơi trở kháng thấp." },
+      { "key": "C", "text": "Giảm xuống một nửa." },
+      { "key": "D", "text": "Bằng $0$ vì không có phản xạ ngược." }
+    ],
+    "correctKey": "A",
+    "explanation": "Hệ số phản xạ cường độ $R = \\left(\\frac{Z_2 - Z_1}{Z_2 + Z_1}\\right)^2$ chứa bình phương hiệu trở kháng nên giá trị hoàn toàn như nhau khi đổi chỗ môi trường $1$ và $2$.",
+    "optionExplanations": {
+      "B": "Chỉ dấu của biên độ áp suất phản xạ đổi dấu khi đảo chiều truyền, còn tỷ lệ cường độ năng lượng phản xạ không đổi.",
+      "C": "Tỷ lệ $R$ chỉ phụ thuộc độ chênh lệch tương đối giữa $Z_1$ và $Z_2$, không phụ thuộc chiều đi.",
+      "D": "Hệ số phản xạ chỉ bằng $0$ khi hai môi trường có trở kháng âm bằng nhau tuyệt đối ($Z_1 = Z_2$)."
+    }
+  },
+  {
+    "prompt": "Khi khảo sát tuyến giáp nằm nông dưới da (độ sâu $2$–$3\\text{ cm}$), bác sĩ nên chọn đầu dò có tần số nào và vì sao?",
+    "options": [
+      { "key": "A", "text": "Tần số cao ($10$–$14\\text{ MHz}$) vì bước sóng ngắn cho độ phân giải chi tiết cao, không cần xuyên sâu." },
+      { "key": "B", "text": "Tần số thấp ($2\\text{ MHz}$) để xuyên qua tuyến giáp." },
+      { "key": "C", "text": "Tần số $20\\text{ kHz}$ để tạo hiệu ứng xâm thực làm rõ ảnh." },
+      { "key": "D", "text": "Tần số nào cũng cho độ phân giải và độ xuyên sâu như nhau." }
+    ],
+    "correctKey": "A",
+    "explanation": "Tần số cao cho bước sóng $\\lambda = c/f$ ngắn nên độ phân giải trục và ngang rất sắc nét; tuy bị suy giảm nhanh theo độ sâu nhưng tuyến giáp nằm nông nên hoàn toàn phù hợp.",
+    "optionExplanations": {
+      "B": "Đầu dò tần số thấp ($2$–$3{,}5\\text{ MHz}$) dùng cho tạng sâu (ổ bụng, tim) vì ít suy giảm, nhưng độ phân giải kém hơn cho cấu trúc nông.",
+      "C": "Tần số $20\\text{ kHz}$ dùng trong công nghiệp tẩy rửa/chiết xuất gây xâm thực phá hủy mô, không dùng tạo ảnh chẩn đoán.",
+      "D": "Trong siêu âm luôn tồn tại sự đánh đổi bắt buộc giữa độ phân giải (tỷ lệ thuận $f$) và độ xuyên sâu (tỷ lệ nghịch $f$)."
+    }
+  },
+  {
+    "prompt": "Trong sản xuất nhũ tương nano hoặc liposome bằng đầu dò siêu âm công suất cao ($20$–$40\\text{ kHz}$), hiện tượng vật lý nào đóng vai trò chính xé nhỏ giọt dầu và túi lipid?",
+    "options": [
+      { "key": "A", "text": "Hiện tượng xâm thực (cavitation): bọt khí nổ sập tạo sóng xung kích và vi tia cực mạnh." },
+      { "key": "B", "text": "Hiệu ứng Doppler dịch chuyển tần số." },
+      { "key": "C", "text": "Hiện tượng phản xạ toàn phần ánh sáng." },
+      { "key": "D", "text": "Hiệu ứng cộng hưởng từ hạt nhân." }
+    ],
+    "correctKey": "A",
+    "explanation": "Ở pha giãn của sóng âm áp suất cao, các vi bọt khí hình thành, lớn lên rồi nổ sập dữ dội ở pha nén (cavitation), tạo lực cắt vi mô cực lớn giúp phân tán nhũ tương mịn và giảm kích thước liposome.",
+    "optionExplanations": {
+      "B": "Hiệu ứng Doppler là hiện tượng đổi tần số khi vật chuyển động tương đối với đầu thu, không phải cơ chế xé nhỏ giọt chất lỏng.",
+      "C": "Phản xạ toàn phần là hiện tượng quang học của sóng điện từ, không liên quan đến sóng cơ siêu âm.",
+      "D": "Cộng hưởng từ hạt nhân xảy ra với spin hạt nhân trong từ trường tĩnh mạnh, không dùng trong đồng hóa nhũ tương."
+    }
+  },
+  {
+    "prompt": "Một bản tinh thể áp điện PZT có vận tốc truyền âm $c = 4\\,000\\text{ m/s}$ dùng để phát siêu âm cộng hưởng ở tần số $4{,}0\\text{ MHz}$. Bề dày tối ưu của bản tinh thể ($d = \\lambda/2$) là:",
+    "options": [
+      { "key": "A", "text": "$0{,}5\\text{ mm}$." },
+      { "key": "B", "text": "$1{,}0\\text{ mm}$." },
+      { "key": "C", "text": "$2{,}0\\text{ mm}$." },
+      { "key": "D", "text": "$0{,}25\\text{ mm}$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Bước sóng trong tinh thể là $\\lambda = \\frac{c}{f} = \\frac{4\\,000}{4{,}0\\times 10^6} = 10^{-3}\\text{ m} = 1{,}0\\text{ mm}$. Điều kiện cộng hưởng sóng dừng cơ bản là $d = \\lambda/2 = 0{,}5\\text{ mm}$.",
+    "optionExplanations": {
+      "B": "$1{,}0\\text{ mm}$ là giá trị của cả một bước sóng $\\lambda$, chưa chia đôi để lấy độ dày cộng hưởng nửa bước sóng.",
+      "C": "$2{,}0\\text{ mm}$ lớn gấp đôi bước sóng, không đúng điều kiện cộng hưởng cơ bản.",
+      "D": "$0{,}25\\text{ mm}$ tương ứng $\\lambda/4$ (bề dày của lớp khớp trở kháng phía trước tinh thể, không phải bản áp điện)."
+    }
+  },
+  {
+    "prompt": "Trong chẩn đoán mạch máu, ưu điểm nổi bật của Doppler xung (PW Doppler) so với Doppler liên tục (CW Doppler) là:",
+    "options": [
+      { "key": "A", "text": "Chọn lọc chính xác vị trí độ sâu (cửa sổ Doppler) của mạch máu cần đo vận tốc." },
+      { "key": "B", "text": "Đo được vận tốc dòng chảy cực cao mà không bao giờ bị lỗi gập phổ (aliasing)." },
+      { "key": "C", "text": "Không phụ thuộc vào góc $\\theta$ giữa chùm tia và hướng dòng chảy." },
+      { "key": "D", "text": "Không cần sử dụng tinh thể áp điện." }
+    ],
+    "correctKey": "A",
+    "explanation": "Doppler xung phát từng xung ngắn và mở cổng thu theo thời gian $t = 2d/c$, nhờ đó định vị chính xác vận tốc tại một độ sâu xác định; nhược điểm của nó là giới hạn tốc độ đo tối đa theo tần số Nyquist (aliasing).",
+    "optionExplanations": {
+      "B": "Đặc tính đo được vận tốc rất cao không bị aliasing là ưu điểm của Doppler liên tục (CW), không phải Doppler xung.",
+      "C": "Cả PW và CW Doppler đều đo dịch tần tỷ lệ với $\\cos\\theta$ nên đều phụ thuộc góc chùm tia.",
+      "D": "Mọi đầu dò siêu âm chẩn đoán đều dùng tinh thể áp điện để phát và thu."
+    }
+  },
+  {
+    "prompt": "Khi sóng siêu âm truyền từ không khí vào nước, đại lượng nào sau đây KHÔNG THAY ĐỔI?",
+    "options": [
+      { "key": "A", "text": "Tần số $f$ của sóng." },
+      { "key": "B", "text": "Vận tốc truyền âm $c$." },
+      { "key": "C", "text": "Bước sóng $\\lambda$." },
+      { "key": "D", "text": "Cường độ chùm sóng $I$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Tần số $f$ do nguồn phát quyết định nên giữ nguyên khi sóng truyền qua mặt phân cách sang môi trường mới. Vận tốc $c$ tăng mạnh trong nước kéo theo bước sóng $\\lambda = c/f$ tăng tương ứng.",
+    "optionExplanations": {
+      "B": "Vận tốc truyền âm trong nước ($\\approx 1\\,480\\text{ m/s}$) lớn hơn nhiều trong không khí ($\\approx 340\\text{ m/s}$).",
+      "C": "Vì $f$ không đổi còn $c$ tăng lên hơn $4$ lần, bước sóng $\\lambda = c/f$ cũng tăng lên hơn $4$ lần.",
+      "D": "Phần lớn cường độ bị phản xạ tại mặt phân cách không khí–nước nên cường độ truyền qua giảm đi rất mạnh."
+    }
+  },
+  {
+    "prompt": "Ứng dụng nào sau đây KHÔNG phải là ứng dụng của siêu âm trong ngành dược?",
+    "options": [
+      { "key": "A", "text": "Định lượng trực tiếp tạp kim loại nặng chì ($\\text{Pb}$) ở mức ppb." },
+      { "key": "B", "text": "Khử khí (degassing) dung môi pha động cho máy HPLC." },
+      { "key": "C", "text": "Hỗ trợ chiết xuất hoạt chất từ dược liệu (UAE)." },
+      { "key": "D", "text": "Hỗ trợ tạo mầm kết tinh kiểm soát kích thước tinh thể thuốc." }
+    ],
+    "correctKey": "A",
+    "explanation": "Định lượng nguyên tố kim loại nặng vết ở mức ppb phải dùng các kỹ thuật phổ nguyên tử như AAS hoặc ICP-MS, không thể thực hiện bằng sóng siêu âm.",
+    "optionExplanations": {
+      "B": "Bể siêu âm được dùng thường quy trong phòng kiểm nghiệm để đuổi bọt khí hòa tan khỏi pha động HPLC.",
+      "C": "Sóng xung kích xâm thực phá vỡ vách tế bào thực vật giúp chiết xuất dược liệu nhanh ở nhiệt độ thấp.",
+      "D": "Kết tinh có hỗ trợ siêu âm (sonocrystallization) giúp tạo mầm đồng đều và kiểm soát kích thước hạt hoạt chất."
+    }
+  },
+  {
+    "prompt": "Tại sao khi dùng đầu dò siêu âm công suất cao để bào chế chế phẩm chứa protein tái tổ hợp hoặc kháng thể đơn dòng, người ta phải ngâm bình mẫu trong bể đá lạnh và chạy chế độ xung ngắt quãng?",
+    "options": [
+      { "key": "A", "text": "Để hạn chế sự tăng nhiệt cục bộ và gốc tự do $\\cdot\\text{OH}$ sinh ra từ xâm thực làm biến tính protein." },
+      { "key": "B", "text": "Để tăng vận tốc âm lên gấp đôi trong nước đá." },
+      { "key": "C", "text": "Để ngăn sóng siêu âm truyền qua thành cốc thủy tinh." },
+      { "key": "D", "text": "Để biến đổi protein thành dạng vô cơ không tan." }
+    ],
+    "correctKey": "A",
+    "explanation": "Quá trình nổ sập bọt xâm thực tạo điểm nóng nhiệt độ rất cao và phân ly nước sinh gốc tự do $\\cdot\\text{OH}$, dễ làm oxy hóa hoặc biến tính cấu trúc bậc ba của sinh phẩm nếu không làm mát và chạy ngắt quãng.",
+    "optionExplanations": {
+      "B": "Làm mát mẫu không nhằm mục đích tăng tốc độ âm mà nhằm tản nhiệt bảo vệ hoạt tính sinh học.",
+      "C": "Ngược lại, nước làm môi trường truyền dẫn sóng âm từ bể siêu âm vào bình mẫu.",
+      "D": "Siêu âm không có khả năng biến đổi các nguyên tố hữu cơ của protein thành chất vô cơ."
+    }
+  },
+  {
+    "prompt": "Trên hình ảnh siêu âm B-mode vùng bụng, vì sao phía sau viên sỏi mật thường xuất hiện một dải đen kéo dài gọi là 'bóng lưng âm' (acoustic shadow)?",
+    "options": [
+      { "key": "A", "text": "Vì chênh lệch trở kháng âm giữa dịch mật và sỏi rất lớn làm hầu hết năng lượng bị phản xạ và hấp thụ, không truyền ra phía sau." },
+      { "key": "B", "text": "Vì sỏi mật hấp thụ ánh sáng nhìn thấy của đèn máy siêu âm." },
+      { "key": "C", "text": "Vì sỏi mật phát ra tia siêu âm ngược pha triệt tiêu sóng tới." },
+      { "key": "D", "text": "Vì vận tốc âm trong sỏi mật bằng $0$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Mặt phân cách dịch mật–sỏi có độ chênh trở kháng $Z$ rất lớn khiến gần như toàn bộ chùm siêu âm bị phản xạ ngược về đầu dò (tạo viền sáng rực ở mặt trước sỏi), phía sau sỏi không có sóng đi tới để tạo hồi âm nên hiện màu đen.",
+    "optionExplanations": {
+      "B": "Siêu âm sử dụng sóng cơ học, hoàn toàn không dùng ánh sáng nhìn thấy để tạo ảnh.",
+      "C": "Viên sỏi là vật thể thụ động phản xạ sóng tới, không phải nguồn chủ động phát sóng ngược pha.",
+      "D": "Vận tốc âm trong chất rắn tinh thể như sỏi mật rất cao (vài nghìn m/s), không phải bằng $0$."
+    }
+  },
+  {
+    "prompt": "Đầu dò siêu âm thu được hồi âm từ một mặt phân cách sau thời gian $t = 52\\ \\mu\\text{s}$. Lấy vận tốc truyền âm trung bình trong mô mềm $c = 1\\,540\\text{ m/s}$. Nếu kỹ thuật viên quên chia $2$ trong công thức $d = ct/2$, sai số sẽ dẫn tới kết quả nào?",
+    "options": [
+      { "key": "A", "text": "Ra $8{,}0\\text{ cm}$ (quãng đường khứ hồi) thay vì độ sâu thật $4{,}0\\text{ cm}$." },
+      { "key": "B", "text": "Ra $2{,}0\\text{ cm}$ (một nửa độ sâu thật)." },
+      { "key": "C", "text": "Ra $4{,}0\\text{ cm}$ vẫn chính xác hoàn toàn." },
+      { "key": "D", "text": "Ra $0{,}4\\text{ cm}$ do sai đơn vị microgiây." }
+    ],
+    "correctKey": "A",
+    "explanation": "Thời gian $52\\ \\mu\\text{s}$ là tổng thời gian cả lượt đi lẫn lượt về: $ct = 1\\,540\\times 52\\times 10^{-6} \\approx 0{,}08008\\text{ m} = 8{,}0\\text{ cm}$, nên độ sâu thật phải chia $2$ còn $4{,}0\\text{ cm}$.",
+    "optionExplanations": {
+      "B": "Quên chia $2$ làm kết quả lớn gấp đôi giá trị đúng chứ không phải nhỏ đi một nửa.",
+      "C": "Chỉ dùng $d = ct$ sẽ tính ra tổng chiều dài hai lần đường truyền, sai gấp đôi.",
+      "D": "Đổi $52\\ \\mu\\text{s} = 52\\times 10^{-6}\\text{ s}$ đúng quy chuẩn sẽ cho $8{,}0\\text{ cm}$ nếu thiếu hệ số $1/2$."
+    }
+  },
+  {
+    "prompt": "Trong các chế độ siêu âm chẩn đoán sau, chế độ nào dùng để theo dõi sự đóng mở của van tim theo thời gian thực dưới dạng đồ thị độ sâu theo trục thời gian?",
+    "options": [
+      { "key": "A", "text": "M-mode (Motion mode)." },
+      { "key": "B", "text": "A-mode (Amplitude mode)." },
+      { "key": "C", "text": "Power Doppler." },
+      { "key": "D", "text": "Chiết xuất UAE." }
+    ],
+    "correctKey": "A",
+    "explanation": "M-mode quét liên tục theo một đường chùm tia cố định với tốc độ lấy mẫu rất cao, vẽ vị trí (độ sâu) của các cấu trúc chuyển động như lá van tim theo trục thời gian.",
+    "optionExplanations": {
+      "B": "A-mode hiển thị biên độ xung hồi âm theo độ sâu dưới dạng các đỉnh nhọn tĩnh, không vẽ quỹ đạo chuyển động theo thời gian.",
+      "C": "Power Doppler mã hóa tổng năng lượng tín hiệu hồng cầu chuyển động để phát hiện dòng chảy chậm.",
+      "D": "UAE là kỹ thuật chiết xuất dược liệu trong bào chế, không phải chế độ tạo ảnh siêu âm tim."
+    }
+  }
+]

@@ -57,7 +57,7 @@ export default function Home({
       })}
     </div>
     {hasChapters && onSelectChapter && (
-      <div className="chapter-picker" role="radiogroup" aria-label="Chủ đề chương Pháp luật đại cương">
+      <div className="chapter-picker" role="radiogroup" aria-label="Chủ đề chương">
         <button
           type="button"
           role="radio"
