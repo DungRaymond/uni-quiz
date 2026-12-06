@@ -1,86 +1,198 @@
 [
   {
-    "prompt": "Một bình kín chia làm hai ngăn bằng nhau: ngăn 1 chứa $2\\text{ mol}$ khí lý tưởng ở $300\\text{ K}$, ngăn 2 là chân không hoàn toàn. Toàn bộ bình được bọc cách nhiệt tuyệt đối ($Q = 0$). Khi chọc thủng vách ngăn để khí giãn nở tự do chiếm thể tích $V_2 = 2V_1$, độ biến thiên nội năng $\\Delta U$ và độ biến thiên entropy $\\Delta S$ của khí là:",
+    "prompt": "Trong nhiệt động lực học, cơ thể sống của con người và một lọ thuốc tiêm thủy tinh hàn kín trao đổi nhiệt với tủ lạnh bảo quản lần lượt thuộc loại hệ nào?",
     "options": [
-      { "key": "A", "text": "$\\Delta U = 0$ và $\\Delta S = 2R\\ln 2 \\approx +11{,}53\\text{ J/K}$." },
-      { "key": "B", "text": "$\\Delta U = 0$ và $\\Delta S = 0$ vì quá trình đoạn nhiệt ($Q = 0$)." },
-      { "key": "C", "text": "$\\Delta U < 0$ vì khí tự thực hiện công giãn nở để lấp đầy bình." },
-      { "key": "D", "text": "$\\Delta U = 0$ và $\\Delta S = -2R\\ln 2 < 0$." }
+      { "key": "A", "text": "Cơ thể sống là hệ hở; lọ thuốc hàn kín là hệ kín." },
+      { "key": "B", "text": "Cơ thể sống là hệ cô lập; lọ thuốc hàn kín là hệ hở." },
+      { "key": "C", "text": "Cả hai đều là hệ cô lập." },
+      { "key": "D", "text": "Cả hai đều là hệ kín." }
     ],
     "correctKey": "A",
-    "explanation": "Vì $Q = 0$ và giãn nở vào chân không ($p_{\\text{ngoài}} = 0 \\implies W = 0$), theo Nguyên lý I có $\\Delta U = 0$ nên $T$ không đổi. Tuy nhiên, đây là quá trình bất thuận nghịch nên không được thay $Q = 0$ vào $\\int \\delta Q/T$; tính theo đường đẳng nhiệt thuận nghịch tương đương cho $\\Delta S = nR\\ln(V_2/V_1) = 2R\\ln 2 > 0$.",
+    "explanation": "Hệ hở trao đổi cả vật chất và năng lượng với môi trường (cơ thể ăn uống, hít $O_2$, thải $CO_2$, tỏa nhiệt); hệ kín chỉ trao đổi năng lượng mà không trao đổi vật chất qua biên (lọ thuốc hàn kín).",
     "optionExplanations": {
-      "B": "Công thức $\\Delta S = \\int \\delta Q/T$ chỉ áp dụng cho quá trình thuận nghịch; quá trình đoạn nhiệt bất thuận nghịch luôn làm tăng entropy.",
-      "C": "Khí giãn nở vào chân không không gặp lực cản ngoài nên công $W = 0$, nội năng không bị tiêu hao.",
-      "D": "Theo Nguyên lý II, một quá trình tự phát trong hệ cô lập không bao giờ có độ biến thiên entropy âm."
+      "B": "Hệ cô lập không trao đổi cả vật chất lẫn năng lượng; cơ thể sống ngừng trao đổi chất và năng lượng sẽ chết.",
+      "C": "Trong thực tế tự nhiên không có hệ sinh học nào là hệ cô lập.",
+      "D": "Cơ thể sống luôn trao đổi vật chất liên tục với bên ngoài nên không thể là hệ kín."
     }
   },
   {
-    "prompt": "Trong tế bào ở $37\\ ^\\circ\\text{C}$ ($310\\text{ K}$), phản ứng $A \\rightleftharpoons B$ có $\\Delta G^\\circ = +5{,}0\\text{ kJ/mol}$. Tại một thời điểm, enzym duy trì $[A] = 10\\text{ mM}$ và $[B] = 0{,}20\\text{ mM}$. Nhận định nào đúng về chiều phản ứng và vai trò của enzym?",
+    "prompt": "Đại lượng nào sau đây là **thông số cường độ** (không phụ thuộc vào lượng chất hay kích thước hệ)?",
     "options": [
-      { "key": "A", "text": "Phản ứng tự diễn biến theo chiều thuận ($\\Delta G \\approx -5{,}08\\text{ kJ/mol}$); enzym không làm đổi dấu $\\Delta G$ hay $K$." },
-      { "key": "B", "text": "Phản ứng không thể chạy theo chiều thuận vì $\\Delta G^\\circ > 0$." },
-      { "key": "C", "text": "Enzym làm giảm $\\Delta G^\\circ$ xuống giá trị âm để phản ứng chạy thuận." },
-      { "key": "D", "text": "Phản ứng đang ở trạng thái cân bằng vì có mặt enzym xúc tác." }
+      { "key": "A", "text": "Nhiệt độ $T$ và áp suất $p$." },
+      { "key": "B", "text": "Thể tích $V$ và khối lượng $m$." },
+      { "key": "C", "text": "Nội năng $U$ và số mol $n$." },
+      { "key": "D", "text": "Entropy $S$ và enthalpy $H$." }
     ],
     "correctKey": "A",
-    "explanation": "Thương số $Q = [B]/[A] = 0{,}020$, suy ra $\\Delta G = \\Delta G^\\circ + RT\\ln Q = 5{,}0 + (8{,}314\\times 10^{-3}\\times 310)\\ln(0{,}020) \\approx -5{,}08\\text{ kJ/mol} < 0$, nên phản ứng chạy thuận. Enzym chỉ hạ năng lượng hoạt hóa $E_a$ để tăng tốc độ, không đổi $\\Delta G$ hay $K$.",
+    "explanation": "Nếu chia đôi một bình nước đồng nhất ở $25\\ ^\\circ\\text{C}$, $1\\text{ atm}$ thành hai nửa thì nhiệt độ $T$ và áp suất $p$ giữ nguyên (thông số cường độ), còn $m, V, n, U, H, S$ đều giảm một nửa (thông số quảng độ).",
     "optionExplanations": {
-      "B": "$\\Delta G^\\circ$ chỉ xét tại điều kiện chuẩn ($1\\text{ M}$); chiều thực tế của phản ứng phụ thuộc vào $\\Delta G$ tại nồng độ thực tế của tế bào.",
-      "C": "Chất xúc tác sinh học không bao giờ làm thay đổi các đại lượng nhiệt động hàm trạng thái như $\\Delta H$ hay $\\Delta G^\\circ$.",
-      "D": "Enzym đẩy nhanh tốc độ đạt tới cân bằng, nhưng tại $[B]/[A] = 0{,}02$ thì $\\Delta G \\neq 0$ nên hệ chưa cân bằng."
+      "B": "Thể tích và khối lượng tỷ lệ thuận với kích thước mẫu vật nên là thông số quảng độ.",
+      "C": "Nội năng và số mol phụ thuộc trực tiếp vào lượng vật chất của hệ.",
+      "D": "Entropy toàn phần và enthalpy toàn phần đều mang tính cộng được theo khối lượng nên là thông số quảng độ."
     }
   },
   {
-    "prompt": "Một dung dịch kháng sinh có năng lượng hoạt hóa phân hủy $E_a = 83{,}14\\text{ kJ/mol}$. Ở $25\\ ^\\circ\\text{C}$, thuốc đạt $t_{90} = 365\\text{ ngày}$. Giả sử phân hủy bậc nhất cùng cơ chế, thời gian $t_{90}$ nếu bảo quản nhầm ở $40\\ ^\\circ\\text{C}$ xấp xỉ bao nhiêu? ($R = 8{,}314\\text{ J/(mol}\\cdot\\text{K)}$)",
-    "options": [
-      { "key": "A", "text": "Khoảng $73{,}2\\text{ ngày}$." },
-      { "key": "B", "text": "Khoảng $228\\text{ ngày}$." },
-      { "key": "C", "text": "Khoảng $364{,}4\\text{ ngày}$." },
-      { "key": "D", "text": "Khoảng $1\\,820\\text{ ngày}$." }
-    ],
-    "correctKey": "A",
-    "explanation": "Đổi $T_1 = 298{,}15\\text{ K}$, $T_2 = 313{,}15\\text{ K}$ và $E_a = 83\\,140\\text{ J/mol}$. Ta có $\\ln(k_2/k_1) = \\frac{83\\,140}{8{,}314}(\\frac{1}{298{,}15} - \\frac{1}{313{,}15}) \\approx 1{,}607 \\implies k_2/k_1 \\approx 4{,}99$. Do bậc nhất $t_{90} \\propto 1/k$, nên $t_{90}(40\\ ^\\circ\\text{C}) \\approx 365 / 4{,}99 \\approx 73{,}2\\text{ ngày}$.",
-    "optionExplanations": {
-      "B": "Kết quả này lệch do thay nhiệt độ $^\\circ\\text{C}$ trực tiếp hoặc tính sai đơn vị khi thế vào phương trình Arrhenius.",
-      "C": "Đây là kết quả bẫy nếu quên đổi $E_a$ từ $\\text{kJ/mol}$ sang $\\text{J/mol}$ dẫn đến tỷ số $k_2/k_1 \\approx 1{,}0016$.",
-      "D": "Nhiệt độ tăng làm tốc độ phân hủy tăng lên nên tuổi thọ thuốc $t_{90}$ phải giảm mạnh chứ không thể kéo dài gấp $5$ lần."
-    }
-  },
-  {
-    "prompt": "Trong quá trình phát triển, cơ thể người tổng hợp các đại phân tử ADN, protein có trật tự cao (giảm entropy nội tại). Điều này có vi phạm Nguyên lý II nhiệt động lực học không?",
-    "options": [
-      { "key": "A", "text": "Không, vì cơ thể là hệ hở thải nhiệt và chất thải mang nhiều entropy ra môi trường làm $\\Delta S_{\\text{vũ trụ}} > 0$ (định lý Prigogine)." },
-      { "key": "B", "text": "Có, vì hệ thống sinh học sống là ngoại lệ của vật lý cổ điển." },
-      { "key": "C", "text": "Không, vì Nguyên lý II chỉ áp dụng cho động cơ nhiệt." },
-      { "key": "D", "text": "Không, vì cơ thể người là một hệ cô lập hoàn hảo." }
-    ],
-    "correctKey": "A",
-    "explanation": "Theo định lý Prigogine cho hệ mở, $dS_{\\text{hệ}} = d_e S + d_i S$. Dù sinh vật duy trì trật tự bên trong, quá trình chuyển hóa luôn sinh entropy nội tại ($d_i S > 0$) và xuất khẩu một lượng entropy lớn hơn ra môi trường ($d_e S < 0$), bảo đảm tổng entropy vũ trụ luôn tăng.",
-    "optionExplanations": {
-      "B": "Không có ngoại lệ nào cho Nguyên lý II; mọi quá trình sinh hóa đều tuân thủ chặt chẽ các định luật nhiệt động.",
-      "C": "Nguyên lý II mang tính phổ quát cho mọi hệ vĩ mô, bao gồm cả phản ứng hóa học và hệ thống sống.",
-      "D": "Cơ thể sống liên tục trao đổi thức ăn, oxy, $CO_2$ và nhiệt với môi trường nên là hệ hở, không phải hệ cô lập."
-    }
-  },
-  {
-    "prompt": "Nhóm đại lượng nào sau đây CHỈ gồm các **hàm trạng thái** (chỉ phụ thuộc trạng thái đầu và cuối, không phụ thuộc đường đi của quá trình)?",
+    "prompt": "Nhóm đại lượng nào sau đây CHỈ gồm các **hàm trạng thái** (giá trị biến thiên chỉ phụ thuộc trạng thái đầu và trạng thái cuối, không phụ thuộc đường đi)?",
     "options": [
       { "key": "A", "text": "Nội năng $U$, enthalpy $H$, entropy $S$, năng lượng tự do Gibbs $G$." },
-      { "key": "B", "text": "Nhiệt $Q$, công $W$, nội năng $U$, enthalpy $H$." },
-      { "key": "C", "text": "Nhiệt $Q$ và công $W$." },
-      { "key": "D", "text": "Công $W$, áp suất $p$, thể tích $V$." }
+      { "key": "B", "text": "Nhiệt $Q$, công $W$, nội năng $U$." },
+      { "key": "C", "text": "Chỉ có nhiệt $Q$ và công $W$." },
+      { "key": "D", "text": "Công $W$ và áp suất $p$." }
     ],
     "correctKey": "A",
-    "explanation": "$U, H, S, G, F, p, V, T$ là các hàm trạng thái ($\\oint dX = 0$). Ngược lại, nhiệt $Q$ và công $W$ là hàm quá trình, giá trị của chúng phụ thuộc trực tiếp vào con đường thực hiện biến đổi.",
+    "explanation": "Các thế nhiệt động $U, H, S, G$ là hàm trạng thái. Ngược lại, nhiệt $Q$ và công $W$ là hàm quá trình, giá trị của chúng phụ thuộc vào cách thức thực hiện quá trình.",
     "optionExplanations": {
       "B": "Nhiệt $Q$ và công $W$ thay đổi theo đường đi giữa hai trạng thái nên không phải hàm trạng thái.",
-      "C": "Cả $Q$ và $W$ đều là hai hàm quá trình điển hình trong nhiệt động lực học.",
-      "D": "Tuy $p$ và $V$ là thông số trạng thái, công $W = -\\int p\\,dV$ phụ thuộc đường cong trên đồ thị $p$–$V$."
+      "C": "Cả $Q$ và $W$ đều là hai hàm quá trình điển hình.",
+      "D": "Công cơ học $W = -\\int p\\,dV$ là diện tích dưới đường đi trên đồ thị $p$–$V$ nên phụ thuộc đường đi."
     }
   },
   {
-    "prompt": "Một động cơ nhiệt lý tưởng (Carnot) hoạt động giữa nguồn nóng ở $127\\ ^\\circ\\text{C}$ và nguồn lạnh ở $27\\ ^\\circ\\text{C}$. Hiệu suất cực đại lý thuyết của động cơ này là:",
+    "prompt": "Trong một quá trình **đoạn nhiệt** (adiabatic) của hệ nhiệt động, đại lượng nào sau đây chắc chắn bằng $0$?",
+    "options": [
+      { "key": "A", "text": "Nhiệt lượng trao đổi qua biên hệ ($Q = 0$)." },
+      { "key": "B", "text": "Biến thiên nhiệt độ của hệ ($\\Delta T = 0$)." },
+      { "key": "C", "text": "Công cơ học mà hệ thực hiện ($W = 0$)." },
+      { "key": "D", "text": "Biến thiên nội năng ($\\Delta U = 0$)." }
+    ],
+    "correctKey": "A",
+    "explanation": "Đoạn nhiệt nghĩa là hệ được cách nhiệt hoàn toàn, không trao đổi nhiệt với môi trường ($Q = 0$). Lúc này $\\Delta U = W_{\\text{nhận}}$, nên nếu hệ sinh công giãn nở thì nội năng và nhiệt độ giảm xuống ($\\Delta T \\neq 0$).",
+    "optionExplanations": {
+      "B": "Nhiệt độ không đổi ($\\Delta T = 0$) là đặc trưng của quá trình đẳng nhiệt, không phải đoạn nhiệt.",
+      "C": "Công $W = 0$ là đặc trưng của quá trình đẳng tích (vách cứng không đổi thể tích).",
+      "D": "Trong quá trình đoạn nhiệt có sinh công hoặc nhận công thì nội năng $U$ vẫn thay đổi."
+    }
+  },
+  {
+    "prompt": "Nguyên lý thứ không của nhiệt động lực học (nếu hệ A cân bằng nhiệt với hệ C và hệ B cân bằng nhiệt với hệ C thì A cân bằng nhiệt với B) là cơ sở khoa học trực tiếp cho:",
+    "options": [
+      { "key": "A", "text": "Việc dùng nhiệt kế để đo và so sánh nhiệt độ các vật." },
+      { "key": "B", "text": "Định luật bảo toàn khối lượng." },
+      { "key": "C", "text": "Sự tăng entropy của vũ trụ." },
+      { "key": "D", "text": "Hiệu suất của động cơ nhiệt Carnot." }
+    ],
+    "correctKey": "A",
+    "explanation": "Nhờ tính chất bắc cầu của cân bằng nhiệt (Nguyên lý 0), ta có thể dùng một nhiệt kế (hệ C) đi đo lần lượt hai bệnh nhân hoặc hai bình dung dịch để biết chúng có cùng nhiệt độ hay không.",
+    "optionExplanations": {
+      "B": "Bảo toàn khối lượng là định luật hóa học cơ bản, không xuất phát từ Nguyên lý 0.",
+      "C": "Sự tăng entropy thuộc nội dung của Nguyên lý II nhiệt động lực học.",
+      "D": "Hiệu suất Carnot là hệ quả của Nguyên lý I và Nguyên lý II."
+    }
+  },
+  {
+    "prompt": "Một dung dịch thuốc được làm ấm từ $20\\ ^\\circ\\text{C}$ lên $35\\ ^\\circ\\text{C}$. Độ chênh lệch nhiệt độ $\\Delta T$ tính theo thang Kelvin (K) và giá trị nhiệt độ cuối tính theo Kelvin lần lượt bằng:",
+    "options": [
+      { "key": "A", "text": "$\\Delta T = 15\\text{ K}$ và $T_{\\text{cuối}} \\approx 308\\text{ K}$." },
+      { "key": "B", "text": "$\\Delta T = 288\\text{ K}$ và $T_{\\text{cuối}} \\approx 308\\text{ K}$." },
+      { "key": "C", "text": "$\\Delta T = 15\\text{ K}$ và $T_{\\text{cuối}} = 35\\text{ K}$." },
+      { "key": "D", "text": "$\\Delta T = 258\\text{ K}$ và $T_{\\text{cuối}} \\approx 238\\text{ K}$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Mối liên hệ $T(\\text{K}) = t(^\\circ\\text{C}) + 273{,}15$ nên $T_{\\text{cuối}} = 35 + 273 = 308\\text{ K}$. Vì hai thang chỉ lệch gốc $0$ chứ cùng độ chia nên độ chênh $\\Delta T(\\text{K}) = \\Delta t(^\\circ\\text{C}) = 35 - 20 = 15\\text{ K}$.",
+    "optionExplanations": {
+      "B": "Sai lầm kinh điển: cộng thêm $273$ vào cả độ chênh $\\Delta T$ ($15 + 273 = 288\\text{ K}$).",
+      "C": "Nhiệt độ tuyệt đối $35\\text{ K}$ tương đương $-238\\ ^\\circ\\text{C}$ rất lạnh, không phải $35\\ ^\\circ\\text{C}$.",
+      "D": "Trừ $273$ cho độ chênh nhiệt độ hoặc đổi nhầm chiều dấu phép cộng."
+    }
+  },
+  {
+    "prompt": "Theo quy ước $\\Delta U = Q + W_{\\text{nhận}}$, một hệ nhận $150\\text{ J}$ nhiệt lượng từ bên ngoài và thực hiện công $60\\text{ J}$ đẩy piston giãn ra môi trường. Nội năng của hệ biến thiên thế nào?",
+    "options": [
+      { "key": "A", "text": "Tăng thêm $90\\text{ J}$ ($\\Delta U = +90\\text{ J}$)." },
+      { "key": "B", "text": "Tăng thêm $210\\text{ J}$ ($\\Delta U = +210\\text{ J}$)." },
+      { "key": "C", "text": "Giảm đi $90\\text{ J}$ ($\\Delta U = -90\\text{ J}$)." },
+      { "key": "D", "text": "Không đổi ($\\Delta U = 0$)." }
+    ],
+    "correctKey": "A",
+    "explanation": "Hệ nhận nhiệt nên $Q = +150\\text{ J}$; hệ sinh công đẩy môi trường tức công nhận vào âm ($W_{\\text{nhận}} = -60\\text{ J}$). Vậy $\\Delta U = 150 + (-60) = +90\\text{ J}$.",
+    "optionExplanations": {
+      "B": "Lấy $150 + 60 = 210\\text{ J}$ là nhầm dấu công hệ sinh ra thành công hệ nhận vào.",
+      "C": "Vì nhiệt nhận vào lớn hơn công sinh ra nên nội năng phải tăng chứ không giảm.",
+      "D": "Nội năng chỉ bằng $0$ trong chu trình kín hoặc đẳng nhiệt khí lý tưởng."
+    }
+  },
+  {
+    "prompt": "Cần bao nhiêu nhiệt lượng để làm ấm $200\\text{ g}$ dung dịch thuốc loãng (nhiệt dung riêng $c = 4{,}18\\text{ kJ/(kg}\\cdot\\text{K)}$) từ $20\\ ^\\circ\\text{C}$ lên $35\\ ^\\circ\\text{C}$ (bỏ qua thất thoát nhiệt)?",
+    "options": [
+      { "key": "A", "text": "Khoảng $12{,}5\\text{ kJ}$." },
+      { "key": "B", "text": "Khoảng $12\\,540\\text{ kJ}$." },
+      { "key": "C", "text": "Khoảng $241\\text{ kJ}$." },
+      { "key": "D", "text": "Khoảng $0{,}836\\text{ kJ}$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Đổi $m = 0{,}200\\text{ kg}$ và $\\Delta T = 15\\text{ K}$. Áp dụng $Q = mc\\Delta T = 0{,}200 \\times 4{,}18 \\times 15 = 12{,}54\\text{ kJ} \\approx 12{,}5\\text{ kJ}$.",
+    "optionExplanations": {
+      "B": "Con số $12\\,540\\text{ kJ}$ bị quên đổi $200\\text{ g}$ sang $0{,}200\\text{ kg}$ (sai gấp $1\\,000$ lần).",
+      "C": "Con số $241\\text{ kJ}$ xảy ra khi cộng thêm $273$ vào $\\Delta T$ ($\\Delta T = 288\\text{ K}$).",
+      "D": "Quên nhân với độ tăng nhiệt độ $15\\text{ K}$."
+    }
+  },
+  {
+    "prompt": "Trong một phản ứng hóa học tiến hành ở bình hở áp suất không đổi (áp suất khí quyển, chỉ có công giãn nở), nhiệt lượng trao đổi $Q_p$ bằng với biến thiên của hàm nhiệt động nào?",
+    "options": [
+      { "key": "A", "text": "Biến thiên enthalpy ($Q_p = \\Delta H$)." },
+      { "key": "B", "text": "Biến thiên nội năng ($Q_p = \\Delta U$)." },
+      { "key": "C", "text": "Biến thiên entropy ($Q_p = \\Delta S$)." },
+      { "key": "D", "text": "Luôn bằng $0$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Ở áp suất không đổi, nhiệt lượng trao đổi vừa bằng độ biến thiên enthalpy $H = U + pV$, tức $Q_p = \\Delta H$. (Ở thể tích không đổi mới có $Q_V = \\Delta U$).",
+    "optionExplanations": {
+      "B": "$Q_V = \\Delta U$ chỉ đúng cho quá trình đẳng tích (vách cứng không giãn nở).",
+      "C": "Enthalpy có đơn vị năng lượng (J, kJ), còn entropy có đơn vị J/K nên không thể bằng nhiệt lượng.",
+      "D": "Phản ứng tỏa nhiệt ($\\Delta H < 0$) hoặc thu nhiệt ($\\Delta H > 0$) đều trao đổi nhiệt lượng khác $0$ với môi trường."
+    }
+  },
+  {
+    "prompt": "Định luật Hess khẳng định hiệu ứng nhiệt của một phản ứng hóa học ở điều kiện đẳng áp chỉ phụ thuộc vào trạng thái đầu và cuối, không phụ thuộc các bước trung gian. Cơ sở lý thuyết của định luật này là:",
+    "options": [
+      { "key": "A", "text": "Vì enthalpy $H$ là một hàm trạng thái." },
+      { "key": "B", "text": "Vì mọi phản ứng đều chạy thuận nghịch." },
+      { "key": "C", "text": "Vì nhiệt lượng $Q$ luôn luôn là hàm trạng thái ở mọi quá trình." },
+      { "key": "D", "text": "Vì chất xúc tác làm tăng $\\Delta H$ lên nhiều lần." }
+    ],
+    "correctKey": "A",
+    "explanation": "Trong điều kiện đẳng áp, $Q_p = \\Delta H$. Vì $H$ là hàm trạng thái nên $\\Delta H$ chỉ phụ thuộc trạng thái đầu (chất tham gia) và trạng thái cuối (sản phẩm), giúp tính nhiệt chuyển hóa sinh học qua nhiều bước trung gian.",
+    "optionExplanations": {
+      "B": "Hầu hết phản ứng sinh hóa phức tạp diễn ra qua nhiều bước bất thuận nghịch nhưng vẫn tuân theo định luật Hess.",
+      "C": "Nhiệt $Q$ nói chung là hàm quá trình; chỉ trong điều kiện đặc biệt đẳng áp hoặc đẳng tích nó mới trùng với $\\Delta H$ hay $\\Delta U$.",
+      "D": "Chất xúc tác không bao giờ làm thay đổi hiệu ứng nhiệt $\\Delta H$ của phản ứng."
+    }
+  },
+  {
+    "prompt": "Trong một phản ứng đẳng tích (thể tích không đổi, $W = 0$), hệ tỏa ra môi trường $50\\text{ kJ}$ nhiệt lượng. Giá trị của $Q$ và $\\Delta U$ là:",
+    "options": [
+      { "key": "A", "text": "$Q = -50\\text{ kJ}$ và $\\Delta U = -50\\text{ kJ}$." },
+      { "key": "B", "text": "$Q = +50\\text{ kJ}$ và $\\Delta U = +50\\text{ kJ}$." },
+      { "key": "C", "text": "$Q = -50\\text{ kJ}$ và $\\Delta U = 0$." },
+      { "key": "D", "text": "$Q = 0$ và $\\Delta U = -50\\text{ kJ}$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo quy ước, hệ tỏa nhiệt ra ngoài nên $Q = -50\\text{ kJ}$; do thể tích không đổi nên $W = 0$, suy ra $\\Delta U = Q_V = -50\\text{ kJ}$.",
+    "optionExplanations": {
+      "B": "Dấu dương $+50\\text{ kJ}$ tương ứng với trường hợp hệ nhận nhiệt (thu nhiệt) chứ không phải tỏa nhiệt.",
+      "C": "Vì không có công bù vào nên khi hệ tỏa nhiệt, nội năng của hệ phải giảm đi $50\\text{ kJ}$.",
+      "D": "Hệ có trao đổi nhiệt với môi trường nên $Q \\neq 0$."
+    }
+  },
+  {
+    "prompt": "Trong điều kiện bình thường, năng lượng giải phóng từ oxy hóa hoàn toàn $1\\text{ g}$ glucid, $1\\text{ g}$ protein và $1\\text{ g}$ lipid trong cơ thể cho giá trị lớn nhất ở nhóm chất nào?",
+    "options": [
+      { "key": "A", "text": "Lipid ($\\approx 9\\text{ kcal/g}$ hay $38\\text{ kJ/g}$), cao hơn gấp đôi glucid và protein ($\\approx 4\\text{ kcal/g}$)." },
+      { "key": "B", "text": "Glucid cao nhất vì dễ hấp thu nhất." },
+      { "key": "C", "text": "Protein cao nhất vì có nitơ." },
+      { "key": "D", "text": "Cả ba nhóm đều cho đúng $4\\text{ kcal/g}$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Do lipid chứa tỷ lệ nguyên tử C và H ở trạng thái khử cao hơn nhiều so với glucid và protein, quá trình oxy hóa $1\\text{ g}$ lipid giải phóng năng lượng khoảng $9\\text{ kcal}$ ($38\\text{ kJ}$), cao gấp hơn $2$ lần glucid và protein ($\\approx 4\\text{ kcal/g}$).",
+    "optionExplanations": {
+      "B": "Glucid là nguồn năng lượng nhanh và ưu tiên nhưng mật độ năng lượng trên mỗi gam thấp hơn lipid.",
+      "C": "Trong cơ thể, protein oxy hóa không hoàn toàn đến $\\text{CO}_2, \\text{H}_2\\text{O}$ mà thải nitơ dạng ure nên năng lượng sinh học chỉ khoảng $4\\text{ kcal/g}$.",
+      "D": "Mật độ năng lượng của lipid cao hơn hẳn hai nhóm còn lại."
+    }
+  },
+  {
+    "prompt": "Một máy nhiệt lý tưởng (Carnot) nhận nhiệt từ nguồn nóng ở $127\\ ^\\circ\\text{C}$ và nhả nhiệt cho nguồn lạnh ở $27\\ ^\\circ\\text{C}$. Hiệu suất cực đại của máy nhiệt này bằng:",
     "options": [
       { "key": "A", "text": "$25\\%$." },
       { "key": "B", "text": "$78{,}7\\%$." },
@@ -88,155 +200,283 @@
       { "key": "D", "text": "$50\\%$." }
     ],
     "correctKey": "A",
-    "explanation": "Bắt buộc đổi sang Kelvin: $T_{\\text{nóng}} = 127 + 273 = 400\\text{ K}$, $T_{\\text{lạnh}} = 27 + 273 = 300\\text{ K}$. Hiệu suất Carnot là $\\eta_{\\max} = 1 - \\frac{300}{400} = 0{,}25 = 25\\%$.",
+    "explanation": "Bắt buộc đổi sang thang Kelvin: $T_1 = 127 + 273 = 400\\text{ K}$ và $T_2 = 27 + 273 = 300\\text{ K}$. Hiệu suất Carnot $\\eta_{\\max} = 1 - \\frac{300}{400} = 25\\%$.",
     "optionExplanations": {
-      "B": "Kết quả $78{,}7\\%$ là bẫy dùng trực tiếp độ C: $1 - 27/127$.",
-      "C": "Hiệu suất $100\\%$ chỉ xảy ra nếu nguồn lạnh ở $0\\text{ K}$ tuyệt đối, điều bất khả thi theo Nguyên lý II và III.",
-      "D": "Tỷ số $300/400 = 0{,}75$ nên hiệu suất bằng $0{,}25$, không phải $0{,}50$."
+      "B": "Giá trị $78{,}7\\%$ là bẫy kinh điển do thay trực tiếp độ C: $1 - 27/127$.",
+      "C": "Hiệu suất $100\\%$ vi phạm phát biểu Kelvin–Planck của Nguyên lý II nhiệt động lực học.",
+      "D": "Tỷ số nhiệt độ tuyệt đối $300/400 = 0{,}75$ nên hiệu suất chỉ đạt $0{,}25$."
     }
   },
   {
-    "prompt": "Một phản ứng tổng hợp dược chất có $\\Delta H < 0$ và $\\Delta S < 0$ (giả sử ít đổi theo nhiệt độ). Phản ứng tự diễn biến theo chiều thuận khi nào?",
+    "prompt": "Cơ thể sống liên tục tổng hợp các đại phân tử có trật tự cao như ADN, protein (giảm entropy cục bộ). Điều này có vi phạm Nguyên lý II nhiệt động lực học không?",
     "options": [
-      { "key": "A", "text": "Ở nhiệt độ đủ thấp để $|T\\Delta S| < |\\Delta H|$." },
+      { "key": "A", "text": "Không, vì cơ thể là hệ hở trao đổi năng lượng và thải nhiệt, chất thải làm tăng entropy của môi trường xung quanh nhiều hơn mức giảm bên trong." },
+      { "key": "B", "text": "Có, vì sinh vật sống nằm ngoài phạm vi vật lý." },
+      { "key": "C", "text": "Không, vì cơ thể người là một hệ cô lập." },
+      { "key": "D", "text": "Không, vì entropy của nước đá và tế bào luôn bằng $0$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Nguyên lý tăng entropy chỉ áp dụng cho hệ cô lập (hoặc tổng cả hệ + môi trường). Cơ thể sống là hệ hở duy trì trật tự nhờ tiêu thụ năng lượng thức ăn và thải nhiệt, chất thải mang nhiều entropy ra ngoài nên tổng $\\Delta S_{\\text{vũ trụ}} > 0$.",
+    "optionExplanations": {
+      "B": "Mọi sinh vật sống đều tuân thủ nghiêm ngặt các định luật nhiệt động lực học.",
+      "C": "Cơ thể sống liên tục trao đổi vật chất và nhiệt với môi trường nên là hệ hở.",
+      "D": "Chỉ tinh thể hoàn hảo ở $0\\text{ K}$ mới có entropy tiến tới $0$ theo Nguyên lý III."
+    }
+  },
+  {
+    "prompt": "Sắp xếp các trạng thái vật chất sau đây của cùng một dược chất (ở cùng số mol) theo thứ tự entropy $S$ tăng dần (từ trật tự nhất đến hỗn loạn nhất):",
+    "options": [
+      { "key": "A", "text": "Tinh thể rắn $<$ chất lỏng $<$ chất khí." },
+      { "key": "B", "text": "Chất khí $<$ chất lỏng $<$ tinh thể rắn." },
+      { "key": "C", "text": "Chất lỏng $<$ tinh thể rắn $<$ chất khí." },
+      { "key": "D", "text": "Entropy của cả ba trạng thái luôn bằng nhau." }
+    ],
+    "correctKey": "A",
+    "explanation": "Entropy $S$ đặc trưng cho mức độ hỗn loạn phân tử: tinh thể rắn xếp theo mạng lưới cố định nên $S$ nhỏ nhất; sang pha lỏng các phân tử trượt tự do hơn; sang pha khí phân tử chuyển động hỗn loạn tự do nên $S$ lớn nhất.",
+    "optionExplanations": {
+      "B": "Thứ tự này bị xếp ngược từ hỗn loạn nhất về trật tự nhất.",
+      "C": "Chất lỏng có độ tự do chuyển động lớn hơn mạng tinh thể rắn.",
+      "D": "Mỗi lần chuyển pha nóng chảy hoặc hóa hơi đều làm tăng đáng kể entropy của chất."
+    }
+  },
+  {
+    "prompt": "Phát biểu nào sau đây phản ánh đúng nội dung của **Nguyên lý II nhiệt động lực học** (theo Clausius)?",
+    "options": [
+      { "key": "A", "text": "Nhiệt không thể tự truyền từ vật lạnh sang vật nóng hơn nếu không có công từ bên ngoài tác động." },
+      { "key": "B", "text": "Nhiệt luôn tự truyền từ vật lạnh sang vật nóng." },
+      { "key": "C", "text": "Có thể chế tạo động cơ chuyển hóa $100\\%$ nhiệt lượng nhận được thành công cơ học trong một chu trình." },
+      { "key": "D", "text": "Năng lượng của vũ trụ luôn tự sinh ra thêm." }
+    ],
+    "correctKey": "A",
+    "explanation": "Phát biểu Clausius nêu rõ chiều tự phát của truyền nhiệt luôn đi từ nóng sang lạnh; tủ lạnh muốn lấy nhiệt từ ngăn lạnh đẩy ra phòng ấm hơn bắt buộc phải cắm điện tiêu thụ công của máy nén.",
+    "optionExplanations": {
+      "B": "Chiều truyền nhiệt tự phát luôn đi từ nơi có nhiệt độ cao sang nơi có nhiệt độ thấp.",
+      "C": "Động cơ chuyển $100\\%$ nhiệt thành công là động cơ vĩnh cửu loại 2, bất khả thi theo phát biểu Kelvin–Planck.",
+      "D": "Bảo toàn năng lượng (không tự sinh ra hay mất đi) là nội dung của Nguyên lý I."
+    }
+  },
+  {
+    "prompt": "Khi một vật phẩm sinh học đạt tới trạng thái **cân bằng nhiệt động** thực sự với môi trường xung quanh (không còn chênh lệch nhiệt độ, nồng độ, điện thế), điều đó tương ứng với trạng thái nào của sinh vật?",
+    "options": [
+      { "key": "A", "text": "Trạng thái chết (ngừng mọi quá trình sống); sinh vật sống chỉ tồn tại ở trạng thái dừng (steady state) xa cân bằng." },
+      { "key": "B", "text": "Trạng thái khỏe mạnh nhất." },
+      { "key": "C", "text": "Trạng thái đang ngủ sâu bình thường." },
+      { "key": "D", "text": "Trạng thái tăng trưởng nhanh nhất." }
+    ],
+    "correctKey": "A",
+    "explanation": "Sự sống cần các gradien nồng độ, điện thế màng và chênh lệch năng lượng để thực hiện chuyển hóa; nếu mọi gradien triệt tiêu đạt cân bằng nhiệt động hoàn toàn thì tế bào ngừng hoạt động và chết.",
+    "optionExplanations": {
+      "B": "Cơ thể khỏe mạnh duy trì hằng tính nội môi ở trạng thái dừng động (hệ hở liên tục tiêu thụ năng lượng để giữ gradien).",
+      "C": "Khi ngủ tế bào vẫn duy trì bơm ion, hô hấp tế bào và thân nhiệt ổn định khác môi trường.",
+      "D": "Tăng trưởng đòi hỏi tiêu thụ năng lượng mạnh và xa trạng thái cân bằng nhất."
+    }
+  },
+  {
+    "prompt": "Với cùng một chất, sự nóng chảy và sự bay hơi tự nhiên đều làm tăng entropy ($\\Delta S > 0$). Tại sao nước lỏng ở $-10\\ ^\\circ\\text{C}$ lại tự đóng băng thành nước đá (làm giảm entropy của nước)?",
+    "options": [
+      { "key": "A", "text": "Vì quá trình đóng băng tỏa nhiệt ra môi trường lạnh làm entropy môi trường tăng mạnh hơn mức giảm entropy của nước ($\\Delta S_{\\text{tổng}} > 0$)." },
+      { "key": "B", "text": "Vì nước đóng băng vi phạm Nguyên lý II." },
+      { "key": "C", "text": "Vì nước đá có entropy lớn hơn nước lỏng." },
+      { "key": "D", "text": "Vì ở $-10\\ ^\\circ\\text{C}$ nhiệt độ Kelvin bằng $-10\\text{ K}$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Ở $-10\\ ^\\circ\\text{C}$ ($263\\text{ K}$), nhiệt lượng tỏa ra từ nước đá truyền vào môi trường làm tăng entropy môi trường đủ lớn để $\\Delta S_{\\text{nước}} + \\Delta S_{\\text{môi trường}} > 0$ (hay xét theo Gibbs: $\\Delta G = \\Delta H - T\\Delta S < 0$).",
+    "optionExplanations": {
+      "B": "Không vi phạm Nguyên lý II vì luôn phải xét tổng entropy của hệ và môi trường trao đổi nhiệt.",
+      "C": "Tinh thể nước đá có trật tự hơn nước lỏng nên entropy của nước đá nhỏ hơn nước lỏng.",
+      "D": "Nhiệt độ $-10\\ ^\\circ\\text{C}$ tương ứng với $263\\text{ K}$, luôn dương trong thang Kelvin."
+    }
+  },
+  {
+    "prompt": "Một phản ứng hóa học ở $298\\text{ K}$ có $\\Delta H = -12\\text{ kJ/mol}$ và $\\Delta S = -30\\text{ J/(mol}\\cdot\\text{K)}$. Giá trị biến thiên năng lượng tự do Gibbs $\\Delta G = \\Delta H - T\\Delta S$ bằng:",
+    "options": [
+      { "key": "A", "text": "$-3{,}06\\text{ kJ/mol}$ (thuận lợi theo chiều thuận ở nhiệt độ này)." },
+      { "key": "B", "text": "$+8\\,928\\text{ kJ/mol}$." },
+      { "key": "C", "text": "$-20{,}94\\text{ kJ/mol}$." },
+      { "key": "D", "text": "$+3{,}06\\text{ kJ/mol}$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Phải đổi $\\Delta S = -30\\text{ J/(mol}\\cdot\\text{K)} = -0{,}030\\text{ kJ/(mol}\\cdot\\text{K)}$ cho khớp đơn vị với $\\Delta H$. Khi đó $\\Delta G = -12 - 298\\times (-0{,}030) = -12 + 8{,}94 = -3{,}06\\text{ kJ/mol} < 0$.",
+    "optionExplanations": {
+      "B": "Lỗi cực kỳ phổ biến: quên đổi $\\Delta S$ từ Jun sang kilojun khi trừ cho $\\Delta H$ đang tính bằng kJ.",
+      "C": "Sai dấu khi nhân $-T\\Delta S$ với $\\Delta S$ âm (trừ cho số âm phải thành cộng).",
+      "D": "Ngược dấu kết quả phép tính $\\Delta G$."
+    }
+  },
+  {
+    "prompt": "Trong điều kiện nhiệt độ và áp suất không đổi, phản ứng có $\\Delta H < 0$ và $\\Delta S < 0$ sẽ tự diễn biến theo chiều thuận khi nào?",
+    "options": [
+      { "key": "A", "text": "Ở nhiệt độ đủ thấp để $|T\\Delta S| < |\\Delta H|$ (làm $\\Delta G < 0$)." },
       { "key": "B", "text": "Ở nhiệt độ rất cao." },
       { "key": "C", "text": "Ở mọi nhiệt độ." },
-      { "key": "D", "text": "Không bao giờ tự diễn biến ở bất kỳ nhiệt độ nào." }
+      { "key": "D", "text": "Không bao giờ tự diễn biến." }
     ],
     "correctKey": "A",
-    "explanation": "Từ $\\Delta G = \\Delta H - T\\Delta S$: vì $\\Delta H < 0$ thuận lợi còn $-T\\Delta S > 0$ bất lợi, muốn $\\Delta G < 0$ thì nhiệt độ $T$ phải đủ nhỏ để số hạng $-T\\Delta S$ không lấn át $\\Delta H$.",
+    "explanation": "Với $\\Delta G = \\Delta H - T\\Delta S$: $\\Delta H < 0$ thuận lợi còn $-T\\Delta S > 0$ cản trở, nên muốn $\\Delta G < 0$ thì nhiệt độ $T$ phải đủ nhỏ.",
     "optionExplanations": {
-      "B": "Khi $T$ rất cao, số hạng dương $-T\\Delta S$ thắng thế làm $\\Delta G > 0$, phản ứng sẽ đảo chiều.",
-      "C": "Phản ứng tự diễn biến ở mọi nhiệt độ chỉ xảy ra khi $\\Delta H < 0$ và $\\Delta S > 0$.",
-      "D": "Trường hợp không bao giờ tự diễn biến xảy ra khi $\\Delta H > 0$ và $\\Delta S < 0$."
+      "B": "Khi $T$ quá cao, số hạng dương $-T\\Delta S$ thắng thế khiến $\\Delta G > 0$ và phản ứng không tự chạy thuận.",
+      "C": "Tự diễn biến ở mọi nhiệt độ chỉ đúng khi $\\Delta H < 0$ và $\\Delta S > 0$.",
+      "D": "Không tự diễn biến ở mọi nhiệt độ ứng với $\\Delta H > 0$ và $\\Delta S < 0$."
     }
   },
   {
-    "prompt": "Để kiểm tra một mẫu nguyên liệu thuốc có bị chuyển dạng đa hình (nóng chảy ở nhiệt độ khác) hay có nhiệt độ chuyển pha thủy tinh $T_g$ không (khi khối lượng mẫu không đổi), kỹ thuật phân tích nhiệt nào phù hợp nhất?",
+    "prompt": "Nếu một phản ứng tổng hợp dược chất có $\\Delta G = -50\\text{ kJ/mol}$ ở nhiệt độ phòng nhưng thực tế để bình phản ứng cả tuần vẫn không thấy tạo sản phẩm, giải thích hợp lý nhất là:",
     "options": [
-      { "key": "A", "text": "Nhiệt lượng kế quét vi sai (DSC)." },
-      { "key": "B", "text": "Phân tích nhiệt trọng lượng (TGA)." },
-      { "key": "C", "text": "Đo pH kế dung dịch." },
-      { "key": "D", "text": "Khúc xạ kế Abbe." }
+      { "key": "A", "text": "Dấu âm của $\\Delta G$ chỉ cho biết chiều thuận lợi về mặt nhiệt động, không cho biết tốc độ phản ứng (năng lượng hoạt hóa $E_a$ quá cao)." },
+      { "key": "B", "text": "Công thức Gibbs bị sai ở nhiệt độ phòng." },
+      { "key": "C", "text": "Phản ứng có $\\Delta G$ âm thì chắc chắn không thể xảy ra." },
+      { "key": "D", "text": "Phản ứng chỉ xảy ra khi $\\Delta G > 0$." }
     ],
     "correctKey": "A",
-    "explanation": "DSC theo dõi dòng nhiệt hấp thụ hoặc tỏa ra của mẫu theo chương trình nhiệt độ, nên phát hiện chính xác các chuyển pha không làm đổi khối lượng như nóng chảy, kết tinh lại giữa các dạng đa hình hay $T_g$.",
+    "explanation": "Cần phân biệt rạch ròi nhiệt động học ($\\Delta G < 0$: có khả năng tự diễn biến) với động học (tốc độ nhanh hay chậm phụ thuộc rào cản năng lượng hoạt hóa $E_a$). Cần thêm chất xúc tác hoặc gia nhiệt nhẹ để vượt $E_a$.",
     "optionExplanations": {
-      "B": "TGA chỉ ghi nhận sự thay đổi khối lượng (như bay hơi dung môi/nước kết tinh hoặc phân hủy sinh khí), bỏ sót chuyển pha nóng chảy hay chuyển dạng đa hình.",
-      "C": "Máy đo pH chỉ đo hoạt độ ion $H^+$ trong pha lỏng, không khảo sát chuyển pha nhiệt của chất rắn.",
-      "D": "Khúc xạ kế dùng đo chiết suất chất lỏng trong suốt, không phân tích đa hình bột rắn theo nhiệt độ."
+      "B": "Tiêu chuẩn $\\Delta G < 0$ vẫn hoàn toàn đúng ở nhiệt độ phòng trong điều kiện đẳng nhiệt đẳng áp.",
+      "C": "$\\Delta G < 0$ cho thấy chiều thuận là thuận lợi về năng lượng chứ không phải không thể xảy ra.",
+      "D": "Trong điều kiện đẳng nhiệt đẳng áp, chiều tự diễn biến luôn tương ứng với $\\Delta G < 0$."
     }
   },
   {
-    "prompt": "So với dạng tinh thể bền nhiệt động, dạng vô định hình (amorphous) của một dược chất ít tan thường có đặc điểm nào sau đây?",
+    "prompt": "Vai trò chính của **enzym** (chất xúc tác sinh học) đối với một phản ứng chuyển hóa trong tế bào là:",
     "options": [
-      { "key": "A", "text": "Năng lượng tự do $G$ cao hơn, độ tan và tốc độ hòa tan cao hơn nhưng kém ổn định hơn." },
-      { "key": "B", "text": "Năng lượng tự do thấp hơn và độ tan thấp hơn." },
-      { "key": "C", "text": "Độ tan giống hệt dạng tinh thể vì có cùng công thức hóa học." },
-      { "key": "D", "text": "Không thể chuyển pha về dạng tinh thể trong suốt thời gian bảo quản." }
+      { "key": "A", "text": "Hạ thấp năng lượng hoạt hóa $E_a$ để phản ứng nhanh đạt cân bằng, hoàn toàn không làm đổi $\\Delta G$ hay hằng số cân bằng $K$." },
+      { "key": "B", "text": "Làm thay đổi $\\Delta G$ từ dương sang âm để phản ứng không tự phát trở thành tự phát." },
+      { "key": "C", "text": "Cung cấp thêm nhiệt lượng cho phản ứng." },
+      { "key": "D", "text": "Làm tăng hằng số cân bằng $K$ lên gấp $100$ lần." }
     ],
     "correctKey": "A",
-    "explanation": "Dạng vô định hình thiếu trật tự mạng tinh thể dài hạn nên có mức năng lượng tự do $G$ cao hơn, dễ phá vỡ để hòa tan vào dung môi (tăng độ tan biểu kiến), nhưng về nhiệt động luôn có xu hướng kết tinh lại thành dạng bền hơn.",
+    "explanation": "Chất xúc tác nói chung và enzym nói riêng chỉ tạo con đường phản ứng mới có năng lượng hoạt hóa $E_a$ thấp hơn, tăng tốc độ cả chiều thuận lẫn chiều nghịch như nhau nên không thay đổi $\\Delta H, \\Delta G$ hay vị trí cân bằng.",
     "optionExplanations": {
-      "B": "Dạng có năng lượng tự do thấp nhất chính là dạng tinh thể bền nhất, có độ tan thấp nhất.",
-      "C": "Độ tan phụ thuộc vào $\\Delta G_{\\text{mạng}}$, nên cùng công thức phân tử nhưng khác trạng thái rắn sẽ cho độ tan khác nhau rõ rệt.",
-      "D": "Dạng vô định hình ở trạng thái giả bền nên dễ bị kết tinh lại nếu gặp ẩm hoặc nhiệt độ vượt $T_g$."
+      "B": "Bẫy phổ biến: lầm tưởng enzym làm đổi chiều nhiệt động. Thực chất phản ứng vẫn phải tự thuận lợi hoặc được ghép cặp với ATP.",
+      "C": "Enzym không phải nguồn cấp nhiệt và khối lượng enzym được bảo toàn sau phản ứng.",
+      "D": "Hằng số cân bằng $K$ chỉ phụ thuộc vào $\\Delta G^\\circ$ và nhiệt độ $T$, không phụ thuộc enzym."
     }
   },
   {
-    "prompt": "Quá trình đông khô (lyophilization) bảo quản vaccine hoặc kháng sinh kém bền nhiệt hoạt động dựa trên sự chuyển pha nào của nước?",
+    "prompt": "Trong tế bào sống, làm thế nào các phản ứng sinh tổng hợp thu năng ($\\Delta G > 0$, không tự diễn biến đứng riêng lẻ) vẫn xảy ra được?",
     "options": [
-      { "key": "A", "text": "Thăng hoa trực tiếp từ rắn sang hơi ở áp suất dưới điểm ba ($< 611\\text{ Pa}$)." },
-      { "key": "B", "text": "Nóng chảy từ băng sang lỏng rồi đun bay hơi ở áp suất khí quyển." },
-      { "key": "C", "text": "Ngưng tụ từ pha hơi sang pha lỏng dưới áp suất cao." },
-      { "key": "D", "text": "Sôi ở $100\\ ^\\circ\\text{C}$ trong tủ sấy đối lưu." }
+      { "key": "A", "text": "Ghép cặp với phản ứng thủy phân ATP ($\\text{ATP} \\to \\text{ADP} + \\text{P}_i$, $\\Delta G < 0$ mạnh) sao cho tổng $\\Delta G_{\\text{chung}} < 0$." },
+      { "key": "B", "text": "Tế bào nâng nhiệt độ nội bào lên $200\\ ^\\circ\\text{C}$." },
+      { "key": "C", "text": "Tế bào bỏ qua quy luật năng lượng tự do Gibbs." },
+      { "key": "D", "text": "Nhờ enzym tự biến đổi $\\Delta G$ thành âm mà không cần nguồn năng lượng nào." }
     ],
     "correctKey": "A",
-    "explanation": "Bằng cách cấp đông mẫu rồi rút chân không sâu dưới điểm ba của nước ($611\\text{ Pa}$), nước đá thăng hoa thẳng sang hơi mà không qua pha lỏng, giúp loại nước triệt để ở nhiệt độ thấp và bảo toàn cấu trúc sinh phẩm.",
+    "explanation": "Vì $\\Delta G$ có tính cộng được cho chuỗi phản ứng ghép cặp, tế bào ghép phản ứng cần năng lượng ($\\Delta G_1 > 0$) với quá trình thủy phân ATP giải phóng năng lượng tự do lớn ($\\Delta G_2 \\approx -30{,}5\\text{ kJ/mol}$ ở chuẩn) để tổng $\\Delta G_1 + \\Delta G_2 < 0$.",
     "optionExplanations": {
-      "B": "Nếu qua pha lỏng và gia nhiệt ở áp suất thường, protein hoặc hoạt chất nhạy nhiệt sẽ bị thủy phân và biến tính.",
-      "C": "Ngưng tụ là quá trình chuyển từ hơi sang lỏng, ngược lại với mục tiêu tách nước khỏi chế phẩm.",
-      "D": "Sấy ở $100\\ ^\\circ\\text{C}$ phá hủy hoàn toàn vaccine và hầu hết chế phẩm sinh học."
+      "B": "Tế bào người sống ở nhiệt độ ổn định $\\approx 37\\ ^\\circ\\text{C}$; nhiệt độ cao sẽ làm biến tính protein.",
+      "C": "Mọi phản ứng sinh hóa trong tế bào đều phải có tổng $\\Delta G < 0$ mới diễn ra được.",
+      "D": "Enzym chỉ làm trung gian ghép cặp và hạ $E_a$, không tự tạo ra năng lượng từ hư không."
     }
   },
   {
-    "prompt": "Theo quy ước $\\Delta U = Q + W_{\\text{nhận}}$, nếu một hệ khí nhận $200\\text{ J}$ nhiệt và sinh $80\\text{ J}$ công đẩy piston giãn nở ra ngoài, độ biến thiên nội năng $\\Delta U$ là:",
+    "prompt": "Một phản ứng ở $T, p$ không đổi đang ở trạng thái **cân bằng hóa học** khi nào?",
     "options": [
-      { "key": "A", "text": "$+120\\text{ J}$." },
-      { "key": "B", "text": "$+280\\text{ J}$." },
-      { "key": "C", "text": "$-120\\text{ J}$." },
-      { "key": "D", "text": "$-280\\text{ J}$." }
+      { "key": "A", "text": "Khi $\\Delta G = 0$ (tốc độ phản ứng thuận bằng tốc độ phản ứng nghịch)." },
+      { "key": "B", "text": "Khi $\\Delta H = 0$." },
+      { "key": "C", "text": "Khi $\\Delta S = 0$." },
+      { "key": "D", "text": "Khi nồng độ chất đầu giảm về $0$." }
     ],
     "correctKey": "A",
-    "explanation": "Hệ nhận nhiệt nên $Q = +200\\text{ J}$. Hệ thực hiện công lên môi trường ngoài tức là công mà hệ nhận vào mang dấu âm: $W_{\\text{nhận}} = -80\\text{ J}$. Suy ra $\\Delta U = 200 + (-80) = +120\\text{ J}$.",
+    "explanation": "Tại điều kiện đẳng nhiệt đẳng áp, năng lượng Gibbs $G$ đạt giá trị cực tiểu ở trạng thái cân bằng, tương ứng điều kiện $\\Delta G = 0$.",
     "optionExplanations": {
-      "B": "Cộng $+80\\text{ J}$ là nhầm dấu giữa công hệ nhận vào và công hệ sinh ra.",
-      "C": "Đổi dấu cả $Q$ và $W$ cho kết quả ngược dấu nội năng thực tế.",
-      "D": "Hệ nhận nhiều nhiệt hơn lượng công sinh ra nên nội năng phải tăng chứ không thể giảm mạnh."
+      "B": "Phản ứng tỏa nhiệt hay thu nhiệt vẫn đạt cân bằng khi tốc độ hai chiều bằng nhau dù $\\Delta H \\neq 0$.",
+      "C": "Tại cân bằng, $\\Delta H$ và $T\\Delta S$ cân bằng nhau ($\\Delta H = T\\Delta S$) chứ không nhất thiết $\\Delta S = 0$.",
+      "D": "Cân bằng hóa học là cân bằng động nơi cả chất đầu và sản phẩm vẫn cùng tồn tại."
     }
   },
   {
-    "prompt": "Vì sao không thể dùng phương trình Arrhenius để ngoại suy hạn dùng ở $25\\ ^\\circ\\text{C}$ từ số liệu thử gia tốc ở $60\\ ^\\circ\\text{C}$ nếu viên thuốc đặt chứa tá dược bơ ca cao nóng chảy ở $35\\ ^\\circ\\text{C}$?",
+    "prompt": "Theo phương trình Arrhenius $k = A e^{-E_a/(RT)}$, khi tăng nhiệt độ bảo quản dung dịch thuốc từ $25\\ ^\\circ\\text{C}$ ($298\\text{ K}$) lên $35\\ ^\\circ\\text{C}$ ($308\\text{ K}$), hằng số tốc độ phân hủy $k$ và thời gian giữ được $90\\%$ hàm lượng thuốc ($t_{90}$) thay đổi thế nào?",
     "options": [
-      { "key": "A", "text": "Vì qua điểm nóng chảy, hệ thuốc chuyển pha từ rắn sang lỏng làm thay đổi cơ chế phân hủy và $E_a$." },
-      { "key": "B", "text": "Vì phương trình Arrhenius chỉ dùng cho chất khí, không dùng cho thuốc." },
-      { "key": "C", "text": "Vì ở $60\\ ^\\circ\\text{C}$ hằng số $R$ tăng lên gấp đôi." },
-      { "key": "D", "text": "Vì thuốc đặt không chịu tác động của nhiệt độ." }
+      { "key": "A", "text": "$k$ tăng lên (thường gấp $2$–$3$ lần), nên hạn dùng $t_{90}$ giảm xuống mạnh." },
+      { "key": "B", "text": "$k$ giảm xuống và $t_{90}$ kéo dài hơn." },
+      { "key": "C", "text": "$k$ và $t_{90}$ đều không đổi." },
+      { "key": "D", "text": "Cả $k$ và $t_{90}$ đều tăng gấp đôi." }
     ],
     "correctKey": "A",
-    "explanation": "Ngoại suy Arrhenius giả định cơ chế phản ứng và năng lượng hoạt hóa $E_a$ giữ nguyên trong toàn dải nhiệt độ khảo sát. Khi tá dược chảy lỏng ở $35\\ ^\\circ\\text{C}$, độ linh động phân tử và cơ chế phân hủy thay đổi hoàn toàn khiến ngoại suy bị sai lệch.",
+    "explanation": "Khi $T$ tăng, số mũ $-E_a/(RT)$ trở nên ít âm hơn nên hằng số tốc độ phân hủy $k$ tăng theo hàm mũ. Vì thuốc phân hủy nhanh hơn, thời gian giữ được $90\\%$ hoạt chất ($t_{90} \\propto 1/k$) giảm mạnh.",
     "optionExplanations": {
-      "B": "Arrhenius được ứng dụng rộng rãi trong dự đoán độ ổn định dung dịch và thuốc rắn nếu không có chuyển pha.",
-      "C": "Hằng số khí lý tưởng $R = 8{,}314\\text{ J/(mol}\\cdot\\text{K)}$ là hằng số vật lý bất biến theo nhiệt độ.",
-      "D": "Thuốc đặt nhạy cảm với nhiệt độ rất mạnh, đặc biệt là tá dược béo có điểm chảy gần thân nhiệt."
+      "B": "Nhiệt độ cao làm tăng động năng va chạm phân tử nên phản ứng phân hủy xảy ra nhanh hơn chứ không chậm lại.",
+      "C": "Tốc độ phản ứng hóa học rất nhạy với nhiệt độ theo quy luật hàm mũ Arrhenius.",
+      "D": "Tốc độ phân hủy $k$ và tuổi thọ $t_{90}$ luôn biến thiên ngược chiều nhau."
     }
   },
   {
-    "prompt": "Khi nghiên cứu một mẫu dược chất ngậm nước (hydrate) bằng cả hai phương pháp TGA và DSC, sự khác biệt thông tin thu được ở vùng nhiệt độ nóng chảy của muối khan sau khi đã mất hết nước kết tinh là:",
+    "prompt": "Trong thử nghiệm độ ổn định gia tốc của thuốc bằng mô hình Arrhenius, nhiệt độ $T$ đưa vào công thức $k = A e^{-E_a/(RT)}$ bắt buộc phải dùng đơn vị nào?",
     "options": [
-      { "key": "A", "text": "DSC ghi nhận đỉnh thu nhiệt nóng chảy sắc nét, còn đường cong TGA đi ngang (không đổi khối lượng)." },
-      { "key": "B", "text": "TGA giảm mạnh khối lượng tại điểm nóng chảy, còn DSC đi ngang." },
-      { "key": "C", "text": "Cả TGA và DSC đều không phát hiện được quá trình nóng chảy." },
-      { "key": "D", "text": "TGA tăng khối lượng đột ngột còn DSC tỏa nhiệt mạnh." }
+      { "key": "A", "text": "Kelvin ($\\text{K}$)." },
+      { "key": "B", "text": "Độ C ($^\\circ\\text{C}$)." },
+      { "key": "C", "text": "Độ F ($^\\circ\\text{F}$)." },
+      { "key": "D", "text": "Đơn vị nào cũng cho cùng kết quả." }
     ],
     "correctKey": "A",
-    "explanation": "Nóng chảy là chuyển pha từ rắn sang lỏng không làm thất thoát vật chất khỏi chén cân, nên khối lượng trên TGA không đổi; trong khi đó mẫu hấp thụ nhiệt ẩn nóng chảy nên DSC xuất hiện đỉnh thu nhiệt rõ rệt.",
+    "explanation": "Trong mọi biểu thức nhiệt động và động học có hằng số khí $R = 8{,}314\\text{ J/(mol}\\cdot\\text{K)}$, nhiệt độ $T$ bắt buộc phải đổi sang thang tuyệt đối Kelvin ($T = t(^\\circ\\text{C}) + 273{,}15$).",
     "optionExplanations": {
-      "B": "Khối lượng chỉ giảm trên TGA ở giai đoạn mất nước bay hơi trước đó hoặc phân hủy nhiệt sinh khí sau đó.",
-      "C": "DSC được thiết kế chuyên biệt để đo hiệu ứng nhiệt của các chuyển pha như nóng chảy.",
-      "D": "Nóng chảy là quá trình thu nhiệt (phá vỡ mạng tinh thể), không phải tỏa nhiệt hay tăng khối lượng."
+      "B": "Dùng độ C trực tiếp trong mẫu số sẽ gây sai số nghiêm trọng (thậm chí chia cho $0$ ở $0\\ ^\\circ\\text{C}$).",
+      "C": "Thang Fahrenheit không tương thích với hằng số $R$ tính theo Kelvin.",
+      "D": "Vì thang độ C và thang Kelvin lệch nhau gốc $273{,}15$, tỷ số $1/T$ phụ thuộc hoàn toàn vào việc chọn đúng thang Kelvin."
     }
   },
   {
-    "prompt": "Phản ứng đẳng nhiệt, đẳng tích trong bình phản ứng kín chịu tiêu chuẩn tự diễn biến theo chiều giảm của hàm nhiệt động nào?",
+    "prompt": "Một thuốc kháng sinh đường uống có $E_a = 60\\text{ kJ/mol}$. Khi bảo quản tăng từ $298\\text{ K}$ lên $308\\text{ K}$ (tăng $10\\text{ K}$), hằng số tốc độ phân hủy bậc nhất tăng khoảng $2{,}2$ lần. Thời gian $t_{90}$ của thuốc ở $308\\text{ K}$ sẽ còn khoảng bao nhiêu phần trăm so với ở $298\\text{ K}$?",
     "options": [
-      { "key": "A", "text": "Năng lượng tự do Helmholtz $F = U - TS$ ($\\Delta F < 0$)." },
-      { "key": "B", "text": "Enthalpy $H = U + pV$ ($\\Delta H < 0$)." },
-      { "key": "C", "text": "Nội năng $U$ ($\\Delta U < 0$) trong mọi trường hợp." },
-      { "key": "D", "text": "Công suất nhiệt $Q$." }
+      { "key": "A", "text": "Khoảng $45\\%$ ($1 / 2{,}2 \\approx 0{,}45$)." },
+      { "key": "B", "text": "$220\\%$." },
+      { "key": "C", "text": "$90\\%$." },
+      { "key": "D", "text": "$10\\%$." }
     ],
     "correctKey": "A",
-    "explanation": "Trong điều kiện đẳng nhiệt – đẳng tích ($T, V = \\text{const}$), năng lượng tự do Helmholtz $F = U - TS$ đạt cực tiểu tại cân bằng nên chiều tự diễn biến thỏa mãn $\\Delta F < 0$. (Điều kiện đẳng nhiệt – đẳng áp mới dùng Gibbs $G$).",
+    "explanation": "Với phản ứng bậc nhất, $t_{90} = \\frac{-\\ln(0{,}9)}{k}$ tỷ lệ nghịch với $k$. Khi $k$ tăng $2{,}2$ lần thì $t_{90}$ giảm xuống còn $1/2{,}2 \\approx 45\\%$ thời gian ban đầu.",
     "optionExplanations": {
-      "B": "Enthalpy $H$ chỉ là tiêu chuẩn nhiệt phản ứng ở áp suất không đổi, bỏ qua vai trò của entropy $T\\Delta S$.",
-      "C": "Quá trình thu nhiệt tăng nội năng vẫn có thể tự diễn biến ở $T, V$ cố định nếu $\\Delta S$ đủ dương.",
-      "D": "Nhiệt $Q$ là hàm quá trình, không phải thế nhiệt động quyết định chiều cân bằng."
+      "B": "Nhầm lẫn giữa đại lượng tốc độ tăng lên $2{,}2$ lần với thời gian tồn tại bị rút ngắn lại.",
+      "C": "$90\\%$ là phần trăm hàm lượng thuốc còn lại tại thời điểm $t_{90}$, không phải tỷ lệ thời gian.",
+      "D": "Chỉ khi $k$ tăng lên $10$ lần thì $t_{90}$ mới giảm còn $10\\%$."
     }
   },
   {
-    "prompt": "Trong gắn kết thuốc – thụ thể (receptor) theo phương trình $\\Delta G_{\\text{gắn}} = \\Delta H_{\\text{gắn}} - T\\Delta S_{\\text{gắn}} = -RT\\ln K_a$, hiện tượng 'hiệu ứng kỵ nước' (giải phóng các phân tử nước xếp trật tự quanh vùng kỵ nước khi thuốc khớp vào túi thụ thể) đóng góp chủ yếu vào đại lượng nào?",
+    "prompt": "Tại sao kết quả thử độ ổn định gia tốc ở nhiệt độ cao ($50$–$60\\ ^\\circ\\text{C}$) theo Arrhenius KHÔNG được phép ngoại suy thẳng ra hạn dùng ở $25\\ ^\\circ\\text{C}$ nếu viên thuốc chứa tá dược sáp/béo nóng chảy ở $45\\ ^\\circ\\text{C}$?",
     "options": [
-      { "key": "A", "text": "Làm $\\Delta S_{\\text{gắn}} > 0$ (tăng entropy của hệ dung môi), giúp $\\Delta G_{\\text{gắn}}$ âm hơn." },
-      { "key": "B", "text": "Làm $\\Delta S_{\\text{gắn}} < 0$ để khóa chặt phân tử thuốc." },
-      { "key": "C", "text": "Làm giảm hằng số $R$ trong phương trình ái lực." },
-      { "key": "D", "text": "Làm hằng số liên kết $K_a$ tiến về $0$." }
+      { "key": "A", "text": "Vì khi tá dược nóng chảy, thuốc bị chuyển pha rắn sang lỏng làm thay đổi cơ chế phân hủy và phá vỡ giả thiết $E_a$ không đổi." },
+      { "key": "B", "text": "Vì phương trình Arrhenius chỉ đúng cho nước tinh khiết." },
+      { "key": "C", "text": "Vì ở $50\\ ^\\circ\\text{C}$ mọi phản ứng hóa học đều dừng lại." },
+      { "key": "D", "text": "Vì năng lượng hoạt hóa luôn giảm về $0$ ở $25\\ ^\\circ\\text{C}$." }
     ],
     "correctKey": "A",
-    "explanation": "Các phân tử nước bị giam trong lớp vỏ có trật tự quanh bề mặt kỵ nước được giải phóng tự do ra khối dung môi khi thuốc gắn vào thụ thể, làm tăng mạnh độ hỗn loạn ($\\Delta S > 0$), tạo đóng góp $-T\\Delta S < 0$ thúc đẩy ái lực gắn $K_a$ tăng cao.",
+    "explanation": "Ngoại suy Arrhenius đòi hỏi cơ chế phân hủy phải giống nhau trong toàn dải nhiệt độ thử nghiệm; sự nóng chảy hay biến tính nhiệt ở nhiệt độ cao sẽ làm sai lệch mô hình.",
     "optionExplanations": {
-      "B": "Đóng góp bất lợi về entropy là sự mất tự do quay/tịnh tiến của thuốc, còn giải phóng nước kỵ nước lại làm tăng entropy.",
-      "C": "Hằng số $R$ là hằng số phổ quát không đổi theo tương tác phân tử.",
-      "D": "Hiệu ứng kỵ nước làm tăng ái lực gắn, tức làm $\\Delta G_{\\text{gắn}}$ âm hơn và $K_a$ lớn hơn nhiều."
+      "B": "Arrhenius áp dụng rộng rãi cho nhiều hệ thuốc rắn, hỗn dịch, dung dịch nếu không xảy ra chuyển pha.",
+      "C": "Ở nhiệt độ cao các phản ứng thường diễn ra nhanh hơn chứ không dừng lại.",
+      "D": "Năng lượng hoạt hóa là rào cản đặc trưng của phản ứng và không giảm về $0$ khi làm lạnh."
+    }
+  },
+  {
+    "prompt": "Kỹ thuật **đông khô** (lyophilization) dùng để bảo quản các chế phẩm sinh học (vaccine, kháng sinh dễ thủy phân) hoạt động dựa trên quá trình chuyển pha nào của nước?",
+    "options": [
+      { "key": "A", "text": "Thăng hoa trực tiếp từ nước đá (rắn) sang hơi ở áp suất chân không rất thấp." },
+      { "key": "B", "text": "Đun sôi nước ở $100\\ ^\\circ\\text{C}$ trong tủ sấy." },
+      { "key": "C", "text": "Ngưng tụ hơi nước từ không khí vào lọ thuốc." },
+      { "key": "D", "text": "Nóng chảy băng rồi lọc qua giấy lọc." }
+    ],
+    "correctKey": "A",
+    "explanation": "Thuốc được làm đông lạnh rồi hút chân không xuống dưới điểm ba của nước ($611\\text{ Pa}$) để nước đá thăng hoa trực tiếp thành hơi thoát ra ngoài ở nhiệt độ thấp, bảo toàn hoạt tính sinh phẩm.",
+    "optionExplanations": {
+      "B": "Nhiệt độ $100\\ ^\\circ\\text{C}$ phá hủy cấu trúc protein và hoạt chất kém bền nhiệt.",
+      "C": "Mục tiêu của đông khô là tách loại nước hoàn toàn chứ không phải hấp thụ thêm ẩm.",
+      "D": "Thuốc hòa tan hoàn toàn trong nước nên không thể tách nước khỏi thuốc bằng giấy lọc sau khi rã đông."
+    }
+  },
+  {
+    "prompt": "Vì sao bảo quản các chế phẩm thuốc nhạy cảm (như insulin, vaccine) trong tủ lạnh ($2$–$8\\ ^\\circ\\text{C}$) lại giữ được hạn dùng lâu hơn nhiều so với để ở nhiệt độ phòng?",
+    "options": [
+      { "key": "A", "text": "Nhiệt độ thấp làm giảm số phân tử đạt năng lượng hoạt hóa $E_a$, khiến hằng số tốc độ phân hủy $k$ giảm mạnh theo Arrhenius." },
+      { "key": "B", "text": "Nhiệt độ lạnh làm mất hoàn toàn áp suất khí quyển." },
+      { "key": "C", "text": "Nhiệt độ thấp biến mọi phản ứng tỏa nhiệt thành phản ứng dừng vĩnh viễn." },
+      { "key": "D", "text": "Nhiệt độ thấp làm tăng hằng số khí $R$ lên gấp đôi." }
+    ],
+    "correctKey": "A",
+    "explanation": "Giảm nhiệt độ $T$ làm giảm mạnh phân số phân tử có đủ động năng vượt rào $E_a$ ($e^{-E_a/(RT)}$), do đó làm chậm đáng kể tốc độ phân hủy hóa học và sinh học của thuốc.",
+    "optionExplanations": {
+      "B": "Áp suất khí quyển trong tủ lạnh vẫn xấp xỉ $1\\text{ atm}$.",
+      "C": "Làm lạnh làm chậm tốc độ phản ứng chứ không triệt tiêu hoàn toàn đến mức $k = 0$ (thuốc vẫn có hạn dùng xác định).",
+      "D": "Hằng số khí $R$ là hằng số vật lý cố định."
     }
   }
 ]

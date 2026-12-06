@@ -1,242 +1,482 @@
 [
   {
-    "prompt": "Aspirin là một acid yếu có $\\text{p}K_a = 3{,}5$. Tại dịch vị dạ dày ($\\text{pH} = 1{,}5$), dạng không ion hóa chiếm khoảng $99\\%$; còn tại ruột non ($\\text{pH} = 6{,}5$), dạng không ion hóa chỉ chiếm khoảng $0{,}1\\%$. Tuy vậy, trên lâm sàng phần lớn lượng Aspirin vẫn được hấp thu ở ruột non vì:",
+    "prompt": "So sánh giữa **khuếch tán đơn giản** qua lớp phospholipid kép và **khuếch tán thuận hóa** qua kênh/chất mang protein màng tế bào, điểm giống nhau và khác nhau cốt lõi là:",
     "options": [
-      { "key": "A", "text": "Ruột non có diện tích bề mặt hấp thu $A$ cực lớn, thời gian lưu lâu và cân bằng phân ly liên tục bù dạng không ion hóa." },
-      { "key": "B", "text": "Dạng ion hóa $\\text{A}^-$ khuếch tán thụ động qua lớp phospholipid kép nhanh hơn dạng trung hòa." },
-      { "key": "C", "text": "Màng tế bào dạ dày không cho bất kỳ phân tử tan trong lipid nào đi qua." },
-      { "key": "D", "text": "Ở $\\text{pH} = 6{,}5$ Aspirin chuyển thành base yếu nên dễ thấm qua ruột non." }
+      { "key": "A", "text": "Cả hai đều đi xuôi gradien nồng độ và không tiêu thụ ATP; khuếch tán thuận hóa cần protein mang nên có thể bị bão hòa." },
+      { "key": "B", "text": "Khuếch tán thuận hóa tiêu thụ ATP trực tiếp để đưa chất đi ngược gradien." },
+      { "key": "C", "text": "Khuếch tán đơn giản cần protein kênh còn khuếch tán thuận hóa đi thẳng qua lõi lipid." },
+      { "key": "D", "text": "Chỉ có khuếch tán đơn giản mới xảy ra ở tế bào sống." }
     ],
     "correctKey": "A",
-    "explanation": "Theo định luật Fick $\\dot{n} = P A (C_1 - C_2)$, tốc độ chuyển lượng chất tỷ lệ thuận với diện tích $A$. Hệ nhung mao và vi nhung mao ở ruột non tạo diện tích lớn gấp hàng trăm lần dạ dày, tưới máu mạnh giúp duy trì điều kiện sink và kéo phản ứng phân ly dịch chuyển liên tục sang dạng $\\text{HA}$ thấm qua màng.",
+    "explanation": "Cả hai đều là vận chuyển thụ động xuôi gradien không tốn ATP. Tuy nhiên, khuếch tán thuận hóa (ví dụ glucose qua GLUT) sử dụng protein mang nên tốc độ đạt ngưỡng bão hòa khi mọi chất mang đều bận.",
     "optionExplanations": {
-      "B": "Lõi kỵ nước của lớp lipid kép cản trở mạnh các ion mang điện; chỉ dạng trung hòa $\\text{HA}$ mới khuếch tán thụ động tốt.",
-      "C": "Niêm mạc dạ dày vẫn hấp thu được dạng $\\text{HA}$ tại chỗ, chỉ là tổng lượng đóng góp nhỏ hơn nhiều so với ruột non.",
-      "D": "Thay đổi $\\text{pH}$ môi trường làm thay đổi tỷ lệ phân ly của acid yếu, không thể biến một acid yếu thành base yếu."
+      "B": "Bẫy phổ biến: thấy có protein vận chuyển là suy ra dùng ATP. Thực tế khuếch tán thuận hóa không dùng ATP và không đi ngược gradien.",
+      "C": "Hai khái niệm đã bị tráo ngược vai trò giữa lõi lipid và protein màng.",
+      "D": "Tế bào sống sử dụng đồng thời cả khuếch tán đơn giản (cho $O_2$, thuốc thân dầu) và khuếch tán thuận hóa (cho glucose, acid amin)."
     }
   },
   {
-    "prompt": "Một thuốc Y được thử nghiệm trên cùng một người tình nguyện: uống liều $500\\text{ mg}$ cho $AUC_{\\text{uống}} = 40\\text{ mg}\\cdot\\text{giờ/L}$; tiêm tĩnh mạch liều $100\\text{ mg}$ cho $AUC_{\\text{IV}} = 20\\text{ mg}\\cdot\\text{giờ/L}$. Biết $V_d = 35\\text{ L}$. Sinh khả dụng tuyệt đối $F$ và thời gian bán thải $t_{1/2}$ lần lượt là:",
-    "options": [
-      { "key": "A", "text": "$F = 40\\%$ và $t_{1/2} \\approx 4{,}85\\text{ giờ}$." },
-      { "key": "B", "text": "$F = 200\\%$ và $t_{1/2} \\approx 4{,}85\\text{ giờ}$." },
-      { "key": "C", "text": "$F = 40\\%$ và $t_{1/2} \\approx 1{,}94\\text{ giờ}$." },
-      { "key": "D", "text": "$F = 50\\%$ và $t_{1/2} \\approx 7{,}00\\text{ giờ}$." }
-    ],
-    "correctKey": "A",
-    "explanation": "Chuẩn hóa theo liều: $F = \\frac{40/500}{20/100} = \\frac{0{,}08}{0{,}20} = 40\\%$. Độ thanh thải $CL = \\frac{D_{\\text{IV}}}{AUC_{\\text{IV}}} = \\frac{100}{20} = 5\\text{ L/giờ}$, nên $t_{1/2} = \\frac{0{,}693\\times 35}{5} \\approx 4{,}85\\text{ giờ}$.",
-    "optionExplanations": {
-      "B": "Lấy $AUC_{\\text{uống}}/AUC_{\\text{IV}} = 40/20 = 200\\%$ là sai vì hai đường dùng có liều khác nhau hoàn toàn ($500\\text{ mg}$ so với $100\\text{ mg}$).",
-      "C": "Giá trị $1{,}94\\text{ giờ}$ xuất hiện nếu tính nhầm $CL = D_{\\text{uống}}/AUC_{\\text{uống}} = 500/40 = 12{,}5\\text{ L/giờ}$ mà quên hệ số sinh khả dụng $F$.",
-      "D": "Cả phép chia chuẩn hóa liều lẫn công thức $t_{1/2} = \\ln 2 \\cdot V_d / CL$ đều không cho ra các con số này."
-    }
-  },
-  {
-    "prompt": "Thuốc Z gắn rất mạnh vào mô mỡ và protein mô nên có thể tích phân bố biểu kiến $V_d = 500\\text{ L}$, trong khi độ thanh thải $CL = 25\\text{ L/giờ}$ không đổi. Nếu ở bệnh nhân béo phì, $V_d$ tăng lên $750\\text{ L}$ nhưng $CL$ giữ nguyên thì $t_{1/2}$ sẽ:",
-    "options": [
-      { "key": "A", "text": "Tăng $1{,}5$ lần (từ $13{,}86\\text{ giờ}$ lên $20{,}79\\text{ giờ}$)." },
-      { "key": "B", "text": "Giảm $1{,}5$ lần vì thuốc phân tán rộng nên thải nhanh hơn." },
-      { "key": "C", "text": "Không đổi vì gan và thận lọc với công suất $CL$ như cũ." },
-      { "key": "D", "text": "Tăng gấp $2$ lần do thể tích mỡ tăng." }
-    ],
-    "correctKey": "A",
-    "explanation": "Theo $t_{1/2} = \\frac{\\ln 2 \\cdot V_d}{CL}$, khi $CL$ không đổi thì $t_{1/2}$ tỷ lệ thuận với $V_d$. $V_d$ lớn nghĩa là phần lớn thuốc nằm trong mô, chỉ lượng nhỏ nằm trong huyết tương để gan/thận lọc qua, nên thuốc bị giữ lại lâu hơn ($13{,}86 \\to 20{,}79\\text{ giờ}$).",
-    "optionExplanations": {
-      "B": "Nồng độ huyết tương thấp khi $V_d$ lớn làm lượng thuốc đến cơ quan thải trừ trong mỗi đơn vị thời gian ít đi, khiến thuốc thải chậm hơn chứ không nhanh hơn.",
-      "C": "Độ thanh thải $CL$ là thể tích huyết tương được lọc sạch mỗi giờ; muốn lọc sạch cả thể tích phân bố biểu kiến $V_d$ lớn hơn thì cần nhiều thời gian hơn.",
-      "D": "Tỷ lệ tăng của $V_d$ là $750/500 = 1{,}5$ lần nên $t_{1/2}$ chỉ tăng $1{,}5$ lần."
-    }
-  },
-  {
-    "prompt": "Trong hệ tuần hoàn người bình thường, đoạn mạch nào có vận tốc dòng máu trung bình CHẬM NHẤT và vì sao?",
-    "options": [
-      { "key": "A", "text": "Hệ mao mạch, vì tổng tiết diện ngang toàn hệ đạt giá trị lớn nhất." },
-      { "key": "B", "text": "Tĩnh mạch chủ, vì áp suất máu ở đó thấp nhất." },
-      { "key": "C", "text": "Tiểu động mạch, vì có sức cản ngoại vi lớn nhất." },
-      { "key": "D", "text": "Động mạch chủ, vì thành mạch đàn hồi giãn rộng." }
-    ],
-    "correctKey": "A",
-    "explanation": "Theo phương trình liên tục $v = CO / A_{\\text{tổng}}$, dù bán kính từng mao mạch nhỏ nhất nhưng hàng tỷ mao mạch mắc song song tạo nên tổng tiết diện ngang cực đại, làm vận tốc máu chậm nhất ($\\sim 0{,}3\\text{ mm/s}$) để kịp trao đổi chất và thuốc.",
-    "optionExplanations": {
-      "B": "Ở tĩnh mạch chủ, các nhánh đã hợp lưu làm tổng tiết diện thu hẹp lại nhiều lần nên máu chảy nhanh trở lại để về tim.",
-      "C": "Sức cản cao ở từng tiểu động mạch làm giảm áp suất mạnh nhưng tổng tiết diện vẫn nhỏ hơn hệ mao mạch rất nhiều.",
-      "D": "Động mạch chủ có tổng tiết diện nhỏ nhất trong các đoạn mạch chính nên vận tốc máu ở đây là nhanh nhất."
-    }
-  },
-  {
-    "prompt": "Đoạn mạch nào đóng vai trò chính trong việc điều chỉnh tổng sức cản ngoại vi ($TPR$) và phân phối lưu lượng máu đến các cơ quan?",
-    "options": [
-      { "key": "A", "text": "Tiểu động mạch, nhờ lớp cơ trơn thay đổi bán kính $r$ làm sức cản biến thiên theo $1/r^4$." },
-      { "key": "B", "text": "Động mạch chủ, nhờ hiệu ứng tích trữ đàn hồi Windkessel." },
-      { "key": "C", "text": "Mao mạch, vì thành mạch chỉ có một lớp nội mô." },
-      { "key": "D", "text": "Tĩnh mạch lớn, vì chứa tỷ lệ thể tích máu lớn nhất cơ thể." }
-    ],
-    "correctKey": "A",
-    "explanation": "Tiểu động mạch có thành cơ trơn dày đáp ứng nhanh với thần kinh giao cảm và chất vận mạch; do sức cản tỷ lệ $1/r^4$ theo Poiseuille, thay đổi nhỏ của bán kính tiểu động mạch quyết định phần lớn $TPR$.",
-    "optionExplanations": {
-      "B": "Hiệu ứng Windkessel ở động mạch chủ giúp điều hòa áp suất tâm trương và làm mượt dòng chảy theo nhịp tim, không phải van điều chỉnh $TPR$.",
-      "C": "Mao mạch không có lớp cơ trơn để co thắt chủ động điều chỉnh sức cản hệ thống.",
-      "D": "Tĩnh mạch là hệ thống chứa máu áp suất thấp, sức cản rất nhỏ so với tiểu động mạch."
-    }
-  },
-  {
-    "prompt": "Một thuốc mê đường hô hấp mới có hệ số phân bố máu/khí ($\\lambda_{b/g}$) rất thấp ($0{,}45$, so với $2{,}4$ của halothane). Nhận định nào đúng về tốc độ khởi mê và hồi tỉnh?",
-    "options": [
-      { "key": "A", "text": "Khởi mê và hồi tỉnh đều nhanh hơn vì áp suất riêng phần trong máu và não nhanh đạt cân bằng với phế nang." },
-      { "key": "B", "text": "Khởi mê rất chậm vì thuốc quá ít tan trong máu." },
-      { "key": "C", "text": "Khởi mê nhanh nhưng hồi tỉnh rất chậm do thuốc giữ lâu ở phổi." },
-      { "key": "D", "text": "Hệ số $\\lambda_{b/g}$ càng thấp chứng tỏ hiệu lực gây mê càng mạnh." }
-    ],
-    "correctKey": "A",
-    "explanation": "Máu đóng vai trò bể chứa phải bão hòa trước khi áp suất riêng phần tăng lên não. Thuốc có $\\lambda_{b/g}$ thấp ít hòa tan vào máu nên áp suất riêng phần tăng vọt nhanh khi hít vào (khởi mê nhanh) và hạ nhanh khi ngừng thuốc (hồi tỉnh nhanh).",
-    "optionExplanations": {
-      "B": "Người học dễ nhầm ít tan đồng nghĩa khó vào não; thực chất ít bị giữ lại trong pha hòa tan máu mới giúp áp suất riêng phần lên não nhanh.",
-      "C": "Cả hai chiều hấp thu và thải trừ đều phụ thuộc vào dung lượng chứa của máu nên cùng nhanh như nhau.",
-      "D": "Hiệu lực gây mê (MAC) liên quan đến độ tan trong lipid màng thần kinh (hệ số dầu/khí), không phải hệ số máu/khí."
-    }
-  },
-  {
-    "prompt": "Trong mô cơ đang vận động mạnh ($\\text{pH}$ giảm, $p\\text{CO}_2$ tăng, nhiệt độ tăng), đường cong phân ly $\\text{Hb–O}_2$ thay đổi thế nào?",
-    "options": [
-      { "key": "A", "text": "Dịch chuyển sang phải (hiệu ứng Bohr), làm giảm ái lực của hemoglobin với $O_2$ để tăng nhả $O_2$ cho mô." },
-      { "key": "B", "text": "Dịch chuyển sang trái, tăng giữ chặt $O_2$ trên hemoglobin." },
-      { "key": "C", "text": "Không đổi vì ái lực hemoglobin chỉ phụ thuộc vào $p\\text{O}_2$." },
-      { "key": "D", "text": "Chuyển từ đường chữ S sang đường thẳng tuyến tính." }
-    ],
-    "correctKey": "A",
-    "explanation": "Khi $pH$ giảm và $p\\text{CO}_2$, nhiệt độ tăng, hiệu ứng Bohr làm đường cong phân ly $\\text{Hb–O}_2$ dịch sang phải, giúp hemoglobin giải phóng nhiều $O_2$ hơn đúng tại nơi mô đang hoạt động chuyển hóa cao.",
-    "optionExplanations": {
-      "B": "Dịch sang trái xảy ra khi kiềm máu, hạ thân nhiệt hoặc giảm $p\\text{CO}_2$ (tại phổi), giúp gắn $O_2$ chứ không phải tại mô cơ hoạt động.",
-      "C": "Các yếu tố dị lập thể như $H^+$, $CO_2$, $2{,}3$-BPG và nhiệt độ đều làm biến đổi cấu hình hemoglobin và ái lực với $O_2$.",
-      "D": "Tính hợp tác giữa 4 tiểu đơn vị hemoglobin luôn tạo đường cong dạng sigmoid, không biến thành đường thẳng."
-    }
-  },
-  {
-    "prompt": "Một bệnh nhân bị hội chứng thận hư giảm nặng nồng độ albumin huyết tương. Theo phương trình Starling $J_v = K_f[(P_c - P_i) - \\sigma(\\pi_c - \\pi_i)]$, yếu tố nào thay đổi trực tiếp gây phù?",
-    "options": [
-      { "key": "A", "text": "Áp suất keo huyết tương $\\pi_c$ giảm mạnh làm giảm lực tái hấp thu dịch vào mao mạch." },
-      { "key": "B", "text": "Áp suất thủy tĩnh mao mạch $P_c$ giảm xuống bằng $0$." },
-      { "key": "C", "text": "Áp suất keo dịch kẽ $\\pi_i$ tăng vọt gấp $10$ lần." },
-      { "key": "D", "text": "Hệ số lọc $K_f$ giảm về $0$." }
-    ],
-    "correctKey": "A",
-    "explanation": "Albumin tạo phần lớn áp suất keo huyết tương $\\pi_c$. Khi giảm albumin máu, $\\pi_c$ giảm mạnh khiến lực kéo nước trở lại lòng mạch yếu đi, làm $J_v$ dương vượt khả năng dẫn lưu bạch huyết và gây phù mô kẽ.",
-    "optionExplanations": {
-      "B": "Giảm $P_c$ sẽ làm giảm lọc dịch ra kẽ chứ không phải nguyên nhân trực tiếp gây phù do mất protein.",
-      "C": "Mất albumin qua thận làm giảm $\\pi_c$ trong lòng mạch chứ không làm $\\pi_i$ ngoài mô kẽ tăng đột biến.",
-      "D": "Nếu $K_f = 0$ thì không có sự trao đổi dịch qua thành mao mạch."
-    }
-  },
-  {
-    "prompt": "Phế nang nhỏ có xu hướng không bị xẹp đổ khí sang phế nang lớn dù áp suất thu gọn Laplace $P = 2T/r$ lớn hơn khi $r$ nhỏ, là nhờ:",
-    "options": [
-      { "key": "A", "text": "Chất diện hoạt (surfactant) làm giảm sức căng bề mặt $T$ mạnh hơn ở phế nang nhỏ." },
-      { "key": "B", "text": "Thành phế nang nhỏ có khung sụn cứng không thể co lại." },
-      { "key": "C", "text": "Áp suất khí quyển bên trong phế nang nhỏ cao hơn bên ngoài." },
-      { "key": "D", "text": "Khí $CO_2$ tích tụ đẩy phế nang nhỏ phồng lên." }
-    ],
-    "correctKey": "A",
-    "explanation": "Khi phế nang nhỏ thu hẹp bán kính $r$, mật độ phân tử surfactant trên mặt thoáng tăng lên, làm giảm sức căng bề mặt $T$ tương ứng với $r$, giữ cân bằng áp suất $P = 2T/r$ giữa các phế nang kích thước khác nhau.",
-    "optionExplanations": {
-      "B": "Phế nang không có khung sụn; sụn chỉ có ở khí quản và phế quản lớn.",
-      "C": "Khi thông khí mở thông nhau, khí sẽ tràn từ nơi áp suất cao sang nơi áp suất thấp nếu $T$ không được điều chỉnh.",
-      "D": "Áp suất khí trong phế nang không tăng cục bộ theo kiểu chọn lọc chỉ nhờ $CO_2$."
-    }
-  },
-  {
-    "prompt": "Quá trình đồng vận chuyển $\\text{Na}^+\\text{–glucose}$ (SGLT) đưa glucose ngược gradien nồng độ vào tế bào biểu mô ruột được xếp vào cơ chế nào?",
+    "prompt": "Quá trình đồng vận chuyển $\\text{Na}^+\\text{–glucose}$ (SGLT) đưa glucose đi ngược gradien nồng độ từ lòng ruột vào tế bào biểu mô ruột được xếp vào cơ chế nào?",
     "options": [
       { "key": "A", "text": "Vận chuyển tích cực thứ phát." },
       { "key": "B", "text": "Khuếch tán thuận hóa." },
       { "key": "C", "text": "Vận chuyển tích cực nguyên phát." },
-      { "key": "D", "text": "Khuếch tán đơn giản qua lớp lipid." }
+      { "key": "D", "text": "Thẩm thấu qua kênh aquaporin." }
     ],
     "correctKey": "A",
-    "explanation": "SGLT không trực tiếp thủy phân ATP mà dùng năng lượng từ dòng $\\text{Na}^+$ đi xuôi gradien điện hóa (vốn được duy trì gián tiếp nhờ bơm $\\text{Na}^+/\\text{K}^+$-ATPase) để kéo glucose đi ngược gradien.",
+    "explanation": "SGLT không trực tiếp thủy phân ATP mà dùng thế năng từ dòng $\\text{Na}^+$ đi xuôi gradien (do bơm $\\text{Na}^+/\\text{K}^+$-ATPase duy trì gián tiếp) để kéo glucose đi ngược gradien.",
     "optionExplanations": {
-      "B": "Khuếch tán thuận hóa (như GLUT) chỉ đưa chất đi xuôi chiều gradien nồng độ, không thể đi ngược chiều.",
-      "C": "Vận chuyển tích cực nguyên phát phải gắn trực tiếp với phản ứng thủy phân ATP tại chính protein vận chuyển đó.",
-      "D": "Glucose là phân tử phân cực kích thước lớn, không thể tự thấm trực tiếp qua lõi kỵ nước của màng lipid."
+      "B": "Khuếch tán thuận hóa không bao giờ đưa được chất tan đi ngược gradien nồng độ.",
+      "C": "Vận chuyển tích cực nguyên phát phải thủy phân trực tiếp ATP ngay tại protein vận chuyển đó.",
+      "D": "Kênh aquaporin chỉ vận chuyển chọn lọc phân tử nước theo chênh lệch áp suất thẩm thấu."
     }
   },
   {
-    "prompt": "Để tăng tốc độ thải trừ qua thận đối với bệnh nhân ngộ độc một thuốc có bản chất base yếu (như amphetamine), biện pháp điều chỉnh pH nước tiểu hợp lý là:",
+    "prompt": "Khi ức chế bơm $\\text{Na}^+/\\text{K}^+$-ATPase ở màng đáy bên của tế bào biểu mô ruột, quá trình hấp thu glucose qua SGLT cũng bị ngừng theo vì:",
     "options": [
-      { "key": "A", "text": "Acid hóa nước tiểu nhẹ để tăng tỷ lệ dạng ion hóa $\\text{BH}^+$, hạn chế tái hấp thu thụ động." },
-      { "key": "B", "text": "Kiềm hóa nước tiểu bằng $\\text{NaHCO}_3$." },
-      { "key": "C", "text": "Không thể dùng pH nước tiểu để thay đổi tái hấp thu thuốc base yếu." },
-      { "key": "D", "text": "Truyền thêm albumin để tăng gắn protein trong nước tiểu." }
+      { "key": "A", "text": "Mất gradien nồng độ $\\text{Na}^+$ xuyên màng nên SGLT không còn động lực kéo glucose." },
+      { "key": "B", "text": "SGLT chỉ hoạt động khi có oxy gắn trực tiếp vào glucose." },
+      { "key": "C", "text": "Glucose chỉ đi vào tế bào qua nhập bào." },
+      { "key": "D", "text": "Màng lipid bị đông đặc khi bơm ngừng chạy." }
     ],
     "correctKey": "A",
-    "explanation": "Thuốc base yếu trong môi trường nước tiểu acid nhận proton chuyển thành dạng ion hóa $\\text{BH}^+$, không thể khuếch tán thụ động ngược qua biểu mô ống thận về máu (bẫy ion), nên bị đào thải nhanh ra ngoài.",
+    "explanation": "Bơm $\\text{Na}^+/\\text{K}^+$ ngừng hoạt động làm $\\text{Na}^+$ tích tụ trong tế bào, triệt tiêu chênh lệch nồng độ $\\text{Na}^+$ giữa lòng ruột và bào tương vốn là nguồn năng lượng cho SGLT.",
     "optionExplanations": {
-      "B": "Kiềm hóa nước tiểu là biện pháp dùng cho ngộ độc acid yếu (như aspirin, phenobarbital); nếu dùng cho base yếu sẽ làm thuốc không ion hóa và tăng tái hấp thu.",
-      "C": "Sự thay đổi pH ống thận ảnh hưởng trực tiếp tới tỷ lệ dạng ion hóa/không ion hóa của các thuốc acid yếu và base yếu.",
-      "D": "Cầu thận bình thường không lọc albumin vào nước tiểu và việc truyền albumin không tạo bẫy ion trong ống thận."
+      "B": "Glucose không cần gắn oxy mới được vận chuyển qua SGLT.",
+      "C": "Đường đơn glucose hấp thu chủ yếu qua các chất mang SGLT và GLUT, không qua nhập bào.",
+      "D": "Ngừng bơm ion làm sụp đổ gradien điện hóa chứ không làm đông cứng lớp lipid kép."
     }
   },
   {
-    "prompt": "Chênh lệch áp suất riêng phần qua màng phế nang của $O_2$ ($\\approx 64\\text{ mmHg}$) lớn hơn gấp $12$ lần của $CO_2$ ($\\approx 5\\text{ mmHg}$), đồng thời $M_{CO_2} = 44 > M_{O_2} = 32$. Vì sao $CO_2$ vẫn khuếch tán qua màng phế nang nhanh hơn $O_2$ khoảng $20$ lần?",
+    "prompt": "Lớp phospholipid kép của màng tế bào có lõi kỵ nước. Loại phân tử thuốc nào sau đây khuếch tán thụ động trực tiếp qua lớp lipid tốt nhất?",
     "options": [
-      { "key": "A", "text": "Vì độ hòa tan của $CO_2$ trong huyết tương cao gấp khoảng $24$ lần $O_2$." },
-      { "key": "B", "text": "Vì màng phế nang có bơm chủ động tiêu thụ ATP để đẩy $CO_2$ ra ngoài." },
-      { "key": "C", "text": "Vì phân tử $CO_2$ thẳng hàng nên xuyên qua màng lipid nhanh gấp $20$ lần." },
-      { "key": "D", "text": "Vì tốc độ khuếch tán tỷ lệ thuận với khối lượng mol $M$." }
+      { "key": "A", "text": "Phân tử nhỏ, tan trong lipid (thân dầu) và ở dạng không ion hóa (trung hòa điện)." },
+      { "key": "B", "text": "Phân tử mang điện tích lớn (dạng ion hóa hoàn toàn)." },
+      { "key": "C", "text": "Đại phân tử protein có khối lượng hàng chục nghìn Dalton." },
+      { "key": "D", "text": "Các ion vô cơ như $\\text{Na}^+$, $\\text{K}^+$ không cần kênh." }
     ],
     "correctKey": "A",
-    "explanation": "Khả năng khuếch tán qua màng tỷ lệ với $S / \\sqrt{M}$. Độ hòa tan $S$ của $CO_2$ cao gấp $\\approx 24$ lần $O_2$, nhân với tỷ lệ khối lượng mol $\\sqrt{32/44} \\approx 0{,}85$, cho hệ số khuếch tán $D_L$ của $CO_2$ cao gấp $\\approx 20$ lần $O_2$.",
+    "explanation": "Lõi kỵ nước của màng lipid chỉ cho các phân tử không mang điện và ưa dầu thấm qua dễ dàng; các phân tử ion hóa hoặc phân cực mạnh bị giữ lại trong pha nước.",
     "optionExplanations": {
-      "B": "Trao đổi khí $O_2$ và $CO_2$ qua màng hô hấp hoàn toàn là khuếch tán thụ động theo chênh lệch áp suất riêng phần.",
-      "C": "Yếu tố quyết định sự chênh lệch gấp $20$ lần ở đây là hệ số hòa tan Henry trong pha lỏng của màng, không phải hình học tuyến tính đơn thuần.",
-      "D": "Theo định luật Graham, tốc độ khuếch tán tỷ lệ nghịch với $\\sqrt{M}$ chứ không tỷ lệ thuận với $M$."
+      "B": "Các phân tử mang điện tích có lớp vỏ hydrat hóa lớn nên rất khó đi xuyên qua lõi lipid kỵ nước.",
+      "C": "Đại phân tử protein không thể khuếch tán qua màng lipid mà phải đi qua cơ chế nhập bào/xuất bào.",
+      "D": "Các ion $\\text{Na}^+, \\text{K}^+$ bắt buộc phải đi qua các kênh ion hoặc bơm protein chuyên biệt."
     }
   },
   {
-    "prompt": "Trong hệ vi mạch có đường kính nhỏ hơn $300\\ \\mu\\text{m}$, hiện tượng hồng cầu có xu hướng tập trung di chuyển ở trục dòng chảy khiến độ nhớt biểu kiến của máu giảm xuống được gọi là:",
+    "prompt": "Thuốc X có bản chất là một acid yếu ($\\text{p}K_a = 3{,}5$). Tại dịch vị dạ dày ($\\text{pH} = 1{,}5$), thuốc X chủ yếu ở dạng không ion hóa ($99\\%$), còn ở ruột non ($\\text{pH} = 6{,}5$) dạng không ion hóa chỉ chiếm khoảng $0{,}1\\%$. Tuy nhiên tổng lượng thuốc X hấp thu ở ruột non vẫn lớn hơn dạ dày vì:",
     "options": [
-      { "key": "A", "text": "Hiệu ứng Fåhræus–Lindqvist." },
-      { "key": "B", "text": "Hiệu ứng Windkessel." },
-      { "key": "C", "text": "Cân bằng Starling." },
-      { "key": "D", "text": "Hiệu ứng Bohr." }
+      { "key": "A", "text": "Ruột non có diện tích bề mặt hấp thu $A$ khổng lồ, màng mỏng và thời gian lưu thuốc lâu hơn nhiều." },
+      { "key": "B", "text": "Dạng ion hóa thấm qua ruột non nhanh hơn dạng không ion hóa." },
+      { "key": "C", "text": "Dạ dày hoàn toàn không cho thuốc nào thấm qua niêm mạc." },
+      { "key": "D", "text": "Ruột non biến đổi mọi acid yếu thành chất khí." }
     ],
     "correctKey": "A",
-    "explanation": "Hiệu ứng Fåhræus–Lindqvist mô tả hiện tượng hồng cầu di chuyển tập trung vào vùng trục trung tâm trong các vi mạch ($d < 300\\ \\mu\\text{m}$), để lại lớp huyết tương ít tế bào sát thành mạch giúp giảm độ nhớt biểu kiến và giảm công bơm máu.",
+    "explanation": "Theo công thức Fick $\\dot{n} = P A (C_1 - C_2)$, tổng lượng hấp thu tỷ lệ thuận với diện tích $A$. Hệ nhung mao và vi nhung mao ở ruột non tạo diện tích lớn gấp hàng trăm lần dạ dày nên vẫn hấp thu ưu thế phần lớn thuốc uống.",
     "optionExplanations": {
-      "B": "Hiệu ứng Windkessel là sự tích trữ và giải phóng thế năng đàn hồi của động mạch chủ và các động mạch lớn.",
-      "C": "Cân bằng Starling mô tả sự lọc và tái hấp thu dịch qua thành mao mạch dựa trên áp suất thủy tĩnh và áp suất keo.",
-      "D": "Hiệu ứng Bohr mô tả sự dịch chuyển đường cong phân ly $\\text{Hb–O}_2$ khi $pH$, $p\\text{CO}_2$ và nhiệt độ thay đổi."
+      "B": "Dạng không ion hóa luôn thấm dễ hơn dạng ion hóa, nhưng lợi thế diện tích và thời gian lưu ở ruột non áp đảo sự chênh lệch tỷ lệ phần trăm.",
+      "C": "Dạ dày vẫn hấp thu được một phần thuốc acid yếu không ion hóa, nhưng không phải vị trí hấp thu chính về mặt tổng lượng.",
+      "D": "Ruột non không biến đổi hóa học thuốc thành chất khí."
     }
   },
   {
-    "prompt": "Tại sao việc ức chế bơm $\\text{Na}^+/\\text{K}^+$-ATPase (ví dụ do thiếu oxy mô hoặc thuốc ouabain) lại làm ngừng luôn quá trình hấp thu glucose qua kênh SGLT ở biểu mô ruột dù SGLT không trực tiếp dùng ATP?",
+    "prompt": "Phân biệt quá trình **hấp thu** và chỉ số **sinh khả dụng ($F$)** của một thuốc dùng theo đường uống:",
     "options": [
-      { "key": "A", "text": "Vì bơm $\\text{Na}^+/\\text{K}^+$ ngừng hoạt động làm mất gradien $\\text{Na}^+$ xuyên màng, khiến SGLT mất động lực kéo glucose." },
-      { "key": "B", "text": "Vì ouabain gắn trực tiếp vào vị trí gắn glucose trên SGLT." },
-      { "key": "C", "text": "Vì glucose chỉ đi vào tế bào thông qua sự khuếch tán đơn giản cùng chiều $\\text{K}^+$." },
-      { "key": "D", "text": "Vì thiếu ATP làm lớp phospholipid kép bị đông cứng lại." }
+      { "key": "A", "text": "Hấp thu là thuốc đi qua niêm mạc ruột; sinh khả dụng còn phụ thuộc thêm phần thuốc bị chuyển hóa qua gan lần đầu (first-pass) trước khi vào tuần hoàn chung." },
+      { "key": "B", "text": "Hấp thu tốt $100\\%$ luôn đồng nghĩa với sinh khả dụng đạt $100\\%$." },
+      { "key": "C", "text": "Sinh khả dụng là tỷ lệ phần trăm thuốc bị đào thải qua phân." },
+      { "key": "D", "text": "Thuốc tiêm tĩnh mạch có sinh khả dụng bằng $0\\%$." }
     ],
     "correctKey": "A",
-    "explanation": "SGLT hoạt động nhờ thế năng điện hóa của dòng $\\text{Na}^+$ từ lòng ruột vào trong tế bào. Khi bơm $\\text{Na}^+/\\text{K}^+$-ATPase ở màng đáy bên ngừng bơm $\\text{Na}^+$ ra, nồng độ $\\text{Na}^+$ nội bào tăng lên làm triệt tiêu gradien $\\text{Na}^+$ và làm ngừng SGLT.",
+    "explanation": "Thuốc sau khi thấm qua niêm mạc ruột đi theo tĩnh mạch cửa qua gan trước khi vào tuần hoàn chung; nếu bị enzym gan chuyển hóa mạnh lần đầu thì sinh khả dụng $F$ sẽ thấp dù hấp thu qua thành ruột cao.",
     "optionExplanations": {
-      "B": "Ouabain là chất ức chế đặc hiệu bơm $\\text{Na}^+/\\text{K}^+$-ATPase, không phải chất đối kháng cạnh tranh tại vị trí gắn đường của SGLT.",
-      "C": "Glucose đi vào qua SGLT ghép cặp với $\\text{Na}^+$, không phải khuếch tán đơn giản cùng $\\text{K}^+$.",
-      "D": "Cơ chế gián đoạn là mất gradien ion xuyên màng, không phải hiện tượng đông đặc pha lipid màng tế bào."
+      "B": "Nhiều thuốc hấp thu gần hoàn toàn ở ruột nhưng có sinh khả dụng thấp (ví dụ dưới $20\\%$) do bị gan chuyển hóa lần đầu.",
+      "C": "Sinh khả dụng đo phần thuốc còn nguyên vẹn hoạt tính đến được hệ tuần hoàn chung.",
+      "D": "Thuốc tiêm thẳng vào tĩnh mạch đi trực tiếp vào tuần hoàn chung nên theo định nghĩa có $F = 100\\%$."
     }
   },
   {
-    "prompt": "Một người trưởng thành có huyết áp đo được là $120/80\\text{ mmHg}$. Huyết áp động mạch trung bình ($MAP$) xấp xỉ theo công thức lâm sàng là bao nhiêu, và vì sao nó gần giá trị tâm trương hơn tâm thu?",
+    "prompt": "Uống $200\\text{ mg}$ thuốc A cho diện tích dưới đường cong $AUC_{\\text{uống}} = 30\\text{ mg}\\cdot\\text{giờ/L}$. Tiêm tĩnh mạch $100\\text{ mg}$ thuốc A cho $AUC_{\\text{IV}} = 25\\text{ mg}\\cdot\\text{giờ/L}$. Sinh khả dụng đường uống $F$ của thuốc A bằng:",
     "options": [
-      { "key": "A", "text": "$MAP \\approx 93{,}3\\text{ mmHg}$, vì thời gian tâm trương chiếm khoảng $2/3$ chu kỳ tim." },
-      { "key": "B", "text": "$MAP = 100\\text{ mmHg}$, vì là trung bình cộng của huyết áp tâm thu và tâm trương." },
-      { "key": "C", "text": "$MAP \\approx 106{,}7\\text{ mmHg}$, vì thời gian tâm thu chiếm $2/3$ chu kỳ tim." },
-      { "key": "D", "text": "$MAP = 80\\text{ mmHg}$, vì máu chỉ chảy ở kỳ tâm trương." }
+      { "key": "A", "text": "$60\\%$." },
+      { "key": "B", "text": "$120\\%$." },
+      { "key": "C", "text": "$83{,}3\\%$." },
+      { "key": "D", "text": "$30\\%$." }
     ],
     "correctKey": "A",
-    "explanation": "Ở nhịp tim bình thường, kỳ tâm trương dài gấp đôi kỳ tâm thu (tỷ lệ $2:1$), nên $MAP \\approx DBP + \\frac{1}{3}(SBP - DBP) = 80 + \\frac{1}{3}(120 - 80) \\approx 93{,}3\\text{ mmHg}$.",
+    "explanation": "Phải chuẩn hóa $AUC$ theo liều dùng: $F = \\frac{AUC_{\\text{uống}}/D_{\\text{uống}}}{AUC_{\\text{IV}}/D_{\\text{IV}}} = \\frac{30/200}{25/100} = \\frac{0{,}15}{0{,}25} = 0{,}60 = 60\\%$.",
     "optionExplanations": {
-      "B": "Trung bình cộng $100\\text{ mmHg}$ chỉ đúng nếu thời gian tâm thu và tâm trương dài bằng nhau ($1:1$).",
-      "C": "Trong chu kỳ tim bình thường ở trạng thái nghỉ, tâm thu ngắn hơn tâm trương chứ không chiếm $2/3$ chu kỳ.",
-      "D": "Máu được tống mạnh trong kỳ tâm thu và tiếp tục chảy trong kỳ tâm trương nhờ tính đàn hồi động mạch (Windkessel)."
+      "B": "Lấy $30/25 = 120\\%$ là sai vì quên chia cho liều dùng khác nhau (và sinh khả dụng không thể vượt quá $100\\%$).",
+      "C": "Lấy $25/30 = 83{,}3\\%$ là phép chia ngược và thiếu chuẩn hóa liều.",
+      "D": "Không lấy trực tiếp giá trị $AUC$ làm tỷ lệ phần trăm sinh khả dụng."
+    }
+  },
+  {
+    "prompt": "Trong dược động học một ngăn thải trừ bậc nhất ($t_{1/2} = \\frac{0{,}693\\, V_d}{CL}$), nếu thuốc có thể tích phân bố biểu kiến $V_d$ rất lớn (gắn mạnh vào mô mỡ) trong khi độ thanh thải $CL$ giữ nguyên, thời gian bán thải $t_{1/2}$ sẽ:",
+    "options": [
+      { "key": "A", "text": "Kéo dài hơn (lâu thải trừ khỏi cơ thể hơn)." },
+      { "key": "B", "text": "Ngắn lại vì thuốc phân tán ra mô nhanh." },
+      { "key": "C", "text": "Không đổi vì $t_{1/2}$ chỉ phụ thuộc $CL$." },
+      { "key": "D", "text": "Bằng $0$." }
+    ],
+    "correctKey": "A",
+    "explanation": "$V_d$ lớn chứng tỏ thuốc nằm chủ yếu trong các mô ngoại vi, nồng độ trong huyết tương rất thấp khiến gan và thận chỉ tiếp cận lọc được một phần nhỏ mỗi giờ, do đó $t_{1/2}$ kéo dài tỷ lệ thuận với $V_d$.",
+    "optionExplanations": {
+      "B": "Phân bố vào mô rộng khiến thuốc trốn khỏi dòng máu lọc ở gan thận chứ không giúp thải trừ nhanh hơn.",
+      "C": "Công thức $t_{1/2}$ phụ thuộc trực tiếp vào cả $V_d$ ở tử số và $CL$ ở mẫu số.",
+      "D": "Thuốc luôn cần thời gian hữu hạn để chuyển hóa và bài xuất."
+    }
+  },
+  {
+    "prompt": "Cho dữ kiện tiêm tĩnh mạch liều $D_{\\text{IV}} = 100\\text{ mg}$, $AUC_{\\text{IV}} = 25\\text{ mg}\\cdot\\text{giờ/L}$ và thể tích phân bố $V_d = 20\\text{ L}$. Độ thanh thải $CL$ và thời gian bán thải $t_{1/2}$ xấp xỉ:",
+    "options": [
+      { "key": "A", "text": "$CL = 4\\text{ L/giờ}$ và $t_{1/2} \\approx 3{,}47\\text{ giờ}$." },
+      { "key": "B", "text": "$CL = 0{,}25\\text{ L/giờ}$ và $t_{1/2} \\approx 55{,}4\\text{ giờ}$." },
+      { "key": "C", "text": "$CL = 4\\text{ L/giờ}$ và $t_{1/2} = 5{,}0\\text{ giờ}$." },
+      { "key": "D", "text": "$CL = 5\\text{ L/giờ}$ và $t_{1/2} \\approx 2{,}77\\text{ giờ}$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Độ thanh thải $CL = D_{\\text{IV}}/AUC_{\\text{IV}} = 100/25 = 4\\text{ L/giờ}$. Thời gian bán thải $t_{1/2} = \\frac{0{,}693 \\times 20}{4} \\approx 3{,}47\\text{ giờ}$.",
+    "optionExplanations": {
+      "B": "Kết quả $0{,}25\\text{ L/giờ}$ bị chia ngược $AUC_{\\text{IV}}/D_{\\text{IV}}$.",
+      "C": "Con số $5{,}0\\text{ giờ}$ là quên nhân hệ số $\\ln 2 \\approx 0{,}693$ trong công thức bán thải.",
+      "D": "Kết quả $CL = 5$ là lấy nhầm $100/20$ ($D_{\\text{IV}}/V_d$) thay vì chia cho $AUC_{\\text{IV}}$."
+    }
+  },
+  {
+    "prompt": "Để tăng thải trừ qua nước tiểu đối với bệnh nhân ngộ độc một thuốc **acid yếu** (như aspirin, phenobarbital), biện pháp điều chỉnh pH nước tiểu hợp lý là:",
+    "options": [
+      { "key": "A", "text": "Kiềm hóa nước tiểu (bằng $\\text{NaHCO}_3$) để thuốc chuyển sang dạng ion hóa $\\text{A}^-$, ngăn tái hấp thu thụ động ở ống thận." },
+      { "key": "B", "text": "Acid hóa nước tiểu để thuốc ở dạng trung hòa $\\text{HA}$." },
+      { "key": "C", "text": "Không thể thay đổi tốc độ thải trừ bằng pH nước tiểu." },
+      { "key": "D", "text": "Giảm lượng nước tiểu xuống tối thiểu." }
+    ],
+    "correctKey": "A",
+    "explanation": "Ở môi trường kiềm, acid yếu nhường proton thành dạng ion hóa $\\text{A}^-$ tan trong nước, không thể khuếch tán thụ động qua biểu mô ống thận trở lại máu nên bị tống nhanh ra theo nước tiểu (bẫy ion).",
+    "optionExplanations": {
+      "B": "Acid hóa nước tiểu làm acid yếu tồn tại ở dạng không ion hóa $\\text{HA}$ dễ thấm, khiến thuốc bị tái hấp thu ngược vào máu nhiều hơn.",
+      "C": "Điều chỉnh pH nước tiểu là ứng dụng kinh điển của phương trình Henderson–Hasselbalch trong cấp cứu ngộ độc thuốc.",
+      "D": "Giảm thể tích nước tiểu làm tăng nồng độ thuốc trong ống thận và làm chậm quá trình đào thải."
+    }
+  },
+  {
+    "prompt": "Quá trình chuyển hóa thuốc ở gan thường chia làm Pha I và Pha II. Nhận định nào sau đây là ĐÚNG về hai pha này?",
+    "options": [
+      { "key": "A", "text": "Pha I gồm các phản ứng oxy hóa, khử, thủy phân; Pha II là phản ứng liên hợp giúp tăng độ tan trong nước; thuốc không bắt buộc phải qua Pha I trước Pha II." },
+      { "key": "B", "text": "Mọi chất chuyển hóa sau Pha I đều mất hoàn toàn hoạt tính dược lý." },
+      { "key": "C", "text": "Pha II luôn diễn ra trước Pha I ở mọi phân tử thuốc." },
+      { "key": "D", "text": "Chuyển hóa thuốc chỉ xảy ra ở thận." }
+    ],
+    "correctKey": "A",
+    "explanation": "Một số thuốc có sẵn nhóm chức ($-\\text{OH}$, $-\\text{NH}_2$, $-\\text{COOH}$) có thể liên hợp trực tiếp ở Pha II mà không cần qua Pha I. Ngoài ra, tiền thuốc (prodrug) sau Pha I mới tạo ra chất chuyển hóa có hoạt tính.",
+    "optionExplanations": {
+      "B": "Chất chuyển hóa có thể vẫn còn hoạt tính (thậm chí mạnh hơn thuốc mẹ) hoặc gây độc tính.",
+      "C": "Thứ tự thông thường là Pha I tạo nhóm phân cực rồi mới tới Pha II liên hợp, hoặc đi thẳng Pha II nếu đã có nhóm chức phù hợp.",
+      "D": "Gan là cơ quan chuyển hóa thuốc chủ yếu (qua hệ enzym CYP450), bên cạnh ruột, phổi và thận."
+    }
+  },
+  {
+    "prompt": "Giả sử hệ số thấm của một phân tử qua lớp màng diện tích $A = 10\\text{ cm}^2$ ($10^{-3}\\text{ m}^2$) là $P = 2\\times 10^{-6}\\text{ m/s}$, chênh lệch nồng độ hai bên màng là $1\\text{ mol/m}^3$. Tốc độ truyền lượng chất $\\dot{n} = P A (C_1 - C_2)$ bằng:",
+    "options": [
+      { "key": "A", "text": "$2\\times 10^{-9}\\text{ mol/s}$ ($2\\text{ nmol/s}$)." },
+      { "key": "B", "text": "$2\\times 10^{-5}\\text{ mol/s}$." },
+      { "key": "C", "text": "$2\\times 10^{-3}\\text{ mol/s}$." },
+      { "key": "D", "text": "$0\\text{ mol/s}$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Đổi đồng nhất đơn vị SI: $\\dot{n} = (2\\times 10^{-6}) \\times 10^{-3} \\times 1 = 2\\times 10^{-9}\\text{ mol/s} = 2\\text{ nmol/s}$.",
+    "optionExplanations": {
+      "B": "Sai lầm đổi đơn vị $10\\text{ cm}^2$ nhầm thành $10\\text{ m}^2$ (lệch $10^4$ lần).",
+      "C": "Quên nhân với hệ số thấm $P$ hoặc đổi sai lũy thừa của $10^{-6}$.",
+      "D": "Thông lượng ròng chỉ bằng $0$ khi hai bên màng có nồng độ bằng nhau ($C_1 = C_2$)."
+    }
+  },
+  {
+    "prompt": "Trong hệ tuần hoàn người, đoạn mạch nào có **vận tốc máu trung bình CHẬM NHẤT** và giải thích đúng nhất là gì?",
+    "options": [
+      { "key": "A", "text": "Mao mạch, vì tổng tiết diện ngang của toàn bộ hệ mao mạch là lớn nhất." },
+      { "key": "B", "text": "Tĩnh mạch chủ, vì máu chảy ngược chiều trọng lực." },
+      { "key": "C", "text": "Tiểu động mạch, vì có bán kính từng mạch nhỏ." },
+      { "key": "D", "text": "Động mạch chủ, vì thành mạch dày đàn hồi." }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo phương trình liên tục $v = Q / A_{\\text{tổng}}$, dù từng mao mạch rất nhỏ nhưng hàng tỷ mao mạch song song tạo tổng tiết diện lớn nhất cơ thể, làm vận tốc chảy chậm nhất ($\\sim 0{,}3\\text{ mm/s}$) để kịp trao đổi chất.",
+    "optionExplanations": {
+      "B": "Ở tĩnh mạch chủ tổng tiết diện thu hẹp lại nhiều so với mao mạch nên máu chảy nhanh trở lại để về tim.",
+      "C": "Tuy tiểu động mạch có sức cản lớn làm sụt áp mạnh, tổng tiết diện của chúng vẫn nhỏ hơn hệ mao mạch rất nhiều.",
+      "D": "Động mạch chủ có tổng tiết diện nhỏ nhất nên vận tốc máu ở đây nhanh nhất."
+    }
+  },
+  {
+    "prompt": "Đoạn mạch nào tạo ra sự sụt giảm áp suất lớn nhất và đóng vai trò chính điều chỉnh **tổng sức cản ngoại vi ($TPR$)**?",
+    "options": [
+      { "key": "A", "text": "Tiểu động mạch, nhờ cơ trơn điều chỉnh bán kính mạch (sức cản $\\propto 1/r^4$)." },
+      { "key": "B", "text": "Động mạch chủ." },
+      { "key": "C", "text": "Tĩnh mạch chủ." },
+      { "key": "D", "text": "Mao mạch bạch huyết." }
+    ],
+    "correctKey": "A",
+    "explanation": "Tiểu động mạch có thành cơ trơn dày co giãn linh hoạt để điều tiết lưu lượng tới các mô; do sức cản tỷ lệ nghịch với $r^4$, chúng chiếm tỷ trọng lớn nhất trong $TPR$.",
+    "optionExplanations": {
+      "B": "Động mạch chủ có đường kính lớn và thành đàn hồi nên sức cản dòng chảy rất thấp.",
+      "C": "Hệ tĩnh mạch có áp suất thấp và sức cản nhỏ hơn nhiều so với hệ tiểu động mạch.",
+      "D": "Mao mạch bạch huyết dẫn lưu dịch kẽ dư thừa chứ không nằm nối tiếp trên trục sức cản động mạch."
+    }
+  },
+  {
+    "prompt": "Tính chất đàn hồi của động mạch chủ và các động mạch lớn (hiệu ứng Windkessel) giúp ích gì cho hệ tuần hoàn?",
+    "options": [
+      { "key": "A", "text": "Tích trữ thế năng đàn hồi khi tim co bóp (tâm thu) và co lại đẩy máu chảy liên tục trong kỳ tim giãn (tâm trương)." },
+      { "key": "B", "text": "Làm máu ngừng chảy hoàn toàn mỗi khi tim giãn." },
+      { "key": "C", "text": "Làm giảm cung lượng tim xuống một nửa." },
+      { "key": "D", "text": "Ngăn không cho máu đi vào hệ mao mạch." }
+    ],
+    "correctKey": "A",
+    "explanation": "Động mạch lớn giãn ra tích trữ một phần máu và năng lượng ở kỳ tâm thu, rồi đàn hồi ép máu chảy tiếp ở kỳ tâm trương, giúp duy trì huyết áp tâm trương và biến dòng chảy gián đoạn thành liên tục.",
+    "optionExplanations": {
+      "B": "Ngược lại, tính đàn hồi chính là cơ chế ngăn không cho dòng máu bị ngắt quãng trong kỳ tâm trương.",
+      "C": "Thành đàn hồi giúp giảm gánh nặng cho tâm thất trái chứ không làm giảm cung lượng tim.",
+      "D": "Máu từ động mạch phân nhánh tiếp tục đi qua tiểu động mạch để tưới cho toàn bộ hệ mao mạch."
+    }
+  },
+  {
+    "prompt": "Một người có thể tích nhát bóp $SV = 70\\text{ mL}$ và tần số tim $HR = 70\\text{ lần/phút}$. Cung lượng tim ($CO$) của người này là:",
+    "options": [
+      { "key": "A", "text": "$4{,}9\\text{ L/phút}$." },
+      { "key": "B", "text": "$1{,}0\\text{ L/phút}$." },
+      { "key": "C", "text": "$140\\text{ mL/phút}$." },
+      { "key": "D", "text": "$49\\text{ L/phút}$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Cung lượng tim $CO = SV \\times HR = 70\\text{ mL} \\times 70\\text{/phút} = 4\\,900\\text{ mL/phút} = 4{,}9\\text{ L/phút}$.",
+    "optionExplanations": {
+      "B": "Kết quả $1{,}0$ là phép chia nhầm $SV / HR$.",
+      "C": "Kết quả $140$ là phép cộng $SV + HR$ thay vì phép nhân.",
+      "D": "Sai đơn vị khi đổi từ mililit sang lít ($4\\,900\\text{ mL} = 4{,}9\\text{ L}$, không phải $49\\text{ L}$)."
+    }
+  },
+  {
+    "prompt": "Huyết áp động mạch của một người đo được là $120/80\\text{ mmHg}$. Huyết áp động mạch trung bình ($MAP$) xấp xỉ theo công thức lâm sàng là:",
+    "options": [
+      { "key": "A", "text": "$93{,}3\\text{ mmHg}$ (gần huyết áp tâm trương hơn vì kỳ tâm trương dài gấp đôi kỳ tâm thu)." },
+      { "key": "B", "text": "$100\\text{ mmHg}$ (trung bình cộng hai trị số)." },
+      { "key": "C", "text": "$106{,}7\\text{ mmHg}$." },
+      { "key": "D", "text": "$40\\text{ mmHg}$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Ở nhịp tim nghỉ ngơi, tâm trương chiếm khoảng $2/3$ chu kỳ tim nên $MAP \\approx DBP + \\frac{1}{3}(SBP - DBP) = 80 + \\frac{1}{3}(120 - 80) \\approx 93{,}3\\text{ mmHg}$.",
+    "optionExplanations": {
+      "B": "Trung bình cộng $100\\text{ mmHg}$ chỉ đúng nếu thời gian tâm thu bằng thời gian tâm trương.",
+      "C": "Con số $106{,}7\\text{ mmHg}$ bị đảo ngược trọng số $2/3$ cho tâm thu.",
+      "D": "$40\\text{ mmHg}$ là hiệu áp (huyết áp kẹt / áp lực mạch $SBP - DBP$), không phải $MAP$."
+    }
+  },
+  {
+    "prompt": "Theo định luật Ohm thủy động $\\Delta P = CO \\times TPR$, nếu cung lượng tim $CO$ giữ nguyên không đổi nhưng các tiểu động mạch co lại làm tổng sức cản ngoại vi $TPR$ tăng lên, huyết áp động mạch trung bình sẽ:",
+    "options": [
+      { "key": "A", "text": "Tăng lên tỷ lệ thuận với $TPR$." },
+      { "key": "B", "text": "Giảm xuống." },
+      { "key": "C", "text": "Không đổi vì $CO$ không đổi." },
+      { "key": "D", "text": "Giảm về $0$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Tương tự định luật Ohm điện $U = I\\cdot R$, huyết áp trung bình tỷ lệ thuận với tích của cung lượng tim $CO$ và tổng sức cản ngoại vi $TPR$. Co mạch ngoại vi làm tăng $TPR$ dẫn tới tăng huyết áp.",
+    "optionExplanations": {
+      "B": "Giãn mạch mới làm giảm $TPR$ và hạ huyết áp, còn co mạch làm tăng huyết áp.",
+      "C": "Huyết áp là tích của hai yếu tố $CO$ và $TPR$, không phải chỉ phụ thuộc $CO$.",
+      "D": "Áp suất không thể giảm về $0$ khi tim vẫn duy trì cung lượng $CO > 0$."
+    }
+  },
+  {
+    "prompt": "Tại mao mạch, hai lực đối lập chính chi phối sự trao đổi dịch giữa lòng mạch và khoảng kẽ là áp suất thủy tĩnh mao mạch (đẩy dịch ra) và áp suất keo huyết tương (kéo dịch vào). Khi bệnh nhân bị giảm nặng albumin máu, hiện tượng nào dễ xảy ra?",
+    "options": [
+      { "key": "A", "text": "Áp suất keo huyết tương giảm mạnh làm dịch thoát ra khoảng kẽ nhiều hơn tái hấp thu, gây phù." },
+      { "key": "B", "text": "Áp suất keo huyết tương tăng vọt làm khô mô kẽ." },
+      { "key": "C", "text": "Nước bị hút toàn bộ vào lòng mạch gây tăng thể tích tuần hoàn." },
+      { "key": "D", "text": "Mao mạch ngừng trao đổi nước hoàn toàn." }
+    ],
+    "correctKey": "A",
+    "explanation": "Albumin là protein tạo phần lớn áp suất keo huyết tương giữ nước trong lòng mạch. Khi giảm albumin máu (do suy dinh dưỡng, xơ gan, hội chứng thận hư), lực kéo nước về yếu đi khiến dịch tích tụ ở mô kẽ gây phù.",
+    "optionExplanations": {
+      "B": "Albumin giảm làm áp suất keo giảm chứ không thể tăng vọt.",
+      "C": "Áp suất keo giảm làm nước thoát ra ngoài mô kẽ chứ không hút nước vào trong mạch.",
+      "D": "Quá trình lọc qua thành mao mạch vẫn diễn ra và bị mất cân bằng nghiêng về phía đẩy dịch ra."
+    }
+  },
+  {
+    "prompt": "Độ nhớt của máu toàn phần thay đổi thế nào khi tỷ lệ thể tích hồng cầu (hematocrit) tăng cao bất thường (ví dụ đa hồng cầu hoặc mất nước nặng)?",
+    "options": [
+      { "key": "A", "text": "Độ nhớt máu tăng lên rõ rệt, làm tăng sức cản dòng chảy và tăng gánh nặng cho tim." },
+      { "key": "B", "text": "Độ nhớt máu giảm xuống như nước cất." },
+      { "key": "C", "text": "Độ nhớt máu hoàn toàn không đổi." },
+      { "key": "D", "text": "Huyết áp giảm mạnh do độ nhớt tăng." }
+    ],
+    "correctKey": "A",
+    "explanation": "Máu là huyền phù tế bào nên mật độ hồng cầu (hematocrit) càng cao thì nội ma sát giữa các tế bào và huyết tương càng lớn, làm độ nhớt $\\eta$ tăng mạnh và tim phải bơm vất vả hơn.",
+    "optionExplanations": {
+      "B": "Chỉ khi giảm mạnh hematocrit (thiếu máu nặng) thì độ nhớt máu mới giảm xuống.",
+      "C": "Hematocrit là yếu tố quan trọng nhất quyết định độ nhớt của máu toàn phần.",
+      "D": "Theo Poiseuille, tăng độ nhớt làm tăng sức cản ngoại vi nên có xu hướng làm tăng huyết áp chứ không hạ huyết áp."
+    }
+  },
+  {
+    "prompt": "Công cơ học mà tâm thất trái thực hiện trong mỗi nhịp đập để tống một thể tích máu $V$ chống lại áp suất động mạch trung bình $P$ gồm hai thành phần chính là:",
+    "options": [
+      { "key": "A", "text": "Công áp suất–thể tích ($P\\Delta V$) để đẩy máu vào hệ mạch và công động năng ($\\frac{1}{2}mv^2$) để cấp vận tốc cho dòng máu." },
+      { "key": "B", "text": "Công quang học và công điện từ." },
+      { "key": "C", "text": "Chỉ có công ma sát tĩnh với xương sườn." },
+      { "key": "D", "text": "Công thăng hoa của khí $O_2$ trong phổi." }
+    ],
+    "correctKey": "A",
+    "explanation": "Ở trạng thái nghỉ, công áp suất–thể tích chiếm đa số (~$98\\%$), phần nhỏ còn lại tạo động năng cho dòng máu chuyển động; khi vận động mạnh tốc độ máu tăng nên tỷ phần công động năng tăng lên.",
+    "optionExplanations": {
+      "B": "Hoạt động bơm máu của tim là quá trình cơ học chất lưu, không sinh công quang học.",
+      "C": "Tim co bóp bơm máu chống lại áp suất tuần hoàn chứ không thực hiện công ma sát với khung xương.",
+      "D": "Không có sự thăng hoa khí oxy xảy ra trong cơ học co bóp tâm thất."
+    }
+  },
+  {
+    "prompt": "Máu là chất lỏng phi Newton giả dẻo: khi máu chảy quá chậm hoặc ứ trệ trong tĩnh mạch, các hồng cầu có xu hướng kết chuỗi chồng lên nhau (rouleaux), làm độ nhớt biểu kiến của máu thay đổi thế nào?",
+    "options": [
+      { "key": "A", "text": "Tăng lên cao hơn nhiều so với khi máu chảy nhanh." },
+      { "key": "B", "text": "Giảm xuống bằng $0$." },
+      { "key": "C", "text": "Không đổi ở mọi tốc độ chảy." },
+      { "key": "D", "text": "Máu chuyển thành chất khí." }
+    ],
+    "correctKey": "A",
+    "explanation": "Ở tốc độ trượt thấp khi chảy chậm, hồng cầu kết dính thành chuỗi làm tăng mạnh độ nhớt và dễ hình thành huyết khối tĩnh mạch sâu.",
+    "optionExplanations": {
+      "B": "Độ nhớt của máu khi chảy chậm tăng cao chứ không giảm xuống.",
+      "C": "Tính chất này chỉ đúng với chất lỏng Newton như huyết tương không có hồng cầu hoặc nước muối sinh lý.",
+      "D": "Tương tác kết chuỗi hồng cầu là hiện tượng lưu biến pha lỏng, không phải chuyển pha sang khí."
+    }
+  },
+  {
+    "prompt": "Khi cơ hoành hạ xuống và lồng ngực giãn nở trong thì hít vào, sự thay đổi thể tích và áp suất phế nang tuân theo định luật nào?",
+    "options": [
+      { "key": "A", "text": "Định luật Boyle–Mariotte ($P_1 V_1 = P_2 V_2$): thể tích phế nang tăng làm áp suất phế nang giảm xuống dưới áp suất khí quyển, hút không khí vào phổi." },
+      { "key": "B", "text": "Định luật Boyle–Mariotte: thể tích tăng làm áp suất tăng đẩy không khí vào." },
+      { "key": "C", "text": "Áp suất phế nang luôn lớn hơn áp suất khí quyển khi hít vào." },
+      { "key": "D", "text": "Định luật Hooke về lò xo kim loại." }
+    ],
+    "correctKey": "A",
+    "explanation": "Ở nhiệt độ cơ thể gần không đổi, tăng thể tích lồng ngực làm áp suất khí trong phế nang giảm thấp hơn áp suất khí quyển (tạo áp suất âm tương đối), tạo chênh áp đẩy khí từ ngoài đi vào phổi.",
+    "optionExplanations": {
+      "B": "Theo Boyle–Mariotte, ở nhiệt độ không đổi áp suất và thể tích tỷ lệ nghịch nhau, không cùng tăng.",
+      "C": "Nếu áp suất phế nang lớn hơn khí quyển thì khí sẽ đi từ trong phổi ra ngoài (thì thở ra).",
+      "D": "Mối quan hệ giữa thể tích và áp suất chất khí tuân theo định luật khí lý tưởng Boyle–Mariotte."
+    }
+  },
+  {
+    "prompt": "Khoang màng phổi bình thường luôn duy trì một áp suất âm nhẹ (thấp hơn áp suất khí quyển). Nếu bị vết thương thấu ngực làm thông khoang màng phổi với khí quyển (tràn khí màng phổi), điều gì xảy ra?",
+    "options": [
+      { "key": "A", "text": "Mất áp suất âm khoang màng phổi khiến phổi co xẹp lại theo tính đàn hồi tự nhiên của nhu mô phổi." },
+      { "key": "B", "text": "Phổi phồng to gấp đôi bình thường." },
+      { "key": "C", "text": "Phổi vẫn giãn nở bình thường vì không liên quan khoang màng phổi." },
+      { "key": "D", "text": "Áp suất trong khoang màng phổi giảm xuống âm vô cực." }
+    ],
+    "correctKey": "A",
+    "explanation": "Áp suất âm khoang màng phổi là lực hút giữ cho lá tạng áp sát lá thành giữ phổi luôn nở; khi khí trời tràn vào làm mất áp suất âm này, lực đàn hồi tự nhiên kéo phổi xẹp lại.",
+    "optionExplanations": {
+      "B": "Khí lọt vào khoang màng phổi ép từ bên ngoài nhu mô phổi chứ không bơm vào bên trong phế nang.",
+      "C": "Sự giãn nở của phổi hoàn toàn phụ thuộc vào chênh áp xuyên phổi nhờ áp suất âm khoang màng phổi.",
+      "D": "Khi thông với bên ngoài, áp suất khoang màng phổi tăng lên bằng đúng áp suất khí quyển."
+    }
+  },
+  {
+    "prompt": "Chất diện hoạt phế nang (surfactant) giúp ngăn ngừa hiện tượng xẹp phế nang nhỏ (đặc biệt ở trẻ sơ sinh) bằng cơ chế vật lý nào?",
+    "options": [
+      { "key": "A", "text": "Làm giảm sức căng bề mặt của lớp dịch lót phế nang, nhất là ở các phế nang nhỏ, giúp giảm áp suất thu gọn $P = 2T/r$." },
+      { "key": "B", "text": "Làm tăng sức căng bề mặt để giữ phế nang cứng lại." },
+      { "key": "C", "text": "Bơm trực tiếp khí oxy từ máu vào phế nang." },
+      { "key": "D", "text": "Thay thế hoàn toàn vai trò của cơ hoành." }
+    ],
+    "correctKey": "A",
+    "explanation": "Phế nang có lớp dịch lót tạo sức căng bề mặt $T$ có xu hướng co nhỏ lại ($P = 2T/r$). Surfactant làm giảm mạnh $T$ khi bán kính $r$ nhỏ, giúp phế nang nhỏ không bị xẹp và tăng độ giãn nở phổi.",
+    "optionExplanations": {
+      "B": "Sức căng bề mặt càng lớn thì lực kéo xẹp phế nang càng mạnh (bệnh màng trong ở trẻ sinh non thiếu surfactant).",
+      "C": "Surfactant là hỗn hợp phospholipid–protein bề mặt, không có chức năng bơm khí chủ động.",
+      "D": "Cơ hoành vẫn là cơ hô hấp chính tạo chênh áp hít vào."
+    }
+  },
+  {
+    "prompt": "Áp suất khí quyển ở ngang mực nước biển là $760\\text{ mmHg}$, trong đó khí $O_2$ chiếm khoảng $21\\%$ thể tích (số mol). Theo định luật Dalton, áp suất riêng phần của $O_2$ trong không khí khô xấp xỉ:",
+    "options": [
+      { "key": "A", "text": "$160\\text{ mmHg}$." },
+      { "key": "B", "text": "$760\\text{ mmHg}$." },
+      { "key": "C", "text": "$21\\text{ mmHg}$." },
+      { "key": "D", "text": "$380\\text{ mmHg}$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo định luật Dalton, áp suất riêng phần bằng phần mol nhân áp suất tổng: $P_{O_2} = 0{,}21 \\times 760 \\approx 159{,}6\\text{ mmHg} \\approx 160\\text{ mmHg}$.",
+    "optionExplanations": {
+      "B": "$760\\text{ mmHg}$ là áp suất tổng cộng của toàn bộ hỗn hợp khí quyển (gồm cả nitơ, oxy và các khí khác).",
+      "C": "$21$ là tỷ lệ phần trăm thể tích, chưa nhân với áp suất tổng của khí quyển.",
+      "D": "$380\\text{ mmHg}$ tương ứng tỷ lệ $50\\%$ khí oxy chứ không phải $21\\%$."
+    }
+  },
+  {
+    "prompt": "Bệnh giảm áp (bọt khí nitơ xuất hiện trong máu) ở thợ lặn ngoi lên mặt nước quá nhanh là hệ quả trực tiếp của định luật vật lý nào?",
+    "options": [
+      { "key": "A", "text": "Định luật Henry: áp suất giảm đột ngột làm lượng khí nitơ hòa tan vượt bão hòa bị giải phóng thành bọt khí trong máu." },
+      { "key": "B", "text": "Định luật Poiseuille về độ nhớt." },
+      { "key": "C", "text": "Định luật Beer–Lambert về hấp thụ ánh sáng." },
+      { "key": "D", "text": "Định luật Coulomb về tĩnh điện." }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo định luật Henry ($C = k_H P$), ở độ sâu lớn áp suất cao làm nhiều khí nitơ hòa tan vào máu; khi ngoi lên quá nhanh áp suất giảm đột ngột, độ tan giảm mạnh khiến nitơ tách pha tạo bọt khí gây tắc mạch.",
+    "optionExplanations": {
+      "B": "Định luật Poiseuille mô tả lưu lượng chất lỏng trong ống, không giải thích độ tan của khí theo áp suất.",
+      "C": "Định luật Beer–Lambert liên quan đến đo quang phổ hấp thụ dung dịch.",
+      "D": "Tương tác tĩnh điện không phải nguyên nhân tách bọt khí nitơ khi thay đổi áp suất."
+    }
+  },
+  {
+    "prompt": "Chênh lệch áp suất riêng phần qua màng phế nang của $O_2$ ($\\approx 64\\text{ mmHg}$) lớn hơn nhiều lần của $CO_2$ ($\\approx 5\\text{ mmHg}$), nhưng $CO_2$ vẫn khuếch tán qua màng nhanh hơn $O_2$ khoảng $20$ lần vì:",
+    "options": [
+      { "key": "A", "text": "Độ hòa tan của $CO_2$ trong huyết tương và màng sinh học cao gấp hơn $20$ lần so với $O_2$." },
+      { "key": "B", "text": "Phân tử $CO_2$ nhẹ hơn phân tử $O_2$." },
+      { "key": "C", "text": "Phế nang có bơm ATP đẩy $CO_2$." },
+      { "key": "D", "text": "$O_2$ không hòa tan được trong nước." }
+    ],
+    "correctKey": "A",
+    "explanation": "Khả năng khuếch tán khí qua màng tỷ lệ thuận với độ hòa tan $S$ của khí trong dịch màng; $CO_2$ tan tốt gấp khoảng $24$ lần $O_2$ nên bù đắp thừa cho chênh áp nhỏ.",
+    "optionExplanations": {
+      "B": "Khối lượng mol của $CO_2$ ($44\\text{ g/mol}$) nặng hơn $O_2$ ($32\\text{ g/mol}$) chứ không nhẹ hơn.",
+      "C": "Trao đổi khí tại phổi hoàn toàn là khuếch tán thụ động theo chênh lệch áp suất riêng phần.",
+      "D": "Một lượng nhỏ $O_2$ vẫn hòa tan vật lý trong huyết tương theo định luật Henry trước khi gắn vào hemoglobin."
+    }
+  },
+  {
+    "prompt": "Trong máu người, hai khí hô hấp $O_2$ và $CO_2$ được vận chuyển chủ yếu dưới dạng nào?",
+    "options": [
+      { "key": "A", "text": "$O_2$ chủ yếu gắn với hemoglobin (Hb); $CO_2$ chủ yếu ở dạng ion bicarbonat ($\\text{HCO}_3^-$)." },
+      { "key": "B", "text": "Cả $O_2$ và $CO_2$ đều chỉ hòa tan tự do trong huyết tương." },
+      { "key": "C", "text": "$O_2$ chủ yếu dạng $\\text{HCO}_3^-$; $CO_2$ chủ yếu gắn với tiểu cầu." },
+      { "key": "D", "text": "Cả hai khí đều tồn tại dưới dạng bọt khí tự do trong động mạch." }
+    ],
+    "correctKey": "A",
+    "explanation": "Khoảng $98{,}5\\%$ $O_2$ gắn thuận nghịch với nhân hem của hemoglobin; còn khoảng $70\\%$ $CO_2$ được chuyển thành bicarbonat $\\text{HCO}_3^-$ nhờ enzym carbonic anhydrase trong hồng cầu.",
+    "optionExplanations": {
+      "B": "Lượng $O_2$ hòa tan vật lý chỉ chiếm khoảng $1{,}5\\%$, hoàn toàn không đủ nuôi cơ thể nếu thiếu hemoglobin.",
+      "C": "Tiểu cầu có chức năng cầm máu, không đóng vai trò vận chuyển chính cho khí $CO_2$.",
+      "D": "Bọt khí tự do trong lòng mạch là hiện tượng thuyên tắc khí nguy hiểm, không phải dạng vận chuyển sinh lý."
+    }
+  },
+  {
+    "prompt": "Khi mô cơ đang vận động mạnh tạo nhiều acid lactic làm pH máu tại mô giảm và $p\\text{CO}_2$ tăng, hiệu ứng Bohr làm đường cong phân ly $\\text{Hb–O}_2$ thay đổi thế nào?",
+    "options": [
+      { "key": "A", "text": "Dịch chuyển sang phải, giúp hemoglobin giảm ái lực và dễ dàng nhả nhiều $O_2$ hơn cho mô." },
+      { "key": "B", "text": "Dịch chuyển sang trái, giữ chặt $O_2$ lại trong máu." },
+      { "key": "C", "text": "Không đổi vì độ bão hòa hemoglobin chỉ phụ thuộc vào $p\\text{O}_2$." },
+      { "key": "D", "text": "Phá hủy hoàn toàn hemoglobin." }
+    ],
+    "correctKey": "A",
+    "explanation": "Hiệu ứng Bohr là cơ chế thích nghi sinh lý: ở mô hoạt động có pH giảm và $p\\text{CO}_2$ tăng, ái lực $\\text{Hb–O}_2$ giảm (đường cong lệch phải) để giải phóng nhiều oxy đúng nơi đang cần.",
+    "optionExplanations": {
+      "B": "Dịch sang trái xảy ra khi pH tăng và nhiệt độ giảm (tại phổi), giúp Hb bắt giữ $O_2$ chứ không phải nhả ra tại mô.",
+      "C": "Ngoài $p\\text{O}_2$, pH máu, $p\\text{CO}_2$ và nhiệt độ đều tác động trực tiếp lên đường cong phân ly $\\text{Hb–O}_2$.",
+      "D": "Sự thay đổi ái lực thuận nghịch sinh lý không làm phá hủy phân tử hemoglobin."
     }
   }
 ]

@@ -195,15 +195,15 @@ test('PLDC hard bank JSON has 500 tricky questions (100/chapter), balanced keys,
   assert.equal(sampleQuestions(hardJson).length, 40);
 });
 
-test('Ly Duoc hard bank JSON has 105 tricky questions (15/chapter), balanced keys, valid KaTeX and non-spoiler explanations', async () => {
+test('Ly Duoc hard bank JSON has 210 tricky intro-level questions (30/chapter), balanced keys, valid KaTeX and non-spoiler explanations', async () => {
   const ldHardJson = JSON.parse(await readFile(lyDuocHardOutputPath, 'utf8'));
-  assert.equal(ldHardJson.length, 105);
+  assert.equal(ldHardJson.length, 210);
   assert.equal(validateBank(ldHardJson), ldHardJson);
   assert.deepEqual(ldHardJson, await buildLyDuocHardBank());
 
   for (const chapter of LY_DUOC_HARD_CHAPTERS) {
     const count = ldHardJson.filter((q) => q.chapterId === chapter.id).length;
-    assert.equal(count, 15, `Expected 15 questions for ${chapter.id}, got ${count}`);
+    assert.equal(count, 30, `Expected 30 questions for ${chapter.id}, got ${count}`);
   }
 
   const keyCounts = { A: 0, B: 0, C: 0, D: 0 };
@@ -220,6 +220,6 @@ test('Ly Duoc hard bank JSON has 105 tricky questions (15/chapter), balanced key
       }
     }
   }
-  assert.ok(Object.values(keyCounts).every((n) => n >= 15 && n <= 40), `Unbalanced keys: ${JSON.stringify(keyCounts)}`);
+  assert.ok(Object.values(keyCounts).every((n) => n >= 35 && n <= 70), `Unbalanced keys: ${JSON.stringify(keyCounts)}`);
   assert.equal(sampleQuestions(ldHardJson).length, 40);
 });

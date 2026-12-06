@@ -12,13 +12,13 @@ export const lyDuocHardDir = path.join(root, 'data', 'ly-duoc-hard');
 export const lyDuocHardOutputPath = path.join(root, 'data', 'ly-duoc-hard-bank.json');
 
 const SHARD_CHAPTERS = [
-  { file: 'ch1.json', chapterId: 'chat-luu', expectedCount: 15 },
-  { file: 'ch2.json', chapterId: 'van-chuyen', expectedCount: 15 },
-  { file: 'ch3.json', chapterId: 'nhiet-dong', expectedCount: 15 },
-  { file: 'ch4.json', chapterId: 'sieu-am', expectedCount: 15 },
-  { file: 'ch5.json', chapterId: 'dien-tu', expectedCount: 15 },
-  { file: 'ch6.json', chapterId: 'quang-hoc', expectedCount: 15 },
-  { file: 'ch7.json', chapterId: 'buc-xa', expectedCount: 15 },
+  { file: 'ch1.json', chapterId: 'chat-luu', expectedCount: 30 },
+  { file: 'ch2.json', chapterId: 'van-chuyen', expectedCount: 30 },
+  { file: 'ch3.json', chapterId: 'nhiet-dong', expectedCount: 30 },
+  { file: 'ch4.json', chapterId: 'sieu-am', expectedCount: 30 },
+  { file: 'ch5.json', chapterId: 'dien-tu', expectedCount: 30 },
+  { file: 'ch6.json', chapterId: 'quang-hoc', expectedCount: 30 },
+  { file: 'ch7.json', chapterId: 'buc-xa', expectedCount: 30 },
 ];
 
 const FILLER_RE =
@@ -170,8 +170,8 @@ export async function buildLyDuocHardBank() {
     return fullRecord;
   });
 
-  if (bank.length !== 105) {
-    throw new Error(`Ngân hàng Lý – Dược nâng cao phải có đúng 105 câu (hiện có ${bank.length}).`);
+  if (bank.length !== 210) {
+    throw new Error(`Ngân hàng Lý – Dược nâng cao phải có đúng 210 câu (hiện có ${bank.length}).`);
   }
 
   return validateBank(bank);

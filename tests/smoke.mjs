@@ -66,8 +66,8 @@ try {
   const ldHardResponse = await fetch(base + '/api/quiz/bank?subject=ly-duoc-hard');
   assert.equal(ldHardResponse.status, 200);
   const ldHardPayload = await ldHardResponse.json();
-  assert.equal(ldHardPayload.questions.length, 105);
-  assert.equal(ldHardPayload.answerKeys.length, 105);
+  assert.equal(ldHardPayload.questions.length, 210);
+  assert.equal(ldHardPayload.answerKeys.length, 210);
   assert.ok(ldHardPayload.questions.every((q) => q.chapterId && q.chapterName));
   const cachedLdHard = validateCache({ ...ldHardPayload, questions: ldHardPayload.questions.map((question) => ({ ...question, ...ldHardPayload.answerKeys.find((item) => item.id === question.id) })) });
   assert.equal(sampleCachedQuestions(cachedLdHard).length, 40);
