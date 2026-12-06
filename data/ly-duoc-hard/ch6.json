@@ -1,38 +1,38 @@
 [
   {
-    "prompt": "Điều kiện bắt buộc để xảy ra hiện tượng **phản xạ toàn phần** khi tia sáng đi qua mặt phân cách giữa hai môi trường chiết suất $n_1$ và $n_2$ là:",
+    "prompt": "Điều kiện để xảy ra **phản xạ toàn phần** khi ánh sáng truyền từ môi trường chiết suất $n_1$ sang $n_2$ là:",
     "options": [
-      { "key": "A", "text": "Ánh sáng truyền từ môi trường chiết suất lớn sang môi trường chiết suất nhỏ hơn ($n_1 > n_2$) và góc tới $i > i_{\\text{gh}}$." },
-      { "key": "B", "text": "Ánh sáng truyền từ không khí ($n_1 = 1$) vào thủy tinh ($n_2 = 1{,}5$)." },
-      { "key": "C", "text": "Góc tới luôn phải bằng $0^\\circ$ (chiếu vuông góc)." },
-      { "key": "D", "text": "Chiết suất hai môi trường phải bằng nhau ($n_1 = n_2$)." }
+      { "key": "A", "text": "$n_1 > n_2$ và góc tới lớn hơn góc giới hạn ($i > i_{\\text{gh}}$)." },
+      { "key": "B", "text": "$n_1 < n_2$ và góc tới nhỏ hơn góc giới hạn ($i < i_{\\text{gh}}$)." },
+      { "key": "C", "text": "Ánh sáng truyền từ không khí vào thủy tinh ($n_1 < n_2$)." },
+      { "key": "D", "text": "Chiết suất hai môi trường bằng nhau ($n_1 = n_2$) và $i = 0^\\circ$." }
     ],
     "correctKey": "A",
     "explanation": "Từ định luật khúc xạ $n_1\\sin i = n_2\\sin r$, chỉ khi $n_1 > n_2$ thì góc khúc xạ $r > i$ và có thể đạt $90^\\circ$ tại góc giới hạn $\\sin i_{\\text{gh}} = n_2/n_1$; khi $i > i_{\\text{gh}}$, toàn bộ tia sáng bị phản xạ trở lại (cơ sở của sợi quang nội soi và khúc xạ kế).",
     "optionExplanations": {
-      "B": "Khi đi từ môi trường chiết suất nhỏ (không khí) sang lớn (thủy tinh), góc khúc xạ nhỏ hơn góc tới nên luôn có tia khúc xạ.",
-      "C": "Chiếu vuông góc ($i = 0^\\circ$) thì tia sáng truyền thẳng qua mặt phân cách.",
-      "D": "Khi $n_1 = n_2$, ánh sáng truyền thẳng không bị khúc xạ hay phản xạ toàn phần."
+      "B": "Khi $n_1 < n_2$ và $i < i_{\\text{gh}}$, ánh sáng bị khúc xạ vào môi trường thứ hai chứ không phản xạ toàn phần.",
+      "C": "Khi đi từ môi trường chiết suất nhỏ (không khí) sang lớn (thủy tinh), góc khúc xạ nhỏ hơn góc tới nên luôn có tia khúc xạ.",
+      "D": "Khi $n_1 = n_2$ và $i = 0^\\circ$, ánh sáng truyền thẳng qua mặt phân cách mà không bị khúc xạ hay phản xạ toàn phần."
     }
   },
   {
-    "prompt": "Trong khúc xạ kế Abbe dùng kiểm tra nồng độ dung dịch đường/dược chất, ánh sáng đi từ lăng kính thủy tinh ($n_1 = 1{,}70$) vào dung dịch mẫu ($n_2 = 1{,}36$). Giá trị $\\sin i_{\\text{gh}}$ của góc giới hạn phản xạ toàn phần bằng:",
+    "prompt": "Trong khúc xạ kế Abbe, ánh sáng đi từ lăng kính ($n_1 = 1{,}70$) vào dung dịch mẫu ($n_2 = 1{,}36$). Giá trị $\\sin i_{\\text{gh}}$ bằng:",
     "options": [
-      { "key": "A", "text": "$0{,}80$ (tức $i_{\\text{gh}} \\approx 53{,}1^\\circ$)." },
+      { "key": "A", "text": "$0{,}80$." },
       { "key": "B", "text": "$1{,}25$." },
       { "key": "C", "text": "$0{,}50$." },
-      { "key": "D", "text": "Không xảy ra phản xạ toàn phần." }
+      { "key": "D", "text": "$0{,}34$." }
     ],
     "correctKey": "A",
     "explanation": "Áp dụng $\\sin i_{\\text{gh}} = \\frac{n_2}{n_1} = \\frac{1{,}36}{1{,}70} = 0{,}80 \\implies i_{\\text{gh}} \\approx 53{,}1^\\circ$.",
     "optionExplanations": {
       "B": "Tỷ số $1{,}70/1{,}36 = 1{,}25 > 1$ là vô lý vì hàm $\\sin$ không thể lớn hơn $1$ (chia ngược tử và mẫu).",
       "C": "Giá trị $0{,}50$ ứng với góc $30^\\circ$, không khớp tỷ số $1{,}36/1{,}70$.",
-      "D": "Vì $n_1 > n_2$ nên hoàn toàn xảy ra phản xạ toàn phần khi $i > 53{,}1^\\circ$."
+      "D": "$0{,}34$ là hiệu số $n_1 - n_2 = 1{,}70 - 1{,}36$, không phải tỷ số $\\sin i_{\\text{gh}}$."
     }
   },
   {
-    "prompt": "Một người bị tật **cận thị** nhìn rõ vật ở xa tối đa $50\\text{ cm}$. Để nhìn rõ vật ở vô cực mà mắt không phải điều tiết, người này cần đeo kính sát mắt có độ tụ bao nhiêu?",
+    "prompt": "Người **cận thị** có điểm cực viễn cách mắt $50\\text{ cm}$. Để nhìn rõ vật ở vô cực không điều tiết, cần đeo kính sát mắt có độ tụ:",
     "options": [
       { "key": "A", "text": "$-2{,}0\\text{ dp}$ (thấu kính phân kỳ)." },
       { "key": "B", "text": "$+2{,}0\\text{ dp}$ (thấu kính hội tụ)." },
@@ -48,12 +48,12 @@
     }
   },
   {
-    "prompt": "Về mặt quang học mắt, tật **viễn thị** xảy ra khi chùm tia sáng song song từ vật ở xa hội tụ ở vị trí nào (khi mắt không điều tiết) và sửa bằng kính gì?",
+    "prompt": "Khi không điều tiết, mắt **viễn thị** hội tụ chùm sáng song song từ xa ở đâu và được sửa bằng loại kính nào?",
     "options": [
-      { "key": "A", "text": "Hội tụ ở **sau** võng mạc; sửa bằng thấu kính **hội tụ** ($D > 0$)." },
-      { "key": "B", "text": "Hội tụ ở **trước** võng mạc; sửa bằng thấu kính phân kỳ ($D < 0$)." },
-      { "key": "C", "text": "Hội tụ đúng trên võng mạc; không cần đeo kính." },
-      { "key": "D", "text": "Hội tụ ở **sau** võng mạc; sửa bằng thấu kính phân kỳ ($D < 0$)." }
+      { "key": "A", "text": "Sau võng mạc; sửa bằng thấu kính hội tụ ($D > 0$)." },
+      { "key": "B", "text": "Trước võng mạc; sửa bằng thấu kính phân kỳ ($D < 0$)." },
+      { "key": "C", "text": "Đúng trên võng mạc; không cần đeo kính sửa tật." },
+      { "key": "D", "text": "Sau võng mạc; sửa bằng thấu kính phân kỳ ($D < 0$)." }
     ],
     "correctKey": "A",
     "explanation": "Mắt viễn thị có trục nhãn cầu ngắn hoặc thủy tinh thể kém hội tụ nên ảnh rơi phía sau võng mạc, cần đeo thấu kính hội tụ ($D > 0$) để kéo ảnh tiến về đúng võng mạc.",
@@ -64,15 +64,15 @@
     }
   },
   {
-    "prompt": "Trong bốn đại lượng trắc quang cơ bản: quang thông $\\Phi$, cường độ sáng $I$, độ rọi $E$ và độ chói $L$, đại lượng nào dùng để kiểm tra độ sáng trên bàn pha chế thuốc đạt chuẩn GMP và có đơn vị là gì?",
+    "prompt": "Đại lượng trắc quang nào dùng để đánh giá độ sáng trên mặt bàn pha chế thuốc đạt chuẩn GMP và đơn vị của nó là gì?",
     "options": [
-      { "key": "A", "text": "Độ rọi $E = \\Phi / S$, đo bằng Lux ($\\text{lx} = \\text{lm/m}^2$)." },
-      { "key": "B", "text": "Cường độ sáng $I$, đo bằng Lumen ($\\text{lm}$)." },
-      { "key": "C", "text": "Quang thông $\\Phi$, đo bằng Candela ($\\text{cd}$)." },
-      { "key": "D", "text": "Độ tụ $D$, đo bằng Diop ($\\text{dp}$)." }
+      { "key": "A", "text": "Độ rọi $E$, đơn vị là Lux ($\\text{lx}$)." },
+      { "key": "B", "text": "Cường độ sáng $I$, đơn vị là Lumen ($\\text{lm}$)." },
+      { "key": "C", "text": "Quang thông $\\Phi$, đơn vị là Candela ($\\text{cd}$)." },
+      { "key": "D", "text": "Độ tụ $D$, đơn vị là Diop ($\\text{dp}$)." }
     ],
     "correctKey": "A",
-    "explanation": "Độ rọi $E$ đo lượng quang thông chiếu lên một mét vuông diện tích mặt bàn làm việc, có đơn vị là Lux ($\\text{lx}$).",
+    "explanation": "Độ rọi $E = \\Phi / S$ đo lượng quang thông chiếu lên một mét vuông diện tích mặt bàn làm việc, có đơn vị là Lux ($\\text{lx} = \\text{lm/m}^2$).",
     "optionExplanations": {
       "B": "Đơn vị của cường độ sáng $I$ là Candela ($\\text{cd}$), không phải Lumen.",
       "C": "Đơn vị của quang thông $\\Phi$ là Lumen ($\\text{lm}$), không phải Candela.",
@@ -80,9 +80,9 @@
     }
   },
   {
-    "prompt": "Một đèn pha phẫu thuật chiếu vuông góc xuống mặt bàn mổ ở khoảng cách $r_1 = 1{,}0\\text{ m}$ tạo độ rọi $E_1 = 40\\,000\\text{ lx}$. Nếu nâng đèn lên độ cao $r_2 = 2{,}0\\text{ m}$ (gấp đôi khoảng cách), độ rọi $E_2$ trên bàn mổ giảm xuống còn:",
+    "prompt": "Đèn phẫu thuật chiếu vuông góc ở khoảng cách $r_1 = 1{,}0\\text{ m}$ cho độ rọi $E_1 = 40\\,000\\text{ lx}$. Khi nâng đèn lên $r_2 = 2{,}0\\text{ m}$, độ rọi $E_2$ còn:",
     "options": [
-      { "key": "A", "text": "$10\\,000\\text{ lx}$ (giảm $4$ lần theo định luật nghịch đảo bình phương $1/r^2$)." },
+      { "key": "A", "text": "$10\\,000\\text{ lx}$ (giảm $4$ lần)." },
       { "key": "B", "text": "$20\\,000\\text{ lx}$ (giảm $2$ lần)." },
       { "key": "C", "text": "$40\\,000\\text{ lx}$ (không đổi)." },
       { "key": "D", "text": "$5\\,000\\text{ lx}$ (giảm $8$ lần)." }
@@ -99,25 +99,25 @@
     "prompt": "Hai hiện tượng quang học nào sau đây là bằng chứng trực tiếp khẳng định bản chất **sóng** của ánh sáng?",
     "options": [
       { "key": "A", "text": "Giao thoa ánh sáng và nhiễu xạ ánh sáng." },
-      { "key": "B", "text": "Hiện tượng quang điện ngoài." },
-      { "key": "C", "text": "Sự truyền thẳng và phản xạ gương phẳng." },
-      { "key": "D", "text": "Sự phát xạ hạt alpha." }
+      { "key": "B", "text": "Hiện tượng quang điện ngoài và hiệu ứng Compton." },
+      { "key": "C", "text": "Sự truyền thẳng và phản xạ trên gương phẳng." },
+      { "key": "D", "text": "Sự phát xạ hạt alpha từ hạt nhân phóng xạ." }
     ],
     "correctKey": "A",
     "explanation": "Chỉ có sóng mới giao thoa (cộng hưởng/triệt tiêu tạo vân sáng tối xen kẽ) và nhiễu xạ (bẻ cong khi đi qua khe hẹp kích thước nhỏ).",
     "optionExplanations": {
-      "B": "Hiệu ứng quang điện chứng minh bản chất hạt (photon) của ánh sáng chứ không phải bản chất sóng.",
+      "B": "Hiệu ứng quang điện và Compton chứng minh bản chất hạt (photon) của ánh sáng chứ không phải bản chất sóng.",
       "C": "Truyền thẳng và phản xạ gương tuân theo mô hình tia sáng quang hình học, ngay cả mô hình hạt cũng giải thích được.",
       "D": "Phát xạ alpha là hiện tượng phân rã hạt nhân phóng xạ."
     }
   },
   {
-    "prompt": "Trong thí nghiệm giao thoa khe Young, khoảng vân sáng $i = \\frac{\\lambda D}{a}$. Khi thay nguồn sáng đơn sắc màu đỏ ($\\lambda = 700\\text{ nm}$) bằng nguồn màu tím ($\\lambda = 400\\text{ nm}$) trong cùng bộ thí nghiệm, các vân giao thoa trên màn sẽ:",
+    "prompt": "Trong thí nghiệm giao thoa Young ($i = \\frac{\\lambda D}{a}$), khi thay ánh sáng đỏ ($700\\text{ nm}$) bằng ánh sáng tím ($400\\text{ nm}$), hệ vân trên màn sẽ:",
     "options": [
       { "key": "A", "text": "Xít lại gần nhau hơn (khoảng vân $i$ giảm)." },
       { "key": "B", "text": "Giãn ra xa nhau hơn (khoảng vân $i$ tăng)." },
-      { "key": "C", "text": "Giữ nguyên vị trí như cũ." },
-      { "key": "D", "text": "Biến mất hoàn toàn không tạo vân." }
+      { "key": "C", "text": "Giữ nguyên khoảng cách như ban đầu." },
+      { "key": "D", "text": "Biến mất hoàn toàn, không còn vân sáng." }
     ],
     "correctKey": "A",
     "explanation": "Khoảng vân $i$ tỷ lệ thuận với bước sóng $\\lambda$. Ánh sáng tím có bước sóng ngắn hơn ánh sáng đỏ nên khoảng vân $i$ nhỏ hơn (vân sít nhau hơn).",
@@ -128,15 +128,15 @@
     }
   },
   {
-    "prompt": "Khi soi vi khuẩn bằng kính hiển vi quang học, nhỏ giọt **dầu soi kính** ($n \\approx 1{,}515$) vào giữa tiêu bản và vật kính nhằm mục đích chính là:",
+    "prompt": "Trong kính hiển vi quang học, nhỏ **dầu soi kính** ($n \\approx 1{,}515$) giữa tiêu bản và vật kính nhằm mục đích chính là:",
     "options": [
-      { "key": "A", "text": "Tăng khẩu độ số $NA = n\\sin\\alpha$, làm giảm $d_{\\min} = \\frac{0{,}61\\lambda}{NA}$ tức tăng độ phân giải." },
-      { "key": "B", "text": "Tăng độ phóng đại của kính hiển vi." },
-      { "key": "C", "text": "Nhuộm màu chọn lọc vi khuẩn." },
-      { "key": "D", "text": "Làm mát đèn chiếu." }
+      { "key": "A", "text": "Tăng khẩu độ số $NA$, giúp tăng độ phân giải của ảnh." },
+      { "key": "B", "text": "Tăng độ phóng đại tối đa của vật kính và thị kính." },
+      { "key": "C", "text": "Nhuộm màu chọn lọc để dễ nhận diện vi khuẩn hơn." },
+      { "key": "D", "text": "Làm mát vật kính và giảm nhiệt từ đèn chiếu sáng." }
     ],
     "correctKey": "A",
-    "explanation": "Dầu soi thay thế lớp không khí ($n = 1$) bằng môi trường chiết suất cao ($n = 1{,}515$) giúp thu thêm tia sáng góc lớn vào vật kính, tăng $NA$ và làm giảm khoảng cách phân giải cực tiểu $d_{\\min}$ (ảnh sắc nét hơn, không đổi độ phóng đại).",
+    "explanation": "Dầu soi thay thế lớp không khí ($n = 1$) bằng môi trường chiết suất cao ($n = 1{,}515$) giúp thu thêm tia sáng góc lớn vào vật kính, tăng $NA = n\\sin\\alpha$ và làm giảm khoảng cách phân giải cực tiểu $d_{\\min} = \\frac{0{,}61\\lambda}{NA}$ (ảnh sắc nét hơn, không đổi độ phóng đại).",
     "optionExplanations": {
       "B": "Bẫy phổ biến: lầm tưởng dầu soi tăng độ phóng đại. Độ phóng đại chỉ do tiêu cự vật kính và thị kính quyết định.",
       "C": "Dầu soi trong suốt không màu, không phải thuốc nhuộm.",
@@ -144,12 +144,12 @@
     }
   },
   {
-    "prompt": "Tại sao kính hiển vi điện tử có thể quan sát được virus và bào quan nhỏ cỡ nanomet, trong khi kính hiển vi quang học thường bị giới hạn ở khoảng $0{,}2\\ \\mu\\text{m}$?",
+    "prompt": "Vì sao kính hiển vi điện tử quan sát được cấu trúc cỡ nanomet, vượt xa giới hạn $0{,}2\\ \\mu\\text{m}$ của kính hiển vi quang học?",
     "options": [
-      { "key": "A", "text": "Vì chùm electron gia tốc có bước sóng de Broglie ngắn hơn hàng nghìn lần so với bước sóng ánh sáng nhìn thấy ($400$–$760\\text{ nm}$)." },
-      { "key": "B", "text": "Vì kính hiển vi điện tử dùng thấu kính thủy tinh dày hơn." },
-      { "key": "C", "text": "Vì ánh sáng nhìn thấy bị hấp thụ hết bởi không khí." },
-      { "key": "D", "text": "Vì virus chỉ xuất hiện khi có dòng điện." }
+      { "key": "A", "text": "Chùm electron có bước sóng de Broglie ngắn hơn ánh sáng rất nhiều." },
+      { "key": "B", "text": "Kính hiển vi điện tử dùng hệ thấu kính thủy tinh dày hơn nhiều." },
+      { "key": "C", "text": "Ánh sáng nhìn thấy bị hấp thụ hoàn toàn khi đi qua không khí." },
+      { "key": "D", "text": "Virus chỉ hiện hình rõ khi có dòng điện chạy trực tiếp qua mẫu." }
     ],
     "correctKey": "A",
     "explanation": "Theo tiêu chuẩn nhiễu xạ Rayleigh $d_{\\min} \\approx \\frac{0{,}61\\lambda}{NA}$, giới hạn phân giải tỷ lệ thuận với bước sóng $\\lambda$. Chùm electron năng lượng cao có bước sóng cực ngắn nên phân giải được cấu trúc cỡ nanomet.",
@@ -162,13 +162,13 @@
   {
     "prompt": "Trong máy quang phổ UV–Vis hiện đại, bộ phận **cách tử nhiễu xạ** có vai trò chính là:",
     "options": [
-      { "key": "A", "text": "Tán sắc tách chùm ánh sáng trắng đa sắc thành các bước sóng đơn sắc theo công thức $d\\sin\\theta = k\\lambda$." },
-      { "key": "B", "text": "Khuếch đại cường độ dòng điện của đầu thu." },
-      { "key": "C", "text": "Trộn các mẫu dung dịch thuốc với nhau." },
-      { "key": "D", "text": "Chuyển đổi ánh sáng thành sóng siêu âm." }
+      { "key": "A", "text": "Tách chùm sáng đa sắc thành các bước sóng đơn sắc." },
+      { "key": "B", "text": "Khuếch đại cường độ tín hiệu điện từ đầu thu quang." },
+      { "key": "C", "text": "Trộn đều các mẫu dung dịch thuốc trong buồng đo." },
+      { "key": "D", "text": "Chuyển đổi chùm ánh sáng thành sóng siêu âm." }
     ],
     "correctKey": "A",
-    "explanation": "Cách tử nhiễu xạ gồm hàng nghìn rãnh siêu nhỏ song song giúp tách chùm sáng từ đèn thành từng dải bước sóng hẹp (đơn sắc) để chiếu qua cuvet mẫu.",
+    "explanation": "Cách tử nhiễu xạ gồm hàng nghìn rãnh siêu nhỏ song song tuân theo $d\\sin\\theta = k\\lambda$, giúp tách chùm sáng từ đèn thành từng dải bước sóng hẹp (đơn sắc) để chiếu qua cuvet mẫu.",
     "optionExplanations": {
       "B": "Khuếch đại tín hiệu điện là nhiệm vụ của bộ nhân quang (PMT) hoặc mạch điện tử sau đầu thu.",
       "C": "Cách tử nằm trong bộ tạo đơn sắc (monochromator), không tiếp xúc với dung dịch mẫu.",
@@ -176,12 +176,12 @@
     }
   },
   {
-    "prompt": "Hiện tượng **phân cực ánh sáng** (ánh sáng sau khi qua bản phân cực bị bản phân tích chặn lại hoàn toàn khi đặt vuông góc $90^\\circ$) là bằng chứng trực tiếp chứng tỏ điều gì?",
+    "prompt": "Hiện tượng **phân cực ánh sáng** (bị chặn hoàn toàn khi qua hai bản phân cực vuông góc) chứng tỏ điều gì?",
     "options": [
-      { "key": "A", "text": "Ánh sáng là **sóng ngang** (vectơ điện trường dao động vuông góc với phương truyền sóng)." },
+      { "key": "A", "text": "Ánh sáng là sóng ngang có phương dao động vuông góc tia truyền." },
       { "key": "B", "text": "Ánh sáng là sóng dọc giống như sóng âm trong không khí." },
-      { "key": "C", "text": "Ánh sáng không thể truyền trong chân không." },
-      { "key": "D", "text": "Ánh sáng có vận tốc bằng $0$ khi qua kính phân cực." }
+      { "key": "C", "text": "Ánh sáng không thể truyền được trong môi trường chân không." },
+      { "key": "D", "text": "Vận tốc ánh sáng giảm về $0$ khi đi qua bản phân cực." }
     ],
     "correctKey": "A",
     "explanation": "Chỉ có sóng ngang mới có phương dao động nằm trong mặt phẳng vuông góc với tia truyền để có thể chọn lọc theo một phương cố định (phân cực); sóng dọc như sóng âm trong không khí/chất lỏng không thể phân cực được.",
@@ -192,11 +192,11 @@
     }
   },
   {
-    "prompt": "Chiếu chùm ánh sáng phân cực phẳng cường độ $I_0$ qua một bản phân tích có trục truyền hợp góc $\\theta = 60^\\circ$ với phương phân cực của chùm tới ($\\cos 60^\\circ = 0{,}5$). Theo định luật Malus ($I = I_0\\cos^2\\theta$), cường độ ánh sáng ló ra bằng:",
+    "prompt": "Chiếu ánh sáng phân cực phẳng cường độ $I_0$ qua bản phân tích hợp góc $\\theta = 60^\\circ$ với phương phân cực. Cường độ sáng ló ra bằng:",
     "options": [
-      { "key": "A", "text": "$0{,}25\\, I_0$ ($25\\%\\, I_0$)." },
-      { "key": "B", "text": "$0{,}50\\, I_0$ ($50\\%\\, I_0$)." },
-      { "key": "C", "text": "$0{,}75\\, I_0$ ($75\\%\\, I_0$)." },
+      { "key": "A", "text": "$0{,}25\\, I_0$." },
+      { "key": "B", "text": "$0{,}50\\, I_0$." },
+      { "key": "C", "text": "$0{,}75\\, I_0$." },
       { "key": "D", "text": "$0$." }
     ],
     "correctKey": "A",
@@ -208,12 +208,12 @@
     }
   },
   {
-    "prompt": "Trong kiểm nghiệm dược chất quang hoạt (như D-glucose, acid ascorbic) bằng **phân cực kế** theo định luật Biot $\\alpha = [\\alpha]^t_\\lambda \\cdot l \\cdot c$ ($c$ tính theo $\\text{g/mL}$), nếu ống đo dài $20\\text{ cm}$, người tính toán phải thay giá trị $l$ bằng bao nhiêu?",
+    "prompt": "Khi tính góc quay cực theo định luật Biot $\\alpha = [\\alpha]^t_\\lambda \\cdot l \\cdot c$ ($c$ tính bằng $\\text{g/mL}$), ống đo dài $20\\text{ cm}$ phải thay $l$ bằng:",
     "options": [
-      { "key": "A", "text": "$l = 2{,}0\\text{ dm}$ (decimet)." },
-      { "key": "B", "text": "$l = 20\\text{ cm}$." },
-      { "key": "C", "text": "$l = 0{,}20\\text{ m}$." },
-      { "key": "D", "text": "$l = 200\\text{ mm}$." }
+      { "key": "A", "text": "$2{,}0\\text{ dm}$." },
+      { "key": "B", "text": "$20\\text{ cm}$." },
+      { "key": "C", "text": "$0{,}20\\text{ m}$." },
+      { "key": "D", "text": "$200\\text{ mm}$." }
     ],
     "correctKey": "A",
     "explanation": "Quy ước chuẩn của định luật Biot dùng $l$ tính bằng **decimet (dm)**: $1\\text{ dm} = 10\\text{ cm}$, nên ống dài $20\\text{ cm}$ phải thay $l = 2{,}0\\text{ dm}$.",
@@ -224,12 +224,12 @@
     }
   },
   {
-    "prompt": "Cho một hỗn hợp racemic gồm $50\\%$ D-ibuprofen và $50\\%$ L-ibuprofen hòa tan trong dung môi đặt vào phân cực kế. Góc quay cực $\\alpha$ đo được sẽ là:",
+    "prompt": "Đo một hỗn hợp racemic gồm $50\\%$ D-ibuprofen và $50\\%$ L-ibuprofen bằng phân cực kế, góc quay cực $\\alpha$ thu được bằng:",
     "options": [
-      { "key": "A", "text": "$0^\\circ$, vì hai đồng phân đối quang quay mặt phẳng phân cực ngược chiều nhau với độ lớn bằng nhau nên triệt tiêu." },
+      { "key": "A", "text": "$0^\\circ$ vì hai đồng phân quay ngược chiều và triệt tiêu nhau." },
       { "key": "B", "text": "Rất lớn vì phân tử có tâm carbon bất đối xứng." },
-      { "key": "C", "text": "Luôn bằng $+90^\\circ$." },
-      { "key": "D", "text": "Gấp đôi góc quay của đồng phân D tinh khiết." }
+      { "key": "C", "text": "Luôn bằng $+90^\\circ$ không phụ thuộc nồng độ dung dịch." },
+      { "key": "D", "text": "Gấp đôi góc quay cực của đồng phân D tinh khiết." }
     ],
     "correctKey": "A",
     "explanation": "Hỗn hợp racemic $50:50$ chứa lượng mol bằng nhau của hai đồng phân đối quang có $[\\alpha]$ đối dấu nhau ($+[\\alpha]$ và $-[\\alpha]$), nên tổng góc quay cực bằng $0^\\circ$.",
@@ -242,10 +242,10 @@
   {
     "prompt": "Chùm ánh sáng tự nhiên chiếu vào mặt bản thủy tinh chiết suất $n$ dưới góc Brewster ($\\tan i_B = n$). Tia phản xạ thu được có đặc điểm gì?",
     "options": [
-      { "key": "A", "text": "Bị phân cực thẳng hoàn toàn (chỉ còn dao động vuông góc với mặt phẳng tới)." },
+      { "key": "A", "text": "Phân cực thẳng hoàn toàn vuông góc mặt phẳng tới." },
       { "key": "B", "text": "Vẫn hoàn toàn là ánh sáng tự nhiên không phân cực." },
-      { "key": "C", "text": "Bị hấp thụ $100\\%$ không còn tia phản xạ." },
-      { "key": "D", "text": "Chuyển thành ánh sáng màu tím." }
+      { "key": "C", "text": "Bị hấp thụ hoàn toàn nên không còn tia phản xạ." },
+      { "key": "D", "text": "Bị tán sắc và chuyển thành ánh sáng màu tím." }
     ],
     "correctKey": "A",
     "explanation": "Ở góc Brewster, tia phản xạ và tia khúc xạ vuông góc nhau nên thành phần điện trường nằm trong mặt phẳng tới không thể bức xạ theo phương phản xạ, làm tia phản xạ phân cực phẳng hoàn toàn (nguyên lý kính râm phân cực chống lóa).",
@@ -256,31 +256,31 @@
     }
   },
   {
-    "prompt": "Năng lượng của một photon ánh sáng được tính theo công thức $E = hf = \\frac{hc}{\\lambda}$. Sắp xếp các vùng bức xạ sau theo thứ tự năng lượng photon **tăng dần**:",
+    "prompt": "Dựa vào công thức $E = \\frac{hc}{\\lambda}$, sắp xếp các bức xạ sau theo thứ tự năng lượng photon **tăng dần**:",
     "options": [
-      { "key": "A", "text": "Hồng ngoại (IR) $<$ Ánh sáng đỏ $<$ Ánh sáng tím $<$ Tử ngoại (UV)." },
-      { "key": "B", "text": "Tử ngoại (UV) $<$ Ánh sáng tím $<$ Ánh sáng đỏ $<$ Hồng ngoại (IR)." },
-      { "key": "C", "text": "Ánh sáng đỏ $<$ Hồng ngoại (IR) $<$ Tử ngoại (UV) $<$ Ánh sáng tím." },
-      { "key": "D", "text": "Tất cả các photon ánh sáng đều có cùng năng lượng." }
+      { "key": "A", "text": "Hồng ngoại $<$ Ánh sáng đỏ $<$ Ánh sáng tím $<$ Tử ngoại." },
+      { "key": "B", "text": "Tử ngoại $<$ Ánh sáng tím $<$ Ánh sáng đỏ $<$ Hồng ngoại." },
+      { "key": "C", "text": "Ánh sáng đỏ $<$ Hồng ngoại $<$ Tử ngoại $<$ Ánh sáng tím." },
+      { "key": "D", "text": "Ánh sáng tím $<$ Tử ngoại $<$ Hồng ngoại $<$ Ánh sáng đỏ." }
     ],
     "correctKey": "A",
     "explanation": "Năng lượng photon tỷ lệ nghịch với bước sóng $\\lambda$. Vì $\\lambda_{\\text{IR}} > \\lambda_{\\text{đỏ}} > \\lambda_{\\text{tím}} > \\lambda_{\\text{UV}}$, nên năng lượng photon tăng dần từ hồng ngoại đến tử ngoại.",
     "optionExplanations": {
       "B": "Thứ tự này bị xếp ngược (theo chiều tăng dần của bước sóng $\\lambda$ chứ không phải năng lượng $E$).",
       "C": "Ánh sáng đỏ ($\\sim 650$–$760\\text{ nm}$) có bước sóng ngắn hơn hồng ngoại ($> 760\\text{ nm}$) nên năng lượng cao hơn hồng ngoại.",
-      "D": "Năng lượng photon phụ thuộc trực tiếp vào tần số (màu sắc/vùng phổ)."
+      "D": "Tử ngoại có bước sóng ngắn nhất nên năng lượng lớn nhất, không thể nhỏ hơn hồng ngoại hay ánh sáng đỏ."
     }
   },
   {
     "prompt": "Tia UVC ($254\\text{ nm}$) trong đèn chiếu tủ cấy vi sinh có tác dụng diệt khuẩn mạnh chủ yếu do cơ chế nào?",
     "options": [
-      { "key": "A", "text": "Bị ADN của vi sinh vật hấp thụ cực đại quanh $260\\text{ nm}$, gây tạo dimer thymine làm hỏng nhân đôi ADN." },
-      { "key": "B", "text": "Làm sôi nước trong vi khuẩn như lò vi sóng." },
-      { "key": "C", "text": "Làm đóng băng tế bào vi khuẩn." },
-      { "key": "D", "text": "Gây cộng hưởng từ hạt nhân phá vỡ màng." }
+      { "key": "A", "text": "Bị ADN hấp thụ mạnh quanh $260\\text{ nm}$, gây hỏng nhân đôi ADN." },
+      { "key": "B", "text": "Làm sôi nước trong tế bào vi khuẩn như lò vi sóng." },
+      { "key": "C", "text": "Làm đóng băng nhanh nước bên trong tế bào vi khuẩn." },
+      { "key": "D", "text": "Gây cộng hưởng từ hạt nhân làm vỡ màng tế bào." }
     ],
     "correctKey": "A",
-    "explanation": "ADN hấp thụ mạnh bức xạ UV ở bước sóng $\\sim 260\\text{ nm}$, tạo các liên kết chéo bất thường giữa các base thymine khiến vi khuẩn không thể sao chép và bị tiêu diệt.",
+    "explanation": "ADN hấp thụ mạnh bức xạ UV ở bước sóng $\\sim 260\\text{ nm}$, tạo các liên kết chéo bất thường giữa các base thymine (dimer thymine) khiến vi khuẩn không thể sao chép và bị tiêu diệt.",
     "optionExplanations": {
       "B": "Tác dụng nhiệt làm nóng chủ yếu do bức xạ hồng ngoại (IR) hoặc vi sóng, không phải đèn UV diệt khuẩn công suất thấp.",
       "C": "UVC không làm giảm nhiệt độ hay đóng băng tế bào.",
@@ -288,12 +288,12 @@
     }
   },
   {
-    "prompt": "Tại sao nhiều thuốc tiêm, vitamin (như vitamin B₂, C) và thuốc nhỏ mắt dễ bị phân hủy bởi ánh sáng phải được đóng gói trong chai lọ thủy tinh màu **nâu hổ phách**?",
+    "prompt": "Vì sao nhiều thuốc tiêm và vitamin nhạy cảm ánh sáng phải được đóng gói trong chai thủy tinh màu **nâu hổ phách**?",
     "options": [
-      { "key": "A", "text": "Thủy tinh màu nâu hấp thụ và lọc bỏ các tia tử ngoại (UV) và ánh sáng xanh tím năng lượng cao, ngăn phản ứng quang hóa phân hủy thuốc." },
-      { "key": "B", "text": "Để làm tăng nhiệt độ dung dịch thuốc bên trong." },
-      { "key": "C", "text": "Vì thủy tinh nâu có độ dẫn điện cao hơn." },
-      { "key": "D", "text": "Để thuốc đổi màu giống màu vỏ chai." }
+      { "key": "A", "text": "Lọc bỏ tia UV và xanh tím năng lượng cao, ngăn quang phân hủy." },
+      { "key": "B", "text": "Làm tăng nhiệt độ dung dịch thuốc giúp ổn định hoạt chất." },
+      { "key": "C", "text": "Thủy tinh nâu có độ dẫn điện cao giúp trung hòa gốc tự do." },
+      { "key": "D", "text": "Giúp dung dịch thuốc đổi màu đồng nhất với màu của vỏ chai." }
     ],
     "correctKey": "A",
     "explanation": "Photon vùng UV và xanh tím ($< 450\\text{ nm}$) mang năng lượng cao đủ kích hoạt phản ứng oxy hóa hoặc đứt liên kết phân tử thuốc. Vỏ chai màu nâu hổ phách hấp thụ dải bước sóng này, chỉ cho ánh sáng đỏ/vàng năng lượng thấp đi qua.",
@@ -304,28 +304,28 @@
     }
   },
   {
-    "prompt": "Tác dụng sinh học chính của bức xạ **hồng ngoại (IR)** khi chiếu lên cơ thể người (đèn hồng ngoại vật lý trị liệu) và của tia **UVB** ($280$–$315\\text{ nm}$) lên da lần lượt là:",
+    "prompt": "Tác dụng sinh học chính của bức xạ **hồng ngoại (IR)** và tia **UVB** ($280$–$315\\text{ nm}$) lên cơ thể lần lượt là:",
     "options": [
-      { "key": "A", "text": "IR gây tác dụng nhiệt làm giãn mạch giảm đau; UVB kích thích tổng hợp tiền vitamin $\\text{D}_3$ ở da (nhưng quá liều gây bỏng nắng)." },
-      { "key": "B", "text": "IR gây đột biến ADN; UVB chỉ gây làm lạnh da." },
-      { "key": "C", "text": "Cả IR và UVB đều tạo ion hóa xương." },
-      { "key": "D", "text": "IR diệt khuẩn bề mặt mạnh hơn UVC." }
+      { "key": "A", "text": "IR gây tác dụng nhiệt; UVB tổng hợp tiền vitamin $\\text{D}_3$." },
+      { "key": "B", "text": "IR gây đột biến ADN; UVB chỉ có tác dụng làm lạnh da." },
+      { "key": "C", "text": "IR và UVB đều gây ion hóa mạnh mô xương và tạo ảnh X-quang." },
+      { "key": "D", "text": "IR diệt khuẩn bề mặt mạnh; UVB hoàn toàn không xuyên qua da." }
     ],
     "correctKey": "A",
-    "explanation": "Photon hồng ngoại năng lượng nhỏ hơn nên làm tăng dao động nhiệt phân tử (tác dụng nhiệt giảm đau, tăng tuần hoàn tại chỗ); còn UVB tham gia phản ứng quang hóa chuyển 7-dehydrocholesterol thành tiền vitamin $\\text{D}_3$.",
+    "explanation": "Photon hồng ngoại năng lượng nhỏ nên làm tăng dao động nhiệt phân tử (tác dụng nhiệt giảm đau, giãn mạch); còn UVB tham gia phản ứng quang hóa chuyển 7-dehydrocholesterol ở da thành tiền vitamin $\\text{D}_3$.",
     "optionExplanations": {
       "B": "Hồng ngoại không đủ năng lượng photon để gây đột biến ADN; ngược lại tia UV liều cao mới làm tổn thương ADN.",
       "C": "IR và UV thông thường đều nằm dưới ngưỡng tia X nên không tạo ảnh ion hóa xương.",
-      "D": "Tác dụng diệt khuẩn phá ADN đặc hiệu mạnh nhất thuộc về tia UVC ($\\sim 254\\text{ nm}$)."
+      "D": "Tác dụng diệt khuẩn phá ADN mạnh nhất thuộc về tia UVC ($\\sim 254\\text{ nm}$), còn UVB xuyên vào lớp thượng bì da."
     }
   },
   {
     "prompt": "Chiếu ánh sáng xanh lam ($450$–$470\\text{ nm}$) trong điều trị **vàng da sơ sinh** hoạt động dựa trên cơ chế quang sinh nào?",
     "options": [
-      { "key": "A", "text": "Đồng phân hóa quang học bilirubin tự do dưới da thành dạng tan được trong nước để gan thận dễ dàng đào thải." },
-      { "key": "B", "text": "Phá hủy toàn bộ hồng cầu trong máu trẻ." },
-      { "key": "C", "text": "Làm bay hơi bilirubin trực tiếp qua lỗ chân lông." },
-      { "key": "D", "text": "Kích thích tạo melanin làm da sẫm màu che đi màu vàng." }
+      { "key": "A", "text": "Đồng phân hóa quang học bilirubin thành dạng tan trong nước để thải trừ." },
+      { "key": "B", "text": "Phá hủy trực tiếp các hồng cầu dư thừa trong mạch máu của trẻ." },
+      { "key": "C", "text": "Làm bay hơi nhanh bilirubin tự do trực tiếp qua lỗ chân lông." },
+      { "key": "D", "text": "Kích thích tạo melanin làm da sẫm màu che đi sắc tố vàng." }
     ],
     "correctKey": "A",
     "explanation": "Ánh sáng xanh lam được bilirubin hấp thụ mạnh nhất, làm chuyển cấu trúc phân tử bilirubin không tan thành đồng phân quang học (lumirubin) tan trong nước, giúp bài xuất nhanh qua mật và nước tiểu.",
@@ -336,12 +336,12 @@
     }
   },
   {
-    "prompt": "Ba đặc tính nổi bật của chùm tia **LASER** giúp nó được ứng dụng rộng rãi trong phẫu thuật y khoa (dao mổ laser, hàn võng mạc) là:",
+    "prompt": "Ba đặc tính vật lý nổi bật của chùm tia **LASER** ứng dụng trong phẫu thuật y khoa là:",
     "options": [
-      { "key": "A", "text": "Tính đơn sắc rất cao, tính kết hợp (đồng pha) cao và độ định hướng (chuẩn trực) rất cao." },
-      { "key": "B", "text": "Tỏa đều ra mọi hướng $360^\\circ$ như bóng đèn sợi đốt." },
-      { "key": "C", "text": "Là sóng cơ học giống siêu âm." },
-      { "key": "D", "text": "Chứa tất cả các bước sóng từ radio đến tia gamma cùng lúc." }
+      { "key": "A", "text": "Độ đơn sắc, tính kết hợp và độ định hướng rất cao." },
+      { "key": "B", "text": "Tỏa đều ra mọi hướng $360^\\circ$ như đèn sợi đốt." },
+      { "key": "C", "text": "Là sóng cơ học có tần số siêu âm rất cao." },
+      { "key": "D", "text": "Chứa đồng thời mọi bước sóng từ radio đến gamma." }
     ],
     "correctKey": "A",
     "explanation": "Nhờ phát xạ cưỡng bức, tia laser tập trung năng lượng rất cao vào một bước sóng hẹp (đơn sắc), đồng pha (kết hợp) và hầu như không phân kỳ (định hướng cao), dễ dàng hội tụ vào điểm siêu nhỏ để cắt đốt chính xác.",
@@ -352,7 +352,7 @@
     }
   },
   {
-    "prompt": "Một dung dịch thuốc đo trên máy quang phổ UV–Vis có độ truyền qua $T = 25\\%$ ($I/I_0 = 0{,}25$). Độ hấp thụ $A = \\log_{10}(I_0/I) = -\\log_{10}(T)$ của dung dịch này xấp xỉ:",
+    "prompt": "Dung dịch thuốc đo UV–Vis có độ truyền qua $T = 25\\%$. Độ hấp thụ $A = -\\log_{10}(T)$ của dung dịch xấp xỉ:",
     "options": [
       { "key": "A", "text": "$0{,}602$." },
       { "key": "B", "text": "$0{,}250$." },
@@ -368,7 +368,7 @@
     }
   },
   {
-    "prompt": "Một dung dịch thuốc đo ở $\\lambda = 254\\text{ nm}$ có độ truyền qua $T_1 = 10\\%$ (tương ứng $A_1 = 1{,}0$). Nếu pha loãng dung dịch này đúng $2$ lần (cùng cuvet, cùng bước sóng, tuân theo Beer–Lambert), độ truyền qua $T_2$ mới xấp xỉ:",
+    "prompt": "Dung dịch thuốc có độ truyền qua $T_1 = 10\\%$ ($A_1 = 1{,}0$). Pha loãng $2$ lần (tuân theo Beer–Lambert), độ truyền qua $T_2$ mới xấp xỉ:",
     "options": [
       { "key": "A", "text": "$31{,}6\\%$." },
       { "key": "B", "text": "$20{,}0\\%$." },
@@ -384,7 +384,7 @@
     }
   },
   {
-    "prompt": "Khi lập đường chuẩn định lượng bằng máy UV–Vis: $A = 0{,}020 + 0{,}050\\,c$ ($c$ tính bằng $\\text{mg/L}$). Một mẫu thuốc sau khi pha loãng $5$ lần đo được $A = 0{,}320$ (nằm trong miền chuẩn). Nồng độ mẫu gốc ban đầu bằng:",
+    "prompt": "Đường chuẩn UV–Vis có phương trình $A = 0{,}020 + 0{,}050\\,c$ ($\\text{mg/L}$). Mẫu pha loãng $5$ lần đo được $A = 0{,}320$. Nồng độ mẫu gốc bằng:",
     "options": [
       { "key": "A", "text": "$30{,}0\\text{ mg/L}$." },
       { "key": "B", "text": "$6{,}0\\text{ mg/L}$." },
@@ -400,12 +400,12 @@
     }
   },
   {
-    "prompt": "Nếu một mẫu dung dịch thử có độ hấp thụ $A$ cao vượt quá điểm chuẩn cao nhất trên đường chuẩn Beer–Lambert, người phân tích cần xử lý thế nào?",
+    "prompt": "Khi mẫu thử có độ hấp thụ $A$ vượt quá giới hạn trên của đường chuẩn Beer–Lambert, người phân tích cần xử lý thế nào?",
     "options": [
-      { "key": "A", "text": "Pha loãng mẫu có kiểm soát để đưa $A$ vào đúng miền tuyến tính của đường chuẩn, đo lại rồi nhân với hệ số pha loãng." },
-      { "key": "B", "text": "Kéo dài thẳng đường chuẩn ngoại suy lên cao hơn." },
-      { "key": "C", "text": "Rút bớt một nửa thể tích dung dịch trong cuvet rồi đo tiếp." },
-      { "key": "D", "text": "Tăng nhiệt độ mẫu lên $100\\ ^\\circ\\text{C}$ cho giảm độ hấp thụ." }
+      { "key": "A", "text": "Pha loãng mẫu để đưa $A$ về miền chuẩn rồi nhân hệ số pha loãng." },
+      { "key": "B", "text": "Kéo dài thẳng đường chuẩn ngoại suy lên vùng độ hấp thụ cao hơn." },
+      { "key": "C", "text": "Rút bớt một nửa thể tích dung dịch trong cuvet rồi đo lại ngay." },
+      { "key": "D", "text": "Đun nóng mẫu lên $100\\ ^\\circ\\text{C}$ để làm giảm độ hấp thụ xuống." }
     ],
     "correctKey": "A",
     "explanation": "Ở nồng độ quá cao, định luật Beer–Lambert bị lệch tuyến tính (do tương tác phân tử, ánh sáng lạc đầu thu). Bắt buộc phải pha loãng mẫu đưa về miền chuẩn đã kiểm chứng.",
@@ -416,12 +416,12 @@
     }
   },
   {
-    "prompt": "Vai trò của **mẫu trắng (blank)** chứa dung môi và thuốc thử tương ứng khi đo phổ hấp thụ UV–Vis là gì?",
+    "prompt": "Vai trò của **mẫu trắng (blank)** chứa dung môi và thuốc thử khi đo phổ hấp thụ UV–Vis là:",
     "options": [
-      { "key": "A", "text": "Xác định cường độ ánh sáng tham chiếu $I_0$, giúp loại trừ phần hấp thụ và phản xạ của cuvet, dung môi và nền thuốc thử." },
-      { "key": "B", "text": "Thay thế hoàn toàn việc lập đường chuẩn." },
-      { "key": "C", "text": "Làm sạch bụi bên ngoài cuvet bằng hóa chất." },
-      { "key": "D", "text": "Tăng nồng độ hoạt chất trong mẫu thử." }
+      { "key": "A", "text": "Đặt mốc $I_0$ ($A = 0$), loại trừ hấp thụ của dung môi và cuvet." },
+      { "key": "B", "text": "Thay thế hoàn toàn bước lập đường chuẩn định lượng." },
+      { "key": "C", "text": "Làm sạch bụi bẩn bám bên ngoài thành cuvet bằng hóa chất." },
+      { "key": "D", "text": "Làm tăng độ nhạy và nồng độ hoạt chất trong mẫu thử." }
     ],
     "correctKey": "A",
     "explanation": "Đo mẫu trắng đặt mốc $A = 0$ ($T = 100\\%$), bảo đảm giá trị độ hấp thụ $A$ đo được ở mẫu thử chỉ phản ánh đúng chất cần phân tích chứ không lẫn tín hiệu của cuvet hay dung môi.",
@@ -432,28 +432,28 @@
     }
   },
   {
-    "prompt": "Nếu mẫu dung dịch đo trên máy UV–Vis bị đục nhẹ (có tiểu phân lơ lửng chưa lọc trong), giá trị độ hấp thụ $A$ đọc được sẽ bị sai lệch thế nào?",
+    "prompt": "Nếu dung dịch đo UV–Vis bị đục nhẹ do tiểu phân lơ lửng, giá trị độ hấp thụ $A$ đọc được sẽ thay đổi thế nào?",
     "options": [
-      { "key": "A", "text": "Tăng giả tạo cao hơn giá trị thật do hạt lơ lửng làm tán xạ ánh sáng khiến cường độ $I$ tới đầu thu giảm." },
-      { "key": "B", "text": "Giảm xuống thấp hơn thật." },
-      { "key": "C", "text": "Không bị ảnh hưởng gì." },
-      { "key": "D", "text": "Bằng đúng $0$." }
+      { "key": "A", "text": "Tăng cao giả tạo do hạt lơ lửng gây tán xạ ánh sáng." },
+      { "key": "B", "text": "Giảm xuống thấp hơn giá trị thực của hoạt chất." },
+      { "key": "C", "text": "Không bị ảnh hưởng gì vì máy chỉ đo phần hấp thụ." },
+      { "key": "D", "text": "Luôn bằng đúng $0$ do ánh sáng không qua được mẫu." }
     ],
     "correctKey": "A",
     "explanation": "Detector ghi nhận mọi sự suy giảm cường độ truyền thẳng (gồm cả hấp thụ thật lẫn tán xạ do vẩn đục), nên mẫu đục luôn cho $A = \\log_{10}(I_0/I)$ cao giả tạo.",
     "optionExplanations": {
       "B": "Ánh sáng bị tán xạ đi chệch khỏi đầu thu làm $I$ nhỏ đi, nên $A$ tăng lên chứ không giảm.",
       "C": "Định luật Beer–Lambert yêu cầu dung dịch đo phải hoàn toàn trong suốt không có hạt tán xạ.",
-      "D": "Khi ánh sáng truyền qua bị cản trở thì $I < I_0$, tức $A > 0$."
+      "D": "Khi ánh sáng bị cản trở bởi hấp thụ và tán xạ thì $I < I_0$, dẫn đến $A = \\log_{10}(I_0/I) > 0$ chứ không bằng $0$."
     }
   },
   {
-    "prompt": "Trong phổ **huỳnh quang phân tử**, so sánh bước sóng phát xạ ($\\lambda_{\\text{em}}$) với bước sóng kích thích ($\\lambda_{\\text{ex}}$) luôn có quy luật nào (dịch chuyển Stokes)?",
+    "prompt": "Trong phổ **huỳnh quang phân tử**, bước sóng phát xạ $\\lambda_{\\text{em}}$ và bước sóng kích thích $\\lambda_{\\text{ex}}$ liên hệ thế nào?",
     "options": [
-      { "key": "A", "text": "$\\lambda_{\\text{em}} > \\lambda_{\\text{ex}}$ (bước sóng phát ra dài hơn bước sóng kích thích vì mất một phần năng lượng dưới dạng nhiệt)." },
-      { "key": "B", "text": "$\\lambda_{\\text{em}} < \\lambda_{\\text{ex}}$." },
-      { "key": "C", "text": "$\\lambda_{\\text{em}} = \\lambda_{\\text{ex}}$ luôn luôn." },
-      { "key": "D", "text": "Huỳnh quang không cần ánh sáng kích thích." }
+      { "key": "A", "text": "$\\lambda_{\\text{em}} > \\lambda_{\\text{ex}}$ do mất một phần năng lượng nhiệt." },
+      { "key": "B", "text": "$\\lambda_{\\text{em}} < \\lambda_{\\text{ex}}$ do photon phát ra có năng lượng lớn hơn." },
+      { "key": "C", "text": "$\\lambda_{\\text{em}} = \\lambda_{\\text{ex}}$ trong mọi dung môi phân cực." },
+      { "key": "D", "text": "Huỳnh quang tự phát ra ánh sáng mà không cần kích thích." }
     ],
     "correctKey": "A",
     "explanation": "Phân tử sau khi hấp thụ photon kích thích sẽ mất một phần năng lượng qua thư giãn dao động trước khi phát photon huỳnh quang, nên photon phát ra có năng lượng nhỏ hơn ($E_{\\text{em}} < E_{\\text{ex}}$) tức bước sóng dài hơn ($\\lambda_{\\text{em}} > \\lambda_{\\text{ex}}$).",
@@ -464,19 +464,19 @@
     }
   },
   {
-    "prompt": "Để phân biệt và lựa chọn đúng phương pháp phổ kiểm nghiệm dược phẩm: (1) Định tính 'vân tay' nhóm chức hữu cơ; (2) Định lượng dung dịch thuốc có nhóm mang màu; (3) Định lượng vết kim loại nặng chì ($\\text{Pb}$) trong dược liệu. Thứ tự phương pháp phù hợp nhất là:",
+    "prompt": "Chọn thứ tự phương pháp phổ phù hợp cho: (1) Định tính nhóm chức hữu cơ; (2) Định lượng thuốc có nhóm mang màu; (3) Định lượng vết chì ($\\text{Pb}$):",
     "options": [
-      { "key": "A", "text": "(1) Phổ hồng ngoại IR/FTIR; (2) Phổ hấp thụ UV–Vis; (3) Phổ hấp thụ nguyên tử AAS." },
-      { "key": "B", "text": "(1) AAS; (2) IR/FTIR; (3) UV–Vis." },
-      { "key": "C", "text": "(1) UV–Vis; (2) AAS; (3) Phân cực kế." },
-      { "key": "D", "text": "Cả ba trường hợp đều chỉ cần dùng phân cực kế." }
+      { "key": "A", "text": "(1) Hồng ngoại IR/FTIR; (2) UV–Vis; (3) Hấp thụ nguyên tử AAS." },
+      { "key": "B", "text": "(1) Hấp thụ nguyên tử AAS; (2) Hồng ngoại IR/FTIR; (3) UV–Vis." },
+      { "key": "C", "text": "(1) UV–Vis; (2) Hấp thụ nguyên tử AAS; (3) Phân cực kế." },
+      { "key": "D", "text": "(1) Phân cực kế; (2) Hồng ngoại IR/FTIR; (3) Phân cực kế." }
     ],
     "correctKey": "A",
     "explanation": "IR/FTIR ghi nhận dao động liên kết đặc trưng ('phổ vân tay') rất mạnh về định tính; UV–Vis nhanh và chuẩn xác cho định lượng hoạt chất hấp thụ tử ngoại/khả kiến; AAS đặc hiệu để định lượng nguyên tố kim loại nặng ở nồng độ vết.",
     "optionExplanations": {
       "B": "AAS chỉ định lượng nguyên tố nguyên tử tự do chứ không nhận diện được nhóm chức hữu cơ.",
       "C": "Phân cực kế chỉ đo góc quay của phân tử quang hoạt, không phát hiện được tạp vết kim loại chì.",
-      "D": "Mỗi phương pháp phổ khai thác một mức chuyển năng lượng khác nhau (dao động, electron phân tử, electron nguyên tử)."
+      "D": "Phân cực kế chỉ đo góc quay của chất quang hoạt, không dùng để định tính nhóm chức hữu cơ hay định lượng vết kim loại nặng."
     }
   }
 ]

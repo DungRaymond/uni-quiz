@@ -1,22 +1,22 @@
 [
   {
-    "prompt": "Trong nhiệt động lực học, cơ thể sống của con người và một lọ thuốc tiêm thủy tinh hàn kín trao đổi nhiệt với tủ lạnh bảo quản lần lượt thuộc loại hệ nào?",
+    "prompt": "Trong nhiệt động lực học, cơ thể sống và lọ thuốc thủy tinh hàn kín để trong tủ lạnh lần lượt thuộc loại hệ nào?",
     "options": [
-      { "key": "A", "text": "Cơ thể sống là hệ hở; lọ thuốc hàn kín là hệ kín." },
-      { "key": "B", "text": "Cơ thể sống là hệ cô lập; lọ thuốc hàn kín là hệ hở." },
-      { "key": "C", "text": "Cả hai đều là hệ cô lập." },
-      { "key": "D", "text": "Cả hai đều là hệ kín." }
+      { "key": "A", "text": "Hệ hở và hệ kín." },
+      { "key": "B", "text": "Hệ cô lập và hệ hở." },
+      { "key": "C", "text": "Đều là hệ cô lập." },
+      { "key": "D", "text": "Đều là hệ kín." }
     ],
     "correctKey": "A",
     "explanation": "Hệ hở trao đổi cả vật chất và năng lượng với môi trường (cơ thể ăn uống, hít $O_2$, thải $CO_2$, tỏa nhiệt); hệ kín chỉ trao đổi năng lượng mà không trao đổi vật chất qua biên (lọ thuốc hàn kín).",
     "optionExplanations": {
       "B": "Hệ cô lập không trao đổi cả vật chất lẫn năng lượng; cơ thể sống ngừng trao đổi chất và năng lượng sẽ chết.",
-      "C": "Trong thực tế tự nhiên không có hệ sinh học nào là hệ cô lập.",
+      "C": "Trong thực tế tự nhiên không có hệ sinh học nào là hệ cô lập hoàn toàn.",
       "D": "Cơ thể sống luôn trao đổi vật chất liên tục với bên ngoài nên không thể là hệ kín."
     }
   },
   {
-    "prompt": "Đại lượng nào sau đây là **thông số cường độ** (không phụ thuộc vào lượng chất hay kích thước hệ)?",
+    "prompt": "Cặp đại lượng nào sau đây là **thông số cường độ** (không phụ thuộc lượng chất)?",
     "options": [
       { "key": "A", "text": "Nhiệt độ $T$ và áp suất $p$." },
       { "key": "B", "text": "Thể tích $V$ và khối lượng $m$." },
@@ -32,9 +32,9 @@
     }
   },
   {
-    "prompt": "Nhóm đại lượng nào sau đây CHỈ gồm các **hàm trạng thái** (giá trị biến thiên chỉ phụ thuộc trạng thái đầu và trạng thái cuối, không phụ thuộc đường đi)?",
+    "prompt": "Nhóm đại lượng nào sau đây chỉ gồm các **hàm trạng thái** (không phụ thuộc đường đi)?",
     "options": [
-      { "key": "A", "text": "Nội năng $U$, enthalpy $H$, entropy $S$, năng lượng tự do Gibbs $G$." },
+      { "key": "A", "text": "Nội năng $U$, enthalpy $H$, entropy $S$, thế Gibbs $G$." },
       { "key": "B", "text": "Nhiệt $Q$, công $W$, nội năng $U$." },
       { "key": "C", "text": "Chỉ có nhiệt $Q$ và công $W$." },
       { "key": "D", "text": "Công $W$ và áp suất $p$." }
@@ -48,11 +48,11 @@
     }
   },
   {
-    "prompt": "Trong một quá trình **đoạn nhiệt** (adiabatic) của hệ nhiệt động, đại lượng nào sau đây chắc chắn bằng $0$?",
+    "prompt": "Trong quá trình **đoạn nhiệt** của hệ nhiệt động, đại lượng nào chắc chắn bằng $0$?",
     "options": [
-      { "key": "A", "text": "Nhiệt lượng trao đổi qua biên hệ ($Q = 0$)." },
-      { "key": "B", "text": "Biến thiên nhiệt độ của hệ ($\\Delta T = 0$)." },
-      { "key": "C", "text": "Công cơ học mà hệ thực hiện ($W = 0$)." },
+      { "key": "A", "text": "Nhiệt lượng trao đổi ($Q = 0$)." },
+      { "key": "B", "text": "Biến thiên nhiệt độ ($\\Delta T = 0$)." },
+      { "key": "C", "text": "Công cơ học thực hiện ($W = 0$)." },
       { "key": "D", "text": "Biến thiên nội năng ($\\Delta U = 0$)." }
     ],
     "correctKey": "A",
@@ -64,12 +64,12 @@
     }
   },
   {
-    "prompt": "Nguyên lý thứ không của nhiệt động lực học (nếu hệ A cân bằng nhiệt với hệ C và hệ B cân bằng nhiệt với hệ C thì A cân bằng nhiệt với B) là cơ sở khoa học trực tiếp cho:",
+    "prompt": "Nguyên lý thứ không của nhiệt động lực học là cơ sở khoa học trực tiếp cho việc nào?",
     "options": [
-      { "key": "A", "text": "Việc dùng nhiệt kế để đo và so sánh nhiệt độ các vật." },
-      { "key": "B", "text": "Định luật bảo toàn khối lượng." },
-      { "key": "C", "text": "Sự tăng entropy của vũ trụ." },
-      { "key": "D", "text": "Hiệu suất của động cơ nhiệt Carnot." }
+      { "key": "A", "text": "Dùng nhiệt kế để đo và so sánh nhiệt độ." },
+      { "key": "B", "text": "Phát biểu định luật bảo toàn khối lượng." },
+      { "key": "C", "text": "Giải thích sự tăng entropy của vũ trụ." },
+      { "key": "D", "text": "Tính hiệu suất của động cơ nhiệt Carnot." }
     ],
     "correctKey": "A",
     "explanation": "Nhờ tính chất bắc cầu của cân bằng nhiệt (Nguyên lý 0), ta có thể dùng một nhiệt kế (hệ C) đi đo lần lượt hai bệnh nhân hoặc hai bình dung dịch để biết chúng có cùng nhiệt độ hay không.",
@@ -80,7 +80,7 @@
     }
   },
   {
-    "prompt": "Một dung dịch thuốc được làm ấm từ $20\\ ^\\circ\\text{C}$ lên $35\\ ^\\circ\\text{C}$. Độ chênh lệch nhiệt độ $\\Delta T$ tính theo thang Kelvin (K) và giá trị nhiệt độ cuối tính theo Kelvin lần lượt bằng:",
+    "prompt": "Làm ấm dung dịch thuốc từ $20\\ ^\\circ\\text{C}$ lên $35\\ ^\\circ\\text{C}$. Độ tăng nhiệt độ $\\Delta T$ và nhiệt độ cuối theo thang Kelvin là:",
     "options": [
       { "key": "A", "text": "$\\Delta T = 15\\text{ K}$ và $T_{\\text{cuối}} \\approx 308\\text{ K}$." },
       { "key": "B", "text": "$\\Delta T = 288\\text{ K}$ và $T_{\\text{cuối}} \\approx 308\\text{ K}$." },
@@ -96,7 +96,7 @@
     }
   },
   {
-    "prompt": "Theo quy ước $\\Delta U = Q + W_{\\text{nhận}}$, một hệ nhận $150\\text{ J}$ nhiệt lượng từ bên ngoài và thực hiện công $60\\text{ J}$ đẩy piston giãn ra môi trường. Nội năng của hệ biến thiên thế nào?",
+    "prompt": "Theo quy ước $\\Delta U = Q + W_{\\text{nhận}}$, một hệ nhận $150\\text{ J}$ nhiệt lượng và sinh công $60\\text{ J}$. Nội năng của hệ biến thiên thế nào?",
     "options": [
       { "key": "A", "text": "Tăng thêm $90\\text{ J}$ ($\\Delta U = +90\\text{ J}$)." },
       { "key": "B", "text": "Tăng thêm $210\\text{ J}$ ($\\Delta U = +210\\text{ J}$)." },
@@ -112,7 +112,7 @@
     }
   },
   {
-    "prompt": "Cần bao nhiêu nhiệt lượng để làm ấm $200\\text{ g}$ dung dịch thuốc loãng (nhiệt dung riêng $c = 4{,}18\\text{ kJ/(kg}\\cdot\\text{K)}$) từ $20\\ ^\\circ\\text{C}$ lên $35\\ ^\\circ\\text{C}$ (bỏ qua thất thoát nhiệt)?",
+    "prompt": "Cần bao nhiêu nhiệt lượng để làm ấm $200\\text{ g}$ dung dịch thuốc ($c = 4{,}18\\text{ kJ/(kg}\\cdot\\text{K)}$) từ $20\\ ^\\circ\\text{C}$ lên $35\\ ^\\circ\\text{C}$?",
     "options": [
       { "key": "A", "text": "Khoảng $12{,}5\\text{ kJ}$." },
       { "key": "B", "text": "Khoảng $12\\,540\\text{ kJ}$." },
@@ -128,12 +128,12 @@
     }
   },
   {
-    "prompt": "Trong một phản ứng hóa học tiến hành ở bình hở áp suất không đổi (áp suất khí quyển, chỉ có công giãn nở), nhiệt lượng trao đổi $Q_p$ bằng với biến thiên của hàm nhiệt động nào?",
+    "prompt": "Trong phản ứng ở điều kiện đẳng áp (chỉ có công giãn nở), nhiệt lượng trao đổi $Q_p$ bằng biến thiên đại lượng nào?",
     "options": [
       { "key": "A", "text": "Biến thiên enthalpy ($Q_p = \\Delta H$)." },
       { "key": "B", "text": "Biến thiên nội năng ($Q_p = \\Delta U$)." },
       { "key": "C", "text": "Biến thiên entropy ($Q_p = \\Delta S$)." },
-      { "key": "D", "text": "Luôn bằng $0$." }
+      { "key": "D", "text": "Luôn bằng $0$ ($Q_p = 0$)." }
     ],
     "correctKey": "A",
     "explanation": "Ở áp suất không đổi, nhiệt lượng trao đổi vừa bằng độ biến thiên enthalpy $H = U + pV$, tức $Q_p = \\Delta H$. (Ở thể tích không đổi mới có $Q_V = \\Delta U$).",
@@ -144,12 +144,12 @@
     }
   },
   {
-    "prompt": "Định luật Hess khẳng định hiệu ứng nhiệt của một phản ứng hóa học ở điều kiện đẳng áp chỉ phụ thuộc vào trạng thái đầu và cuối, không phụ thuộc các bước trung gian. Cơ sở lý thuyết của định luật này là:",
+    "prompt": "Định luật Hess phát biểu hiệu ứng nhiệt đẳng áp chỉ phụ thuộc trạng thái đầu và cuối, không phụ thuộc đường đi vì sao?",
     "options": [
-      { "key": "A", "text": "Vì enthalpy $H$ là một hàm trạng thái." },
-      { "key": "B", "text": "Vì mọi phản ứng đều chạy thuận nghịch." },
-      { "key": "C", "text": "Vì nhiệt lượng $Q$ luôn luôn là hàm trạng thái ở mọi quá trình." },
-      { "key": "D", "text": "Vì chất xúc tác làm tăng $\\Delta H$ lên nhiều lần." }
+      { "key": "A", "text": "Enthalpy $H$ là một hàm trạng thái." },
+      { "key": "B", "text": "Mọi phản ứng đều xảy ra thuận nghịch." },
+      { "key": "C", "text": "Nhiệt lượng $Q$ luôn là hàm trạng thái." },
+      { "key": "D", "text": "Chất xúc tác làm tăng $\\Delta H$ phản ứng." }
     ],
     "correctKey": "A",
     "explanation": "Trong điều kiện đẳng áp, $Q_p = \\Delta H$. Vì $H$ là hàm trạng thái nên $\\Delta H$ chỉ phụ thuộc trạng thái đầu (chất tham gia) và trạng thái cuối (sản phẩm), giúp tính nhiệt chuyển hóa sinh học qua nhiều bước trung gian.",
@@ -160,7 +160,7 @@
     }
   },
   {
-    "prompt": "Trong một phản ứng đẳng tích (thể tích không đổi, $W = 0$), hệ tỏa ra môi trường $50\\text{ kJ}$ nhiệt lượng. Giá trị của $Q$ và $\\Delta U$ là:",
+    "prompt": "Trong quá trình đẳng tích ($W = 0$), hệ tỏa ra $50\\text{ kJ}$ nhiệt lượng. Giá trị $Q$ và $\\Delta U$ lần lượt là:",
     "options": [
       { "key": "A", "text": "$Q = -50\\text{ kJ}$ và $\\Delta U = -50\\text{ kJ}$." },
       { "key": "B", "text": "$Q = +50\\text{ kJ}$ và $\\Delta U = +50\\text{ kJ}$." },
@@ -176,23 +176,23 @@
     }
   },
   {
-    "prompt": "Trong điều kiện bình thường, năng lượng giải phóng từ oxy hóa hoàn toàn $1\\text{ g}$ glucid, $1\\text{ g}$ protein và $1\\text{ g}$ lipid trong cơ thể cho giá trị lớn nhất ở nhóm chất nào?",
+    "prompt": "Khi oxy hóa $1\\text{ g}$ chất dinh dưỡng trong cơ thể, nhóm nào giải phóng nhiều năng lượng sinh học nhất?",
     "options": [
-      { "key": "A", "text": "Lipid ($\\approx 9\\text{ kcal/g}$ hay $38\\text{ kJ/g}$), cao hơn gấp đôi glucid và protein ($\\approx 4\\text{ kcal/g}$)." },
-      { "key": "B", "text": "Glucid cao nhất vì dễ hấp thu nhất." },
-      { "key": "C", "text": "Protein cao nhất vì có nitơ." },
-      { "key": "D", "text": "Cả ba nhóm đều cho đúng $4\\text{ kcal/g}$." }
+      { "key": "A", "text": "Lipid ($\\approx 9\\text{ kcal/g}$ hay $38\\text{ kJ/g}$)." },
+      { "key": "B", "text": "Glucid ($\\approx 4\\text{ kcal/g}$ hay $17\\text{ kJ/g}$)." },
+      { "key": "C", "text": "Protein ($\\approx 4\\text{ kcal/g}$ hay $17\\text{ kJ/g}$)." },
+      { "key": "D", "text": "Cả ba nhóm đều cho cùng mức $4\\text{ kcal/g}$." }
     ],
     "correctKey": "A",
     "explanation": "Do lipid chứa tỷ lệ nguyên tử C và H ở trạng thái khử cao hơn nhiều so với glucid và protein, quá trình oxy hóa $1\\text{ g}$ lipid giải phóng năng lượng khoảng $9\\text{ kcal}$ ($38\\text{ kJ}$), cao gấp hơn $2$ lần glucid và protein ($\\approx 4\\text{ kcal/g}$).",
     "optionExplanations": {
-      "B": "Glucid là nguồn năng lượng nhanh và ưu tiên nhưng mật độ năng lượng trên mỗi gam thấp hơn lipid.",
+      "B": "Glucid là nguồn năng lượng nhanh và ưu tiên nhưng mật độ năng lượng trên mỗi gam chỉ đạt khoảng $4\\text{ kcal/g}$.",
       "C": "Trong cơ thể, protein oxy hóa không hoàn toàn đến $\\text{CO}_2, \\text{H}_2\\text{O}$ mà thải nitơ dạng ure nên năng lượng sinh học chỉ khoảng $4\\text{ kcal/g}$.",
-      "D": "Mật độ năng lượng của lipid cao hơn hẳn hai nhóm còn lại."
+      "D": "Ba nhóm chất có mật độ năng lượng khác nhau do mức độ oxy hóa của các nguyên tử C, H khác nhau."
     }
   },
   {
-    "prompt": "Một máy nhiệt lý tưởng (Carnot) nhận nhiệt từ nguồn nóng ở $127\\ ^\\circ\\text{C}$ và nhả nhiệt cho nguồn lạnh ở $27\\ ^\\circ\\text{C}$. Hiệu suất cực đại của máy nhiệt này bằng:",
+    "prompt": "Một động cơ Carnot hoạt động giữa nguồn nóng $127\\ ^\\circ\\text{C}$ và nguồn lạnh $27\\ ^\\circ\\text{C}$ có hiệu suất cực đại bằng:",
     "options": [
       { "key": "A", "text": "$25\\%$." },
       { "key": "B", "text": "$78{,}7\\%$." },
@@ -208,12 +208,12 @@
     }
   },
   {
-    "prompt": "Cơ thể sống liên tục tổng hợp các đại phân tử có trật tự cao như ADN, protein (giảm entropy cục bộ). Điều này có vi phạm Nguyên lý II nhiệt động lực học không?",
+    "prompt": "Cơ thể sống tổng hợp đại phân tử có trật tự cao (giảm entropy cục bộ). Điều này có vi phạm Nguyên lý II nhiệt động học không?",
     "options": [
-      { "key": "A", "text": "Không, vì cơ thể là hệ hở trao đổi năng lượng và thải nhiệt, chất thải làm tăng entropy của môi trường xung quanh nhiều hơn mức giảm bên trong." },
-      { "key": "B", "text": "Có, vì sinh vật sống nằm ngoài phạm vi vật lý." },
-      { "key": "C", "text": "Không, vì cơ thể người là một hệ cô lập." },
-      { "key": "D", "text": "Không, vì entropy của nước đá và tế bào luôn bằng $0$." }
+      { "key": "A", "text": "Không, vì tổng entropy của cơ thể và môi trường vẫn tăng." },
+      { "key": "B", "text": "Có, vì sinh vật sống nằm ngoài phạm vi các định luật vật lý." },
+      { "key": "C", "text": "Không, vì cơ thể người là một hệ cô lập hoàn toàn." },
+      { "key": "D", "text": "Không, vì entropy của tế bào sống luôn bằng $0$." }
     ],
     "correctKey": "A",
     "explanation": "Nguyên lý tăng entropy chỉ áp dụng cho hệ cô lập (hoặc tổng cả hệ + môi trường). Cơ thể sống là hệ hở duy trì trật tự nhờ tiêu thụ năng lượng thức ăn và thải nhiệt, chất thải mang nhiều entropy ra ngoài nên tổng $\\Delta S_{\\text{vũ trụ}} > 0$.",
@@ -224,7 +224,7 @@
     }
   },
   {
-    "prompt": "Sắp xếp các trạng thái vật chất sau đây của cùng một dược chất (ở cùng số mol) theo thứ tự entropy $S$ tăng dần (từ trật tự nhất đến hỗn loạn nhất):",
+    "prompt": "Sắp xếp các trạng thái của cùng một lượng dược chất theo thứ tự entropy $S$ tăng dần:",
     "options": [
       { "key": "A", "text": "Tinh thể rắn $<$ chất lỏng $<$ chất khí." },
       { "key": "B", "text": "Chất khí $<$ chất lỏng $<$ tinh thể rắn." },
@@ -240,12 +240,12 @@
     }
   },
   {
-    "prompt": "Phát biểu nào sau đây phản ánh đúng nội dung của **Nguyên lý II nhiệt động lực học** (theo Clausius)?",
+    "prompt": "Phát biểu nào sau đây đúng với **Nguyên lý II nhiệt động lực học** (theo Clausius)?",
     "options": [
-      { "key": "A", "text": "Nhiệt không thể tự truyền từ vật lạnh sang vật nóng hơn nếu không có công từ bên ngoài tác động." },
-      { "key": "B", "text": "Nhiệt luôn tự truyền từ vật lạnh sang vật nóng." },
-      { "key": "C", "text": "Có thể chế tạo động cơ chuyển hóa $100\\%$ nhiệt lượng nhận được thành công cơ học trong một chu trình." },
-      { "key": "D", "text": "Năng lượng của vũ trụ luôn tự sinh ra thêm." }
+      { "key": "A", "text": "Nhiệt không thể tự truyền từ vật lạnh sang vật nóng hơn." },
+      { "key": "B", "text": "Nhiệt luôn tự truyền từ vật lạnh sang vật nóng hơn." },
+      { "key": "C", "text": "Động cơ nhiệt chuyển hóa $100\\%$ nhiệt lượng thành công." },
+      { "key": "D", "text": "Tổng năng lượng của vũ trụ luôn tự sinh ra thêm." }
     ],
     "correctKey": "A",
     "explanation": "Phát biểu Clausius nêu rõ chiều tự phát của truyền nhiệt luôn đi từ nóng sang lạnh; tủ lạnh muốn lấy nhiệt từ ngăn lạnh đẩy ra phòng ấm hơn bắt buộc phải cắm điện tiêu thụ công của máy nén.",
@@ -256,12 +256,12 @@
     }
   },
   {
-    "prompt": "Khi một vật phẩm sinh học đạt tới trạng thái **cân bằng nhiệt động** thực sự với môi trường xung quanh (không còn chênh lệch nhiệt độ, nồng độ, điện thế), điều đó tương ứng với trạng thái nào của sinh vật?",
+    "prompt": "Khi sinh vật đạt **cân bằng nhiệt động** hoàn toàn với môi trường (triệt tiêu mọi gradien), điều đó ứng với trạng thái nào?",
     "options": [
-      { "key": "A", "text": "Trạng thái chết (ngừng mọi quá trình sống); sinh vật sống chỉ tồn tại ở trạng thái dừng (steady state) xa cân bằng." },
-      { "key": "B", "text": "Trạng thái khỏe mạnh nhất." },
-      { "key": "C", "text": "Trạng thái đang ngủ sâu bình thường." },
-      { "key": "D", "text": "Trạng thái tăng trưởng nhanh nhất." }
+      { "key": "A", "text": "Trạng thái chết (ngừng mọi chuyển hóa sống)." },
+      { "key": "B", "text": "Trạng thái khỏe mạnh và ổn định nhất." },
+      { "key": "C", "text": "Trạng thái ngủ sâu sinh lý bình thường." },
+      { "key": "D", "text": "Trạng thái tăng trưởng và phân chia mạnh." }
     ],
     "correctKey": "A",
     "explanation": "Sự sống cần các gradien nồng độ, điện thế màng và chênh lệch năng lượng để thực hiện chuyển hóa; nếu mọi gradien triệt tiêu đạt cân bằng nhiệt động hoàn toàn thì tế bào ngừng hoạt động và chết.",
@@ -272,12 +272,12 @@
     }
   },
   {
-    "prompt": "Với cùng một chất, sự nóng chảy và sự bay hơi tự nhiên đều làm tăng entropy ($\\Delta S > 0$). Tại sao nước lỏng ở $-10\\ ^\\circ\\text{C}$ lại tự đóng băng thành nước đá (làm giảm entropy của nước)?",
+    "prompt": "Tại sao nước lỏng ở $-10\\ ^\\circ\\text{C}$ tự đóng băng thành nước đá dù quá trình này làm giảm entropy của nước?",
     "options": [
-      { "key": "A", "text": "Vì quá trình đóng băng tỏa nhiệt ra môi trường lạnh làm entropy môi trường tăng mạnh hơn mức giảm entropy của nước ($\\Delta S_{\\text{tổng}} > 0$)." },
-      { "key": "B", "text": "Vì nước đóng băng vi phạm Nguyên lý II." },
-      { "key": "C", "text": "Vì nước đá có entropy lớn hơn nước lỏng." },
-      { "key": "D", "text": "Vì ở $-10\\ ^\\circ\\text{C}$ nhiệt độ Kelvin bằng $-10\\text{ K}$." }
+      { "key": "A", "text": "Vì tỏa nhiệt làm entropy môi trường tăng mạnh hơn ($\\Delta S_{\\text{tổng}} > 0$)." },
+      { "key": "B", "text": "Vì sự đóng băng của nước vi phạm Nguyên lý II." },
+      { "key": "C", "text": "Vì nước đá tinh thể có entropy lớn hơn nước lỏng." },
+      { "key": "D", "text": "Vì ở $-10\\ ^\\circ\\text{C}$ nhiệt độ tuyệt đối bằng $-10\\text{ K}$." }
     ],
     "correctKey": "A",
     "explanation": "Ở $-10\\ ^\\circ\\text{C}$ ($263\\text{ K}$), nhiệt lượng tỏa ra từ nước đá truyền vào môi trường làm tăng entropy môi trường đủ lớn để $\\Delta S_{\\text{nước}} + \\Delta S_{\\text{môi trường}} > 0$ (hay xét theo Gibbs: $\\Delta G = \\Delta H - T\\Delta S < 0$).",
@@ -288,9 +288,9 @@
     }
   },
   {
-    "prompt": "Một phản ứng hóa học ở $298\\text{ K}$ có $\\Delta H = -12\\text{ kJ/mol}$ và $\\Delta S = -30\\text{ J/(mol}\\cdot\\text{K)}$. Giá trị biến thiên năng lượng tự do Gibbs $\\Delta G = \\Delta H - T\\Delta S$ bằng:",
+    "prompt": "Ở $298\\text{ K}$, phản ứng có $\\Delta H = -12\\text{ kJ/mol}$ và $\\Delta S = -30\\text{ J/(mol}\\cdot\\text{K)}$. Giá trị $\\Delta G$ bằng:",
     "options": [
-      { "key": "A", "text": "$-3{,}06\\text{ kJ/mol}$ (thuận lợi theo chiều thuận ở nhiệt độ này)." },
+      { "key": "A", "text": "$-3{,}06\\text{ kJ/mol}$." },
       { "key": "B", "text": "$+8\\,928\\text{ kJ/mol}$." },
       { "key": "C", "text": "$-20{,}94\\text{ kJ/mol}$." },
       { "key": "D", "text": "$+3{,}06\\text{ kJ/mol}$." }
@@ -304,11 +304,11 @@
     }
   },
   {
-    "prompt": "Trong điều kiện nhiệt độ và áp suất không đổi, phản ứng có $\\Delta H < 0$ và $\\Delta S < 0$ sẽ tự diễn biến theo chiều thuận khi nào?",
+    "prompt": "Ở $T, p$ không đổi, phản ứng có $\\Delta H < 0$ và $\\Delta S < 0$ sẽ tự diễn biến theo chiều thuận khi nào?",
     "options": [
-      { "key": "A", "text": "Ở nhiệt độ đủ thấp để $|T\\Delta S| < |\\Delta H|$ (làm $\\Delta G < 0$)." },
+      { "key": "A", "text": "Ở nhiệt độ đủ thấp ($|T\\Delta S| < |\\Delta H|$)." },
       { "key": "B", "text": "Ở nhiệt độ rất cao." },
-      { "key": "C", "text": "Ở mọi nhiệt độ." },
+      { "key": "C", "text": "Ở mọi giá trị nhiệt độ." },
       { "key": "D", "text": "Không bao giờ tự diễn biến." }
     ],
     "correctKey": "A",
@@ -320,12 +320,12 @@
     }
   },
   {
-    "prompt": "Nếu một phản ứng tổng hợp dược chất có $\\Delta G = -50\\text{ kJ/mol}$ ở nhiệt độ phòng nhưng thực tế để bình phản ứng cả tuần vẫn không thấy tạo sản phẩm, giải thích hợp lý nhất là:",
+    "prompt": "Một phản ứng có $\\Delta G = -50\\text{ kJ/mol}$ ở $25\\ ^\\circ\\text{C}$ nhưng thực tế diễn ra cực chậm, hầu như không tạo sản phẩm vì:",
     "options": [
-      { "key": "A", "text": "Dấu âm của $\\Delta G$ chỉ cho biết chiều thuận lợi về mặt nhiệt động, không cho biết tốc độ phản ứng (năng lượng hoạt hóa $E_a$ quá cao)." },
-      { "key": "B", "text": "Công thức Gibbs bị sai ở nhiệt độ phòng." },
-      { "key": "C", "text": "Phản ứng có $\\Delta G$ âm thì chắc chắn không thể xảy ra." },
-      { "key": "D", "text": "Phản ứng chỉ xảy ra khi $\\Delta G > 0$." }
+      { "key": "A", "text": "Năng lượng hoạt hóa $E_a$ quá cao nên tốc độ phản ứng rất chậm." },
+      { "key": "B", "text": "Công thức năng lượng tự do Gibbs bị sai ở nhiệt độ phòng." },
+      { "key": "C", "text": "Phản ứng có $\\Delta G$ âm thì không thể tự xảy ra được." },
+      { "key": "D", "text": "Phản ứng chỉ tự diễn biến khi giá trị $\\Delta G > 0$." }
     ],
     "correctKey": "A",
     "explanation": "Cần phân biệt rạch ròi nhiệt động học ($\\Delta G < 0$: có khả năng tự diễn biến) với động học (tốc độ nhanh hay chậm phụ thuộc rào cản năng lượng hoạt hóa $E_a$). Cần thêm chất xúc tác hoặc gia nhiệt nhẹ để vượt $E_a$.",
@@ -336,12 +336,12 @@
     }
   },
   {
-    "prompt": "Vai trò chính của **enzym** (chất xúc tác sinh học) đối với một phản ứng chuyển hóa trong tế bào là:",
+    "prompt": "Vai trò chính của **enzym** đối với một phản ứng chuyển hóa trong tế bào là gì?",
     "options": [
-      { "key": "A", "text": "Hạ thấp năng lượng hoạt hóa $E_a$ để phản ứng nhanh đạt cân bằng, hoàn toàn không làm đổi $\\Delta G$ hay hằng số cân bằng $K$." },
-      { "key": "B", "text": "Làm thay đổi $\\Delta G$ từ dương sang âm để phản ứng không tự phát trở thành tự phát." },
-      { "key": "C", "text": "Cung cấp thêm nhiệt lượng cho phản ứng." },
-      { "key": "D", "text": "Làm tăng hằng số cân bằng $K$ lên gấp $100$ lần." }
+      { "key": "A", "text": "Hạ thấp năng lượng hoạt hóa $E_a$, không làm đổi $\\Delta G$." },
+      { "key": "B", "text": "Đổi dấu $\\Delta G$ từ dương sang âm để phản ứng tự phát." },
+      { "key": "C", "text": "Cung cấp thêm nhiệt lượng để đẩy mạnh phản ứng." },
+      { "key": "D", "text": "Làm tăng hằng số cân bằng $K$ lên nhiều lần." }
     ],
     "correctKey": "A",
     "explanation": "Chất xúc tác nói chung và enzym nói riêng chỉ tạo con đường phản ứng mới có năng lượng hoạt hóa $E_a$ thấp hơn, tăng tốc độ cả chiều thuận lẫn chiều nghịch như nhau nên không thay đổi $\\Delta H, \\Delta G$ hay vị trí cân bằng.",
@@ -352,12 +352,12 @@
     }
   },
   {
-    "prompt": "Trong tế bào sống, làm thế nào các phản ứng sinh tổng hợp thu năng ($\\Delta G > 0$, không tự diễn biến đứng riêng lẻ) vẫn xảy ra được?",
+    "prompt": "Trong tế bào sống, các phản ứng sinh tổng hợp thu năng ($\\Delta G > 0$) vẫn xảy ra được bằng cách nào?",
     "options": [
-      { "key": "A", "text": "Ghép cặp với phản ứng thủy phân ATP ($\\text{ATP} \\to \\text{ADP} + \\text{P}_i$, $\\Delta G < 0$ mạnh) sao cho tổng $\\Delta G_{\\text{chung}} < 0$." },
-      { "key": "B", "text": "Tế bào nâng nhiệt độ nội bào lên $200\\ ^\\circ\\text{C}$." },
-      { "key": "C", "text": "Tế bào bỏ qua quy luật năng lượng tự do Gibbs." },
-      { "key": "D", "text": "Nhờ enzym tự biến đổi $\\Delta G$ thành âm mà không cần nguồn năng lượng nào." }
+      { "key": "A", "text": "Ghép cặp với phản ứng thủy phân ATP để tổng $\\Delta G < 0$." },
+      { "key": "B", "text": "Tế bào nâng nhiệt độ nội bào lên rất cao." },
+      { "key": "C", "text": "Tế bào không tuân theo quy luật năng lượng Gibbs." },
+      { "key": "D", "text": "Enzym tự biến đổi $\\Delta G$ thành âm không cần năng lượng." }
     ],
     "correctKey": "A",
     "explanation": "Vì $\\Delta G$ có tính cộng được cho chuỗi phản ứng ghép cặp, tế bào ghép phản ứng cần năng lượng ($\\Delta G_1 > 0$) với quá trình thủy phân ATP giải phóng năng lượng tự do lớn ($\\Delta G_2 \\approx -30{,}5\\text{ kJ/mol}$ ở chuẩn) để tổng $\\Delta G_1 + \\Delta G_2 < 0$.",
@@ -370,10 +370,10 @@
   {
     "prompt": "Một phản ứng ở $T, p$ không đổi đang ở trạng thái **cân bằng hóa học** khi nào?",
     "options": [
-      { "key": "A", "text": "Khi $\\Delta G = 0$ (tốc độ phản ứng thuận bằng tốc độ phản ứng nghịch)." },
-      { "key": "B", "text": "Khi $\\Delta H = 0$." },
-      { "key": "C", "text": "Khi $\\Delta S = 0$." },
-      { "key": "D", "text": "Khi nồng độ chất đầu giảm về $0$." }
+      { "key": "A", "text": "Khi $\\Delta G = 0$ (tốc độ thuận bằng nghịch)." },
+      { "key": "B", "text": "Khi $\\Delta H = 0$ (không thu hay tỏa nhiệt)." },
+      { "key": "C", "text": "Khi $\\Delta S = 0$ (không đổi độ hỗn loạn)." },
+      { "key": "D", "text": "Khi nồng độ chất tham gia giảm về $0$." }
     ],
     "correctKey": "A",
     "explanation": "Tại điều kiện đẳng nhiệt đẳng áp, năng lượng Gibbs $G$ đạt giá trị cực tiểu ở trạng thái cân bằng, tương ứng điều kiện $\\Delta G = 0$.",
@@ -384,11 +384,11 @@
     }
   },
   {
-    "prompt": "Theo phương trình Arrhenius $k = A e^{-E_a/(RT)}$, khi tăng nhiệt độ bảo quản dung dịch thuốc từ $25\\ ^\\circ\\text{C}$ ($298\\text{ K}$) lên $35\\ ^\\circ\\text{C}$ ($308\\text{ K}$), hằng số tốc độ phân hủy $k$ và thời gian giữ được $90\\%$ hàm lượng thuốc ($t_{90}$) thay đổi thế nào?",
+    "prompt": "Theo phương trình Arrhenius $k = A e^{-E_a/(RT)}$, khi tăng nhiệt độ bảo quản thuốc từ $25\\ ^\\circ\\text{C}$ lên $35\\ ^\\circ\\text{C}$, $k$ và $t_{90}$ thay đổi thế nào?",
     "options": [
-      { "key": "A", "text": "$k$ tăng lên (thường gấp $2$–$3$ lần), nên hạn dùng $t_{90}$ giảm xuống mạnh." },
-      { "key": "B", "text": "$k$ giảm xuống và $t_{90}$ kéo dài hơn." },
-      { "key": "C", "text": "$k$ và $t_{90}$ đều không đổi." },
+      { "key": "A", "text": "$k$ tăng lên và hạn dùng $t_{90}$ giảm xuống." },
+      { "key": "B", "text": "$k$ giảm xuống và hạn dùng $t_{90}$ kéo dài." },
+      { "key": "C", "text": "Cả $k$ và $t_{90}$ đều không thay đổi." },
       { "key": "D", "text": "Cả $k$ và $t_{90}$ đều tăng gấp đôi." }
     ],
     "correctKey": "A",
@@ -400,7 +400,7 @@
     }
   },
   {
-    "prompt": "Trong thử nghiệm độ ổn định gia tốc của thuốc bằng mô hình Arrhenius, nhiệt độ $T$ đưa vào công thức $k = A e^{-E_a/(RT)}$ bắt buộc phải dùng đơn vị nào?",
+    "prompt": "Trong phương trình Arrhenius $k = A e^{-E_a/(RT)}$, nhiệt độ $T$ bắt buộc phải sử dụng đơn vị nào?",
     "options": [
       { "key": "A", "text": "Kelvin ($\\text{K}$)." },
       { "key": "B", "text": "Độ C ($^\\circ\\text{C}$)." },
@@ -416,12 +416,12 @@
     }
   },
   {
-    "prompt": "Một thuốc kháng sinh đường uống có $E_a = 60\\text{ kJ/mol}$. Khi bảo quản tăng từ $298\\text{ K}$ lên $308\\text{ K}$ (tăng $10\\text{ K}$), hằng số tốc độ phân hủy bậc nhất tăng khoảng $2{,}2$ lần. Thời gian $t_{90}$ của thuốc ở $308\\text{ K}$ sẽ còn khoảng bao nhiêu phần trăm so với ở $298\\text{ K}$?",
+    "prompt": "Khi nhiệt độ tăng từ $298\\text{ K}$ lên $308\\text{ K}$, hằng số tốc độ phân hủy bậc nhất $k$ của thuốc tăng $2{,}2$ lần. Thời gian $t_{90}$ còn khoảng bao nhiêu?",
     "options": [
-      { "key": "A", "text": "Khoảng $45\\%$ ($1 / 2{,}2 \\approx 0{,}45$)." },
-      { "key": "B", "text": "$220\\%$." },
-      { "key": "C", "text": "$90\\%$." },
-      { "key": "D", "text": "$10\\%$." }
+      { "key": "A", "text": "Khoảng $45\\%$." },
+      { "key": "B", "text": "Khoảng $220\\%$." },
+      { "key": "C", "text": "Khoảng $90\\%$." },
+      { "key": "D", "text": "Khoảng $10\\%$." }
     ],
     "correctKey": "A",
     "explanation": "Với phản ứng bậc nhất, $t_{90} = \\frac{-\\ln(0{,}9)}{k}$ tỷ lệ nghịch với $k$. Khi $k$ tăng $2{,}2$ lần thì $t_{90}$ giảm xuống còn $1/2{,}2 \\approx 45\\%$ thời gian ban đầu.",
@@ -432,12 +432,12 @@
     }
   },
   {
-    "prompt": "Tại sao kết quả thử độ ổn định gia tốc ở nhiệt độ cao ($50$–$60\\ ^\\circ\\text{C}$) theo Arrhenius KHÔNG được phép ngoại suy thẳng ra hạn dùng ở $25\\ ^\\circ\\text{C}$ nếu viên thuốc chứa tá dược sáp/béo nóng chảy ở $45\\ ^\\circ\\text{C}$?",
+    "prompt": "Vì sao không thể ngoại suy thẳng hạn dùng ở $25\\ ^\\circ\\text{C}$ từ thử nghiệm gia tốc $50\\ ^\\circ\\text{C}$ nếu tá dược nóng chảy ở $45\\ ^\\circ\\text{C}$?",
     "options": [
-      { "key": "A", "text": "Vì khi tá dược nóng chảy, thuốc bị chuyển pha rắn sang lỏng làm thay đổi cơ chế phân hủy và phá vỡ giả thiết $E_a$ không đổi." },
-      { "key": "B", "text": "Vì phương trình Arrhenius chỉ đúng cho nước tinh khiết." },
-      { "key": "C", "text": "Vì ở $50\\ ^\\circ\\text{C}$ mọi phản ứng hóa học đều dừng lại." },
-      { "key": "D", "text": "Vì năng lượng hoạt hóa luôn giảm về $0$ ở $25\\ ^\\circ\\text{C}$." }
+      { "key": "A", "text": "Do chuyển pha làm đổi cơ chế phân hủy và giá trị $E_a$." },
+      { "key": "B", "text": "Do phương trình Arrhenius chỉ đúng với nước tinh khiết." },
+      { "key": "C", "text": "Do ở $50\\ ^\\circ\\text{C}$ mọi phản ứng hóa học đều dừng lại." },
+      { "key": "D", "text": "Do năng lượng hoạt hóa $E_a$ giảm về $0$ ở $25\\ ^\\circ\\text{C}$." }
     ],
     "correctKey": "A",
     "explanation": "Ngoại suy Arrhenius đòi hỏi cơ chế phân hủy phải giống nhau trong toàn dải nhiệt độ thử nghiệm; sự nóng chảy hay biến tính nhiệt ở nhiệt độ cao sẽ làm sai lệch mô hình.",
@@ -448,12 +448,12 @@
     }
   },
   {
-    "prompt": "Kỹ thuật **đông khô** (lyophilization) dùng để bảo quản các chế phẩm sinh học (vaccine, kháng sinh dễ thủy phân) hoạt động dựa trên quá trình chuyển pha nào của nước?",
+    "prompt": "Kỹ thuật **đông khô** bảo quản vaccine, sinh phẩm hoạt động dựa trên quá trình chuyển pha nào của nước?",
     "options": [
-      { "key": "A", "text": "Thăng hoa trực tiếp từ nước đá (rắn) sang hơi ở áp suất chân không rất thấp." },
+      { "key": "A", "text": "Thăng hoa từ nước đá sang hơi ở áp suất thấp." },
       { "key": "B", "text": "Đun sôi nước ở $100\\ ^\\circ\\text{C}$ trong tủ sấy." },
       { "key": "C", "text": "Ngưng tụ hơi nước từ không khí vào lọ thuốc." },
-      { "key": "D", "text": "Nóng chảy băng rồi lọc qua giấy lọc." }
+      { "key": "D", "text": "Làm tan băng rồi tách nước qua giấy lọc." }
     ],
     "correctKey": "A",
     "explanation": "Thuốc được làm đông lạnh rồi hút chân không xuống dưới điểm ba của nước ($611\\text{ Pa}$) để nước đá thăng hoa trực tiếp thành hơi thoát ra ngoài ở nhiệt độ thấp, bảo toàn hoạt tính sinh phẩm.",
@@ -464,11 +464,11 @@
     }
   },
   {
-    "prompt": "Vì sao bảo quản các chế phẩm thuốc nhạy cảm (như insulin, vaccine) trong tủ lạnh ($2$–$8\\ ^\\circ\\text{C}$) lại giữ được hạn dùng lâu hơn nhiều so với để ở nhiệt độ phòng?",
+    "prompt": "Vì sao bảo quản insulin, vaccine ở $2$–$8\\ ^\\circ\\text{C}$ giúp kéo dài hạn dùng so với nhiệt độ phòng?",
     "options": [
-      { "key": "A", "text": "Nhiệt độ thấp làm giảm số phân tử đạt năng lượng hoạt hóa $E_a$, khiến hằng số tốc độ phân hủy $k$ giảm mạnh theo Arrhenius." },
+      { "key": "A", "text": "Nhiệt độ thấp làm giảm mạnh hằng số tốc độ phân hủy $k$." },
       { "key": "B", "text": "Nhiệt độ lạnh làm mất hoàn toàn áp suất khí quyển." },
-      { "key": "C", "text": "Nhiệt độ thấp biến mọi phản ứng tỏa nhiệt thành phản ứng dừng vĩnh viễn." },
+      { "key": "C", "text": "Nhiệt độ thấp làm mọi phản ứng dừng vĩnh viễn." },
       { "key": "D", "text": "Nhiệt độ thấp làm tăng hằng số khí $R$ lên gấp đôi." }
     ],
     "correctKey": "A",
