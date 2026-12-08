@@ -38,6 +38,13 @@ for row in rows:
         question['correctKey'] = row['correct_option'].strip() or None
         if active and question['correctKey'] not in {option['key'] for option in question['options']}:
             sys.exit(f'Câu {number}: thiếu đáp án trắc nghiệm.')
+        if row.get('option_explanations'):
+            feedback = json.loads(row['option_explanations'])
+            incorrect_keys = {option['key'] for option in question['options']} - {question['correctKey']}
+            if (not isinstance(feedback, dict) or set(feedback) != incorrect_keys
+                    or any(not isinstance(value, str) or not value.strip() for value in feedback.values())):
+                sys.exit(f'Câu {number}: thiếu hoặc sai giải thích phương án.')
+            question['optionExplanations'] = feedback
     else:
         sys.exit(f"Câu {number}: kiểu câu hỏi không được hỗ trợ: {row['type']}.")
     questions.append(question)

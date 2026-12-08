@@ -7,7 +7,7 @@ import { CACHE_KEY, validateCache, readCache, writeCache, refreshCache, sampleCa
 const questions = parseQuestions(await readFile(source, 'utf8'));
 const bank = { version: 'a'.repeat(64), excluded: 0, questions };
 
-test('Hóa vô cơ excludes question 20 and restores the three integer fields from answer keys', async () => {
+test('Hóa vô cơ restores form answers and feedback for every wrong choice while excluding question 20', async () => {
   const sourceBank = validateBank(JSON.parse(await readFile(new URL('../data/hoa-vo-co-bank.json', import.meta.url), 'utf8')));
   const active = sourceBank.filter((question) => question.active);
   assert.deepEqual(sourceBank.filter((question) => !question.active).map((question) => question.sourceNumber), [20]);
@@ -21,13 +21,22 @@ test('Hóa vô cơ excludes question 20 and restores the three integer fields fr
     version: bank.version,
     excluded: 1,
     questions: publicQuestions,
-    answerKeys: active.map(({ id, correctKey, explanation, inputFields }) => ({
+    answerKeys: active.map(({ id, correctKey, explanation, inputFields, optionExplanations }) => ({
       id, correctKey, explanation,
       ...(inputFields ? { fieldAnswers: Object.fromEntries(inputFields.map(({ key, answer }) => [key, answer])) } : {}),
+      ...(optionExplanations ? { optionExplanations } : {}),
     })),
   }), 'hoa-vo-co');
   const form = cache.questions.find((question) => question.sourceNumber === 15);
   assert.deepEqual(form.inputFields.map((field) => field.answer), [3, 0, 0]);
+  const choices = cache.questions.filter((question) => !question.inputFields);
+  for (const question of choices) {
+    assert.deepEqual(Object.keys(question.optionExplanations).sort(),
+      question.options.map(({ key }) => key).filter((key) => key !== question.correctKey));
+  }
+  for (const [number, answer] of [[84, 'C'], [110, 'C'], [113, 'B'], [139, 'B'], [186, 'A']]) {
+    assert.equal(choices.find((question) => question.sourceNumber === number).correctKey, answer);
+  }
 });
 function storage() {
   let text = null;

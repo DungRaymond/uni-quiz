@@ -24,12 +24,17 @@
     "correctKey": "C",
     "explanation": "C có cấu hình 1s²2s²2p². Theo quy tắc Hund, 2 electron 2p chiếm hai orbital riêng, nên có 2 electron độc thân.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Viết cấu hình lớp ngoài rồi đếm các orbital 2p có một electron; kết quả có trong các lựa chọn.",
+      "B": "Bốn electron độc thân đòi hỏi thay đổi cấu hình 2s ở trạng thái cơ bản.",
+      "D": "Ở một cấu hình cơ bản xác định, không gộp số electron độc thân của trạng thái cơ bản và trạng thái kích thích."
+    }
   },
   {
     "id": "hoa-vo-co-002",
     "sourceNumber": 2,
-    "prompt": "Cho nguyên tố X có Z = 6. Hóa trị spin có thể có của X ở trạng thái kích thích là:",
+    "prompt": "Cho C có Z = 6. Theo mô hình hóa trị, kích thích một electron 2s lên 2p. Hóa trị spin của nguyên tử lúc này là bao nhiêu?",
     "options": [
       {
         "key": "A",
@@ -51,7 +56,12 @@
     "correctKey": "C",
     "explanation": "Trong mô hình hóa trị thường dạy, kích thích một electron 2s lên 2p cho cấu hình 1s²2s¹2p³ và 4 electron độc thân. Nếu xét mọi trạng thái kích thích thì đề cần nêu cụ thể trạng thái.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Giá trị này tương ứng với cấu hình cơ bản; cần xét lại phân bố ở 2s và 2p sau khi kích thích.",
+      "B": "Sau khi chuyển một electron 2s lên 2p, đếm cả electron còn lại ở 2s và electron chưa ghép đôi ở 2p.",
+      "D": "Không lẫn số electron độc thân trước và sau lần kích thích được giả định."
+    }
   },
   {
     "id": "hoa-vo-co-003",
@@ -78,7 +88,12 @@
     "correctKey": "D",
     "explanation": "Cl có cấu hình [Ne]3s²3p⁵. Phân lớp 3p⁵ có hai orbital ghép đôi và một orbital chứa electron độc thân.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Các số này có thể xuất hiện trong mô hình kích thích hóa trị, nhưng đề hỏi trạng thái cơ bản.",
+      "B": "Phân lớp chứa số electron lẻ không thể có số electron độc thân chẵn.",
+      "C": "Với phân lớp 3p chứa năm electron, hai orbital đã đầy; không có ba giá trị cho cùng một cấu hình cơ bản."
+    }
   },
   {
     "id": "hoa-vo-co-004",
@@ -105,7 +120,12 @@
     "correctKey": "C",
     "explanation": "Theo quy tắc n + l, nếu bằng nhau thì n nhỏ hơn điền trước. Đoạn đúng là 4p < 5s < 4d < 5p < 6s < 4f < 5d < 6p; không có dãy A, B hay D khớp.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "4f bị đặt trước 5p và 6s dù có n+l lớn hơn cả hai.",
+      "B": "4s có n+l = 4, nhỏ hơn 3d có n+l = 5; không đặt 3d trước 4s theo quy tắc này.",
+      "D": "5s có n+l = 5, nhỏ hơn 4d có n+l = 6; không đặt 4d trước 5s."
+    }
   },
   {
     "id": "hoa-vo-co-005",
@@ -132,7 +152,12 @@
     "correctKey": "B",
     "explanation": "Theo quy tắc chắn Slater, electron 1s còn lại chắn 0,30, nên Z hiệu dụng = 5,70. Dùng gần đúng E = −13,6 × 5,70²/1² ≈ −441,9 eV; không phải giá trị thực nghiệm.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Đây là năng lượng gần đúng của 1s trong nguyên tử hydro, chưa xét điện tích hiệu dụng của C.",
+      "C": "Giá trị này dùng điện tích hiệu dụng và số lượng tử chính của lớp n = 2.",
+      "D": "Đây là mức n = 2 của hệ hydro với Z = 1, không phải AO 1s của carbon."
+    }
   },
   {
     "id": "hoa-vo-co-006",
@@ -159,7 +184,12 @@
     "correctKey": "A",
     "explanation": "Theo Slater, ba electron khác trong nhóm 2s, 2p chắn 3 × 0,35; hai electron 1s chắn 2 × 0,85. Z hiệu dụng = 3,25. Dùng gần đúng E = −13,6 × 3,25²/2² ≈ −35,9 eV.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "Giá trị này là phép ước tính cho AO 1s, không dùng cùng hệ số chắn và n như AO 2s.",
+      "C": "Đây là giá trị đặc trưng của mức 1s trong hydro; phải dùng n = 2 và điện tích hiệu dụng của C.",
+      "D": "Giá trị này dùng n = 2 nhưng vẫn lấy điện tích hạt nhân hiệu dụng bằng 1."
+    }
   },
   {
     "id": "hoa-vo-co-007",
@@ -186,7 +216,12 @@
     "correctKey": "A",
     "explanation": "Slater xếp 2s và 2p cùng nhóm chắn, nên Z hiệu dụng = 3,25 và E ≈ −35,9 eV như câu 6. Đây là kết quả gần đúng, không có nghĩa năng lượng 2s và 2p thực sự bằng nhau.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "Giá trị này ứng với phép ước tính cho AO 1s; 2p thuộc lớp n = 2 và chịu chắn khác.",
+      "C": "Đây là mức n = 2 trong hydrogen; electron 2p của carbon chịu điện tích hiệu dụng khác 1.",
+      "D": "Đây là năng lượng mức n = 1 của hydro, không thể dùng cho 2p của carbon."
+    }
   },
   {
     "id": "hoa-vo-co-008",
@@ -203,7 +238,7 @@
       },
       {
         "key": "C",
-        "text": "|ψ|² tỉ lệ với xác suất tìm thấy một điểm."
+        "text": "|ψ|² là mật độ xác suất tìm thấy electron tại điểm đang xét."
       },
       {
         "key": "D",
@@ -211,9 +246,14 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Theo slide Hàm sóng (tr. 19), B, C, D đều được trình bày như các nhận định đúng. Hiểu C là mật độ xác suất tìm thấy electron tại một điểm; xác suất trong phần tử thể tích dV là |ψ|² dV.",
+    "explanation": "B, C và D mô tả đúng hàm sóng hoặc ý nghĩa xác suất. |ψ|² là mật độ tại một điểm, còn |ψ|² dV là xác suất trong phần tử thể tích dV. Do đó mệnh đề cho rằng cả ba đều sai là sai.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "Đây là mô tả đúng về hàm sóng không gian; việc đổi hệ tọa độ không đổi trạng thái mô tả.",
+      "C": "Bình phương độ lớn của hàm sóng thực sự biểu diễn mật độ xác suất tại điểm đang xét.",
+      "D": "Nhân mật độ xác suất với phần tử thể tích cho xác suất trong phần tử đó."
+    }
   },
   {
     "id": "hoa-vo-co-009",
@@ -240,7 +280,12 @@
     "correctKey": "C",
     "explanation": "Hai electron trong cùng AO có cùng n, l, m nên phải khác số lượng tử spin mₛ; chỉ có hai giá trị là +½ và −½.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Ba số lượng tử của AO chưa gồm spin; một AO có thể chứa hai electron.",
+      "B": "Một bộ đủ cả bốn số lượng tử chỉ mô tả một trạng thái electron, không mô tả cả cặp.",
+      "D": "Hai electron trong cùng AO phải khác số lượng tử spin, nên không thể song song."
+    }
   },
   {
     "id": "hoa-vo-co-010",
@@ -261,13 +306,18 @@
       },
       {
         "key": "D",
-        "text": "Thường thì khi đi từ trên xuống dưới trong một nhóm, năng lượng ion hóa thứ nhất tăng. Nguyên nhân là do khoảng cách từ electron đến hạt nhân tăng dần nên electron dễ dàng được tách ra."
+        "text": "Khi đi từ trên xuống dưới trong một nhóm, năng lượng ion hóa thứ nhất tăng vì hiệu ứng che chắn giảm."
       }
     ],
     "correctKey": "C",
     "explanation": "Trong cùng chu kỳ, Z tăng và electron cùng lớp không chắn hết phần điện tích tăng thêm, nên Z hiệu dụng thường tăng. Đi xuống một nhóm, I₁ thường giảm; đây là xu hướng có ngoại lệ.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Xu hướng tăng có lý, nhưng electron cùng lớp không che chắn đủ mạnh để giải thích theo cách nêu ở đây.",
+      "B": "Electron càng xa hạt nhân càng dễ tách, điều này không làm năng lượng cần để tách tăng.",
+      "D": "Đi xuống nhóm làm số lớp electron tăng; che chắn không giảm như phát biểu."
+    }
   },
   {
     "id": "hoa-vo-co-011",
@@ -294,7 +344,12 @@
     "correctKey": "C",
     "explanation": "Fe²⁺ → Fe³⁺ là ion hóa thứ ba của Fe; Cl nhận electron liên quan đến ái lực electron, không phải ion hóa.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Tách electron từ Fe²⁺ là bước ion hóa thứ ba, không phải thứ nhất.",
+      "B": "Không thể chọn tất cả khi có phương án nhầm giữa tách electron và nhận electron.",
+      "D": "Nhận electron tạo Cl⁻ liên quan đến ái lực electron, không phải ion hóa."
+    }
   },
   {
     "id": "hoa-vo-co-012",
@@ -321,12 +376,17 @@
     "correctKey": "D",
     "explanation": "Z = 29 là Cu, có cấu hình [Ar]3d¹⁰4s¹. Cu thuộc chu kỳ 4, nhóm 11, ký hiệu cũ IB.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Cấu hình của nguyên tố này có 4s¹ chứ không phải 4s² kiểu Zn; nó cũng là kim loại.",
+      "B": "Cấu hình có electron lớp n = 4 nên không thuộc chu kỳ 3.",
+      "C": "Cấu hình có phân lớp 3d đầy và một electron 4s, không phải kiểu ns² của nhóm IIA."
+    }
   },
   {
     "id": "hoa-vo-co-013",
     "sourceNumber": 13,
-    "prompt": "Cho nguyên tố X có electron cuối cùng điền vào cấu hình ứng với bộ 4 số lượng tử n=2, l=1, m=+1, s=+1/2. Vậy X là:",
+    "prompt": "Electron cuối của X có n = 2, l = 1, mₗ = +1, mₛ = +½. Quy ước điền 2p theo mₗ = −1, 0, +1, với spin +½ trước. X thuộc loại nguyên tố nào?",
     "options": [
       {
         "key": "A",
@@ -348,12 +408,17 @@
     "correctKey": "B",
     "explanation": "Theo thứ tự điền mₗ = −1, 0, +1 với spin +½ trước, electron nêu trong đề là electron thứ ba ở 2p. X là N (2p³), một phi kim. Nếu đổi thứ tự, +1 có thể ứng với electron 2p đầu tiên (B, á kim).",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Với thứ tự điền nêu trong đề, mₗ = +1 và spin +½ ứng với electron thứ ba của 2p, không phải nguyên tố kim loại.",
+      "C": "Quy ước điền trong đề đã cố định vị trí electron cuối, nên không cần chọn phương án hai khả năng.",
+      "D": "Bo là á kim nhưng chỉ có một electron 2p; theo thứ tự đã cho nó chưa nằm ở orbital mₗ = +1."
+    }
   },
   {
     "id": "hoa-vo-co-014",
     "sourceNumber": 14,
-    "prompt": "Số hiệu nguyên tử của nguyên tố có electron cuối cùng điền vào cấu hình ứng với bộ 4 số lượng tử n=2, l=0, m=0, s=+1/2 là:",
+    "prompt": "Electron cuối có n = 2, l = 0, mₗ = 0 và mₛ = +½. Quy ước điền spin +½ trước trong mỗi orbital. Số hiệu nguyên tử Z là bao nhiêu?",
     "options": [
       {
         "key": "A",
@@ -375,7 +440,12 @@
     "correctKey": "B",
     "explanation": "n = 2 và l = 0 chỉ AO 2s. Theo quy ước điền spin +½ trước, cấu hình là 1s²2s¹, nên X là Li có Z = 3.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Số hiệu nguyên tử là số proton, luôn là số nguyên.",
+      "C": "Dữ kiện xác định được electron đầu tiên ở 2s với quy ước đã cho, và kết quả có trong các lựa chọn.",
+      "D": "Z = 5 có electron điền sau cùng vào phân lớp 2p, tức l = 1."
+    }
   },
   {
     "id": "hoa-vo-co-015",
@@ -432,7 +502,12 @@
     "correctKey": "A",
     "explanation": "O âm điện hơn Na và H; F âm điện hơn O. Trong ba chất, Na và H có số oxi hóa +1, còn F có số oxi hóa −1.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "Trong H₂O, oxy âm điện hơn hydro nên electron liên kết được quy về oxy, không quy về hydro.",
+      "C": "Không lấy điện tích hoặc số oxi hóa của cả nhóm rồi gán cho từng nguyên tử.",
+      "D": "Trong OF₂, fluor âm điện hơn oxy nên fluor không mang số oxi hóa dương."
+    }
   },
   {
     "id": "hoa-vo-co-017",
@@ -459,12 +534,17 @@
     "correctKey": "D",
     "explanation": "CO₂ có hai miền electron quanh C nên thẳng (AX₂E₀, thường mô tả sp). SO₂ có hai miền liên kết và một cặp electron tự do quanh S nên gấp khúc (AX₂E₁, thường mô tả sp²).",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Đây là mô tả phù hợp của mô hình lai hóa khi giải thích sự tạo liên kết và hình học.",
+      "B": "Xen phủ đủ mạnh giúp tạo liên kết bền; phát biểu phù hợp với thuyết VB.",
+      "C": "Các AO có năng lượng gần nhau thường góp phần hiệu quả vào cùng bộ orbital lai hóa trong mô hình đang xét."
+    }
   },
   {
     "id": "hoa-vo-co-018",
     "sourceNumber": 18,
-    "prompt": "Chọn đáp án sai:",
+    "prompt": "Chọn phát biểu sai về một bộ các orbital lai s–p tương đương:",
     "options": [
       {
         "key": "A",
@@ -476,7 +556,7 @@
       },
       {
         "key": "C",
-        "text": "Mỗi AO lai hóa gồm 2 phần: phần nở rộng và phần thu hẹp, cách nhau mặt nút tại hạt nhân (phần nở rộng thường dấu +, phần thu hẹp thường dấu −)."
+        "text": "Trong mô hình lai s–p, một orbital lai có hai thùy thường khác kích thước và mang hai pha trái dấu."
       },
       {
         "key": "D",
@@ -484,9 +564,14 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Slide Cấu tạo phân tử (tr. 37) mô tả các AO lai hóa tương đương có cùng mức năng lượng. Phương án C dùng cách mô tả của slide.",
+    "explanation": "Trong cùng một bộ orbital lai s–p tương đương, các orbital lai có cùng năng lượng trong mô hình này; không có sự chênh lệch rõ rệt như D nêu.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Đổi cơ sở từ các AO ban đầu sang các AO lai không làm thay đổi số orbital.",
+      "B": "Với các kiểu lai s–p đơn giản, mỗi orbital định hướng theo một trục đi qua hạt nhân.",
+      "C": "Trong mô hình lai s–p, hai thùy có kích thước khác nhau, với dấu chỉ pha của hàm sóng."
+    }
   },
   {
     "id": "hoa-vo-co-019",
@@ -507,13 +592,18 @@
       },
       {
         "key": "D",
-        "text": "Các MO là tổ hợp tuyến tính các AO hóa trị (MO-LCAO); tổ hợp n AO cho đúng n MO (½ MO liên kết và ½ MO phản liên kết)."
+        "text": "Các MO có thể biểu diễn bằng tổ hợp tuyến tính của các AO. Khi hai AO tương thích tổ hợp theo mô hình hai orbital, thu được một MO liên kết và một MO phản liên kết."
       }
     ],
     "correctKey": "B",
-    "explanation": "Theo bài giảng phương pháp MO (tr. 45), trong mô hình đang học, bậc liên kết càng lớn thì liên kết càng bền; N = 0 không tạo liên kết. Phương án D dùng mô hình ghép AO thành cặp MO liên kết và phản liên kết của slide.",
+    "explanation": "Trong mô hình MO đang xét, N = (số electron liên kết − số electron phản liên kết)/2. Với các hệ tương tự, bậc liên kết tăng thường đi cùng liên kết bền hơn; N = 0 không biểu thị liên kết siêu bền.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Electron trong các MO tuân theo các quy tắc điền electron này.",
+      "C": "Đó là các điều kiện để những AO tham gia tổ hợp có tương tác đáng kể.",
+      "D": "Tổ hợp n AO cho n MO; trường hợp hai AO tương thích là ví dụ cho một MO liên kết và một MO phản liên kết."
+    }
   },
   {
     "id": "hoa-vo-co-020",
@@ -567,7 +657,12 @@
     "correctKey": "B",
     "explanation": "Trong F₂, hai orbital π*2p đều đầy, không có electron độc thân. Có 8 electron hóa trị liên kết và 6 phản liên kết, nên bậc liên kết = (8 − 6)/2 = 1.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Cấu hình có hai electron π*2p chỉ có 12 electron hóa trị; hai nguyên tử F cung cấp tổng cộng 14.",
+      "C": "Khi cả hai orbital π*2p đã đầy thì không còn electron độc thân, nên không thể thuận từ.",
+      "D": "Mỗi orbital π*2p chứa một electron ở cấu hình ghi trong lựa chọn, nên mô tả nghịch từ không nhất quán."
+    }
   },
   {
     "id": "hoa-vo-co-022",
@@ -594,7 +689,12 @@
     "correctKey": "A",
     "explanation": "Ba miền liên kết và không có cặp electron tự do quanh nguyên tử trung tâm tạo dạng tam giác phẳng, với góc lý tưởng 120°.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "Dạng thẳng thường ứng với hai hướng liên kết đối nhau; đề có ba miền liên kết.",
+      "C": "Dạng gấp khúc là cách bố trí của hai nguyên tử liên kết quanh tâm, không phải ba.",
+      "D": "Dạng phân tử tứ diện cần bốn nguyên tử liên kết quanh tâm, trong khi X chỉ có ba."
+    }
   },
   {
     "id": "hoa-vo-co-023",
@@ -621,7 +721,12 @@
     "correctKey": "C",
     "explanation": "Ba liên kết và một cặp electron tự do tạo bốn miền electron kiểu tứ diện. Chỉ xét vị trí nguyên tử thì hình là chóp tam giác, như NH₃.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Cặp electron tự do chiếm một miền, nên ba liên kết không còn cùng nằm trong mặt phẳng qua tâm.",
+      "B": "Dạng gấp khúc mô tả hai liên kết quanh tâm; đề có ba liên kết.",
+      "D": "Ba liên kết và một cặp tự do tạo bốn miền electron, không xếp dọc trên cùng một đường."
+    }
   },
   {
     "id": "hoa-vo-co-024",
@@ -648,7 +753,12 @@
     "correctKey": "C",
     "explanation": "Hai C của liên kết ba trong C₂H₂ và propin là sp; C trung tâm của CO₂ và Be trung tâm của phân tử BeH₂ dạng thẳng cũng được mô tả bằng lai hóa sp.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "C₂H₄ và BF₃ có tâm sp²; carbon trong CH₄ là sp³.",
+      "B": "Carbon ở liên kết đôi và trong benzen là sp², còn carbon trong CH₄ là sp³.",
+      "D": "BF₃ và benzen là các ví dụ dùng sp²; nối đôi của propen cũng dùng sp²."
+    }
   },
   {
     "id": "hoa-vo-co-025",
@@ -675,7 +785,12 @@
     "correctKey": "A",
     "explanation": "C, N và O trung tâm lần lượt có 4 liên kết, 3 liên kết + 1 cặp tự do, và 2 liên kết + 2 cặp tự do. Cả ba có bốn miền electron, tương ứng mô hình sp³.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "C₂H₄ có carbon sp², còn CO₂ có carbon sp; chỉ cần một chất như vậy là loại được cả dãy.",
+      "C": "Carbon trung tâm của CO₂ có hai miền electron, không phải bốn miền.",
+      "D": "CO₂ và SO₂ không có các nguyên tử trung tâm thuộc mô hình bốn miền electron."
+    }
   },
   {
     "id": "hoa-vo-co-026",
@@ -702,7 +817,12 @@
     "correctKey": "D",
     "explanation": "Tính chất hóa học mô tả khả năng phản ứng hoặc tự biến đổi thành chất khác. Chuyển trạng thái mà thành phần không đổi là biến đổi vật lý.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Khi một chất tạo thành chất khác, thành phần hoặc liên kết hóa học thay đổi.",
+      "B": "Có một phương án mô tả đúng khả năng tạo thành chất mới.",
+      "C": "Chuyển giữa rắn, lỏng và khí không tự làm thay đổi thành phần hóa học."
+    }
   },
   {
     "id": "hoa-vo-co-027",
@@ -715,7 +835,7 @@
       },
       {
         "key": "B",
-        "text": "Những tính chất mà một chất thể hiện khi không có tương tác với chất khác, xảy ra khi chất thay đổi trạng thái/hình dạng nhưng không thay đổi thành phần."
+        "text": "Tính chất có thể quan sát hoặc đo mà không làm thay đổi thành phần hóa học của chất."
       },
       {
         "key": "C",
@@ -727,9 +847,14 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "B là phương án gần nhất. Tiêu chí là không biến đổi thành phần hóa học, không phải tuyệt đối không có tương tác với chất khác; cũng không nhất thiết phải có đổi trạng thái hay hình dạng.",
+    "explanation": "Tính chất vật lý, chẳng hạn khối lượng riêng hoặc nhiệt độ sôi, được quan sát hay đo mà không biến chất thành chất khác.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Có một phương án dùng đúng tiêu chí: không làm thay đổi thành phần hóa học.",
+      "C": "Nếu thành phần hóa học thay đổi thì hiện tượng đã vượt khỏi một biến đổi vật lý đơn thuần.",
+      "D": "Việc không tương tác với chất khác không đủ để gọi là biến đổi vật lý nếu thành phần đã thay đổi."
+    }
   },
   {
     "id": "hoa-vo-co-028",
@@ -756,7 +881,12 @@
     "correctKey": "C",
     "explanation": "A sai vì phản ứng hóa học cũng có thể thuận nghịch, ví dụ N₂O₄ ⇌ 2NO₂. B và D sai vì biến đổi vật lý không tạo chất mới hoặc đổi cấu trúc hóa học của chất.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Phản ứng hóa học cũng có thể thuận nghịch; không thể dùng tính thuận nghịch để phân loại hai loại biến đổi.",
+      "B": "Biến đổi vật lý không tạo chất mới, dù trạng thái hoặc hình dạng có thể thay đổi.",
+      "D": "Đổi trạng thái không đồng nghĩa với đổi cấu trúc hóa học của chất."
+    }
   },
   {
     "id": "hoa-vo-co-029",
@@ -783,7 +913,12 @@
     "correctKey": "D",
     "explanation": "Đổi theo °C = (°F − 32) × 5/9: (98,6 − 32) × 5/9 = 37 °C, đúng mốc bình thường đề cho.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Đổi sang °C bằng cách trừ 32 rồi nhân 5/9; phép đổi không cho 38 °C.",
+      "B": "Có phương án mô tả đúng kết quả sau khi đổi đơn vị và so với mức đề cho.",
+      "C": "Chỉ kết luận sốt nếu nhiệt độ sau khi đổi vượt mốc bình thường theo giả thiết."
+    }
   },
   {
     "id": "hoa-vo-co-030",
@@ -810,7 +945,12 @@
     "correctKey": "C",
     "explanation": "Tiền tố micro là 10⁻⁶, nano là 10⁻⁹. Suy ra 1 m = 10⁶ μm và 1 μm = 10³ nm = 10⁴ Å.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Tiền tố nano là 10⁻⁹; hệ số 10⁹ dùng cho chiều đổi ngược lại.",
+      "B": "Micro là 10⁻⁶ và nano là 10⁻⁹, chênh nhau ba bậc thập phân, không phải hai.",
+      "D": "Ångström là 10⁻¹⁰ m, còn micromét là 10⁻⁶ m; hai đơn vị không bằng nhau."
+    }
   },
   {
     "id": "hoa-vo-co-031",
@@ -837,7 +977,12 @@
     "correctKey": "A",
     "explanation": "1 g = 1000 mg, nên 250 mg = 250/1000 g = 0,250 g.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "0,025 g tương ứng 25 mg, lệch một bậc thập phân so với đề.",
+      "C": "Giữ nguyên trị số khi đổi mg sang g làm khối lượng tăng 1000 lần.",
+      "D": "2,50 g tương ứng 2500 mg; kiểm tra vị trí dấu phẩy khi chia 1000."
+    }
   },
   {
     "id": "hoa-vo-co-032",
@@ -864,7 +1009,12 @@
     "correctKey": "A",
     "explanation": "1 mL = 1 cm³ = 10⁻⁶ m³. Do đó 500 mL = 500 × 10⁻⁶ m³.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "Giá trị này tương ứng 50 L, không phải vài trăm mililít.",
+      "C": "Giá trị này tương ứng 5 L. Hãy đổi 500 mL sang lít trước khi đổi sang m³.",
+      "D": "Giá trị này tương ứng 500 L; 500 mL nhỏ hơn 500 L một nghìn lần."
+    }
   },
   {
     "id": "hoa-vo-co-033",
@@ -891,7 +1041,12 @@
     "correctKey": "C",
     "explanation": "310 − 273,15 = 36,85 °C, xấp xỉ 37 °C.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "27 °C gần với 300 K, không phải 310 K.",
+      "B": "Đổi từ kelvin sang Celsius phải trừ độ lệch 273,15, không cộng.",
+      "D": "310 K lớn hơn 273,15 K nên nhiệt độ Celsius phải dương."
+    }
   },
   {
     "id": "hoa-vo-co-034",
@@ -918,7 +1073,12 @@
     "correctKey": "D",
     "explanation": "Z = 11 cho 11 proton; A − Z = 23 − 11 = 12 neutron. Nguyên tử trung hòa có 11 electron.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "23 là số khối, gồm cả proton lẫn neutron, không phải riêng số neutron.",
+      "B": "Số proton lấy từ chỉ số Z, không lấy từ số khối A.",
+      "C": "Chỉ số dưới của ký hiệu là Z; không hoán đổi số proton với số neutron."
+    }
   },
   {
     "id": "hoa-vo-co-035",
@@ -945,7 +1105,12 @@
     "correctKey": "A",
     "explanation": "Z = 13, neutron = 27 − 13 = 14. Ion Al³⁺ mất 3 electron so với nguyên tử trung hòa nên còn 10 electron.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "Điện tích ion làm đổi số electron, không làm đổi số neutron. Hai số này đang bị đảo.",
+      "C": "13 electron là của Al trung hòa; ion 3+ đã mất ba electron.",
+      "D": "Số proton vẫn bằng Z khi nguyên tử tạo ion; không trừ điện tích khỏi số proton."
+    }
   },
   {
     "id": "hoa-vo-co-036",
@@ -972,7 +1137,12 @@
     "correctKey": "B",
     "explanation": "Ion 2− có nhiều hơn nguyên tử trung hòa 2 electron, nên Z = 18 − 2 = 16. A = Z + số neutron = 16 + 16 = 32.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Nếu Z = 14, ion 2− chỉ có 16 electron.",
+      "C": "Khi A = 34 và Z = 16, số neutron là 18, khác dữ kiện 16.",
+      "D": "Nếu Z = 18, ion 2− có 20 electron, không phải 18."
+    }
   },
   {
     "id": "hoa-vo-co-037",
@@ -999,7 +1169,12 @@
     "correctKey": "D",
     "explanation": "Hai đồng vị cùng Z = 17 nhưng số khối A khác nhau: 35 và 37.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Na và Mg có số hiệu nguyên tử khác nhau nên không thể là đồng vị của nhau.",
+      "B": "Ar và Ca cùng số khối nhưng khác số hiệu nguyên tử.",
+      "C": "C và N đều có số khối 14 ở đây, nhưng số proton khác nhau."
+    }
   },
   {
     "id": "hoa-vo-co-038",
@@ -1026,7 +1201,12 @@
     "correctKey": "C",
     "explanation": "Lấy trung bình có trọng số theo độ phổ biến: 10 × 0,20 + 11 × 0,80 = 10,8.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Có 20% đồng vị nhẹ nên giá trị trung bình phải nhỏ hơn 11,0.",
+      "B": "Đồng vị nặng chiếm đa số nên giá trị trung bình không thể bằng 10,0.",
+      "D": "10,2 là kết quả khi gán 20% cho đồng vị nặng thay vì 80%."
+    }
   },
   {
     "id": "hoa-vo-co-039",
@@ -1053,7 +1233,12 @@
     "correctKey": "B",
     "explanation": "Gọi x là phần đồng vị ⁶⁵X: 63(1 − x) + 65x = 63,6, nên x = 0,30.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Nếu đồng vị nặng chiếm 20% thì nguyên tử khối trung bình chỉ là 63,4.",
+      "C": "Nếu đồng vị nặng chiếm 40% thì trung bình là 63,8.",
+      "D": "Nếu đồng vị nặng chiếm 70% thì trung bình lên đến 64,4."
+    }
   },
   {
     "id": "hoa-vo-co-040",
@@ -1080,7 +1265,12 @@
     "correctKey": "B",
     "explanation": "Số mol n = m/M = 9,0/18,0 = 0,50 mol.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "0,25 mol nước chỉ có khối lượng 4,5 g.",
+      "C": "2,0 mol nước có khối lượng 36,0 g; 9,0 g còn nhỏ hơn khối lượng của một mol.",
+      "D": "Tích 9,0 × 18,0 không cho số mol; phải dùng khối lượng chia khối lượng mol."
+    }
   },
   {
     "id": "hoa-vo-co-041",
@@ -1107,7 +1297,12 @@
     "correctKey": "C",
     "explanation": "Số phân tử bằng n × Nₐ = 0,25 × 6,022 × 10²³ ≈ 1,506 × 10²³. Nếu giữ hai chữ số có nghĩa thì ghi 1,5 × 10²³.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Đây là số phân tử trong một mol; bài chỉ cho một phần tư mol.",
+      "B": "Giá trị này tương ứng khoảng nửa mol, không phải 0,25 mol.",
+      "D": "Giá trị này tương ứng khoảng bốn mol; kiểm tra xem đã nhân hay chia cho 0,25."
+    }
   },
   {
     "id": "hoa-vo-co-042",
@@ -1134,7 +1329,12 @@
     "correctKey": "B",
     "explanation": "Số mol Na⁺ = (1,2044 × 10²⁴)/(6,022 × 10²³) = 2,00 mol. Mỗi đơn vị công thức Na₂SO₄ chứa hai Na⁺, nên có 1,00 mol Na₂SO₄, khối lượng 142 g.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "71 g là nửa mol Na₂SO₄, chỉ cho một mol ion Na⁺.",
+      "C": "284 g là hai mol Na₂SO₄; mỗi đơn vị công thức chứa hai Na⁺ nên số ion bị tính gấp đôi.",
+      "D": "568 g là bốn mol Na₂SO₄, tương ứng tám mol Na⁺; không được nhân số mol ion với 2 để tìm số mol muối."
+    }
   },
   {
     "id": "hoa-vo-co-043",
@@ -1161,7 +1361,12 @@
     "correctKey": "B",
     "explanation": "Theo định luật bảo toàn khối lượng, m(CaO) + m(CO₂) = m(CaCO₃) = 10,0 g. CO₂ không thoát khỏi bình kín.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "CO₂ là sản phẩm nhưng vẫn nằm trong bình kín nên phải tính vào tổng khối lượng.",
+      "C": "Số chất tạo thành không làm thay đổi tổng khối lượng của hệ kín.",
+      "D": "Bảo toàn khối lượng áp dụng mà không cần biết thể tích bình."
+    }
   },
   {
     "id": "hoa-vo-co-044",
@@ -1188,7 +1393,12 @@
     "correctKey": "C",
     "explanation": "Tỉ lệ khối lượng Y:X là 60:40, nên m(Y) = 12,0 × 60/40 = 18,0 g.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Y chiếm phần khối lượng lớn hơn X, nên không thể có ít hơn 12,0 g Y trong mẫu này.",
+      "B": "Hai khối lượng chỉ bằng nhau nếu tỉ lệ khối lượng X:Y là 1:1.",
+      "D": "30,0 g là khối lượng toàn mẫu khi X chiếm 40%, không phải riêng khối lượng Y."
+    }
   },
   {
     "id": "hoa-vo-co-045",
@@ -1215,12 +1425,17 @@
     "correctKey": "C",
     "explanation": "Khi giữ nguyên khối lượng X, hai khối lượng oxygen có tỉ lệ 0,50:1,00 = 1:2, là tỉ lệ số nguyên nhỏ.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Cùng khối lượng X mà kết hợp với hai lượng oxygen khác nhau thì tỉ lệ thành phần hai mẫu khác nhau.",
+      "B": "Dữ liệu đang so sánh thành phần của hai hợp chất chứ không cho thấy một phản ứng mất khối lượng.",
+      "D": "Lượng oxygen trên cùng khối lượng X không đủ để suy ra tỉ lệ phân tử khối của hai hợp chất."
+    }
   },
   {
     "id": "hoa-vo-co-046",
     "sourceNumber": 46,
-    "prompt": "Ở điều kiện tiêu chuẩn, thể tích gần đúng của 0,50 mol khí lý tưởng là:",
+    "prompt": "Ở 0 °C và 1 atm, thể tích gần đúng của 0,50 mol khí lý tưởng là bao nhiêu?",
     "options": [
       {
         "key": "A",
@@ -1242,7 +1457,12 @@
     "correctKey": "B",
     "explanation": "Đề dùng quy ước 0 °C, 1 atm nên Vₘ ≈ 22,4 L/mol và V ≈ 0,50 × 22,4 = 11,2 L. Nếu dùng 0 °C, 1 bar thì V ≈ 11,36 L.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "5,60 L tương ứng khoảng 0,25 mol ở 0 °C và 1 atm.",
+      "C": "22,4 L là thể tích mol ở điều kiện đã cho, trong khi bài chỉ có 0,50 mol.",
+      "D": "44,8 L tương ứng khoảng hai mol; không được chia thể tích mol cho 0,50 để tính thể tích mẫu."
+    }
   },
   {
     "id": "hoa-vo-co-047",
@@ -1269,7 +1489,12 @@
     "correctKey": "B",
     "explanation": "Ở nhiệt độ không đổi, P₁V₁ = P₂V₂. Suy ra V₂ = 1,0 × 2,0/2,5 = 0,80 L.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Kiểm tra tích PV: 2,5 × 0,50 không bằng tích ban đầu 1,0 × 2,0.",
+      "C": "Nén đẳng nhiệt làm thể tích giảm; 2,5 L lớn hơn thể tích ban đầu.",
+      "D": "Khi áp suất tăng ở nhiệt độ không đổi, không được nhân thể tích với tỉ số áp suất mới trên áp suất cũ."
+    }
   },
   {
     "id": "hoa-vo-co-048",
@@ -1296,7 +1521,12 @@
     "correctKey": "C",
     "explanation": "Thể tích và lượng khí không đổi nên P/T không đổi, với T tính bằng K. P₂ = 1,00 × 400,15/300,15 ≈ 1,33 atm.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Trong bình cứng, đun nóng khí lý tưởng phải làm áp suất tăng.",
+      "B": "Ở thể tích và lượng khí không đổi, áp suất chỉ không đổi nếu nhiệt độ không đổi.",
+      "D": "Tỉ số 127/27 dùng nhiệt độ Celsius; định luật khí yêu cầu nhiệt độ tuyệt đối tính bằng kelvin."
+    }
   },
   {
     "id": "hoa-vo-co-049",
@@ -1321,9 +1551,14 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Mỗi nguyên tử Ca nhường 2 electron để tạo Ca²⁺. Đương lượng gam = 40/2 = 20 g/đương lượng.",
+    "explanation": "Ca → Ca²⁺ nhường 2 e⁻, nên đương lượng gam = 40/2 = 20 g/đương lượng.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Chia khối lượng mol cho 4, trong khi Ca nhường 2 electron.",
+      "C": "Dùng nguyên khối lượng mol mà không chia cho số electron trao đổi.",
+      "D": "Nhân khối lượng mol với 2 thay vì chia cho 2."
+    }
   },
   {
     "id": "hoa-vo-co-050",
@@ -1348,9 +1583,14 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Một mol H₂SO₄ trao đổi hai mol H⁺ trong phản ứng này. Đương lượng gam = 98/2 = 49 g/đương lượng.",
+    "explanation": "Trong phản ứng trung hòa đã cho, mỗi mol H₂SO₄ trao đổi 2 mol H⁺; đương lượng gam = 98/2 = 49 g/đương lượng.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Chia khối lượng mol cho 4, không phù hợp số H⁺ trao đổi.",
+      "C": "Dùng nguyên khối lượng mol như thể mỗi mol chỉ trao đổi một H⁺.",
+      "D": "Nhân khối lượng mol với 2 thay vì chia cho số H⁺ trao đổi."
+    }
   },
   {
     "id": "hoa-vo-co-051",
@@ -1375,9 +1615,14 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Tại điểm tương đương, N(axit) × V(axit) = N(bazơ) × V(bazơ). V(NaOH) = 0,100 × 25,0/0,200 = 12,5 mL. Không nhân thêm 2 vì đề cho nồng độ đương lượng.",
+    "explanation": "Tại điểm tương đương dùng N₁V₁=N₂V₂; V(NaOH)=0,100×25,0/0,200=12,5 mL. N đã là nồng độ đương lượng.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Tính thể tích bằng một nửa giá trị theo quan hệ đương lượng.",
+      "C": "Bỏ qua chênh lệch nồng độ đương lượng giữa hai dung dịch.",
+      "D": "Dùng kết quả gấp đôi thể tích cần thiết."
+    }
   },
   {
     "id": "hoa-vo-co-052",
@@ -1402,9 +1647,14 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Sản phẩm còn HPO₄²⁻, nghĩa là mỗi H₃PO₄ đã trao hai H⁺. Đương lượng gam = 98/2 = 49 g/đương lượng.",
+    "explanation": "Sản phẩm K₂HPO₄ cho thấy mỗi mol H₃PO₄ chuyển hai H⁺; đương lượng gam = 98/2 = 49 g/đương lượng.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "20 không bằng khối lượng mol chia cho hai H⁺ trao đổi.",
+      "C": "98 là khối lượng mol, chưa chia cho số H⁺ đã phản ứng.",
+      "D": "Không có căn cứ để chọn đồng thời hai giá trị; phản ứng xác định số H⁺ trao đổi."
+    }
   },
   {
     "id": "hoa-vo-co-053",
@@ -1429,9 +1679,14 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "H₃PO₄ chuyển thành HPO₄²⁻, trao hai H⁺. Đương lượng gam = 98/2 = 49 g/đương lượng, tính từ phản ứng chứ không dựa vào lựa chọn đã tick trong ảnh.",
+    "explanation": "Na₂HPO₄ là sản phẩm; mỗi mol H₃PO₄ nhường hai H⁺ nên đương lượng gam là 98/2 = 49 g/đương lượng.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "20 không tương ứng phép tính từ khối lượng mol và hai H⁺ trao đổi.",
+      "B": "98 là khối lượng mol, không phải đương lượng gam trong phản ứng này.",
+      "D": "Phản ứng đã cho xác định một số H⁺ trao đổi, không phải hai giá trị thay thế."
+    }
   },
   {
     "id": "hoa-vo-co-054",
@@ -1456,9 +1711,14 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "NaOH có đương lượng gam 40 g vì mỗi mol cho 1 mol OH⁻. Khối lượng = N × V(L) × 40 = 0,1 × 0,400 × 40 = 1,6 g.",
+    "explanation": "NaOH có đương lượng gam 40 g/đương lượng; m=0,1×0,400×40=1,6 g.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Tương ứng khối lượng thấp hơn bốn lần do đổi thể tích/nồng độ không đúng.",
+      "C": "Gấp đôi khối lượng tính từ số đương lượng của dung dịch.",
+      "D": "Thấp hơn kết quả bốn lần; không khớp N×V×đương lượng gam."
+    }
   },
   {
     "id": "hoa-vo-co-055",
@@ -1483,9 +1743,14 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Với đương lượng gam NaOH là 40 g/đương lượng, khối lượng = N × V(L) × 40 = 0,1 × 0,200 × 40 = 0,8 g.",
+    "explanation": "m=0,1×0,200×40=0,8 g, vì đương lượng gam NaOH là 40 g/đương lượng.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "Tương ứng khối lượng bằng một nửa lượng cần pha.",
+      "C": "Gấp đôi lượng tính từ nồng độ và thể tích đã cho.",
+      "D": "Chỉ bằng một phần tư lượng cần pha."
+    }
   },
   {
     "id": "hoa-vo-co-056",
@@ -1510,9 +1775,14 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Đáp án: Do sự xen phủ các orbital của phối tử và iontrung tâm",
+    "explanation": "Theo VB, liên kết phối tử–ion trung tâm được mô tả bằng sự xen phủ orbital của phối tử với orbital thích hợp của ion trung tâm.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Sai vì B mô tả được liên kết theo VB.",
+      "C": "Chỉ gọi lực hút tĩnh điện không nêu cơ chế xen phủ orbital của VB.",
+      "D": "Cầu nội và cầu ngoại không phải hai orbital tham gia tạo liên kết."
+    }
   },
   {
     "id": "hoa-vo-co-057",
@@ -1537,9 +1807,14 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Bước điện ly ngoài cầu tạo [Ag(NH₃)₂]⁺ và OH⁻; ion phức có thể phân ly thuận nghịch thành Ag⁺ và NH₃.",
+    "explanation": "Trong cách viết điện ly này, chất phân ly ngoài cầu thành [Ag(NH₃)₂]⁺ và OH⁻ theo chiều thuận; ion phức phân ly thuận nghịch thành Ag⁺ và NH₃.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Có các quá trình điện ly được mô tả nên không thể kết luận tất cả phương án đều sai.",
+      "B": "Đếm thừa một quá trình điện ly mạnh và một quá trình yếu.",
+      "C": "Đếm thừa một quá trình điện ly yếu."
+    }
   },
   {
     "id": "hoa-vo-co-058",
@@ -1564,9 +1839,14 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "NH₃ trung hòa; phức [Ag(NH₃)₂]⁺ mang điện tích +1 nên ion trung tâm là Ag⁺.",
+    "explanation": "NH₃ là phối tử trung hòa; vì phức trong ngoặc vuông mang điện tích +1 nên Ag có số oxi hóa +1.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Đây là ion phức hoàn chỉnh, không phải riêng ion trung tâm.",
+      "B": "Ag trung tâm trong phức là ion mang điện tích, không phải nguyên tử trung hòa.",
+      "C": "OH⁻ nằm ngoài cầu nội, là ion đối."
+    }
   },
   {
     "id": "hoa-vo-co-059",
@@ -1591,9 +1871,14 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Cầu nội gồm ion Ag⁺ và hai phối tử NH₃ trong ngoặc vuông; OH⁻ ở ngoài cầu.",
+    "explanation": "Cầu nội gồm ion trung tâm và các phối tử trong ngoặc vuông, tức [Ag(NH₃)₂]⁺.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "OH⁻ ở ngoài ngoặc vuông, thuộc cầu ngoại.",
+      "B": "Ag⁺ riêng lẻ không bao gồm các phối tử tạo cầu nội.",
+      "D": "Thiếu điện tích của ion phức; công thức cầu nội phải mang điện tích +1."
+    }
   },
   {
     "id": "hoa-vo-co-060",
@@ -1618,9 +1903,14 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Đáp án: O=C=O",
+    "explanation": "Cấu trúc O=C=O có hai liên kết đôi và điện tích hình thức bằng 0 trên các nguyên tử.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Chỉ có các liên kết đơn, không thỏa mãn cấu trúc Lewis ưu tiên của CO₂.",
+      "C": "Đặt liên kết đơn C–O–O với thứ tự nguyên tử sai cho CO₂.",
+      "D": "Liên kết ba và đơn được đề xuất nhưng không cho cấu trúc Lewis ưu tiên trung hòa."
+    }
   },
   {
     "id": "hoa-vo-co-061",
@@ -1645,9 +1935,14 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Đáp án: +1",
+    "explanation": "Trong NH₄⁺, N có 5 electron hóa trị, không có cặp riêng và có bốn liên kết: điện tích hình thức = 5−4=+1.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Sai dấu khi tính điện tích hình thức của N.",
+      "B": "Bỏ qua một đơn vị điện tích dương trên N.",
+      "D": "Gán toàn bộ điện tích +4 của các liên kết cho N, không theo công thức điện tích hình thức."
+    }
   },
   {
     "id": "hoa-vo-co-062",
@@ -1672,9 +1967,14 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Đáp án: Có điện tích hình thức nhỏ và ưu tiên điện tích âm trên O",
+    "explanation": "Cấu trúc Lewis ưu tiên giảm điện tích hình thức và đặt điện tích âm trên nguyên tử O có độ âm điện cao.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Tổng điện tích hình thức phải phù hợp điện tích tổng của phân tử, không được tối đa hóa tùy ý.",
+      "B": "Ưu tiên điện tích âm trên nguyên tử kém âm điện trái với quy tắc độ âm điện.",
+      "D": "Nhiều điện tích cùng dấu thường làm cấu trúc kém ưu tiên."
+    }
   },
   {
     "id": "hoa-vo-co-063",
@@ -1699,9 +1999,14 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Đáp án: Một σ và một π",
+    "explanation": "Liên kết đôi gồm một liên kết σ và một liên kết π.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Hai σ không mô tả thành phần π của liên kết đôi.",
+      "C": "Hai π bỏ thiếu liên kết σ cần có.",
+      "D": "Mô tả này nhầm liên kết đôi cộng hóa trị với phối trí/ion."
+    }
   },
   {
     "id": "hoa-vo-co-064",
@@ -1726,9 +2031,14 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Đáp án: 5σ,1π",
+    "explanation": "C₂H₄ có bốn liên kết C–H σ, một liên kết C–C σ và một liên kết π: tổng 5σ, 1π.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Đếm thừa một π và thiếu một σ.",
+      "B": "Bỏ qua liên kết π của liên kết đôi C=C.",
+      "D": "Đếm thừa một liên kết σ."
+    }
   },
   {
     "id": "hoa-vo-co-065",
@@ -1753,9 +2063,14 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Đáp án: Không phân biệt được với liên kết cộng hóa trị khác",
+    "explanation": "Sau khi hình thành, liên kết phối trí là liên kết cộng hóa trị và không còn phân biệt về bản chất với liên kết cộng hóa trị khác trong mô hình này.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Không có quy tắc tổng quát rằng liên kết phối trí luôn yếu hơn.",
+      "B": "Cặp electron liên kết không còn hoàn toàn thuộc riêng nguyên tử cho.",
+      "D": "Liên kết phối trí vẫn góp phần vào liên kết giữa các nguyên tử."
+    }
   },
   {
     "id": "hoa-vo-co-066",
@@ -1780,9 +2095,14 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Đáp án: sp",
+    "explanation": "Trong CO₂, C có hai miền liên kết và không có cặp electron riêng; hình học thẳng tương ứng lai hóa sp.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "sp² thường ứng với ba miền electron quanh nguyên tử trung tâm.",
+      "C": "sp³ thường ứng với bốn miền electron.",
+      "D": "sp³d không phù hợp với hai miền liên kết của C trong CO₂."
+    }
   },
   {
     "id": "hoa-vo-co-067",
@@ -1807,9 +2127,14 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Đáp án: sp², tam giác phẳng",
+    "explanation": "B trong BF₃ tạo ba liên kết và không có cặp electron riêng; mô hình VB cho sp² và hình học tam giác phẳng.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "sp và hình học thẳng ứng với hai miền electron, không phải ba liên kết B–F.",
+      "C": "sp³/chóp tam giác đòi hỏi bốn miền electron gồm một cặp riêng.",
+      "D": "Tứ diện cũng đòi hỏi bốn miền electron quanh B."
+    }
   },
   {
     "id": "hoa-vo-co-068",
@@ -1834,9 +2159,14 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Đáp án: sp³d², bát diện",
+    "explanation": "Theo VB cổ điển, sáu liên kết S–F trong SF₆ được mô tả bằng sp³d², tạo hình bát diện.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Bốn miền electron và hình tứ diện không đáp ứng sáu liên kết S–F.",
+      "B": "sp³d tương ứng mô hình năm miền electron, thường cho lưỡng tháp tam giác.",
+      "C": "sp²/tam giác phẳng chỉ mô tả ba miền electron."
+    }
   },
   {
     "id": "hoa-vo-co-069",
@@ -1861,9 +2191,14 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Đáp án: Tam giác phẳng",
+    "explanation": "BF₃ có ba miền liên kết quanh B và không có cặp riêng; các miền phân bố tam giác phẳng.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Chóp tam giác cần một cặp electron riêng cùng ba liên kết.",
+      "C": "Tứ diện cần bốn miền electron quanh nguyên tử trung tâm.",
+      "D": "Gấp khúc thường gắn với hai liên kết và cặp electron riêng."
+    }
   },
   {
     "id": "hoa-vo-co-070",
@@ -1888,9 +2223,14 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Đáp án: Gấp khúc",
+    "explanation": "O trong H₂O có hai liên kết O–H và hai cặp electron riêng; hình dạng phân tử là gấp khúc.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Thẳng không phù hợp với hai cặp electron riêng trên O.",
+      "B": "Tam giác phẳng cần ba nguyên tử liên kết quanh trung tâm.",
+      "D": "Tứ diện mô tả phân bố bốn miền electron, không phải hình dạng phân tử H₂O."
+    }
   },
   {
     "id": "hoa-vo-co-071",
@@ -1915,9 +2255,14 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Đáp án: Thẳng",
+    "explanation": "I₃⁻ có năm miền electron quanh I trung tâm (2 liên kết, 3 cặp riêng); ba cặp riêng chiếm vị trí xích đạo nên hai I đầu mút thẳng hàng.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Gấp khúc không phù hợp với sự sắp xếp hai liên kết đối nhau trong cấu trúc này.",
+      "C": "Chữ T thường ứng với ba liên kết và hai cặp riêng quanh trung tâm.",
+      "D": "Tam giác phẳng không phản ánh cấu trúc hai liên kết và ba cặp riêng."
+    }
   },
   {
     "id": "hoa-vo-co-072",
@@ -1942,9 +2287,14 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Đáp án: Hai nguyên tử có độ âm điện bằng nhau",
+    "explanation": "Hai nguyên tử H giống nhau có độ âm điện bằng nhau nên liên kết H–H không phân cực.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "H₂ vẫn có electron; liên kết cộng hóa trị hình thành từ cặp electron dùng chung.",
+      "C": "Phân tử H₂ gồm hai nguyên tử nên không thể có cấu trúc gấp khúc.",
+      "D": "H₂ có liên kết cộng hóa trị, không phải liên kết ion."
+    }
   },
   {
     "id": "hoa-vo-co-073",
@@ -1969,9 +2319,14 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Đáp án: H₂O gấp khúc nên moment không triệt tiêu",
+    "explanation": "H₂O có cấu trúc gấp khúc nên các moment liên kết O–H không triệt tiêu; CO₂ thẳng, hai moment C=O triệt tiêu nhau.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Sai: liên kết O–H là liên kết phân cực.",
+      "B": "Sai: số nguyên tử không tự quyết định độ phân cực; hình học và tổng vector moment liên kết mới quan trọng.",
+      "D": "Sai: nguyên tử O có các cặp electron không liên kết."
+    }
   },
   {
     "id": "hoa-vo-co-074",
@@ -1996,9 +2351,14 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Đáp án: Đối xứng bị phá vỡ nên moment không triệt tiêu",
+    "explanation": "Thay một Cl bằng H làm mất tính đối xứng tứ diện của CCl₄, khiến các moment liên kết không còn triệt tiêu.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Sai: sự thay thế không làm C thành ion dương.",
+      "B": "Sai: các liên kết trong CHCl₃ không vì thế trở thành liên kết ion.",
+      "D": "Sai: liên kết C–H và C–Cl không có moment bằng nhau."
+    }
   },
   {
     "id": "hoa-vo-co-075",
@@ -2023,9 +2383,14 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Đáp án: Orbital phản liên kết",
+    "explanation": "Dấu * trong ký hiệu MO biểu thị orbital phản liên kết.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Sai: dấu * không biểu thị spin của electron.",
+      "B": "Sai: dấu * không có nghĩa orbital đang trống.",
+      "D": "Sai: dấu * không chỉ orbital trung tâm."
+    }
   },
   {
     "id": "hoa-vo-co-076",
@@ -2050,9 +2415,14 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Đáp án: 0,5",
+    "explanation": "Bậc liên kết MO = (N liên kết − N phản liên kết)/2; H₂⁺ có một electron ở MO liên kết và không có electron phản liên kết.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Sai: giá trị này tương ứng không có đóng góp ròng từ electron liên kết.",
+      "C": "Sai: giá trị này lớn hơn kết quả từ một electron liên kết.",
+      "D": "Sai: giá trị này không phù hợp với công thức bậc liên kết cho cấu hình đã nêu."
+    }
   },
   {
     "id": "hoa-vo-co-077",
@@ -2077,9 +2447,14 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Đáp án: Giảm 2→1,5",
+    "explanation": "Electron thêm vào O₂⁻ điền vào MO phản liên kết π*, làm bậc liên kết giảm từ 2 xuống 1,5.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Sai: thêm electron vào MO phản liên kết không làm bậc liên kết tăng.",
+      "C": "Sai: mức giảm này quá lớn; chỉ thêm một electron vào MO phản liên kết.",
+      "D": "Sai: electron thêm vào làm thay đổi hiệu số electron liên kết và phản liên kết."
+    }
   },
   {
     "id": "hoa-vo-co-078",
@@ -2104,9 +2479,14 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Theo mô hình kích thích dùng trong bài, Cl có thể có 3, 5 hoặc 7 electron độc thân, tương ứng các hóa trị spin được liệt kê.",
+    "explanation": "Theo mô hình kích thích hóa trị thường dùng trong bài, Cl có thể có 3, 5 hoặc 7 electron độc thân ở các trạng thái kích thích được xét.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Sai: tập giá trị này đưa vào 1 và loại 5, 7; không khớp các trạng thái kích thích được xét.",
+      "B": "Sai: tập này bỏ sót các giá trị hóa trị spin có thể có trong mô hình của bài.",
+      "D": "Sai: tập này gồm các giá trị chẵn không phù hợp với các số electron độc thân dự kiến."
+    }
   },
   {
     "id": "hoa-vo-co-079",
@@ -2131,9 +2511,14 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Đáp án: Phân tử CO₂ có hình dạng phân tử giống SO₂ do C và S đều lai hóa sp³.",
+    "explanation": "CO₂ có dạng thẳng, còn SO₂ có dạng gấp khúc; vì vậy phát biểu chúng giống hình dạng và đều có lai hóa sp³ là sai.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Sai: đây là mô tả khái quát về lai hóa trong mô hình VB đang học.",
+      "B": "Sai: xen phủ đủ lớn là điều kiện thuận lợi để tạo liên kết bền.",
+      "C": "Sai: các orbital tham gia lai hóa thường cần có năng lượng xấp xỉ nhau."
+    }
   },
   {
     "id": "hoa-vo-co-080",
@@ -2158,9 +2543,14 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "F₂ có 8 electron hóa trị liên kết và 6 electron phản liên kết, bậc liên kết (8 − 6)/2 = 1. Mọi electron đều ghép đôi nên F₂ nghịch từ.",
+    "explanation": "F₂ có bậc liên kết (8 − 6)/2 = 1; mọi electron đều ghép đôi nên phân tử nghịch từ.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "Sai: mô tả từ tính và bậc liên kết không phù hợp với cấu hình electron của F₂.",
+      "C": "Sai: F₂ không có electron độc thân và bậc liên kết không bằng giá trị nêu.",
+      "D": "Sai: cấu hình nêu electron độc thân và tính thuận từ, trái với F₂."
+    }
   },
   {
     "id": "hoa-vo-co-081",
@@ -2185,9 +2575,14 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Đáp án: Gấp khúc",
+    "explanation": "AX₂E₁ có ba miền electron quanh nguyên tử trung tâm; khi xét vị trí nguyên tử, hình học phân tử là gấp khúc.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Sai: tứ diện mô tả cách sắp xếp bốn miền electron, không phải hình phân tử AX₂E₁.",
+      "B": "Sai: hai nguyên tử X không nằm trên một đường thẳng khi có một cặp electron tự do ở trung tâm.",
+      "C": "Sai: tam giác đều không phải hình học phân tử của AX₂E₁."
+    }
   },
   {
     "id": "hoa-vo-co-082",
@@ -2212,9 +2607,14 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Đáp án: Chỉ có CO₂ ít tan trong nước",
+    "explanation": "Độ phân cực và độ tan là hai thuộc tính khác nhau: NH₃ và HCl đều phân cực và tan tốt trong nước; CO₂ có phân tử không phân cực và độ tan thấp hơn nhiều.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Sai: NH₃ phân cực mạnh và tan tốt; CO₂ cũng không được mô tả là phân cực mạnh.",
+      "C": "Sai: NH₃ là phân tử phân cực, dù mệnh đề về độ tan của CO₂ gần với xu hướng định tính.",
+      "D": "Sai: CO₂ có moment lưỡng cực tổng bằng không do cấu trúc thẳng đối xứng."
+    }
   },
   {
     "id": "hoa-vo-co-083",
@@ -2239,9 +2639,14 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Đáp án: Cộng hóa trị",
+    "explanation": "Nhóm acetyl của aspirin tạo liên kết cộng hóa trị với gốc serin tại vị trí hoạt động của cyclooxygenase.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Sai: loại này không xác định được loại liên kết hình thành.",
+      "B": "Sai: mô tả ion không phù hợp với sự acetyl hóa gốc serin.",
+      "C": "Sai: liên kết kim loại không phải loại liên kết trong phản ứng acetyl hóa này."
+    }
   },
   {
     "id": "hoa-vo-co-084",
@@ -2265,10 +2670,15 @@
         "text": "22"
       }
     ],
-    "correctKey": "B",
-    "explanation": "Đáp án: 12",
+    "correctKey": "C",
+    "explanation": "Tổng electron hóa trị để lập công thức Lewis của CO₂ là 4 từ C cộng 2×6 từ O, bằng 16.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Sai: giá trị này thiếu electron hóa trị của các nguyên tử trong CO₂.",
+      "B": "Sai: giá trị này chưa tính đủ electron hóa trị của hai nguyên tử O.",
+      "D": "Sai: giá trị này lớn hơn tổng electron hóa trị thực của công thức trung hòa CO₂."
+    }
   },
   {
     "id": "hoa-vo-co-085",
@@ -2293,9 +2703,14 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Đáp án: 8",
+    "explanation": "NH₄⁺ có 5 electron hóa trị từ N, 4 từ H và mất 1 electron do điện tích dương: tổng cộng 8.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Sai: giá trị này chưa tính đủ electron hóa trị từ bốn nguyên tử H.",
+      "C": "Sai: giá trị này không trừ electron tương ứng với điện tích +1.",
+      "D": "Sai: giá trị này tính thừa electron so với tổng sau khi xét điện tích ion."
+    }
   },
   {
     "id": "hoa-vo-co-086",
@@ -2320,9 +2735,14 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Đáp án: Ba liên kết tương đương, bậc trung bình ≈1,33",
+    "explanation": "Ba cấu trúc cộng hưởng tương đương làm ba liên kết C–O trong CO₃²⁻ tương đương; bậc liên kết trung bình là 4/3 ≈ 1,33.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Sai: cách biểu diễn một liên kết đôi cố định và hai liên kết đơn không thể hiện sự tương đương do cộng hưởng.",
+      "B": "Sai: ba liên kết đơn riêng lẻ không thể hiện phần đóng góp liên kết π được delocalize.",
+      "D": "Sai: ba liên kết đôi sẽ cho tổng electron/liên kết không phù hợp với ion CO₃²⁻."
+    }
   },
   {
     "id": "hoa-vo-co-087",
@@ -2347,9 +2767,14 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Đáp án: Xen phủ hai orbital 1s và dùng chung một cặp electron",
+    "explanation": "Liên kết H–H hình thành nhờ xen phủ trục của hai orbital 1s và dùng chung một cặp electron.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Sai: liên kết cộng hóa trị không hình thành do chuyển hoàn toàn electron.",
+      "C": "Sai: nguyên tử H không có orbital p chiếm electron để tạo kiểu xen phủ bên này.",
+      "D": "Sai: H₂ không được tạo từ hai ion trái dấu."
+    }
   },
   {
     "id": "hoa-vo-co-088",
@@ -2374,9 +2799,14 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Đáp án: N cho cặp electron riêng vào H⁺",
+    "explanation": "Trong phản ứng tạo NH₄⁺, N dùng cặp electron tự do để tạo liên kết mới với proton H⁺.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Sai: H⁺ không có electron để cho.",
+      "C": "Sai: H⁺ không đóng góp một electron vào liên kết mới.",
+      "D": "Sai: phản ứng tạo liên kết N–H mới, không biến một liên kết N–H cũ thành liên kết ion."
+    }
   },
   {
     "id": "hoa-vo-co-089",
@@ -2401,9 +2831,14 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Đáp án: Quay quanh C=C làm mất xen phủ bên tạo π",
+    "explanation": "Quay quanh liên kết C=C sẽ làm mất xen phủ bên của các orbital p tạo liên kết π; quay quanh liên kết đơn C–C không phá vỡ liên kết π.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Sai: liên kết σ không phải lúc nào cũng yếu hơn liên kết π; lý do cản trở quay là phải phá xen phủ π.",
+      "C": "Sai: liên kết đơn C–C vẫn có electron liên kết.",
+      "D": "Sai: liên kết đôi gồm một liên kết σ và một liên kết π."
+    }
   },
   {
     "id": "hoa-vo-co-090",
@@ -2428,9 +2863,14 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Đáp án: sp³",
+    "explanation": "C trong CH₄ tạo bốn miền liên kết tương đương, được mô tả bằng lai hóa sp³ trong mô hình VB phổ thông.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Sai: sp chỉ tạo hai orbital lai hóa, không phù hợp bốn liên kết C–H.",
+      "B": "Sai: sp² tạo ba orbital lai hóa, không phù hợp cấu trúc CH₄.",
+      "D": "Sai: mô hình sp³d có thêm orbital d và không cần thiết để mô tả CH₄."
+    }
   },
   {
     "id": "hoa-vo-co-091",
@@ -2455,9 +2895,14 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Đáp án: Hai sp và hai p chưa lai hóa",
+    "explanation": "Mỗi C trong C₂H₂ dùng hai orbital sp cho các liên kết σ; hai orbital p còn lại chưa lai hóa tạo các liên kết π.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Sai: mỗi C không có bốn orbital sp³ trong phân tử acetylene.",
+      "B": "Sai: mô tả sp² chỉ để lại một orbital p chưa lai hóa trên mỗi C.",
+      "D": "Sai: mô tả này không biểu diễn các orbital lai hóa cần cho liên kết σ của C₂H₂."
+    }
   },
   {
     "id": "hoa-vo-co-092",
@@ -2482,9 +2927,14 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Đáp án: sp³d",
+    "explanation": "Theo mô hình VB cổ điển được nêu trong câu hỏi, PCl₅ được mô tả là lai hóa sp³d.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Sai: sp² chỉ tạo ba orbital lai hóa.",
+      "B": "Sai: sp³ tạo bốn orbital lai hóa.",
+      "D": "Sai: sp³d² thường dùng trong mô hình cổ điển để mô tả sáu miền liên kết."
+    }
   },
   {
     "id": "hoa-vo-co-093",
@@ -2509,9 +2959,14 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Đáp án: Thẳng",
+    "explanation": "Nguyên tử C trung tâm trong CO₂ có hai miền liên kết và không có cặp electron tự do; phân tử có dạng thẳng.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "Sai: dạng gấp khúc cần một cấu hình miền electron không thẳng quanh nguyên tử trung tâm.",
+      "C": "Sai: CO₂ chỉ có hai nguyên tử O quanh C, không tạo tam giác phẳng.",
+      "D": "Sai: phân tử không có bốn nhóm nguyên tử quanh C để tạo hình tứ diện."
+    }
   },
   {
     "id": "hoa-vo-co-094",
@@ -2536,9 +2991,14 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Đáp án: Chóp tam giác",
+    "explanation": "NH₃ có ba liên kết N–H và một cặp electron tự do; hình học phân tử là chóp tam giác.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Sai: tứ diện là hình học miền electron, bao gồm cả cặp electron tự do.",
+      "C": "Sai: tam giác phẳng không tính đến cặp electron tự do trên N.",
+      "D": "Sai: gấp khúc thường ứng với hai nguyên tử liên kết quanh trung tâm, không phải ba."
+    }
   },
   {
     "id": "hoa-vo-co-095",
@@ -2563,9 +3023,14 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Đáp án: Bập bênh",
+    "explanation": "SF₄ có năm miền electron quanh S, một cặp tự do; hình học phân tử là bập bênh.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Sai: tứ diện tương ứng bốn miền electron.",
+      "B": "Sai: vuông phẳng thường gắn với sáu miền electron và hai cặp tự do.",
+      "D": "Sai: chữ T tương ứng cách sắp xếp khác của năm miền electron, không phải cấu hình AX₄E."
+    }
   },
   {
     "id": "hoa-vo-co-096",
@@ -2590,9 +3055,14 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Đáp án: H-F",
+    "explanation": "Trong các liên kết đã cho, chênh lệch độ âm điện lớn nhất là H–F.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Sai: hai nguyên tử H giống nhau nên liên kết không phân cực.",
+      "B": "Sai: chênh lệch độ âm điện C–H nhỏ hơn H–F.",
+      "C": "Sai: chênh lệch độ âm điện H–Cl nhỏ hơn H–F."
+    }
   },
   {
     "id": "hoa-vo-co-097",
@@ -2617,9 +3087,14 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Đáp án: Hai moment bằng nhau và ngược chiều",
+    "explanation": "Phân tử CO₂ thẳng và đối xứng; hai moment lưỡng cực liên kết C=O có độ lớn bằng nhau, hướng ngược nhau nên tổng moment bằng 0.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Liên kết C=O phân cực do O âm điện hơn C; không thể xem liên kết này là không phân cực.",
+      "C": "Nguyên tử C có electron hóa trị; đây không phải nguyên nhân làm moment liên kết triệt tiêu.",
+      "D": "O âm điện hơn C, không phải kém âm điện hơn."
+    }
   },
   {
     "id": "hoa-vo-co-098",
@@ -2644,9 +3119,14 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Đáp án: CCl₄",
+    "explanation": "CCl₄ có hình tứ diện đối xứng; các moment liên kết C–Cl triệt tiêu theo vector nên moment tổng bằng 0.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "NH₃ có dạng chóp tam giác nên các moment liên kết không triệt tiêu.",
+      "C": "HCl là phân tử hai nguyên tử khác nhau, có moment lưỡng cực khác 0.",
+      "D": "SO₂ có dạng gấp khúc nên các moment liên kết không triệt tiêu."
+    }
   },
   {
     "id": "hoa-vo-co-099",
@@ -2671,9 +3151,14 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Đáp án: Thấp hơn AO ban đầu",
+    "explanation": "MO liên kết có mật độ electron tập trung giữa hai hạt nhân, làm hệ được ổn định nên năng lượng thấp hơn các AO ban đầu.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "MO liên kết không làm hệ kém bền hơn; năng lượng của nó giảm so với AO tạo thành.",
+      "C": "MO liên kết và phản liên kết có tính chất năng lượng đối nghịch, không luôn bằng nhau.",
+      "D": "Năng lượng MO phụ thuộc hệ nguyên tử và không mặc nhiên bằng 0."
+    }
   },
   {
     "id": "hoa-vo-co-100",
@@ -2698,9 +3183,14 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Đáp án: 1",
+    "explanation": "Bậc liên kết bằng (số electron liên kết − số electron phản liên kết)/2; hai electron trong σ1s cho bậc liên kết bằng 1.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Bậc 0 sẽ đòi hỏi số electron liên kết và phản liên kết triệt tiêu nhau.",
+      "C": "Giá trị này lớn hơn kết quả từ hai electron chỉ chiếm MO liên kết σ1s.",
+      "D": "Nửa bậc không phù hợp với hai electron ghép đôi trong σ1s."
+    }
   },
   {
     "id": "hoa-vo-co-101",
@@ -2725,9 +3215,14 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Đáp án: Có hai electron độc thân trong MO π*",
+    "explanation": "MO π* của O₂ có hai electron độc thân theo quy tắc Hund; chúng làm O₂ có tính thuận từ.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Trong O₂ không phải mọi electron đều ghép đôi; còn electron độc thân ở MO π*.",
+      "B": "Từ tính của O₂ được giải thích bằng cấu hình MO, không phải bằng mô tả O–O là ion.",
+      "D": "O₂ có bậc liên kết dương, không phải bằng 0."
+    }
   },
   {
     "id": "hoa-vo-co-102",
@@ -2752,9 +3247,14 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Đáp án: Phát photon",
+    "explanation": "Khi electron chuyển từ mức n=3 xuống n=2, nguyên tử mất năng lượng và phát ra photon.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Hấp thụ photon thường kích thích electron lên mức năng lượng cao hơn.",
+      "C": "Electron vẫn thuộc nguyên tử; chuyển mức không đồng nghĩa giải phóng electron khỏi nguyên tử.",
+      "D": "Chuyển giữa hai mức năng lượng khác nhau có trao đổi năng lượng."
+    }
   },
   {
     "id": "hoa-vo-co-103",
@@ -2779,9 +3279,14 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Đáp án: Balmer",
+    "explanation": "Các vạch của dãy Balmer kết thúc ở n=2; chuyển mức n=4 về n=2 thuộc dãy này.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Dãy Lyman gồm các chuyển mức kết thúc ở n=1.",
+      "C": "Dãy Paschen gồm các chuyển mức kết thúc ở n=3.",
+      "D": "Chuyển mức kết thúc ở n=2 thuộc một dãy phổ xác định."
+    }
   },
   {
     "id": "hoa-vo-co-104",
@@ -2806,9 +3311,14 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Đáp án: 6",
+    "explanation": "Từ bốn mức n=1,2,3,4 có thể tạo các chuyển mức giữa từng cặp mức; số vạch tối đa là 4×3/2 = 6.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Ba là số chuyển mức trực tiếp từ n=4 xuống các mức thấp hơn, chưa tính các mức trung gian.",
+      "B": "Bốn không đếm đủ mọi cặp mức có thể phát xạ.",
+      "C": "Năm không phải số cặp khác nhau trong bốn mức năng lượng."
+    }
   },
   {
     "id": "hoa-vo-co-105",
@@ -2833,9 +3343,14 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Đáp án: d",
+    "explanation": "Số lượng tử phụ l=2 xác định phân lớp d.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Phân lớp s ứng với l=0.",
+      "B": "Phân lớp p ứng với l=1.",
+      "D": "Phân lớp f ứng với l=3."
+    }
   },
   {
     "id": "hoa-vo-co-106",
@@ -2860,9 +3375,14 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Đáp án: một orbital 4d",
+    "explanation": "n=4 và l=2 xác định phân lớp 4d; mₗ=−1 chỉ định một AO trong phân lớp đó.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "4p đòi hỏi l=1, trái với l=2 đã cho.",
+      "C": "3d có l=2 nhưng đòi hỏi n=3, không phải n=4.",
+      "D": "4f đòi hỏi l=3, không phải l=2."
+    }
   },
   {
     "id": "hoa-vo-co-107",
@@ -2887,9 +3407,14 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Đáp án: Cùng orbital, spin ngược",
+    "explanation": "Hai bộ có cùng n, l, m nên cùng AO; spin trái dấu cho phép hai electron cùng tồn tại trong AO đó.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Cùng n, l, m xác định cùng AO, không phải hai AO khác nhau.",
+      "C": "Nguyên lý Pauli chỉ bị vi phạm nếu cả bốn số lượng tử giống nhau; ở đây spin khác nhau.",
+      "D": "Cả hai đều có n=3 và l=1 nên thuộc cùng phân lớp 3p."
+    }
   },
   {
     "id": "hoa-vo-co-108",
@@ -2914,9 +3439,14 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Đáp án: 10",
+    "explanation": "Phân lớp d có năm AO, mỗi AO chứa tối đa hai electron nên tổng tối đa là 10 electron.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Năm là số AO trong phân lớp d, không phải số electron tối đa.",
+      "B": "Sáu không tương ứng với sức chứa của năm AO.",
+      "D": "Mười bốn là sức chứa của phân lớp f, không phải d."
+    }
   },
   {
     "id": "hoa-vo-co-109",
@@ -2941,9 +3471,14 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Đáp án: 18",
+    "explanation": "Một lớp có sức chứa tối đa 2n² electron; với n=3, sức chứa là 18.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Tám là sức chứa tối đa của lớp n=2.",
+      "B": "Chín không bằng 2n² khi n=3.",
+      "D": "Ba mươi hai là sức chứa tối đa của lớp n=4."
+    }
   },
   {
     "id": "hoa-vo-co-110",
@@ -2967,10 +3502,15 @@
         "text": "32"
       }
     ],
-    "correctKey": "B",
-    "explanation": "Đáp án: 16",
+    "correctKey": "C",
+    "explanation": "Các phân lớp 4s, 4p và 4d chứa tối đa lần lượt 2, 6 và 10 electron; tổng cộng là 18 electron.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Chín không phải tổng sức chứa của ba phân lớp đã nêu.",
+      "B": "Mười sáu thấp hơn sức chứa tổng cộng, do tính thiếu electron ở một hay nhiều phân lớp.",
+      "D": "Ba mươi hai là sức chứa của cả lớp n=4, bao gồm thêm 4f; đề chỉ hỏi 4s, 4p, 4d."
+    }
   },
   {
     "id": "hoa-vo-co-111",
@@ -2995,9 +3535,14 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Đáp án: 1s²2s²2p⁶",
+    "explanation": "Na trung hòa có 11 electron; Na⁺ mất một electron ở lớp ngoài cùng, còn cấu hình lõi [Ne].",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Cấu hình này còn electron 3s, tương ứng nguyên tử Na trung hòa chứ không phải Na⁺.",
+      "C": "Cấu hình này đưa electron khỏi 2p nhưng vẫn để electron 3s, không phải quá trình tạo Na⁺.",
+      "D": "Cấu hình này có 12 electron, nhiều hơn số electron của Na⁺."
+    }
   },
   {
     "id": "hoa-vo-co-112",
@@ -3022,9 +3567,14 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Đáp án: [Ar]3d⁶",
+    "explanation": "Fe trung hòa là [Ar]3d⁶4s²; tạo Fe²⁺ thì hai electron 4s bị lấy đi trước, còn [Ar]3d⁶.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Fe²⁺ không giữ hai electron 4s; electron 4s bị lấy đi trước khi ion hóa kim loại chuyển tiếp.",
+      "B": "Cấu hình này có số electron d chưa phù hợp với Fe²⁺ sau khi mất hai electron.",
+      "D": "Cấu hình này thiếu hai electron so với Fe²⁺."
+    }
   },
   {
     "id": "hoa-vo-co-113",
@@ -3048,10 +3598,15 @@
         "text": "Ni"
       }
     ],
-    "correctKey": "A",
-    "explanation": "Đáp án: Mn",
+    "correctKey": "B",
+    "explanation": "Fe trung hòa có [Ar]3d⁶4s²; khi tạo Fe³⁺ mất hai electron 4s rồi một electron 3d, còn [Ar]3d⁵.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Mn trung hòa là [Ar]3d⁵4s²; Mn³⁺ mất hai electron 4s và một electron 3d, nên không còn cấu hình d⁵.",
+      "C": "Co³⁺ không còn cấu hình [Ar]3d⁵ sau khi loại electron khỏi Co trung hòa.",
+      "D": "Ni³⁺ không còn cấu hình [Ar]3d⁵ sau khi loại electron khỏi Ni trung hòa."
+    }
   },
   {
     "id": "hoa-vo-co-114",
@@ -3076,9 +3631,14 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Đáp án: Chu kỳ 3, VIIA",
+    "explanation": "Lớp ngoài 3s²3p⁵ cho biết lớp có n=3 và có bảy electron hóa trị p; nguyên tố thuộc chu kỳ 3, nhóm VIIA (17).",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Chu kỳ 2 không phù hợp với số lượng tử chính n=3 ở lớp ngoài.",
+      "C": "Nhóm VA có năm electron hóa trị, không phải bảy.",
+      "D": "Chu kỳ 5 không phù hợp với lớp ngoài có n=3."
+    }
   },
   {
     "id": "hoa-vo-co-115",
@@ -3103,9 +3663,14 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Đáp án: Chu kỳ 4, VIIB",
+    "explanation": "[Ar]3d⁵4s² có lớp ngoài cùng với n=4 nên thuộc chu kỳ 4; tổng electron d và s hóa trị là 7, ứng với nhóm VIIB theo ký hiệu cũ.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Chu kỳ 3 không phù hợp với electron hóa trị ở 4s.",
+      "C": "Nhóm IIB có cấu hình d đầy thường gặp, không phù hợp với d⁵4s².",
+      "D": "Nhóm VB không khớp tổng số electron d và s hóa trị của cấu hình này."
+    }
   },
   {
     "id": "hoa-vo-co-116",
@@ -3130,9 +3695,14 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Đáp án: VIIIB",
+    "explanation": "Cấu hình 4s²3d⁶ có tổng tám electron ở các phân lớp hóa trị s và d; theo cách phân nhóm cũ của đề, Fe thuộc nhóm VIIIB.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "VIB không khớp tổng electron hóa trị s và d của cấu hình đã cho.",
+      "B": "VIIB tương ứng tổng bảy electron hóa trị s và d.",
+      "D": "IIB thường ứng với phân lớp d đầy, không phải 3d⁶."
+    }
   },
   {
     "id": "hoa-vo-co-117",
@@ -3157,9 +3727,14 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Đáp án: K",
+    "explanation": "Trong cùng nhóm kim loại kiềm, bán kính nguyên tử tăng khi đi xuống do có thêm lớp electron; K nằm dưới Li và Na.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Li ở đầu trên của nhóm nên có ít lớp electron hơn các nguyên tử phía dưới.",
+      "B": "Na nằm giữa Li và K trong nhóm, không phải nguyên tử có bán kính lớn nhất.",
+      "D": "Bán kính không bằng nhau vì các nguyên tử có số lớp electron khác nhau."
+    }
   },
   {
     "id": "hoa-vo-co-118",
@@ -3184,9 +3759,14 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Đáp án: Cl lớn hơn vì electron bị hút mạnh hơn",
+    "explanation": "Na và Cl cùng chu kỳ nhưng điện tích hạt nhân hiệu dụng tăng đáng kể từ Na đến Cl; electron ngoài cùng của Cl bị hút mạnh hơn nên I₁ của Cl lớn hơn.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Na có bán kính lớn hơn nhưng điều đó khiến electron ngoài cùng dễ tách hơn, không làm I₁ lớn hơn Cl.",
+      "C": "Cùng chu kỳ không làm năng lượng ion hóa bằng nhau; I₁ biến thiên theo điện tích hạt nhân hiệu dụng và cấu hình.",
+      "D": "Xu hướng tạo cation không phải lý do để kết luận Na có I₁ cao hơn; electron ngoài cùng của Na dễ tách."
+    }
   },
   {
     "id": "hoa-vo-co-119",
@@ -3211,14 +3791,19 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Đáp án: Kim loại mạnh, dễ nhường electron",
+    "explanation": "Năng lượng ion hóa thấp, bán kính lớn và độ âm điện nhỏ đều cho thấy nguyên tử dễ nhường electron, phù hợp tính kim loại mạnh.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Phi kim mạnh thường có độ âm điện cao và xu hướng nhận electron, trái với các tính chất đã nêu.",
+      "C": "Khí hiếm thường có lớp hóa trị bền và năng lượng ion hóa cao.",
+      "D": "Dễ tạo anion đa điện tích không phù hợp với năng lượng ion hóa thấp và độ âm điện nhỏ."
+    }
   },
   {
     "id": "hoa-vo-co-120",
     "sourceNumber": 120,
-    "prompt": "Mẫu nguyên tử đã giải thích được quang phổ vạch của nguyên tử hydro là:",
+    "prompt": "Mẫu nguyên tử nào đã giải thích được quang phổ vạch của nguyên tử hydro?",
     "options": [
       {
         "key": "A",
@@ -3230,7 +3815,7 @@
       },
       {
         "key": "C",
-        "text": "Mẫu nguyên tử Rurtherford"
+        "text": "Mẫu nguyên tử Rutherford"
       },
       {
         "key": "D",
@@ -3238,9 +3823,14 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Đáp án: Mẫu nguyên tử Bohr",
+    "explanation": "Trong mô hình Bohr, electron hydro chỉ có các mức năng lượng rời rạc; chuyển mức giữa chúng giải thích được các vạch quang phổ của hydro.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Mô hình Thomson không có các mức năng lượng rời rạc để giải thích quang phổ vạch.",
+      "B": "Mô hình Dalton không mô tả cấu trúc electron hay chuyển mức năng lượng.",
+      "C": "Mô hình Rutherford không giải thích được tính ổn định của nguyên tử và các vạch quang phổ."
+    }
   },
   {
     "id": "hoa-vo-co-121",
@@ -3265,9 +3855,14 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Trong mô hình che chắn: Z hiệu dụng của electron 2s trong C là 3,25. E ≈ −13,6 × 3,25²/2² ≈ −35,9 eV.",
+    "explanation": "Theo mô hình che chắn đã nêu, Z hiệu dụng là 3,25; thay vào E ≈ −13,6Z² hiệu dụng/n² cho kết quả gần −35,9 eV.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Không phù hợp với phép tính che chắn cho electron 2s của carbon.",
+      "B": "Giá trị này quá sâu, không tương ứng AO lớp n=2 trong mô hình.",
+      "C": "Đây là giá trị hydrogen-like cho n=2, không tính điện tích hạt nhân hiệu dụng của carbon."
+    }
   },
   {
     "id": "hoa-vo-co-122",
@@ -3292,14 +3887,19 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Đáp án: Thường thì khi từ trên xuống dưới trong một nhóm, năng lượng ion hóa thứ nhất giảm. Nguyên nhân là do khoảng cách từ electron đến hạt nhân tăng dần nên electron dễ dàng được tách ra.",
+    "explanation": "Khi đi xuống một nhóm, electron hóa trị ở lớp xa hơn và bị che chắn nhiều hơn nên lực hút hạt nhân giảm; năng lượng ion hóa thường giảm.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "Nêu xu hướng đúng nhưng viện dẫn độ âm điện tăng là sai; độ âm điện nhìn chung giảm khi đi xuống nhóm.",
+      "C": "Trong cùng chu kỳ, electron cùng lớp che chắn không nhiều; mô tả chúng chắn rất nhiều không giải thích đúng xu hướng.",
+      "D": "Chiều biến thiên được nêu ngược với xu hướng thông thường trong một chu kỳ."
+    }
   },
   {
     "id": "hoa-vo-co-123",
     "sourceNumber": 123,
-    "prompt": "Các nguyên tố d có cấu hình electron (n-1)dˣns² với x có thuộc khoảng [1;10] và n = 3 là do nguyên nhân:",
+    "prompt": "Trong sơ đồ điền electron thường dùng cho nguyên tử trung hòa ở trạng thái cơ bản, phân lớp 4s được điền trước 3d. Nguyên lý nào giải thích thứ tự đó?",
     "options": [
       {
         "key": "A",
@@ -3319,14 +3919,19 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Đáp án: Do nguyên lý vững bền",
+    "explanation": "Trong quy tắc điền cấu hình cơ bản được xét, electron điền vào orbital có năng lượng thấp hơn trước; thứ tự này không khẳng định mọi nguyên tố d đều có cấu hình ns².",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Kích thước chu kỳ không phải nguyên lý quy định thứ tự mức năng lượng orbital.",
+      "B": "Độ âm điện là tính chất nguyên tố, không phải quy tắc điền electron vào orbital.",
+      "D": "Mô tả quỹ đạo xác định không phải nguyên lý giải thích thứ tự điền orbital."
+    }
   },
   {
     "id": "hoa-vo-co-124",
     "sourceNumber": 124,
-    "prompt": "Cho nguyên tố X có electron cuối cùng điền vào cấu hình electron ứng với bộ 4 số lượng tử n=2, l=1, m=+1, s =+1/2. Vậy X là:",
+    "prompt": "Trong phân lớp 2p, quy ước điền electron là xét mₗ từ −1 đến +1, với spin +½ được điền trước. Cho nguyên tố X có electron cuối cùng điền vào cấu hình electron ứng với bộ 4 số lượng tử n=2, l=1, m=+1, s=+1/2. Vậy X là:",
     "options": [
       {
         "key": "A",
@@ -3346,9 +3951,14 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Theo quy ước điền ba orbital 2p từ m = −1 đến +1 với spin dương trước, electron cuối ứng với cấu hình 2p³ của N, một phi kim.",
+    "explanation": "Theo quy ước đã nêu, bộ số lượng tử cuối tương ứng cấu hình 2p³; nguyên tố đó là phi kim.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Không phù hợp với tính chất nguyên tố ứng với cấu hình cuối cùng theo quy ước đã nêu.",
+      "B": "Phân loại á kim không phù hợp với nguyên tố ứng với cấu hình đó.",
+      "C": "Theo quy ước đã nêu, tính chất của nguyên tố được xác định, không phải hai loại."
+    }
   },
   {
     "id": "hoa-vo-co-125",
@@ -3373,9 +3983,14 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Đáp án: -3,40 eV",
+    "explanation": "Mức năng lượng hydrogen chỉ phụ thuộc n: Eₙ = −13,6/n² eV; ở n=2 thu được −3,40 eV.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Đây là năng lượng mức cơ bản n=1.",
+      "C": "Sai dấu: mức liên kết của nguyên tử hydrogen có năng lượng âm.",
+      "D": "Không bằng giá trị từ công thức mức năng lượng ở n=2."
+    }
   },
   {
     "id": "hoa-vo-co-126",
@@ -3400,9 +4015,14 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Đáp án: 10,20 eV",
+    "explanation": "Năng lượng cần hấp thụ bằng độ chênh giữa E₂ = −3,40 eV và E₁ = −13,60 eV, tức 10,20 eV.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Không phải độ chênh giữa hai mức đã cho.",
+      "B": "Tính thiếu phần chênh năng lượng từ trạng thái cơ bản.",
+      "D": "Đây là năng lượng ion hóa từ trạng thái cơ bản, không phải kích thích lên n=2."
+    }
   },
   {
     "id": "hoa-vo-co-127",
@@ -3427,9 +4047,14 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Đáp án: 1,89 eV",
+    "explanation": "Photon phát ra có năng lượng |E₂−E₃| = 13,6(1/2²−1/3²) eV ≈ 1,89 eV.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Nhỏ hơn độ chênh tính từ công thức mức năng lượng hydrogen.",
+      "C": "Đây là độ lớn năng lượng của mức n=2 so với ion hóa, không phải chênh giữa n=3 và n=2.",
+      "D": "Lớn hơn nhiều so với chênh năng lượng giữa hai mức kề được nêu."
+    }
   },
   {
     "id": "hoa-vo-co-128",
@@ -3454,9 +4079,14 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Đáp án: 2,1,0,+1/2",
+    "explanation": "Orbital 2p có n=2, l=1; mₗ có thể từ −1 đến +1 và mₛ là ±½.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "l=0 mô tả phân lớp s, không phải p.",
+      "C": "l=2 không hợp lệ khi n=2.",
+      "D": "Với n=1 chỉ được phép l=0."
+    }
   },
   {
     "id": "hoa-vo-co-129",
@@ -3481,9 +4111,14 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Đáp án: 3,1,2,+1/2",
+    "explanation": "Với l=1, mₗ chỉ nhận −1, 0 hoặc +1; giá trị 2 nằm ngoài miền cho phép.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Các giá trị thỏa −l≤mₗ≤l và spin hợp lệ.",
+      "B": "Các giá trị thỏa miền mₗ và spin hợp lệ.",
+      "D": "Các giá trị lượng tử đều thuộc miền cho phép."
+    }
   },
   {
     "id": "hoa-vo-co-130",
@@ -3508,9 +4143,14 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Đáp án: Có thể thuộc 4d hoặc 4f",
+    "explanation": "mₗ=+2 đòi hỏi l≥2; ở n=4 các khả năng tương ứng l=2 hoặc l=3.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "p có l=1 nên không thể có mₗ=+2.",
+      "B": "d là một khả năng nhưng không phải khả năng duy nhất.",
+      "C": "f cũng là một khả năng nhưng không phải khả năng duy nhất."
+    }
   },
   {
     "id": "hoa-vo-co-131",
@@ -3535,9 +4175,14 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Đáp án: 3",
+    "explanation": "Với phân lớp p, l=1 nên có 2l+1=3 giá trị mₗ, tức ba orbital.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Một orbital chỉ đúng cho phân lớp s.",
+      "C": "Năm orbital là số lượng của phân lớp d.",
+      "D": "Sáu là số electron tối đa, không phải số orbital."
+    }
   },
   {
     "id": "hoa-vo-co-132",
@@ -3562,9 +4207,14 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Đáp án: 16",
+    "explanation": "Lớp n chứa n² orbital; với n=4 có 16 orbital.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Đếm thiếu các phân lớp trong lớp n=4.",
+      "B": "Không bằng n² với n=4.",
+      "D": "32 là số electron tối đa, không phải số orbital."
+    }
   },
   {
     "id": "hoa-vo-co-133",
@@ -3589,9 +4239,14 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Đáp án: 9",
+    "explanation": "Trong n=4, các l≤2 gồm s, p, d; số orbital là 1+3+5=9.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Chỉ tương ứng một phần trong các phân lớp được yêu cầu.",
+      "B": "Bỏ sót số orbital của một phân lớp được tính.",
+      "D": "Là tổng orbital toàn lớp n=4, gồm cả l=3 không thỏa điều kiện."
+    }
   },
   {
     "id": "hoa-vo-co-134",
@@ -3616,9 +4271,14 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Đáp án: 1s²2s²2p⁴",
+    "explanation": "O có 8 electron; theo thứ tự mức năng lượng cơ bản, cấu hình là 1s²2s²2p⁴.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Có tổng 6 electron, thiếu electron so với Z=8.",
+      "C": "Vượt sức chứa tối đa hai electron của orbital 2s.",
+      "D": "Không tuân thứ tự điền và phân bố electron ở các phân lớp."
+    }
   },
   {
     "id": "hoa-vo-co-135",
@@ -3643,9 +4303,14 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Đáp án: 3",
+    "explanation": "N có cấu hình 1s²2s²2p³; theo quy tắc Hund, ba electron p độc thân chiếm riêng ba orbital suy biến.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Một electron độc thân không phù hợp với phân bố 2p của N.",
+      "B": "Hai electron độc thân thiếu một orbital p đơn chiếm.",
+      "D": "Không đúng số electron độc thân của cấu hình cơ bản."
+    }
   },
   {
     "id": "hoa-vo-co-136",
@@ -3670,9 +4335,14 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Đáp án: Mn",
+    "explanation": "Cấu hình [Ar]3d⁵4s² có Z=25, tương ứng mangan.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Cr có cấu hình ngoại lệ [Ar]3d⁵4s¹.",
+      "C": "Fe có thêm một electron ở 3d so với cấu hình nêu.",
+      "D": "Co có nhiều electron hơn ở phân lớp 3d."
+    }
   },
   {
     "id": "hoa-vo-co-137",
@@ -3697,9 +4367,14 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Đáp án: Chu kỳ 3, IA",
+    "explanation": "[Ne]3s¹ có lớp ngoài cùng với n lớn nhất bằng 3 và một electron hóa trị s.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Không khớp số lượng tử chính lớn nhất trong cấu hình.",
+      "C": "Nhóm IIA cần hai electron hóa trị s.",
+      "D": "Không phù hợp với lớp ngoài cùng của cấu hình."
+    }
   },
   {
     "id": "hoa-vo-co-138",
@@ -3724,9 +4399,14 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Đáp án: Chu kỳ 4, IIA",
+    "explanation": "[Ar]4s² có n lớn nhất bằng 4 và hai electron s hóa trị.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Sai chu kỳ vì cấu hình có electron ở mức n=4.",
+      "C": "IVA không phù hợp với cấu hình chỉ có hai electron hóa trị s.",
+      "D": "Sai chu kỳ và không phù hợp cấu hình."
+    }
   },
   {
     "id": "hoa-vo-co-139",
@@ -3750,10 +4430,15 @@
         "text": "Chu kỳ 4, IIIA"
       }
     ],
-    "correctKey": "A",
-    "explanation": "Đáp án: Chu kỳ 2, IIIA",
+    "correctKey": "B",
+    "explanation": "Ion X³⁺ còn 10 electron; nguyên tử trung hòa tương ứng có 13 electron. Số hiệu nguyên tử đó xác định nguyên tố và vị trí được nêu ở lựa chọn này.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Chu kỳ 2 không phù hợp với số hiệu nguyên tử suy ra từ ion.",
+      "C": "Nhóm VA không phù hợp với số electron hóa trị của nguyên tử trung hòa suy ra.",
+      "D": "Chu kỳ 4 không phù hợp với số hiệu nguyên tử suy ra."
+    }
   },
   {
     "id": "hoa-vo-co-140",
@@ -3778,9 +4463,14 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Đáp án: Na",
+    "explanation": "Trong một chu kỳ, bán kính nguyên tử nhìn chung giảm từ trái sang phải do điện tích hạt nhân hiệu dụng tăng.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "Nguyên tố này nằm bên phải nguyên tố có bán kính lớn nhất trong chu kỳ.",
+      "C": "Nguyên tố này nằm xa hơn về bên phải trong cùng chu kỳ.",
+      "D": "Nguyên tố này ở gần cuối chu kỳ, nơi bán kính thường nhỏ hơn."
+    }
   },
   {
     "id": "hoa-vo-co-141",
@@ -3805,9 +4495,14 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Đáp án: Na>Mg>Al>Cl",
+    "explanation": "Các nguyên tố cùng chu kỳ nhìn chung có bán kính giảm từ trái sang phải khi điện tích hạt nhân hiệu dụng tăng.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Đặt nguyên tố ở cuối chu kỳ trước nguyên tố đầu chu kỳ, trái xu hướng.",
+      "C": "Thứ tự giữa hai nguyên tố đầu chu kỳ bị đảo.",
+      "D": "Thứ tự giữa các nguyên tố bên trái bị đảo."
+    }
   },
   {
     "id": "hoa-vo-co-142",
@@ -3832,9 +4527,14 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Đáp án: O²⁻>F⁻>Na⁺>Mg²⁺",
+    "explanation": "Bốn ion đẳng electron; bán kính giảm khi điện tích hạt nhân tăng, nên sắp theo điện tích hạt nhân giảm dần sẽ cho thứ tự bán kính giảm dần.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Đảo ngược quy luật bán kính của dãy ion đẳng electron.",
+      "C": "Thứ tự các ion có điện tích hạt nhân gần nhau bị đảo.",
+      "D": "Ion đẳng electron không có bán kính bằng nhau vì điện tích hạt nhân khác nhau."
+    }
   },
   {
     "id": "hoa-vo-co-143",
@@ -3859,9 +4559,14 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Ion phức [Ag(NH₃)₂]⁺ là cation, Ag có số oxi hóa +1; tên tiếng Anh là diamminesilver(I) chloride.",
+    "explanation": "Ag trong phức có số oxi hóa +1; NH₃ là phối tử trung hòa, và tên cation phức đặt trước anion đối ion.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Dùng hậu tố anion cho phức mang điện tích dương.",
+      "B": "Thứ tự tên không theo cách gọi phức và muối phối trí.",
+      "C": "Gán số oxi hóa +2 không thỏa điện tích phức."
+    }
   },
   {
     "id": "hoa-vo-co-144",
@@ -3886,9 +4591,14 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Phức hai phối trí có dạng tuyến tính.",
+    "explanation": "Phức có số phối trí 2; theo mô hình VB cổ điển được mô tả dạng tuyến tính với lai hóa sp.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Hình học tứ diện đòi hỏi số phối trí bốn.",
+      "B": "Vuông phẳng tương ứng số phối trí bốn.",
+      "D": "Không mô tả hình học tuyến tính của phức hai phối trí."
+    }
   },
   {
     "id": "hoa-vo-co-145",
@@ -3915,7 +4625,12 @@
     "correctKey": "D",
     "explanation": "NH₃ liên kết với Co trong ion phức; Cl⁻ nằm ngoài cầu phối trí.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Co³⁺ là ion trung tâm của phức, không phải tiểu phân phối trí gắn vào kim loại.",
+      "B": "[Co(NH₃)₆]³⁺ là toàn bộ ion phức, gồm ion trung tâm và các phối tử.",
+      "C": "Cl⁻ là ion đối ngoài cầu phối trí; nó không liên kết trực tiếp với Co trong ion phức này."
+    }
   },
   {
     "id": "hoa-vo-co-146",
@@ -3942,7 +4657,12 @@
     "correctKey": "C",
     "explanation": "Theo dãy phổ hóa học, CN⁻ là phối tử trường mạnh hơn H₂O, F⁻ và Cl⁻.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "H₂O tạo trường yếu hơn CN⁻ theo dãy phổ hóa học, nên không phải phối tử mạnh nhất trong các lựa chọn.",
+      "B": "Cl⁻ là phối tử trường yếu hơn CN⁻ theo dãy phổ hóa học.",
+      "D": "F⁻ không mạnh hơn CN⁻; F⁻ nằm ở phía trường yếu hơn trong dãy phổ."
+    }
   },
   {
     "id": "hoa-vo-co-147",
@@ -3969,7 +4689,12 @@
     "correctKey": "D",
     "explanation": "Ảnh in “Kali hexacyanoferat(II)” (một r); ion phức điện tích −4, sáu CN⁻ tổng −6 nên Fe có số oxi hóa +2.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "“Tetraalkali” không gọi đúng cation K⁺, và tên này cũng không xác định đúng anion phức hexacyanoferrate(II).",
+      "B": "Tên này không dùng đúng cách gọi anion phức trong muối; ion [Fe(CN)₆]⁴⁻ là hexacyanoferat(II).",
+      "C": "Fe có số oxi hóa +2: x + 6(−1) = −4. Vì vậy tên ghi (III) sai."
+    }
   },
   {
     "id": "hoa-vo-co-148",
@@ -3996,7 +4721,12 @@
     "correctKey": "D",
     "explanation": "Fe có số oxi hóa +2 (d⁶); F⁻ là phối tử trường yếu nên phức bát diện spin cao, lai hóa ngoài sp³d².",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "sp³ gắn với hình học tứ diện; phức này có sáu phối tử nên có hình học bát diện.",
+      "B": "dsp² thường mô tả phức vuông phẳng bốn phối trí, không phù hợp với sáu F⁻.",
+      "C": "F⁻ là phối tử trường yếu và Fe²⁺ là d⁶, nên đây là phức spin cao chứ không phải spin thấp lai hóa trong."
+    }
   },
   {
     "id": "hoa-vo-co-149",
@@ -4023,7 +4753,12 @@
     "correctKey": "A",
     "explanation": "Có hai phối tử NH₃ liên kết với Ag.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "Số phối trí đếm số nguyên tử cho gắn trực tiếp với Ag; trong công thức có hai nguyên tử N từ hai NH₃.",
+      "C": "Có ba sẽ đòi hỏi ba nguyên tử cho liên kết với Ag; ở đây chỉ có hai NH₃ đơn càng.",
+      "D": "Một chỉ phù hợp khi có một nguyên tử cho liên kết trực tiếp; hai NH₃ cung cấp hai."
+    }
   },
   {
     "id": "hoa-vo-co-150",
@@ -4050,7 +4785,12 @@
     "correctKey": "C",
     "explanation": "Co(III) và sáu CN⁻ tạo ion phức [Co(CN)₆]³⁻, cân bằng điện tích bằng ba K⁺.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Co³⁺ và sáu CN⁻ cho [Co(CN)₆]³⁻, cần ba K⁺ để trung hòa, không phải hai.",
+      "B": "Sáu K⁺ đòi hỏi anion mang điện tích −6; Co³⁺ cùng sáu CN⁻ tạo anion −3.",
+      "D": "Bốn K⁺ tương ứng anion −4, nhưng anion cobalt(III) hexacyano có điện tích −3."
+    }
   },
   {
     "id": "hoa-vo-co-151",
@@ -4077,7 +4817,12 @@
     "correctKey": "D",
     "explanation": "Ni²⁺ có cấu hình d⁸; phối tử Cl⁻ yếu, phức tứ diện có electron chưa ghép đôi.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "[NiCl₄]²⁻ thuận từ vì cấu hình d⁸ tứ diện còn electron độc thân, không phải mọi electron ghép đôi.",
+      "B": "Cl⁻ cho cặp electron để phối trí; việc “nhận electron từ Ni” không giải thích từ tính của phức.",
+      "C": "Bốn Cl⁻ tổng −4 và điện tích phức −2 cho Ni số oxi hóa +2, không phải +4."
+    }
   },
   {
     "id": "hoa-vo-co-152",
@@ -4104,7 +4849,12 @@
     "correctKey": "D",
     "explanation": "Với [L]≈[L′], gần đúng [ML′]/[ML]≈10⁷ nên ML′ ưu thế.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Hai hằng số tạo phức chênh bảy bậc; với nồng độ phối tử gần bằng nhau, không thể xem lượng hai phức hình thành như nhau.",
+      "B": "Kb của ML là 10⁵, thấp hơn Kb của ML′ là 10¹²; vì vậy ML không chiếm ưu thế.",
+      "C": "Kb hữu hạn và lớn cho thấy có tạo phức; dữ kiện không nói cả hai phức đều không hình thành."
+    }
   },
   {
     "id": "hoa-vo-co-153",
@@ -4131,7 +4881,12 @@
     "correctKey": "A",
     "explanation": "Tăng nồng độ chất tham gia làm cân bằng chuyển dịch theo chiều tạo phức.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "Trong cân bằng đã viết không có Ag kim loại là sản phẩm; thêm NH₃ thúc đẩy tạo ion phức.",
+      "C": "NH₃ là chất tham gia cân bằng, nên thay đổi nồng độ của nó làm dịch chuyển cân bằng.",
+      "D": "Tăng NH₃ kéo cân bằng về phía tạo [Ag(NH₃)₂]⁺, không làm phức phân ly."
+    }
   },
   {
     "id": "hoa-vo-co-154",
@@ -4158,7 +4913,12 @@
     "correctKey": "C",
     "explanation": "NH₃ trung hòa; hai Cl⁻ tổng −2 cân bằng Pt(II) +2, nên điện tích toàn phức bằng 0.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "NH₃ trung hòa, hai Cl⁻ có tổng điện tích −2 và Pt(II) là +2; toàn phức trung hòa chứ không phải cation.",
+      "B": "Công thức chỉ có một nguyên tử Pt làm trung tâm; đây không phải phức đa nhân.",
+      "D": "Các điện tích thành phần triệt tiêu nhau, nên phức không mang điện tích âm."
+    }
   },
   {
     "id": "hoa-vo-co-155",
@@ -4185,7 +4945,12 @@
     "correctKey": "B",
     "explanation": "Thêm phối tử L làm cân bằng ML₄ ⇌ M + 4L dịch về phía tạo phức. Ngay sau khi tăng [L] 10 lần, thương số phản ứng tăng 10⁴ lần nếu các nồng độ còn lại chưa đổi; hằng số Kkb không đổi ở cùng nhiệt độ.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Nồng độ phối tử làm dịch chuyển cân bằng, nhưng không tự làm thay đổi số oxi hóa của M.",
+      "C": "Tăng [L] làm cân bằng ML₄ ⇌ M + 4L dịch về trái, tức phía tạo ML₄ chứ không phải phân ly mạnh hơn.",
+      "D": "Kkb là hằng số cân bằng ở nhiệt độ xác định; tăng [L] làm đổi thương số phản ứng tức thời, không đổi Kkb."
+    }
   },
   {
     "id": "hoa-vo-co-156",
@@ -4212,7 +4977,12 @@
     "correctKey": "B",
     "explanation": "Hai dạng là cis (hai A kề nhau) và trans (hai A đối nhau).",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "MA₂B₂ vuông phẳng có cả dạng cis và trans, nên có hai đồng phân hình học chứ không phải một.",
+      "C": "Đổi vị trí các ligand cho chỉ tạo hai cách sắp xếp phân biệt: cis và trans, không phải bốn.",
+      "D": "Trong vuông phẳng, hai ligand A hoặc kề nhau hoặc đối nhau; không có dạng thứ ba."
+    }
   },
   {
     "id": "hoa-vo-co-157",
@@ -4239,7 +5009,12 @@
     "correctKey": "B",
     "explanation": "Hằng số không bền là nghịch đảo hằng số bền.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Hằng số không bền là nghịch đảo của hằng số bền, nên không bằng 10¹⁰.",
+      "C": "Nghịch đảo của 10¹⁰ là 10⁻¹⁰; 10⁻⁵ không phải giá trị đó.",
+      "D": "10²⁰ là bình phương của 10¹⁰, không phải nghịch đảo của nó."
+    }
   },
   {
     "id": "hoa-vo-co-158",
@@ -4266,7 +5041,12 @@
     "correctKey": "C",
     "explanation": "Fe trung hòa là [Ar]3d⁶ 4s²; mất hai electron 4s cho Fe²⁺:[Ar]3d⁶.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Fe²⁺ mất hai electron 4s từ Fe ([Ar]3d⁶4s²), còn d⁶ chứ không phải d⁸.",
+      "B": "Sau khi mất hai electron 4s, Fe²⁺ có sáu electron d, không phải d⁵.",
+      "D": "Fe²⁺ vẫn có sáu electron d sau khi ion hóa hai electron 4s, không phải d⁴."
+    }
   },
   {
     "id": "hoa-vo-co-159",
@@ -4293,7 +5073,12 @@
     "correctKey": "C",
     "explanation": "Mỗi electron ở t₂g đóng góp -0,4Δo; ba electron cho -1,2Δo.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Ba electron đều ở t₂g; mỗi electron góp −0,4Δo nên tổng CFSE khác 0.",
+      "B": "−0,8Δo chỉ tính hai electron t₂g; cấu hình d³ có ba electron ở mức này.",
+      "D": "t₂g nằm thấp hơn barycenter nên các đóng góp CFSE mang dấu âm, không phải dương."
+    }
   },
   {
     "id": "hoa-vo-co-160",
@@ -4320,7 +5105,12 @@
     "correctKey": "D",
     "explanation": "Hằng số không bền càng nhỏ thì phức càng bền; 10⁻¹²<10⁻⁶.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Hai giá trị Kkb khác nhau; khi so sánh cùng định nghĩa và điều kiện, giá trị nhỏ hơn biểu thị phức bền hơn.",
+      "B": "Kkb của Y lớn hơn X, nên Y phân ly thuận lợi hơn và kém bền hơn X.",
+      "C": "10⁻¹² và 10⁻⁶ khác nhau sáu bậc độ lớn, không bằng nhau."
+    }
   },
   {
     "id": "hoa-vo-co-161",
@@ -4347,7 +5137,12 @@
     "correctKey": "B",
     "explanation": "Ba phối tử en, mỗi phối tử cho 2 nguyên tử liên kết: 3 × 2 = 6.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Mỗi en liên kết qua hai nguyên tử N; ba en cho số phối trí 3 × 2 = 6, không phải 4.",
+      "C": "9 đếm nhầm ba phối tử thành ba nguyên tử cho mỗi phối tử; en chỉ cho hai N.",
+      "D": "Ba là số phân tử phối tử en; số phối trí tính các nguyên tử cho và bằng sáu."
+    }
   },
   {
     "id": "hoa-vo-co-162",
@@ -4374,7 +5169,12 @@
     "correctKey": "C",
     "explanation": "Sáu NH₃ trung hòa; phức mang điện tích +3 để cân bằng ba Cl⁻ ngoài cầu.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Sáu NH₃ trung hòa và ba Cl⁻ ngoài cầu cho ion phức [Co(NH₃)₆]³⁺, nên Co không có số oxi hóa 0.",
+      "B": "Các NH₃ trung hòa; ion phức có điện tích +3 để cân bằng ba Cl⁻, vì vậy Co không phải +2.",
+      "D": "Số oxi hóa +1 không cân bằng được điện tích +3 của ion phức khi NH₃ trung hòa."
+    }
   },
   {
     "id": "hoa-vo-co-163",
@@ -4401,7 +5201,12 @@
     "correctKey": "B",
     "explanation": "Cl⁻ yếu tạo phức tứ diện, thuận từ; CN⁻ mạnh tạo phức vuông phẳng, nghịch từ. Cả hai đều chứa Ni(II).",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Hai phức có Fe và Co khác nhau, nên không cô lập ảnh hưởng của ligand trên cùng ion kim loại Ni²⁺.",
+      "C": "Cặp này dùng Ag và Au, không phải cùng Ni²⁺; do đó không minh họa yêu cầu về Ni²⁺.",
+      "D": "Cặp Zn²⁺/Cd²⁺ đổi cả kim loại trung tâm và không so sánh hai ligand quanh cùng Ni²⁺."
+    }
   },
   {
     "id": "hoa-vo-co-164",
@@ -4428,7 +5233,12 @@
     "correctKey": "A",
     "explanation": "NH₃ trung hòa, hai Cl⁻ tổng -2 cân bằng Pt(II); phức tổng điện tích 0.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "[Pt(NH₃)₂]Cl₂ đặt hai Cl⁻ ngoài cầu và biểu diễn muối có ion phức cation, không phải phức trung hòa có Cl phối trí.",
+      "C": "K₂ cùng một anion phức sẽ là muối; không thể hiện hợp chất diammine dichloroplatinum(II) trung hòa.",
+      "D": "Công thức có bốn NH₃ và bốn Cl, không khớp hai ammine, hai chlorido trong tên; điện tích cũng không trung hòa."
+    }
   },
   {
     "id": "hoa-vo-co-165",
@@ -4455,7 +5265,12 @@
     "correctKey": "B",
     "explanation": "Cấu hình t₂g⁶e_g⁰; CFSE = 6(-0,4Δo) = -2,4Δo.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Với d⁶ spin thấp, cả sáu electron ở t₂g; −1,2Δo chỉ là tổng cho ba electron t₂g.",
+      "C": "−0,4Δo là đóng góp của một electron t₂g; cấu hình có sáu electron ở đó.",
+      "D": "Sáu electron t₂g mỗi electron góp −0,4Δo, nên CFSE tổng không bằng 0."
+    }
   },
   {
     "id": "hoa-vo-co-166",
@@ -4482,7 +5297,12 @@
     "correctKey": "C",
     "explanation": "Ion phức trong ngoặc có điện tích +1; 4 H₂O trung hòa và 2 Cl⁻ nội cầu nên Cr có số oxi hóa +3. Danh pháp hiện hành: tetraaquadichloridochromium(III) chloride.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Ion trong ngoặc mang điện tích +1 nên là phức cation; hậu tố “chromat” không phù hợp với cation phức này.",
+      "B": "Tên này bỏ qua hai Cl⁻ nội cầu và gọi thành phần chloride như thể cả ba chloride đều ở ngoài cầu.",
+      "D": "Điện tích ion phức là +1; với hai Cl⁻ và nước trung hòa, Cr có số oxi hóa +3 chứ không phải +1."
+    }
   },
   {
     "id": "hoa-vo-co-167",
@@ -4509,7 +5329,12 @@
     "correctKey": "D",
     "explanation": "Phức mang điện tích +2; NH₃ trung hòa, Cl phối tử mang -1 nên Co là +3. Có 5 NH₃ và 1 Cl phối trí.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Số phối trí gồm năm N từ NH₃ và một Cl nội cầu, tổng cộng sáu chứ không phải năm.",
+      "B": "Phức trong ngoặc mang điện tích +2; Cl phối trí −1 và NH₃ trung hòa cho Co(+3), không phải +2.",
+      "C": "Số phối trí 6 là đúng, nhưng Co(+2) sẽ làm ion phức chỉ mang +1, trái với hai Cl⁻ ngoài cầu."
+    }
   },
   {
     "id": "hoa-vo-co-168",
@@ -4536,7 +5361,12 @@
     "correctKey": "A",
     "explanation": "Ba phối tử en hai càng tạo ba vòng chelat trong phức bát diện; hai đối ảnh Δ/Λ không chồng khít.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "Số phối trí của phức là sáu; con số đó không giải thích tính không chồng khít của ảnh gương.",
+      "C": "en trung hòa xác định điện tích ligand, không tạo ra tính quang hoạt; cấu trúc ba vòng chelat mới cho hai dạng Δ/Λ.",
+      "D": "Điện tích Co³⁺ không phải nguyên nhân hình học tạo cặp ảnh gương không chồng khít."
+    }
   },
   {
     "id": "hoa-vo-co-169",
@@ -4561,9 +5391,14 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Hai dạng khác nhau ở vị trí tương đối của các phối tử trong mặt phẳng vuông.",
+    "explanation": "Cis/trans mô tả sự sắp xếp tương đối của các phối tử trong không gian, nên thuộc loại đồng phân lập thể về hình học.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Đồng phân liên kết khác nhau ở cách nguyên tử hoặc phối tử được nối với nhau, không phải vị trí tương đối của phối tử.",
+      "B": "Đồng phân phối trí liên quan đến sự phân bố phối tử giữa các ion phức trong muối có cả cation và anion phức.",
+      "D": "Đồng phân ion hóa tạo ra các ion khác nhau khi hòa tan; thay đổi vị trí cis/trans không làm đổi thành phần ion."
+    }
   },
   {
     "id": "hoa-vo-co-170",
@@ -4588,9 +5423,14 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Phối tử đa càng liên kết nhiều vị trí với ion trung tâm và tạo vòng.",
+    "explanation": "Phối tử đa càng liên kết với ion trung tâm qua nhiều nguyên tử cho và khép thành một hay nhiều vòng, tạo phức chelat.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Cầu ngoại là phần ion nằm ngoài ngoặc vuông của phức, không phải tên gọi dựa trên việc phối tử tạo vòng.",
+      "C": "Phức ion hóa chỉ một dạng đồng phân có thể giải phóng ion khác nhau trong dung dịch; đây không phải khái niệm về vòng phối trí.",
+      "D": "Phức đa nhân có nhiều hơn một ion/ nguyên tử trung tâm, không được định nghĩa bởi một phối tử tạo vòng."
+    }
   },
   {
     "id": "hoa-vo-co-171",
@@ -4615,9 +5455,14 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Spin cao phân bố electron trước độc thân vào cả hai mức; hai electron vào e_g, bốn vào t₂g.",
+    "explanation": "Trong bát diện spin cao d⁶, electron điền vào cả hai mức trước khi ghép đôi nhiều; số electron ở t₂g và e_g lần lượt là 4 và 2.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "Cách phân bố này ghép đôi toàn bộ electron ở mức năng lượng thấp, không phù hợp trường hợp spin cao.",
+      "C": "Tổng số electron của cấu hình này không bằng sáu.",
+      "D": "Cấu hình này cũng không có tổng sáu electron và không thể biểu diễn trạng thái d⁶."
+    }
   },
   {
     "id": "hoa-vo-co-172",
@@ -4642,9 +5487,14 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Cl⁻ là phối tử trường yếu; phức Ni(II) bốn phối trí này thường có dạng tứ diện.",
+    "explanation": "Trong mô hình thường dùng cho [NiCl₄]²⁻, Ni(II) bốn phối trí với phối tử trường yếu tạo hình học tứ diện.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Bát diện thường gắn với số phối trí sáu, không phù hợp với phức có bốn phối tử đơn càng.",
+      "B": "Dạng thẳng thường có số phối trí hai, không phù hợp với bốn nguyên tử Cl bao quanh tâm.",
+      "D": "Vuông phẳng là hình học bốn phối trí có thể gặp ở một số phức, nhưng không phải dạng thường có của phức chloride này."
+    }
   },
   {
     "id": "hoa-vo-co-173",
@@ -4669,9 +5519,14 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "D — ba thành phần thường được gọi là định hướng, cảm ứng và khuếch tán.",
+    "explanation": "Theo cách phân loại trong bài, ba thành phần của lực van der Waals là định hướng, cảm ứng và khuếch tán (London).",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Các tên thành phần trong phương án không phải bộ ba thuật ngữ được dùng để phân loại lực van der Waals.",
+      "B": "“Tự cảm” không thay cho thành phần định hướng, và “khuếch tán” là thuật ngữ phù hợp hơn “tán xạ” trong cách gọi của đề.",
+      "C": "“Tĩnh điện” và “sơ tán” không phải tên chuẩn của ba thành phần lực được hỏi."
+    }
   },
   {
     "id": "hoa-vo-co-174",
@@ -4696,9 +5551,14 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "D — HCl là acid mạnh, pH = −log(0,01) = 2.",
+    "explanation": "HCl là acid mạnh, nên ở nồng độ 0,01 M có [H⁺] xấp xỉ 0,01 M và pH = 2.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Giá trị này không phù hợp với logarit âm của nồng độ H⁺ đã cho.",
+      "B": "Giá trị này thuộc vùng kiềm và không phù hợp với dung dịch acid mạnh.",
+      "C": "Giá trị này cũng không tương ứng với [H⁺] xấp xỉ 10⁻² M."
+    }
   },
   {
     "id": "hoa-vo-co-175",
@@ -4723,9 +5583,14 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "B — tăng H₃O⁺ làm cân bằng chuyển dịch sang trái.",
+    "explanation": "Axit mạnh bổ sung làm tăng H₃O⁺; theo Le Châtelier, cân bằng tiêu thụ phần tăng thêm bằng cách dịch theo chiều nghịch.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Chiều thuận tạo thêm H₃O⁺, không phù hợp với sự tăng nồng độ sản phẩm này từ axit thêm vào.",
+      "C": "Có thể có thay đổi cân bằng khi nồng độ một thành phần bị tăng; không thể kết luận hệ không dịch chuyển.",
+      "D": "Cân bằng dịch chuyển làm các nồng độ thay đổi, nên không giữ nguyên tất cả nồng độ."
+    }
   },
   {
     "id": "hoa-vo-co-176",
@@ -4750,9 +5615,14 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "A — [OH⁻] = 2 × 0,005 = 0,01 M, pOH = 2 và pH = 12, không có trong các lựa chọn số.",
+    "explanation": "Ba(OH)₂ điện li tạo hai OH⁻ trên mỗi công thức, nên [OH⁻] = 0,010 M; pOH = 2 và pH = 12, không có trong các lựa chọn số.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "Giá trị này không khớp pH suy ra từ nồng độ OH⁻ sau khi tính hệ số hai.",
+      "C": "Giá trị này thuộc môi trường acid, trái với dung dịch bazơ mạnh.",
+      "D": "Giá trị này cũng không phù hợp với pH tính từ [OH⁻] đã cho."
+    }
   },
   {
     "id": "hoa-vo-co-177",
@@ -4777,9 +5647,14 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "C — dung dịch ưu trương kéo nước ra khỏi tế bào. (Nguyên văn lựa chọn B và D có cụm “ngoài ngoài”.)",
+    "explanation": "Dung dịch ưu trương có nồng độ chất tan hiệu dụng cao hơn bên trong tế bào, khiến nước đi ra ngoài và tế bào co lại.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Mô tả môi trường có nồng độ chất tan thấp hơn tế bào; chiều dịch chuyển nước nêu kèm không phù hợp với mô tả ưu trương.",
+      "B": "Nồng độ thấp hơn có thể làm nước đi vào tế bào, nhưng đó không phải tác động của dung dịch ưu trương.",
+      "D": "Với nồng độ chất tan cao bên ngoài, chiều nước đi vào tế bào trong phương án bị đảo ngược."
+    }
   },
   {
     "id": "hoa-vo-co-178",
@@ -4804,9 +5679,14 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "A — xấp xỉ 50 g/L ÷ 58,44 g/mol ≈ 0,856 M; với NaCl phân ly thành hai ion, áp suất thẩm thấu lớn hơn giới hạn nêu trong đề.",
+    "explanation": "Dung dịch 5% xấp xỉ 50 g NaCl/L, tức 0,856 mol/L; tính gần đúng hai tiểu phân sau phân ly, áp suất thẩm thấu vượt khoảng đẳng trương đã nêu.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "Mức này không phù hợp với áp suất thẩm thấu tính từ nồng độ chất tan và sự phân ly của NaCl.",
+      "C": "Mức này thấp hơn tác động thẩm thấu ước tính cho dung dịch đã cho.",
+      "D": "Nhũ tương là hệ phân tán lỏng-lỏng, không mô tả dung dịch muối nước này."
+    }
   },
   {
     "id": "hoa-vo-co-179",
@@ -4831,9 +5711,14 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "C — chất tan không bay hơi làm tăng nhiệt độ sôi.",
+    "explanation": "Chất tan không bay hơi làm giảm áp suất hơi của dung môi ở cùng nhiệt độ; vì vậy cần nhiệt độ cao hơn để áp suất hơi đạt áp suất bên ngoài.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Sự hiện diện của chất tan không bay hơi không làm nhiệt độ sôi thấp hơn theo quy luật tăng nhiệt độ sôi.",
+      "B": "Phương án này bỏ qua ảnh hưởng của chất tan không bay hơi lên áp suất hơi dung môi.",
+      "D": "Chiều biến thiên nêu ở đây trái với tác động của chất tan không bay hơi lên nhiệt độ sôi."
+    }
   },
   {
     "id": "hoa-vo-co-180",
@@ -4842,7 +5727,7 @@
     "options": [
       {
         "key": "A",
-        "text": "Áp suất hơi lớn hơn áp suất hơi môi trường bên ngoài"
+        "text": "Áp suất hơi lớn hơn áp suất bên ngoài"
       },
       {
         "key": "B",
@@ -4850,17 +5735,22 @@
       },
       {
         "key": "C",
-        "text": "Áp suất hơi bằng áp suất hơi của môi trường bên ngoài"
+        "text": "Áp suất hơi bằng áp suất bên ngoài"
       },
       {
         "key": "D",
-        "text": "Áp suất hơi thấp hơn áp suất hơi của môi trường bên ngoài"
+        "text": "Áp suất hơi thấp hơn áp suất bên ngoài"
       }
     ],
     "correctKey": "C",
-    "explanation": "Chất lỏng bắt đầu sôi khi áp suất hơi bão hòa bằng áp suất bên ngoài.",
+    "explanation": "Sôi xảy ra khi áp suất hơi bão hòa của chất lỏng đạt áp suất bên ngoài tác dụng lên bề mặt chất lỏng.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Điều kiện bắt đầu sôi không đòi hỏi áp suất hơi phải lớn hơn áp suất bên ngoài.",
+      "B": "Không xác định hoặc không đưa ra điều kiện áp suất cần thiết để chất lỏng bắt đầu sôi.",
+      "D": "Khi áp suất hơi còn thấp hơn áp suất bên ngoài, điều kiện sôi chưa đạt."
+    }
   },
   {
     "id": "hoa-vo-co-181",
@@ -4885,9 +5775,14 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "D — tổng số mũ là 2; các bậc riêng phần đều là 1.",
+    "explanation": "Bậc tổng bằng tổng số mũ trong biểu thức tốc độ; mỗi bậc riêng phần là số mũ của nồng độ tương ứng.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Các bậc riêng phần nêu không phù hợp với số mũ của từng chất trong biểu thức tốc độ.",
+      "B": "Hai bậc riêng phần bằng nhau không phản ánh các số mũ riêng trong biểu thức đã cho.",
+      "C": "Các giá trị này không phải các số mũ của NO₂ và F₂ trong định luật tốc độ."
+    }
   },
   {
     "id": "hoa-vo-co-182",
@@ -4912,9 +5807,14 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "D — theo phương trình N₂O₄ ⇌ 2NO₂, Qc = [NO₂]²/[N₂O₄] = 6,4 > Kc, nên chuyển dịch về N₂O₄.",
+    "explanation": "Thương số phản ứng là [NO₂]²/[N₂O₄] = 6,4, lớn hơn Kc = 0,21; hệ dịch chuyển theo chiều làm giảm NO₂.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Không xác định được chiều dịch chuyển là không đúng khi Qc đã có thể so sánh với Kc.",
+      "B": "Tạo thêm NO₂ sẽ làm Qc tăng thêm khi Qc đã vượt Kc.",
+      "C": "Hệ ở thời điểm xét chưa thỏa điều kiện cân bằng vì Qc và Kc khác nhau."
+    }
   },
   {
     "id": "hoa-vo-co-183",
@@ -4939,9 +5839,14 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "v = k[NO₂]² vì bậc riêng phần theo CO bằng 0. Suy ra [NO₂] = √(0,005/0,50) = 0,1 M.",
+    "explanation": "Định luật tốc độ là v = k[NO₂]² vì bậc theo CO bằng 0; do đó [NO₂] = √(0,005/0,50) = 0,1 mol·L⁻¹.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Thay giá trị này vào định luật tốc độ không cho vận tốc đã nêu.",
+      "B": "Bình phương giá trị này nhân với k không bằng vận tốc đã cho.",
+      "D": "Một lựa chọn trong danh sách phù hợp với phép tính, nên không cần chọn phương án ngoài danh sách."
+    }
   },
   {
     "id": "hoa-vo-co-184",
@@ -4966,14 +5871,19 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "A — độ tan nhìn chung giảm dần từ MgSO₄ đến BaSO₄.",
+    "explanation": "Độ tan của sulfate nhóm 2 nhìn chung giảm dần khi đi từ MgSO₄ xuống BaSO₄ trong dãy được nêu.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "Thứ tự này không xếp MgSO₄ trước CaSO₄ như xu hướng độ tan cần thể hiện.",
+      "C": "Thứ tự bắt đầu bằng CaSO₄ rồi MgSO₄ đảo ngược hai chất đầu so với xu hướng của dãy.",
+      "D": "Đặt BaSO₄ trước MgSO₄ trái với xu hướng biến thiên độ tan trong nhóm."
+    }
   },
   {
     "id": "hoa-vo-co-185",
     "sourceNumber": 185,
-    "prompt": "Pha loãng cồn 90º thành cồn 70º bằng nước vừa đủ. Số kiểu liên kết hydro có thể hình thành trong dung dịch thu được là:",
+    "prompt": "Pha loãng cồn 90º thành cồn 70º bằng nước vừa đủ. Khi đếm kiểu liên kết hydro trong dung dịch, tính riêng hai trường hợp nước cho liên kết hydro và ethanol cho liên kết hydro trong cặp khác chất. Số kiểu liên kết hydro có thể hình thành là:",
     "options": [
       {
         "key": "A",
@@ -4993,9 +5903,14 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Đếm theo đầu cho → đầu nhận: nước → nước, ethanol → ethanol, nước → ethanol và ethanol → nước. Nếu gộp hai chiều hỗn hợp thành một nhóm thì có 3 nhóm.",
+    "explanation": "Đếm riêng hướng cho → nhận cho mỗi cặp: H₂O → H₂O, ethanol → ethanol, H₂O → ethanol và ethanol → H₂O.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Số lượng này bỏ sót một kiểu cho–nhận có hướng giữa hai loại phân tử.",
+      "B": "Số lượng này gộp hai chiều cho–nhận hỗn hợp thành một và đồng thời không tính đủ các kiểu đồng loại.",
+      "D": "Các kiểu cho–nhận phân biệt được theo hai phân tử tham gia và chiều cho–nhận; không cần vượt số kiểu liệt kê theo quy ước."
+    }
   },
   {
     "id": "hoa-vo-co-186",
@@ -5004,25 +5919,30 @@
     "options": [
       {
         "key": "A",
-        "text": "Lực khuếch tán là lực hút tương hỗ giữa các phân tử hoặc nguyên tử không có lưỡng cực sẵn (momen lưỡng cực bằng 0) nhờ hình thành lưỡng cực tạm thời."
+        "text": "Lực khuếch tán là lực hút tương hỗ giữa các phân tử hoặc nguyên tử, phát sinh từ lưỡng cực tức thời và lưỡng cực cảm ứng; lực này có ở cả tiểu phân phân cực và không phân cực."
       },
       {
         "key": "B",
-        "text": "Lực khuếch tán phát sinh khi một phân tử không có cực (momen lưỡng cực bằng 0) lại gần một phân tử có sẵn cực (hoặc ion)"
+        "text": "Lực khuếch tán phát sinh khi một phân tử không có cực (momen lưỡng cực bằng 0) lại gần một phân tử có sẵn cực (hoặc ion)."
       },
       {
         "key": "C",
-        "text": "Lực khuếch tán phát sinh khi những phân tử có cực (momen lưỡng cực khác 0) lại gần nhau"
+        "text": "Lực khuếch tán phát sinh khi những phân tử có cực (momen lưỡng cực khác 0) lại gần nhau."
       },
       {
         "key": "D",
         "text": "Tất cả đều sai"
       }
     ],
-    "correctKey": "D",
-    "explanation": "Lực London là lực phân tán do lưỡng cực tức thời và lưỡng cực cảm ứng; lực này có cả ở phân tử phân cực và không phân cực.",
+    "correctKey": "A",
+    "explanation": "Lực phân tán London có nguồn gốc từ lưỡng cực tức thời và lưỡng cực cảm ứng, và hiện diện ở các nguyên tử/phân tử không phân cực lẫn phân cực.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "Mô tả tương tác giữa lưỡng cực thường trực và lưỡng cực cảm ứng, không phải định nghĩa riêng của lực phân tán London.",
+      "C": "Chỉ nêu hai phân tử có cực gần nhau chưa mô tả cơ chế lưỡng cực tức thời và cảm ứng của lực phân tán.",
+      "D": "Có một phương án nêu đúng cơ chế lưỡng cực tức thời và cảm ứng. Hãy tìm phát biểu mô tả cơ chế thay vì chỉ nêu loại phân tử."
+    }
   },
   {
     "id": "hoa-vo-co-187",
@@ -5047,8 +5967,13 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "D — tinh thể ion được giữ bởi lực hút tĩnh điện giữa các ion trái dấu.",
+    "explanation": "Tinh thể ion được ổn định bởi lực hút tĩnh điện giữa các ion trái dấu, đặc trưng cho liên kết ion.",
     "active": true,
-    "exclusionReason": null
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Lực van der Waals là tương tác liên phân tử yếu, không phải bản chất liên kết tạo mạng tinh thể ion.",
+      "B": "Có một mô tả phù hợp trong các lựa chọn, nên không thể kết luận tất cả đều sai.",
+      "C": "Liên kết cộng hóa trị dựa trên sự dùng chung electron, không mô tả tương tác chủ yếu trong tinh thể ion."
+    }
   }
 ]
