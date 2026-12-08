@@ -1,6 +1,6 @@
-import type { BankQuestion, Question } from './types';
+import type { Question } from './types';
 import type { SubjectId } from './subjects.mjs';
-export type CachedBank = { version: string; excluded: number; questions: BankQuestion[] };
+export type CachedBank = { version: string; excluded: number; questions: Question[] };
 export const CACHE_KEY: string;
 export function validateCache(value: unknown): CachedBank;
 export function readCache(storage: Pick<Storage, 'getItem'>, subject?: SubjectId): CachedBank | null;

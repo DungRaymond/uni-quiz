@@ -1,5 +1,5 @@
 'use client';
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState, type FormEvent } from 'react';
 import type { Attempt, OptionKey } from '../lib/types';
 import RichText from './rich-text';
 import Home from './home';
@@ -37,6 +37,8 @@ export default function Quiz() {
   const [screen, setScreen] = useState<'home' | 'exam'>('home');
   const [attempt, setAttempt] = useState<Attempt | null>(null);
   const [picks, setPicks] = useState<Record<string, OptionKey[]>>({});
+  const [formValues, setFormValues] = useState<Record<string, Record<string, string>>>({});
+  const [formResults, setFormResults] = useState<Record<string, { tries: number; correct: boolean }>>({});
   const [index, setIndex] = useState(0);
   const [busy, setBusy] = useState(false);
   const [actionError, setActionError] = useState('');
@@ -49,13 +51,14 @@ export default function Quiz() {
   const activeSubject = getSubject(subject) ?? SUBJECTS[0];
   const activeBank = banks[subject] ?? null;
   const error = actionError || (activeBank ? '' : (errors[subject] ?? ''));
-  const answered = Object.keys(picks).length;
+  const answered = Object.keys(picks).length + Object.keys(formResults).length;
   const question = attempt?.questions[index];
   const attemptSize = attempt?.questions.length ?? 0;
   const subjectChapters = getSubjectChapters(subject);
   const counts: Partial<Record<SubjectId, number>> = {
     'ly-duoc': banks['ly-duoc']?.questions.length ?? 0,
     'ly-duoc-hard': banks['ly-duoc-hard']?.questions.length ?? 0,
+    'hoa-vo-co': banks['hoa-vo-co']?.questions.length ?? 0,
     pldc: banks.pldc?.questions.length ?? 0,
     'pldc-hard': banks['pldc-hard']?.questions.length ?? 0,
   };
@@ -169,6 +172,8 @@ export default function Quiz() {
       if (!scopeKey) setSeenCounts((prev) => ({ ...prev, [subject]: seenCount }));
       const next: Attempt = { token: crypto.randomUUID(), questions };
       setAttempt(next); setPicks({}); setIndex(0); setScreen('exam');
+      setFormValues({});
+      setFormResults({});
       scrollToQuestionCard();
     } catch (err) { setActionError(err instanceof Error ? err.message : 'Không tạo được đề.'); }
     finally { lock.current = false; setBusy(false); }
@@ -187,16 +192,30 @@ export default function Quiz() {
   const changeQuestion = (next: number) => { setIndex(next); scrollToQuestionCard(); };
   const questionPicks = question ? (picks[question.id] ?? []) : [];
   const lastPick = questionPicks.at(-1) ?? null;
-  const isSolved = Boolean(question && lastPick === question.correctKey);
+  const isSolved = Boolean(question && lastPick && lastPick === question.correctKey);
   const wrongCount = question ? questionPicks.filter((key) => key !== question.correctKey).length : 0;
   const isExhausted = Boolean(question && !isSolved && wrongCount >= 2);
   const isLocked = isSolved || isExhausted;
   const wrongExplanation = question && lastPick && !isSolved ? question.optionExplanations?.[lastPick] : undefined;
   const activeChapterInfo = chapter !== 'all' ? (subjectChapters.find((item) => item.id === chapter) ?? null) : null;
+  const fields = question?.inputFields;
+  const formResult = question && formResults[question.id];
+  const formLocked = Boolean(formResult && (formResult.correct || formResult.tries >= 2));
 
   function selectOption(key: OptionKey) {
     if (!question || busy || isLocked || questionPicks.includes(key)) return;
     setPicks((current) => ({ ...current, [question.id]: [...(current[question.id] ?? []), key] }));
+  }
+
+  function submitFields(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    if (!question || !fields || busy || formLocked) return;
+    const values = formValues[question.id] ?? {};
+    const correct = fields.every((field) => /^[+-]?\d+$/.test(values[field.key]?.trim() ?? '')
+      && Number(values[field.key]) === field.answer);
+    setFormResults((current) => ({
+      ...current, [question.id]: { tries: (current[question.id]?.tries ?? 0) + 1, correct },
+    }));
   }
 
   return <>
@@ -240,10 +259,34 @@ export default function Quiz() {
           <section className="card question-card" ref={questionCardRef} aria-labelledby="question-title">
             <div className="question-meta">
               <span>CÂU {String(index + 1).padStart(2, '0')} / {String(attemptSize).padStart(2, '0')}</span>
-              <span>{question.chapterName ?? 'Một đáp án đúng'}</span>
+              <span>{question.chapterName ?? (fields ? 'Điền giá trị' : 'Một đáp án đúng')}</span>
             </div>
             <h2 id="question-title" ref={heading} tabIndex={-1}><RichText text={question.prompt} /></h2>
-            <fieldset className="options" disabled={busy || isLocked}>
+            {fields ? <form onSubmit={submitFields}>
+              <fieldset className="options" disabled={busy || formLocked}>
+                <legend className="sr-only">Điền các giá trị</legend>
+                <div className="integer-fields">
+                  {fields.map((field) => <label key={field.key}>
+                    <span>{field.label}</span>
+                    <input type="number" step="1" required value={formValues[question.id]?.[field.key] ?? ''}
+                      onChange={(event) => {
+                        const value = event.target.value;
+                        setFormValues((current) => ({
+                          ...current, [question.id]: { ...current[question.id], [field.key]: value },
+                        }));
+                      }} />
+                  </label>)}
+                </div>
+                <button type="submit" className="button secondary">Kiểm tra</button>
+              </fieldset>
+              {formResult && <div className={`explanation ${formResult.correct ? 'explanation-correct' : 'explanation-wrong'}`} role="status">
+                <strong>{formResult.correct ? 'CHÍNH XÁC' : formLocked ? 'CHƯA ĐÚNG' : 'CHƯA ĐÚNG · CÒN 1 LẦN THỬ'}</strong>
+                {formLocked && <>
+                  <p>{fields.map((field) => `${field.label} = ${field.answer}`).join('; ')}</p>
+                  <p><RichText text={question.explanation} /></p>
+                </>}
+              </div>}
+            </form> : <fieldset className="options" disabled={busy || isLocked}>
               <legend className="sr-only">Chọn một đáp án</legend>
               {question.options.map((option) => {
                 const wasPicked = questionPicks.includes(option.key);
@@ -258,7 +301,7 @@ export default function Quiz() {
                   <span className="option-check" aria-hidden="true">{isOptionCorrect ? '✓' : isOptionWrong ? '×' : ''}</span>
                 </label>;
               })}
-            </fieldset>
+            </fieldset>}
             {lastPick && <div className={`explanation ${isSolved ? 'explanation-correct' : 'explanation-wrong'}`} role="status">
               <strong>
                 {isSolved
@@ -294,7 +337,7 @@ export default function Quiz() {
             <progress value={answered} max={attemptSize} aria-label="Số câu đã thử" />
             <div className="question-grid">
               {attempt!.questions.map((item, position) => {
-                const hasPicked = (picks[item.id]?.length ?? 0) > 0;
+                const hasPicked = (picks[item.id]?.length ?? 0) > 0 || Boolean(formResults[item.id]);
                 return <button key={item.id} disabled={busy} className={`${hasPicked ? 'answered' : ''} ${position === index ? 'current' : ''}`} onClick={() => changeQuestion(position)} aria-label={`Câu ${position + 1}, ${hasPicked ? 'đã thử' : 'chưa thử'}`} aria-current={position === index ? 'step' : undefined}>{position + 1}</button>;
               })}
             </div>

@@ -1,6 +1,6 @@
 import { NextResponse } from 'next/server';
 import { loadBank } from '../../../../lib/bank';
-import { bankVersion } from '../../../../lib/quiz-core.mjs';
+import { bankVersion, publicQuestion } from '../../../../lib/quiz-core.mjs';
 import { DEFAULT_SUBJECT, isValidSubject } from '../../../../lib/subjects.mjs';
 
 export const runtime = 'nodejs';
@@ -15,18 +15,12 @@ export async function GET(request: Request) {
     const headers = { ETag: `"${version}"`, 'Cache-Control': 'no-store' };
     const active = bank.filter((question) => question.active);
     return NextResponse.json({ version, excluded: bank.filter((question) => !question.active).length,
-      questions: active.map((question) => ({
-        id: question.id,
-        sourceNumber: question.sourceNumber,
-        ...(question.chapterId ? { chapterId: question.chapterId } : {}),
-        ...(question.chapterName ? { chapterName: question.chapterName } : {}),
-        prompt: question.prompt,
-        options: question.options,
-      })),
+      questions: active.map(publicQuestion),
       answerKeys: active.map((question) => ({
         id: question.id,
         correctKey: question.correctKey,
         explanation: question.explanation,
+        ...(question.inputFields ? { fieldAnswers: Object.fromEntries(question.inputFields.map((field) => [field.key, field.answer])) } : {}),
         ...(question.optionExplanations ? { optionExplanations: question.optionExplanations } : {}),
       })) }, { headers });
   } catch (error) {

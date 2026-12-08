@@ -2,9 +2,33 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { parseQuestions, source } from '../scripts/import-questions.mjs';
+import { publicQuestion, validateBank } from '../lib/quiz-core.mjs';
 import { CACHE_KEY, validateCache, readCache, writeCache, refreshCache, sampleCachedQuestions, readSeenIds, writeSeenIds, sampleUnseenQuestions } from '../lib/question-cache.mjs';
 const questions = parseQuestions(await readFile(source, 'utf8'));
 const bank = { version: 'a'.repeat(64), excluded: 0, questions };
+
+test('Hóa vô cơ excludes question 20 and restores the three integer fields from answer keys', async () => {
+  const sourceBank = validateBank(JSON.parse(await readFile(new URL('../data/hoa-vo-co-bank.json', import.meta.url), 'utf8')));
+  const active = sourceBank.filter((question) => question.active);
+  assert.deepEqual(sourceBank.filter((question) => !question.active).map((question) => question.sourceNumber), [20]);
+  assert.equal(active.length, 186);
+  const publicQuestions = active.map(publicQuestion);
+  const publicForm = publicQuestions.find((question) => question.sourceNumber === 15);
+  assert.deepEqual(publicForm.inputFields.map((field) => field.key), ['n', 'l', 'm']);
+  assert.ok(publicForm.inputFields.every((field) => !('answer' in field)));
+
+  const cache = await refreshCache(null, { setItem() {} }, async () => Response.json({
+    version: bank.version,
+    excluded: 1,
+    questions: publicQuestions,
+    answerKeys: active.map(({ id, correctKey, explanation, inputFields }) => ({
+      id, correctKey, explanation,
+      ...(inputFields ? { fieldAnswers: Object.fromEntries(inputFields.map(({ key, answer }) => [key, answer])) } : {}),
+    })),
+  }), 'hoa-vo-co');
+  const form = cache.questions.find((question) => question.sourceNumber === 15);
+  assert.deepEqual(form.inputFields.map((field) => field.answer), [3, 0, 0]);
+});
 function storage() {
   let text = null;
   return { getItem: () => text, setItem: (key, value) => { assert.equal(key, CACHE_KEY); text = value; } };

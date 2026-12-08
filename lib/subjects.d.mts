@@ -1,4 +1,4 @@
-export type SubjectId = 'ly-duoc' | 'ly-duoc-hard' | 'pldc' | 'pldc-hard';
+export type SubjectId = 'ly-duoc' | 'ly-duoc-hard' | 'hoa-vo-co' | 'pldc' | 'pldc-hard';
 export type PldcChapterId =
   | 'chat-luu'
   | 'van-chuyen'
