@@ -1051,7 +1051,7 @@ export default function PldcMindmapClient() {
                         x={node.x + 12}
                         y={node.y + attrTop + idx * 18}
                         fontSize={11.5}
-                        fontFamily="'Be Vietnam Pro', Arial, sans-serif"
+                        fontFamily="Arial, 'Times New Roman', sans-serif"
                         fill="#223f36"
                       >
                         {truncateLine(`${attr.visibility} ${attr.name}: ${attr.type}`, maxLineChars)}
@@ -1075,7 +1075,7 @@ export default function PldcMindmapClient() {
                         x={node.x + 12}
                         y={node.y + methodTop + 4 + idx * 18}
                         fontSize={11.5}
-                        fontFamily="'Be Vietnam Pro', Arial, sans-serif"
+                        fontFamily="Arial, 'Times New Roman', sans-serif"
                         fontWeight={500}
                         fill={color}
                       >
