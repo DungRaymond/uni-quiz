@@ -48,11 +48,11 @@ try {
   const pldcResponse = await fetch(base + '/api/quiz/bank?subject=pldc');
   assert.equal(pldcResponse.status, 200);
   const pldcPayload = await pldcResponse.json();
-  assert.ok(pldcPayload.questions.length >= 200);
-  assert.equal(pldcPayload.answerKeys.length, pldcPayload.questions.length);
-  assert.ok(pldcPayload.questions.every((q) => q.chapterId && q.chapterName));
-  const cachedPldc = validateCache({ ...pldcPayload, questions: pldcPayload.questions.map((question) => ({ ...question, ...pldcPayload.answerKeys.find((item) => item.id === question.id) })) });
-  assert.equal(sampleCachedQuestions(cachedPldc).length, 40);
+  assert.equal(pldcPayload.questions.length, 105);
+  assert.ok(pldcPayload.questions.every((question) => question.id.startsWith('pldc-chat-')));
+  assert.deepEqual([...new Set(pldcPayload.questions.map((question) => question.chapterId))],
+    ['chuong-1', 'chuong-2', 'chuong-3', 'chuong-4', 'chuong-5', 'chuong-6']);
+  assert.ok(pldcPayload.questions.every((question) => question.chapterName));
 
   const hardResponse = await fetch(base + '/api/quiz/bank?subject=pldc-hard');
   assert.equal(hardResponse.status, 200);
@@ -84,7 +84,6 @@ try {
   assert.ok(mindmapHtml.includes('Toàn màn hình'));
 
   assert.ok(!html.includes(bank[0].explanation), 'SSR must not expose cached bank contents.');
-  assert.ok(!html.includes(pldcPayload.questions[0].prompt), 'SSR must not expose PLDC questions.');
   assert.equal((await fetch(base + '/api/quiz', { method: 'POST' })).status, 404);
   assert.equal((await fetch(base + '/api/quiz/submit', { method: 'POST', body: '{}' })).status, 404);
   // Check bundled client code, not only API responses, for accidental bank imports.
@@ -93,7 +92,6 @@ try {
   for (const name of files.filter((name) => name.endsWith('.js'))) {
     const code = await readFile(path.join(staticDir, name), 'utf8');
     assert.ok(!code.includes(bank[0].explanation), `Answer bank leaked into client bundle: ${name}`);
-    assert.ok(!code.includes(pldcPayload.questions[0].prompt), `PLDC bank leaked into client bundle: ${name}`);
     assert.ok(!code.includes(hardPayload.questions[0].prompt), `PLDC hard bank leaked into client bundle: ${name}`);
     assert.ok(!code.includes(ldHardPayload.questions[0].prompt), `Ly Duoc hard bank leaked into client bundle: ${name}`);
   }

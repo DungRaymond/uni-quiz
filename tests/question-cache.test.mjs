@@ -4,8 +4,17 @@ import { readFile } from 'node:fs/promises';
 import { parseQuestions, source } from '../scripts/import-questions.mjs';
 import { publicQuestion, validateBank } from '../lib/quiz-core.mjs';
 import { CACHE_KEY, validateCache, readCache, writeCache, refreshCache, sampleCachedQuestions, readSeenIds, writeSeenIds, sampleUnseenQuestions } from '../lib/question-cache.mjs';
+import { getSubject } from '../lib/subjects.mjs';
 const questions = parseQuestions(await readFile(source, 'utf8'));
 const bank = { version: 'a'.repeat(64), excluded: 0, questions };
+
+test('PLDC chat uses cache and seen keys isolated from the removed legacy bank', () => {
+  const subject = getSubject('pldc');
+  assert.equal(subject.storageKey, 'uni-quiz-bank-v3:pldc-chat');
+  assert.equal(subject.seenKey, 'uni-quiz-seen-v2:pldc-chat');
+  assert.notEqual(subject.storageKey, 'uni-quiz-bank-v2:pldc');
+  assert.notEqual(subject.seenKey, 'uni-quiz-seen-v1:pldc');
+});
 
 test('Hóa vô cơ restores form answers and feedback for every wrong choice while excluding question 20', async () => {
   const sourceBank = validateBank(JSON.parse(await readFile(new URL('../data/hoa-vo-co-bank.json', import.meta.url), 'utf8')));
@@ -97,7 +106,7 @@ test('local sampling makes no requests and returns 40 unique questions each atte
   assert.equal(JSON.stringify(cache), before);
 });
 
-test('supports per-subject cache keys, API paths, and 2-to-5 options for pldc', async () => {
+test('supports per-subject cache keys, API paths, and 2-to-5 options for pldc-hard', async () => {
   const disk = new Map();
   const multiStorage = {
     getItem: (key) => disk.get(key) ?? null,
@@ -110,18 +119,18 @@ test('supports per-subject cache keys, API paths, and 2-to-5 options for pldc', 
   ));
   const pldcBank = { version: 'b'.repeat(64), excluded: 0, questions: pldcQuestions };
   const updated = await refreshCache(null, multiStorage, async (url) => {
-    assert.equal(url, '/api/quiz/bank?subject=pldc');
+    assert.equal(url, '/api/quiz/bank?subject=pldc-hard');
     return Response.json({
       version: pldcBank.version,
       excluded: 0,
       questions: pldcQuestions.map(({ correctKey, explanation, ...item }) => item),
       answerKeys: pldcQuestions.map((item) => ({ id: item.id, correctKey: item.correctKey, explanation: item.explanation })),
     });
-  }, 'pldc');
+  }, 'pldc-hard');
   assert.equal(updated.questions.length, 40);
-  assert.equal(readCache(multiStorage, 'pldc').version, pldcBank.version);
+  assert.equal(readCache(multiStorage, 'pldc-hard').version, pldcBank.version);
   assert.equal(readCache(multiStorage, 'ly-duoc'), null);
-  assert.ok(disk.has('uni-quiz-bank-v2:pldc'));
+  assert.ok(disk.has('uni-quiz-bank-v2:pldc-hard'));
 });
 
 test('sampleUnseenQuestions avoids repeating until entire 71-question bank is exhausted', () => {
@@ -155,7 +164,7 @@ test('sampleUnseenQuestions avoids repeating until entire 71-question bank is ex
 });
 
 test('sampleUnseenQuestions handles exact multiple of 40, per-subject isolation, and corrupt storage', () => {
-  const disk = new Map([['uni-quiz-seen-v1:pldc', '{broken-json']]);
+  const disk = new Map([['uni-quiz-seen-v1:pldc-hard', '{broken-json']]);
   const multiStorage = {
     getItem: (key) => disk.get(key) ?? null,
     setItem: (key, value) => disk.set(key, value),
@@ -177,11 +186,11 @@ test('sampleUnseenQuestions handles exact multiple of 40, per-subject isolation,
   assert.equal(a3.cycled, true);
   assert.equal(a3.seenCount, 40);
 
-  // Corrupt JSON on pldc recovers gracefully without affecting ly-duoc
-  assert.equal(readSeenIds(multiStorage, 'pldc').size, 0);
-  const p1 = sampleUnseenQuestions(eightyBank, multiStorage, 'pldc');
+  // Corrupt JSON on pldc-hard recovers gracefully without affecting ly-duoc
+  assert.equal(readSeenIds(multiStorage, 'pldc-hard').size, 0);
+  const p1 = sampleUnseenQuestions(eightyBank, multiStorage, 'pldc-hard');
   assert.equal(p1.questions.length, 40);
-  assert.equal(readSeenIds(multiStorage, 'pldc').size, 40);
+  assert.equal(readSeenIds(multiStorage, 'pldc-hard').size, 40);
 });
 
 test('sampleUnseenQuestions handles small chapter pool (< 40) with scopeKey', () => {
@@ -191,10 +200,10 @@ test('sampleUnseenQuestions handles small chapter pool (< 40) with scopeKey', ()
     setItem: (key, value) => disk.set(key, value),
   };
   const smallPool = { questions: questions.slice(0, 6) };
-  const res = sampleUnseenQuestions(smallPool, multiStorage, 'pldc', 40, 'quan-he-phap-luat');
+  const res = sampleUnseenQuestions(smallPool, multiStorage, 'pldc-hard', 40, 'quan-he-phap-luat');
   assert.equal(res.questions.length, 6);
   assert.equal(res.seenCount, 6);
-  assert.ok(disk.has('uni-quiz-seen-v1:pldc:quan-he-phap-luat'));
+  assert.ok(disk.has('uni-quiz-seen-v1:pldc-hard:quan-he-phap-luat'));
 });
 
 test('validateCache preserves optionExplanations and rejects malformed ones', () => {

@@ -92,7 +92,7 @@ export default function Home({
       <button className="button primary" onClick={start} disabled={busy || !canStart}>
         {busy ? 'Đang chuẩn bị…' : 'Bắt đầu luyện'} <span aria-hidden="true">→</span>
       </button>
-      {(selectedSubject === 'pldc' || selectedSubject === 'pldc-hard') && (
+      {selectedSubject === 'pldc-hard' && (
         <Link className="button secondary" href="/pldc/mindmap">
           Sơ đồ tư duy hướng đối tượng
         </Link>

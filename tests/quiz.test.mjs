@@ -2,10 +2,9 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { parseQuestions, createSeed, source } from '../scripts/import-questions.mjs';
-import { buildPldcSheetBank, createPldcSeed, pldcArchivePath, pldcOutputPath, pldcSheetCurationPath, pldcSheetSourcePath } from '../scripts/import-pldc.mjs';
 import { ABBR_RE, buildPldcHardBank, pldcHardOutputPath } from '../scripts/build-pldc-hard.mjs';
 import { buildLyDuocHardBank, lyDuocHardOutputPath } from '../scripts/build-ly-duoc-hard.mjs';
-import { LY_DUOC_HARD_CHAPTERS, PLDC_CHAPTERS, PLDC_HARD_CHAPTERS } from '../lib/subjects.mjs';
+import { LY_DUOC_HARD_CHAPTERS, PLDC_HARD_CHAPTERS } from '../lib/subjects.mjs';
 import { validateBank, sampleQuestions, publicQuestion, bankVersion, signAttempt, verifyAttempt, signBankVersion, verifyCachedAttempt, gradeQuestions, TOKEN_TTL } from '../lib/quiz-core.mjs';
 
 const markdown = await readFile(source, 'utf8');
@@ -123,43 +122,6 @@ test('accepts 2, 3, and 5-option questions and rejects out-of-range correctKey',
   assert.throws(() => validateBank([{ ...twoOpt, optionExplanations: { D: 'bad key' } }]), /sai định dạng/);
   assert.equal(validateBank([{ ...twoOpt, optionExplanations: { A: 'Lý do sai' } }]).length, 1);
   assert.throws(() => gradeQuestions([twoOpt], { [twoOpt.id]: 'D' }), /không hợp lệ/);
-});
-
-test('PLDC bank JSON matches Phenikaa Google Sheet 5 chapters with full explanations and zero abbreviations', async () => {
-  const pldcJson = JSON.parse(await readFile(pldcOutputPath, 'utf8'));
-  const archiveJson = JSON.parse(await readFile(pldcArchivePath, 'utf8'));
-  assert.equal(pldcJson.length, 246);
-  assert.equal(validateBank(pldcJson), pldcJson);
-  const validChapterIds = new Set(PLDC_CHAPTERS.map((c) => c.id));
-  assert.ok(pldcJson.every((q) => q.id.startsWith('pldc-pk-') && q.active && validChapterIds.has(q.chapterId) && q.chapterName && q.options.length === 4));
-  assert.ok(pldcJson.every((q) => q.explanation.length >= 25 && !/Đáp án đúng:|bộ đề gốc|đáp án gốc|chọn nhầm/i.test(q.explanation)));
-  for (const q of pldcJson) {
-    assert.ok(q.optionExplanations, `Missing optionExplanations for ${q.id}`);
-    for (const opt of q.options) {
-      if (opt.key !== q.correctKey) {
-        const wrongExp = q.optionExplanations[opt.key];
-        assert.ok(wrongExp && wrongExp.length >= 20, `Missing wrong explanation for ${q.id}.${opt.key}`);
-        assert.equal(/đáp án đúng là|phương án đúng là|chọn đáp án [A-E]/i.test(wrongExp), false);
-      }
-    }
-  }
-  const abbrRe = /(?<![\p{L}\p{N}])(?:ĐCS(?:VN)?|BLLĐ|VPPL|TNPL|HNGĐ|XLVPHC|BLTT(?:HS|DS)|VKSNDTC|TANDTC|UBTVQH|UBND|HĐND|TAND|VKSND|CQNN|QPPL|VBQPPL|VBPL|HTPL|QHXH|QHPL|NLHV(?:DS)?|NLPL|ADPL|TCXH|SKPL|CXNT|PLĐC|BLDS|BLHS|XHCN|CHXHCN|CHXNCN|NNCHXHCN|CNXH|TNHH|TNCS|KT\s*-\s*XH|TP\.?\s*HCM|VN)(?![\p{L}\p{N}])/u;
-  for (const q of pldcJson) {
-    const texts = [q.prompt, ...q.options.map((o) => o.text), q.explanation, ...Object.values(q.optionExplanations)];
-    for (const text of texts) {
-      assert.equal(abbrRe.test(text), false, `Abbreviation found in ${q.id}: ${text}`);
-    }
-  }
-  for (const chapter of PLDC_CHAPTERS) {
-    assert.ok(pldcJson.some((q) => q.chapterId === chapter.id), `Missing questions for chapter ${chapter.id}`);
-  }
-  assert.equal(sampleQuestions(pldcJson).length, 40);
-  const sheetItems = JSON.parse(await readFile(pldcSheetSourcePath, 'utf8'));
-  const curationMap = JSON.parse(await readFile(pldcSheetCurationPath, 'utf8'));
-  assert.deepEqual(pldcJson, buildPldcSheetBank(sheetItems, curationMap));
-  const seedSql = createPldcSeed({ bank: pldcJson, archived: archiveJson });
-  assert.ok(seedSql.includes('public.archived_questions'));
-  assert.ok(seedSql.includes('public.questions'));
 });
 
 test('PLDC hard bank JSON has 500 tricky questions (100/chapter), balanced keys, non-spoiler explanations, zero abbreviations', async () => {

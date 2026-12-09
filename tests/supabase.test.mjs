@@ -35,6 +35,8 @@ test('loads all pages using service credentials without caching', async (t) => {
   const offsets = [];
   stub(t, async (input, init) => {
     const url = new URL(input);
+    assert.equal(url.searchParams.get('id'), 'like.ly-duoc-*');
+    assert.equal(url.searchParams.get('data->>subject'), null);
     const offset = Number(url.searchParams.get('offset'));
     offsets.push(offset);
     assert.equal(init.headers.apikey, 'private-test-service-role');
@@ -45,6 +47,19 @@ test('loads all pages using service credentials without caching', async (t) => {
   const remote = await loadBank();
   assert.deepEqual(remote, bank);
   assert.deepEqual(offsets, [0, 20, 40, 60, 71]);
+});
+test('loads the separate PLDC chat bank by subject and id prefix', async (t) => {
+  let requests = 0;
+  stub(t, async (input) => {
+    const url = new URL(input);
+    assert.equal(url.searchParams.get('data->>subject'), 'eq.pldc');
+    assert.equal(url.searchParams.get('id'), 'like.pldc-chat-*');
+    requests++;
+    return Response.json(requests === 1 ? [row(bank[0])] : []);
+  });
+  const remote = await loadBank('pldc');
+  assert.equal(remote.length, 1);
+  assert.equal(requests, 2);
 });
 test('never falls back when Supabase is unavailable; error never contains response secrets', async (t) => {
   stub(t, async () => Response.json({ code: 'PGRST205', message: 'private-test-service-role' }, { status: 404 }));

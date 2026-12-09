@@ -1,5 +1,11 @@
 export type SubjectId = 'ly-duoc' | 'ly-duoc-hard' | 'hoa-vo-co' | 'pldc' | 'pldc-hard';
 export type PldcChapterId =
+  | 'chuong-1'
+  | 'chuong-2'
+  | 'chuong-3'
+  | 'chuong-4'
+  | 'chuong-5'
+  | 'chuong-6'
   | 'chat-luu'
   | 'van-chuyen'
   | 'nhiet-dong'
@@ -10,8 +16,6 @@ export type PldcChapterId =
   | 'nha-nuoc'
   | 'phap-luat'
   | 'quan-he-phap-luat'
-  | 'vi-pham-phap-luat'
-  | 'he-thong-phap-luat'
   | 'quy-pham-van-ban'
   | 'vi-pham-trach-nhiem';
 
@@ -36,6 +40,5 @@ export const PLDC_HARD_CHAPTERS: PldcChapterInfo[];
 export const LY_DUOC_HARD_CHAPTERS: PldcChapterInfo[];
 export function isValidSubject(id: unknown): id is SubjectId;
 export function getSubject(id: unknown): SubjectInfo | null;
-export function getPldcChapter(id: unknown): PldcChapterInfo | null;
 export function getSubjectChapters(subjectId: unknown): PldcChapterInfo[];
 export function isValidChapterForSubject(subjectId: unknown, chapterId: unknown): boolean;

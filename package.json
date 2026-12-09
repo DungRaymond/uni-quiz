@@ -11,8 +11,6 @@
     "test:smoke": "node tests/smoke.mjs",
     "import:questions": "node scripts/import-questions.mjs",
     "check:questions": "node scripts/import-questions.mjs --check",
-    "import:pldc": "node scripts/import-pldc.mjs",
-    "check:pldc": "node scripts/import-pldc.mjs --check",
     "build:pldc-hard": "node scripts/build-pldc-hard.mjs",
     "check:pldc-hard": "node scripts/build-pldc-hard.mjs --check",
     "build:ly-duoc-hard": "node scripts/build-ly-duoc-hard.mjs",

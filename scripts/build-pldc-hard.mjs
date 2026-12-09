@@ -8,7 +8,6 @@ import { PLDC_HARD_CHAPTERS } from '../lib/subjects.mjs';
 const root = fileURLToPath(new URL('../', import.meta.url));
 export const pldcHardDir = path.join(root, 'data', 'pldc-hard');
 export const pldcHardOutputPath = path.join(root, 'data', 'pldc-hard-bank.json');
-export const pldcBasePath = path.join(root, 'data', 'pldc-bank.json');
 
 const SHARD_CHAPTERS = [
   { file: 'ch1-a.json', chapterId: 'nha-nuoc', expectedCount: 30 },
@@ -77,8 +76,6 @@ function shuffleOptionsDeterministically(question, seedKey) {
 
 export async function buildPldcHardBank() {
   const chapterById = new Map(PLDC_HARD_CHAPTERS.map((c) => [c.id, c]));
-  const baseBank = JSON.parse(await readFile(pldcBasePath, 'utf8'));
-  const basePrompts = new Set(baseBank.map((q) => normalizePrompt(q.prompt)));
 
   const rawQuestions = [];
   for (const shard of SHARD_CHAPTERS) {
@@ -103,9 +100,6 @@ export async function buildPldcHardBank() {
     const norm = normalizePrompt(prompt);
     if (seenPrompts.has(norm)) {
       throw new Error(`Câu hỏi trùng lặp giữa ${id} (${item.shardFile}) và ${seenPrompts.get(norm)}: ${prompt}`);
-    }
-    if (basePrompts.has(norm)) {
-      throw new Error(`Câu hỏi ${id} (${item.shardFile}) trùng với ngân hàng Phenikaa cơ bản: ${prompt}`);
     }
     seenPrompts.set(norm, `${id} (${item.shardFile})`);
 

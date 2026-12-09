@@ -494,7 +494,7 @@ export default function PldcMindmapClient() {
   return (
     <>
       <header className="container header">
-        <Link className="brand" href="/?subject=pldc">
+        <Link className="brand" href="/?subject=pldc-hard">
           <div className="brand-mark" aria-hidden="true">U<span>.</span></div>
           <div className="brand-name">Uni<span>Pháp luật đại cương · Sơ đồ tư duy</span></div>
         </Link>
@@ -505,7 +505,7 @@ export default function PldcMindmapClient() {
               ? `Bao đóng hợp lệ · ${closureReport.stats.boundaryLeaks} rò rỉ biên`
               : 'Kiểm tra bao đóng'}
           </span>
-          <Link className="button secondary" href="/?subject=pldc">
+          <Link className="button secondary" href="/?subject=pldc-hard">
             Luyện trắc nghiệm →
           </Link>
         </div>
@@ -1326,7 +1326,7 @@ export default function PldcMindmapClient() {
                   <div className="inspector-footer">
                     <Link
                       className="button primary full"
-                      href={`/?subject=pldc&chapter=${selectedModule.quizChapterId}`}
+                      href={`/?subject=pldc-hard&chapter=${selectedModule.quizChapterId}`}
                     >
                       Luyện trắc nghiệm chương này →
                     </Link>

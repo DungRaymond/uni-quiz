@@ -9,7 +9,7 @@ import {
   getNodeClosure,
   validateMindmapClosure,
 } from '../lib/pldc-mindmap.mjs';
-import { PLDC_CHAPTERS } from '../lib/subjects.mjs';
+import { PLDC_HARD_CHAPTERS } from '../lib/subjects.mjs';
 
 test('PLDC OOP mind map satisfies strict structural, geometric, and encapsulation closure', () => {
   const report = validateMindmapClosure();
@@ -20,7 +20,7 @@ test('PLDC OOP mind map satisfies strict structural, geometric, and encapsulatio
   assert.equal(report.stats.boundaryLeaks, 0);
   assert.equal(report.stats.coreLoopModules, 5);
 
-  const chapterIds = new Set(PLDC_CHAPTERS.map((c) => c.id));
+  const chapterIds = new Set(PLDC_HARD_CHAPTERS.map((c) => c.id));
   for (const mod of MINDMAP_MODULES) {
     assert.ok(chapterIds.has(mod.quizChapterId), `Invalid quizChapterId on ${mod.id}`);
   }
