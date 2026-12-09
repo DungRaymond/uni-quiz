@@ -11,7 +11,7 @@ test('Hóa vô cơ restores form answers and feedback for every wrong choice whi
   const sourceBank = validateBank(JSON.parse(await readFile(new URL('../data/hoa-vo-co-bank.json', import.meta.url), 'utf8')));
   const active = sourceBank.filter((question) => question.active);
   assert.deepEqual(sourceBank.filter((question) => !question.active).map((question) => question.sourceNumber), [20]);
-  assert.equal(active.length, 232);
+  assert.equal(active.length, 319);
   const publicQuestions = active.map(publicQuestion);
   const publicForm = publicQuestions.find((question) => question.sourceNumber === 15);
   assert.deepEqual(publicForm.inputFields.map((field) => field.key), ['n', 'l', 'm']);

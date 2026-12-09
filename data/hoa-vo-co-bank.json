@@ -150,7 +150,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Theo quy tắc chắn Slater, electron 1s còn lại chắn 0,30, nên Z hiệu dụng = 5,70. Dùng gần đúng E = −13,6 × 5,70²/1² ≈ −441,9 eV; không phải giá trị thực nghiệm.",
+    "explanation": "Áp dụng quy tắc chắn Slater: Z* = Z − σ và công thức năng lượng AO gần đúng: Eₙ = −13,6 × (Z*)² / n² (eV). Với C (Z = 6, cấu hình 1s²2s²2p²), một electron 1s bị electron 1s còn lại chắn σ = 0,30 ⇒ Z* = 6 − 0,30 = 5,70. Thay vào công thức (n = 1): E₁s = −13,6 × 5,70² / 1² ≈ −441,9 eV (giá trị mô hình gần đúng, không phải giá trị thực nghiệm).",
     "active": true,
     "exclusionReason": null,
     "optionExplanations": {
@@ -182,7 +182,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Theo Slater, ba electron khác trong nhóm 2s, 2p chắn 3 × 0,35; hai electron 1s chắn 2 × 0,85. Z hiệu dụng = 3,25. Dùng gần đúng E = −13,6 × 3,25²/2² ≈ −35,9 eV.",
+    "explanation": "Áp dụng quy tắc chắn Slater: Z* = Z − σ và công thức năng lượng AO gần đúng: Eₙ = −13,6 × (Z*)² / n² (eV). Với C (Z = 6, cấu hình 1s²2s²2p²), xét electron 2s: 3 electron còn lại trong nhóm (2s, 2p) chắn 3 × 0,35 = 1,05 và 2 electron lớp 1s chắn 2 × 0,85 = 1,70, nên σ = 1,05 + 1,70 = 2,75 ⇒ Z* = 6 − 2,75 = 3,25. Thay vào (n = 2): E₂s = −13,6 × 3,25² / 2² ≈ −35,9 eV.",
     "active": true,
     "exclusionReason": null,
     "optionExplanations": {
@@ -214,7 +214,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Slater xếp 2s và 2p cùng nhóm chắn, nên Z hiệu dụng = 3,25 và E ≈ −35,9 eV như câu 6. Đây là kết quả gần đúng, không có nghĩa năng lượng 2s và 2p thực sự bằng nhau.",
+    "explanation": "Áp dụng quy tắc chắn Slater: Z* = Z − σ và công thức năng lượng AO gần đúng: Eₙ = −13,6 × (Z*)² / n² (eV). Slater xếp 2s và 2p vào cùng một nhóm chắn nên đối với electron 2p của C (Z = 6): σ = 3 × 0,35 + 2 × 0,85 = 2,75 ⇒ Z* = 6 − 2,75 = 3,25. Thay vào (n = 2): E₂p = −13,6 × 3,25² / 2² ≈ −35,9 eV (kết quả gần đúng theo mô hình, không có nghĩa 2s và 2p thực sự bằng năng lượng nhau).",
     "active": true,
     "exclusionReason": null,
     "optionExplanations": {
@@ -655,7 +655,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Trong F₂, hai orbital π*2p đều đầy, không có electron độc thân. Có 8 electron hóa trị liên kết và 6 phản liên kết, nên bậc liên kết = (8 − 6)/2 = 1.",
+    "explanation": "Áp dụng công thức tính bậc liên kết theo thuyết MO: BO = (N_lk − N_plk) / 2, trong đó N_lk là tổng số electron trên các MO liên kết và N_plk là tổng số electron trên các MO phản liên kết. Trong phân tử F₂ (14 electron hóa trị), hai orbital π*2p đều đầy và không có electron độc thân (nghịch từ), với N_lk = 8 và N_plk = 6, suy ra BO = (8 − 6) / 2 = 1 (liên kết đơn).",
     "active": true,
     "exclusionReason": null,
     "optionExplanations": {
@@ -1039,7 +1039,7 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "310 − 273,15 = 36,85 °C, xấp xỉ 37 °C.",
+    "explanation": "Áp dụng công thức chuyển đổi nhiệt độ giữa thang Kelvin và thang Celsius: t(°C) = T(K) − 273,15. Thay T = 310 K vào công thức: t = 310 − 273,15 = 36,85 °C, làm tròn gần đúng bằng 37 °C.",
     "active": true,
     "exclusionReason": null,
     "optionExplanations": {
@@ -1199,7 +1199,7 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Lấy trung bình có trọng số theo độ phổ biến: 10 × 0,20 + 11 × 0,80 = 10,8.",
+    "explanation": "Áp dụng công thức tính nguyên tử khối trung bình từ độ phổ biến đồng vị: M̄ = Σ(Aᵢ × xᵢ) = A₁x₁ + A₂x₂. Thay số với A₁ = 10 (x₁ = 20% = 0,20) và A₂ = 11 (x₂ = 80% = 0,80): M̄ = 10 × 0,20 + 11 × 0,80 = 2,0 + 8,8 = 10,8.",
     "active": true,
     "exclusionReason": null,
     "optionExplanations": {
@@ -1231,7 +1231,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Gọi x là phần đồng vị ⁶⁵X: 63(1 − x) + 65x = 63,6, nên x = 0,30.",
+    "explanation": "Áp dụng công thức nguyên tử khối trung bình cho hệ hai đồng vị: M̄ = A₁(1 − x) + A₂x, trong đó x là phần mol của đồng vị ⁶⁵X. Thay số: 63(1 − x) + 65x = 63,6 ⇒ 63 + 2x = 63,6 ⇒ x = 0,6 / 2 = 0,30 (tức 30%).",
     "active": true,
     "exclusionReason": null,
     "optionExplanations": {
@@ -1327,7 +1327,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Số mol Na⁺ = (1,2044 × 10²⁴)/(6,022 × 10²³) = 2,00 mol. Mỗi đơn vị công thức Na₂SO₄ chứa hai Na⁺, nên có 1,00 mol Na₂SO₄, khối lượng 142 g.",
+    "explanation": "Áp dụng công thức liên hệ số hạt và khối lượng: n = N / N_A (với N_A = 6,022 × 10²³ mol⁻¹) và m = n × M. Số mol ion Na⁺ là n(Na⁺) = (1,2044 × 10²⁴) / (6,022 × 10²³) = 2,00 mol. Vì mỗi phân tử Na₂SO₄ chứa 2 ion Na⁺ nên n(Na₂SO₄) = n(Na⁺) / 2 = 2,00 / 2 = 1,00 mol. Suy ra m(Na₂SO₄) = 1,00 × 142 = 142 g.",
     "active": true,
     "exclusionReason": null,
     "optionExplanations": {
@@ -1391,7 +1391,7 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Tỉ lệ khối lượng Y:X là 60:40, nên m(Y) = 12,0 × 60/40 = 18,0 g.",
+    "explanation": "Theo định luật thành phần không đổi, tỉ lệ khối lượng hai nguyên tố không đổi trong mọi mẫu chất tinh khiết: m(Y) / m(X) = %Y / %X ⇒ m(Y) = m(X) × (%Y / %X). Thay số: m(Y) = 12,0 × (60,0 / 40,0) = 12,0 × 1,5 = 18,0 g.",
     "active": true,
     "exclusionReason": null,
     "optionExplanations": {
@@ -1455,7 +1455,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Đề dùng quy ước 0 °C, 1 atm nên Vₘ ≈ 22,4 L/mol và V ≈ 0,50 × 22,4 = 11,2 L. Nếu dùng 0 °C, 1 bar thì V ≈ 11,36 L.",
+    "explanation": "Áp dụng công thức tính thể tích khí lý tưởng: V = n × V_m (với thể tích mol chuẩn ở 0 °C, 1 atm là V_m = RT / P ≈ 22,4 L/mol). Thay n = 0,50 mol: V = 0,50 × 22,4 = 11,2 L (nếu dùng chuẩn 0 °C, 1 bar thì V_m ≈ 22,71 L/mol và V ≈ 11,36 L).",
     "active": true,
     "exclusionReason": null,
     "optionExplanations": {
@@ -1519,7 +1519,7 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Thể tích và lượng khí không đổi nên P/T không đổi, với T tính bằng K. P₂ = 1,00 × 400,15/300,15 ≈ 1,33 atm.",
+    "explanation": "Khi thể tích V và số mol khí n không đổi, áp dụng định luật Gay-Lussac (Charles–Amontons): P₁ / T₁ = P₂ / T₂ ⇒ P₂ = P₁ × (T₂ / T₁), với T(K) = t(°C) + 273,15. Đổi nhiệt độ: T₁ = 27 + 273,15 = 300,15 K; T₂ = 127 + 273,15 = 400,15 K. Thay số: P₂ = 1,00 × (400,15 / 300,15) ≈ 1,33 atm.",
     "active": true,
     "exclusionReason": null,
     "optionExplanations": {
@@ -1551,7 +1551,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Ca → Ca²⁺ nhường 2 e⁻, nên đương lượng gam = 40/2 = 20 g/đương lượng.",
+    "explanation": "Áp dụng công thức tính đương lượng gam trong phản ứng oxi hóa–khử: Đ = M / n_e, trong đó n_e là số electron trao đổi cho mỗi tiểu phân. Quá trình Ca → Ca²⁺ + 2e⁻ có n_e = 2 và M(Ca) = 40 g/mol, nên Đ(Ca) = 40 / 2 = 20 g/đương lượng.",
     "active": true,
     "exclusionReason": null,
     "optionExplanations": {
@@ -1583,7 +1583,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Trong phản ứng trung hòa đã cho, mỗi mol H₂SO₄ trao đổi 2 mol H⁺; đương lượng gam = 98/2 = 49 g/đương lượng.",
+    "explanation": "Áp dụng công thức tính đương lượng gam của acid: Đ = M / n(H⁺), trong đó n(H⁺) là số mol proton trao đổi trên 1 mol acid trong phản ứng đang xét. Trong H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, mỗi mol H₂SO₄ nhường 2 mol H⁺ (n(H⁺) = 2), nên Đ(H₂SO₄) = 98 / 2 = 49 g/đương lượng.",
     "active": true,
     "exclusionReason": null,
     "optionExplanations": {
@@ -1647,7 +1647,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Sản phẩm K₂HPO₄ cho thấy mỗi mol H₃PO₄ chuyển hai H⁺; đương lượng gam = 98/2 = 49 g/đương lượng.",
+    "explanation": "Áp dụng công thức tính đương lượng gam của acid trong phản ứng cụ thể: Đ = M / n(H⁺), với n(H⁺) là số proton mà 1 phân tử acid đã trao đổi. Sản phẩm là K₂HPO₄ cho thấy H₃PO₄ mới nhường 2 H⁺ (n(H⁺) = 2), nên Đ(H₃PO₄) = 98 / 2 = 49 g/đương lượng.",
     "active": true,
     "exclusionReason": null,
     "optionExplanations": {
@@ -1679,7 +1679,7 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Na₂HPO₄ là sản phẩm; mỗi mol H₃PO₄ nhường hai H⁺ nên đương lượng gam là 98/2 = 49 g/đương lượng.",
+    "explanation": "Áp dụng công thức tính đương lượng gam của acid: Đ = M / n(H⁺), với n(H⁺) là số proton thực tế trao đổi trong phản ứng. Sản phẩm Na₂HPO₄ chứng tỏ mỗi mol H₃PO₄ đã nhường 2 mol H⁺ (n(H⁺) = 2), nên Đ(H₃PO₄) = 98 / 2 = 49 g/đương lượng.",
     "active": true,
     "exclusionReason": null,
     "optionExplanations": {
@@ -1711,7 +1711,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "NaOH có đương lượng gam 40 g/đương lượng; m=0,1×0,400×40=1,6 g.",
+    "explanation": "Áp dụng công thức tính khối lượng chất tan từ nồng độ đương lượng: m = C_N × V(L) × Đ, trong đó Đ = M / n(OH⁻). Với NaOH: M = 40 g/mol, n(OH⁻) = 1 ⇒ Đ = 40 g/đl; V = 400 mL = 0,400 L; C_N = 0,1 N. Thay số: m = 0,1 × 0,400 × 40 = 1,6 g.",
     "active": true,
     "exclusionReason": null,
     "optionExplanations": {
@@ -1743,7 +1743,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "m=0,1×0,200×40=0,8 g, vì đương lượng gam NaOH là 40 g/đương lượng.",
+    "explanation": "Áp dụng công thức tính khối lượng chất tan từ nồng độ đương lượng: m = C_N × V(L) × Đ, với Đ(NaOH) = M / 1 = 40 g/đl. Thay C_N = 0,1 N và V = 200 mL = 0,200 L: m = 0,1 × 0,200 × 40 = 0,8 g.",
     "active": true,
     "exclusionReason": null,
     "optionExplanations": {
@@ -2543,7 +2543,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "F₂ có bậc liên kết (8 − 6)/2 = 1; mọi electron đều ghép đôi nên phân tử nghịch từ.",
+    "explanation": "Áp dụng công thức bậc liên kết theo thuyết MO: BO = (N_lk − N_plk) / 2. Phân tử F₂ có N_lk = 8 electron liên kết và N_plk = 6 electron phản liên kết, nên BO = (8 − 6) / 2 = 1; mọi electron đều đã ghép đôi nên phân tử nghịch từ.",
     "active": true,
     "exclusionReason": null,
     "optionExplanations": {
@@ -3855,7 +3855,7 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Theo mô hình che chắn đã nêu, Z hiệu dụng là 3,25; thay vào E ≈ −13,6Z² hiệu dụng/n² cho kết quả gần −35,9 eV.",
+    "explanation": "Áp dụng quy tắc chắn Slater: Z* = Z − σ và công thức năng lượng AO gần đúng: Eₙ = −13,6 × (Z*)² / n² (eV). Theo mô hình che chắn đã nêu cho 2s của C (Z = 6, n = 2), Z* = 3,25 ⇒ E₂s = −13,6 × 3,25² / 2² ≈ −35,9 eV.",
     "active": true,
     "exclusionReason": null,
     "optionExplanations": {
@@ -4015,7 +4015,7 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Năng lượng cần hấp thụ bằng độ chênh giữa E₂ = −3,40 eV và E₁ = −13,60 eV, tức 10,20 eV.",
+    "explanation": "Áp dụng công thức mức năng lượng nguyên tử H: Eₙ = −13,6 / n² (eV) và độ biến thiên năng lượng kích thích: ΔE = E_cuối − E_đầu = −13,6 × (1/n₂² − 1/n₁²) (eV). Từ n₁ = 1 lên n₂ = 2: E₁ = −13,60 eV, E₂ = −13,6 / 2² = −3,40 eV ⇒ ΔE = (−3,40) − (−13,60) = 10,20 eV.",
     "active": true,
     "exclusionReason": null,
     "optionExplanations": {
@@ -4047,7 +4047,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Photon phát ra có năng lượng |E₂−E₃| = 13,6(1/2²−1/3²) eV ≈ 1,89 eV.",
+    "explanation": "Áp dụng công thức năng lượng photon phát xạ khi electron chuyển mức trong nguyên tử H: E_photon = |E_đầu − E_cuối| = 13,6 × |1/n₁² − 1/n₂²| (eV). Chuyển từ n₁ = 3 về n₂ = 2: E_photon = 13,6 × (1/2² − 1/3²) = 13,6 × (1/4 − 1/9) = 13,6 × 5/36 ≈ 1,89 eV.",
     "active": true,
     "exclusionReason": null,
     "optionExplanations": {
@@ -4847,7 +4847,7 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Với [L]≈[L′], gần đúng [ML′]/[ML]≈10⁷ nên ML′ ưu thế.",
+    "explanation": "Áp dụng biểu thức hằng số bền phức chất: K_b(ML) = [ML] / ([M][L]) ⇒ [ML] = K_b(ML)[M][L]. Chia hai biểu thức cho nhau: [ML'] / [ML] = [K_b(ML') / K_b(ML)] × ([L'] / [L]). Với [L'] ≈ [L]: [ML'] / [ML] ≈ 10¹² / 10⁵ = 10⁷ >> 1, nên phức ML' chiếm ưu thế vượt trội.",
     "active": true,
     "exclusionReason": null,
     "optionExplanations": {
@@ -5007,7 +5007,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Hằng số không bền là nghịch đảo hằng số bền.",
+    "explanation": "Áp dụng quan hệ giữa hằng số không bền K_kb và hằng số bền tổng cộng K_b (hai quá trình thuận–nghịch của cùng cân bằng): K_kb = 1 / K_b. Với K_b = 10¹⁰, suy ra K_kb = 1 / 10¹⁰ = 10⁻¹⁰.",
     "active": true,
     "exclusionReason": null,
     "optionExplanations": {
@@ -5071,7 +5071,7 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Mỗi electron ở t₂g đóng góp -0,4Δo; ba electron cho -1,2Δo.",
+    "explanation": "Áp dụng công thức tính năng lượng ổn định trường tinh thể bát diện (bỏ qua năng lượng ghép đôi P): CFSE = (−0,4 × n(t₂g) + 0,6 × n(e_g))Δ_o. Với cấu hình d³ (t₂g³e_g⁰), thay n(t₂g) = 3 và n(e_g) = 0: CFSE = (−0,4 × 3 + 0,6 × 0)Δ_o = −1,2Δ_o.",
     "active": true,
     "exclusionReason": null,
     "optionExplanations": {
@@ -5263,7 +5263,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Cấu hình t₂g⁶e_g⁰; CFSE = 6(-0,4Δo) = -2,4Δo.",
+    "explanation": "Áp dụng công thức tính năng lượng ổn định trường tinh thể bát diện (bỏ qua năng lượng ghép đôi P): CFSE = (−0,4 × n(t₂g) + 0,6 × n(e_g))Δ_o. Cấu hình d⁶ bát diện spin thấp là t₂g⁶e_g⁰ (n(t₂g) = 6, n(e_g) = 0), nên CFSE = 6 × (−0,4Δ_o) + 0 = −2,4Δ_o.",
     "active": true,
     "exclusionReason": null,
     "optionExplanations": {
@@ -5551,7 +5551,7 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "HCl là acid mạnh, nên ở nồng độ 0,01 M có [H⁺] xấp xỉ 0,01 M và pH = 2.",
+    "explanation": "Áp dụng công thức tính pH của dung dịch acid mạnh phân ly hoàn toàn: pH = −lg[H⁺]. Với HCl 0,01 M, [H⁺] = 0,01 = 10⁻² M ⇒ pH = −lg(10⁻²) = 2.",
     "active": true,
     "exclusionReason": null,
     "optionExplanations": {
@@ -5615,7 +5615,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Ba(OH)₂ điện li tạo hai OH⁻ trên mỗi công thức, nên [OH⁻] = 0,010 M; pOH = 2 và pH = 12, không có trong các lựa chọn số.",
+    "explanation": "Áp dụng công thức tính pH của dung dịch base mạnh: [OH⁻] = n × C_M, pOH = −lg[OH⁻] và pH = 14 − pOH (ở 25 °C). Ba(OH)₂ phân ly cho 2 OH⁻ nên [OH⁻] = 2 × 0,005 = 0,010 M ⇒ pOH = −lg(0,010) = 2 ⇒ pH = 14 − 2 = 12 (không có trong các lựa chọn số).",
     "active": true,
     "exclusionReason": null,
     "optionExplanations": {
@@ -5679,7 +5679,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Dung dịch 5% xấp xỉ 50 g NaCl/L, tức 0,856 mol/L; tính gần đúng hai tiểu phân sau phân ly, áp suất thẩm thấu vượt khoảng đẳng trương đã nêu.",
+    "explanation": "Áp dụng công thức nồng độ mol C_M = m / (M × V) và áp suất thẩm thấu Van 't Hoff: π = i × C_M × R × T. Dung dịch NaCl 5% (d ≈ 1 kg/L) chứa khoảng 50 g NaCl/L ⇒ C_M ≈ 50 / 58,44 ≈ 0,856 mol/L. Với NaCl phân ly gần đúng thành 2 tiểu phân (i ≈ 2) ở T ≈ 310 K: π ≈ 2 × 0,856 × 0,082 × 310 ≈ 43,5 atm >> 7,0–7,5 atm (ưu trương mạnh).",
     "active": true,
     "exclusionReason": null,
     "optionExplanations": {
@@ -5807,7 +5807,7 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Thương số phản ứng là [NO₂]²/[N₂O₄] = 6,4, lớn hơn Kc = 0,21; hệ dịch chuyển theo chiều làm giảm NO₂.",
+    "explanation": "Áp dụng biểu thức thương số phản ứng: Q_c = [NO₂]² / [N₂O₄]. Thay nồng độ tức thời: Q_c = 0,80² / 0,10 = 0,64 / 0,10 = 6,4. Vì Q_c = 6,4 > K_c = 0,21 nên cân bằng dịch chuyển theo chiều nghịch (làm giảm NO₂, tăng N₂O₄).",
     "active": true,
     "exclusionReason": null,
     "optionExplanations": {
@@ -5839,7 +5839,7 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Định luật tốc độ là v = k[NO₂]² vì bậc theo CO bằng 0; do đó [NO₂] = √(0,005/0,50) = 0,1 mol·L⁻¹.",
+    "explanation": "Áp dụng phương trình định luật tốc độ: v = k[NO₂]ᵃ[CO]ᵇ. Với a = 2, b = 0: v = k[NO₂]² ⇒ [NO₂] = √(v / k). Thay số: [NO₂] = √(0,005 / 0,50) = √0,01 = 0,10 mol·L⁻¹.",
     "active": true,
     "exclusionReason": null,
     "optionExplanations": {
@@ -6191,7 +6191,7 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Cộng hai phương trình và các biến thiên enthalpy: +180+(−114)=+66.",
+    "explanation": "Áp dụng định luật Hess cho tổng hai phản ứng nối tiếp: ΔH_tổng = ΔH₁ + ΔH₂. Cộng hai phương trình N₂ + O₂ → 2NO (ΔH₁ = +180 kJ) và 2NO + O₂ → 2NO₂ (ΔH₂ = −114 kJ), rút gọn 2NO thu được N₂ + 2O₂ → 2NO₂ với ΔH_tổng = +180 + (−114) = +66 kJ.",
     "active": true,
     "exclusionReason": null,
     "optionExplanations": {
@@ -6831,7 +6831,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "ΔH = năng lượng phá liên kết − năng lượng tạo liên kết = (436+243)−2×431 = −183 kJ.",
+    "explanation": "Áp dụng công thức tính biến thiên enthalpy từ năng lượng liên kết khí: ΔH = ΣE(liên kết bị phá) − ΣE(liên kết hình thành). Với H₂(g) + Cl₂(g) → 2HCl(g): ΔH = [E(H–H) + E(Cl–Cl)] − 2E(H–Cl) = (436 + 243) − 2 × 431 = 679 − 862 = −183 kJ.",
     "active": true,
     "exclusionReason": null,
     "optionExplanations": {
@@ -6863,7 +6863,7 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "ln K = −ΔG°/(RT) ≈ 10000/(8,314×298) ≈ 4,03, nên K ≈ 56.",
+    "explanation": "Áp dụng công thức liên hệ Gibbs chuẩn và hằng số cân bằng: ΔG° = −RT ln K ⇒ ln K = −ΔG° / (RT) ⇒ K = e^(−ΔG°/(RT)). Đổi ΔG° = −10 kJ/mol = −10000 J/mol, với R = 8,314 J/(mol·K) và T = 298 K: ln K = 10000 / (8,314 × 298) ≈ 4,036 ⇒ K = e^4,036 ≈ 56.",
     "active": true,
     "exclusionReason": null,
     "optionExplanations": {
@@ -7087,7 +7087,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Cộng hai phương trình đã cho, CO triệt tiêu và thu được đúng phản ứng cần tìm. Vì vậy ΔH° = −110,5 − 283,0 = −393,5 kJ/mol.",
+    "explanation": "Áp dụng định luật Hess: ΔH°_tổng = ΔH₁° + ΔH₂°. Cộng hai phương trình đã cho, chất trung gian CO(k) ở hai vế triệt tiêu hết, thu được C(r) + O₂(k) → CO₂(k) với ΔH° = −110,5 + (−283,0) = −393,5 kJ/mol.",
     "active": true,
     "exclusionReason": null,
     "optionExplanations": {
@@ -7183,7 +7183,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "HCl điện ly hoàn toàn nên [H⁺] = 2,0 × 10⁻³ M. Do đó pH = −log(2,0 × 10⁻³) ≈ 2,70.",
+    "explanation": "Áp dụng công thức tính pH của dung dịch acid mạnh điện ly hoàn toàn: pH = −lg[H⁺]. Với HCl 2,0 × 10⁻³ M, [H⁺] = 2,0 × 10⁻³ M ⇒ pH = −lg(2,0 × 10⁻³) = 3 − lg(2,0) ≈ 2,70.",
     "active": true,
     "exclusionReason": null,
     "optionExplanations": {
@@ -7247,7 +7247,7 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "60 phút tương ứng ba chu kỳ bán rã, nên [A] = 0,80(1/2)³ = 0,10 M.",
+    "explanation": "Áp dụng công thức động học phản ứng bậc nhất theo chu kỳ bán rã: [A] = [A]₀ × (1/2)^(t / t_{1/2}). Với t = 60 phút, t_{1/2} = 20 phút (t / t_{1/2} = 3) và [A]₀ = 0,80 M: [A] = 0,80 × (1/2)³ = 0,80 / 8 = 0,10 M.",
     "active": true,
     "exclusionReason": null,
     "optionExplanations": {
@@ -7279,7 +7279,7 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Phần ³⁷X là 25,0%, nên khối lượng trung bình = 35·0,75 + 37·0,25 = 35,5.",
+    "explanation": "Áp dụng công thức khối lượng nguyên tử trung bình: M̄ = A₁x₁ + A₂x₂, với x₁ + x₂ = 1. Biết ³⁵X chiếm x₁ = 75,0% = 0,75 ⇒ ³⁷X chiếm x₂ = 1 − 0,75 = 0,25. Thay số: M̄ = 35 × 0,75 + 37 × 0,25 = 26,25 + 9,25 = 35,5.",
     "active": true,
     "exclusionReason": null,
     "optionExplanations": {
@@ -7407,7 +7407,7 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "ln(k₂/k₁) = Ea/R(1/T₁ − 1/T₂) ≈ 0,646. Suy ra k₂/k₁ = e^0,646 ≈ 1,91.",
+    "explanation": "Áp dụng phương trình Arrhenius dạng tích phân cho hai nhiệt độ: ln(k₂ / k₁) = (E_a / R) × (1/T₁ − 1/T₂). Đổi E_a = 50,0 kJ/mol = 50000 J/mol, R = 8,314 J/(mol·K), T₁ = 300 K, T₂ = 310 K: ln(k₃₁₀ / k₃₀₀) = (50000 / 8,314) × (1/300 − 1/310) ≈ 6013,95 × 1,0753×10⁻⁴ ≈ 0,6467 ⇒ k₃₁₀ / k₃₀₀ = e^0,6467 ≈ 1,91.",
     "active": true,
     "exclusionReason": null,
     "optionExplanations": {
@@ -7446,6 +7446,2786 @@
       "B": "Không biết là không phù hợp vì quan hệ Q < K đã xác định được chiều chuyển dịch.",
       "C": "Hệ chỉ cân bằng khi Q = K, không phải khi Q nhỏ hơn K.",
       "D": "Chiều nghịch sẽ làm Q giảm thêm, đi xa hơn điều kiện Q = K."
+    }
+  },
+  {
+    "id": "hoa-vo-co-234",
+    "sourceNumber": 234,
+    "prompt": "O trong H₂O có thể nhận liên kết hydrogen vì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tạo bốn liên kết cộng hóa trị"
+      },
+      {
+        "key": "B",
+        "text": "Mang điện 2− hoàn toàn"
+      },
+      {
+        "key": "C",
+        "text": "Không có electron hóa trị"
+      },
+      {
+        "key": "D",
+        "text": "Có cặp electron riêng"
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Nguyên tử O trong H₂O có độ âm điện lớn và còn 2 cặp electron hóa trị không liên kết (cặp electron riêng), nên có thể làm chất nhận liên kết hydrogen bằng cách tương tác tĩnh điện/cho-nhận với nguyên tử H mang điện tích dương một phần (Hδ⁺).",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Trong phân tử H₂O, nguyên tử O chỉ tạo 2 liên kết cộng hóa trị với 2 nguyên tử H, không phải 4 liên kết cộng hóa trị.",
+      "B": "Liên kết O–H là cộng hóa trị phân cực nên O chỉ mang điện tích âm một phần (δ−), không mang điện 2− hoàn toàn như ion O²⁻.",
+      "C": "Nguyên tử O có 6 electron hóa trị (2s²2p⁴), không phải không có electron hóa trị."
+    }
+  },
+  {
+    "id": "hoa-vo-co-235",
+    "sourceNumber": 235,
+    "prompt": "Chất A có áp suất hơi bão hòa lớn hơn chất B ở cùng nhiệt độ. Kết luận nào đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "B không bay hơi"
+      },
+      {
+        "key": "B",
+        "text": "A dễ bay hơi và thường sôi thấp hơn"
+      },
+      {
+        "key": "C",
+        "text": "A có lực liên phân tử mạnh hơn"
+      },
+      {
+        "key": "D",
+        "text": "A chắc chắn nặng hơn"
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Ở cùng nhiệt độ, áp suất hơi bão hòa càng lớn chứng tỏ lực tương tác liên phân tử càng yếu, phân tử dễ thoát khỏi bề mặt chất lỏng nên dễ bay hơi hơn và nhanh đạt áp suất khí quyển (thường có nhiệt độ sôi thấp hơn).",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Mọi chất lỏng ở nhiệt độ trên 0 K đều có áp suất hơi khác 0; áp suất hơi nhỏ hơn không có nghĩa là hoàn toàn không bay hơi.",
+      "C": "Lực tương tác liên phân tử mạnh hơn sẽ giữ phân tử chặt hơn và làm áp suất hơi nhỏ hơn, không phải lớn hơn.",
+      "D": "Khối lượng phân tử lớn hơn thường làm tăng lực London và giảm áp suất hơi; không thể kết luận A nặng hơn B."
+    }
+  },
+  {
+    "id": "hoa-vo-co-236",
+    "sourceNumber": 236,
+    "prompt": "Đồng kim loại dẫn điện ở trạng thái rắn vì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phân tử Cu phân cực"
+      },
+      {
+        "key": "B",
+        "text": "Electron hóa trị giải tỏa (delocalized)"
+      },
+      {
+        "key": "C",
+        "text": "Liên kết hydrogen"
+      },
+      {
+        "key": "D",
+        "text": "Ion Cu chuyển động tự do"
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Trong mạng tinh thể kim loại đồng, các electron hóa trị không định xứ ở từng nguyên tử mà giải tỏa (delocalized) tạo thành \"biển electron\" tự do di chuyển dưới tác dụng của điện trường, giúp kim loại dẫn điện tốt ngay ở trạng thái rắn.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Đồng kim loại cấu tạo từ mạng tinh thể nguyên tử/ion kim loại, không tồn tại dưới dạng các phân tử Cu phân cực riêng lẻ.",
+      "C": "Liên kết hydrogen chỉ xuất hiện giữa nguyên tử H liên kết với nguyên tử có độ âm điện lớn (F, O, N), không có trong kim loại đồng.",
+      "D": "Trong tinh thể rắn, các ion dương Cu chỉ dao động quanh vị trí cân bằng tại nút mạng chứ không chuyển động tự do như trong dung dịch."
+    }
+  },
+  {
+    "id": "hoa-vo-co-237",
+    "sourceNumber": 237,
+    "prompt": "Đá khô (CO₂ rắn) thăng hoa ở áp suất khí quyển vì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Là chất ion"
+      },
+      {
+        "key": "B",
+        "text": "Không có electron"
+      },
+      {
+        "key": "C",
+        "text": "Pha lỏng CO₂ không bền ở áp suất này"
+      },
+      {
+        "key": "D",
+        "text": "Liên kết C=O quá yếu"
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Điểm ba của CO₂ nằm ở áp suất khoảng 5,11 atm (> 1 atm). Vì vậy tại áp suất khí quyển 1 atm, pha lỏng của CO₂ không bền nhiệt động, nên CO₂ rắn chuyển trực tiếp sang pha khí (thăng hoa) khi tăng nhiệt độ.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "CO₂ là tinh thể phân tử cộng hóa trị không phân cực, không phải tinh thể ion.",
+      "B": "Phân tử CO₂ có đầy đủ các electron của C và O; không tồn tại chất hóa học nào không có electron.",
+      "D": "Liên kết đôi C=O trong phân tử CO₂ rất bền; sự thăng hoa chỉ phá vỡ lực phân tán London yếu giữa các phân tử chứ không phá vỡ liên kết C=O."
+    }
+  },
+  {
+    "id": "hoa-vo-co-238",
+    "sourceNumber": 238,
+    "prompt": "Ethanol tan tốt trong nước còn ethane hầu như không tan vì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ethane phản ứng hoàn toàn với nước"
+      },
+      {
+        "key": "B",
+        "text": "Nhóm −OH tạo liên kết hydrogen với nước"
+      },
+      {
+        "key": "C",
+        "text": "Ethane nặng hơn nhiều"
+      },
+      {
+        "key": "D",
+        "text": "Ethanol là hợp chất ion"
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Ethanol (C₂H₅OH) chứa nhóm −OH phân cực có khả năng tạo liên kết hydrogen bền với các phân tử H₂O, giúp trộn lẫn tốt trong nước. Ngược lại, ethane (C₂H₆) không phân cực và không tạo được liên kết hydrogen với nước.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Ethane là alkane trơ về mặt hóa học ở điều kiện thường, không phản ứng với nước.",
+      "C": "Khối lượng mol của ethane (30 g/mol) nhỏ hơn ethanol (46 g/mol), không phải nặng hơn nhiều.",
+      "D": "Ethanol là phân tử cộng hóa trị phân cực, không phải hợp chất ion."
+    }
+  },
+  {
+    "id": "hoa-vo-co-239",
+    "sourceNumber": 239,
+    "prompt": "Trong các anion halogenua sau, anion nào dễ bị phân cực nhất?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cl⁻"
+      },
+      {
+        "key": "B",
+        "text": "F⁻"
+      },
+      {
+        "key": "C",
+        "text": "Br⁻"
+      },
+      {
+        "key": "D",
+        "text": "I⁻"
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Độ phân cực của anion tăng khi bán kính ion và số lớp electron tăng (các electron lớp ngoài xa hạt nhân và bị hút yếu hơn, đám mây electron dễ bị biến dạng): F⁻ < Cl⁻ < Br⁻ < I⁻. Do đó I⁻ dễ bị phân cực nhất.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Cl⁻ có bán kính và số lớp electron nhỏ hơn nhiều so với các halogenua chu kỳ dưới nên đám mây electron khó biến dạng hơn.",
+      "B": "F⁻ là anion nhỏ nhất trong nhóm halogen, electron bị hạt nhân giữ rất chặt nên khó bị phân cực nhất.",
+      "C": "Br⁻ dễ bị phân cực hơn F⁻ và Cl⁻ nhưng vẫn có bán kính nhỏ hơn và giữ electron chặt hơn so với anion ở chu kỳ 5."
+    }
+  },
+  {
+    "id": "hoa-vo-co-240",
+    "sourceNumber": 240,
+    "prompt": "Khi chất lỏng tinh khiết sôi ở áp suất không đổi, nhiệt độ của chất lỏng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Không phụ thuộc áp suất"
+      },
+      {
+        "key": "B",
+        "text": "Giảm về 0°C"
+      },
+      {
+        "key": "C",
+        "text": "Tăng liên tục"
+      },
+      {
+        "key": "D",
+        "text": "Gần như không đổi"
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Trong suốt quá trình sôi của chất lỏng tinh khiết ở áp suất không đổi, toàn bộ nhiệt lượng cung cấp được dùng để thắng lực tương tác liên phân tử chuyển từ pha lỏng sang pha hơi (ẩn nhiệt hóa hơi) nên nhiệt độ giữ gần như không đổi.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Nhiệt độ sôi phụ thuộc rất mạnh vào áp suất bên ngoài (áp suất tăng thì nhiệt độ sôi tăng và ngược lại).",
+      "B": "Khi đang sôi (cung cấp nhiệt), nhiệt độ ở điểm sôi chứ không thể giảm về 0°C.",
+      "C": "Nhiệt độ chỉ tăng liên tục khi đun nóng chất lỏng trước điểm sôi hoặc đun nóng hơi sau khi đã hóa hơi hoàn toàn."
+    }
+  },
+  {
+    "id": "hoa-vo-co-241",
+    "sourceNumber": 241,
+    "prompt": "NH₃ có nhiệt độ sôi cao hơn xu hướng của PH₃, AsH₃, SbH₃ vì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tạo liên kết hydrogen"
+      },
+      {
+        "key": "B",
+        "text": "Có cấu trúc ion"
+      },
+      {
+        "key": "C",
+        "text": "Lực London mạnh nhất"
+      },
+      {
+        "key": "D",
+        "text": "Nguyên tử N lớn hơn Sb"
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Nguyên tử N có độ âm điện lớn, bán kính nhỏ và còn cặp electron riêng, giúp các phân tử NH₃ tạo liên kết hydrogen liên phân tử mạnh. Lực tương tác bổ sung này làm nhiệt độ sôi của NH₃ cao bất thường so với dãy PH₃, AsH₃, SbH₃.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "NH₃ là hợp chất cộng hóa trị phân cực ở trạng thái phân tử, không phải tinh thể ion.",
+      "C": "NH₃ có khối lượng phân tử và số electron nhỏ nhất trong dãy nên lực phân tán London của nó yếu nhất, không phải mạnh nhất.",
+      "D": "Bán kính nguyên tử N nhỏ hơn rất nhiều so với nguyên tử Sb (chu kỳ 2 so với chu kỳ 5)."
+    }
+  },
+  {
+    "id": "hoa-vo-co-242",
+    "sourceNumber": 242,
+    "prompt": "Muối ion có năng lượng mạng tinh thể lớn thường?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dễ nóng chảy"
+      },
+      {
+        "key": "B",
+        "text": "Không có lực hút"
+      },
+      {
+        "key": "C",
+        "text": "Bay hơi ở nhiệt độ phòng"
+      },
+      {
+        "key": "D",
+        "text": "Nóng chảy cao hơn nếu các yếu tố khác tương đương"
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Năng lượng mạng tinh thể lớn thể hiện lực hút tĩnh điện giữa cation và anion rất mạnh, đòi hỏi năng lượng nhiệt lớn hơn để phá vỡ cấu trúc mạng, nên muối có nhiệt độ nóng chảy cao hơn khi các yếu tố khác tương đương.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Năng lượng mạng càng lớn thì mạng tinh thể càng bền và càng khó nóng chảy, không phải dễ nóng chảy.",
+      "B": "Năng lượng mạng lớn chính là hệ quả trực tiếp của lực hút tĩnh điện Coulomb rất mạnh giữa các ion trái dấu.",
+      "C": "Hợp chất ion có áp suất hơi cực thấp ở nhiệt độ phòng nên không bay hơi ở nhiệt độ phòng."
+    }
+  },
+  {
+    "id": "hoa-vo-co-243",
+    "sourceNumber": 243,
+    "prompt": "Cation nào sau đây gây phân cực anion mạnh nhất?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mg²⁺"
+      },
+      {
+        "key": "B",
+        "text": "K⁺"
+      },
+      {
+        "key": "C",
+        "text": "Na⁺"
+      },
+      {
+        "key": "D",
+        "text": "Al³⁺"
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Theo quy tắc Fajans, khả năng gây phân cực của cation tăng khi điện tích dương lớn và bán kính cation nhỏ (mật độ điện tích z/r cao). Al³⁺ có điện tích +3 lớn nhất và bán kính nhỏ nhất trong bốn cation nên phân cực anion mạnh nhất.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Mg²⁺ có mật độ điện tích cao hơn các ion hóa trị +1, nhưng điện tích (+2) nhỏ hơn và bán kính lớn hơn so với ion hóa trị +3 cùng chu kỳ.",
+      "B": "K⁺ có điện tích nhỏ (+1) và bán kính lớn nhất trong bốn ion nên khả năng phân cực anion yếu nhất.",
+      "C": "Na⁺ chỉ mang điện tích +1 và có bán kính lớn hơn các ion đa điện tích cùng chu kỳ nên gây phân cực yếu."
+    }
+  },
+  {
+    "id": "hoa-vo-co-244",
+    "sourceNumber": 244,
+    "prompt": "Phân tử nào sau đây có lực phân tán London mạnh nhất?",
+    "options": [
+      {
+        "key": "A",
+        "text": "F₂"
+      },
+      {
+        "key": "B",
+        "text": "Cl₂"
+      },
+      {
+        "key": "C",
+        "text": "Br₂"
+      },
+      {
+        "key": "D",
+        "text": "I₂"
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Lực phân tán London tăng mạnh khi tổng số electron và kích thước đám mây electron (độ phân cực) tăng. Trong dãy halogen F₂ < Cl₂ < Br₂ < I₂, phân tử I₂ có đám mây electron lớn và dễ biến dạng nhất nên lực London mạnh nhất (là chất rắn ở điều kiện thường).",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "F₂ có số electron ít nhất và đám mây electron nhỏ, chặt nhất nên lực phân tán London yếu nhất.",
+      "B": "Cl₂ chỉ mới là chất khí ở điều kiện thường, lực London yếu hơn so với các halogen chu kỳ dưới.",
+      "C": "Br₂ là chất lỏng ở điều kiện thường, lực London mạnh hơn F₂ và Cl₂ nhưng vẫn yếu hơn halogen chu kỳ 5."
+    }
+  },
+  {
+    "id": "hoa-vo-co-245",
+    "sourceNumber": 245,
+    "prompt": "Xe có nhiệt độ sôi cao hơn Ne chủ yếu vì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Độ âm điện lớn hơn"
+      },
+      {
+        "key": "B",
+        "text": "Tạo liên kết ion"
+      },
+      {
+        "key": "C",
+        "text": "Ne có moment lưỡng cực vĩnh cửu lớn hơn"
+      },
+      {
+        "key": "D",
+        "text": "Đám mây electron lớn và dễ biến dạng hơn"
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Cả Xe và Ne đều là nguyên tử khí hiếm không phân cực chỉ tương tác bằng lực phân tán London. Xe (Z = 54) có nhiều lớp electron hơn Ne (Z = 10), nên đám mây electron lớn và dễ bị biến dạng (phân cực) hơn, tạo lực London mạnh hơn và nhiệt độ sôi cao hơn.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Khí hiếm tồn tại dạng đơn nguyên tử không tạo liên kết phân cực giữa các nguyên tử cùng loại nên độ âm điện không phải nguyên nhân tăng nhiệt độ sôi.",
+      "B": "Các nguyên tử khí hiếm Xe không tạo liên kết ion với nhau.",
+      "C": "Cả Ne và Xe đều đối xứng cầu nên có moment lưỡng cực vĩnh cửu bằng 0."
+    }
+  },
+  {
+    "id": "hoa-vo-co-246",
+    "sourceNumber": 246,
+    "prompt": "Một muối MX₂ có nhiệt độ nóng chảy thấp hơn dự đoán của mô hình mạng ion có thể do?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Là kim loại tinh khiết"
+      },
+      {
+        "key": "B",
+        "text": "Anion không có electron"
+      },
+      {
+        "key": "C",
+        "text": "Không có lực hút nào giữa các hạt"
+      },
+      {
+        "key": "D",
+        "text": "Cation phân cực mạnh, tăng tính cộng hóa trị và tạo đơn vị phân tử"
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Theo quy tắc Fajans, khi cation có mật độ điện tích lớn làm phân cực mạnh vỏ electron của anion, liên kết chuyển dần sang bản chất cộng hóa trị và tạo thành các phân tử hoặc mạch phân tử rời rạc; lực giữa các phân tử yếu hơn mạng ion 3 chiều nên nhiệt độ nóng chảy giảm mạnh.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "MX₂ là hợp chất gồm kim loại và phi kim/anion, không phải kim loại tinh khiết.",
+      "B": "Anion luôn có dư electron so với nguyên tử trung hòa, không thể không có electron.",
+      "C": "Mọi chất ngưng tụ ở trạng thái rắn đều tồn tại lực hút giữa các hạt cấu thành (liên kết hóa học hoặc lực liên phân tử)."
+    }
+  },
+  {
+    "id": "hoa-vo-co-247",
+    "sourceNumber": 247,
+    "prompt": "Chất nào sau đây tạo liên kết hydrogen mạnh giữa các phân tử?",
+    "options": [
+      {
+        "key": "A",
+        "text": "CH₄"
+      },
+      {
+        "key": "B",
+        "text": "CO₂"
+      },
+      {
+        "key": "C",
+        "text": "HCl"
+      },
+      {
+        "key": "D",
+        "text": "H₂O"
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Liên kết hydrogen mạnh hình thành khi H liên kết trực tiếp với nguyên tử có độ âm điện lớn, bán kính nhỏ (F, O, N) còn cặp electron riêng. H₂O có 2 liên kết O–H phân cực và 2 cặp electron riêng trên O nên tạo mạng liên kết hydrogen 3 chiều rất mạnh.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Liên kết C–H rất kém phân cực và C không có cặp electron riêng nên CH₄ không tạo liên kết hydrogen.",
+      "B": "Phân tử CO₂ không chứa nguyên tử H nên các phân tử CO₂ không thể tự tạo liên kết hydrogen với nhau.",
+      "C": "Nguyên tử Cl có bán kính lớn và mật độ điện tích trên cặp electron riêng thấp hơn nhiều so với F, O, N nên HCl không tạo liên kết hydrogen mạnh."
+    }
+  },
+  {
+    "id": "hoa-vo-co-248",
+    "sourceNumber": 248,
+    "prompt": "Nồi áp suất làm thực phẩm chín nhanh hơn vì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nước mất liên kết hydrogen"
+      },
+      {
+        "key": "B",
+        "text": "Áp suất cao làm nước sôi thấp hơn"
+      },
+      {
+        "key": "C",
+        "text": "Áp suất cao làm nhiệt độ sôi của nước tăng"
+      },
+      {
+        "key": "D",
+        "text": "Nước chuyển thành chất ion"
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Trong nồi áp suất kín, hơi nước không thoát ra ngoài làm áp suất khí bên trong tăng cao. Vì chất lỏng chỉ sôi khi áp suất hơi bão hòa đạt bằng áp suất ngoài, nước trong nồi sôi ở nhiệt độ cao hơn 100°C, đẩy nhanh tốc độ phản ứng làm chín thực phẩm.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Nước lỏng ở áp suất cao vẫn duy trì mạng lưới liên kết hydrogen, không bị mất hoàn toàn.",
+      "B": "Giảm áp suất mới làm giảm nhiệt độ sôi; tăng áp suất gây tác dụng ngược lại.",
+      "D": "Nước vẫn tồn tại dưới dạng phân tử cộng hóa trị H₂O trong nồi áp suất, không chuyển thành hợp chất ion."
+    }
+  },
+  {
+    "id": "hoa-vo-co-249",
+    "sourceNumber": 249,
+    "prompt": "LiI tan trong một số dung môi hữu cơ tốt hơn LiF vì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "LiI cộng hóa trị hơn và tương tác với dung môi hữu cơ tốt hơn"
+      },
+      {
+        "key": "B",
+        "text": "LiI không có electron"
+      },
+      {
+        "key": "C",
+        "text": "LiF không có ion"
+      },
+      {
+        "key": "D",
+        "text": "I⁻ nhỏ hơn F⁻"
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo quy tắc Fajans, cation Li⁺ nhỏ có khả năng phân cực mạnh, gặp anion I⁻ lớn và rất dễ bị phân cực nên LiI có tỷ lệ tính cộng hóa trị cao hơn rõ rệt so với LiF (ion mạnh, năng lượng mạng lớn), nhờ đó tương tác tốt hơn với một số dung môi hữu cơ.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "LiI có tổng số electron rất lớn (đặc biệt từ I), không thể không có electron.",
+      "C": "LiF là hợp chất ion điển hình gồm các ion Li⁺ và F⁻ với năng lượng mạng rất cao.",
+      "D": "Bán kính ion I⁻ lớn hơn rất nhiều so với F⁻ (chu kỳ 5 so với chu kỳ 2)."
+    }
+  },
+  {
+    "id": "hoa-vo-co-250",
+    "sourceNumber": 250,
+    "prompt": "AlCl₃ dễ tạo dime Al₂Cl₆ ở pha hơi hoặc dung môi không phân cực vì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Có tính cộng hóa trị và Al thiếu electron nên tạo cầu Cl"
+      },
+      {
+        "key": "B",
+        "text": "Là hợp chất ion hoàn toàn"
+      },
+      {
+        "key": "C",
+        "text": "Al đã đủ octet trong AlCl₃ đơn phân tử"
+      },
+      {
+        "key": "D",
+        "text": "Cl không có cặp electron riêng"
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Do Al³⁺ phân cực mạnh Cl⁻, AlCl₃ có tính cộng hóa trị đáng kể. Trong đơn phân tử AlCl₃, nguyên tử Al mới chỉ có 6 electron hóa trị (thiếu octet) nên dễ nhận cặp electron riêng từ nguyên tử Cl của phân tử bên cạnh tạo 2 liên kết cho-nhận (cầu Cl) hình thành dime Al₂Cl₆.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "Nếu là hợp chất ion hoàn toàn thì AlCl₃ sẽ không tồn tại ở dạng các phân tử cộng hóa trị dime Al₂Cl₆ trong dung môi không phân cực.",
+      "C": "Trong đơn phân tử AlCl₃, nguyên tử Al chỉ tạo 3 liên kết đơn (6 electron lớp ngoài cùng), chưa đạt quy tắc bát tử (8 electron).",
+      "D": "Mỗi nguyên tử Cl trong AlCl₃ còn tới 3 cặp electron hóa trị riêng nên có thể đóng vai trò chất cho cặp electron tạo cầu nối."
+    }
+  },
+  {
+    "id": "hoa-vo-co-251",
+    "sourceNumber": 251,
+    "prompt": "Lực tương tác chủ yếu giữa các nguyên tử Ar ở trạng thái lỏng là?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Liên kết hydrogen"
+      },
+      {
+        "key": "B",
+        "text": "Lực phân tán London"
+      },
+      {
+        "key": "C",
+        "text": "Liên kết ion"
+      },
+      {
+        "key": "D",
+        "text": "Lực lưỡng cực–lưỡng cực vĩnh cửu"
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Argon (Ar) là nguyên tử khí hiếm trung hòa, đối xứng cầu và không có moment lưỡng cực vĩnh cửu. Do đó tương tác duy nhất giữa các nguyên tử Ar ở trạng thái lỏng là lực phân tán London sinh ra từ sự thăng giáng lưỡng cực tức thời.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Liên kết hydrogen đòi hỏi có nguyên tử H gắn với nguyên tử độ âm điện lớn (F, O, N), hoàn toàn không có ở Ar.",
+      "C": "Các nguyên tử Ar trung hòa điện và bền vững về cấu hình vỏ electron nên không tạo ion.",
+      "D": "Nguyên tử Ar không phân cực (moment lưỡng cực vĩnh cửu bằng 0) nên không có tương tác lưỡng cực–lưỡng cực vĩnh cửu."
+    }
+  },
+  {
+    "id": "hoa-vo-co-252",
+    "sourceNumber": 252,
+    "prompt": "NaCl rắn không dẫn điện nhưng khi nóng chảy lại dẫn điện vì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tạo liên kết hydrogen"
+      },
+      {
+        "key": "B",
+        "text": "Trở thành phân tử không phân cực"
+      },
+      {
+        "key": "C",
+        "text": "Giải phóng electron tự do như kim loại"
+      },
+      {
+        "key": "D",
+        "text": "Các ion có thể dịch chuyển tự do"
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Ở trạng thái tinh thể rắn, các ion Na⁺ và Cl⁻ bị giữ cố định tại các nút mạng nên không thể di chuyển tạo dòng điện. Khi nóng chảy, mạng tinh thể bị phá vỡ, các ion Na⁺ và Cl⁻ trở nên linh động và dịch chuyển có hướng trong điện trường.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "NaCl không chứa nguyên tử H và không tạo liên kết hydrogen ở bất kỳ trạng thái nào.",
+      "B": "Phân tử không phân cực không mang điện tích tự do nên không thể làm chất dẫn điện.",
+      "C": "NaCl nóng chảy là chất dẫn điện loại 2 (dẫn điện bằng ion), không phải dẫn điện bằng biển electron tự do như kim loại."
+    }
+  },
+  {
+    "id": "hoa-vo-co-253",
+    "sourceNumber": 253,
+    "prompt": "Tinh thể phân tử thường có đặc điểm nào sau đây?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Có biển electron tự do"
+      },
+      {
+        "key": "B",
+        "text": "Nóng chảy rất cao và dẫn điện tốt"
+      },
+      {
+        "key": "C",
+        "text": "Luôn tan tốt trong nước"
+      },
+      {
+        "key": "D",
+        "text": "Nóng chảy tương đối thấp, dẫn điện kém"
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Trong tinh thể phân tử (như I₂, CO₂ rắn, đường saccharose), các phân tử trung hòa liên kết với nhau bằng lực Van der Waals hoặc liên kết hydrogen tương đối yếu và không có hạt mang điện tự do, nên nhiệt độ nóng chảy thường thấp và dẫn điện rất kém.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Biển electron tự do là đặc trưng của tinh thể kim loại, không phải tinh thể phân tử.",
+      "B": "Nhiệt độ nóng chảy rất cao và dẫn điện tốt không phù hợp với tinh thể phân tử (lực liên phân tử yếu, không có hạt tải điện tự do).",
+      "C": "Nhiều tinh thể phân tử không phân cực (như I₂, naphthalene, lưu huỳnh) hầu như không tan trong nước."
+    }
+  },
+  {
+    "id": "hoa-vo-co-254",
+    "sourceNumber": 254,
+    "prompt": "Khi áp suất bên ngoài giảm, nhiệt độ sôi của chất lỏng thường?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Giảm"
+      },
+      {
+        "key": "B",
+        "text": "Tăng"
+      },
+      {
+        "key": "C",
+        "text": "Không đổi"
+      },
+      {
+        "key": "D",
+        "text": "Luôn bằng 0°C"
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Chất lỏng bắt đầu sôi khi áp suất hơi bão hòa của nó bằng áp suất khí quyển bên ngoài. Khi áp suất ngoài giảm, chất lỏng chỉ cần đạt áp suất hơi bão hòa nhỏ hơn, tương ứng với nhiệt độ sôi giảm xuống.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "Nhiệt độ sôi chỉ tăng khi áp suất bên ngoài tăng (ví dụ trong nồi áp suất).",
+      "C": "Nhiệt độ sôi phụ thuộc trực tiếp vào áp suất ngoài theo phương trình Clausius–Clapeyron nên không thể giữ nguyên.",
+      "D": "Mỗi chất lỏng có đường cong áp suất hơi riêng và nhiệt độ sôi thay đổi liên tục theo áp suất, không cố định ở 0°C."
+    }
+  },
+  {
+    "id": "hoa-vo-co-255",
+    "sourceNumber": 255,
+    "prompt": "Kim cương thuộc loại tinh thể nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tinh thể ion"
+      },
+      {
+        "key": "B",
+        "text": "Tinh thể mạng cộng hóa trị nguyên tử"
+      },
+      {
+        "key": "C",
+        "text": "Tinh thể kim loại"
+      },
+      {
+        "key": "D",
+        "text": "Tinh thể phân tử"
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Trong kim cương, mỗi nguyên tử C lai hóa sp³ liên kết cộng hóa trị bền vững với 4 nguyên tử C lân cận tạo thành mạng tinh thể không gian ba chiều khổng lồ, nên thuộc loại tinh thể mạng cộng hóa trị nguyên tử.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Kim cương cấu tạo hoàn toàn từ nguyên tử carbon trung hòa, không gồm cation và anion.",
+      "C": "Carbon là phi kim, không có liên kết kim loại hay biển electron tự do trong kim cương.",
+      "D": "Kim cương không cấu tạo từ các phân tử rời rạc liên kết bằng lực Van der Waals mà là một mạng liên kết cộng hóa trị liên tục."
+    }
+  },
+  {
+    "id": "hoa-vo-co-256",
+    "sourceNumber": 256,
+    "prompt": "Cặp chất nào sau đây có hợp chất thứ hai mang tính cộng hóa trị rõ rệt hơn hợp chất thứ nhất?",
+    "options": [
+      {
+        "key": "A",
+        "text": "MgO và NaCl (tính cộng hóa trị bằng nhau)"
+      },
+      {
+        "key": "B",
+        "text": "NaF và KF"
+      },
+      {
+        "key": "C",
+        "text": "LiF và NaF (NaF cộng hóa trị hơn)"
+      },
+      {
+        "key": "D",
+        "text": "NaCl và AlCl₃"
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "So sánh NaCl và AlCl₃ (cùng anion Cl⁻): cation Al³⁺ có điện tích lớn (+3) và bán kính nhỏ hơn nhiều so với Na⁺ (+1), nên khả năng phân cực Cl⁻ mạnh hơn hẳn, làm AlCl₃ có tính cộng hóa trị rõ rệt hơn NaCl.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "MgO và NaCl có điện tích và bán kính ion khác hẳn nhau nên mức độ ion/cộng hóa trị không thể bằng nhau.",
+      "B": "K⁺ có bán kính lớn hơn Na⁺ nên gây phân cực yếu hơn, khiến KF mang tính ion cao hơn (ít cộng hóa trị hơn) NaF.",
+      "C": "Li⁺ có bán kính nhỏ hơn Na⁺ nên LiF có tính cộng hóa trị cao hơn NaF, ngược lại với khẳng định trong phương án này."
+    }
+  },
+  {
+    "id": "hoa-vo-co-257",
+    "sourceNumber": 257,
+    "prompt": "Thứ tự nhiệt độ sôi tăng dần phù hợp nhất của các halogen (F₂, Cl₂, Br₂, I₂) là?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cl₂ < F₂ < Br₂ < I₂"
+      },
+      {
+        "key": "B",
+        "text": "F₂ < Br₂ < Cl₂ < I₂"
+      },
+      {
+        "key": "C",
+        "text": "F₂ < Cl₂ < Br₂ < I₂"
+      },
+      {
+        "key": "D",
+        "text": "I₂ < Br₂ < Cl₂ < F₂"
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Các phân tử halogen đều không phân cực nên nhiệt độ sôi quyết định bởi lực phân tán London. Đi từ F₂ đến I₂, khối lượng phân tử và số electron tăng đều, lực London tăng dần nên nhiệt độ sôi tăng theo thứ tự F₂ < Cl₂ < Br₂ < I₂.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Cl₂ có số electron và khối lượng phân tử lớn hơn F₂ nên nhiệt độ sôi của Cl₂ cao hơn F₂, không thể thấp hơn.",
+      "B": "Br₂ là chất lỏng còn Cl₂ là chất khí ở điều kiện thường nên nhiệt độ sôi của Br₂ phải cao hơn Cl₂.",
+      "D": "Thứ tự này bị đảo ngược hoàn toàn: I₂ là chất rắn có nhiệt độ sôi cao nhất trong bốn halogen, không phải thấp nhất."
+    }
+  },
+  {
+    "id": "hoa-vo-co-258",
+    "sourceNumber": 258,
+    "prompt": "Một hợp chất hữu cơ có hai nhóm −OH nhưng độ tan trong nước lại thấp. Yếu tố nào nên kiểm tra trước?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nhóm −OH làm chất trở nên không phân cực"
+      },
+      {
+        "key": "B",
+        "text": "Liên kết hydrogen nội phân tử và khung hydrocarbon kỵ nước lớn"
+      },
+      {
+        "key": "C",
+        "text": "Chất không có electron"
+      },
+      {
+        "key": "D",
+        "text": "Chất là kim loại"
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Nếu hai nhóm −OH nằm gần nhau và tự tạo liên kết hydrogen nội phân tử thì khả năng tạo liên kết hydrogen với nước giảm mạnh; đồng thời khung hydrocarbon kỵ nước lớn cản trở sự hòa tan trong nước.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Nhóm −OH là nhóm chức phân cực mạnh và ưa nước, không làm phân tử trở nên không phân cực.",
+      "C": "Mọi phân tử hữu cơ đều có electron liên kết và electron hóa trị.",
+      "D": "Hợp chất hữu cơ chứa nhóm −OH là hợp chất cộng hóa trị, không phải kim loại."
+    }
+  },
+  {
+    "id": "hoa-vo-co-259",
+    "sourceNumber": 259,
+    "prompt": "Graphite dẫn điện tốt còn kim cương không dẫn điện vì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kim cương không có electron"
+      },
+      {
+        "key": "B",
+        "text": "Graphite là chất ion, kim cương là kim loại"
+      },
+      {
+        "key": "C",
+        "text": "Graphite có liên kết hydrogen"
+      },
+      {
+        "key": "D",
+        "text": "Graphite có electron π giải tỏa (delocalized), kim cương chỉ có liên kết σ định xứ"
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Trong graphite, mỗi nguyên tử C lai hóa sp² còn 1 orbital p vuông góc mặt phẳng lớp tạo hệ electron π giải tỏa di chuyển tự do dọc theo các lớp, giúp dẫn điện. Trong kim cương, mọi nguyên tử C lai hóa sp³ và tất cả 4 electron hóa trị đều định xứ trong các liên kết σ nên không dẫn điện.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Kim cương cấu tạo từ nguyên tử carbon có đầy đủ 6 electron mỗi nguyên tử, chỉ là không có electron tự do.",
+      "B": "Cả graphite và kim cương đều là thù hình cộng hóa trị của nguyên tố carbon, không phải chất ion hay kim loại.",
+      "C": "Graphite chỉ chứa nguyên tử carbon, không có nguyên tử H để tạo liên kết hydrogen."
+    }
+  },
+  {
+    "id": "hoa-vo-co-260",
+    "sourceNumber": 260,
+    "prompt": "Thay cation M⁺ bằng M³⁺ có bán kính gần bằng nhau trong hợp chất với cùng anion sẽ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Làm tính ion luôn tăng"
+      },
+      {
+        "key": "B",
+        "text": "Tăng khả năng phân cực anion và tăng tính cộng hóa trị"
+      },
+      {
+        "key": "C",
+        "text": "Giảm khả năng phân cực anion"
+      },
+      {
+        "key": "D",
+        "text": "Làm anion mất hết electron"
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Theo quy tắc Fajans, khi bán kính không đổi mà điện tích cation tăng từ +1 lên +3, mật độ điện tích tăng mạnh, lực hút đám mây electron của anion tăng lên rõ rệt, dẫn đến tăng độ phân cực anion và tăng tính cộng hóa trị của liên kết.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Tăng điện tích cation làm biến dạng mạnh vỏ electron của anion nên tính cộng hóa trị tăng, tính ion giảm tương đối.",
+      "C": "Điện tích dương lớn hơn tại cùng bán kính tạo điện trường mạnh hơn nên làm tăng phân cực, không thể giảm.",
+      "D": "Sự phân cực chỉ làm lệch đám mây electron của anion về phía cation chứ không làm anion mất hết toàn bộ electron."
+    }
+  },
+  {
+    "id": "hoa-vo-co-261",
+    "sourceNumber": 261,
+    "prompt": "Cho MX và MY có cùng cation M⁺; X⁻ nhỏ khó phân cực còn Y⁻ lớn dễ phân cực. Dự đoán nào hợp lý nhất?",
+    "options": [
+      {
+        "key": "A",
+        "text": "MY cộng hóa trị hơn và có thể tan tốt hơn trong dung môi kém phân cực"
+      },
+      {
+        "key": "B",
+        "text": "MX cộng hóa trị hơn MY"
+      },
+      {
+        "key": "C",
+        "text": "MY chắc chắn nóng chảy cao hơn MX"
+      },
+      {
+        "key": "D",
+        "text": "Tính chất hai chất hoàn toàn giống nhau"
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo quy tắc Fajans, với cùng cation M⁺, anion Y⁻ có bán kính lớn và dễ bị phân cực hơn X⁻ nên liên kết trong MY mang nhiều tính cộng hóa trị hơn MX, nhờ đó MY thường có khả năng hòa tan tốt hơn trong một số dung môi kém phân cực.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "X⁻ nhỏ và khó bị phân cực nên MX mang tính ion rõ rệt hơn, không cộng hóa trị hơn MY.",
+      "C": "Vì Y⁻ lớn hơn (giảm lực hút Coulomb, giảm năng lượng mạng) và tính cộng hóa trị tăng, MY thường có nhiệt độ nóng chảy thấp hơn chứ không chắc chắn cao hơn MX.",
+      "D": "Sự khác biệt lớn về kích thước và độ phân cực anion dẫn tới sự khác biệt rõ rệt về độ ion, độ tan và nhiệt độ nóng chảy."
+    }
+  },
+  {
+    "id": "hoa-vo-co-262",
+    "sourceNumber": 262,
+    "prompt": "Trong dãy NaCl, MgCl₂, AlCl₃, chất nào có tính cộng hóa trị lớn nhất?",
+    "options": [
+      {
+        "key": "A",
+        "text": "AlCl₃"
+      },
+      {
+        "key": "B",
+        "text": "NaCl"
+      },
+      {
+        "key": "C",
+        "text": "Cả ba chất có tính cộng hóa trị bằng nhau"
+      },
+      {
+        "key": "D",
+        "text": "MgCl₂"
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Cùng anion Cl⁻, đi từ Na⁺ → Mg²⁺ → Al³⁺, điện tích cation tăng (+1 → +2 → +3) đồng thời bán kính ion giảm mạnh. Al³⁺ có mật độ điện tích lớn nhất nên phân cực Cl⁻ mạnh nhất, khiến AlCl₃ có tính cộng hóa trị lớn nhất trong dãy.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "Na⁺ có điện tích nhỏ (+1) và bán kính lớn nhất trong dãy nên NaCl là hợp chất ion điển hình nhất (tính cộng hóa trị thấp nhất).",
+      "C": "Sự thay đổi mạnh về điện tích và bán kính cation trong cùng chu kỳ 3 làm mức độ phân cực và tính cộng hóa trị khác biệt rõ rệt.",
+      "D": "Mg²⁺ phân cực Cl⁻ mạnh hơn Na⁺ nhưng vẫn yếu hơn nhiều so với Al³⁺ có điện tích +3 và bán kính nhỏ hơn."
+    }
+  },
+  {
+    "id": "hoa-vo-co-263",
+    "sourceNumber": 263,
+    "prompt": "Trong các phân tử CH₄, NH₃, H₂S và HCl, chất dự kiến có lực phân tán London yếu nhất là?",
+    "options": [
+      {
+        "key": "A",
+        "text": "HCl"
+      },
+      {
+        "key": "B",
+        "text": "NH₃"
+      },
+      {
+        "key": "C",
+        "text": "H₂S"
+      },
+      {
+        "key": "D",
+        "text": "CH₄"
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Lực phân tán London phụ thuộc vào số electron và kích thước đám mây electron. H₂S và HCl đều có 18 electron (chu kỳ 3) nên lực London lớn hơn hẳn; giữa CH₄ (10 electron, M = 16) và NH₃ (10 electron, M = 17), CH₄ có phân tử lượng nhỏ nhất và không phân cực nên dự kiến có lực phân tán London yếu nhất.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "HCl có 18 electron (M = 36,5 g/mol) với nguyên tử Cl thuộc chu kỳ 3 nên lực phân tán London lớn hơn nhiều so với các phân tử chu kỳ 2.",
+      "B": "NH₃ có khối lượng phân tử lớn hơn CH₄ một chút và còn tạo liên kết hydrogen rất mạnh giữa các phân tử.",
+      "C": "H₂S có 18 electron (M = 34 g/mol) với nguyên tử S thuộc chu kỳ 3 nên đám mây electron lớn và lực London mạnh hơn hẳn CH₄."
+    }
+  },
+  {
+    "id": "hoa-vo-co-264",
+    "sourceNumber": 264,
+    "prompt": "Cho ΔH = 50 kJ, ΔS = 100 J/K ở T = 298 K. Giá trị ΔG (kJ) bằng bao nhiêu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "+20,2"
+      },
+      {
+        "key": "B",
+        "text": "−20,2"
+      },
+      {
+        "key": "C",
+        "text": "−79,8"
+      },
+      {
+        "key": "D",
+        "text": "+79,8"
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Áp dụng công thức biến thiên năng lượng tự do Gibbs: ΔG = ΔH − TΔS. Đổi đơn vị ΔS = 100 J/K = 0,100 kJ/K để đồng nhất với kJ. Thay số ở T = 298 K: ΔG = 50 − 298 × 0,100 = 50 − 29,8 = +20,2 kJ.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "Sai dấu của kết quả: ΔH = +50 kJ lớn hơn TΔS = +29,8 kJ nên hiệu ΔH − TΔS phải mang giá trị dương, không phải âm.",
+      "C": "Giá trị −79,8 kJ xuất hiện khi tính sai dấu hoặc cộng dồn theo công thức không đúng (−50 − 29,8).",
+      "D": "Giá trị +79,8 kJ là kết quả của phép cộng ΔH + TΔS (50 + 29,8) thay vì phép trừ ΔH − TΔS."
+    }
+  },
+  {
+    "id": "hoa-vo-co-265",
+    "sourceNumber": 265,
+    "prompt": "Một hệ nhận 80 kJ nhiệt và không thực hiện công (w = 0). Biến thiên nội năng ΔU (kJ) của hệ bằng bao nhiêu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "0"
+      },
+      {
+        "key": "B",
+        "text": "+80"
+      },
+      {
+        "key": "C",
+        "text": "+160"
+      },
+      {
+        "key": "D",
+        "text": "−80"
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Theo nguyên lý I nhiệt động lực học (quy ước IUPAC): ΔU = q + w. Hệ nhận nhiệt nên q = +80 kJ; hệ không thực hiện hoặc nhận công nên w = 0. Suy ra ΔU = +80 + 0 = +80 kJ.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "ΔU chỉ bằng 0 khi q + w = 0 (ví dụ quá trình đẳng nội năng hoặc q = −w), còn ở đây hệ nhận 80 kJ nhiệt với w = 0.",
+      "C": "Không có cơ sở nhân đôi nhiệt lượng lên +160 kJ khi hệ chỉ nhận 80 kJ và w = 0.",
+      "D": "Hệ nhận nhiệt nên q > 0 (+80 kJ), dẫn đến nội năng tăng (ΔU > 0), không thể mang dấu âm."
+    }
+  },
+  {
+    "id": "hoa-vo-co-266",
+    "sourceNumber": 266,
+    "prompt": "Cho nhiệt tạo thành chuẩn ΔHf° (kJ/mol): CO₂(g) = −394; H₂O(l) = −286; CH₄(g) = −75. Biến thiên enthalpy chuẩn khi đốt cháy hoàn toàn 1 mol CH₄ (kJ/mol) bằng bao nhiêu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "−966"
+      },
+      {
+        "key": "B",
+        "text": "−891"
+      },
+      {
+        "key": "C",
+        "text": "+891"
+      },
+      {
+        "key": "D",
+        "text": "−361"
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Phương trình đốt cháy 1 mol CH₄: CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l), với ΔHf°(O₂) = 0. Áp dụng định luật Hess: ΔH° = ΣΔHf°(sản phẩm) − ΣΔHf°(chất tham gia) = [−394 + 2 × (−286)] − [−75 + 0] = (−394 − 572) + 75 = −966 + 75 = −891 kJ/mol.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "−966 kJ/mol chỉ là tổng nhiệt tạo thành của sản phẩm [−394 + 2(−286)], đã bỏ quên trừ đi ΔHf°(CH₄) = −75 kJ/mol.",
+      "C": "+891 kJ/mol bị ngược dấu; phản ứng đốt cháy CH₄ là phản ứng tỏa nhiệt mạnh nên ΔH° phải âm.",
+      "D": "−361 kJ/mol thường do quên nhân hệ số 2 cho H₂O(l) hoặc nhầm dấu khi tính toán với CH₄."
+    }
+  },
+  {
+    "id": "hoa-vo-co-267",
+    "sourceNumber": 267,
+    "prompt": "Một phản ứng thuận có ΔH = −80 kJ. Khi đảo ngược phương trình phản ứng, giá trị ΔH mới (kJ) là bao nhiêu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "−80"
+      },
+      {
+        "key": "B",
+        "text": "0"
+      },
+      {
+        "key": "C",
+        "text": "+80"
+      },
+      {
+        "key": "D",
+        "text": "−160"
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Enthalpy H là hàm trạng thái nên biến thiên enthalpy ΔH phụ thuộc vào trạng thái đầu và trạng thái cuối. Khi đảo ngược chiều phản ứng, vị trí chất đầu và sản phẩm hoán đổi cho nhau nên ΔH đổi dấu nhưng giữ nguyên độ lớn: ΔH_nghịch = −ΔH_thuận = −(−80) = +80 kJ.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Giữ nguyên −80 kJ là sai vì đảo chiều phản ứng chuyển quá trình tỏa nhiệt thành quá trình thu nhiệt.",
+      "B": "ΔH không bằng 0 khi đảo chiều trừ khi bản thân phản ứng có ΔH = 0.",
+      "D": "−160 kJ tương ứng với việc nhân đôi phương trình cùng chiều, không phải đảo ngược phương trình."
+    }
+  },
+  {
+    "id": "hoa-vo-co-268",
+    "sourceNumber": 268,
+    "prompt": "Một phản ứng có ΔG° > 0 nhưng ở điều kiện thực tế lại có ΔG < 0 (tự diễn biến theo chiều thuận) có thể là vì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Số hạng RT ln Q đủ âm"
+      },
+      {
+        "key": "B",
+        "text": "Nhiệt độ T không ảnh hưởng đến ΔG"
+      },
+      {
+        "key": "C",
+        "text": "ΔG và ΔG° luôn bằng nhau"
+      },
+      {
+        "key": "D",
+        "text": "Hằng số khí R mang giá trị âm"
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Liên hệ giữa ΔG và ΔG° là: ΔG = ΔG° + RT ln Q, trong đó Q là thương số phản ứng. Dù ΔG° > 0 (không thuận lợi ở điều kiện chuẩn khi Q = 1), nếu nồng độ chất tham gia lớn hơn nhiều so với sản phẩm sao cho Q < 1 đủ nhỏ, thì ln Q < 0 và số hạng RT ln Q đủ âm để làm tổng ΔG = ΔG° + RT ln Q < 0.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "Nhiệt độ T xuất hiện trực tiếp trong số hạng RT ln Q (và cả ΔG = ΔH − TΔS) nên T có ảnh hưởng rõ rệt đến ΔG.",
+      "C": "ΔG chỉ bằng ΔG° khi mọi chất ở điều kiện chuẩn (hoạt độ/áp suất riêng phần bằng 1, tức Q = 1).",
+      "D": "Hằng số khí lý tưởng R = 8,314 J/(mol·K) luôn là đại lượng dương."
+    }
+  },
+  {
+    "id": "hoa-vo-co-269",
+    "sourceNumber": 269,
+    "prompt": "Entropy (S) của một hệ tăng lên khi?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Năng lượng và vật chất được phân tán hơn (số trạng thái vi mô tăng)"
+      },
+      {
+        "key": "B",
+        "text": "Chất khí chuyển trực tiếp thành chất rắn"
+      },
+      {
+        "key": "C",
+        "text": "Tổng số mol khí trong hệ giảm"
+      },
+      {
+        "key": "D",
+        "text": "Số trạng thái vi mô có thể tiếp cận giảm"
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo cơ học thống kê Boltzmann: S = k_B ln W, trong đó W là số trạng thái vi mô có thể tiếp cận. Khi năng lượng và vật chất phân tán rộng hơn (tăng nhiệt độ, tăng thể tích, pha loãng, chuyển rắn → lỏng → khí), W tăng nên entropy S tăng.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "Chuyển từ khí sang rắn (ngưng kết) làm các hạt bị cố định vào mạng tinh thể trật tự cao, khiến S giảm mạnh.",
+      "C": "Giảm số mol khí làm giảm mức độ tự do chuyển động và số trạng thái vi mô, nên S giảm.",
+      "D": "Theo S = k_B ln W, nếu số trạng thái vi mô W giảm thì S phải giảm theo."
+    }
+  },
+  {
+    "id": "hoa-vo-co-270",
+    "sourceNumber": 270,
+    "prompt": "Trộn lẫn hai khí lý tưởng khác nhau ở cùng nhiệt độ và áp suất làm entropy S của hệ thay đổi thế nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bằng 0"
+      },
+      {
+        "key": "B",
+        "text": "Tăng"
+      },
+      {
+        "key": "C",
+        "text": "Không đổi"
+      },
+      {
+        "key": "D",
+        "text": "Giảm"
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Khi trộn hai khí lý tưởng khác nhau ở cùng T và P, mỗi khí giãn nở vào thể tích chung lớn hơn, làm tăng số trạng thái vi mô phân bố vị trí. Theo công thức entropy trộn lẫn: ΔS_mix = −nR(x₁ ln x₁ + x₂ ln x₂) > 0 (do 0 < xᵢ < 1 nên ln xᵢ < 0). Do đó S của hệ tăng.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "ΔS_mix chỉ bằng 0 khi trộn hai mẫu khí hoàn toàn giống hệt nhau ở cùng T, P; với hai khí khác nhau thì ΔS_mix > 0.",
+      "C": "Trộn hai khí khác nhau là quá trình tự diễn biến, bất thuận nghịch nên entropy phải tăng chứ không giữ nguyên.",
+      "D": "Không có yếu tố nào làm tăng trật tự khi trộn hai khí lý tưởng ở cùng T, P nên S không thể giảm."
+    }
+  },
+  {
+    "id": "hoa-vo-co-271",
+    "sourceNumber": 271,
+    "prompt": "Phản ứng có ΔH < 0 và ΔS < 0 thuận lợi nhất về mặt nhiệt động (tự diễn biến theo chiều thuận) ở điều kiện nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Không phụ thuộc vào nhiệt độ"
+      },
+      {
+        "key": "B",
+        "text": "Không thể tự diễn biến ở mọi nhiệt độ"
+      },
+      {
+        "key": "C",
+        "text": "Nhiệt độ T thấp"
+      },
+      {
+        "key": "D",
+        "text": "Nhiệt độ T cao"
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Xét ΔG = ΔH − TΔS. Với ΔH < 0 (thuận lợi) và ΔS < 0 (bất lợi, vì −TΔS > 0), để ΔG < 0 thì cần |ΔH| > |TΔS|, tức là T < ΔH/ΔS. Do đó phản ứng thuận lợi nhất ở nhiệt độ T thấp.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Vì ΔH và ΔS cùng dấu âm nên dấu của ΔG = ΔH − TΔS phụ thuộc trực tiếp vào giá trị nhiệt độ T.",
+      "B": "Trường hợp không tự diễn biến ở mọi T ứng với ΔH > 0 và ΔS < 0; còn khi ΔH < 0, phản ứng vẫn tự diễn biến được nếu T đủ thấp.",
+      "D": "Ở nhiệt độ T cao, số hạng dương −TΔS trở nên lớn hơn |ΔH|, làm ΔG > 0 và phản ứng không tự diễn biến theo chiều thuận."
+    }
+  },
+  {
+    "id": "hoa-vo-co-272",
+    "sourceNumber": 272,
+    "prompt": "Quá trình khuếch tán tự diễn biến của một chất từ vùng nồng độ cao sang vùng nồng độ thấp xảy ra vì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chất tự chuyển từ thế hóa học μ thấp sang μ cao"
+      },
+      {
+        "key": "B",
+        "text": "Thế hóa học μ thường cao hơn ở phía nồng độ cao"
+      },
+      {
+        "key": "C",
+        "text": "Tổng khối lượng của chất bị giảm dần"
+      },
+      {
+        "key": "D",
+        "text": "Quá trình khuếch tán không liên quan đến năng lượng Gibbs"
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Thế hóa học của cấu tử i phụ thuộc nồng độ theo μᵢ = μᵢ° + RT ln aᵢ (hoặc xᵢ). Ở vùng nồng độ cao, hoạt độ/nồng độ lớn hơn nên thế hóa học μ cao hơn. Để giảm năng lượng Gibbs tổng của hệ (dG < 0), chất tự di chuyển từ nơi có μ cao sang nơi có μ thấp.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Chiều tự diễn biến ở T, P không đổi luôn đi theo hướng giảm năng lượng Gibbs, tức từ nơi có μ cao sang nơi có μ thấp, không phải ngược lại.",
+      "C": "Khuếch tán chỉ là sự phân bố lại vật chất trong không gian, tổng khối lượng chất được bảo toàn.",
+      "D": "Khuếch tán đẳng nhiệt đẳng áp được điều khiển trực tiếp bởi sự giảm năng lượng tự do Gibbs (ΔG < 0, hay chênh lệch thế hóa học μ)."
+    }
+  },
+  {
+    "id": "hoa-vo-co-273",
+    "sourceNumber": 273,
+    "prompt": "Trong quá trình nén đoạn nhiệt (q = 0), môi trường thực hiện công 25 kJ lên hệ. Biến thiên nội năng ΔU (kJ) của hệ bằng bao nhiêu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "−25"
+      },
+      {
+        "key": "B",
+        "text": "+25"
+      },
+      {
+        "key": "C",
+        "text": "Không xác định"
+      },
+      {
+        "key": "D",
+        "text": "0"
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Quá trình đoạn nhiệt không trao đổi nhiệt với môi trường nên q = 0. Môi trường thực hiện công nén lên hệ nên hệ nhận công: w = +25 kJ. Theo nguyên lý I: ΔU = q + w = 0 + 25 = +25 kJ.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "w = −25 kJ chỉ xảy ra khi hệ giãn nở thực hiện công lên môi trường; khi bị nén, hệ nhận công nên w > 0.",
+      "C": "Đề bài đã cho đủ dữ kiện đoạn nhiệt (q = 0) và công nhận (w = +25 kJ) để xác định chính xác ΔU.",
+      "D": "ΔU chỉ bằng 0 trong quá trình đẳng nhiệt của khí lý tưởng hoặc quá trình đồng thời có q = 0 và w = 0."
+    }
+  },
+  {
+    "id": "hoa-vo-co-274",
+    "sourceNumber": 274,
+    "prompt": "Ở nhiệt độ T và áp suất P không đổi (chỉ có công giãn nở), một quá trình tự diễn biến khi?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ΔG < 0"
+      },
+      {
+        "key": "B",
+        "text": "ΔH = 0"
+      },
+      {
+        "key": "C",
+        "text": "ΔG = ∞"
+      },
+      {
+        "key": "D",
+        "text": "ΔG > 0"
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Từ nguyên lý II nhiệt động lực học cho điều kiện đẳng nhiệt, đẳng áp (T, P = const, chỉ có công P–V), tiêu chuẩn tự diễn biến là biến thiên năng lượng tự do Gibbs phải âm: ΔG < 0.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "ΔH = 0 chỉ cho biết quá trình không thu hay tỏa nhiệt; nhiều quá trình thu nhiệt (ΔH > 0) vẫn tự diễn biến nếu TΔS đủ lớn.",
+      "C": "ΔG không có giá trị vô cùng đối với các quá trình hóa lý thực tế thông thường và ΔG = ∞ không phải điều kiện tự diễn biến.",
+      "D": "Khi ΔG > 0, quá trình không tự diễn biến theo chiều thuận mà có xu hướng diễn biến theo chiều nghịch."
+    }
+  },
+  {
+    "id": "hoa-vo-co-275",
+    "sourceNumber": 275,
+    "prompt": "Ở nhiệt độ và áp suất không đổi, một cấu tử có xu hướng tự chuyển pha hoặc tự di chuyển theo chiều nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Từ nơi có nhiệt độ T thấp sang nơi có T cao"
+      },
+      {
+        "key": "B",
+        "text": "Luôn từ vùng nồng độ thấp sang vùng nồng độ cao"
+      },
+      {
+        "key": "C",
+        "text": "Từ nơi có thế hóa học μ cao sang nơi có μ thấp"
+      },
+      {
+        "key": "D",
+        "text": "Từ nơi có thế hóa học μ thấp sang nơi có μ cao"
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Ở T, P không đổi, biến thiên Gibbs khi chuyển dn mol cấu tử i từ pha/vùng 1 sang 2 là dG = (μ₂ − μ₁)dn. Để quá trình tự diễn biến (dG < 0 với dn > 0), cần μ₂ < μ₁, tức cấu tử tự chuyển từ nơi có thế hóa học μ cao sang nơi có μ thấp.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Đang xét ở điều kiện nhiệt độ không đổi; hơn nữa nhiệt cũng tự truyền từ nơi T cao sang T thấp chứ không ngược lại.",
+      "B": "Vận chuyển tự phát (khuếch tán) thường đi từ nơi nồng độ cao sang thấp (nơi μ cao sang μ thấp), trừ khi có bơm chủ động cung cấp năng lượng.",
+      "D": "Chuyển từ μ thấp sang μ cao làm dG > 0, trái với nguyên lý tự diễn biến ở T, P không đổi."
+    }
+  },
+  {
+    "id": "hoa-vo-co-276",
+    "sourceNumber": 276,
+    "prompt": "Ở áp suất không đổi và hệ chỉ thực hiện công giãn nở (công P–V), nhiệt lượng trao đổi q_p bằng đại lượng nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ΔH"
+      },
+      {
+        "key": "B",
+        "text": "ΔG"
+      },
+      {
+        "key": "C",
+        "text": "ΔU"
+      },
+      {
+        "key": "D",
+        "text": "ΔS"
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo định nghĩa enthalpy H = U + PV. Ở áp suất P không đổi và chỉ có công giãn nở (w = −PΔV), ΔH = ΔU + PΔV = (q_p − PΔV) + PΔV = q_p. Do đó nhiệt đẳng áp q_p chính bằng biến thiên enthalpy ΔH.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "ΔG = ΔH − TΔS là năng lượng tự do Gibbs (liên quan đến công hữu ích cực đại ở T, P không đổi), không bằng q_p.",
+      "C": "ΔU bằng nhiệt lượng trao đổi ở thể tích không đổi (q_V), còn ở áp suất không đổi ΔU = q_p − PΔV.",
+      "D": "ΔS là biến thiên entropy, được định nghĩa bằng q_rev / T chứ không bằng trực tiếp q_p."
+    }
+  },
+  {
+    "id": "hoa-vo-co-277",
+    "sourceNumber": 277,
+    "prompt": "Khi ghép nối (coupling) hai phản ứng có ΔG lần lượt là +15 kJ và −25 kJ, giá trị ΔG tổng (kJ) của quá trình ghép nối là bao nhiêu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Không thể ghép nối"
+      },
+      {
+        "key": "B",
+        "text": "−10"
+      },
+      {
+        "key": "C",
+        "text": "+40"
+      },
+      {
+        "key": "D",
+        "text": "+10"
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Vì năng lượng tự do Gibbs G là hàm trạng thái có tính cộng tính, khi ghép nối hai phản ứng (qua chất trung gian chung): ΔG_tổng = ΔG₁ + ΔG₂ = +15 + (−25) = −10 kJ. Do ΔG_tổng < 0 nên quá trình ghép nối tự diễn biến.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Trong hóa sinh và nhiệt động học, phản ứng có ΔG > 0 hoàn toàn có thể ghép nối với phản ứng giải phóng nhiều năng lượng (ΔG < 0) sao cho tổng ΔG < 0.",
+      "C": "+40 kJ là kết quả cộng trị tuyệt đối (15 + 25), bỏ qua dấu âm của phản ứng tỏa năng lượng tự do.",
+      "D": "+10 kJ bị sai dấu kết quả (+15 − 25 = −10, không phải +10)."
+    }
+  },
+  {
+    "id": "hoa-vo-co-278",
+    "sourceNumber": 278,
+    "prompt": "Nếu một phản ứng có ΔG° = 0 thì hằng số cân bằng K của phản ứng bằng bao nhiêu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "0"
+      },
+      {
+        "key": "B",
+        "text": "1"
+      },
+      {
+        "key": "C",
+        "text": "∞"
+      },
+      {
+        "key": "D",
+        "text": "RT"
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Áp dụng hệ thức liên hệ chuẩn: ΔG° = −RT ln K. Khi ΔG° = 0 (với R > 0, T > 0), ta có ln K = 0 ⇒ K = e⁰ = 1.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Nếu K = 0 thì ln K → −∞ và ΔG° → +∞, không phải bằng 0.",
+      "C": "Nếu K → ∞ thì ln K → +∞ và ΔG° → −∞.",
+      "D": "RT là tích của hằng số khí và nhiệt độ (có đơn vị năng lượng J/mol), còn K là đại lượng không thứ nguyên bằng e^(−ΔG°/RT)."
+    }
+  },
+  {
+    "id": "hoa-vo-co-279",
+    "sourceNumber": 279,
+    "prompt": "Ở 298 K, một phản ứng có hằng số cân bằng K = 10. Giá trị ΔG° (kJ/mol) gần bằng bao nhiêu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "−5,7"
+      },
+      {
+        "key": "B",
+        "text": "+5,7"
+      },
+      {
+        "key": "C",
+        "text": "−24,8"
+      },
+      {
+        "key": "D",
+        "text": "+24,8"
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Áp dụng công thức ΔG° = −RT ln K với R = 8,314 J/(mol·K), T = 298 K, K = 10: ΔG° = −8,314 × 298 × ln(10) ≈ −8,314 × 298 × 2,3026 ≈ −5706 J/mol ≈ −5,7 kJ/mol.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "Khi K = 10 > 1 thì ln K > 0 nên ΔG° = −RT ln K phải mang dấu âm, không phải dương.",
+      "C": "−24,8 kJ/mol tương ứng với −RT × 10 (nhầm ln 10 thành 10) hoặc K ≈ 2,2×10⁴.",
+      "D": "+24,8 kJ/mol vừa sai dấu vừa nhầm giá trị ln 10."
+    }
+  },
+  {
+    "id": "hoa-vo-co-280",
+    "sourceNumber": 280,
+    "prompt": "Một hệ tỏa 40 kJ nhiệt ra môi trường và nhận công 70 kJ từ môi trường. Biến thiên nội năng ΔU (kJ) của hệ bằng bao nhiêu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "30"
+      },
+      {
+        "key": "B",
+        "text": "−30"
+      },
+      {
+        "key": "C",
+        "text": "−110"
+      },
+      {
+        "key": "D",
+        "text": "110"
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo quy ước dấu IUPAC: hệ tỏa nhiệt nên q = −40 kJ; hệ nhận công từ môi trường nên w = +70 kJ. Biến thiên nội năng: ΔU = q + w = −40 + 70 = +30 kJ.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "−30 kJ xuất hiện nếu đảo ngược quy ước dấu của cả q và w (lấy +40 − 70).",
+      "C": "−110 kJ là kết quả khi gán sai w = −70 kJ (nhầm hệ nhận công thành hệ thực hiện công).",
+      "D": "110 kJ là kết quả khi gán sai q = +40 kJ (nhầm hệ tỏa nhiệt thành hệ thu nhiệt)."
+    }
+  },
+  {
+    "id": "hoa-vo-co-281",
+    "sourceNumber": 281,
+    "prompt": "Một quá trình có ΔS_hệ = +120 J/K và ΔS_môi trường = −80 J/K. Biến thiên entropy của vũ trụ ΔS_vũ trụ (J/K) bằng bao nhiêu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "−40"
+      },
+      {
+        "key": "B",
+        "text": "−200"
+      },
+      {
+        "key": "C",
+        "text": "Chỉ xét hệ, không cộng môi trường"
+      },
+      {
+        "key": "D",
+        "text": "+40"
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Theo nguyên lý II nhiệt động lực học: ΔS_vũ trụ = ΔS_hệ + ΔS_môi trường. Thay số: ΔS_vũ trụ = +120 + (−80) = +40 J/K (> 0, chứng tỏ quá trình tự diễn biến).",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "−40 J/K bị sai dấu khi cộng +120 với −80.",
+      "B": "−200 J/K là kết quả tính sai thành −120 − 80.",
+      "C": "Entropy của vũ trụ (hệ cô lập tổng thể) bắt buộc phải cộng cả biến thiên entropy của hệ và môi trường xung quanh."
+    }
+  },
+  {
+    "id": "hoa-vo-co-282",
+    "sourceNumber": 282,
+    "prompt": "Hai dạng tinh thể (đa hình) của cùng một dược chất có độ tan khác nhau vì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Một dạng đã chuyển hóa thành nguyên tố hóa học khác"
+      },
+      {
+        "key": "B",
+        "text": "Cách sắp xếp phân tử và năng lượng mạng tinh thể khác nhau"
+      },
+      {
+        "key": "C",
+        "text": "Công thức hóa học giống nhau nên mọi tính chất lý hóa phải giống hệt nhau"
+      },
+      {
+        "key": "D",
+        "text": "Số proton trong hạt nhân nguyên tử bị thay đổi"
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Hiện tượng đa hình (polymorphism) xảy ra khi cùng một chất kết tinh theo nhiều kiểu mạng tinh thể khác nhau. Do cách sắp xếp phân tử và lực tương tác liên phân tử trong mạng khác nhau nên năng lượng mạng tinh thể khác nhau; dạng kém bền hơn (năng lượng mạng nhỏ hơn) dễ tách phân tử vào dung môi hơn nên có độ tan cao hơn.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Đa hình chỉ thay đổi trật tự sắp xếp trong pha rắn, hoàn toàn không biến đổi nguyên tố hóa học.",
+      "C": "Cùng công thức hóa học nhưng cấu trúc tinh thể khác nhau sẽ dẫn đến sự khác biệt rõ rệt về độ tan, tốc độ hòa tan, nhiệt độ nóng chảy và sinh khả dụng.",
+      "D": "Thay đổi số proton là phản ứng hạt nhân tạo nguyên tố khác, không liên quan đến kết tinh đa hình."
+    }
+  },
+  {
+    "id": "hoa-vo-co-283",
+    "sourceNumber": 283,
+    "prompt": "Neopentan có nhiệt độ sôi thấp hơn n-pentan chủ yếu vì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Neopentan có khối lượng mol nhỏ hơn n-pentan"
+      },
+      {
+        "key": "B",
+        "text": "Cấu trúc phân nhánh gọn, diện tích tiếp xúc giữa các phân tử nhỏ hơn"
+      },
+      {
+        "key": "C",
+        "text": "Neopentan không có electron nên không có lực London"
+      },
+      {
+        "key": "D",
+        "text": "n-Pentan tạo được liên kết hydrogen mạnh giữa các phân tử"
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Neopentan C(CH₃)₄ và n-pentan CH₃(CH₂)₃CH₃ là đồng phân cùng công thức C₅H₁₂ (cùng khối lượng mol và số electron). Tuy nhiên, neopentan phân nhánh mạnh tạo dạng gần cầu gọn, làm diện tích tiếp xúc giữa các phân tử nhỏ hơn so với mạch thẳng của n-pentan, dẫn đến lực phân tán London yếu hơn và nhiệt độ sôi thấp hơn.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Cả neopentan và n-pentan đều có công thức phân tử C₅H₁₂ nên khối lượng mol bằng nhau (72 g/mol).",
+      "C": "Mọi phân tử có electron đều có lực phân tán London; neopentan vẫn có đủ 42 electron như n-pentan.",
+      "D": "n-Pentan là hydrocarbon chỉ chứa liên kết C–C và C–H không phân cực, không có H gắn với F, O, N nên không tạo liên kết hydrogen."
+    }
+  },
+  {
+    "id": "hoa-vo-co-284",
+    "sourceNumber": 284,
+    "prompt": "Nước (H₂O) có nhiệt độ sôi cao bất thường so với H₂S vì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "H₂S là hợp chất ion"
+      },
+      {
+        "key": "B",
+        "text": "Có mạng liên kết hydrogen mạnh giữa các phân tử"
+      },
+      {
+        "key": "C",
+        "text": "Liên kết cộng hóa trị O–H yếu hơn S–H"
+      },
+      {
+        "key": "D",
+        "text": "Khối lượng mol của H₂O lớn hơn H₂S"
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Oxi có độ âm điện lớn và bán kính nhỏ nên giữa các phân tử H₂O hình thành mạng liên kết hydrogen O–H···O rất bền vững (mỗi phân tử tạo được tối đa 4 liên kết H). Trong khi đó, lưu huỳnh có độ âm điện nhỏ hơn và kích thước lớn hơn nên H₂S hầu như chỉ có lực Van der Waals yếu, dẫn đến nhiệt độ sôi của H₂O (100 °C) cao vượt trội so với H₂S (−60 °C).",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "H₂S là hợp chất cộng hóa trị phân cực yếu dạng phân tử ở điều kiện thường, không phải hợp chất ion.",
+      "C": "Nhiệt độ sôi phụ thuộc vào lực liên phân tử chứ không phải độ bền liên kết cộng hóa trị nội phân tử; hơn nữa liên kết O–H thực tế bền hơn S–H.",
+      "D": "Khối lượng mol của H₂O (18 g/mol) nhỏ hơn H₂S (34 g/mol), nên nếu chỉ xét lực London thì H₂O lẽ ra phải sôi thấp hơn."
+    }
+  },
+  {
+    "id": "hoa-vo-co-285",
+    "sourceNumber": 285,
+    "prompt": "Giữa các phân tử HCl, loại tương tác Van der Waals nổi bật là?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Liên kết cộng hóa trị giữa các phân tử"
+      },
+      {
+        "key": "B",
+        "text": "Lực lưỡng cực–lưỡng cực"
+      },
+      {
+        "key": "C",
+        "text": "Lực hút ion–ion"
+      },
+      {
+        "key": "D",
+        "text": "Liên kết kim loại"
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Phân tử HCl có liên kết H–Cl phân cực (Cl có độ âm điện lớn hơn H), tạo thành phân tử phân cực có moment lưỡng cực vĩnh cửu. Do đó, giữa các phân tử HCl tồn tại tương tác lưỡng cực–lưỡng cực nổi bật (bên cạnh lực phân tán London), và không tạo liên kết hydrogen mạnh như HF.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Liên kết cộng hóa trị là liên kết nội phân tử giữ H và Cl trong cùng một phân tử HCl, không phải tương tác giữa các phân tử.",
+      "C": "HCl nguyên chất là chất phân tử cộng hóa trị, không phải mạng ion nên không có lực hút ion–ion giữa các phân tử.",
+      "D": "Liên kết kim loại chỉ xuất hiện giữa các nguyên tử kim loại với biển electron tự do."
+    }
+  },
+  {
+    "id": "hoa-vo-co-286",
+    "sourceNumber": 286,
+    "prompt": "Khi tính cộng hóa trị của một hợp chất muối tăng lên, hợp chất thường?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Giảm khả năng phân ly hoàn toàn thành ion"
+      },
+      {
+        "key": "B",
+        "text": "Luôn có nhiệt độ nóng chảy cao hơn"
+      },
+      {
+        "key": "C",
+        "text": "Dẫn điện ở trạng thái rắn tốt hơn"
+      },
+      {
+        "key": "D",
+        "text": "Luôn tan vô hạn trong nước"
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Khi tính cộng hóa trị tăng lên (theo quy tắc Fajans do phân cực mạnh), mật độ electron bị kéo về vùng giữa hai hạt nhân tạo liên kết định hướng hoặc đơn vị phân tử riêng lẻ, làm giảm bản chất ion thuần túy, do đó hợp chất giảm khả năng phân ly hoàn toàn thành các ion tự do (và thường giảm nhiệt độ nóng chảy, tăng độ tan trong dung môi kém phân cực).",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "Tính cộng hóa trị tăng thường phá vỡ mô hình mạng ion 3D bền vững để tạo phân tử/lớp (như AlCl₃, SnCl₄), khiến nhiệt độ nóng chảy thường giảm chứ không luôn tăng.",
+      "C": "Chất cộng hóa trị không có ion di động tự do nên dẫn điện kém, không dẫn điện tốt hơn.",
+      "D": "Hợp chất càng cộng hóa trị thì càng kém tương tác với dung môi phân cực mạnh như nước, thường giảm độ tan trong nước hoặc dễ bị thủy phân."
+    }
+  },
+  {
+    "id": "hoa-vo-co-287",
+    "sourceNumber": 287,
+    "prompt": "Một chất có nhiệt độ nóng chảy thấp nhưng nhiệt độ sôi khá cao. Nhận định nào sau đây hợp lý nhất?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chất này hoàn toàn không có lực tương tác liên phân tử"
+      },
+      {
+        "key": "B",
+        "text": "Nhiệt độ nóng chảy và nhiệt độ sôi luôn phải tỉ lệ thuận chính xác với nhau"
+      },
+      {
+        "key": "C",
+        "text": "Độ trật tự xếp chặt ở pha rắn và lực tương tác ở pha lỏng ảnh hưởng khác nhau đến hai đại lượng này"
+      },
+      {
+        "key": "D",
+        "text": "Số liệu thực nghiệm chắc chắn bị đo sai"
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Nhiệt độ nóng chảy chịu ảnh hưởng mạnh của hiệu quả xếp chặt và tính đối xứng phân tử trong mạng tinh thể rắn, trong khi nhiệt độ sôi chủ yếu phản ánh tổng độ lớn lực tương tác liên phân tử cần thắng để tách các phân tử ở pha lỏng ra pha hơi. Vì vậy một chất phân tử bất đối xứng có thể khó xếp chặt (nóng chảy thấp) nhưng vẫn có tương tác liên phân tử mạnh trong pha lỏng (sôi khá cao).",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Nếu hoàn toàn không có lực liên phân tử thì chất sẽ sôi ở nhiệt độ cực thấp (gần khí trơ nhẹ), không thể có nhiệt độ sôi khá cao.",
+      "B": "Nhiệt độ nóng chảy phụ thuộc thêm vào hình học xếp chặt tinh thể nên hai đại lượng không luôn tỉ lệ thuận chặt chẽ.",
+      "D": "Hiện tượng khoảng lỏng rộng (nóng chảy thấp, sôi cao) rất phổ biến ở nhiều hợp chất hữu cơ phân cực hoặc có mạch bất đối xứng, không phải do đo sai."
+    }
+  },
+  {
+    "id": "hoa-vo-co-288",
+    "sourceNumber": 288,
+    "prompt": "Al₂(CO₃)₃ kém bền và không tồn tại bền trong dung dịch nước vì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ion CO₃²⁻ không có khả năng nhận proton"
+      },
+      {
+        "key": "B",
+        "text": "Cation Al³⁺ không mang điện tích"
+      },
+      {
+        "key": "C",
+        "text": "Al là nguyên tố phi kim"
+      },
+      {
+        "key": "D",
+        "text": "Al³⁺ thủy phân mạnh tạo môi trường acid, đồng thời CO₃²⁻ nhận proton (thủy phân tương hỗ giải phóng CO₂)"
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Al³⁺ có điện tích cao (+3) và bán kính nhỏ nên phân cực mạnh phân tử nước phối trí, thủy phân tạo H⁺ và kết tủa Al(OH)₃. Đồng thời, CO₃²⁻ là base liên hợp mạnh dễ nhận H⁺ để tạo H₂CO₃ phân hủy thành CO₂↑ và H₂O. Sự thủy phân tương hỗ này đẩy cân bằng về phía tạo Al(OH)₃↓ và CO₂↑, khiến Al₂(CO₃)₃ không bền trong nước.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "CO₃²⁻ là base Brønsted tương đối mạnh (tương ứng acid yếu HCO₃⁻) nên nhận proton rất dễ dàng.",
+      "B": "Cation nhôm trong hợp chất ion/phối trí mang điện tích +3 (Al³⁺), có mật độ điện tích rất lớn.",
+      "C": "Nhôm (Al) là kim loại (có tính lưỡng tính ở dạng oxide/hydroxide), không phải phi kim."
+    }
+  },
+  {
+    "id": "hoa-vo-co-289",
+    "sourceNumber": 289,
+    "prompt": "NaCl ở trạng thái rắn thuộc loại tinh thể nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tinh thể ion"
+      },
+      {
+        "key": "B",
+        "text": "Tinh thể phân tử"
+      },
+      {
+        "key": "C",
+        "text": "Tinh thể kim loại"
+      },
+      {
+        "key": "D",
+        "text": "Tinh thể mạng cộng hóa trị nguyên tử"
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "NaCl được tạo thành từ các cation Na⁺ và anion Cl⁻ sắp xếp xen kẽ đều đặn tại các nút mạng tinh thể, liên kết với nhau bằng lực hút tĩnh điện mạnh giữa các ion trái dấu, nên thuộc loại tinh thể ion.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "Tinh thể phân tử gồm các phân tử trung hòa (như I₂, CO₂, nước đá), còn NaCl rắn không tồn tại dưới dạng phân tử riêng lẻ.",
+      "C": "Tinh thể kim loại gồm cation kim loại và biển electron tự do có thể dẫn điện ở trạng thái rắn, khác với NaCl rắn cách điện.",
+      "D": "Tinh thể mạng cộng hóa trị nguyên tử (như kim cương, SiO₂) có các nguyên tử liên kết bằng liên kết cộng hóa trị định hướng toàn mạng."
+    }
+  },
+  {
+    "id": "hoa-vo-co-290",
+    "sourceNumber": 290,
+    "prompt": "Trong dãy LiF, LiCl, LiBr, LiI, hợp chất nào có tính cộng hóa trị lớn nhất?",
+    "options": [
+      {
+        "key": "A",
+        "text": "LiF"
+      },
+      {
+        "key": "B",
+        "text": "LiCl"
+      },
+      {
+        "key": "C",
+        "text": "LiI"
+      },
+      {
+        "key": "D",
+        "text": "LiBr"
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Các muối đều có cùng cation nhỏ phân cực mạnh là Li⁺. Theo quy tắc Fajans, khi đi từ F⁻ → Cl⁻ → Br⁻ → I⁻, bán kính anion tăng nhanh nên độ phân cực của anion tăng mạnh. Ion I⁻ lớn nhất và dễ bị biến dạng đám mây electron nhất bởi Li⁺, nên LiI có tính cộng hóa trị lớn nhất trong dãy.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "F⁻ có bán kính nhỏ nhất và độ âm điện lớn nhất nên rất khó bị phân cực; LiF mang tính ion cao nhất trong dãy.",
+      "B": "Cl⁻ nhỏ hơn và ít bị phân cực hơn Br⁻ và I⁻, nên tính cộng hóa trị của LiCl còn kém hơn LiBr và LiI.",
+      "D": "Br⁻ lớn hơn Cl⁻ nhưng vẫn nhỏ hơn I⁻, do đó độ bị phân cực của Br⁻ chưa lớn bằng I⁻."
+    }
+  },
+  {
+    "id": "hoa-vo-co-291",
+    "sourceNumber": 291,
+    "prompt": "Liên kết hydrogen giữa các phân tử thường có đặc điểm nào sau đây?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ tồn tại ở trạng thái rắn"
+      },
+      {
+        "key": "B",
+        "text": "Mạnh hơn liên kết cộng hóa trị O–H nội phân tử"
+      },
+      {
+        "key": "C",
+        "text": "Yếu hơn liên kết cộng hóa trị nhưng mạnh hơn nhiều lực Van der Waals thông thường"
+      },
+      {
+        "key": "D",
+        "text": "Là liên kết ion hoàn toàn"
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Năng lượng liên kết hydrogen thường vào khoảng 10–40 kJ/mol: lớn hơn đáng kể so với lực Van der Waals (thường vài kJ/mol) nên làm tăng mạnh nhiệt độ sôi và độ tan, nhưng vẫn yếu hơn khoảng 10 lần so với liên kết cộng hóa trị thông thường (~200–500 kJ/mol).",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Liên kết hydrogen vẫn tồn tại phổ biến trong pha lỏng (như nước lỏng, ethanol, dung dịch) và thậm chí ở một số dimer pha hơi (như acid carboxylic).",
+      "B": "Liên kết cộng hóa trị O–H (~460 kJ/mol) bền hơn rất nhiều so với liên kết hydrogen (~20 kJ/mol).",
+      "D": "Liên kết hydrogen chủ yếu mang bản chất tĩnh điện lưỡng cực–lưỡng cực đặc biệt kèm một phần cho–nhận electron, không phải liên kết ion hoàn toàn."
+    }
+  },
+  {
+    "id": "hoa-vo-co-292",
+    "sourceNumber": 292,
+    "prompt": "Theo quy tắc Fajans, tính cộng hóa trị của hợp chất ion tăng lên khi?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cation lớn, điện tích thấp và anion nhỏ"
+      },
+      {
+        "key": "B",
+        "text": "Cả cation và anion đều trung hòa điện"
+      },
+      {
+        "key": "C",
+        "text": "Cation nhỏ, điện tích cao và anion lớn (dễ bị phân cực)"
+      },
+      {
+        "key": "D",
+        "text": "Các ion không có electron"
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Theo quy tắc Fajans, cation càng nhỏ và điện tích càng cao thì mật độ điện tích càng lớn nên khả năng hút (phân cực) đám mây electron của anion càng mạnh. Đồng thời, anion càng lớn và điện tích âm càng cao thì electron lớp ngoài càng dễ bị kéo lệch về phía cation, làm tăng tính cộng hóa trị của liên kết.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Cation lớn, điện tích thấp có khả năng phân cực yếu, còn anion nhỏ khó bị phân cực — điều kiện này làm tăng tính ion.",
+      "B": "Cation và anion theo định nghĩa là các tiểu phân mang điện tích dương và âm, không thể trung hòa điện.",
+      "D": "Ion hóa học (đặc biệt là anion và các cation nặng) có vỏ electron; sự biến dạng đám mây electron là cơ sở của sự phân cực."
+    }
+  },
+  {
+    "id": "hoa-vo-co-293",
+    "sourceNumber": 293,
+    "prompt": "Muối chloride của cation có điện tích cao (như Al³⁺, Fe³⁺) dễ bị thủy phân trong nước hơn vì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cation phân cực mạnh liên kết O–H của phân tử nước phối trí, làm H⁺ dễ tách ra"
+      },
+      {
+        "key": "B",
+        "text": "Cation làm phân tử nước trở nên kém phân cực hơn"
+      },
+      {
+        "key": "C",
+        "text": "Anion Cl⁻ luôn bị oxi hóa thành khí Cl₂ trong nước"
+      },
+      {
+        "key": "D",
+        "text": "Cation chuyển thành anion trong dung dịch"
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Trong dung dịch nước, các cation điện tích cao như Al³⁺, Fe³⁺ tạo phức aqua [M(H₂O)₆]³⁺. Do mật độ điện tích dương lớn, cation hút mạnh cặp electron từ nguyên tử O, làm suy yếu và phân cực mạnh liên kết O–H của các phân tử nước phối trí, giúp proton H⁺ dễ tách ra (tạo môi trường acid và dẫn đến thủy phân).",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "Tương tác với cation điện tích cao làm tăng chứ không làm giảm độ phân cực của liên kết O–H trong nước phối trí.",
+      "C": "Cl⁻ có tính khử rất yếu và hoàn toàn không bị nước oxi hóa thành Cl₂ trong điều kiện dung dịch muối thông thường.",
+      "D": "Cation kim loại không tự biến đổi thành anion khi hòa tan vào nước."
+    }
+  },
+  {
+    "id": "hoa-vo-co-294",
+    "sourceNumber": 294,
+    "prompt": "Liên kết hydrogen nội phân tử thường làm giảm độ tan của chất trong nước vì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Làm giảm khối lượng mol của phân tử"
+      },
+      {
+        "key": "B",
+        "text": "Phá vỡ các liên kết cộng hóa trị trong phân tử"
+      },
+      {
+        "key": "C",
+        "text": "Làm cả phân tử tích điện dương"
+      },
+      {
+        "key": "D",
+        "text": "Khóa các nhóm phân cực ở bên trong, làm giảm khả năng tạo liên kết hydrogen với phân tử nước"
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Khi các nhóm phân cực (như –OH, –COOH, –NH₂) tự ghép cặp tạo liên kết hydrogen nội phân tử khép vòng (ví dụ o-nitrophenol hay acid salicylic), chúng bị 'khóa' bên trong và không còn tự do để tạo liên kết hydrogen liên phân tử với dung môi nước, làm độ tan trong nước giảm so với đồng phân không có liên kết nội phân tử.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Liên kết hydrogen nội phân tử chỉ là tương tác trong cùng một phân tử, không làm thay đổi công thức hay khối lượng mol.",
+      "B": "Liên kết hydrogen nội phân tử rất yếu so với liên kết cộng hóa trị nên không phá vỡ bộ khung cộng hóa trị của phân tử.",
+      "C": "Sự hình thành liên kết hydrogen nội phân tử không làm thay đổi điện tích tổng của phân tử trung hòa."
+    }
+  },
+  {
+    "id": "hoa-vo-co-295",
+    "sourceNumber": 295,
+    "prompt": "Hai chất không phân cực A và B có hình dạng phân tử gần giống nhau, nhưng B có nhiều electron hơn A. Dự đoán hợp lý nhất là?",
+    "options": [
+      {
+        "key": "A",
+        "text": "B có lực phân tán London yếu hơn A"
+      },
+      {
+        "key": "B",
+        "text": "B thường có lực phân tán London mạnh hơn và nhiệt độ sôi cao hơn A"
+      },
+      {
+        "key": "C",
+        "text": "Nhiệt độ sôi của A và B luôn bằng nhau"
+      },
+      {
+        "key": "D",
+        "text": "B bắt buộc phải là hợp chất ion"
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Với các phân tử không phân cực có hình dạng tương đương, lực tương tác chủ yếu là lực phân tán London. Phân tử B có nhiều electron hơn (đám mây electron lớn và dễ bị phân cực hơn) nên tạo được lưỡng cực tức thời–cảm ứng mạnh hơn, dẫn đến lực London lớn hơn và nhiệt độ sôi cao hơn A.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Nhiều electron hơn làm tăng độ phân cực hóa, do đó lực phân tán London phải mạnh hơn chứ không yếu hơn.",
+      "C": "Sự khác biệt về số electron và độ lớn lực London dẫn đến nhiệt độ sôi khác nhau rõ rệt (chất nhiều electron hơn sôi cao hơn).",
+      "D": "Đề bài nêu rõ A và B đều là các chất không phân cực, không phải hợp chất ion."
+    }
+  },
+  {
+    "id": "hoa-vo-co-296",
+    "sourceNumber": 296,
+    "prompt": "Khi làm nóng chảy một tinh thể phân tử, năng lượng nhiệt cung cấp chủ yếu dùng để?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tách hoàn toàn electron ra khỏi nguyên tử"
+      },
+      {
+        "key": "B",
+        "text": "Chủ yếu thắng các lực tương tác liên phân tử giữa các phân tử"
+      },
+      {
+        "key": "C",
+        "text": "Phá vỡ tất cả các liên kết cộng hóa trị nội phân tử"
+      },
+      {
+        "key": "D",
+        "text": "Chuyển mọi phân tử thành ion tự do"
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Trong tinh thể phân tử (như I₂, băng phiến, nước đá), các phân tử hoàn chỉnh nằm tại các nút mạng và liên kết với nhau bằng lực liên phân tử (Van der Waals hoặc liên kết H). Khi nóng chảy, chỉ cần cung cấp nhiệt để thắng các lực liên phân tử này cho các phân tử trượt qua nhau ở pha lỏng, còn liên kết cộng hóa trị nội phân tử vẫn được giữ nguyên.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Tách hoàn toàn electron khỏi nguyên tử cần năng lượng ion hóa cực lớn (tạo plasma), không xảy ra khi nóng chảy thông thường.",
+      "C": "Liên kết cộng hóa trị bên trong phân tử bền hơn rất nhiều so với lực liên phân tử nên không bị phá vỡ khi nóng chảy.",
+      "D": "Tinh thể phân tử nóng chảy tạo thành chất lỏng gồm các phân tử trung hòa (vì vậy không dẫn điện), không phân ly thành ion tự do."
+    }
+  },
+  {
+    "id": "hoa-vo-co-297",
+    "sourceNumber": 297,
+    "prompt": "Quá trình chuyển trực tiếp từ trạng thái rắn sang trạng thái khí (không qua trạng thái lỏng) được gọi là?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ngưng tụ"
+      },
+      {
+        "key": "B",
+        "text": "Bay hơi"
+      },
+      {
+        "key": "C",
+        "text": "Nóng chảy"
+      },
+      {
+        "key": "D",
+        "text": "Thăng hoa"
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Thăng hoa (sublimation) là quá trình chuyển pha trực tiếp từ thể rắn sang thể khí mà không đi qua trạng thái lỏng trung gian (ví dụ đá khô CO₂ rắn hoặc tinh thể I₂ đun nhẹ ở áp suất thường).",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Ngưng tụ là quá trình chuyển từ thể khí sang thể lỏng.",
+      "B": "Bay hơi là quá trình chuyển từ thể lỏng sang thể khí.",
+      "C": "Nóng chảy là quá trình chuyển từ thể rắn sang thể lỏng."
+    }
+  },
+  {
+    "id": "hoa-vo-co-298",
+    "sourceNumber": 298,
+    "prompt": "AlCl₃ mang tính cộng hóa trị lớn hơn AlF₃ vì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "AlCl₃ có tổng số electron ít hơn AlF₃"
+      },
+      {
+        "key": "B",
+        "text": "Anion Cl⁻ có bán kính lớn hơn, đám mây electron dễ bị Al³⁺ phân cực hơn F⁻"
+      },
+      {
+        "key": "C",
+        "text": "Anion Cl⁻ có bán kính nhỏ hơn F⁻"
+      },
+      {
+        "key": "D",
+        "text": "Flo kém âm điện hơn clo"
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Cả hai hợp chất đều có cùng cation phân cực mạnh Al³⁺. Anion Cl⁻ có 3 lớp electron nên bán kính lớn hơn đáng kể so với F⁻ (2 lớp electron), làm các electron hóa trị của Cl⁻ chịu lực hút hạt nhân yếu hơn và dễ bị Al³⁺ kéo lệch (phân cực) hơn. Theo quy tắc Fajans, độ phân cực anion lớn hơn làm AlCl₃ mang tính cộng hóa trị rõ rệt hơn AlF₃.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Nguyên tử Cl (Z = 17) có nhiều electron hơn F (Z = 9), nên tổng số electron của AlCl₃ lớn hơn AlF₃.",
+      "C": "Đi từ trên xuống dưới trong nhóm VIIA, bán kính ion tăng dần nên Cl⁻ lớn hơn F⁻ chứ không nhỏ hơn.",
+      "D": "Flo (χ ≈ 3,98) là nguyên tố có độ âm điện lớn nhất bảng tuần hoàn, âm điện hơn clo (χ ≈ 3,16)."
+    }
+  },
+  {
+    "id": "hoa-vo-co-299",
+    "sourceNumber": 299,
+    "prompt": "Trong các chất rắn sau đây, chất nào dự kiến có nhiệt độ nóng chảy cao nhất?",
+    "options": [
+      {
+        "key": "A",
+        "text": "I₂ rắn"
+      },
+      {
+        "key": "B",
+        "text": "SiO₂ mạng cộng hóa trị"
+      },
+      {
+        "key": "C",
+        "text": "Nước đá (H₂O rắn)"
+      },
+      {
+        "key": "D",
+        "text": "CO₂ rắn (đá khô)"
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "SiO₂ (thạch anh) là tinh thể mạng cộng hóa trị nguyên tử ba chiều, trong đó mỗi nguyên tử Si liên kết cộng hóa trị bền vững với 4 nguyên tử O. Để làm nóng chảy SiO₂ phải phá vỡ các liên kết cộng hóa trị Si–O rất bền (t_nc > 1700 °C). Trong khi đó, I₂, nước đá và CO₂ rắn đều là tinh thể phân tử chỉ cần thắng lực liên phân tử yếu nên nóng chảy/thăng hoa ở nhiệt độ thấp hơn rất nhiều.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "I₂ rắn là tinh thể phân tử liên kết bằng lực phân tán London, nóng chảy ở khoảng 114 °C, thấp hơn rất nhiều so với tinh thể mạng cộng hóa trị.",
+      "C": "Nước đá là tinh thể phân tử liên kết bằng liên kết hydrogen, nóng chảy ở 0 °C.",
+      "D": "CO₂ rắn là tinh thể phân tử không phân cực chỉ có lực London yếu, thăng hoa ngay ở −78,5 °C dưới áp suất 1 atm."
+    }
+  },
+  {
+    "id": "hoa-vo-co-300",
+    "sourceNumber": 300,
+    "prompt": "Kb([ML]) = 10⁸; [M] = [L] = 10⁻⁴ M. [ML] gần đúng là?",
+    "options": [
+      {
+        "key": "A",
+        "text": "10⁸ M"
+      },
+      {
+        "key": "B",
+        "text": "10⁻⁸ M"
+      },
+      {
+        "key": "C",
+        "text": "10⁻⁴ M"
+      },
+      {
+        "key": "D",
+        "text": "1,0 M"
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Áp dụng biểu thức hằng số bền của phức chất ML cho cân bằng M + L ⇌ ML: K_b = [ML] / ([M][L]) ⇒ [ML] = K_b × [M] × [L]. Thay số K_b = 10⁸ và [M] = [L] = 10⁻⁴ M: [ML] = 10⁸ × 10⁻⁴ × 10⁻⁴ = 10⁰ = 1,0 M.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "10⁸ M chính là giá trị hằng số bền K_b chứ chưa nhân với [M] và [L] (10⁻⁴ × 10⁻⁴ = 10⁻⁸).",
+      "B": "10⁻⁸ M là tích [M][L] (hoặc kết quả chia sai cho K_b thay vì nhân K_b × [M] × [L]).",
+      "C": "10⁻⁴ M chỉ là nồng độ cân bằng của riêng M hoặc L, không phải nồng độ phức ML."
+    }
+  },
+  {
+    "id": "hoa-vo-co-301",
+    "sourceNumber": 301,
+    "prompt": "[CoBr(NH₃)₅]SO₄ và [Co(SO₄)(NH₃)₅]Br là đồng phân?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hình học"
+      },
+      {
+        "key": "B",
+        "text": "Phối trí"
+      },
+      {
+        "key": "C",
+        "text": "Ion hóa"
+      },
+      {
+        "key": "D",
+        "text": "Quang học"
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Hai phức có cùng thành phần công thức nhưng khác nhau về sự trao đổi vị trí giữa phối tử ở cầu nội và ion đối ở cầu ngoại: [CoBr(NH₃)₅]SO₄ phân ly cho ion tự do SO₄²⁻ (kết tủa với Ba²⁺), còn [Co(SO₄)(NH₃)₅]Br phân ly cho ion tự do Br⁻ (kết tủa với Ag⁺). Đây là cặp đồng phân ion hóa.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Đồng phân hình học (cis/trans, fac/mer) khác nhau về sự sắp xếp không gian của cùng một tập phối tử trong cầu nội.",
+      "B": "Đồng phân phối trí xảy ra khi cả cation phức và anion phức đều là ion phức và chúng trao đổi phối tử cho nhau.",
+      "D": "Đồng phân quang học là cặp ảnh gương không chồng khít lên nhau (chiral), không liên quan đến đổi chỗ phối tử cầu nội – cầu ngoại."
+    }
+  },
+  {
+    "id": "hoa-vo-co-302",
+    "sourceNumber": 302,
+    "prompt": "AgCl tan trong NH₃ dư chủ yếu vì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ag⁺ bị khử"
+      },
+      {
+        "key": "B",
+        "text": "Ag⁺ tạo phức bền, giảm Ag⁺ tự do"
+      },
+      {
+        "key": "C",
+        "text": "AgCl bị oxi hóa"
+      },
+      {
+        "key": "D",
+        "text": "Cl⁻ bay hơi"
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "AgCl ít tan nằm trong cân bằng: AgCl(r) ⇌ Ag⁺ + Cl⁻. Khi thêm NH₃ dư, ion Ag⁺ tạo phức tan rất bền [Ag(NH₃)₂]⁺ (Ag⁺ + 2NH₃ ⇌ [Ag(NH₃)₂]⁺, K_b ≈ 10⁷), làm giảm mạnh nồng độ Ag⁺ tự do sao cho [Ag⁺][Cl⁻] < K_sp(AgCl), kéo cân bằng hòa tan dịch chuyển sang phải.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Trong [Ag(NH₃)₂]⁺, bạc vẫn giữ nguyên số oxi hóa +1 (Ag⁺), không xảy ra phản ứng khử về Ag kim loại.",
+      "C": "Số oxi hóa của Ag (+1) và Cl (−1) không thay đổi khi hòa tan trong NH₃, không phải phản ứng oxi hóa.",
+      "D": "Ion Cl⁻ tồn tại bền trong dung dịch nước dưới dạng muối tan [Ag(NH₃)₂]Cl, hoàn toàn không bay hơi."
+    }
+  },
+  {
+    "id": "hoa-vo-co-303",
+    "sourceNumber": 303,
+    "prompt": "[Ni(CN)₄]²⁻ thường có hình học?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vuông phẳng"
+      },
+      {
+        "key": "B",
+        "text": "Lưỡng tháp tam giác"
+      },
+      {
+        "key": "C",
+        "text": "Tứ diện"
+      },
+      {
+        "key": "D",
+        "text": "Bát diện"
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Ni²⁺ có cấu hình d⁸. Phối tử CN⁻ là phối tử trường mạnh nên ép 8 electron d ghép thành 4 cặp trên 4 orbital d (dₓᵧ, d_yz, d_xz, d_z²), để trống orbital d_{x²−y²} lai hóa trong dsp² với 4s và hai orbital 4p. Do đó phức [Ni(CN)₄]²⁻ có hình học vuông phẳng và nghịch từ.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "Lưỡng tháp tam giác tương ứng với số phối trí 5 (lai hóa dsp³ hoặc sp³d), không phải số phối trí 4.",
+      "C": "Hình học tứ diện (sp³) gặp ở phức của Ni²⁺ với phối tử trường yếu như [NiCl₄]²⁻, còn CN⁻ trường mạnh tạo phức vuông phẳng.",
+      "D": "Hình học bát diện ứng với số phối trí 6 (6 phối tử), trong khi ở đây Ni²⁺ chỉ liên kết với 4 phối tử CN⁻."
+    }
+  },
+  {
+    "id": "hoa-vo-co-304",
+    "sourceNumber": 304,
+    "prompt": "Ni trong [NiCl₄]²⁻ và [Ni(CN)₄]²⁻ có cấu hình d?",
+    "options": [
+      {
+        "key": "A",
+        "text": "d⁸"
+      },
+      {
+        "key": "B",
+        "text": "d¹⁰"
+      },
+      {
+        "key": "C",
+        "text": "d⁶"
+      },
+      {
+        "key": "D",
+        "text": "d⁷"
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Áp dụng công thức tính số oxi hóa x của Ni trong cả hai ion phức [NiX₄]²⁻ (X = Cl⁻, CN⁻ đều mang điện tích −1): x + 4 × (−1) = −2 ⇒ x = +2 (Ni²⁺). Nguyên tử Ni (Z = 28) có cấu hình [Ar]3d⁸4s²; khi nhường 2 electron lớp ngoài cùng 4s tạo Ni²⁺ có cấu hình [Ar]3d⁸.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "d¹⁰ ứng với nguyên tử Ni trung hòa nếu dồn hết 4s² vào 3d hoặc cấu hình của Zn²⁺/Cu⁺, không phải Ni²⁺.",
+      "C": "d⁶ là cấu hình của Fe²⁺ hoặc Co³⁺ (Z = 26 hoặc 27 mất electron tương ứng), không phải Ni²⁺.",
+      "D": "d⁷ là cấu hình của Co²⁺ (Z = 27) hoặc Ni³⁺, không đúng với Ni²⁺."
+    }
+  },
+  {
+    "id": "hoa-vo-co-305",
+    "sourceNumber": 305,
+    "prompt": "Số oxi hóa của Fe trong [Fe(CN)₆]⁴⁻ là?",
+    "options": [
+      {
+        "key": "A",
+        "text": "+4"
+      },
+      {
+        "key": "B",
+        "text": "+2"
+      },
+      {
+        "key": "C",
+        "text": "0"
+      },
+      {
+        "key": "D",
+        "text": "+3"
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Áp dụng quy tắc tổng số oxi hóa trong ion phức bằng điện tích ion: x + 6 × (−1) = −4 (vì mỗi phối tử CN⁻ có điện tích −1). Giải ra: x = −4 + 6 = +2.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "+4 là trị số dương hóa của điện tích toàn ion phức (−4), chưa tính đến điện tích −6 của sáu phối tử CN⁻.",
+      "C": "Số oxi hóa 0 chỉ gặp ở phức carbonyl trung hòa như [Fe(CO)₅], còn trong [Fe(CN)₆]⁴⁻ có sáu phối tử CN⁻ mang điện −1.",
+      "D": "+3 là số oxi hóa của Fe trong ion phức [Fe(CN)₆]³⁻ (điện tích tổng 3−), không phải [Fe(CN)₆]⁴⁻."
+    }
+  },
+  {
+    "id": "hoa-vo-co-306",
+    "sourceNumber": 306,
+    "prompt": "Pentaamminchlorocobalt(III) chloride có công thức?",
+    "options": [
+      {
+        "key": "A",
+        "text": "[Co(NH₃)₅Cl]Cl₃"
+      },
+      {
+        "key": "B",
+        "text": "[Co(NH₃)₅Cl₂]Cl"
+      },
+      {
+        "key": "C",
+        "text": "[Co(NH₃)₅Cl]Cl₂"
+      },
+      {
+        "key": "D",
+        "text": "[Co(NH₃)₅]Cl₃"
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Trong cầu nội có Co(III) (+3), 5 phối tử NH₃ (pentaammin, điện tích 0) và 1 phối tử Cl⁻ (chloro, điện tích −1). Áp dụng công thức tính điện tích cầu nội: q = (+3) + 5 × 0 + 1 × (−1) = +2. Để trung hòa điện tích với ion cầu ngoại Cl⁻ (−1), số ion Cl⁻ ngoài cầu nội là 2/1 = 2 ⇒ công thức [Co(NH₃)₅Cl]Cl₂.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Với 3 ion Cl⁻ ở cầu ngoại, điện tích cầu nội +2 sẽ không trung hòa (tổng điện tích là −1), sai cân bằng điện tích.",
+      "B": "Có 2 phối tử Cl⁻ trong cầu nội ứng với tiền tố dichloro và cho điện tích cầu nội +1, không khớp tên pentaamminchloro.",
+      "D": "[Co(NH₃)₅]Cl₃ thiếu phối tử chloro (Cl⁻) trong cầu nội và chỉ có số phối trí 5 thay vì 6."
+    }
+  },
+  {
+    "id": "hoa-vo-co-307",
+    "sourceNumber": 307,
+    "prompt": "Cấu hình d của phức bát diện spin thấp d⁶ là?",
+    "options": [
+      {
+        "key": "A",
+        "text": "t₂g⁶e_g⁰"
+      },
+      {
+        "key": "B",
+        "text": "t₂g⁴e_g²"
+      },
+      {
+        "key": "C",
+        "text": "t₂g³e_g³"
+      },
+      {
+        "key": "D",
+        "text": "t₂g⁵e_g¹"
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Trong trường bát diện, 5 orbital d tách thành 3 orbital t₂g năng lượng thấp và 2 orbital e_g năng lượng cao. Với phức spin thấp (Δ_o > P), cả 6 electron d đều ưu tiên điền và ghép đôi hết vào 3 orbital t₂g trước khi lên e_g, tạo cấu hình t₂g⁶e_g⁰ (nghịch từ).",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "t₂g⁴e_g² là cấu hình của phức bát diện d⁶ spin cao (khi Δ_o < P), không phải spin thấp.",
+      "C": "t₂g³e_g³ không phải cấu hình trạng thái cơ bản hợp lý cho phức bát diện d⁶ (mất ổn định do đẩy 3 electron lên e_g).",
+      "D": "t₂g⁵e_g¹ ứng với trạng thái kích thích hoặc không phù hợp với phân bố electron cơ bản của phức spin thấp d⁶."
+    }
+  },
+  {
+    "id": "hoa-vo-co-308",
+    "sourceNumber": 308,
+    "prompt": "[Co(NH₃)₆]³⁺ thuộc loại?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phức đa nhân"
+      },
+      {
+        "key": "B",
+        "text": "Phức trung hòa"
+      },
+      {
+        "key": "C",
+        "text": "Phức anion"
+      },
+      {
+        "key": "D",
+        "text": "Phức cation"
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Ion phức [Co(NH₃)₆]³⁺ mang điện tích tổng dương (+3, do Co³⁺ kết hợp với 6 phối tử NH₃ trung hòa), nên được phân loại là phức cation (hay phức dương).",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Phức đa nhân phải chứa từ hai nguyên tử/ion trung tâm trở lên (như Fe₂(CO)₉), trong khi ở đây chỉ có một ion trung tâm Co³⁺.",
+      "B": "Phức trung hòa có điện tích tổng bằng 0 (như [Pt(NH₃)₂Cl₂]), còn phức này mang điện tích 3+.",
+      "C": "Phức anion phải mang điện tích tổng âm (như [Fe(CN)₆]⁴⁻), trái ngược với điện tích 3+ ở đây."
+    }
+  },
+  {
+    "id": "hoa-vo-co-309",
+    "sourceNumber": 309,
+    "prompt": "Số electron độc thân trong d⁶ bát diện spin cao là?",
+    "options": [
+      {
+        "key": "A",
+        "text": "0"
+      },
+      {
+        "key": "B",
+        "text": "4"
+      },
+      {
+        "key": "C",
+        "text": "6"
+      },
+      {
+        "key": "D",
+        "text": "2"
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Trong phức bát diện spin cao (Δ_o < P), 6 electron d phân bố theo quy tắc Hund qua cả hai mức tạo cấu hình t₂g⁴e_g². Phân lớp t₂g (3 orbital) chứa 4 electron nên có 1 cặp ghép đôi và 2 electron độc thân; phân lớp e_g (2 orbital) chứa 2 electron độc thân. Tổng số electron độc thân: n_e = 2 + 2 = 4.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "0 electron độc thân chỉ đúng với phức d⁶ bát diện spin thấp (t₂g⁶e_g⁰), không phải spin cao.",
+      "C": "5 orbital d chỉ có tối đa 5 electron độc thân (ở cấu hình d⁵); với d⁶ thì electron thứ 6 bắt buộc phải ghép đôi nên không thể có 6 electron độc thân.",
+      "D": "2 electron độc thân bỏ sót 2 electron độc thân ở phân lớp còn lại (ví dụ ứng với cấu hình t₂g⁶ hoặc d⁸ bát diện)."
+    }
+  },
+  {
+    "id": "hoa-vo-co-310",
+    "sourceNumber": 310,
+    "prompt": "[Co(NH₃)₆][Cr(CN)₆] và [Cr(NH₃)₆][Co(CN)₆] là đồng phân?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phối trí"
+      },
+      {
+        "key": "B",
+        "text": "Hình học"
+      },
+      {
+        "key": "C",
+        "text": "Quang học"
+      },
+      {
+        "key": "D",
+        "text": "Ion hóa"
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Cả hai hợp chất đều gồm một cation phức và một anion phức, trong đó hai ion trung tâm Co³⁺ và Cr³⁺ hoán đổi các tập phối tử NH₃ và CN⁻ cho nhau. Đây là định nghĩa điển hình của đồng phân phối trí (coordination isomerism).",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "Đồng phân hình học xét sự sắp xếp không gian (cis/trans) quanh cùng một ion trung tâm, không phải trao đổi phối tử giữa hai cầu nội khác nhau.",
+      "C": "Đồng phân quang học là cặp phân tử/ion bất đối xứng là ảnh gương không chồng khít của nhau.",
+      "D": "Đồng phân ion hóa là sự trao đổi giữa phối tử cầu nội và ion đối cầu ngoại, trong khi ở đây cả hai phần đều là cầu nội phức chất."
+    }
+  },
+  {
+    "id": "hoa-vo-co-311",
+    "sourceNumber": 311,
+    "prompt": "Trong K₄[Fe(CN)₆], ion phức là?",
+    "options": [
+      {
+        "key": "A",
+        "text": "[Fe(CN)₆]⁴⁻"
+      },
+      {
+        "key": "B",
+        "text": "K⁺"
+      },
+      {
+        "key": "C",
+        "text": "CN⁻"
+      },
+      {
+        "key": "D",
+        "text": "Fe²⁺"
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Muối phức K₄[Fe(CN)₆] khi tan trong nước phân ly thành 4 ion cầu ngoại K⁺ và 1 cầu nội phức chất mang điện âm là ion phức [Fe(CN)₆]⁴⁻.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "K⁺ là ion cầu ngoại (cation kim loại kiềm đối điện tích), không phải ion phức.",
+      "C": "CN⁻ là phối tử (ligand) liên kết với sắt trong cầu nội, không phải toàn bộ ion phức.",
+      "D": "Fe²⁺ là ion trung tâm (chất tạo phức) nằm bên trong cầu nội, không phải cả ion phức."
+    }
+  },
+  {
+    "id": "hoa-vo-co-312",
+    "sourceNumber": 312,
+    "prompt": "[Fe(CN)₆]⁴⁻ theo VB thường là?",
+    "options": [
+      {
+        "key": "A",
+        "text": "sp³d², spin cao"
+      },
+      {
+        "key": "B",
+        "text": "dsp², vuông phẳng"
+      },
+      {
+        "key": "C",
+        "text": "d²sp³, spin thấp"
+      },
+      {
+        "key": "D",
+        "text": "sp³, tứ diện"
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Trong [Fe(CN)₆]⁴⁻, Fe có số oxi hóa +2 (cấu hình d⁶). Phối tử CN⁻ là phối tử trường mạnh nên ép 6 electron d ghép đôi hoàn toàn vào 3 orbital 3d (t₂g⁶), nhường 2 orbital 3d trống bên trong tham gia lai hóa trong d²sp³ (bát diện) với 4s và 4p, tạo phức spin thấp (nghịch từ).",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Lai hóa ngoài sp³d², spin cao xảy ra khi Fe²⁺ kết hợp với phối tử trường yếu như F⁻ trong [FeF₆]⁴⁻, không phải CN⁻.",
+      "B": "Lai hóa dsp², vuông phẳng ứng với số phối trí 4, trong khi [Fe(CN)₆]⁴⁻ có 6 phối tử CN⁻.",
+      "D": "Lai hóa sp³, tứ diện ứng với số phối trí 4, không phù hợp với phức 6 phối tử."
+    }
+  },
+  {
+    "id": "hoa-vo-co-313",
+    "sourceNumber": 313,
+    "prompt": "Công thức hexaammincobalt(III) chloride là?",
+    "options": [
+      {
+        "key": "A",
+        "text": "[Co(NH₃)₆]Cl₃"
+      },
+      {
+        "key": "B",
+        "text": "K₃[Co(NH₃)₆]"
+      },
+      {
+        "key": "C",
+        "text": "[Co(NH₃)₆]Cl₂"
+      },
+      {
+        "key": "D",
+        "text": "Co[NH₃Cl]₆"
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Hexaammincobalt(III) gồm ion Co³⁺ (+3) và 6 phối tử trung hòa NH₃ (0). Áp dụng công thức điện tích cầu nội: q = (+3) + 6 × 0 = +3 ⇒ cần 3 ion cầu ngoại Cl⁻ (−1) để trung hòa điện tích: [Co(NH₃)₆]Cl₃.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "K⁺ mang điện +1 giống cầu nội dương nên không thể kết hợp làm ion đối trung hòa điện tích với [Co(NH₃)₆]³⁺; hơn nữa tên gọi yêu cầu gốc chloride.",
+      "C": "[Co(NH₃)₆]Cl₂ tương ứng với Co có số oxi hóa +2 (cobalt(II)), không phải cobalt(III).",
+      "D": "Co[NH₃Cl]₆ viết sai cấu trúc cầu nội và sai số lượng/bản chất phối tử."
+    }
+  },
+  {
+    "id": "hoa-vo-co-314",
+    "sourceNumber": 314,
+    "prompt": "Tên phù hợp của [Cu(H₂O)₄]SO₄ là?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tetraaquođồng(II) sulfat"
+      },
+      {
+        "key": "B",
+        "text": "Đồng(IV) aquo sulfat"
+      },
+      {
+        "key": "C",
+        "text": "Sulfat tetraaquođồng(I)"
+      },
+      {
+        "key": "D",
+        "text": "Đồng tetrahydro sulfat"
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Áp dụng quy tắc tổng số oxi hóa bằng 0 cho phân tử trung hòa [Cu(H₂O)₄]SO₄: x + 4 × 0 + (−2) = 0 ⇒ x = +2 (đồng(II)). Cầu nội dương có 4 phối tử H₂O (tetraaquo), cầu ngoại là anion sulfat (SO₄²⁻), gọi tên cation phức trước rồi đến anion: Tetraaquođồng(II) sulfat.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "Số oxi hóa của Cu là +2 chứ không phải +4, và thiếu tiền tố chỉ số lượng 'tetra' cho 4 phối tử nước.",
+      "C": "Trật tự đọc danh pháp phải gọi tên cation trước rồi mới đến anion, và số oxi hóa của Cu là +2 chứ không phải +1.",
+      "D": "Phối tử H₂O gọi là 'aquo/aqua', còn 'hydro' dùng cho H⁻/H; ngoài ra thiếu số La Mã (II) và tiền tố 'tetra' đặt sai vị trí."
+    }
+  },
+  {
+    "id": "hoa-vo-co-315",
+    "sourceNumber": 315,
+    "prompt": "Biểu thức K không bền của [Ag(NH₃)₂]⁺ ⇌ Ag⁺ + 2NH₃ là?",
+    "options": [
+      {
+        "key": "A",
+        "text": "[Ag⁺][NH₃]/[[Ag(NH₃)₂]⁺]"
+      },
+      {
+        "key": "B",
+        "text": "[[Ag(NH₃)₂]⁺]/([Ag⁺][NH₃]²)"
+      },
+      {
+        "key": "C",
+        "text": "[Ag⁺][NH₃]²/[[Ag(NH₃)₂]⁺]"
+      },
+      {
+        "key": "D",
+        "text": "[Ag⁺]+2[NH₃]"
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Theo định luật tác dụng khối lượng cho cân bằng phân ly tổng quát MLₙ ⇌ M + nL: K_kb = [M][L]ⁿ / [MLₙ]. Áp dụng cho [Ag(NH₃)₂]⁺ ⇌ Ag⁺ + 2NH₃ (n = 2): K_kb = [Ag⁺][NH₃]² / [[Ag(NH₃)₂]⁺].",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Biểu thức này thiếu số mũ 2 ở nồng độ [NH₃] theo hệ số tỉ lượng trong phương trình cân bằng.",
+      "B": "[[Ag(NH₃)₂]⁺] / ([Ag⁺][NH₃]²) là biểu thức hằng số bền K_b (nghịch đảo của K_kb), ứng với chiều tạo phức.",
+      "D": "Hằng số cân bằng là tích các nồng độ chia cho nhau với số mũ tương ứng, không phải phép cộng nồng độ."
+    }
+  },
+  {
+    "id": "hoa-vo-co-316",
+    "sourceNumber": 316,
+    "prompt": "Phức bát diện chứa M³⁺, hai en trung hòa và hai Cl⁻ có điện tích?",
+    "options": [
+      {
+        "key": "A",
+        "text": "1-"
+      },
+      {
+        "key": "B",
+        "text": "3+"
+      },
+      {
+        "key": "C",
+        "text": "3-"
+      },
+      {
+        "key": "D",
+        "text": "1+"
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Áp dụng công thức tính điện tích tổng của phức chất bằng tổng điện tích ion trung tâm và các phối tử: q = q(M³⁺) + 2 × q(en) + 2 × q(Cl⁻) = (+3) + 2 × 0 + 2 × (−1) = +1 (tức 1+).",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "1− bị ngược dấu hoặc nhầm điện tích ion trung tâm thành +1 thay vì +3.",
+      "B": "3+ là điện tích riêng của ion trung tâm M³⁺ khi chưa cộng thêm điện tích −2 của hai phối tử Cl⁻.",
+      "C": "3− không thể thu được từ ion trung tâm +3 và tổng điện tích âm −2 của các phối tử."
+    }
+  },
+  {
+    "id": "hoa-vo-co-317",
+    "sourceNumber": 317,
+    "prompt": "Trong trường bát diện, nhóm e_g gồm?",
+    "options": [
+      {
+        "key": "A",
+        "text": "d_xy,d_z²"
+      },
+      {
+        "key": "B",
+        "text": "d_z²,d_x²-y²"
+      },
+      {
+        "key": "C",
+        "text": "Chỉ d_x²-y²"
+      },
+      {
+        "key": "D",
+        "text": "d_xy,d_xz,d_yz"
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Trong trường phối tử bát diện, 6 phối tử tiến dọc theo các trục tọa độ ±x, ±y, ±z. Hai orbital hướng trực tiếp dọc theo các trục tọa độ là d_{z²} và d_{x²−y²} chịu lực đẩy tĩnh điện mạnh hơn nên tăng năng lượng, tạo thành nhóm e_g (bậc suy biến 2).",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "d_xy nằm giữa các trục tọa độ nên thuộc nhóm t₂g có năng lượng thấp hơn, không cùng nhóm e_g với d_z².",
+      "C": "Nhóm e_g là bộ đôi (doubly degenerate) gồm cả d_{z²} và d_{x²−y²}, không chỉ có một orbital.",
+      "D": "Ba orbital d_xy, d_xz, d_yz hướng vào các khoảng xen giữa các trục tọa độ, tạo thành nhóm t₂g (năng lượng thấp hơn trong trường bát diện)."
+    }
+  },
+  {
+    "id": "hoa-vo-co-318",
+    "sourceNumber": 318,
+    "prompt": "Giá trị các số lượng tử n, l, m của electron cuối cùng điền vào cấu hình của nguyên tử có Z = 7 là (quy ước điền m từ −1 đến +1):",
+    "options": [],
+    "correctKey": null,
+    "explanation": "Nguyên tử có Z = 7 là Nitơ (N), cấu hình electron 1s²2s²2p³. Electron cuối cùng thuộc phân lớp 2p nên n = 2 và l = 1 (vì −l ≤ m ≤ l ⇒ m ∈ {−1, 0, +1}). Theo quy tắc Hund và quy ước điền m tăng dần từ −1 → 0 → +1 (spin +½ trước), 3 electron lần lượt vào m = −1, m = 0, m = +1 ⇒ electron cuối có n = 2, l = 1, m = +1 (s = +½).",
+    "active": true,
+    "exclusionReason": null,
+    "inputFields": [
+      {
+        "key": "n",
+        "label": "n",
+        "type": "integer",
+        "answer": 2
+      },
+      {
+        "key": "l",
+        "label": "l",
+        "type": "integer",
+        "answer": 1
+      },
+      {
+        "key": "m",
+        "label": "m",
+        "type": "integer",
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "hoa-vo-co-319",
+    "sourceNumber": 319,
+    "prompt": "Giá trị các số lượng tử n, l, m của electron cuối cùng điền vào cấu hình của nguyên tử có Z = 6 là (quy ước điền m từ −1 đến +1):",
+    "options": [],
+    "correctKey": null,
+    "explanation": "Nguyên tử có Z = 6 là Cacbon (C), cấu hình electron 1s²2s²2p². Electron cuối cùng thuộc phân lớp 2p nên n = 2 và l = 1. Theo quy tắc Hund và quy ước điền m tăng dần từ −1 → 0 → +1 (spin +½ trước), electron thứ nhất vào m = −1 và electron thứ hai vào m = 0 ⇒ electron cuối có n = 2, l = 1, m = 0 (s = +½).",
+    "active": true,
+    "exclusionReason": null,
+    "inputFields": [
+      {
+        "key": "n",
+        "label": "n",
+        "type": "integer",
+        "answer": 2
+      },
+      {
+        "key": "l",
+        "label": "l",
+        "type": "integer",
+        "answer": 1
+      },
+      {
+        "key": "m",
+        "label": "m",
+        "type": "integer",
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "hoa-vo-co-320",
+    "sourceNumber": 320,
+    "prompt": "Cho phản ứng: H₃PO₄ + NaOH ⟶ NaH₂PO₄ + H₂O. Đương lượng của H₃PO₄ trong phản ứng là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cả 98 và 49"
+      },
+      {
+        "key": "B",
+        "text": "49"
+      },
+      {
+        "key": "C",
+        "text": "98"
+      },
+      {
+        "key": "D",
+        "text": "20"
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Áp dụng công thức tính đương lượng gam của acid trong phản ứng cụ thể: Đ = M / n(H⁺), với M(H₃PO₄) = 3×1 + 31 + 4×16 = 98 g/mol và n(H⁺) là số proton thực tế trao đổi. Sản phẩm NaH₂PO₄ cho thấy mỗi phân tử H₃PO₄ chỉ nhường 1 ion H⁺ (n(H⁺) = 1), nên Đ(H₃PO₄) = 98 / 1 = 98 g/đương lượng.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Với một phương trình phản ứng cụ thể đã xác định sản phẩm (NaH₂PO₄), số proton trao đổi là duy nhất nên đương lượng gam chỉ có một giá trị duy nhất.",
+      "B": "49 g/đương lượng ứng với n(H⁺) = 2 (khi H₃PO₄ nhường 2 proton để tạo muối Na₂HPO₄), không khớp sản phẩm NaH₂PO₄.",
+      "D": "20 g/đương lượng không phù hợp với công thức Đ = M / n(H⁺) của H₃PO₄ (M = 98 g/mol)."
     }
   }
 ]
