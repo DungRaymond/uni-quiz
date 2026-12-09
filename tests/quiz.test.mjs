@@ -185,3 +185,28 @@ test('Ly Duoc hard bank JSON has 210 tricky intro-level questions (30/chapter), 
   assert.ok(Object.values(keyCounts).every((n) => n >= 35 && n <= 70), `Unbalanced keys: ${JSON.stringify(keyCounts)}`);
   assert.equal(sampleQuestions(ldHardJson).length, 40);
 });
+
+test('curated PLDC chat seed has 244 valid questions with zero legal abbreviations', async () => {
+  const sql = await readFile(new URL('../supabase/seed-pldc-chat.sql', import.meta.url), 'utf8');
+  const qRe = /^insert into public\.questions \(id, data, active, exclusion_reason\) values \('(pldc-chat-\d+)', '(.*)'::jsonb, (true|false), (null|'[^']*')\) on conflict/gm;
+  const aRe = /^insert into public\.question_answer_keys \(question_id, correct_key, explanation\) values \('(pldc-chat-\d+)', '([A-D])', '(.*)'\) on conflict/gm;
+  const qMatches = [...sql.matchAll(qRe)];
+  const aMatches = [...sql.matchAll(aRe)];
+  assert.equal(qMatches.length, 244);
+  assert.equal(aMatches.length, 244);
+
+  const chatAbbrRe = /(?<![\p{L}\p{N}/])(?:VBQPPL|VPPL|QHPL|TNPL|QPPL|HĐND|UBND|BLHS|BLDS|TANDTC|TAND|VKSND|CHXHCN|XHCN|VPHC|SHTT|ĐBQH|ĐCSVN|QHXH|TNHS|HĐTP|TNHH|TM)(?![\p{L}\p{N}-])|(?<![\p{L}\p{N}/])NĐ(?=\s+\d+\/)/u;
+
+  for (const m of qMatches) {
+    const [, id, rawJson] = m;
+    const obj = JSON.parse(rawJson.replaceAll("''", "'"));
+    for (const text of [obj.prompt, ...obj.options.map((o) => o.text)]) {
+      assert.equal(chatAbbrRe.test(text), false, `Abbreviation found in ${id}: ${text}`);
+    }
+  }
+  for (const m of aMatches) {
+    const [, id, , rawExp] = m;
+    const exp = rawExp.replaceAll("''", "'");
+    assert.equal(chatAbbrRe.test(exp), false, `Abbreviation found in ${id} explanation: ${exp}`);
+  }
+});
