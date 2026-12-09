@@ -11,6 +11,12 @@ type Props = {
   selectedChapter?: string;
   onSelectChapter?: (chapterId: string) => void;
   chapterCounts?: Record<string, number>;
+  mockExam: boolean;
+  onToggleMockExam: () => void;
+  examDuration: 20 | 30;
+  onSelectExamDuration: (minutes: 20 | 30) => void;
+  strictExam: boolean;
+  onToggleStrictExam: () => void;
   busy: boolean;
   start: () => void;
 };
@@ -25,6 +31,12 @@ export default function Home({
   selectedChapter = 'all',
   onSelectChapter,
   chapterCounts = {},
+  mockExam,
+  onToggleMockExam,
+  examDuration,
+  onSelectExamDuration,
+  strictExam,
+  onToggleStrictExam,
   busy,
   start,
 }: Props) {
@@ -84,13 +96,66 @@ export default function Home({
         })}
       </div>
     )}
+    <div className="mock-exam-box">
+      <button
+        type="button"
+        className={`chapter-pill mock-exam-toggle${mockExam ? ' active' : ''}`}
+        aria-pressed={mockExam}
+        onClick={onToggleMockExam}
+      >
+        {mockExam ? '✓ Chế độ thi thử: Đang bật' : 'Bật chế độ làm bài thi thử'}
+      </button>
+      {mockExam && (
+        <div className="mock-exam-panel" role="group" aria-label="Tùy chọn thi thử">
+          <div className="mock-exam-row">
+            <span className="mock-exam-label">Thời gian:</span>
+            <div className="mock-exam-pills" role="radiogroup" aria-label="Thời gian thi thử">
+              {([20, 30] as const).map((minutes) => (
+                <button
+                  key={minutes}
+                  type="button"
+                  role="radio"
+                  aria-checked={examDuration === minutes}
+                  className={`chapter-pill${examDuration === minutes ? ' active' : ''}`}
+                  onClick={() => onSelectExamDuration(minutes)}
+                >
+                  Thi {minutes} phút
+                </button>
+              ))}
+            </div>
+          </div>
+          <div className="mock-exam-row">
+            <span className="mock-exam-label">Hình thức:</span>
+            <button
+              type="button"
+              className={`chapter-pill${strictExam ? ' active' : ''}`}
+              aria-pressed={strictExam}
+              onClick={onToggleStrictExam}
+            >
+              {strictExam ? '✓ Giả lập thi thật' : 'Giả lập thi thật (Đang tắt)'}
+            </button>
+          </div>
+          <p className="mock-exam-hint">
+            {strictExam
+              ? 'Không hiển thị đáp án đúng/sai khi làm bài; xem điểm và kết quả đúng/sai sau khi nộp kết thúc bài thi.'
+              : 'Tính giờ đếm ngược nhưng vẫn hiển thị giải thích ngay khi chọn đáp án.'}
+          </p>
+        </div>
+      )}
+    </div>
     <p className="home-simple-count">
       {activePoolSize ? `${activePoolSize} câu trong phần đã chọn` : 'Đang tải câu hỏi…'}
       {drawSize > 0 ? ` · Mỗi lượt ${drawSize} câu ngẫu nhiên` : ''}
+      {mockExam ? ` · Thi thử ${examDuration} phút` : ''}
     </p>
     <div className="home-actions">
       <button className="button primary" onClick={start} disabled={busy || !canStart}>
-        {busy ? 'Đang chuẩn bị…' : 'Bắt đầu luyện'} <span aria-hidden="true">→</span>
+        {busy
+          ? 'Đang chuẩn bị…'
+          : mockExam
+            ? `Bắt đầu thi thử (${examDuration} phút)`
+            : 'Bắt đầu luyện'}{' '}
+        <span aria-hidden="true">→</span>
       </button>
       {selectedSubject === 'pldc-hard' && (
         <Link className="button secondary" href="/pldc/mindmap">

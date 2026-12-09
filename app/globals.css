@@ -218,3 +218,79 @@ body{font-size:16px;line-height:1.75}
   padding: 0.5rem;
   font: inherit;
 }
+
+/* Mock exam mode controls, timer badge, and submit confirmation modal */
+.mock-exam-box {
+  margin: 0 0 16px;
+}
+.mock-exam-toggle {
+  font-size: 13px;
+  padding: 8px 14px;
+}
+.mock-exam-panel {
+  margin-top: 10px;
+  padding: 14px 16px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  display: grid;
+  gap: 10px;
+}
+.mock-exam-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+}
+.mock-exam-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted);
+  min-width: 78px;
+}
+.mock-exam-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.mock-exam-hint {
+  margin: 2px 0 0;
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--muted);
+}
+.timer-badge {
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.timer-badge.timer-warning {
+  background: #fbe8e5;
+  border-color: #d98580;
+  color: #982831;
+}
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: rgba(24, 45, 38, 0.45);
+  backdrop-filter: blur(3px);
+  display: grid;
+  place-items: center;
+  padding: 16px;
+}
+.submit-dialog-card {
+  background: var(--paper);
+  margin: 0;
+}
+@media (max-width: 680px) {
+  .mock-exam-panel {
+    padding: 12px;
+  }
+  .mock-exam-label {
+    min-width: 100%;
+  }
+  .result-counts {
+    flex-wrap: wrap;
+  }
+}
