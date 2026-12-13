@@ -78,11 +78,11 @@ try {
   const yduocResponse = await fetch(base + '/api/quiz/bank?subject=modul-y-duoc');
   assert.equal(yduocResponse.status, 200);
   const yduocPayload = await yduocResponse.json();
-  assert.equal(yduocPayload.questions.length, 300);
-  assert.equal(yduocPayload.answerKeys.length, 300);
+  assert.equal(yduocPayload.questions.length, 320);
+  assert.equal(yduocPayload.answerKeys.length, 320);
   assert.ok(yduocPayload.questions.every((q) => q.chapterId && q.chapterName));
   const publicYDuocForms = yduocPayload.questions.filter((q) => q.inputFields);
-  assert.equal(publicYDuocForms.length, 15);
+  assert.equal(publicYDuocForms.length, 16);
   assert.ok(publicYDuocForms.every((q) => q.inputFields.every((f) => !('answer' in f))));
   const cachedYDuoc = validateCache({
     ...yduocPayload,
@@ -97,7 +97,7 @@ try {
       };
     }),
   });
-  assert.equal(cachedYDuoc.questions.filter((q) => q.inputFields && q.inputFields.every((f) => Number.isSafeInteger(f.answer))).length, 15);
+  assert.equal(cachedYDuoc.questions.filter((q) => q.inputFields && q.inputFields.every((f) => Number.isSafeInteger(f.answer))).length, 16);
   assert.equal(sampleCachedQuestions(cachedYDuoc).length, 40);
   assert.ok(!html.includes(yduocPayload.questions[0].prompt), 'SSR must not expose Modul Y Duoc questions.');
 

@@ -779,7 +779,7 @@
     "explanation": "IgG chiếm khoảng $75\\%$ tổng lượng globulin miễn dịch huyết thanh; bổ thể có $3$ con đường hoạt hóa (cổ điển, lectin, thay thế); quá mẫn được phân thành $4$ typ (I, II, III, IV)."
   },
   {
-    "prompt": "Hãy phân loại ba bệnh cảnh lâm sàng sau theo số thứ tự typ quá mẫn (điền số nguyên `1`, `2`, `3` hoặc `4`): sốc phản vệ qua IgE, tan máu do truyền nhầm nhóm ABO và viêm da tiếp xúc dị ứng sau vài ngày:",
+    "prompt": "Hãy xác định typ quá mẫn (điền 1, 2, 3 hoặc 4) cho ba bệnh cảnh: sốc phản vệ sau tiêm penicillin, tan máu cấp do truyền nhầm nhóm máu ABO, và viêm da tiếp xúc dị ứng xuất hiện 48–72 giờ sau khi tiếp xúc lại với dị nguyên.",
     "options": [],
     "correctKey": null,
     "inputFields": [
@@ -787,6 +787,321 @@
       { "key": "truyen_nham_abo", "label": "Truyền nhầm ABO (typ)", "type": "integer", "answer": 2 },
       { "key": "viem_da_tiep_xuc", "label": "Viêm da tiếp xúc (typ)", "type": "integer", "answer": 4 }
     ],
-    "explanation": "Sốc phản vệ qua IgE thuộc quá mẫn typ $1$; tan máu do truyền nhầm nhóm ABO thuộc quá mẫn typ $2$; viêm da tiếp xúc dị ứng muộn qua lympho T thuộc quá mẫn typ $4$."
+    "explanation": "Sốc phản vệ sau tiêm penicillin là phản ứng nhanh qua IgE thuộc quá mẫn typ $1$; tan máu cấp do truyền nhầm nhóm máu ABO thuộc quá mẫn typ $2$ (kháng thể gắn lên hồng cầu và hoạt hóa bổ thể); viêm da tiếp xúc dị ứng xuất hiện $48\\text{--}72$ giờ sau khi tiếp xúc lại với dị nguyên là phản ứng muộn qua lympho T thuộc quá mẫn typ $4$."
+  },
+  {
+    "prompt": "Trong cơ chế quá mẫn typ I kinh điển, vì sao ở lần tiếp xúc ĐẦU TIÊN với dị nguyên (pha mẫn cảm), người bệnh thường chưa xuất hiện triệu chứng phản vệ tức thì dù đã có đáp ứng miễn dịch?",
+    "options": [
+      { "key": "A", "text": "Vì lần đầu cơ thể mới trình diện dị nguyên, tạo IgE và gắn IgE lên thụ thể $\\text{Fc}\\varepsilon\\text{RI}$ của dưỡng bào, bạch cầu ái kiềm; chưa có bước dị nguyên bắt chéo IgE gây phóng hạt." },
+      { "key": "B", "text": "Vì ở lần tiếp xúc đầu tiên, tế bào B chỉ tạo IgM hoạt hóa bổ thể nên không gây triệu chứng." },
+      { "key": "C", "text": "Vì ở lần tiếp xúc đầu tiên, dưỡng bào chưa có hạt chứa histamin hay leukotrien." },
+      { "key": "D", "text": "Vì lần đầu dị nguyên bị eosinophil tiêu hủy hoàn toàn trước khi gặp tế bào T hỗ trợ." }
+    ],
+    "correctKey": "A",
+    "explanation": "Ở pha mẫn cảm lần đầu, dị nguyên kích thích tạo IgE và các IgE này mới được gắn lên bề mặt dưỡng bào và bạch cầu ái kiềm (qua thụ thể $\\text{Fc}\\varepsilon\\text{RI}$). Chỉ khi tái tiếp xúc, dị nguyên mới bắt chéo các IgE đã gắn sẵn để kích hoạt phóng hạt tức thì.",
+    "optionExplanations": {
+      "B": "Pha mẫn cảm của typ I chuyển lớp tạo IgE qua đáp ứng Th2 chứ không dừng ở IgM hoạt hóa bổ thể.",
+      "C": "Dưỡng bào luôn dự trữ sẵn hạt chứa histamin từ trước, nhưng chưa được kích hoạt phóng hạt khi chưa có bắt chéo IgE.",
+      "D": "Eosinophil được huy động ở pha muộn sau tái tiếp xúc chứ không tiêu hủy dị nguyên ở lần đầu."
+    }
+  },
+  {
+    "prompt": "Chuỗi sự kiện tế bào và phân tử chính xác diễn ra trong pha MẪN CẢM (lần tiếp xúc đầu tiên) của quá mẫn typ I là:",
+    "options": [
+      { "key": "A", "text": "Trình diện dị nguyên cho T hỗ trợ $\\rightarrow$ đáp ứng Th2 tiết IL-4/IL-13 $\\rightarrow$ tế bào B chuyển lớp tạo IgE $\\rightarrow$ IgE gắn lên thụ thể $\\text{Fc}\\varepsilon\\text{RI}$ trên dưỡng bào và bạch cầu ái kiềm." },
+      { "key": "B", "text": "Dị nguyên gắn trực tiếp $\\text{Fc}\\varepsilon\\text{RI}$ $\\rightarrow$ T CD8 tiết IL-4 $\\rightarrow$ tế bào B tiết IgG $\\rightarrow$ hoạt hóa C5b–C9." },
+      { "key": "C", "text": "Đáp ứng Th1 tiết histamin $\\rightarrow$ tế bào B chuyển lớp tạo IgA $\\rightarrow$ IgA gắn lên hồng cầu." },
+      { "key": "D", "text": "Tế bào B tự tiết IgE không cần T hỗ trợ $\\rightarrow$ IgE gắn lên eosinophil $\\rightarrow$ phóng thích ngay leukotrien." }
+    ],
+    "correctKey": "A",
+    "explanation": "Pha mẫn cảm bắt đầu khi dị nguyên được trình diện cho tế bào T hỗ trợ; đáp ứng Th2 tiết IL-4 và IL-13 thúc đẩy tế bào B chuyển lớp kháng thể sang tạo IgE, sau đó IgE gắn lên thụ thể $\\text{Fc}\\varepsilon\\text{RI}$ trên dưỡng bào và bạch cầu ái kiềm.",
+    "optionExplanations": {
+      "B": "Dị nguyên không tự gắn lên $\\text{Fc}\\varepsilon\\text{RI}$, và quá mẫn typ I qua Th2 và IgE chứ không qua T CD8, IgG hay C5b–C9.",
+      "C": "Đáp ứng typ I là Th2 tiết IL-4/IL-13 (không phải Th1 tiết histamin) và tạo IgE (không phải IgA).",
+      "D": "Chuyển lớp tạo IgE cần tín hiệu IL-4/IL-13 từ Th2, và IgE gắn lên dưỡng bào cùng bạch cầu ái kiềm chứ không gắn sẵn gây phóng hạt ở eosinophil."
+    }
+  },
+  {
+    "prompt": "Nếu dùng thuốc sinh học phong bế hoàn toàn cả hai cytokine IL-4 và IL-13 trước khi cơ thể tiếp xúc với một dị nguyên mới, khâu nào trong cơ chế bệnh sinh quá mẫn typ I bị gián đoạn trực tiếp nhất?",
+    "options": [
+      { "key": "A", "text": "Khâu tế bào B chuyển lớp kháng thể để tạo IgE dưới tác động của đáp ứng Th2." },
+      { "key": "B", "text": "Khâu tế bào gốc tủy xương tạo tiểu cầu từ mẫu tiểu cầu." },
+      { "key": "C", "text": "Khâu phức hợp C5b–C9 tạo lỗ ly giải hồng cầu trong truyền nhầm nhóm ABO." },
+      { "key": "D", "text": "Khâu dưỡng bào co mạch ngoại vi để nâng huyết áp." }
+    ],
+    "correctKey": "A",
+    "explanation": "Trong pha mẫn cảm của quá mẫn typ I, đáp ứng Th2 tiết IL-4 và IL-13 để kích thích tế bào B chuyển lớp kháng thể tạo IgE. Chặn IL-4/IL-13 làm gián đoạn trực tiếp bước chuyển lớp tạo IgE này.",
+    "optionExplanations": {
+      "B": "IL-4 và IL-13 điều phối chuyển lớp IgE, không phải yếu tố tạo tiểu cầu.",
+      "C": "Ly giải hồng cầu trong truyền nhầm ABO thuộc quá mẫn typ II qua đường cổ điển bổ thể.",
+      "D": "Dưỡng bào phóng thích histamin gây giãn mạch hạ áp chứ không gây co mạch nâng huyết áp."
+    }
+  },
+  {
+    "prompt": "Trong pha mẫn cảm của quá mẫn typ I, phân tử IgE sau khi được tạo ra sẽ gắn vào thụ thể đặc hiệu nào và trên hai loại tế bào nào?",
+    "options": [
+      { "key": "A", "text": "Thụ thể $\\text{Fc}\\varepsilon\\text{RI}$ trên dưỡng bào và bạch cầu ái kiềm." },
+      { "key": "B", "text": "Thụ thể CD4 trên tế bào lympho T và đại thực bào." },
+      { "key": "C", "text": "Thụ thể C3b trên hồng cầu và tiểu cầu." },
+      { "key": "D", "text": "Thụ thể $\\text{Fc}\\varepsilon\\text{RI}$ chỉ có trên tương bào và bạch cầu trung tính." }
+    ],
+    "correctKey": "A",
+    "explanation": "IgE gắn ái lực cao lên thụ thể $\\text{Fc}\\varepsilon\\text{RI}$ biểu hiện trên bề mặt dưỡng bào (tại mô) và bạch cầu ái kiềm (trong máu).",
+    "optionExplanations": {
+      "B": "Thụ thể CD4 là dấu ấn của lympho T hỗ trợ (cũng là đích của HIV), không phải thụ thể gắn IgE gây phóng hạt.",
+      "C": "C3b là mảnh bổ thể gắn vi sinh vật để thực bào, không phải thụ thể gắn IgE.",
+      "D": "Tương bào là tế bào tiết kháng thể và bạch cầu trung tính là tế bào thực bào, không phải cặp tế bào mang $\\text{Fc}\\varepsilon\\text{RI}$ đặc trưng của typ I."
+    }
+  },
+  {
+    "prompt": "Khi người đã mẫn cảm tái tiếp xúc với dị nguyên, điều kiện phân tử bắt buộc trên bề mặt dưỡng bào để kích hoạt phóng hạt là:",
+    "options": [
+      { "key": "A", "text": "Dị nguyên phải bắt chéo (cross-link) các phân tử IgE đã gắn sẵn trên thụ thể bề mặt dưỡng bào." },
+      { "key": "B", "text": "Dị nguyên chỉ cần gắn đơn độc vào đúng một phân tử IgE tự do trong huyết tương." },
+      { "key": "C", "text": "IgE phải tách khỏi thụ thể $\\text{Fc}\\varepsilon\\text{RI}$ và chuyển thành IgM." },
+      { "key": "D", "text": "Eosinophil phải thực bào toàn bộ dưỡng bào trước khi giải phóng histamin." }
+    ],
+    "correctKey": "A",
+    "explanation": "Ở lần tái tiếp xúc, dị nguyên bắt chéo các phân tử IgE gắn trên thụ thể $\\text{Fc}\\varepsilon\\text{RI}$ bề mặt dưỡng bào/bạch cầu ái kiềm, từ đó truyền tín hiệu vào trong kích hoạt tế bào phóng hạt.",
+    "optionExplanations": {
+      "B": "Gắn đơn độc một phân tử IgE tự do hoặc không tạo bắt chéo trên bề mặt tế bào không đủ kích hoạt phóng hạt.",
+      "C": "IgE không chuyển lớp ngược lại thành IgM và cần giữ gắn trên $\\text{Fc}\\varepsilon\\text{RI}$ để nhận tín hiệu bắt chéo.",
+      "D": "Eosinophil tham gia pha muộn sau vài giờ chứ không thực bào dưỡng bào để khởi phát phóng hạt."
+    }
+  },
+  {
+    "prompt": "Ba chất trung gian hóa học chủ chốt được giải phóng/tạo thành ở pha sớm của quá mẫn typ I và năm tác dụng sinh học đặc trưng của chúng là:",
+    "options": [
+      { "key": "A", "text": "Histamin, leukotrien và prostaglandin; gây giãn mạch, phù, ngứa, tăng tiết nhầy và co thắt phế quản." },
+      { "key": "B", "text": "IL-4, IL-13 và IgM; gây co mạch, khô niêm mạc, giãn phế quản và tăng huyết áp." },
+      { "key": "C", "text": "C3b, C5a và C5b–C9; gây opsonin hóa hồng cầu và đông máu nội mạch." },
+      { "key": "D", "text": "Eosinophil, T CD8 và glucagon; gây tăng đường huyết và hạ thân nhiệt." }
+    ],
+    "correctKey": "A",
+    "explanation": "Ở pha sớm (vài phút), quá trình phóng hạt giải phóng và tổng hợp histamin, leukotrien và prostaglandin gây năm biểu hiện: giãn mạch, phù, ngứa, tăng tiết nhầy và co thắt phế quản.",
+    "optionExplanations": {
+      "B": "IL-4/IL-13 là cytokine pha mẫn cảm; ngoài ra chất trung gian pha sớm gây giãn mạch và co thắt phế quản chứ không gây co mạch và giãn phế quản.",
+      "C": "C3b, C5a, C5b–C9 là sản phẩm hoạt hóa bổ thể, không phải bộ ba chất trung gian phóng hạt của dưỡng bào trong typ I.",
+      "D": "Eosinophil thuộc pha muộn, T CD8 thuộc miễn dịch tế bào và glucagon điều hòa đường huyết."
+    }
+  },
+  {
+    "prompt": "Trong một cơn phản vệ cấp xuất hiện sau vài phút tiêm thuốc, bệnh nhân có tụt huyết áp, phù thanh quản gây khàn tiếng và nghe phổi có ran rít, nhiều đờm nhớt. Cơ chế trực tiếp gây ra hai nhóm biểu hiện này từ các chất trung gian pha sớm là:",
+    "options": [
+      { "key": "A", "text": "Giãn mạch và phù gây tụt huyết áp, phù đường thở; co thắt phế quản và tăng tiết nhầy gây ran rít, khó thở." },
+      { "key": "B", "text": "Co mạch quá mức gây tụt huyết áp; giãn phế quản gây ran rít, đờm nhớt." },
+      { "key": "C", "text": "Giảm tính thấm thành mạch gây phù thanh quản; mất hoàn toàn chất nhầy gây khó thở." },
+      { "key": "D", "text": "Tăng áp suất keo albumin gây tụt huyết áp; bất hoạt kênh $\\text{Na}^+$ gây co thắt phế quản." }
+    ],
+    "correctKey": "A",
+    "explanation": "Histamin, leukotrien và prostaglandin gây giãn mạch (làm tụt huyết áp), phù (gây phù nề mô và phù đường thở), co thắt phế quản và tăng tiết nhầy (gây khò khè, ran rít, tắc nghẽn hô hấp).",
+    "optionExplanations": {
+      "B": "Giãn mạch mới gây tụt huyết áp và co thắt phế quản mới gây ran rít, ngược hoàn toàn với co mạch và giãn phế quản.",
+      "C": "Phù đường thở là do tăng thoát dịch (phù) và tăng tiết nhầy chứ không phải giảm tính thấm và mất nhầy.",
+      "D": "Albumin giữ nước trong mạch và kênh $\\text{Na}^+$ thần kinh không phải cơ chế gây phản vệ cấp."
+    }
+  },
+  {
+    "prompt": "So sánh đúng giữa PHA SỚM và PHA MUỘN sau khi tái tiếp xúc dị nguyên trong quá mẫn typ I:",
+    "options": [
+      { "key": "A", "text": "Pha sớm xảy ra sau vài phút do histamin, leukotrien, prostaglandin; pha muộn xảy ra sau vài giờ do cytokine thu hút eosinophil và tế bào viêm khác, kéo dài có thể gây tổn thương mô." },
+      { "key": "B", "text": "Pha sớm xảy ra sau $48\\text{--}72$ giờ do lympho T; pha muộn xảy ra trong vài giây do IgM." },
+      { "key": "C", "text": "Pha sớm do eosinophil phóng hạt; pha muộn do tế bào B mới bắt đầu chuyển lớp tạo IgE." },
+      { "key": "D", "text": "Cả hai pha đều chỉ xảy ra một lần duy nhất ở lần tiếp xúc đầu tiên." }
+    ],
+    "correctKey": "A",
+    "explanation": "Sau tái tiếp xúc: pha sớm xuất hiện trong vài phút nhờ histamin, leukotrien và prostaglandin từ phóng hạt; pha muộn xuất hiện sau vài giờ khi cytokine thu hút eosinophil và các tế bào viêm khác đến duy trì viêm kéo dài, có thể gây tổn thương mô.",
+    "optionExplanations": {
+      "B": "Phản ứng sau $48\\text{--}72$ giờ qua lympho T là quá mẫn typ IV, không phải pha sớm của typ I.",
+      "C": "Pha sớm do dưỡng bào và bạch cầu ái kiềm phóng hạt (IgE đã có từ pha mẫn cảm trước đó); eosinophil là tế bào được thu hút ở pha muộn.",
+      "D": "Hai pha sớm và muộn là diễn biến sau khi tái tiếp xúc dị nguyên ở người đã mẫn cảm."
+    }
+  },
+  {
+    "prompt": "Một bệnh nhân lên cơn hen dị ứng cấp sau khi hít phấn hoa, được xử trí tạm ổn sau $30$ phút, nhưng $6$ giờ sau lại xuất hiện khó thở tái diễn và viêm đường thở kéo dài. Cơ chế miễn dịch giải thích đợt bùng phát sau $6$ giờ này là:",
+    "options": [
+      { "key": "A", "text": "Pha muộn của quá mẫn typ I: các cytokine thu hút eosinophil và các tế bào viêm khác đến phế quản gây viêm kéo dài và có thể làm tổn thương mô." },
+      { "key": "B", "text": "Phản ứng chuyển sang quá mẫn typ II do kháng thể anti-D gắn lên tế bào phế nang." },
+      { "key": "C", "text": "Cơ thể vừa mới trải qua lần mẫn cảm đầu tiên nên chưa tạo được IgE." },
+      { "key": "D", "text": "Do adrenalin tự thân gây co thắt phế quản kéo dài." }
+    ],
+    "correctKey": "A",
+    "explanation": "Diễn biến sau vài giờ thuộc pha muộn của quá mẫn typ I, trong đó các cytokine được giải phóng thu hút eosinophil và nhiều tế bào viêm khác tiếp tục duy trì phản ứng viêm và có nguy cơ gây tổn thương mô.",
+    "optionExplanations": {
+      "B": "Anti-D là kháng thể hệ nhóm máu Rh gắn hồng cầu, không phải cơ chế đợt muộn của hen dị ứng.",
+      "C": "Bệnh nhân đã có cơn hen cấp pha sớm tức là đã mẫn cảm từ trước và đã có sẵn IgE trên dưỡng bào.",
+      "D": "Adrenalin có tác dụng giãn phế quản chứ không gây co thắt phế quản."
+    }
+  },
+  {
+    "prompt": "Khi bị hỏi xoáy để phân biệt vai trò của BẠCH CẦU ÁI KIỀM và EOSINOPHIL (bạch cầu ái toan) trong quá mẫn typ I, nhận định nào chính xác nhất?",
+    "options": [
+      { "key": "A", "text": "Bạch cầu ái kiềm (cùng dưỡng bào) mang thụ thể $\\text{Fc}\\varepsilon\\text{RI}$ gắn IgE từ pha mẫn cảm và phóng hạt ở pha sớm; eosinophil được cytokine thu hút tới ở pha muộn duy trì viêm và có thể gây tổn thương mô." },
+      { "key": "B", "text": "Eosinophil mang $\\text{Fc}\\varepsilon\\text{RI}$ gắn IgE ở pha mẫn cảm; bạch cầu ái kiềm chỉ xuất hiện ở pha muộn sau $48\\text{--}72$ giờ." },
+      { "key": "C", "text": "Cả hai loại tế bào đều là tế bào lympho B biệt hóa để tiết kháng thể IgE." },
+      { "key": "D", "text": "Bạch cầu ái kiềm chỉ có trong máu khi truyền nhầm ABO, còn eosinophil chỉ có ở miễn dịch thụ động sữa mẹ." }
+    ],
+    "correctKey": "A",
+    "explanation": "Điểm phân biệt then chốt: IgE gắn lên $\\text{Fc}\\varepsilon\\text{RI}$ trên dưỡng bào và bạch cầu ái kiềm để sẵn sàng phóng hạt ngay khi tái tiếp xúc (pha sớm); còn eosinophil được cytokine huy động tới ở pha muộn (vài giờ sau) làm viêm kéo dài.",
+    "optionExplanations": {
+      "B": "Phương án này đảo ngược vai trò của bạch cầu ái kiềm và eosinophil, đồng thời nhầm mốc $48\\text{--}72$ giờ của typ IV.",
+      "C": "Tương bào (từ lympho B) mới tiết IgE; bạch cầu ái kiềm và eosinophil là bạch cầu hạt.",
+      "D": "Mô tả này sai hoàn toàn về nguồn gốc và chức năng của hai loại bạch cầu hạt này."
+    }
+  },
+  {
+    "prompt": "Nhóm bệnh cảnh lâm sàng nào sau đây ĐẦY ĐỦ và ĐÚNG nhất cho phổ biểu hiện của quá mẫn typ I qua trung gian IgE?",
+    "options": [
+      { "key": "A", "text": "Mề đay, viêm mũi dị ứng, hen dị ứng và phản vệ." },
+      { "key": "B", "text": "Mề đay, tan máu truyền nhầm ABO, viêm da tiếp xúc $72$ giờ và thiếu máu suy thận mạn." },
+      { "key": "C", "text": "Viêm mũi dị ứng, suy giảm miễn dịch do HIV và bệnh võng mạc đái tháo đường." },
+      { "key": "D", "text": "Chỉ có duy nhất sốc phản vệ, không bao gồm mề đay hay viêm mũi dị ứng." }
+    ],
+    "correctKey": "A",
+    "explanation": "Cơ chế quá mẫn typ I qua IgE gây các biểu hiện dị ứng từ nhẹ/khu trú đến nặng/toàn thân gồm: mề đay, viêm mũi dị ứng, hen và có thể gây phản vệ.",
+    "optionExplanations": {
+      "B": "Tan máu truyền nhầm ABO là typ II, viêm da tiếp xúc $72$ giờ là typ IV và thiếu máu suy thận mạn do thiếu EPO.",
+      "C": "HIV là suy giảm miễn dịch mắc phải và bệnh võng mạc là biến chứng đái tháo đường.",
+      "D": "Mề đay, viêm mũi dị ứng và hen đều là các biểu hiện thường gặp của quá mẫn typ I bên cạnh phản vệ."
+    }
+  },
+  {
+    "prompt": "Trong cấp cứu phản vệ, vì sao adrenalin tiêm bắp là thuốc hàng đầu được ưu tiên ngay lập tức thay vì chỉ dùng thuốc kháng histamin đơn thuần?",
+    "options": [
+      { "key": "A", "text": "Vì adrenalin tác động nhanh đồng thời lên nhiều cơ chế nguy hiểm: co mạch (giảm tụt huyết áp và phù đường thở), giãn phế quản (giảm co thắt, khó thở) và hỗ trợ tim (tăng lực và nhịp co bóp)." },
+      { "key": "B", "text": "Vì adrenalin phá hủy toàn bộ tế bào lympho B để ngừng sản xuất IgE trong vòng $1$ phút." },
+      { "key": "C", "text": "Vì adrenalin làm giãn mạch ngoại vi mạnh hơn để đẩy hết histamin ra da." },
+      { "key": "D", "text": "Vì kháng histamin gây đông máu tức thì còn adrenalin làm tiêu sợi fibrin." }
+    ],
+    "correctKey": "A",
+    "explanation": "Phản vệ đe dọa tính mạng nhanh qua tụt huyết áp, phù đường thở, co thắt phế quản và suy tuần hoàn; adrenalin đảo ngược nhanh cả ba nguy cơ nhờ tác dụng co mạch, giãn phế quản và hỗ trợ tim, điều mà kháng histamin đơn thuần không làm kịp.",
+    "optionExplanations": {
+      "B": "Adrenalin không phá hủy tế bào B và không tác động bằng cách ngừng tổng hợp IgE cấp thời.",
+      "C": "Adrenalin gây co mạch (giảm tụt huyết áp và phù đường thở) chứ không gây giãn mạch.",
+      "D": "Adrenalin không phải thuốc tiêu sợi fibrin và cơ chế ưu tiên nằm ở tác dụng tim mạch – hô hấp."
+    }
+  },
+  {
+    "prompt": "Ghép đúng ba tác dụng của adrenalin trong cấp cứu phản vệ với hiệu quả sinh lý cứu sống người bệnh theo thứ tự: (1) Co mạch; (2) Giãn phế quản; (3) Hỗ trợ tim:",
+    "options": [
+      { "key": "A", "text": "Giảm tụt huyết áp và phù đường thở – Giảm co thắt phế quản, khó thở – Tăng lực và nhịp co bóp tim." },
+      { "key": "B", "text": "Tăng tụt huyết áp – Tăng tiết nhầy phế quản – Giảm nhịp co bóp tim." },
+      { "key": "C", "text": "Giảm co thắt phế quản – Giảm phù đường thở – Bất hoạt thụ thể $\\text{Fc}\\varepsilon\\text{RI}$." },
+      { "key": "D", "text": "Tăng lực co bóp tim – Giảm tụt huyết áp – Giảm co thắt phế quản." }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo đúng thứ tự: (1) co mạch giúp giảm tụt huyết áp và giảm phù đường thở; (2) giãn phế quản giúp giảm co thắt, giảm khó thở; (3) hỗ trợ tim giúp tăng lực co bóp và tăng nhịp tim.",
+    "optionExplanations": {
+      "B": "Adrenalin nâng huyết áp, giảm co thắt phế quản và tăng lực/nhịp co bóp tim, trái ngược với mô tả này.",
+      "C": "Phương án này đảo thứ tự tác dụng và gán sai cơ chế bất hoạt $\\text{Fc}\\varepsilon\\text{RI}$ cho hỗ trợ tim.",
+      "D": "Phương án này đảo ngược thứ tự của (1) co mạch, (2) giãn phế quản và (3) hỗ trợ tim."
+    }
+  },
+  {
+    "prompt": "Đường dùng và vị trí tiêm adrenalin được khuyến cáo ưu tiên hàng đầu trong cấp cứu phản vệ ngoài cộng đồng cũng như xử trí ban đầu là:",
+    "options": [
+      { "key": "A", "text": "Tiêm bắp vào mặt ngoài giữa đùi." },
+      { "key": "B", "text": "Tiêm tĩnh mạch trực tiếp liều cao ngay tại nhà cho mọi trường hợp." },
+      { "key": "C", "text": "Uống viên nén adrenalin cùng nước ấm." },
+      { "key": "D", "text": "Xoa bôi ngoài da vùng nổi mề đay." }
+    ],
+    "correctKey": "A",
+    "explanation": "Tiêm bắp adrenalin vào mặt ngoài giữa đùi giúp thuốc hấp thu nhanh và an toàn hơn tiêm tĩnh mạch, là lựa chọn chuẩn hàng đầu khi nghi ngờ phản vệ.",
+    "optionExplanations": {
+      "B": "Tiêm tĩnh mạch có nguy cơ rối loạn nhịp tim và chỉ dành cho nhân viên y tế trong tình huống được theo dõi.",
+      "C": "Uống không giúp hấp thu nhanh để xử trí cấp cứu phản vệ tức thì.",
+      "D": "Bôi ngoài da không có tác dụng toàn thân cứu tụt huyết áp và co thắt phế quản."
+    }
+  },
+  {
+    "prompt": "Vì sao tiêm tĩnh mạch adrenalin KHÔNG phải lựa chọn đầu tay trong xử trí phản vệ ban đầu mà chỉ dành cho nhân viên y tế trong tình huống có theo dõi?",
+    "options": [
+      { "key": "A", "text": "Vì tiêm tĩnh mạch có nguy cơ gây rối loạn nhịp tim, trong khi tiêm bắp mặt ngoài giữa đùi vừa hấp thu nhanh vừa an toàn hơn." },
+      { "key": "B", "text": "Vì adrenalin tiêm tĩnh mạch hoàn toàn không vào được tuần hoàn máu." },
+      { "key": "C", "text": "Vì tiêm tĩnh mạch làm adrenalin chuyển hóa thành histamin gây sốc nặng hơn." },
+      { "key": "D", "text": "Vì adrenalin tiêm tĩnh mạch gây tan máu cấp theo cơ chế quá mẫn typ II." }
+    ],
+    "correctKey": "A",
+    "explanation": "Tiêm bắp vào mặt ngoài giữa đùi hấp thu nhanh và an toàn; ngược lại tiêm tĩnh mạch làm nồng độ thuốc tăng đột ngột, dễ gây rối loạn nhịp tim nên chỉ dành cho nhân viên y tế khi có theo dõi.",
+    "optionExplanations": {
+      "B": "Tiêm tĩnh mạch đưa thuốc trực tiếp vào tuần hoàn chứ không phải không vào được.",
+      "C": "Adrenalin không chuyển hóa thành histamin.",
+      "D": "Rối loạn nhịp tim là nguy cơ dược lý của adrenalin đường tĩnh mạch, không phải tan máu typ II."
+    }
+  },
+  {
+    "prompt": "Một người bị dị ứng lạc (đậu phộng) xuất hiện khó thở, tụt huyết áp sau ăn; người nhà dùng bút tiêm adrenalin tiêm bắp mặt ngoài giữa đùi và $5$ phút sau bệnh nhân tỉnh táo, dễ thở hơn. Quyết định xử trí tiếp theo ĐÚNG là:",
+    "options": [
+      { "key": "A", "text": "Vẫn phải gọi cấp cứu ngay và đưa đến cơ sở y tế theo dõi vì adrenalin không thay thế việc đến cơ sở y tế (và phản ứng pha muộn có thể tiếp diễn)." },
+      { "key": "B", "text": "Cho bệnh nhân đi ngủ ở nhà vì triệu chứng đã hết hoàn toàn, không cần gọi cấp cứu." },
+      { "key": "C", "text": "Tự tiêm thêm ngay một liều adrenalin vào tĩnh mạch để phòng ngừa." },
+      { "key": "D", "text": "Cho bệnh nhân ăn thêm một ít lạc để giải mẫn cảm tại chỗ." }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo hướng dẫn cấp cứu phản vệ: nếu nghi phản vệ, dùng bút tiêm adrenalin nếu có và gọi cấp cứu ngay; adrenalin không thay thế việc đến cơ sở y tế vì bệnh nhân vẫn cần theo dõi sát (kể cả nguy cơ diễn biến kéo dài hoặc pha muộn).",
+    "optionExplanations": {
+      "B": "Không gọi cấp cứu và không đến cơ sở y tế là sai lầm nguy hiểm vì hiệu lực adrenalin ngắn và triệu chứng có thể tái phát.",
+      "C": "Tuyệt đối không tự tiêm adrenalin tĩnh mạch ngoài cơ sở y tế vì nguy cơ rối loạn nhịp tim.",
+      "D": "Tiếp xúc thêm dị nguyên sẽ tiếp tục bắt chéo IgE làm phản vệ nặng hơn."
+    }
+  },
+  {
+    "prompt": "Xét các phát biểu về cơ chế phân tử và hai pha của quá mẫn typ I:\n(1) Ở pha mẫn cảm, đáp ứng Th2 tiết IL-4/IL-13 giúp tế bào B chuyển lớp tạo IgE.\n(2) IgE gắn lên thụ thể $\\text{Fc}\\varepsilon\\text{RI}$ trên dưỡng bào và bạch cầu ái kiềm.\n(3) Pha sớm xuất hiện sau vài giờ do eosinophil, còn pha muộn xuất hiện trong vài phút do histamin.\n(4) Dị nguyên tái tiếp xúc bắt chéo các IgE bề mặt gây phóng hạt.\nSố phát biểu ĐÚNG là:",
+    "options": [
+      { "key": "A", "text": "$3$." },
+      { "key": "B", "text": "$4$." },
+      { "key": "C", "text": "$2$." },
+      { "key": "D", "text": "$1$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Có $3$ phát biểu đúng là (1), (2) và (4). Phát biểu (3) sai vì đã đảo ngược pha sớm (vài phút, histamin/leukotrien/prostaglandin) và pha muộn (vài giờ, cytokine thu hút eosinophil và tế bào viêm).",
+    "optionExplanations": {
+      "B": "Phát biểu (3) đảo ngược thời gian và cơ chế của pha sớm với pha muộn.",
+      "C": "Cả ba phát biểu (1), (2) và (4) đều đúng.",
+      "D": "Có nhiều hơn $1$ phát biểu đúng."
+    }
+  },
+  {
+    "prompt": "Cho các phát biểu về xử trí cấp cứu phản vệ bằng adrenalin:\n(1) Adrenalin tiêm bắp là thuốc cấp cứu hàng đầu trong phản vệ.\n(2) Vị trí tiêm bắp ưu tiên là mặt ngoài giữa đùi vì hấp thu nhanh và an toàn hơn tiêm tĩnh mạch.\n(3) Adrenalin giúp co mạch, giãn phế quản và hỗ trợ tim (tăng lực và nhịp co bóp).\n(4) Sau khi dùng bút tiêm adrenalin mà bệnh nhân đỡ khó thở, không cần gọi cấp cứu hay đến cơ sở y tế nữa.\nTổ hợp các phát biểu ĐÚNG là:",
+    "options": [
+      { "key": "A", "text": "(1), (2) và (3)." },
+      { "key": "B", "text": "(1), (2), (3) và (4)." },
+      { "key": "C", "text": "(1) và (4)." },
+      { "key": "D", "text": "(2) và (4)." }
+    ],
+    "correctKey": "A",
+    "explanation": "Các phát biểu (1), (2) và (3) đúng. Phát biểu (4) sai vì adrenalin không thay thế việc đến cơ sở y tế; luôn phải gọi cấp cứu ngay và đưa người bệnh tới cơ sở y tế theo dõi.",
+    "optionExplanations": {
+      "B": "Phát biểu (4) sai vì bắt buộc phải gọi cấp cứu và đến cơ sở y tế.",
+      "C": "Phát biểu (4) sai và bỏ sót (2), (3).",
+      "D": "Phát biểu (4) sai và bỏ sót (1), (3)."
+    }
+  },
+  {
+    "prompt": "Trong một buổi thi vấn đáp tổng hợp 4 typ quá mẫn, phát biểu nào sau đây là SAI?",
+    "options": [
+      { "key": "A", "text": "Trong quá mẫn typ I, thụ thể $\\text{Fc}\\varepsilon\\text{RI}$ gắn IgM để kích hoạt eosinophil phóng hạt ngay sau vài phút." },
+      { "key": "B", "text": "Trong quá mẫn typ I, chất trung gian pha sớm như histamin, leukotrien và prostaglandin gây giãn mạch, phù, ngứa, tăng tiết nhầy và co thắt phế quản." },
+      { "key": "C", "text": "Trong quá mẫn typ II, IgG hoặc IgM gắn lên kháng nguyên trên bề mặt tế bào hoặc trong mô (như truyền nhầm ABO gây tan máu)." },
+      { "key": "D", "text": "Trong quá mẫn typ IV, phản ứng qua lympho T xuất hiện muộn, như viêm da tiếp xúc dị ứng $48\\text{--}72$ giờ sau khi tiếp xúc lại." }
+    ],
+    "correctKey": "A",
+    "explanation": "Phát biểu sai vì thụ thể $\\text{Fc}\\varepsilon\\text{RI}$ gắn với IgE (không phải IgM) trên dưỡng bào và bạch cầu ái kiềm (không phải eosinophil) để phóng hạt trong pha sớm.",
+    "optionExplanations": {
+      "B": "Đây là mô tả đúng toàn diện về các chất trung gian và tác dụng pha sớm của typ I.",
+      "C": "Đây là mô tả đúng về cơ chế và ví dụ của quá mẫn typ II.",
+      "D": "Đây là mô tả đúng về thời gian khởi phát $48\\text{--}72$ giờ và cơ chế qua lympho T của typ IV."
+    }
+  },
+  {
+    "prompt": "Theo ghi chú cơ chế quá mẫn typ I và cấp cứu phản vệ, hãy điền các con số nguyên tương ứng: số lần tiếp xúc dị nguyên trong cơ chế chuẩn (mẫn cảm và tái tiếp xúc), số pha đáp ứng sau khi tái tiếp xúc (sớm và muộn), và số cơ chế tác dụng chính của adrenalin (co mạch, giãn phế quản, hỗ trợ tim):",
+    "options": [],
+    "correctKey": null,
+    "inputFields": [
+      { "key": "so_lan_tiep_xuc", "label": "Số lần tiếp xúc", "type": "integer", "answer": 2 },
+      { "key": "so_pha", "label": "Số pha sau tái tiếp xúc", "type": "integer", "answer": 2 },
+      { "key": "tac_dung_adrenaline", "label": "Số tác dụng adrenalin", "type": "integer", "answer": 3 }
+    ],
+    "explanation": "Cơ chế quá mẫn typ I gồm $2$ lần tiếp xúc (mẫn cảm lần đầu và tái tiếp xúc), sau tái tiếp xúc diễn ra qua $2$ pha (pha sớm vài phút và pha muộn vài giờ), và trong cấp cứu phản vệ adrenalin tác động lên $3$ cơ chế chính (co mạch, giãn phế quản, hỗ trợ tim)."
   }
 ]

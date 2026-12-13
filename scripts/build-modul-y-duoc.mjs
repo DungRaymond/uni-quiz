@@ -17,7 +17,7 @@ const SHARD_CHAPTERS = [
   { file: 'ch3.json', chapterId: 'viem-dieu-nhiet-sot', expectedCount: 50 },
   { file: 'ch4.json', chapterId: 'chuyen-hoa', expectedCount: 50 },
   { file: 'ch5.json', chapterId: 'mau-tao-mau', expectedCount: 60 },
-  { file: 'ch6.json', chapterId: 'mien-dich', expectedCount: 50 },
+  { file: 'ch6.json', chapterId: 'mien-dich', expectedCount: 70 },
 ];
 
 const FILLER_RE =
@@ -34,6 +34,9 @@ function normalizePrompt(text) {
 }
 
 function validateRichTextFormulas(text, label) {
+  if (text.includes('`')) {
+    throw new Error(`${label} chứa dấu backtick (\`) không tương thích RichText: "${text}"`);
+  }
   if (text.includes('$$')) {
     throw new Error(`${label} chứa $$ (chỉ dùng $...$ nội tuyến).`);
   }
@@ -181,8 +184,8 @@ export async function buildModulYDuocBank() {
     return fullRecord;
   });
 
-  if (bank.length !== 300) {
-    throw new Error(`Ngân hàng Module Y Dược phải có đúng 300 câu (hiện có ${bank.length}).`);
+  if (bank.length !== 320) {
+    throw new Error(`Ngân hàng Module Y Dược phải có đúng 320 câu (hiện có ${bank.length}).`);
   }
 
   return validateBank(bank);

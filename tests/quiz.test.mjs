@@ -187,13 +187,13 @@ test('Ly Duoc hard bank JSON has 210 tricky intro-level questions (30/chapter), 
   assert.equal(sampleQuestions(ldHardJson).length, 40);
 });
 
-test('Modul Y Duoc bank JSON has 300 valid questions (285 MCQ + 15 integer form) across 6 chapters, balanced keys, valid KaTeX and non-spoiler explanations', async () => {
+test('Modul Y Duoc bank JSON has 320 valid questions (304 MCQ + 16 integer form) across 6 chapters, balanced keys, valid KaTeX and non-spoiler explanations', async () => {
   const yduocJson = JSON.parse(await readFile(modulYDuocOutputPath, 'utf8'));
-  assert.equal(yduocJson.length, 300);
+  assert.equal(yduocJson.length, 320);
   assert.equal(validateBank(yduocJson), yduocJson);
   assert.deepEqual(yduocJson, await buildModulYDuocBank());
 
-  const expectedCounts = [40, 50, 50, 50, 60, 50];
+  const expectedCounts = [40, 50, 50, 50, 60, 70];
   MODUL_Y_DUOC_CHAPTERS.forEach((chapter, idx) => {
     const count = yduocJson.filter((q) => q.chapterId === chapter.id).length;
     assert.equal(count, expectedCounts[idx], `Expected ${expectedCounts[idx]} questions for ${chapter.id}, got ${count}`);
@@ -201,8 +201,8 @@ test('Modul Y Duoc bank JSON has 300 valid questions (285 MCQ + 15 integer form)
 
   const formQuestions = yduocJson.filter((q) => Boolean(q.inputFields));
   const choiceQuestions = yduocJson.filter((q) => !q.inputFields);
-  assert.equal(formQuestions.length, 15);
-  assert.equal(choiceQuestions.length, 285);
+  assert.equal(formQuestions.length, 16);
+  assert.equal(choiceQuestions.length, 304);
 
   for (const fq of formQuestions) {
     assert.equal(fq.options.length, 0);
@@ -227,7 +227,7 @@ test('Modul Y Duoc bank JSON has 300 valid questions (285 MCQ + 15 integer form)
       }
     }
   }
-  assert.ok(Object.values(keyCounts).every((n) => n >= 50 && n <= 95), `Unbalanced keys: ${JSON.stringify(keyCounts)}`);
+  assert.ok(Object.values(keyCounts).every((n) => n >= 55 && n <= 100), `Unbalanced keys: ${JSON.stringify(keyCounts)}`);
   assert.equal(sampleQuestions(yduocJson).length, 40);
 });
 
