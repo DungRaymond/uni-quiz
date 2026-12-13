@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import type { PldcChapterInfo, SubjectId, SubjectInfo } from '../lib/subjects.mjs';
+import { SUBJECT_GROUPS, type PldcChapterInfo, type SubjectId, type SubjectInfo } from '../lib/subjects.mjs';
 
 type Props = {
   subjects: SubjectInfo[];
@@ -50,22 +50,31 @@ export default function Home({
 
   return <section className="home-simple" aria-labelledby="home-title">
     <h1 id="home-title">Chọn môn luyện tập</h1>
-    <div className="subject-picker" role="radiogroup" aria-label="Môn học">
-      {subjects.map((subject) => {
-        const count = counts[subject.id] ?? 0;
-        const seen = seenCounts[subject.id] ?? 0;
-        const active = subject.id === selectedSubject;
-        return <button
-          key={subject.id}
-          type="button"
-          role="radio"
-          aria-checked={active}
-          className={`subject-card${active ? ' active' : ''}`}
-          onClick={() => onSelectSubject(subject.id)}
-        >
-          <strong>{subject.name}</strong>
-          <span>{count ? `${count} câu${seen ? ` · đã qua ${Math.min(seen, count)}` : ''}` : 'Đang tải…'}</span>
-        </button>;
+    <div className="subject-groups" role="radiogroup" aria-label="Môn học">
+      {SUBJECT_GROUPS.map((group) => {
+        const groupSubjects = subjects.filter((subject) => subject.group === group.id);
+        if (groupSubjects.length === 0) return null;
+        return <section key={group.id} className="subject-group" aria-labelledby={`subject-group-${group.id}`}>
+          <h2 id={`subject-group-${group.id}`} className="subject-group-title">{group.name}</h2>
+          <div className="subject-picker">
+            {groupSubjects.map((subject) => {
+              const count = counts[subject.id] ?? 0;
+              const seen = seenCounts[subject.id] ?? 0;
+              const active = subject.id === selectedSubject;
+              return <button
+                key={subject.id}
+                type="button"
+                role="radio"
+                aria-checked={active}
+                className={`subject-card${active ? ' active' : ''}`}
+                onClick={() => onSelectSubject(subject.id)}
+              >
+                <strong>{subject.name}</strong>
+                <span>{count ? `${count} câu${seen ? ` · đã qua ${Math.min(seen, count)}` : ''}` : 'Đang tải…'}</span>
+              </button>;
+            })}
+          </div>
+        </section>;
       })}
     </div>
     {hasChapters && onSelectChapter && (

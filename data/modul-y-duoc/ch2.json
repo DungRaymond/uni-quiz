@@ -1,0 +1,787 @@
+[
+  {
+    "prompt": "Theo mẫu nam trẻ khỏe mạnh nặng $70\\text{ kg}$ trong giáo trình, tổng lượng nước trong cơ thể chiếm tỷ lệ và thể tích là:",
+    "options": [
+      { "key": "A", "text": "$60\\%$ trọng lượng cơ thể, tương ứng $42\\text{ L}$." },
+      { "key": "B", "text": "$40\\%$ trọng lượng cơ thể, tương ứng $28\\text{ L}$." },
+      { "key": "C", "text": "$20\\%$ trọng lượng cơ thể, tương ứng $14\\text{ L}$." },
+      { "key": "D", "text": "$70\\%$ trọng lượng cơ thể, tương ứng $49\\text{ L}$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Ở nam trẻ khỏe mạnh $70\\text{ kg}$, tổng lượng nước chiếm $60\\%$ trọng lượng cơ thể, tức $0{,}6 \\times 70 = 42\\text{ L}$.",
+    "optionExplanations": {
+      "B": "$40\\%$ ($28\\text{ L}$) là tỷ lệ và thể tích của riêng khoang dịch nội bào.",
+      "C": "$20\\%$ ($14\\text{ L}$) là tỷ lệ và thể tích của riêng khoang dịch ngoại bào.",
+      "D": "$70\\%$ ($49\\text{ L}$) không phải mốc chuẩn trong bảng phân bố dịch của giáo trình."
+    }
+  },
+  {
+    "prompt": "Ở người nam trẻ khỏe mạnh $70\\text{ kg}$, dịch nội bào chiếm bao nhiêu phần trăm trọng lượng cơ thể và bao nhiêu lít?",
+    "options": [
+      { "key": "A", "text": "$40\\%$ trọng lượng cơ thể, tương ứng $28\\text{ L}$." },
+      { "key": "B", "text": "$60\\%$ trọng lượng cơ thể, tương ứng $42\\text{ L}$." },
+      { "key": "C", "text": "$15\\%$ trọng lượng cơ thể, tương ứng $10{,}5\\text{ L}$." },
+      { "key": "D", "text": "$5\\%$ trọng lượng cơ thể, tương ứng $3{,}5\\text{ L}$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Trong tổng lượng nước $60\\%$ ($42\\text{ L}$), dịch nội bào chiếm phần lớn nhất với $40\\%$ trọng lượng cơ thể, bằng $28\\text{ L}$.",
+    "optionExplanations": {
+      "B": "$60\\%$ ($42\\text{ L}$) là tổng lượng nước toàn cơ thể gồm cả nội bào và ngoại bào.",
+      "C": "$15\\%$ ($10{,}5\\text{ L}$) là tỷ lệ và thể tích của dịch kẽ thuộc khoang ngoại bào.",
+      "D": "$5\\%$ ($3{,}5\\text{ L}$) là tỷ lệ và thể tích của huyết tương thuộc khoang ngoại bào."
+    }
+  },
+  {
+    "prompt": "Theo bảng tỷ lệ dịch cho nam $70\\text{ kg}$, mốc \"$5\\%$ trọng lượng cơ thể ($3{,}5\\text{ L}$)\" thuộc về khoang dịch nào?",
+    "options": [
+      { "key": "A", "text": "Huyết tương." },
+      { "key": "B", "text": "Dịch ngoại bào." },
+      { "key": "C", "text": "Dịch kẽ." },
+      { "key": "D", "text": "Dịch nội bào." }
+    ],
+    "correctKey": "A",
+    "explanation": "Mốc $5\\%$ ($3{,}5\\text{ L}$) thuộc về huyết tương; tài liệu lưu ý rõ ô \"dịch ngoại bào $5\\%$\" trong hình đề là ghi nhầm vì dịch ngoại bào thực tế là $20\\%$ ($14\\text{ L}$).",
+    "optionExplanations": {
+      "B": "Dịch ngoại bào chiếm $20\\%$ trọng lượng cơ thể ($14\\text{ L}$), gồm $15\\%$ dịch kẽ và $5\\%$ huyết tương.",
+      "C": "Dịch kẽ chiếm $15\\%$ trọng lượng cơ thể ($10{,}5\\text{ L}$).",
+      "D": "Dịch nội bào chiếm $40\\%$ trọng lượng cơ thể ($28\\text{ L}$)."
+    }
+  },
+  {
+    "prompt": "Ở nam giới khỏe mạnh $70\\text{ kg}$, khoang dịch ngoại bào được cấu thành chủ yếu từ hai thành phần nào với thể tích tương ứng?",
+    "options": [
+      { "key": "A", "text": "Dịch kẽ $10{,}5\\text{ L}$ ($15\\%$) và huyết tương $3{,}5\\text{ L}$ ($5\\%$)." },
+      { "key": "B", "text": "Dịch kẽ $28\\text{ L}$ ($40\\%$) và huyết tương $14\\text{ L}$ ($20\\%$)." },
+      { "key": "C", "text": "Dịch nội bào $28\\text{ L}$ ($40\\%$) và huyết tương $3{,}5\\text{ L}$ ($5\\%$)." },
+      { "key": "D", "text": "Dịch kẽ $3{,}5\\text{ L}$ ($5\\%$) và huyết tương $10{,}5\\text{ L}$ ($15\\%$)." }
+    ],
+    "correctKey": "A",
+    "explanation": "Dịch ngoại bào chiếm $20\\%$ ($14\\text{ L}$), trong đó dịch kẽ chiếm $15\\%$ ($10{,}5\\text{ L}$) và huyết tương chiếm $5\\%$ ($3{,}5\\text{ L}$).",
+    "optionExplanations": {
+      "B": "$28\\text{ L}$ là dịch nội bào, không phải dịch kẽ, và tổng ngoại bào chỉ có $14\\text{ L}$.",
+      "C": "Dịch nội bào nằm bên trong tế bào, không thuộc khoang dịch ngoại bào.",
+      "D": "Phương án này đảo ngược tỷ lệ giữa dịch kẽ ($15\\%$) và huyết tương ($5\\%$)."
+    }
+  },
+  {
+    "prompt": "Protein huyết tương nào tạo khoảng $80\\%$ áp suất keo huyết tương, giúp giữ nước trong lòng mạch?",
+    "options": [
+      { "key": "A", "text": "Albumin." },
+      { "key": "B", "text": "Fibrinogen." },
+      { "key": "C", "text": "Hemoglobin." },
+      { "key": "D", "text": "Globulin miễn dịch IgM." }
+    ],
+    "correctKey": "A",
+    "explanation": "Albumin là protein huyết tương tạo khoảng $80\\%$ áp suất keo huyết tương, đóng vai trò chủ chốt trong việc giữ nước ở lại lòng mạch.",
+    "optionExplanations": {
+      "B": "Fibrinogen tham gia tạo lưới fibrin để đông máu, đóng góp rất nhỏ vào áp suất keo so với albumin.",
+      "C": "Hemoglobin nằm trong hồng cầu để vận chuyển $\\text{O}_2$, không phải protein huyết tương tự do tạo áp suất keo.",
+      "D": "Kháng thể IgM tham gia miễn dịch và hoạt hóa bổ thể, không tạo $80\\%$ áp suất keo huyết tương."
+    }
+  },
+  {
+    "prompt": "Chức năng quan trọng nhất của dịch não tủy là:",
+    "options": [
+      { "key": "A", "text": "Đệm và bảo vệ não trong hộp sọ." },
+      { "key": "B", "text": "Tạo $80\\%$ áp suất keo huyết tương." },
+      { "key": "C", "text": "Vận chuyển $\\text{O}_2$ thay thế cho hemoglobin." },
+      { "key": "D", "text": "Dự trữ glycogen cho tế bào thần kinh." }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo tài liệu, chức năng quan trọng nhất của dịch não tủy là làm lớp đệm cơ học và bảo vệ não bộ bên trong hộp sọ.",
+    "optionExplanations": {
+      "B": "Tạo $80\\%$ áp suất keo huyết tương là vai trò của albumin trong máu.",
+      "C": "Dịch não tủy không chứa hemoglobin và không đảm nhiệm vận chuyển $\\text{O}_2$ thay hồng cầu.",
+      "D": "Glycogen được dự trữ chủ yếu ở gan và cơ, không phải chức năng chính của dịch não tủy."
+    }
+  },
+  {
+    "prompt": "Khi đặt tế bào hồng cầu vào dung dịch ưu trương, đáp ứng của tế bào là:",
+    "options": [
+      { "key": "A", "text": "Nước đi ra khỏi tế bào làm tế bào co lại." },
+      { "key": "B", "text": "Nước đi vào tế bào làm tế bào trương lên và có thể vỡ." },
+      { "key": "C", "text": "Không có sự di chuyển ròng của nước, thể tích tế bào ổn định." },
+      { "key": "D", "text": "Bơm $\\text{Na}^+/\\text{K}^+\\text{-ATPase}$ đảo chiều bơm $\\text{Na}^+$ vào trong." }
+    ],
+    "correctKey": "A",
+    "explanation": "Dung dịch ưu trương có áp suất thẩm thấu hiệu dụng cao hơn nội bào nên kéo nước đi từ trong tế bào ra ngoài, làm tế bào bị co lại.",
+    "optionExplanations": {
+      "B": "Nước đi vào gây trương và có thể vỡ tế bào xảy ra khi đặt tế bào vào dung dịch nhược trương.",
+      "C": "Thể tích tế bào ổn định xảy ra trong môi trường đẳng trương.",
+      "D": "Bơm $\\text{Na}^+/\\text{K}^+\\text{-ATPase}$ luôn đưa $\\text{Na}^+$ ra ngoài và $\\text{K}^+$ vào trong, không đảo chiều do ưu trương."
+    }
+  },
+  {
+    "prompt": "Nếu truyền nhầm một lượng lớn dung dịch nhược trương vào tĩnh mạch, tế bào máu sẽ có nguy cơ nào sau đây?",
+    "options": [
+      { "key": "A", "text": "Nước đi vào trong tế bào làm tế bào trương phồng và có thể vỡ." },
+      { "key": "B", "text": "Nước bị rút ra ngoài làm tế bào teo tóp nhanh chóng." },
+      { "key": "C", "text": "Thể tích tế bào giữ nguyên hoàn toàn vì màng không thấm nước." },
+      { "key": "D", "text": "Tăng tổng hợp albumin ngay bên trong bào tương hồng cầu." }
+    ],
+    "correctKey": "A",
+    "explanation": "Trong dung dịch nhược trương, nước di chuyển từ ngoài vào trong tế bào theo bậc thang thẩm thấu, khiến tế bào trương lên và có thể vỡ (tan máu).",
+    "optionExplanations": {
+      "B": "Rút nước làm tế bào co lại là tác động của dung dịch ưu trương.",
+      "C": "Nước là phân tử nhỏ có thể qua màng tế bào dễ dàng, chỉ giữ ổn định thể tích trong dung dịch đẳng trương.",
+      "D": "Hồng cầu trưởng thành không tổng hợp albumin và dung dịch nhược trương không kích thích quá trình này."
+    }
+  },
+  {
+    "prompt": "Trương lực dung dịch được đánh giá dựa trên tiêu chí nào?",
+    "options": [
+      { "key": "A", "text": "Tác động của dung dịch lên thể tích tế bào." },
+      { "key": "B", "text": "Mức độ thay đổi pH huyết tương sau khi truyền." },
+      { "key": "C", "text": "Khả năng cung cấp năng lượng ATP cho bơm màng." },
+      { "key": "D", "text": "Tốc độ khuếch tán của các vitamin tan trong lipid." }
+    ],
+    "correctKey": "A",
+    "explanation": "Trương lực dung dịch được xét theo tác động lên thể tích tế bào: đẳng trương giữ thể tích ổn định, ưu trương làm tế bào co, nhược trương làm tế bào trương.",
+    "optionExplanations": {
+      "B": "Độ pH phản ánh tính acid–kiềm chứ không phải định nghĩa trương lực dung dịch.",
+      "C": "Trương lực liên quan đến áp suất thẩm thấu của chất tan không thấm qua màng, không phải nguồn cung cấp ATP.",
+      "D": "Vitamin tan trong lipid khuếch tán qua lớp lipid kép, không dùng để phân loại đẳng/ưu/nhược trương."
+    }
+  },
+  {
+    "prompt": "Phù là tình trạng tích tụ dịch quá mức ở khoang nào và thường do hai cơ chế huyết động chính nào?",
+    "options": [
+      { "key": "A", "text": "Ở mô kẽ; do tăng áp lực thủy tĩnh mao mạch hoặc giảm áp suất keo huyết tương." },
+      { "key": "B", "text": "Trong lòng mạch; do giảm áp lực thủy tĩnh mao mạch hoặc tăng albumin máu." },
+      { "key": "C", "text": "Trong dịch nội bào; do tăng hoạt động của bơm $\\text{Na}^+/\\text{K}^+\\text{-ATPase}$." },
+      { "key": "D", "text": "Trong dịch não tủy; do tăng sản xuất hemoglobin tại tủy xương." }
+    ],
+    "correctKey": "A",
+    "explanation": "Phù là sự tích tụ dịch quá mức ở mô kẽ. Tăng áp lực thủy tĩnh mao mạch đẩy thêm dịch ra mô, còn giảm áp suất keo huyết tương (thường do giảm albumin) làm giảm lực giữ nước trong mạch.",
+    "optionExplanations": {
+      "B": "Giảm áp lực thủy tĩnh và tăng albumin máu làm giữ nước trong lòng mạch chứ không gây thoát dịch ra mô kẽ.",
+      "C": "Phù là tích dịch ở mô kẽ (ngoại bào), còn bơm $\\text{Na}^+/\\text{K}^+$ hoạt động giúp hạn chế tế bào trương.",
+      "D": "Tạo hemoglobin tại tủy xương không phải cơ chế gây phù mô kẽ toàn thân."
+    }
+  },
+  {
+    "prompt": "Một bệnh nhân xơ gan có nồng độ albumin huyết tương giảm nặng dẫn đến phù toàn thân. Cơ chế trực tiếp gây phù trong trường hợp này là:",
+    "options": [
+      { "key": "A", "text": "Giảm áp suất keo huyết tương làm giảm lực giữ nước trong lòng mạch." },
+      { "key": "B", "text": "Tăng áp suất keo huyết tương kéo nước từ mô kẽ vào lòng mạch." },
+      { "key": "C", "text": "Tăng dự trữ glycogen ở gan làm tế bào gan phình to." },
+      { "key": "D", "text": "Giảm tạo $\\text{HCO}_3^-$ làm mất khả năng đệm pH dịch ngoại bào." }
+    ],
+    "correctKey": "A",
+    "explanation": "Albumin tạo khoảng $80\\%$ áp suất keo huyết tương. Khi giảm albumin, áp suất keo giảm, lực giữ nước trong mạch yếu đi khiến dịch thoát ra tích tụ ở mô kẽ gây phù.",
+    "optionExplanations": {
+      "B": "Giảm albumin làm giảm chứ không làm tăng áp suất keo huyết tương.",
+      "C": "Tích glycogen trong tế bào gan không phải cơ chế gây phù mô kẽ toàn thân do giảm albumin.",
+      "D": "Đệm pH qua $\\text{HCO}_3^-$ không phải nguyên nhân trực tiếp làm giảm lực giữ nước trong lòng mạch."
+    }
+  },
+  {
+    "prompt": "Điểm phân biệt cơ bản giữa khuếch tán thụ động và vận chuyển tích cực qua màng tế bào là:",
+    "options": [
+      { "key": "A", "text": "Khuếch tán thụ động đi xuôi bậc thang điện hóa và không cần năng lượng chuyển hóa; vận chuyển tích cực đi ngược bậc thang và cần chất mang cùng năng lượng." },
+      { "key": "B", "text": "Khuếch tán thụ động luôn cần ATP; vận chuyển tích cực không cần ATP hay chất mang." },
+      { "key": "C", "text": "Khuếch tán thụ động chỉ vận chuyển các ion; vận chuyển tích cực chỉ vận chuyển khí $\\text{O}_2$ và $\\text{CO}_2$." },
+      { "key": "D", "text": "Khuếch tán thụ động đi ngược bậc thang nồng độ; vận chuyển tích cực luôn đi xuôi chiều nồng độ." }
+    ],
+    "correctKey": "A",
+    "explanation": "Khuếch tán thụ động diễn ra xuôi bậc thang điện hóa không tốn năng lượng chuyển hóa, còn vận chuyển tích cực đẩy chất đi ngược bậc thang điện hóa nên đòi hỏi chất mang và năng lượng trực tiếp hoặc gián tiếp.",
+    "optionExplanations": {
+      "B": "Phương án này đảo ngược hoàn toàn nhu cầu năng lượng và chất mang của hai hình thức.",
+      "C": "Khí $\\text{O}_2$ và $\\text{CO}_2$ qua màng bằng khuếch tán thụ động trực tiếp qua lớp lipid kép, không cần vận chuyển tích cực.",
+      "D": "Đi ngược bậc thang là đặc trưng của vận chuyển tích cực, không phải khuếch tán thụ động."
+    }
+  },
+  {
+    "prompt": "Nhóm chất nào sau đây đi qua trực tiếp lớp lipid kép của màng tế bào dễ dàng nhất?",
+    "options": [
+      { "key": "A", "text": "Các chất tan trong lipid như $\\text{O}_2$, $\\text{CO}_2$, cồn và vitamin A, D, E, K." },
+      { "key": "B", "text": "Các ion mang điện tích như $\\text{Na}^+$, $\\text{K}^+$ và $\\text{Cl}^-$." },
+      { "key": "C", "text": "Các protein huyết tương kích thước lớn như albumin và fibrinogen." },
+      { "key": "D", "text": "Các polysaccharide dự trữ như glycogen." }
+    ],
+    "correctKey": "A",
+    "explanation": "Lớp lipid kép cho các chất tan trong lipid ($\\text{O}_2$, $\\text{CO}_2$, cồn, vitamin A, D, E, K) đi qua trực tiếp dễ nhất; phân tử nhỏ như nước và urê cũng qua được.",
+    "optionExplanations": {
+      "B": "Các ion không thấm dễ qua lõi kỵ nước của lớp lipid kép mà chủ yếu đi nhờ protein màng.",
+      "C": "Albumin và fibrinogen là đại phân tử protein, không thể khuếch tán trực tiếp qua lớp lipid kép.",
+      "D": "Glycogen là đại phân tử dự trữ nội bào, không khuếch tán qua lớp lipid kép."
+    }
+  },
+  {
+    "prompt": "Các ion qua màng tế bào chủ yếu nhờ thành phần nào?",
+    "options": [
+      { "key": "A", "text": "Protein màng (kênh hoặc chất mang)." },
+      { "key": "B", "text": "Khuếch tán trực tiếp qua phần đuôi kỵ nước của lớp lipid kép." },
+      { "key": "C", "text": "Các phân tử glycogen gắn trên bề mặt màng." },
+      { "key": "D", "text": "Lực đẩy Archimedes của dịch ngoại bào." }
+    ],
+    "correctKey": "A",
+    "explanation": "Vì lớp lipid kép cản trở các chất mang điện, các ion qua màng chủ yếu nhờ các protein màng (kênh ion, bơm hoặc chất vận chuyển).",
+    "optionExplanations": {
+      "B": "Lõi lipid kỵ nước hầu như không cho các ion tan trong nước đi qua trực tiếp.",
+      "C": "Glycogen là chất dự trữ năng lượng trong bào tương, không phải kênh vận chuyển ion.",
+      "D": "Lực đẩy Archimedes không phải cơ chế vận chuyển ion qua màng sinh học."
+    }
+  },
+  {
+    "prompt": "Mỗi chu kỳ hoạt động của bơm $\\text{Na}^+/\\text{K}^+\\text{-ATPase}$ tiêu thụ $1\\text{ ATP}$ để vận chuyển các ion như thế nào?",
+    "options": [
+      { "key": "A", "text": "Đưa $3\\text{ Na}^+$ ra ngoài và $2\\text{ K}^+$ vào trong tế bào." },
+      { "key": "B", "text": "Đưa $2\\text{ Na}^+$ ra ngoài và $3\\text{ K}^+$ vào trong tế bào." },
+      { "key": "C", "text": "Đưa $3\\text{ K}^+$ ra ngoài và $2\\text{ Na}^+$ vào trong tế bào." },
+      { "key": "D", "text": "Đưa $3\\text{ Na}^+$ và $2\\text{ K}^+$ cùng vào trong tế bào." }
+    ],
+    "correctKey": "A",
+    "explanation": "Bơm $\\text{Na}^+/\\text{K}^+\\text{-ATPase}$ dùng $1\\text{ ATP}$ để bơm $3\\text{ Na}^+$ từ trong ra ngoài tế bào và đưa $2\\text{ K}^+$ từ ngoài vào trong tế bào.",
+    "optionExplanations": {
+      "B": "Tỷ lệ đúng phải là $3\\text{ Na}^+$ ra và $2\\text{ K}^+$ vào, không phải $2$ và $3$.",
+      "C": "Phương án này đảo ngược chiều vận chuyển của $\\text{Na}^+$ và $\\text{K}^+$.",
+      "D": "Bơm $\\text{Na}^+/\\text{K}^+$ vận chuyển ngược chiều hai ion chứ không đưa cả hai vào trong."
+    }
+  },
+  {
+    "prompt": "Ngoài việc duy trì chênh lệch nồng độ ion và góp phần tạo điện thế nghỉ, bơm $\\text{Na}^+/\\text{K}^+\\text{-ATPase}$ còn có vai trò quan trọng nào đối với hình thái tế bào?",
+    "options": [
+      { "key": "A", "text": "Hạn chế tế bào bị trương phồng (giữ ổn định thể tích tế bào)." },
+      { "key": "B", "text": "Làm tế bào teo lại hoàn toàn khi ở trong dịch đẳng trương." },
+      { "key": "C", "text": "Thúc đẩy vỡ màng tế bào để giải phóng chất trung gian viêm." },
+      { "key": "D", "text": "Kích thích tổng hợp trực tiếp hemoglobin trong mọi tế bào." }
+    ],
+    "correctKey": "A",
+    "explanation": "Bơm $\\text{Na}^+/\\text{K}^+\\text{-ATPase}$ đưa ròng ion ra ngoài ($3$ ra, $2$ vào) giúp cân bằng áp suất thẩm thấu nội bào do các anion lớn bị giữ lại, qua đó hạn chế tế bào trương.",
+    "optionExplanations": {
+      "B": "Trong dịch đẳng trương, tế bào giữ thể tích ổn định chứ không bị teo lại.",
+      "C": "Bơm giúp bảo vệ tế bào khỏi trương vỡ, không thúc đẩy vỡ màng.",
+      "D": "Hemoglobin chỉ được tạo trong dòng hồng cầu ở tủy xương, không liên quan chức năng bơm màng mọi tế bào."
+    }
+  },
+  {
+    "prompt": "Nếu một chất độc ức chế hoàn toàn bơm $\\text{Na}^+/\\text{K}^+\\text{-ATPase}$ của tế bào, hệ quả trực tiếp nào sẽ xảy ra?",
+    "options": [
+      { "key": "A", "text": "Giảm dần chênh lệch nồng độ $\\text{Na}^+$/$\\text{K}^+$, mất phần đóng góp $-4\\text{ mV}$ và tế bào dễ trương lên." },
+      { "key": "B", "text": "Điện thế nghỉ ngay lập tức tăng âm lên mức $-150\\text{ mV}$." },
+      { "key": "C", "text": "Tốc độ khuếch tán $\\text{O}_2$ qua lớp lipid kép tăng gấp đôi." },
+      { "key": "D", "text": "Kênh $\\text{K}^+$ đóng vĩnh viễn làm tế bào co quắt lại." }
+    ],
+    "correctKey": "A",
+    "explanation": "Khi bơm ngừng hoạt động, chênh lệch nồng độ $\\text{Na}^+$ và $\\text{K}^+$ không được duy trì, mất đóng góp trực tiếp của bơm vào điện thế nghỉ và mất cơ chế hạn chế tế bào trương.",
+    "optionExplanations": {
+      "B": "Mất bơm sẽ làm điện thế nghỉ kém âm dần (khử cực dần) chứ không âm sâu hơn.",
+      "C": "Khuếch tán thụ động $\\text{O}_2$ không phụ thuộc vào hoạt động của bơm $\\text{Na}^+/\\text{K}^+\\text{-ATPase}$.",
+      "D": "Ức chế bơm làm giữ $\\text{Na}^+$ và nước kéo vào khiến tế bào trương lên chứ không co lại."
+    }
+  },
+  {
+    "prompt": "Yếu tố nào sau đây làm GIẢM tốc độ khuếch tán thụ động của một chất qua màng tế bào?",
+    "options": [
+      { "key": "A", "text": "Màng tế bào dày hơn và diện tích màng nhỏ hơn." },
+      { "key": "B", "text": "Chênh lệch nồng độ hai bên màng lớn hơn." },
+      { "key": "C", "text": "Số lượng kênh protein vận chuyển trên màng nhiều hơn." },
+      { "key": "D", "text": "Nhiệt độ tăng và phân tử chất có kích thước nhỏ, dễ tan trong lipid." }
+    ],
+    "correctKey": "A",
+    "explanation": "Khuếch tán nhanh hơn khi màng mỏng hơn và diện tích lớn hơn; do đó màng dày hơn và diện tích nhỏ hơn sẽ làm giảm tốc độ khuếch tán.",
+    "optionExplanations": {
+      "B": "Chênh lệch nồng độ lớn hơn tạo động lực lớn hơn, làm tăng tốc độ khuếch tán.",
+      "C": "Nhiều kênh hơn giúp tăng tổng lưu lượng chất đi qua màng.",
+      "D": "Nhiệt độ cao làm tăng động năng phân tử, còn kích thước nhỏ và dễ tan trong lipid giúp thấm qua màng nhanh hơn."
+    }
+  },
+  {
+    "prompt": "Xét hai phân tử X và Y có cùng chênh lệch nồng độ qua cùng một màng sinh học ở cùng nhiệt độ. Phân tử X nhỏ và tan tốt trong lipid hơn phân tử Y. Tốc độ khuếch tán qua lớp lipid kép sẽ:",
+    "options": [
+      { "key": "A", "text": "Ở X nhanh hơn Y." },
+      { "key": "B", "text": "Ở Y nhanh hơn X." },
+      { "key": "C", "text": "Bằng nhau vì cùng chênh lệch nồng độ." },
+      { "key": "D", "text": "Bằng $0$ ở cả hai vì không có ATP." }
+    ],
+    "correctKey": "A",
+    "explanation": "Khuếch tán diễn ra nhanh hơn khi chất có kích thước nhỏ hơn và độ tan trong lipid cao hơn, nên X khuếch tán nhanh hơn Y.",
+    "optionExplanations": {
+      "B": "Phân tử lớn hơn và kém tan trong lipid (Y) gặp lực cản lớn hơn khi qua lớp lipid kép.",
+      "C": "Ngoài chênh lệch nồng độ, hệ số thấm còn phụ thuộc kích thước và độ tan trong lipid của chất.",
+      "D": "Khuếch tán thụ động không đòi hỏi năng lượng ATP."
+    }
+  },
+  {
+    "prompt": "Điện thế nghỉ của tế bào là:",
+    "options": [
+      { "key": "A", "text": "Hiệu điện thế qua màng lúc tế bào nghỉ, mặt trong âm hơn mặt ngoài." },
+      { "key": "B", "text": "Hiệu điện thế qua màng lúc tế bào nghỉ, mặt trong dương hơn mặt ngoài." },
+      { "key": "C", "text": "Biến đổi nhanh, thoáng qua của điện thế màng khi có kích thích đạt ngưỡng." },
+      { "key": "D", "text": "Hiệu điện thế chỉ xuất hiện trong pha tái cực của sợi thần kinh." }
+    ],
+    "correctKey": "A",
+    "explanation": "Điện thế nghỉ là hiệu điện thế ổn định qua màng tế bào ở trạng thái nghỉ, trong đó mặt trong màng mang điện âm hơn so với mặt ngoài.",
+    "optionExplanations": {
+      "B": "Ở trạng thái nghỉ, mặt trong màng âm hơn mặt ngoài (khoảng $-90\\text{ mV}$ ở ví dụ giáo trình), không phải dương hơn.",
+      "C": "Biến đổi nhanh, thoáng qua khi kích thích đạt ngưỡng là định nghĩa của điện thế hoạt động.",
+      "D": "Điện thế nghỉ duy trì liên tục khi tế bào nghỉ, không chỉ xuất hiện trong pha tái cực."
+    }
+  },
+  {
+    "prompt": "Giáo trình nêu ba yếu tố chính tạo nên điện thế nghỉ là:",
+    "options": [
+      { "key": "A", "text": "Rò ion (chủ yếu $\\text{K}^+$ ra ngoài), bơm $\\text{Na}^+/\\text{K}^+\\text{-ATPase}$ duy trì chênh lệch nồng độ ion và các anion lớn bị giữ trong tế bào." },
+      { "key": "B", "text": "Kênh $\\text{Na}^+$ mở nhanh ồ ạt, $\\text{Ca}^{2+}$ vào tế bào và tiêu thụ glycogen." },
+      { "key": "C", "text": "Áp suất keo của albumin, khuếch tán $\\text{O}_2$ và sự phân giải fibrin." },
+      { "key": "D", "text": "Rò $\\text{Na}^+$ ra ngoài, bơm $\\text{Ca}^{2+}$ và các cation lớn thoát tự do qua màng." }
+    ],
+    "correctKey": "A",
+    "explanation": "Ba yếu tố tạo điện thế nghỉ gồm: (1) rò ion chủ yếu $\\text{K}^+$ từ trong ra ngoài, (2) bơm $\\text{Na}^+/\\text{K}^+\\text{-ATPase}$ tạo và duy trì chênh lệch ion, (3) các anion lớn không qua màng bị giữ lại trong tế bào.",
+    "optionExplanations": {
+      "B": "Kênh $\\text{Na}^+$ mở nhanh ồ ạt là cơ chế pha khử cực của điện thế hoạt động, không phải điện thế nghỉ.",
+      "C": "Albumin, $\\text{O}_2$ và fibrin không phải ba yếu tố tạo nên điện thế nghỉ màng tế bào.",
+      "D": "Ở trạng thái nghỉ, $\\text{K}^+$ (không phải $\\text{Na}^+$) rò ra ngoài là chủ yếu và các anion lớn bị giữ lại bên trong."
+    }
+  },
+  {
+    "prompt": "Trong ví dụ ở giáo trình (câu 55), khuếch tán $\\text{Na}^+$ và $\\text{K}^+$ đóng góp khoảng bao nhiêu vào điện thế nghỉ, và bơm $\\text{Na}^+/\\text{K}^+\\text{-ATPase}$ góp trực tiếp thêm bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "Khuếch tán tạo khoảng $-86\\text{ mV}$, bơm góp trực tiếp thêm $-4\\text{ mV}$." },
+      { "key": "B", "text": "Khuếch tán tạo khoảng $-4\\text{ mV}$, bơm góp trực tiếp thêm $-86\\text{ mV}$." },
+      { "key": "C", "text": "Khuếch tán tạo khoảng $+35\\text{ mV}$, bơm góp trực tiếp thêm $-90\\text{ mV}$." },
+      { "key": "D", "text": "Khuếch tán tạo khoảng $-70\\text{ mV}$, bơm không đóng góp trực tiếp ($0\\text{ mV}$)." }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo ví dụ trong giáo trình, khuếch tán thụ động $\\text{Na}^+$ và $\\text{K}^+$ tạo khoảng $-86\\text{ mV}$, còn bơm $\\text{Na}^+/\\text{K}^+\\text{-ATPase}$ sinh điện góp trực tiếp thêm $-4\\text{ mV}$ (tổng $-90\\text{ mV}$).",
+    "optionExplanations": {
+      "B": "Phương án này đảo ngược phần đóng góp của khuếch tán và của bơm.",
+      "C": "Giá trị $+35\\text{ mV}$ liên quan đến pha đảo cực của điện thế hoạt động, không phải điện thế nghỉ.",
+      "D": "Bơm $\\text{Na}^+/\\text{K}^+\\text{-ATPase}$ bơm $3\\text{ Na}^+$ ra và $2\\text{ K}^+$ vào nên có đóng góp trực tiếp $-4\\text{ mV}$ chứ không phải $0\\text{ mV}$."
+    }
+  },
+  {
+    "prompt": "Vì sao khi tế bào nghỉ, sự rò ion $\\text{K}^+$ ra ngoài góp phần làm mặt trong màng tích điện âm?",
+    "options": [
+      { "key": "A", "text": "Vì ion dương $\\text{K}^+$ đi ra ngoài để lại các anion lớn mang điện âm bị giữ bên trong tế bào." },
+      { "key": "B", "text": "Vì $\\text{K}^+$ mang điện tích âm nên càng ra ngoài thì bên trong càng âm." },
+      { "key": "C", "text": "Vì khi $\\text{K}^+$ ra ngoài thì đồng thời $\\text{Na}^+$ đi vào với tốc độ gấp đôi." },
+      { "key": "D", "text": "Vì $\\text{K}^+$ kéo theo toàn bộ albumin huyết tương vào trong bào tương." }
+    ],
+    "correctKey": "A",
+    "explanation": "Ion $\\text{K}^+$ mang điện dương khuếch tán ra ngoài theo bậc thang nồng độ, trong khi các anion hữu cơ lớn trong tế bào không qua màng được nên để lại điện tích âm ở mặt trong màng.",
+    "optionExplanations": {
+      "B": "Ion $\\text{K}^+$ là cation mang điện tích dương ($+1$), không phải anion.",
+      "C": "Nếu $\\text{Na}^+$ ồ ạt đi vào thì bên trong màng sẽ trở nên dương hơn (khử cực) chứ không âm.",
+      "D": "Albumin là protein huyết tương nằm trong lòng mạch, không đi vào bào tương theo $\\text{K}^+$."
+    }
+  },
+  {
+    "prompt": "Điện thế hoạt động là:",
+    "options": [
+      { "key": "A", "text": "Biến đổi nhanh, thoáng qua của điện thế màng khi kích thích đạt ngưỡng." },
+      { "key": "B", "text": "Hiệu điện thế cố định của màng tế bào khi không có bất kỳ kích thích nào." },
+      { "key": "C", "text": "Sự khuếch tán chậm của nước qua lớp lipid kép trong môi trường đẳng trương." },
+      { "key": "D", "text": "Đáp ứng xảy ra ngay cả khi cường độ kích thích thấp hơn ngưỡng." }
+    ],
+    "correctKey": "A",
+    "explanation": "Điện thế hoạt động là sự biến đổi nhanh và thoáng qua của điện thế màng tế bào hưng phấn khi nhận được kích thích có cường độ đạt ngưỡng.",
+    "optionExplanations": {
+      "B": "Hiệu điện thế khi không có kích thích là điện thế nghỉ.",
+      "C": "Di chuyển nước thụ động là thẩm thấu, không phải tín hiệu điện thế hoạt động.",
+      "D": "Kích thích dưới ngưỡng không phát sinh được điện thế hoạt động lan truyền."
+    }
+  },
+  {
+    "prompt": "Ở sợi thần kinh, cơ chế ion trực tiếp gây ra pha khử cực của điện thế hoạt động là:",
+    "options": [
+      { "key": "A", "text": "Kênh $\\text{Na}^+$ mở nhanh, cho $\\text{Na}^+$ đi ồ ạt từ ngoài vào trong tế bào." },
+      { "key": "B", "text": "Kênh $\\text{K}^+$ mở nhanh, cho $\\text{K}^+$ đi ồ ạt từ trong ra ngoài tế bào." },
+      { "key": "C", "text": "Kênh $\\text{Na}^+$ bất hoạt hoàn toàn và bơm $\\text{Na}^+/\\text{K}^+$ ngừng hoạt động." },
+      { "key": "D", "text": "Các anion lớn thoát nhanh qua lớp lipid kép ra dịch kẽ." }
+    ],
+    "correctKey": "A",
+    "explanation": "Khi đạt ngưỡng, kênh $\\text{Na}^+$ phụ thuộc điện thế mở rất nhanh để $\\text{Na}^+$ đi vào trong tế bào, làm điện thế màng tăng vọt (pha khử cực).",
+    "optionExplanations": {
+      "B": "Kênh $\\text{K}^+$ mở làm $\\text{K}^+$ đi ra ngoài là cơ chế của pha tái cực.",
+      "C": "Kênh $\\text{Na}^+$ bất hoạt xảy ra sau đỉnh điện thế hoạt động để chuyển sang pha tái cực.",
+      "D": "Các anion lớn nội bào không có kênh để thoát ra dịch kẽ trong điện thế hoạt động."
+    }
+  },
+  {
+    "prompt": "Ở sợi thần kinh, pha tái cực của điện thế hoạt động diễn ra do:",
+    "options": [
+      { "key": "A", "text": "Kênh $\\text{Na}^+$ bất hoạt và kênh $\\text{K}^+$ mở, cho $\\text{K}^+$ đi ra ngoài tế bào." },
+      { "key": "B", "text": "Kênh $\\text{Na}^+$ mở tối đa cho $\\text{Na}^+$ tiếp tục đi vào trong tế bào." },
+      { "key": "C", "text": "Kênh $\\text{K}^+$ đóng lại hoàn toàn để giữ điện dương bên trong màng." },
+      { "key": "D", "text": "Dịch ngoại bào tràn vào qua màng làm mất phân cực." }
+    ],
+    "correctKey": "A",
+    "explanation": "Trong pha tái cực, kênh $\\text{Na}^+$ chuyển sang trạng thái bất hoạt (ngừng dòng $\\text{Na}^+$ vào) đồng thời kênh $\\text{K}^+$ mở ra để $\\text{K}^+$ đi ra ngoài, đưa điện thế màng trở về mức âm.",
+    "optionExplanations": {
+      "B": "Dòng $\\text{Na}^+$ đi vào gây khử cực chứ không đưa điện thế màng trở về trạng thái nghỉ.",
+      "C": "Nếu kênh $\\text{K}^+$ đóng lại thì $\\text{K}^+$ không thoát ra được, màng không thể tái cực nhanh.",
+      "D": "Tái cực là kết quả của dòng ion $\\text{K}^+$ qua kênh đặc hiệu, không phải nước dịch ngoại bào tràn vào."
+    }
+  },
+  {
+    "prompt": "Một thuốc gây tê tại chỗ có tác dụng khóa kênh $\\text{Na}^+$ nhanh trên sợi thần kinh cảm giác. Pha nào của điện thế hoạt động sẽ bị ngăn cản trực tiếp?",
+    "options": [
+      { "key": "A", "text": "Pha khử cực." },
+      { "key": "B", "text": "Pha tái cực do $\\text{K}^+$ đi ra." },
+      { "key": "C", "text": "Sự duy trì áp suất keo của albumin." },
+      { "key": "D", "text": "Sự khuếch tán $\\text{O}_2$ qua lớp lipid kép." }
+    ],
+    "correctKey": "A",
+    "explanation": "Pha khử cực ở sợi thần kinh phụ thuộc trực tiếp vào sự mở nhanh của kênh $\\text{Na}^+$ để $\\text{Na}^+$ đi vào; khóa kênh này sẽ ngăn cản pha khử cực và chặn dẫn truyền xung.",
+    "optionExplanations": {
+      "B": "Pha tái cực do kênh $\\text{Na}^+$ bất hoạt và kênh $\\text{K}^+$ mở cho $\\text{K}^+$ đi ra.",
+      "C": "Áp suất keo do albumin huyết tương tạo ra, không liên quan kênh $\\text{Na}^+$ sợi thần kinh.",
+      "D": "$\\text{O}_2$ khuếch tán trực tiếp qua lớp lipid kép, không đi qua kênh $\\text{Na}^+$."
+    }
+  },
+  {
+    "prompt": "Chất nào sau đây cần protein màng để đi qua màng tế bào dễ dàng nhất thay vì đi trực tiếp qua lớp lipid kép?",
+    "options": [
+      { "key": "A", "text": "Ion $\\text{Na}^+$." },
+      { "key": "B", "text": "Khí $\\text{O}_2$." },
+      { "key": "C", "text": "Khí $\\text{CO}_2$." },
+      { "key": "D", "text": "Vitamin D." }
+    ],
+    "correctKey": "A",
+    "explanation": "Các ion mang điện như $\\text{Na}^+$ qua màng chủ yếu nhờ protein màng (kênh hoặc bơm), trong khi $\\text{O}_2$, $\\text{CO}_2$ và vitamin tan trong lipid đi trực tiếp qua lớp lipid kép dễ dàng.",
+    "optionExplanations": {
+      "B": "$\\text{O}_2$ là phân tử nhỏ không phân cực tan trong lipid nên qua trực tiếp lớp lipid kép rất dễ.",
+      "C": "$\\text{CO}_2$ tan tốt trong lipid, khuếch tán trực tiếp qua lớp lipid kép mà không cần kênh.",
+      "D": "Vitamin D thuộc nhóm vitamin tan trong lipid (A, D, E, K) nên thấm trực tiếp qua lớp lipid kép."
+    }
+  },
+  {
+    "prompt": "So với dung dịch đẳng trương, dung dịch nào sau đây làm nước đi từ ngoài vào trong tế bào?",
+    "options": [
+      { "key": "A", "text": "Dung dịch nhược trương." },
+      { "key": "B", "text": "Dung dịch ưu trương." },
+      { "key": "C", "text": "Dung dịch đẳng trương có nồng độ $\\text{NaCl}$ $0{,}9\\%$." },
+      { "key": "D", "text": "Dung dịch có áp suất thẩm thấu cao hơn hẳn nội bào." }
+    ],
+    "correctKey": "A",
+    "explanation": "Dung dịch nhược trương có nồng độ chất tan không thấm thấp hơn bên trong tế bào, khiến nước đi vào tế bào làm tế bào trương lên và có thể vỡ.",
+    "optionExplanations": {
+      "B": "Dung dịch ưu trương kéo nước đi từ trong tế bào ra ngoài làm tế bào co lại.",
+      "C": "Dung dịch đẳng trương giữ cân bằng nước hai bên màng, thể tích tế bào ổn định.",
+      "D": "Áp suất thẩm thấu cao hơn nội bào do chất tan không thấm gây ra là dung dịch ưu trương, làm nước đi ra."
+    }
+  },
+  {
+    "prompt": "Trong một thí nghiệm, tế bào biểu mô phổi hấp thu $\\text{Na}^+$ từ lòng phế nang (nồng độ thấp) vào máu (nồng độ cao hơn) cần có chất mang và tiêu thụ ATP. Hình thức vận chuyển này là:",
+    "options": [
+      { "key": "A", "text": "Vận chuyển tích cực." },
+      { "key": "B", "text": "Khuếch tán thụ động trực tiếp qua lớp lipid kép." },
+      { "key": "C", "text": "Thẩm thấu thụ động xuôi bậc thang nồng độ." },
+      { "key": "D", "text": "Khuếch tán qua kênh không cần năng lượng chuyển hóa." }
+    ],
+    "correctKey": "A",
+    "explanation": "Vận chuyển đi ngược bậc thang điện hóa (từ thấp lên cao) và đòi hỏi chất mang cùng năng lượng (trực tiếp hoặc gián tiếp) chính là vận chuyển tích cực.",
+    "optionExplanations": {
+      "B": "Khuếch tán thụ động không thể đẩy ion đi ngược bậc thang nồng độ và không dùng ATP.",
+      "C": "Thẩm thấu là sự di chuyển thụ động của dung môi (nước), không phải vận chuyển ngược bậc thang bằng ATP.",
+      "D": "Khuếch tán qua kênh vẫn là thụ động xuôi bậc thang điện hóa và không tiêu thụ ATP."
+    }
+  },
+  {
+    "prompt": "Áp dụng tỷ lệ dịch chuẩn của giáo trình ($60\\%$ tổng nước, $40\\%$ nội bào, $20\\%$ ngoại bào, $15\\%$ dịch kẽ, $5\\%$ huyết tương) cho một người nặng $50\\text{ kg}$. Thể tích dịch nội bào và huyết tương lần lượt là:",
+    "options": [
+      { "key": "A", "text": "$20\\text{ L}$ và $2{,}5\\text{ L}$." },
+      { "key": "B", "text": "$30\\text{ L}$ và $7{,}5\\text{ L}$." },
+      { "key": "C", "text": "$10\\text{ L}$ và $2{,}5\\text{ L}$." },
+      { "key": "D", "text": "$20\\text{ L}$ và $10\\text{ L}$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Với người $50\\text{ kg}$: dịch nội bào chiếm $40\\% \\times 50 = 20\\text{ L}$; huyết tương chiếm $5\\% \\times 50 = 2{,}5\\text{ L}$.",
+    "optionExplanations": {
+      "B": "$30\\text{ L}$ ($60\\%$) là tổng lượng nước và $7{,}5\\text{ L}$ ($15\\%$) là dịch kẽ.",
+      "C": "$10\\text{ L}$ ($20\\%$) là tổng dịch ngoại bào, không phải dịch nội bào.",
+      "D": "$10\\text{ L}$ là dịch ngoại bào chứ không phải riêng huyết tương."
+    }
+  },
+  {
+    "prompt": "Ở người khỏe mạnh có phân bố dịch theo tỷ lệ chuẩn giáo trình, huyết tương ($5\\%$) chiếm bao nhiêu phần trăm của riêng khoang dịch ngoại bào ($20\\%$)?",
+    "options": [
+      { "key": "A", "text": "$25\\%$." },
+      { "key": "B", "text": "$5\\%$." },
+      { "key": "C", "text": "$50\\%$." },
+      { "key": "D", "text": "$75\\%$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Dịch ngoại bào chiếm $20\\%$ trọng lượng cơ thể, trong đó huyết tương chiếm $5\\%$ và dịch kẽ chiếm $15\\%$. Do đó huyết tương bằng $5 / 20 = 25\\%$ thể tích dịch ngoại bào.",
+    "optionExplanations": {
+      "B": "$5\\%$ là tỷ lệ của huyết tương so với toàn bộ trọng lượng cơ thể, không phải so với riêng dịch ngoại bào.",
+      "C": "$50\\%$ tương ứng $10\\%$ trọng lượng cơ thể, không đúng với mốc $5\\%$ của huyết tương.",
+      "D": "$75\\%$ ($15 / 20$) là tỷ lệ của dịch kẽ trong khoang dịch ngoại bào."
+    }
+  },
+  {
+    "prompt": "Một người có tổng lượng nước cơ thể đo được là $48\\text{ L}$ theo tỷ lệ chuẩn ($60\\%$ trọng lượng cơ thể). Thể tích dịch kẽ ($15\\%$) của người này là:",
+    "options": [
+      { "key": "A", "text": "$12\\text{ L}$." },
+      { "key": "B", "text": "$16\\text{ L}$." },
+      { "key": "C", "text": "$4\\text{ L}$." },
+      { "key": "D", "text": "$32\\text{ L}$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Tổng nước $60\\%$ bằng $48\\text{ L}$ suy ra trọng lượng cơ thể là $48 / 0{,}6 = 80\\text{ kg}$. Dịch kẽ chiếm $15\\% \\times 80 = 12\\text{ L}$ (hoặc lấy $48 / 4 = 12\\text{ L}$).",
+    "optionExplanations": {
+      "B": "$16\\text{ L}$ ($20\\%$) là toàn bộ dịch ngoại bào, không phải riêng dịch kẽ.",
+      "C": "$4\\text{ L}$ ($5\\%$) là thể tích huyết tương.",
+      "D": "$32\\text{ L}$ ($40\\%$) là thể tích dịch nội bào."
+    }
+  },
+  {
+    "prompt": "Khi bơm $\\text{Na}^+/\\text{K}^+\\text{-ATPase}$ thủy phân hết $8$ phân tử ATP, tổng số ion $\\text{Na}^+$ được đưa ra ngoài và tổng số ion $\\text{K}^+$ được đưa vào trong tế bào lần lượt là:",
+    "options": [
+      { "key": "A", "text": "$24\\text{ Na}^+$ ra ngoài và $16\\text{ K}^+$ vào trong." },
+      { "key": "B", "text": "$16\\text{ Na}^+$ ra ngoài và $24\\text{ K}^+$ vào trong." },
+      { "key": "C", "text": "$24\\text{ Na}^+$ vào trong và $16\\text{ K}^+$ ra ngoài." },
+      { "key": "D", "text": "$8\\text{ Na}^+$ ra ngoài và $8\\text{ K}^+$ vào trong." }
+    ],
+    "correctKey": "A",
+    "explanation": "Mỗi $1\\text{ ATP}$ giúp bơm đưa $3\\text{ Na}^+$ ra ngoài và $2\\text{ K}^+$ vào trong. Với $8\\text{ ATP}$: $8 \\times 3 = 24\\text{ Na}^+$ ra ngoài và $8 \\times 2 = 16\\text{ K}^+$ vào trong.",
+    "optionExplanations": {
+      "B": "Phương án này đảo ngược hệ số $3$ và $2$ của $\\text{Na}^+$ và $\\text{K}^+$.",
+      "C": "Phương án này đảo ngược chiều vận chuyển của hai ion.",
+      "D": "Tỷ lệ bơm không phải $1:1$ mà là $3\\text{ Na}^+$ ra : $2\\text{ K}^+$ vào."
+    }
+  },
+  {
+    "prompt": "Đặt ba mẫu hồng cầu (1), (2), (3) lần lượt vào ba dung dịch: (1) đẳng trương, (2) ưu trương, (3) nhược trương. Đáp ứng thể tích tế bào lần lượt là:",
+    "options": [
+      { "key": "A", "text": "Thể tích ổn định – Nước đi ra, tế bào co – Nước đi vào, tế bào trương (có thể vỡ)." },
+      { "key": "B", "text": "Nước đi ra, tế bào co – Thể tích ổn định – Nước đi vào, tế bào trương." },
+      { "key": "C", "text": "Nước đi vào, tế bào trương – Thể tích ổn định – Nước đi ra, tế bào co." },
+      { "key": "D", "text": "Thể tích ổn định – Nước đi vào, tế bào trương – Nước đi ra, tế bào co." }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo đúng bảng trương lực dung dịch: đẳng trương giữ thể tích ổn định; ưu trương rút nước ra làm tế bào co; nhược trương đẩy nước vào làm tế bào trương và có thể vỡ.",
+    "optionExplanations": {
+      "B": "Dung dịch (1) đẳng trương không làm tế bào co.",
+      "C": "Dung dịch (1) không làm tế bào trương và dung dịch (3) nhược trương không làm tế bào co.",
+      "D": "Phương án này hoán đổi tác dụng của dung dịch ưu trương và nhược trương."
+    }
+  },
+  {
+    "prompt": "Cho các phát biểu về khuếch tán qua màng tế bào:\n(1) Khuếch tán thụ động đi xuôi bậc thang điện hóa và không cần năng lượng chuyển hóa.\n(2) Các ion qua màng chủ yếu bằng cách tan trực tiếp qua lõi lớp lipid kép.\n(3) Vitamin A, D, E, K, $\\text{O}_2$, $\\text{CO}_2$ và cồn qua trực tiếp lớp lipid kép dễ dàng.\n(4) Khuếch tán chậm lại khi diện tích màng lớn hơn và chênh lệch nồng độ cao hơn.\nTổ hợp các phát biểu ĐÚNG là:",
+    "options": [
+      { "key": "A", "text": "(1) và (3)." },
+      { "key": "B", "text": "(1), (2) và (3)." },
+      { "key": "C", "text": "(2) và (4)." },
+      { "key": "D", "text": "(1), (3) và (4)." }
+    ],
+    "correctKey": "A",
+    "explanation": "(1) và (3) đúng. (2) sai vì ion qua màng chủ yếu nhờ protein màng; (4) sai vì diện tích lớn hơn và chênh lệch nồng độ cao hơn làm khuếch tán nhanh hơn.",
+    "optionExplanations": {
+      "B": "(2) sai vì lõi lipid kép cản trở các ion mang điện.",
+      "C": "Cả hai phát biểu (2) và (4) đều sai về cơ chế vận chuyển ion và tốc độ khuếch tán.",
+      "D": "(4) sai vì các yếu tố đó làm tăng tốc độ khuếch tán chứ không làm chậm lại."
+    }
+  },
+  {
+    "prompt": "Xét các phát biểu về điện thế nghỉ và điện thế hoạt động:\n(1) Ở trạng thái nghỉ, mặt trong màng tế bào dương hơn mặt ngoài.\n(2) Ba yếu tố tạo điện thế nghỉ gồm rò ion (chủ yếu $\\text{K}^+$ ra ngoài), bơm $\\text{Na}^+/\\text{K}^+\\text{-ATPase}$ và các anion lớn bị giữ trong tế bào.\n(3) Ở sợi thần kinh, khử cực do kênh $\\text{Na}^+$ mở nhanh cho $\\text{Na}^+$ đi vào.\n(4) Ở sợi thần kinh, tái cực do kênh $\\text{Na}^+$ bất hoạt và kênh $\\text{K}^+$ mở cho $\\text{K}^+$ đi ra.\nSố phát biểu ĐÚNG là:",
+    "options": [
+      { "key": "A", "text": "$3$." },
+      { "key": "B", "text": "$4$." },
+      { "key": "C", "text": "$2$." },
+      { "key": "D", "text": "$1$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Có $3$ phát biểu đúng là (2), (3) và (4). Phát biểu (1) sai vì ở trạng thái nghỉ, mặt trong màng âm hơn mặt ngoài.",
+    "optionExplanations": {
+      "B": "Phát biểu (1) sai vì mặt trong âm hơn mặt ngoài lúc nghỉ.",
+      "C": "Cả ba phát biểu (2), (3), (4) đều đúng.",
+      "D": "Có nhiều hơn $1$ phát biểu đúng."
+    }
+  },
+  {
+    "prompt": "Trong cơ chế phù mô kẽ, yếu tố nào sau đây KHÔNG phải là nguyên nhân đẩy dịch tích tụ thêm ra mô kẽ?",
+    "options": [
+      { "key": "A", "text": "Tăng nồng độ albumin huyết tương làm tăng áp suất keo." },
+      { "key": "B", "text": "Tăng áp lực thủy tĩnh mao mạch đẩy thêm dịch ra mô." },
+      { "key": "C", "text": "Giảm áp suất keo huyết tương làm giảm lực giữ nước trong mạch." },
+      { "key": "D", "text": "Giảm albumin máu kéo theo giảm áp suất keo huyết tương." }
+    ],
+    "correctKey": "A",
+    "explanation": "Albumin tạo khoảng $80\\%$ áp suất keo giúp giữ nước trong lòng mạch; do đó tăng albumin sẽ tăng giữ nước trong mạch chứ không gây phù mô kẽ.",
+    "optionExplanations": {
+      "B": "Tăng áp lực thủy tĩnh mao mạch là cơ chế đẩy dịch ra mô kẽ gây phù.",
+      "C": "Giảm áp suất keo huyết tương làm giảm lực kéo nước lại vào mạch nên gây phù.",
+      "D": "Giảm albumin là nguyên nhân thường gặp nhất làm giảm áp suất keo huyết tương."
+    }
+  },
+  {
+    "prompt": "Một bệnh nhân suy tim phải bị tăng áp lực tĩnh mạch hệ thống, đồng thời xét nghiệm thấy albumin máu giảm nhẹ. Hai rối loạn này tác động lên cân bằng dịch mao mạch như thế nào?",
+    "options": [
+      { "key": "A", "text": "Cả tăng áp lực thủy tĩnh mao mạch lẫn giảm áp suất keo đều thúc đẩy dịch thoát ra mô kẽ gây phù." },
+      { "key": "B", "text": "Hai rối loạn triệt tiêu nhau hoàn toàn nên nước đi hết vào tế bào." },
+      { "key": "C", "text": "Tăng áp lực thủy tĩnh kéo nước vào lòng mạch, còn giảm albumin đẩy nước ra." },
+      { "key": "D", "text": "Không gây phù vì dịch não tủy bù trừ toàn bộ áp suất keo." }
+    ],
+    "correctKey": "A",
+    "explanation": "Tăng áp lực thủy tĩnh mao mạch đẩy thêm dịch ra mô kẽ, còn giảm albumin làm giảm áp suất keo khiến lực giữ nước trong mạch giảm; cả hai đều làm tăng tích tụ dịch ở mô kẽ (phù).",
+    "optionExplanations": {
+      "B": "Hai cơ chế này cộng hưởng cùng chiều làm nặng thêm tình trạng phù chứ không triệt tiêu nhau.",
+      "C": "Áp lực thủy tĩnh mao mạch đẩy nước ra mô kẽ, còn áp suất keo mới là lực giữ nước trong mạch.",
+      "D": "Dịch não tủy chỉ đệm và bảo vệ não trong hộp sọ, không bù trừ áp suất keo hệ tuần hoàn."
+    }
+  },
+  {
+    "prompt": "Trong ví dụ tr. 55 của giáo trình về điện thế nghỉ ($-90\\text{ mV}$), tỷ trọng đóng góp trực tiếp của khuếch tán $\\text{Na}^+$/$\\text{K}^+$ so với phần đóng góp trực tiếp của bơm $\\text{Na}^+/\\text{K}^+\\text{-ATPase}$ là:",
+    "options": [
+      { "key": "A", "text": "Khuếch tán tạo phần áp đảo ($-86\\text{ mV}$), còn bơm góp trực tiếp phần nhỏ hơn ($-4\\text{ mV}$)." },
+      { "key": "B", "text": "Bơm góp phần áp đảo ($-86\\text{ mV}$), còn khuếch tán góp phần nhỏ ($-4\\text{ mV}$)." },
+      { "key": "C", "text": "Hai cơ chế đóng góp bằng nhau đúng $-45\\text{ mV}$ mỗi bên." },
+      { "key": "D", "text": "Khuếch tán tạo $+86\\text{ mV}$ và bơm tạo $-176\\text{ mV}$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Trong ví dụ tr. 55, khuếch tán $\\text{Na}^+$ và $\\text{K}^+$ tạo khoảng $-86\\text{ mV}$, còn bơm $\\text{Na}^+/\\text{K}^+\\text{-ATPase}$ góp trực tiếp thêm $-4\\text{ mV}$ (bên cạnh vai trò duy trì chênh lệch ion).",
+    "optionExplanations": {
+      "B": "Phương án này đảo ngược giá trị của khuếch tán và đóng góp trực tiếp của bơm.",
+      "C": "Đóng góp trực tiếp của hai quá trình không chia đều $-45\\text{ mV}$.",
+      "D": "Khuếch tán $\\text{K}^+$ ra ngoài tạo điện thế âm ($-86\\text{ mV}$) chứ không phải $+86\\text{ mV}$."
+    }
+  },
+  {
+    "prompt": "Khi so sánh khả năng đi trực tiếp qua lớp lipid kép của bốn chất: (1) vitamin E, (2) $\\text{O}_2$, (3) urê, (4) ion $\\text{K}^+$. Chất nào phụ thuộc nhiều nhất vào protein màng để qua được màng tế bào?",
+    "options": [
+      { "key": "A", "text": "Ion $\\text{K}^+$." },
+      { "key": "B", "text": "Vitamin E." },
+      { "key": "C", "text": "Khí $\\text{O}_2$." },
+      { "key": "D", "text": "Phân tử urê." }
+    ],
+    "correctKey": "A",
+    "explanation": "Các ion mang điện như $\\text{K}^+$ qua màng chủ yếu nhờ protein màng; trong khi $\\text{O}_2$ và vitamin E (tan trong lipid) qua trực tiếp lớp lipid kép dễ nhất, còn phân tử nhỏ như nước và urê cũng qua được.",
+    "optionExplanations": {
+      "B": "Vitamin E thuộc nhóm vitamin tan trong lipid (A, D, E, K) nên qua trực tiếp lớp lipid kép dễ dàng.",
+      "C": "$\\text{O}_2$ tan trong lipid, khuếch tán trực tiếp qua lớp lipid kép.",
+      "D": "Urê là phân tử nhỏ không mang điện có thể qua được lớp lipid kép."
+    }
+  },
+  {
+    "prompt": "Nếu một chất độc làm hỏng các kênh $\\text{K}^+$ trên sợi thần kinh (kênh $\\text{K}^+$ không mở được) sau khi kênh $\\text{Na}^+$ đã mở và bất hoạt, pha nào của điện thế hoạt động bị kéo dài bất thường?",
+    "options": [
+      { "key": "A", "text": "Pha tái cực." },
+      { "key": "B", "text": "Pha khử cực." },
+      { "key": "C", "text": "Sự hình thành áp suất keo huyết tương." },
+      { "key": "D", "text": "Sự thẩm thấu nước qua dung dịch ưu trương." }
+    ],
+    "correctKey": "A",
+    "explanation": "Ở sợi thần kinh, pha tái cực diễn ra nhờ kênh $\\text{Na}^+$ bất hoạt và kênh $\\text{K}^+$ mở cho $\\text{K}^+$ đi ra. Nếu kênh $\\text{K}^+$ không mở được, $\\text{K}^+$ không thoát ra nhanh nên pha tái cực bị chậm và kéo dài.",
+    "optionExplanations": {
+      "B": "Pha khử cực phụ thuộc kênh $\\text{Na}^+$ mở nhanh, không phụ thuộc kênh $\\text{K}^+$ mở.",
+      "C": "Áp suất keo do albumin huyết tương tạo ra, không liên quan kênh $\\text{K}^+$ sợi thần kinh.",
+      "D": "Thẩm thấu nước không phải một pha của điện thế hoạt động."
+    }
+  },
+  {
+    "prompt": "Trong một thí nghiệm vận chuyển qua màng, người ta giữ nguyên nhiệt độ và loại phân tử, nhưng thay bằng màng nhân tạo mỏng hơn một nửa và diện tích lớn gấp $3$ lần. Tốc độ khuếch tán thụ động sẽ:",
+    "options": [
+      { "key": "A", "text": "Tăng lên rõ rệt so với màng ban đầu." },
+      { "key": "B", "text": "Giảm xuống một nửa vì màng mỏng hơn." },
+      { "key": "C", "text": "Không thay đổi vì chênh lệch nồng độ giữ nguyên." },
+      { "key": "D", "text": "Dừng hoàn toàn vì thiếu bơm $\\text{Na}^+/\\text{K}^+$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Khuếch tán nhanh hơn khi diện tích màng lớn hơn và màng mỏng hơn; kết hợp cả hai thay đổi này làm tốc độ khuếch tán tăng lên rõ rệt.",
+    "optionExplanations": {
+      "B": "Màng càng mỏng thì quãng đường khuếch tán càng ngắn nên khuếch tán càng nhanh chứ không giảm.",
+      "C": "Tốc độ khuếch tán không chỉ phụ thuộc chênh lệch nồng độ mà còn phụ thuộc diện tích và bề dày màng.",
+      "D": "Khuếch tán thụ động không cần bơm $\\text{Na}^+/\\text{K}^+$."
+    }
+  },
+  {
+    "prompt": "Điểm giống nhau giữa \"khuếch tán qua kênh protein\" và \"khuếch tán trực tiếp qua lớp lipid kép\" là:",
+    "options": [
+      { "key": "A", "text": "Cả hai đều đi xuôi bậc thang điện hóa và không cần cung cấp năng lượng chuyển hóa." },
+      { "key": "B", "text": "Cả hai đều đi ngược bậc thang nồng độ bằng ATP." },
+      { "key": "C", "text": "Cả hai đều chỉ vận chuyển các đại phân tử albumin." },
+      { "key": "D", "text": "Cả hai đều đòi hỏi chất mang tiêu thụ $1\\text{ ATP}$ cho $3\\text{ Na}^+$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Cả khuếch tán trực tiếp qua lớp lipid kép lẫn khuếch tán qua kênh protein đều là khuếch tán thụ động: đi xuôi bậc thang điện hóa và không cần năng lượng chuyển hóa.",
+    "optionExplanations": {
+      "B": "Đi ngược bậc thang nồng độ bằng ATP là vận chuyển tích cực.",
+      "C": "Albumin là đại phân tử không khuếch tán tự do qua kênh ion hay lớp lipid kép.",
+      "D": "Tiêu thụ $1\\text{ ATP}$ cho $3\\text{ Na}^+$ là đặc trưng của bơm $\\text{Na}^+/\\text{K}^+\\text{-ATPase}$ (vận chuyển tích cực)."
+    }
+  },
+  {
+    "prompt": "Chức năng nào sau đây KHÔNG thuộc về vai trò của bơm $\\text{Na}^+/\\text{K}^+\\text{-ATPase}$?",
+    "options": [
+      { "key": "A", "text": "Tạo ra pha khử cực nhanh của điện thế hoạt động bằng cách mở kênh $\\text{Na}^+$." },
+      { "key": "B", "text": "Duy trì chênh lệch nồng độ ion $\\text{Na}^+$ và $\\text{K}^+$ qua màng." },
+      { "key": "C", "text": "Hạn chế tế bào bị trương phồng." },
+      { "key": "D", "text": "Góp phần tạo điện thế nghỉ của màng tế bào." }
+    ],
+    "correctKey": "A",
+    "explanation": "Pha khử cực nhanh của điện thế hoạt động do kênh $\\text{Na}^+$ phụ thuộc điện thế mở nhanh gây ra, không phải do bơm $\\text{Na}^+/\\text{K}^+\\text{-ATPase}$.",
+    "optionExplanations": {
+      "B": "Duy trì chênh lệch nồng độ $\\text{Na}^+$ và $\\text{K}^+$ là chức năng nền tảng của bơm.",
+      "C": "Bơm góp phần hạn chế tế bào trương bằng cách kiểm soát lượng ion nội bào.",
+      "D": "Bơm góp phần tạo điện thế nghỉ cả gián tiếp (duy trì gradient) lẫn trực tiếp ($-4\\text{ mV}$)."
+    }
+  },
+  {
+    "prompt": "Trong các cặp khái niệm dưới đây, cặp nào ghép ĐÚNG về khoang dịch và tỷ lệ theo trọng lượng cơ thể ở nam trẻ khỏe mạnh $70\\text{ kg}$?",
+    "options": [
+      { "key": "A", "text": "Dịch ngoại bào: $20\\%$ ($14\\text{ L}$); Dịch nội bào: $40\\%$ ($28\\text{ L}$)." },
+      { "key": "B", "text": "Dịch ngoại bào: $5\\%$ ($3{,}5\\text{ L}$); Huyết tương: $15\\%$ ($10{,}5\\text{ L}$)." },
+      { "key": "C", "text": "Dịch kẽ: $20\\%$ ($14\\text{ L}$); Tổng lượng nước: $60\\%$ ($42\\text{ L}$)." },
+      { "key": "D", "text": "Huyết tương: $10\\%$ ($7\\text{ L}$); Dịch nội bào: $50\\%$ ($35\\text{ L}$)." }
+    ],
+    "correctKey": "A",
+    "explanation": "Ở mẫu nam $70\\text{ kg}$: tổng nước $60\\%$ ($42\\text{ L}$), dịch nội bào $40\\%$ ($28\\text{ L}$), dịch ngoại bào $20\\%$ ($14\\text{ L}$), dịch kẽ $15\\%$ ($10{,}5\\text{ L}$), huyết tương $5\\%$ ($3{,}5\\text{ L}$).",
+    "optionExplanations": {
+      "B": "Mốc $5\\%$ ($3{,}5\\text{ L}$) là huyết tương, còn $15\\%$ ($10{,}5\\text{ L}$) là dịch kẽ.",
+      "C": "Dịch kẽ chỉ chiếm $15\\%$ ($10{,}5\\text{ L}$), còn $20\\%$ ($14\\text{ L}$) là toàn bộ dịch ngoại bào.",
+      "D": "Huyết tương là $5\\%$ ($3{,}5\\text{ L}$) và dịch nội bào là $40\\%$ ($28\\text{ L}$)."
+    }
+  },
+  {
+    "prompt": "Một chất tan X nhỏ, tan tốt trong lipid được đặt ở nồng độ cao bên ngoài màng tế bào so với bên trong. Khi tăng nhiệt độ từ $25^\\circ\\text{C}$ lên $37^\\circ\\text{C}$ và giữ nguyên chênh lệch nồng độ, tốc độ khuếch tán của X qua màng sẽ:",
+    "options": [
+      { "key": "A", "text": "Tăng lên vì nhiệt độ cao hơn làm tăng tốc độ khuếch tán." },
+      { "key": "B", "text": "Giảm xuống vì lipid kép bị đông đặc ở $37^\\circ\\text{C}$." },
+      { "key": "C", "text": "Chuyển thành vận chuyển tích cực tiêu thụ ATP." },
+      { "key": "D", "text": "Bằng $0$ vì X tan trong lipid nên không qua được màng." }
+    ],
+    "correctKey": "A",
+    "explanation": "Nhiệt độ cao hơn là một trong những yếu tố làm khuếch tán diễn ra nhanh hơn, bên cạnh đặc tính phân tử nhỏ và dễ tan trong lipid của chất X.",
+    "optionExplanations": {
+      "B": "Tăng nhiệt độ làm tăng động năng phân tử và tính lỏng màng nên khuếch tán nhanh hơn, không phải đông đặc.",
+      "C": "Khuếch tán xuôi bậc thang nồng độ không tự chuyển thành vận chuyển tích cực.",
+      "D": "Chất tan trong lipid chính là nhóm đi trực tiếp qua lớp lipid kép dễ dàng nhất."
+    }
+  },
+  {
+    "prompt": "Theo bảng phân bố dịch của mẫu nam trẻ khỏe mạnh trong giáo trình, hãy điền tỷ lệ phần trăm ($\\%$) so với trọng lượng cơ thể của tổng lượng nước, dịch nội bào và dịch ngoại bào:",
+    "options": [],
+    "correctKey": null,
+    "inputFields": [
+      { "key": "tong_nuoc", "label": "Tổng lượng nước (%)", "type": "integer", "answer": 60 },
+      { "key": "noi_bao", "label": "Dịch nội bào (%)", "type": "integer", "answer": 40 },
+      { "key": "ngoai_bao", "label": "Dịch ngoại bào (%)", "type": "integer", "answer": 20 }
+    ],
+    "explanation": "Theo bảng tỷ lệ dịch mẫu nam $70\\text{ kg}$: tổng lượng nước chiếm $60\\%$ ($42\\text{ L}$), dịch nội bào chiếm $40\\%$ ($28\\text{ L}$) và dịch ngoại bào chiếm $20\\%$ ($14\\text{ L}$)."
+  },
+  {
+    "prompt": "Khi bơm $\\text{Na}^+/\\text{K}^+\\text{-ATPase}$ sử dụng hết $5$ phân tử ATP, hãy điền số ion $\\text{Na}^+$ được đưa ra ngoài, số ion $\\text{K}^+$ được đưa vào trong và độ chênh số ion ròng bị bơm ra ngoài (số $\\text{Na}^+$ ra trừ số $\\text{K}^+$ vào):",
+    "options": [],
+    "correctKey": null,
+    "inputFields": [
+      { "key": "na_ra", "label": "Số Na⁺ ra ngoài", "type": "integer", "answer": 15 },
+      { "key": "k_vao", "label": "Số K⁺ vào trong", "type": "integer", "answer": 10 },
+      { "key": "chenh_rong", "label": "Chênh ion ròng ra", "type": "integer", "answer": 5 }
+    ],
+    "explanation": "Mỗi $1\\text{ ATP}$ bơm $3\\text{ Na}^+$ ra và $2\\text{ K}^+$ vào (đưa ròng $1$ ion dương ra ngoài). Với $5\\text{ ATP}$: đưa $5 \\times 3 = 15\\text{ Na}^+$ ra ngoài, $5 \\times 2 = 10\\text{ K}^+$ vào trong, chênh ròng là $15 - 10 = 5$ ion dương ra ngoài."
+  },
+  {
+    "prompt": "Trong ví dụ tr. 55 của giáo trình về điện thế nghỉ (nhập cả dấu trừ $-$), hãy điền giá trị đóng góp của khuếch tán $\\text{Na}^+$/$\\text{K}^+$, đóng góp trực tiếp của bơm $\\text{Na}^+/\\text{K}^+\\text{-ATPase}$ và tổng điện thế nghỉ (theo đơn vị $\\text{mV}$):",
+    "options": [],
+    "correctKey": null,
+    "inputFields": [
+      { "key": "khuech_tan", "label": "Khuếch tán (mV)", "type": "integer", "answer": -86 },
+      { "key": "bom", "label": "Bơm góp (mV)", "type": "integer", "answer": -4 },
+      { "key": "tong", "label": "Tổng điện thế (mV)", "type": "integer", "answer": -90 }
+    ],
+    "explanation": "Theo ví dụ tr. 55 giáo trình, khuếch tán $\\text{Na}^+$ và $\\text{K}^+$ tạo khoảng $-86\\text{ mV}$, bơm $\\text{Na}^+/\\text{K}^+\\text{-ATPase}$ góp trực tiếp thêm $-4\\text{ mV}$, tổng cộng tạo ra điện thế nghỉ $-90\\text{ mV}$."
+  }
+]

@@ -1,0 +1,630 @@
+[
+  {
+    "prompt": "Ba đặc điểm cơ bản của sự sống theo đại cương sinh lý học cơ thể người gồm:",
+    "options": [
+      { "key": "A", "text": "Thay cũ đổi mới, chịu kích thích và sinh sản giống mình." },
+      { "key": "B", "text": "Hô hấp tế bào, tuần hoàn máu và bài tiết nước tiểu." },
+      { "key": "C", "text": "Đồng hóa chất dinh dưỡng, co cơ vân và dẫn truyền xung thần kinh." },
+      { "key": "D", "text": "Sinh trưởng chiều cao, biệt hóa mô và thích nghi với bệnh lý." }
+    ],
+    "correctKey": "A",
+    "explanation": "Sự sống được đặc trưng bởi ba tính chất: thay cũ đổi mới (qua đồng hóa và dị hóa), chịu kích thích (đáp ứng với kích thích) và sinh sản giống mình (thay thế tế bào, duy trì nòi giống).",
+    "optionExplanations": {
+      "B": "Hô hấp, tuần hoàn và bài tiết là các chức năng cơ quan cụ thể, không phải ba đặc điểm khái quát chung của sự sống.",
+      "C": "Co cơ và dẫn truyền xung chỉ có ở mô hưng phấn đặc thù, không đại diện cho mọi tế bào sống.",
+      "D": "Sinh trưởng hay thích nghi bệnh lý không phải bộ ba đặc điểm cơ bản của sự sống theo giáo trình."
+    }
+  },
+  {
+    "prompt": "Quá trình \"thay cũ đổi mới\" ở cơ thể sống được thực hiện thông qua hai mặt đối lập nhưng thống nhất nào?",
+    "options": [
+      { "key": "A", "text": "Đồng hóa và dị hóa." },
+      { "key": "B", "text": "Khuếch tán và thẩm thấu." },
+      { "key": "C", "text": "Khử cực và tái cực." },
+      { "key": "D", "text": "Điều hòa ngược âm tính và dương tính." }
+    ],
+    "correctKey": "A",
+    "explanation": "Đặc điểm thay cũ đổi mới của sự sống diễn ra qua đồng hóa (tổng hợp chất mới, tích lũy năng lượng) và dị hóa (phân giải chất, giải phóng năng lượng).",
+    "optionExplanations": {
+      "B": "Khuếch tán và thẩm thấu là cơ chế vận chuyển thụ động qua màng, không phải hai quá trình chuyển hóa tạo nên thay cũ đổi mới.",
+      "C": "Khử cực và tái cực là hai pha của điện thế hoạt động ở màng tế bào hưng phấn.",
+      "D": "Điều hòa ngược là cơ chế kiểm soát hằng tính nội môi hoặc khuếch đại đáp ứng, không phải hai mặt chuyển hóa vật chất."
+    }
+  },
+  {
+    "prompt": "Đặc điểm \"sinh sản giống mình\" của cơ thể sống có vai trò trực tiếp nào sau đây?",
+    "options": [
+      { "key": "A", "text": "Giúp thay thế tế bào và duy trì nòi giống." },
+      { "key": "B", "text": "Giúp duy trì hằng tính pH và áp suất thẩm thấu." },
+      { "key": "C", "text": "Giúp cơ thể đáp ứng nhanh với các kích thích cơ học." },
+      { "key": "D", "text": "Giúp tăng cường thải nhiệt khi môi trường nóng." }
+    ],
+    "correctKey": "A",
+    "explanation": "Sinh sản giống mình giúp tạo ra các tế bào mới thay thế tế bào già chết và tạo thế hệ mới để duy trì nòi giống.",
+    "optionExplanations": {
+      "B": "Duy trì pH và áp suất thẩm thấu thuộc về hằng tính nội môi thông qua các hệ đệm và điều hòa ngược.",
+      "C": "Đáp ứng với kích thích thuộc đặc điểm chịu kích thích của cơ thể sống.",
+      "D": "Thải nhiệt khi nóng là cơ chế điều nhiệt qua giãn mạch da và bay hơi mồ hôi."
+    }
+  },
+  {
+    "prompt": "Khái niệm \"ngưỡng kích thích\" được định nghĩa chính xác là:",
+    "options": [
+      { "key": "A", "text": "Cường độ kích thích nhỏ nhất đủ gây đáp ứng trong điều kiện xác định." },
+      { "key": "B", "text": "Cường độ kích thích lớn nhất mà tế bào có thể chịu được trước khi hoại tử." },
+      { "key": "C", "text": "Thời gian ngắn nhất để một tác nhân gây bệnh làm xuất hiện triệu chứng." },
+      { "key": "D", "text": "Mức chênh lệch điện thế tối đa đo được trong pha khử cực." }
+    ],
+    "correctKey": "A",
+    "explanation": "Ngưỡng kích thích là cường độ kích thích nhỏ nhất đủ để gây ra đáp ứng của tế bào hoặc cơ quan trong một điều kiện xác định.",
+    "optionExplanations": {
+      "B": "Cường độ cực đại gây tổn thương hoặc hoại tử không phải là ngưỡng kích thích.",
+      "C": "Thời gian từ khi tiếp xúc tác nhân đến khi có biểu hiện lâm sàng là thời kỳ tiềm tàng, không phải ngưỡng kích thích.",
+      "D": "Mức chênh lệch điện thế tối đa của điện thế hoạt động là biên độ đỉnh khử cực, không phải định nghĩa ngưỡng kích thích."
+    }
+  },
+  {
+    "prompt": "Nếu một kích thích tác động lên sợi thần kinh có cường độ nhỏ hơn ngưỡng kích thích trong điều kiện chuẩn, kết quả là:",
+    "options": [
+      { "key": "A", "text": "Chưa đủ để gây ra đáp ứng điện thế hoạt động lan truyền." },
+      { "key": "B", "text": "Gây ra đáp ứng tối đa theo cơ chế điều hòa ngược dương tính." },
+      { "key": "C", "text": "Làm bất hoạt ngay lập tức toàn bộ bơm $\\text{Na}^+/\\text{K}^+\\text{-ATPase}$." },
+      { "key": "D", "text": "Làm giảm ngưỡng kích thích xuống mức bằng $0$ ở lần kích thích sau." }
+    ],
+    "correctKey": "A",
+    "explanation": "Vì ngưỡng kích thích là cường độ nhỏ nhất đủ gây đáp ứng, mọi kích thích dưới ngưỡng đều không đủ tạo ra đáp ứng (như điện thế hoạt động lan truyền).",
+    "optionExplanations": {
+      "B": "Kích thích dưới ngưỡng không thể khởi phát đáp ứng tối đa hay vòng dương tính.",
+      "C": "Kích thích dưới ngưỡng không gây ức chế hay bất hoạt bơm $\\text{Na}^+/\\text{K}^+\\text{-ATPase}$.",
+      "D": "Ngưỡng kích thích không tự động tụt về $0$ chỉ vì một kích thích dưới ngưỡng."
+    }
+  },
+  {
+    "prompt": "Trong sinh lý học, \"nội môi\" là:",
+    "options": [
+      { "key": "A", "text": "Dịch ngoại bào, đóng vai trò môi trường sống của tế bào." },
+      { "key": "B", "text": "Dịch nội bào nằm bên trong bào tương của tất cả tế bào." },
+      { "key": "C", "text": "Toàn bộ lượng nước chiếm $60\\%$ trọng lượng cơ thể." },
+      { "key": "D", "text": "Riêng phần huyết tương lưu thông trong hệ mạch máu." }
+    ],
+    "correctKey": "A",
+    "explanation": "Nội môi là dịch ngoại bào (gồm dịch kẽ và huyết tương), bao quanh và trực tiếp làm môi trường sống trao đổi chất của tế bào.",
+    "optionExplanations": {
+      "B": "Dịch nội bào nằm trong tế bào, không phải môi trường bên ngoài bao quanh tế bào (nội môi).",
+      "C": "Tổng lượng nước $60\\%$ gồm cả dịch nội bào ($40\\%$) và dịch ngoại bào ($20\\%$), trong khi nội môi chỉ là dịch ngoại bào.",
+      "D": "Huyết tương chỉ chiếm $5\\%$ trọng lượng cơ thể, còn nội môi là toàn bộ dịch ngoại bào ($20\\%$) gồm cả dịch kẽ."
+    }
+  },
+  {
+    "prompt": "\"Hằng tính nội môi\" được hiểu đúng nhất là:",
+    "options": [
+      { "key": "A", "text": "Sự duy trì tương đối ổn định các điều kiện của nội môi như pH, đường huyết và áp suất thẩm thấu." },
+      { "key": "B", "text": "Sự giữ nguyên tuyệt đối không dao động mọi thông số sinh hóa trong suốt cuộc đời." },
+      { "key": "C", "text": "Trạng thái cân bằng tĩnh làm ngừng hoàn toàn các phản ứng chuyển hóa cơ sở." },
+      { "key": "D", "text": "Cơ chế khuếch đại mọi biến đổi ban đầu của huyết áp và thân nhiệt." }
+    ],
+    "correctKey": "A",
+    "explanation": "Hằng tính nội môi là sự duy trì tương đối ổn định (trong giới hạn sinh lý hẹp) các điều kiện của dịch ngoại bào như pH, đường huyết, áp suất thẩm thấu.",
+    "optionExplanations": {
+      "B": "Các chỉ số nội môi luôn dao động động trong giới hạn sinh lý chứ không đứng yên tuyệt đối.",
+      "C": "Nếu ngừng chuyển hóa cơ sở thì tế bào không duy trì được sự sống và các bơm ion.",
+      "D": "Khuếch đại biến đổi ban đầu là điều hòa ngược dương tính, ngược lại với mục đích giữ ổn định nội môi."
+    }
+  },
+  {
+    "prompt": "Điểm khác biệt cốt lõi giữa điều hòa ngược âm tính và điều hòa ngược dương tính là:",
+    "options": [
+      { "key": "A", "text": "Âm tính làm giảm sai lệch để duy trì nội môi; dương tính khuếch đại biến đổi ban đầu đến khi quá trình kết thúc." },
+      { "key": "B", "text": "Âm tính chỉ xảy ra trong bệnh lý; dương tính chỉ xảy ra ở người khỏe mạnh bình thường." },
+      { "key": "C", "text": "Âm tính làm tăng biến đổi ban đầu; dương tính đưa thông số trở về giá trị chuẩn." },
+      { "key": "D", "text": "Âm tính luôn cần hormon tuyến yên; dương tính chỉ dùng phản xạ tủy sống." }
+    ],
+    "correctKey": "A",
+    "explanation": "Trong điều hòa ngược, âm tính tạo tác động ngược chiều làm giảm sai lệch để ổn định nội môi, còn dương tính khuếch đại biến đổi ban đầu cho đến khi quá trình hoàn tất.",
+    "optionExplanations": {
+      "B": "Ngược lại, điều hòa ngược âm tính là cơ chế chủ đạo ở người khỏe mạnh để giữ hằng tính nội môi.",
+      "C": "Mô tả này đảo ngược hoàn toàn bản chất của điều hòa ngược âm tính và dương tính.",
+      "D": "Cả hai cơ chế đều có thể sử dụng thần kinh hoặc thể dịch (hormon), không phân biệt theo kiểu này."
+    }
+  },
+  {
+    "prompt": "Khi đường huyết tăng sau bữa ăn, cơ thể tăng tiết insulin làm đường huyết giảm về mức bình thường. Đây là ví dụ của:",
+    "options": [
+      { "key": "A", "text": "Điều hòa ngược âm tính." },
+      { "key": "B", "text": "Điều hòa ngược dương tính." },
+      { "key": "C", "text": "Vòng xoắn bệnh lý." },
+      { "key": "D", "text": "Đáp ứng quá mẫn tức thì." }
+    ],
+    "correctKey": "A",
+    "explanation": "Kết quả (đường huyết giảm) chống lại biến đổi ban đầu (đường huyết tăng) để giảm sai lệch và duy trì hằng tính nội môi, nên đây là điều hòa ngược âm tính.",
+    "optionExplanations": {
+      "B": "Nếu là dương tính, đường huyết tăng sẽ kích thích làm đường huyết tăng thêm nữa.",
+      "C": "Vòng xoắn bệnh lý là quá trình hậu quả làm nặng thêm rối loạn bệnh lý ban đầu.",
+      "D": "Quá mẫn tức thì là phản ứng miễn dịch qua IgE gây tổn thương mô, không liên quan điều hòa insulin."
+    }
+  },
+  {
+    "prompt": "Khi đường huyết giảm lúc đói, tụy tăng tiết glucagon kích thích gan giải phóng glucose làm đường huyết tăng lên. Cơ chế này thuộc loại:",
+    "options": [
+      { "key": "A", "text": "Điều hòa ngược âm tính." },
+      { "key": "B", "text": "Điều hòa ngược dương tính." },
+      { "key": "C", "text": "Phản ứng bù trừ thất bại." },
+      { "key": "D", "text": "Vận chuyển thụ động qua lớp lipid kép." }
+    ],
+    "correctKey": "A",
+    "explanation": "Đường huyết giảm kích thích tiết glucagon để nâng đường huyết trở lại bình thường, tức làm giảm sai lệch ban đầu, là điều hòa ngược âm tính.",
+    "optionExplanations": {
+      "B": "Điều hòa ngược dương tính sẽ làm đường huyết tụt sâu hơn thay vì kéo lên mức ổn định.",
+      "C": "Đây là phản ứng điều hòa sinh lý hiệu quả bình thường, không phải bù trừ thất bại.",
+      "D": "Cơ chế glucagon tác động lên gan là điều hòa thể dịch, không đơn thuần là khuếch tán qua lipid kép."
+    }
+  },
+  {
+    "prompt": "Trong chuyển dạ sinh lý, cổ tử cung căng kích thích tăng tiết oxytocin làm tử cung co mạnh hơn, khiến cổ tử cung căng thêm đến khi thai được đẩy ra. Đây là ví dụ điển hình của:",
+    "options": [
+      { "key": "A", "text": "Điều hòa ngược dương tính." },
+      { "key": "B", "text": "Điều hòa ngược âm tính." },
+      { "key": "C", "text": "Hằng tính nội môi tĩnh." },
+      { "key": "D", "text": "Vòng xoắn bệnh lý." }
+    ],
+    "correctKey": "A",
+    "explanation": "Co tử cung khi chuyển dạ khuếch đại biến đổi ban đầu (cổ tử cung càng căng → oxytocin càng tăng → co càng mạnh) cho đến khi thai sổ ra làm chấm dứt kích thích, là điều hòa ngược dương tính.",
+    "optionExplanations": {
+      "B": "Nếu là âm tính, cổ tử cung căng sẽ làm giảm co bóp tử cung và ngừng chuyển dạ.",
+      "C": "Quá trình này tạo ra sự khuếch đại liên tục chứ không duy trì trạng thái tĩnh.",
+      "D": "Chuyển dạ sinh lý có kết thúc rõ ràng khi đẩy thai ra ngoài, không phải vòng xoắn bệnh lý."
+    }
+  },
+  {
+    "prompt": "Khi cơ thể bị nóng, phản ứng giãn mạch da và tiết mồ hôi giúp tăng thải nhiệt để hạ thân nhiệt về bình thường. Quá trình này minh họa:",
+    "options": [
+      { "key": "A", "text": "Điều hòa ngược âm tính." },
+      { "key": "B", "text": "Điều hòa ngược dương tính." },
+      { "key": "C", "text": "Cơ chế gây sốt giai đoạn sốt tăng." },
+      { "key": "D", "text": "Tác dụng sinh nhiệt không run ở mô mỡ nâu." }
+    ],
+    "correctKey": "A",
+    "explanation": "Thân nhiệt tăng kích hoạt giãn mạch và tiết mồ hôi để thải nhiệt, đưa thân nhiệt giảm về mức chuẩn, là điều hòa ngược âm tính.",
+    "optionExplanations": {
+      "B": "Dương tính sẽ khuếch đại sự tăng nhiệt chứ không làm mát cơ thể.",
+      "C": "Trong giai đoạn sốt tăng, cơ thể co mạch da và rét run để nâng thân nhiệt, ngược với giãn mạch và vã mồ hôi.",
+      "D": "Mô mỡ nâu sinh nhiệt giúp chống lạnh ở trẻ sơ sinh, không phải cơ chế chống nóng."
+    }
+  },
+  {
+    "prompt": "Khi tiếp xúc lạnh, cơ thể co mạch da và run cơ nhằm giảm mất nhiệt và tăng sinh nhiệt. Cơ chế điều hòa này có bản chất là:",
+    "options": [
+      { "key": "A", "text": "Điều hòa ngược âm tính." },
+      { "key": "B", "text": "Điều hòa ngược dương tính." },
+      { "key": "C", "text": "Bệnh sinh giai đoạn toàn phát." },
+      { "key": "D", "text": "Đáp ứng viêm cấp tính tại da." }
+    ],
+    "correctKey": "A",
+    "explanation": "Co mạch da và run cơ giúp giữ nhiệt và sinh nhiệt để bù lại xu hướng giảm thân nhiệt, giữ ổn định thân nhiệt trung tâm theo điều hòa ngược âm tính.",
+    "optionExplanations": {
+      "B": "Cơ chế này chống lại sự hạ thân nhiệt thay vì khuếch đại sự mất nhiệt.",
+      "C": "Co mạch và run cơ khi gặp lạnh là phản ứng sinh lý bình thường, không phải giai đoạn toàn phát của bệnh.",
+      "D": "Viêm cấp có biểu hiện giãn mạch gây nóng, đỏ, hoàn toàn khác với co mạch da chống lạnh."
+    }
+  },
+  {
+    "prompt": "Khi nồng độ $\\text{CO}_2$ máu tăng, chuỗi phản ứng sinh lý đúng diễn ra theo thứ tự nào?",
+    "options": [
+      { "key": "A", "text": "$\\text{CO}_2$ tăng $\\rightarrow$ $\\text{H}^+$ tăng $\\rightarrow$ kích thích thụ thể hóa học $\\rightarrow$ tăng thông khí $\\rightarrow$ thải thêm $\\text{CO}_2$." },
+      { "key": "B", "text": "$\\text{CO}_2$ tăng $\\rightarrow$ $\\text{H}^+$ giảm $\\rightarrow$ ức chế thụ thể hóa học $\\rightarrow$ giảm thông khí $\\rightarrow$ giữ $\\text{CO}_2$." },
+      { "key": "C", "text": "$\\text{CO}_2$ tăng $\\rightarrow$ $\\text{H}^+$ tăng $\\rightarrow$ giãn mạch ngoại vi $\\rightarrow$ giảm nhịp thở $\\rightarrow$ tăng đường huyết." },
+      { "key": "D", "text": "$\\text{CO}_2$ tăng $\\rightarrow$ tăng tiết EPO thận $\\rightarrow$ tăng thông khí $\\rightarrow$ khuếch đại $\\text{CO}_2$ máu." }
+    ],
+    "correctKey": "A",
+    "explanation": "Đây là cơ chế điều hòa ngược âm tính: $\\text{CO}_2$ tăng làm $\\text{H}^+$ tăng, kích thích thụ thể hóa học gây tăng thông khí để thải bớt $\\text{CO}_2$ ra ngoài.",
+    "optionExplanations": {
+      "B": "$\\text{CO}_2$ tăng làm tăng $\\text{H}^+$ (nhiễm toan hô hấp) và kích thích tăng thông khí chứ không làm giảm thông khí.",
+      "C": "Phản ứng chính với tăng $\\text{CO}_2$ và $\\text{H}^+$ là tăng thông khí phổi chứ không phải giảm nhịp thở.",
+      "D": "EPO do thận tiết khi mô thiếu $\\text{O}_2$ để kích thích tạo hồng cầu, không phải đáp ứng thải $\\text{CO}_2$ cấp thời."
+    }
+  },
+  {
+    "prompt": "Cơ chế tăng thông khí khi $\\text{CO}_2$ máu tăng là một ví dụ của:",
+    "options": [
+      { "key": "A", "text": "Điều hòa ngược âm tính nhằm hạ $\\text{CO}_2$ máu về mức ổn định." },
+      { "key": "B", "text": "Điều hòa ngược dương tính nhằm tích tụ $\\text{CO}_2$ trong phế nang." },
+      { "key": "C", "text": "Vòng xoắn bệnh lý làm suy hô hấp nặng thêm." },
+      { "key": "D", "text": "Miễn dịch dịch thể chống tác nhân đường hô hấp." }
+    ],
+    "correctKey": "A",
+    "explanation": "Tăng thông khí giúp thải thêm $\\text{CO}_2$, làm giảm lượng $\\text{CO}_2$ đang tăng cao ban đầu, nên đây là điều hòa ngược âm tính.",
+    "optionExplanations": {
+      "B": "Kết quả cuối cùng là giảm $\\text{CO}_2$ máu chứ không khuếch đại $\\text{CO}_2$ tăng lên.",
+      "C": "Ở người bình thường, đây là cơ chế điều hòa bù trừ sinh lý giúp ổn định nội môi.",
+      "D": "Thụ thể hóa học và trung tâm hô hấp điều khiển thông khí không thuộc miễn dịch dịch thể."
+    }
+  },
+  {
+    "prompt": "Trong sinh lý bệnh, \"bệnh\" được định nghĩa đầy đủ nhất là:",
+    "options": [
+      { "key": "A", "text": "Trạng thái rối loạn cấu trúc hoặc chức năng, làm giảm khả năng thích nghi, trong đó có cả tổn thương và phản ứng bảo vệ, bù trừ." },
+      { "key": "B", "text": "Chỉ bao gồm các tổn thương thực thể không hồi phục ở mô và tế bào." },
+      { "key": "C", "text": "Tình trạng cơ thể hoàn toàn mất hết mọi phản ứng bảo vệ và bù trừ." },
+      { "key": "D", "text": "Mọi biến đổi sinh lý bình thường theo nhịp ngày đêm hoặc thai kỳ." }
+    ],
+    "correctKey": "A",
+    "explanation": "Bệnh là trạng thái rối loạn cấu trúc hoặc chức năng làm giảm khả năng thích nghi; trong quá trình bệnh luôn tồn tại song song cả tổn thương lẫn phản ứng bảo vệ, bù trừ.",
+    "optionExplanations": {
+      "B": "Bệnh có thể là rối loạn chức năng hoặc tổn thương còn hồi phục, không chỉ là tổn thương không hồi phục.",
+      "C": "Trong quá trình bệnh, cơ thể vẫn có các phản ứng bảo vệ và bù trừ tích cực.",
+      "D": "Biến đổi theo nhịp ngày đêm hay thai kỳ là biến đổi sinh lý bình thường, không phải bệnh."
+    }
+  },
+  {
+    "prompt": "Khái niệm \"bệnh nguyên\" nghiên cứu về yếu tố nào sau đây?",
+    "options": [
+      { "key": "A", "text": "Nguyên nhân và các điều kiện phát sinh bệnh." },
+      { "key": "B", "text": "Trình tự xuất hiện các giai đoạn lâm sàng từ khởi phát đến kết thúc." },
+      { "key": "C", "text": "Các xét nghiệm cận lâm sàng để chẩn đoán xác định đái tháo đường." },
+      { "key": "D", "text": "Hiệu quả kinh tế của phác đồ điều trị kháng sinh." }
+    ],
+    "correctKey": "A",
+    "explanation": "Bệnh nguyên là nguyên nhân và các điều kiện phát sinh bệnh; bệnh xuất hiện do tương tác giữa tác nhân gây bệnh, cơ thể và môi trường.",
+    "optionExplanations": {
+      "B": "Cơ chế phát sinh, phát triển và diễn biến các giai đoạn của bệnh thuộc phạm vi của bệnh sinh.",
+      "C": "Ngưỡng chẩn đoán xét nghiệm thuộc quy trình chẩn đoán lâm sàng chứ không phải định nghĩa bệnh nguyên.",
+      "D": "Phân tích chi phí điều trị thuộc dược kinh tế học, không phải khái niệm bệnh nguyên."
+    }
+  },
+  {
+    "prompt": "Bệnh xuất hiện là kết quả của sự tương tác giữa ba yếu tố nào?",
+    "options": [
+      { "key": "A", "text": "Tác nhân gây bệnh, cơ thể và môi trường." },
+      { "key": "B", "text": "Bạch cầu, tiểu cầu và hồng cầu." },
+      { "key": "C", "text": "Đồng hóa, dị hóa và chuyển hóa cơ sở." },
+      { "key": "D", "text": "Huyết tương, dịch kẽ và dịch não tủy." }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo nguyên lý bệnh nguyên học, bệnh xuất hiện do sự tương tác giữa tác nhân gây bệnh, cơ thể (đáp ứng, cơ địa) và môi trường (điều kiện phát sinh).",
+    "optionExplanations": {
+      "B": "Ba dòng tế bào máu là thành phần của hệ tạo máu, không phải bộ ba yếu tố tương tác của bệnh nguyên.",
+      "C": "Đồng hóa, dị hóa và chuyển hóa cơ sở thuộc lĩnh vực chuyển hóa năng lượng.",
+      "D": "Đây là các khoang dịch ngoại bào chứ không phải bộ ba yếu tố gây bệnh."
+    }
+  },
+  {
+    "prompt": "Khi nào thì \"vòng xoắn bệnh lý\" xảy ra trong quá trình bệnh sinh?",
+    "options": [
+      { "key": "A", "text": "Khi hậu quả quay lại làm nặng thêm rối loạn ban đầu." },
+      { "key": "B", "text": "Khi phản ứng bù trừ đưa cơ thể trở về hằng tính nội môi bình thường." },
+      { "key": "C", "text": "Khi tác nhân gây bệnh tự bị tiêu diệt ngay trong thời kỳ tiềm tàng." },
+      { "key": "D", "text": "Khi quá trình viêm khu trú hoàn toàn ổ nhiễm trùng và sửa chữa mô." }
+    ],
+    "correctKey": "A",
+    "explanation": "Vòng xoắn bệnh lý hình thành khi hậu quả của rối loạn lại tác động ngược trở lại làm rối loạn ban đầu trở nên trầm trọng hơn.",
+    "optionExplanations": {
+      "B": "Đưa cơ thể về bình thường là điều hòa ngược âm tính hoặc hồi phục, trái ngược với vòng xoắn bệnh lý.",
+      "C": "Nếu tác nhân bị loại bỏ sớm thì bệnh không tiến triển thành vòng xoắn bệnh lý.",
+      "D": "Khu trú tác nhân và sửa chữa mô là tác dụng bảo vệ tích cực của phản ứng viêm."
+    }
+  },
+  {
+    "prompt": "Chuỗi diễn biến nào minh họa đúng một vòng xoắn bệnh lý điển hình?",
+    "options": [
+      { "key": "A", "text": "Suy tim $\\rightarrow$ giảm tưới máu thận $\\rightarrow$ giữ muối nước $\\rightarrow$ tăng ứ dịch $\\rightarrow$ suy tim nặng thêm." },
+      { "key": "B", "text": "Đường huyết tăng $\\rightarrow$ tăng tiết insulin $\\rightarrow$ tăng thu nhận glucose $\\rightarrow$ đường huyết giảm về chuẩn." },
+      { "key": "C", "text": "Thân nhiệt tăng $\\rightarrow$ giãn mạch da $\\rightarrow$ vã mồ hôi $\\rightarrow$ tăng thải nhiệt $\\rightarrow$ hạ thân nhiệt." },
+      { "key": "D", "text": "Mô thiếu $\\text{O}_2$ $\\rightarrow$ thận tăng tiết EPO $\\rightarrow$ tủy xương tăng tạo hồng cầu $\\rightarrow$ mô nhận đủ $\\text{O}_2$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Trong suy tim, giảm tưới máu thận dẫn đến giữ muối nước và tăng ứ dịch, làm tăng gánh cho tim khiến suy tim nặng thêm; hậu quả đã làm trầm trọng hơn rối loạn ban đầu.",
+    "optionExplanations": {
+      "B": "Đây là điều hòa ngược âm tính giúp ổn định đường huyết.",
+      "C": "Đây là điều hòa ngược âm tính giúp hạ thân nhiệt khi bị nóng.",
+      "D": "Đây là cơ chế điều hòa ngược âm tính của quá trình sinh hồng cầu qua EPO."
+    }
+  },
+  {
+    "prompt": "Trình tự tổng quát của diễn biến bệnh sinh là:",
+    "options": [
+      { "key": "A", "text": "Tác nhân $\\rightarrow$ rối loạn ban đầu $\\rightarrow$ rối loạn thứ phát và phản ứng bù trừ $\\rightarrow$ biểu hiện bệnh và kết cục." },
+      { "key": "B", "text": "Biểu hiện bệnh $\\rightarrow$ tác nhân $\\rightarrow$ phản ứng bù trừ $\\rightarrow$ rối loạn ban đầu." },
+      { "key": "C", "text": "Rối loạn thứ phát $\\rightarrow$ kết cục $\\rightarrow$ tác nhân $\\rightarrow$ rối loạn ban đầu." },
+      { "key": "D", "text": "Phản ứng bù trừ $\\rightarrow$ tác nhân $\\rightarrow$ biểu hiện bệnh $\\rightarrow$ rối loạn thứ phát." }
+    ],
+    "correctKey": "A",
+    "explanation": "Diễn biến bệnh sinh bắt đầu từ tác nhân gây rối loạn ban đầu, kéo theo rối loạn thứ phát cùng phản ứng bù trừ, rồi dẫn tới biểu hiện bệnh và kết cục.",
+    "optionExplanations": {
+      "B": "Biểu hiện bệnh là kết quả sau khi đã có tác nhân và rối loạn, không thể xảy ra trước tác nhân.",
+      "C": "Rối loạn thứ phát và kết cục không thể đi trước tác nhân và rối loạn ban đầu.",
+      "D": "Phản ứng bù trừ xuất hiện để đáp ứng với rối loạn do tác nhân gây ra chứ không có trước tác nhân."
+    }
+  },
+  {
+    "prompt": "Về mặt lâm sàng, diễn biến của một bệnh thường được chia thành bốn giai đoạn theo thứ tự nào?",
+    "options": [
+      { "key": "A", "text": "Tiềm tàng $\\rightarrow$ khởi phát $\\rightarrow$ toàn phát $\\rightarrow$ kết thúc." },
+      { "key": "B", "text": "Khởi phát $\\rightarrow$ tiềm tàng $\\rightarrow$ toàn phát $\\rightarrow$ kết thúc." },
+      { "key": "C", "text": "Tiềm tàng $\\rightarrow$ toàn phát $\\rightarrow$ khởi phát $\\rightarrow$ kết thúc." },
+      { "key": "D", "text": "Toàn phát $\\rightarrow$ khởi phát $\\rightarrow$ tiềm tàng $\\rightarrow$ kết thúc." }
+    ],
+    "correctKey": "A",
+    "explanation": "Bốn giai đoạn lâm sàng của diễn biến bệnh theo đúng trình tự thời gian là: tiềm tàng, khởi phát, toàn phát và kết thúc.",
+    "optionExplanations": {
+      "B": "Giai đoạn tiềm tàng (ủ bệnh) luôn diễn ra trước khi các triệu chứng đầu tiên khởi phát.",
+      "C": "Toàn phát là lúc triệu chứng rầm rộ nhất, phải đến sau giai đoạn khởi phát.",
+      "D": "Trình tự này đảo ngược hoàn toàn tiến trình phát triển tự nhiên của bệnh."
+    }
+  },
+  {
+    "prompt": "Một người bị giảm khả năng thích nghi do rối loạn chức năng điều hòa đường huyết nhưng cơ thể vẫn đang huy động các phản ứng bù trừ. Theo định nghĩa sinh lý bệnh, trạng thái này:",
+    "options": [
+      { "key": "A", "text": "Phù hợp với khái niệm bệnh vì trong bệnh luôn có cả tổn thương và phản ứng bù trừ." },
+      { "key": "B", "text": "Không được xem là bệnh vì chưa có tổn thương giải phẫu đại thể." },
+      { "key": "C", "text": "Chắc chắn là giai đoạn kết thúc của quá trình bệnh sinh." },
+      { "key": "D", "text": "Là hằng tính nội môi bình thường vì vẫn còn phản ứng bù trừ." }
+    ],
+    "correctKey": "A",
+    "explanation": "Bệnh bao gồm cả rối loạn cấu trúc hoặc chức năng làm giảm khả năng thích nghi, và trong quá trình bệnh luôn có đồng thời tổn thương cùng phản ứng bảo vệ, bù trừ.",
+    "optionExplanations": {
+      "B": "Bệnh có thể là rối loạn chức năng mà không bắt buộc phải có tổn thương đại thể rõ rệt.",
+      "C": "Khi cơ thể đang huy động phản ứng bù trừ và có rối loạn thích nghi thì không thể khẳng định là giai đoạn kết thúc.",
+      "D": "Còn phản ứng bù trừ không đồng nghĩa với khỏe mạnh bình thường khi đã có rối loạn làm giảm khả năng thích nghi."
+    }
+  },
+  {
+    "prompt": "Hai người cùng tiếp xúc với một loại vi khuẩn với liều lượng như nhau nhưng chỉ một người mắc bệnh. Hiện tượng này minh họa rõ nhất nguyên lý nào?",
+    "options": [
+      { "key": "A", "text": "Bệnh xuất hiện do tương tác giữa tác nhân gây bệnh, cơ thể và môi trường." },
+      { "key": "B", "text": "Điều hòa ngược dương tính luôn mạnh hơn điều hòa ngược âm tính." },
+      { "key": "C", "text": "Ngưỡng kích thích của mọi cá thể là hoàn toàn đồng nhất." },
+      { "key": "D", "text": "Thời kỳ toàn phát luôn xuất hiện trước khi tác nhân xâm nhập." }
+    ],
+    "correctKey": "A",
+    "explanation": "Cùng một tác nhân nhưng khả năng đáp ứng của từng cơ thể và điều kiện môi trường khác nhau quyết định việc có phát sinh bệnh hay không.",
+    "optionExplanations": {
+      "B": "Hiện tượng trên thuộc về bệnh nguyên học, không liên quan so sánh cường độ hai kiểu điều hòa ngược.",
+      "C": "Ví dụ cho thấy đáp ứng giữa các cá thể là khác nhau, không đồng nhất.",
+      "D": "Bệnh không thể bước vào thời kỳ toàn phát trước khi có tác nhân tác động."
+    }
+  },
+  {
+    "prompt": "Trong cơ chế điều hòa ngược âm tính, nếu một yếu tố nội môi tăng cao bất thường so với giá trị chuẩn thì hệ thống điều hòa sẽ:",
+    "options": [
+      { "key": "A", "text": "Tạo ra đáp ứng làm giảm yếu tố đó xuống để thu hẹp sai lệch." },
+      { "key": "B", "text": "Tạo ra đáp ứng làm yếu tố đó tăng vọt thêm cho đến khi cạn kiệt." },
+      { "key": "C", "text": "Giữ nguyên mức tăng cao đó và thiết lập vòng xoắn bệnh lý." },
+      { "key": "D", "text": "Chuyển toàn bộ dịch ngoại bào vào trong tế bào để pha loãng." }
+    ],
+    "correctKey": "A",
+    "explanation": "Bản chất của điều hòa ngược âm tính là kết quả tác động ngược chiều để làm giảm sai lệch ban đầu, giúp duy trì hằng tính nội môi.",
+    "optionExplanations": {
+      "B": "Khuếch đại biến đổi ban đầu là đặc điểm của điều hòa ngược dương tính.",
+      "C": "Điều hòa ngược âm tính nhằm sửa chữa sai lệch chứ không tạo vòng xoắn bệnh lý.",
+      "D": "Dịch chỉ di chuyển qua màng theo chênh lệch thẩm thấu chứ không tự động dồn hết vào tế bào như vậy."
+    }
+  },
+  {
+    "prompt": "Xét 4 ví dụ điều hòa trong giáo trình: (1) Điều hòa đường huyết qua insulin/glucagon; (2) Co tử cung khi chuyển dạ qua oxytocin; (3) Điều hòa thân nhiệt khi nóng/lạnh; (4) Tăng thông khí khi $\\text{CO}_2$ máu tăng. Kiểu điều hòa ngược tương ứng theo đúng thứ tự là:",
+    "options": [
+      { "key": "A", "text": "Âm tính – Dương tính – Âm tính – Âm tính." },
+      { "key": "B", "text": "Âm tính – Âm tính – Dương tính – Âm tính." },
+      { "key": "C", "text": "Dương tính – Dương tính – Âm tính – Âm tính." },
+      { "key": "D", "text": "Âm tính – Dương tính – Dương tính – Dương tính." }
+    ],
+    "correctKey": "A",
+    "explanation": "Trong bốn ví dụ của giáo trình, chỉ có co tử cung khi chuyển dạ là điều hòa ngược dương tính (khuếch đại đến khi thai sổ ra); ba ví dụ còn lại (đường huyết, thân nhiệt, $\\text{CO}_2$ máu) đều là điều hòa ngược âm tính.",
+    "optionExplanations": {
+      "B": "Co tử cung khi chuyển dạ là dương tính chứ không phải âm tính, còn điều hòa thân nhiệt là âm tính.",
+      "C": "Điều hòa đường huyết giúp giữ ổn định nồng độ glucose máu nên là âm tính.",
+      "D": "Điều hòa thân nhiệt và thải $\\text{CO}_2$ đều làm giảm sai lệch ban đầu nên thuộc âm tính."
+    }
+  },
+  {
+    "prompt": "Vì sao điều hòa ngược dương tính trong co tử cung khi chuyển dạ KHÔNG gây rối loạn kéo dài vô tận như vòng xoắn bệnh lý?",
+    "options": [
+      { "key": "A", "text": "Vì quá trình khuếch đại chỉ diễn ra đến khi thai được đẩy ra ngoài, làm chấm dứt kích thích căng cổ tử cung." },
+      { "key": "B", "text": "Vì oxytocin làm tử cung ngừng co bóp ngay trước khi cổ tử cung mở." },
+      { "key": "C", "text": "Vì điều hòa ngược dương tính tự động chuyển thành glucagon sau $5$ phút." },
+      { "key": "D", "text": "Vì ngưỡng kích thích của cơ tử cung giảm xuống $0$ ngay từ đầu chuyển dạ." }
+    ],
+    "correctKey": "A",
+    "explanation": "Điều hòa ngược dương tính khuếch đại biến đổi ban đầu cho đến khi quá trình kết thúc; trong chuyển dạ, khi thai được đẩy ra ngoài thì kích thích căng cổ tử cung mất đi và vòng khuếch đại dừng lại.",
+    "optionExplanations": {
+      "B": "Oxytocin kích thích tử cung co mạnh hơn chứ không làm ngừng co bóp trước khi thai ra.",
+      "C": "Glucagon điều hòa đường huyết, không tham gia chấm dứt chuyển dạ.",
+      "D": "Ngưỡng kích thích không tự về $0$ để ngừng chuyển dạ."
+    }
+  },
+  {
+    "prompt": "Cho các phát biểu về nội môi và hằng tính nội môi:\n(1) Nội môi là dịch ngoại bào, môi trường sống của tế bào.\n(2) Dịch nội bào cũng được gọi là nội môi vì nằm bên trong tế bào.\n(3) Hằng tính nội môi là duy trì tương đối ổn định pH, đường huyết, áp suất thẩm thấu.\n(4) Điều hòa ngược dương tính là cơ chế chủ đạo để giữ hằng tính nội môi.\nTổ hợp các phát biểu ĐÚNG là:",
+    "options": [
+      { "key": "A", "text": "(1) và (3)." },
+      { "key": "B", "text": "(1), (2) và (3)." },
+      { "key": "C", "text": "(2) và (4)." },
+      { "key": "D", "text": "(1), (3) và (4)." }
+    ],
+    "correctKey": "A",
+    "explanation": "Phát biểu (1) và (3) đúng theo định nghĩa giáo trình. Phát biểu (2) sai vì nội môi là dịch ngoại bào; phát biểu (4) sai vì điều hòa ngược âm tính mới là cơ chế duy trì hằng tính nội môi.",
+    "optionExplanations": {
+      "B": "Phát biểu (2) nhầm dịch nội bào thành nội môi.",
+      "C": "Cả (2) và (4) đều sai về khái niệm nội môi và vai trò điều hòa ngược.",
+      "D": "Phát biểu (4) sai vì dương tính khuếch đại biến đổi chứ không giữ ổn định nội môi."
+    }
+  },
+  {
+    "prompt": "Phát biểu nào sau đây là SAI khi nói về đặc điểm của sự sống và ngưỡng kích thích?",
+    "options": [
+      { "key": "A", "text": "Ngưỡng kích thích là cường độ kích thích lớn nhất mà tế bào chịu được trước khi chết." },
+      { "key": "B", "text": "Thay cũ đổi mới diễn ra thông qua hai quá trình đồng hóa và dị hóa." },
+      { "key": "C", "text": "Chịu kích thích là khả năng đáp ứng của cơ thể sống với tác nhân kích thích." },
+      { "key": "D", "text": "Sinh sản giống mình giúp thay thế tế bào và duy trì nòi giống." }
+    ],
+    "correctKey": "A",
+    "explanation": "Ngưỡng kích thích là cường độ kích thích nhỏ nhất (không phải lớn nhất) đủ gây ra đáp ứng trong điều kiện xác định.",
+    "optionExplanations": {
+      "B": "Đây là mô tả đúng của đặc điểm thay cũ đổi mới.",
+      "C": "Đây là định nghĩa đúng của tính chịu kích thích.",
+      "D": "Đây là vai trò đúng của đặc điểm sinh sản giống mình."
+    }
+  },
+  {
+    "prompt": "Trong cơ chế điều hòa $\\text{CO}_2$ máu tăng, nếu thụ thể hóa học bị ức chế hoàn toàn không thể gửi tín hiệu về trung tâm hô hấp, biến đổi nào sau đây sẽ xảy ra?",
+    "options": [
+      { "key": "A", "text": "Không tăng được thông khí để thải thêm $\\text{CO}_2$, làm $\\text{CO}_2$ và $\\text{H}^+$ máu tiếp tục tích tụ." },
+      { "key": "B", "text": "Thông khí phổi tự động tăng gấp đôi mà không cần tín hiệu thụ thể." },
+      { "key": "C", "text": "Nồng độ $\\text{H}^+$ máu lập tức giảm về $0$." },
+      { "key": "D", "text": "Cơ thể chuyển sang cơ chế co tử cung bằng oxytocin để thải $\\text{CO}_2$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Chuỗi điều hòa ngược âm tính đòi hỏi $\\text{CO}_2$ tăng $\\rightarrow$ $\\text{H}^+$ tăng $\\rightarrow$ kích thích thụ thể hóa học $\\rightarrow$ tăng thông khí $\\rightarrow$ thải $\\text{CO}_2$. Mất khâu thụ thể hóa học làm đứt vòng điều hòa nên $\\text{CO}_2$ và $\\text{H}^+$ không được thải bớt.",
+    "optionExplanations": {
+      "B": "Không có tín hiệu từ thụ thể hóa học thì phản xạ tăng thông khí do tăng $\\text{CO}_2$ bị suy giảm hoặc mất.",
+      "C": "Khi $\\text{CO}_2$ tích tụ thêm thì $\\text{H}^+$ càng tăng chứ không giảm về $0$.",
+      "D": "Oxytocin không liên quan đến thải trừ $\\text{CO}_2$ qua phổi."
+    }
+  },
+  {
+    "prompt": "Xét các nhận định về Bệnh – Bệnh nguyên – Bệnh sinh:\n(1) Trong quá trình bệnh chỉ có tổn thương, hoàn toàn không có phản ứng bảo vệ.\n(2) Bệnh xuất hiện do tương tác giữa tác nhân gây bệnh, cơ thể và môi trường.\n(3) Vòng xoắn bệnh lý xảy ra khi hậu quả quay lại làm nặng thêm rối loạn ban đầu.\n(4) Về lâm sàng, bệnh thường diễn biến qua 4 giai đoạn: tiềm tàng, khởi phát, toàn phát, kết thúc.\nSố nhận định ĐÚNG là:",
+    "options": [
+      { "key": "A", "text": "$3$." },
+      { "key": "B", "text": "$4$." },
+      { "key": "C", "text": "$2$." },
+      { "key": "D", "text": "$1$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Có $3$ nhận định đúng là (2), (3) và (4). Nhận định (1) sai vì trong quá trình bệnh luôn có cả tổn thương lẫn phản ứng bảo vệ, bù trừ.",
+    "optionExplanations": {
+      "B": "Nhận định (1) sai nên không thể có cả $4$ nhận định đúng.",
+      "C": "Cả ba nhận định (2), (3), (4) đều đúng theo giáo trình.",
+      "D": "Số nhận định đúng nhiều hơn $1$."
+    }
+  },
+  {
+    "prompt": "Trong vòng xoắn bệnh lý của suy tim (suy tim $\\rightarrow$ giảm tưới máu thận $\\rightarrow$ giữ muối nước $\\rightarrow$ tăng ứ dịch $\\rightarrow$ suy tim nặng thêm), khâu nào đóng vai trò là \"hậu quả quay lại làm nặng rối loạn ban đầu\"?",
+    "options": [
+      { "key": "A", "text": "Tình trạng giữ muối nước và tăng ứ dịch làm tăng gánh nặng cho tim đang suy." },
+      { "key": "B", "text": "Tác nhân vi khuẩn xâm nhập trực tiếp vào van tim." },
+      { "key": "C", "text": "Sự tăng thông khí phổi khi $\\text{CO}_2$ máu tăng." },
+      { "key": "D", "text": "Sự giải phóng glucose từ gan dưới tác dụng của glucagon." }
+    ],
+    "correctKey": "A",
+    "explanation": "Suy tim gây giảm tưới máu thận dẫn tới hậu quả giữ muối nước và tăng ứ dịch; chính lượng dịch ứ thừa này quay lại làm tăng gánh cho tim, khiến suy tim nặng thêm.",
+    "optionExplanations": {
+      "B": "Vi khuẩn là tác nhân bệnh nguyên ban đầu nếu có, không phải khâu hậu quả tuần hoàn trong vòng xoắn trên.",
+      "C": "Tăng thông khí thải $\\text{CO}_2$ là điều hòa ngược âm tính.",
+      "D": "Glucagon giải phóng glucose là cơ chế điều hòa đường huyết lúc đói."
+    }
+  },
+  {
+    "prompt": "So sánh giữa điều hòa ngược âm tính và vòng xoắn bệnh lý, điểm đối lập căn bản về hướng tác động của kết quả/hậu quả là:",
+    "options": [
+      { "key": "A", "text": "Điều hòa ngược âm tính làm giảm sai lệch để ổn định; vòng xoắn bệnh lý làm rối loạn ban đầu nặng thêm." },
+      { "key": "B", "text": "Điều hòa ngược âm tính làm nặng thêm rối loạn; vòng xoắn bệnh lý giúp hồi phục hằng tính." },
+      { "key": "C", "text": "Cả hai đều có mục đích bảo vệ cơ thể bằng cách tăng tối đa sai lệch." },
+      { "key": "D", "text": "Cả hai chỉ xuất hiện ở giai đoạn tiềm tàng của bệnh." }
+    ],
+    "correctKey": "A",
+    "explanation": "Điều hòa ngược âm tính tạo phản hồi ngược chiều giúp triệt tiêu sai lệch và giữ hằng tính nội môi; ngược lại, vòng xoắn bệnh lý đẩy rối loạn ban đầu tiến triển nặng hơn.",
+    "optionExplanations": {
+      "B": "Phương án này đảo ngược hoàn toàn tác dụng của hai quá trình.",
+      "C": "Điều hòa ngược âm tính giảm sai lệch chứ không tăng tối đa sai lệch.",
+      "D": "Điều hòa ngược âm tính hoạt động liên tục ở người khỏe mạnh bình thường."
+    }
+  },
+  {
+    "prompt": "Khi một người chạy bộ trong thời tiết lạnh và hít thở mạnh, cơ thể đồng thời thực hiện hai quá trình điều hòa: tăng tiết mồ hôi nhẹ nếu quá ấm hoặc co mạch da nếu lạnh, và tăng thải $\\text{CO}_2$ khi $\\text{CO}_2$ tăng. Điểm chung của các đáp ứng này là:",
+    "options": [
+      { "key": "A", "text": "Đều tuân theo cơ chế điều hòa ngược âm tính." },
+      { "key": "B", "text": "Đều thuộc vòng xoắn bệnh lý." },
+      { "key": "C", "text": "Đều là điều hòa ngược dương tính." },
+      { "key": "D", "text": "Đều làm mất hằng tính nội môi vĩnh viễn." }
+    ],
+    "correctKey": "A",
+    "explanation": "Cả điều hòa thân nhiệt (nóng/lạnh) và điều hòa thải $\\text{CO}_2$ qua thông khí đều giúp giảm sai lệch khỏi mức chuẩn nên đều thuộc điều hòa ngược âm tính.",
+    "optionExplanations": {
+      "B": "Đây là các phản xạ thích nghi sinh lý bình thường, không phải vòng xoắn bệnh lý.",
+      "C": "Điều hòa ngược dương tính khuếch đại biến đổi (như chuyển dạ), không phải cơ chế giữ ổn định thân nhiệt và $\\text{CO}_2$.",
+      "D": "Các cơ chế này nhằm bảo vệ và duy trì hằng tính nội môi."
+    }
+  },
+  {
+    "prompt": "Giai đoạn nào trong 4 giai đoạn lâm sàng của bệnh tương ứng với lúc các triệu chứng đặc hiệu của bệnh bộc lộ rõ rệt nhất?",
+    "options": [
+      { "key": "A", "text": "Giai đoạn toàn phát." },
+      { "key": "B", "text": "Giai đoạn tiềm tàng." },
+      { "key": "C", "text": "Giai đoạn khởi phát." },
+      { "key": "D", "text": "Giai đoạn kết thúc." }
+    ],
+    "correctKey": "A",
+    "explanation": "Trong trình tự $4$ giai đoạn lâm sàng (tiềm tàng $\\rightarrow$ khởi phát $\\rightarrow$ toàn phát $\\rightarrow$ kết thúc), giai đoạn toàn phát là thời kỳ triệu chứng bệnh biểu hiện đầy đủ và rầm rộ nhất.",
+    "optionExplanations": {
+      "B": "Giai đoạn tiềm tàng là thời kỳ ủ bệnh, chưa có triệu chứng lâm sàng rõ rệt.",
+      "C": "Giai đoạn khởi phát mới xuất hiện những dấu hiệu đầu tiên, chưa đầy đủ bằng toàn phát.",
+      "D": "Giai đoạn kết thúc là lúc bệnh lui, khỏi, chuyển mạn hoặc tử vong."
+    }
+  },
+  {
+    "prompt": "Trong diễn biến bệnh sinh, khâu nào nằm ngay giữa \"rối loạn ban đầu\" và \"biểu hiện bệnh và kết cục\"?",
+    "options": [
+      { "key": "A", "text": "Rối loạn thứ phát và phản ứng bù trừ." },
+      { "key": "B", "text": "Tác nhân gây bệnh." },
+      { "key": "C", "text": "Ngưỡng kích thích." },
+      { "key": "D", "text": "Hằng tính nội môi." }
+    ],
+    "correctKey": "A",
+    "explanation": "Trình tự diễn biến bệnh sinh là: tác nhân $\\rightarrow$ rối loạn ban đầu $\\rightarrow$ rối loạn thứ phát và phản ứng bù trừ $\\rightarrow$ biểu hiện bệnh và kết cục.",
+    "optionExplanations": {
+      "B": "Tác nhân gây bệnh là khâu khởi đầu trước rối loạn ban đầu.",
+      "C": "Ngưỡng kích thích là khái niệm sinh lý đáp ứng kích thích, không phải một khâu trong sơ đồ diễn biến bệnh sinh.",
+      "D": "Hằng tính nội môi là trạng thái ổn định sinh lý bình thường."
+    }
+  },
+  {
+    "prompt": "Điều gì xảy ra nếu một bệnh nhân bị hạ đường huyết (đường huyết giảm) nhưng tế bào alpha tuyến tụy không thể tiết glucagon?",
+    "options": [
+      { "key": "A", "text": "Gan giảm kích thích giải phóng glucose, khiến điều hòa ngược âm tính nâng đường huyết bị suy yếu." },
+      { "key": "B", "text": "Tụy sẽ tăng tiết insulin để nâng đường huyết lên nhanh hơn." },
+      { "key": "C", "text": "Đường huyết sẽ tự tăng vọt lên mức đái tháo đường nhờ oxytocin." },
+      { "key": "D", "text": "Thân nhiệt lập tức tăng theo cơ chế sốt đứng." }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo cơ chế điều hòa ngược âm tính, khi đường huyết giảm thì tăng tiết glucagon để kích thích gan giải phóng glucose. Thiếu glucagon làm mất đáp ứng nâng đường huyết này.",
+    "optionExplanations": {
+      "B": "Insulin làm hạ đường huyết chứ không nâng đường huyết.",
+      "C": "Oxytocin gây co tử cung khi chuyển dạ, không làm tăng đường huyết.",
+      "D": "Sốt đứng liên quan tăng nhiệt độ chuẩn ở vùng dưới đồi, không phải đáp ứng bù trừ hạ đường huyết."
+    }
+  },
+  {
+    "prompt": "Yếu tố nào sau đây KHÔNG thuộc bộ ba thông số thường được nêu làm ví dụ cho hằng tính nội môi trong đề cương?",
+    "options": [
+      { "key": "A", "text": "Tốc độ tổng hợp melanin ở da." },
+      { "key": "B", "text": "Độ pH của dịch ngoại bào." },
+      { "key": "C", "text": "Nồng độ đường huyết." },
+      { "key": "D", "text": "Áp suất thẩm thấu của nội môi." }
+    ],
+    "correctKey": "A",
+    "explanation": "Đề cương nêu hằng tính nội môi là sự duy trì tương đối ổn định các điều kiện của nội môi như pH, đường huyết và áp suất thẩm thấu; tổng hợp melanin không thuộc bộ ví dụ này.",
+    "optionExplanations": {
+      "B": "pH nội môi là một trong ba ví dụ trực tiếp được đề cập.",
+      "C": "Đường huyết là một trong ba ví dụ trực tiếp được đề cập.",
+      "D": "Áp suất thẩm thấu là một trong ba ví dụ trực tiếp được đề cập."
+    }
+  },
+  {
+    "prompt": "Trong 4 ví dụ về điều hòa ngược của giáo trình (đường huyết, co tử cung khi chuyển dạ, điều hòa thân nhiệt, $\\text{CO}_2$ máu tăng), hãy điền số lượng ví dụ thuộc mỗi loại điều hòa ngược:",
+    "options": [],
+    "correctKey": null,
+    "inputFields": [
+      { "key": "am_tinh", "label": "Số ví dụ âm tính", "type": "integer", "answer": 3 },
+      { "key": "duong_tinh", "label": "Số ví dụ dương tính", "type": "integer", "answer": 1 }
+    ],
+    "explanation": "Trong 4 ví dụ ở bảng điều hòa ngược: đường huyết, điều hòa thân nhiệt và $\\text{CO}_2$ máu tăng là 3 ví dụ điều hòa ngược âm tính; co tử cung khi chuyển dạ là 1 ví dụ điều hòa ngược dương tính."
+  },
+  {
+    "prompt": "Điền các số lượng tương ứng trong đại cương sinh lý – bệnh sinh: số đặc điểm cơ bản của sự sống và số giai đoạn lâm sàng của diễn biến bệnh:",
+    "options": [],
+    "correctKey": null,
+    "inputFields": [
+      { "key": "dac_diem_su_song", "label": "Đặc điểm sự sống", "type": "integer", "answer": 3 },
+      { "key": "giai_doan_lam_sang", "label": "Giai đoạn lâm sàng", "type": "integer", "answer": 4 }
+    ],
+    "explanation": "Sự sống có 3 đặc điểm cơ bản (thay cũ đổi mới, chịu kích thích, sinh sản giống mình); về lâm sàng, diễn biến bệnh chia thành 4 giai đoạn (tiềm tàng, khởi phát, toàn phát, kết thúc)."
+  }
+]

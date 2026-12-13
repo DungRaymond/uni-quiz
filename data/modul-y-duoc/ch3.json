@@ -1,0 +1,792 @@
+[
+  {
+    "prompt": "Bốn dấu hiệu kinh điển tại chỗ của phản ứng viêm gồm:",
+    "options": [
+      { "key": "A", "text": "Sưng, nóng, đỏ, đau." },
+      { "key": "B", "text": "Co mạch, lạnh, tím, tê bì." },
+      { "key": "C", "text": "Ăn nhiều, uống nhiều, tiểu nhiều, gầy sút." },
+      { "key": "D", "text": "Sốt cao, rét run, vã mồ hôi, xuất huyết." }
+    ],
+    "correctKey": "A",
+    "explanation": "Viêm có bốn dấu hiệu kinh điển là sưng, nóng, đỏ và đau, phản ánh các biến đổi mạch máu và tác động của chất trung gian viêm tại mô tổn thương.",
+    "optionExplanations": {
+      "B": "Co mạch, lạnh và tím là biểu hiện của thiếu máu cục bộ hoặc chống lạnh, trái ngược với giãn mạch trong viêm.",
+      "C": "Ăn nhiều, uống nhiều, tiểu nhiều, gầy sút là bốn biểu hiện kinh điển của bệnh đái tháo đường.",
+      "D": "Sốt cao, rét run, vã mồ hôi là diễn biến các giai đoạn của sốt toàn thân, còn xuất huyết là hậu quả giảm tiểu cầu."
+    }
+  },
+  {
+    "prompt": "Trong bốn dấu hiệu của viêm, biểu hiện \"nóng\" và \"đỏ\" chủ yếu do cơ chế nào gây ra?",
+    "options": [
+      { "key": "A", "text": "Giãn mạch tại ổ viêm làm tăng lưu lượng máu đến mô." },
+      { "key": "B", "text": "Co mạch tiểu động mạch làm ứ trệ bạch cầu." },
+      { "key": "C", "text": "Giảm áp suất keo huyết tương toàn thân do thiếu albumin." },
+      { "key": "D", "text": "Tăng sinh nhiệt không run ở mô mỡ nâu." }
+    ],
+    "correctKey": "A",
+    "explanation": "Tại ổ viêm, giãn mạch làm tăng lượng máu ấm giàu oxy tới mô tổn thương, trực tiếp tạo ra dấu hiệu nóng và đỏ.",
+    "optionExplanations": {
+      "B": "Co mạch làm giảm máu đến mô nên gây tái nhợt và lạnh chứ không gây nóng, đỏ.",
+      "C": "Giảm áp suất keo toàn thân gây phù toàn thân chứ không tạo dấu hiệu nóng, đỏ khu trú của viêm.",
+      "D": "Mô mỡ nâu sinh nhiệt không run giúp trẻ sơ sinh chống lạnh, không phải cơ chế gây nóng đỏ tại ổ viêm."
+    }
+  },
+  {
+    "prompt": "Trong phản ứng viêm, dấu hiệu \"sưng\" và \"đau\" phát sinh trực tiếp từ các yếu tố nào?",
+    "options": [
+      { "key": "A", "text": "Tăng tính thấm thành mạch gây sưng; chất trung gian viêm và phù mô gây đau." },
+      { "key": "B", "text": "Giảm tính thấm thành mạch gây sưng; co mạch da gây đau." },
+      { "key": "C", "text": "Tăng dự trữ glycogen gây sưng; mất nước qua mồ hôi gây đau." },
+      { "key": "D", "text": "Giãn phế quản gây sưng; tăng thông khí gây đau." }
+    ],
+    "correctKey": "A",
+    "explanation": "Tăng tính thấm thành mạch làm dịch và protein thoát ra mô kẽ gây sưng (phù viêm); các chất trung gian viêm kích thích đầu tận cùng thần kinh cùng với chèn ép do phù mô gây đau.",
+    "optionExplanations": {
+      "B": "Nếu giảm tính thấm thành mạch thì dịch không thoát ra mô để gây sưng.",
+      "C": "Dự trữ glycogen và mất mồ hôi không phải cơ chế gây sưng, đau tại ổ viêm.",
+      "D": "Giãn phế quản và tăng thông khí là đáp ứng hô hấp, không giải thích triệu chứng sưng, đau của viêm."
+    }
+  },
+  {
+    "prompt": "Ý nghĩa sinh học bảo vệ chủ yếu của phản ứng viêm đối với cơ thể là:",
+    "options": [
+      { "key": "A", "text": "Giúp khu trú, loại bỏ tác nhân gây hại và khởi động quá trình sửa chữa mô." },
+      { "key": "B", "text": "Giúp tác nhân gây bệnh lan tràn nhanh hơn vào tuần hoàn chung." },
+      { "key": "C", "text": "Ngăn cản hoàn toàn mọi hoạt động thực bào của bạch cầu." },
+      { "key": "D", "text": "Hạ thân nhiệt trung tâm xuống dưới $35^\\circ\\text{C}$ để giảm chuyển hóa." }
+    ],
+    "correctKey": "A",
+    "explanation": "Viêm là phản ứng bảo vệ giúp khu trú ổ tổn thương, huy động yếu tố miễn dịch loại bỏ tác nhân gây hại và khởi động sửa chữa mô.",
+    "optionExplanations": {
+      "B": "Ngược lại, viêm tạo hàng rào khu trú để hạn chế tác nhân lan rộng.",
+      "C": "Viêm tăng cường huy động bạch cầu và bổ thể để thực bào chứ không ngăn cản thực bào.",
+      "D": "Viêm thường đi kèm phóng thích chất gây sốt làm tăng thân nhiệt chứ không hạ xuống dưới $35^\\circ\\text{C}$."
+    }
+  },
+  {
+    "prompt": "Nhóm nguyên nhân nào sau đây có thể khởi phát phản ứng viêm?",
+    "options": [
+      { "key": "A", "text": "Nhiễm trùng, chấn thương, bỏng, hóa chất, hoại tử mô và phản ứng miễn dịch." },
+      { "key": "B", "text": "Chỉ duy nhất nhiễm vi khuẩn sinh mủ, không bao giờ do tác nhân vô khuẩn." },
+      { "key": "C", "text": "Chỉ xảy ra khi tiếp xúc nhiệt độ môi trường trên $50^\\circ\\text{C}$." },
+      { "key": "D", "text": "Chỉ do thiếu vitamin A, D, E, K trong khẩu phần ăn." }
+    ],
+    "correctKey": "A",
+    "explanation": "Viêm có thể do nhiều nguyên nhân nhiễm trùng hoặc vô khuẩn gồm: nhiễm trùng, chấn thương cơ học, bỏng, hóa chất, hoại tử mô và phản ứng miễn dịch.",
+    "optionExplanations": {
+      "B": "Viêm cũng xảy ra do nguyên nhân vô khuẩn như chấn thương, bỏng, hóa chất, hoại tử mô hay miễn dịch.",
+      "C": "Bỏng nhiệt chỉ là một trong nhiều nguyên nhân; viêm không giới hạn ở nhiệt độ trên $50^\\circ\\text{C}$.",
+      "D": "Thiếu vitamin tan trong dầu không phải danh mục nguyên nhân gây viêm kinh điển."
+    }
+  },
+  {
+    "prompt": "So sánh giữa thân nhiệt trung tâm và thân nhiệt ngoại vi theo giáo trình:",
+    "options": [
+      { "key": "A", "text": "Thân nhiệt trung tâm (mô sâu) tương đối ổn định ở $36\\text{--}37{,}5^\\circ\\text{C}$; thân nhiệt ngoại vi (da và chi) thường thấp hơn và thay đổi theo vị trí, môi trường." },
+      { "key": "B", "text": "Thân nhiệt ngoại vi luôn cao hơn thân nhiệt trung tâm và ổn định ở $37{,}5^\\circ\\text{C}$." },
+      { "key": "C", "text": "Thân nhiệt trung tâm dao động tự do từ $0\\text{--}50^\\circ\\text{C}$ theo nhiệt độ phòng." },
+      { "key": "D", "text": "Thân nhiệt ngoại vi phản ánh chính xác nhất nhiệt độ của các cơ quan nội tạng sâu." }
+    ],
+    "correctKey": "A",
+    "explanation": "Thân nhiệt trung tâm là nhiệt độ mô sâu, ổn định khoảng $36\\text{--}37{,}5^\\circ\\text{C}$; thân nhiệt ngoại vi là nhiệt độ da và chi, thường thấp hơn và biến thiên theo vị trí đo cũng như môi trường.",
+    "optionExplanations": {
+      "B": "Thân nhiệt ngoại vi thường thấp hơn thân nhiệt trung tâm và dễ thay đổi chứ không ổn định hơn.",
+      "C": "$0\\text{--}50^\\circ\\text{C}$ là khoảng nhiệt độ môi trường mà cơ thể có thể điều nhiệt được, không phải mức dao động của thân nhiệt trung tâm.",
+      "D": "Da và chi chịu ảnh hưởng mạnh của môi trường và vận mạch nên không phản ánh hằng định như mô sâu."
+    }
+  },
+  {
+    "prompt": "Mục đích sinh lý cốt lõi của quá trình điều nhiệt là:",
+    "options": [
+      { "key": "A", "text": "Giữ nhiệt độ mô sâu ổn định để các phản ứng hóa sinh và chức năng cơ quan diễn ra bình thường." },
+      { "key": "B", "text": "Giữ nhiệt độ da đầu chi luôn bằng đúng nhiệt độ môi trường bên ngoài." },
+      { "key": "C", "text": "Ngừng mọi phản ứng chuyển hóa sinh nhiệt khi cơ thể nghỉ ngơi." },
+      { "key": "D", "text": "Duy trì tỷ lệ sinh nhiệt trên thải nhiệt luôn lớn hơn $1$ suốt cả ngày." }
+    ],
+    "correctKey": "A",
+    "explanation": "Các enzym và phản ứng hóa sinh trong cơ thể hoạt động tối ưu trong dải nhiệt độ hẹp, nên điều nhiệt nhằm giữ ổn định nhiệt độ mô sâu ($36\\text{--}37{,}5^\\circ\\text{C}$).",
+    "optionExplanations": {
+      "B": "Người là động vật hằng nhiệt, không để thân nhiệt trung tâm chạy theo nhiệt độ môi trường.",
+      "C": "Chuyển hóa cơ sở luôn sinh nhiệt liên tục để duy trì sự sống ngay cả khi nghỉ ngơi.",
+      "D": "Nếu sinh nhiệt luôn lớn hơn thải nhiệt thì thân nhiệt sẽ tăng liên tục gây tăng thân nhiệt bệnh lý."
+    }
+  },
+  {
+    "prompt": "Theo nhịp ngày đêm, thân nhiệt người bình thường đạt mức thấp nhất và cao nhất vào khoảng thời gian nào?",
+    "options": [
+      { "key": "A", "text": "Thấp nhất lúc $3\\text{--}6$ giờ sáng, cao nhất lúc $14\\text{--}17$ giờ." },
+      { "key": "B", "text": "Thấp nhất lúc $12\\text{--}14$ giờ trưa, cao nhất lúc $23\\text{--}2$ giờ đêm." },
+      { "key": "C", "text": "Thấp nhất lúc $18\\text{--}20$ giờ tối, cao nhất lúc $5\\text{--}7$ giờ sáng." },
+      { "key": "D", "text": "Hoàn toàn không thay đổi theo nhịp ngày đêm." }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo giáo trình, thân nhiệt dao động theo nhịp ngày đêm: thấp nhất vào khoảng $3\\text{--}6$ giờ sáng và cao nhất vào khoảng $14\\text{--}17$ giờ chiều.",
+    "optionExplanations": {
+      "B": "Khoảng $23\\text{--}2$ giờ đêm thân nhiệt đang xu hướng giảm về mức thấp chứ không đạt đỉnh.",
+      "C": "Khoảng $5\\text{--}7$ giờ sáng là vùng thân nhiệt thấp nhất, không phải cao nhất.",
+      "D": "Nhịp ngày đêm là một trong các yếu tố sinh lý ảnh hưởng rõ đến thân nhiệt."
+    }
+  },
+  {
+    "prompt": "Trong tháng cuối thai kỳ, thân nhiệt của thai phụ có thể thay đổi như thế nào theo giáo trình?",
+    "options": [
+      { "key": "A", "text": "Có thể tăng $0{,}5\\text{--}0{,}8^\\circ\\text{C}$." },
+      { "key": "B", "text": "Giảm cố định $1{,}5\\text{--}2{,}0^\\circ\\text{C}$." },
+      { "key": "C", "text": "Tăng tối thiểu $3{,}0^\\circ\\text{C}$ mỗi ngày." },
+      { "key": "D", "text": "Không bao giờ thay đổi so với người không mang thai." }
+    ],
+    "correctKey": "A",
+    "explanation": "Giáo trình ghi nhận thai kỳ ảnh hưởng đến thân nhiệt; vào tháng cuối thai kỳ, thân nhiệt có thể tăng thêm $0{,}5\\text{--}0{,}8^\\circ\\text{C}$.",
+    "optionExplanations": {
+      "B": "Mang thai làm tăng chuyển hóa cơ sở và thân nhiệt nhẹ chứ không gây hạ thân nhiệt $1{,}5\\text{--}2{,}0^\\circ\\text{C}$.",
+      "C": "Mức tăng $3{,}0^\\circ\\text{C}$ là sốt cao bệnh lý chứ không phải biến đổi sinh lý của thai kỳ.",
+      "D": "Thai kỳ và chu kỳ kinh nguyệt đều là các yếu tố sinh lý ảnh hưởng đến thân nhiệt."
+    }
+  },
+  {
+    "prompt": "Yếu tố nào sau đây KHÔNG thuộc nhóm yếu tố ảnh hưởng đến thân nhiệt được liệt kê trong tài liệu?",
+    "options": [
+      { "key": "A", "text": "Nhóm máu hệ ABO và hệ Rh." },
+      { "key": "B", "text": "Tuổi, nhịp ngày đêm và vận cơ." },
+      { "key": "C", "text": "Chu kỳ kinh nguyệt và thai kỳ." },
+      { "key": "D", "text": "Môi trường và tình trạng bệnh lý." }
+    ],
+    "correctKey": "A",
+    "explanation": "Các yếu tố ảnh hưởng đến thân nhiệt gồm tuổi, nhịp ngày đêm, vận cơ, môi trường, chu kỳ kinh nguyệt, thai kỳ và bệnh lý; nhóm máu ABO/Rh không ảnh hưởng đến thân nhiệt.",
+    "optionExplanations": {
+      "B": "Tuổi, nhịp ngày đêm và vận cơ đều tác động trực tiếp lên sinh nhiệt và thải nhiệt.",
+      "C": "Chu kỳ kinh nguyệt và thai kỳ gây biến đổi nội tiết làm thay đổi thân nhiệt sinh lý.",
+      "D": "Nhiệt độ, độ ẩm môi trường và bệnh lý (như sốt, cường giáp) đều ảnh hưởng rõ rệt tới thân nhiệt."
+    }
+  },
+  {
+    "prompt": "Hoạt động nào sau đây làm tăng sinh nhiệt rõ rệt nhất ở người trưởng thành trong điều kiện sinh lý?",
+    "options": [
+      { "key": "A", "text": "Vận cơ và run cơ." },
+      { "key": "B", "text": "Ngủ sâu ban đêm trong phòng mát." },
+      { "key": "C", "text": "Giãn mạch da ngoại vi." },
+      { "key": "D", "text": "Bay hơi mồ hôi trên bề mặt da." }
+    ],
+    "correctKey": "A",
+    "explanation": "Sinh nhiệt bắt nguồn từ các phản ứng chuyển hóa, trong đó vận cơ và run cơ làm tăng mức sinh nhiệt lên rất rõ rệt.",
+    "optionExplanations": {
+      "B": "Khi ngủ, chuyển hóa cơ sở và vận cơ giảm nên sinh nhiệt giảm xuống.",
+      "C": "Giãn mạch da là cơ chế tăng thải nhiệt chứ không phải sinh nhiệt.",
+      "D": "Bay hơi mồ hôi là phương thức thải nhiệt quan trọng nhất, làm mất nhiệt ra môi trường."
+    }
+  },
+  {
+    "prompt": "Bốn hình thức thải nhiệt của cơ thể gồm:",
+    "options": [
+      { "key": "A", "text": "Dẫn truyền, đối lưu, bức xạ và bay hơi." },
+      { "key": "B", "text": "Khuếch tán, thẩm thấu, lọc và vận chuyển tích cực." },
+      { "key": "C", "text": "Đồng hóa, dị hóa, hô hấp và bài tiết." },
+      { "key": "D", "text": "Co mạch, run cơ, giãn phế quản và tiết insulin." }
+    ],
+    "correctKey": "A",
+    "explanation": "Cơ thể thải nhiệt qua bốn hình thức vật lý: dẫn truyền (qua tiếp xúc), đối lưu (qua dòng khí/nước), bức xạ (qua tia hồng ngoại) và bay hơi (khi nước chuyển thành hơi).",
+    "optionExplanations": {
+      "B": "Đây là các cơ chế vận chuyển vật chất qua màng tế bào và mao mạch, không phải bốn hình thức thải nhiệt.",
+      "C": "Đồng hóa và dị hóa là quá trình chuyển hóa; hô hấp và bài tiết là chức năng cơ quan.",
+      "D": "Co mạch và run cơ là cơ chế chống lạnh để giữ nhiệt và sinh nhiệt, không phải bốn hình thức thải nhiệt."
+    }
+  },
+  {
+    "prompt": "Theo sách giáo khoa, phương thức thải nhiệt nào giữ vai trò quan trọng nhất?",
+    "options": [
+      { "key": "A", "text": "Bay hơi mồ hôi." },
+      { "key": "B", "text": "Dẫn truyền qua tiếp xúc trực tiếp." },
+      { "key": "C", "text": "Đối lưu qua dòng khí tĩnh." },
+      { "key": "D", "text": "Bức xạ tia tử ngoại." }
+    ],
+    "correctKey": "A",
+    "explanation": "Sách xác định bay hơi mồ hôi là phương thức thải nhiệt quan trọng nhất, đặc biệt khi nhiệt độ môi trường cao hơn hoặc bằng thân nhiệt.",
+    "optionExplanations": {
+      "B": "Dẫn truyền chỉ chiếm phần nhỏ khi tiếp xúc trực tiếp với vật lạnh hơn.",
+      "C": "Đối lưu phụ thuộc dòng khí hoặc nước lưu thông và chênh lệch nhiệt độ, không quan trọng bằng bay hơi khi chống nóng.",
+      "D": "Bức xạ thải nhiệt qua tia hồng ngoại, không phải tia tử ngoại."
+    }
+  },
+  {
+    "prompt": "Ghép đúng hình thức thải nhiệt với cơ chế vật lý tương ứng:",
+    "options": [
+      { "key": "A", "text": "Dẫn truyền qua tiếp xúc; đối lưu qua dòng khí hoặc nước; bức xạ qua tia hồng ngoại; bay hơi khi nước chuyển thành hơi." },
+      { "key": "B", "text": "Dẫn truyền qua tia hồng ngoại; bức xạ qua dòng khí; đối lưu qua bay hơi nước; bay hơi qua tiếp xúc rắn." },
+      { "key": "C", "text": "Dẫn truyền qua bay hơi mồ hôi; đối lưu qua tia hồng ngoại; bức xạ qua tiếp xúc da; bay hơi qua dòng máu." },
+      { "key": "D", "text": "Dẫn truyền qua dòng nước; đối lưu qua tiếp xúc vật rắn; bức xạ qua bay hơi; bay hơi qua bức xạ nhiệt." }
+    ],
+    "correctKey": "A",
+    "explanation": "Đúng theo định nghĩa: dẫn truyền (tiếp xúc trực tiếp), đối lưu (dòng khí hoặc nước chuyển động), bức xạ (tia hồng ngoại) và bay hơi (nước lỏng chuyển thành hơi mang theo nhiệt).",
+    "optionExplanations": {
+      "B": "Phương án này ghép sai toàn bộ cơ chế vật lý của bốn hình thức thải nhiệt.",
+      "C": "Bay hơi mồ hôi không phải dẫn truyền, và tia hồng ngoại thuộc bức xạ chứ không phải đối lưu.",
+      "D": "Tiếp xúc vật rắn là dẫn truyền, dòng khí/nước là đối lưu; phương án này đảo lẫn lộn."
+    }
+  },
+  {
+    "prompt": "Khi nhiệt độ môi trường lên tới $40^\\circ\\text{C}$ (cao hơn thân nhiệt), cơ thể vẫn có thể thải nhiệt hiệu quả chủ yếu nhờ cơ chế nào?",
+    "options": [
+      { "key": "A", "text": "Bay hơi mồ hôi." },
+      { "key": "B", "text": "Bức xạ nhiệt từ da ra không khí." },
+      { "key": "C", "text": "Dẫn truyền nhiệt trực tiếp sang không khí $40^\\circ\\text{C}$." },
+      { "key": "D", "text": "Đối lưu nhiệt từ da sang luồng khí nóng hơn." }
+    ],
+    "correctKey": "A",
+    "explanation": "Khi môi trường nóng hơn thân nhiệt, dẫn truyền, đối lưu và bức xạ đều có xu hướng đưa nhiệt vào cơ thể; lúc này bay hơi mồ hôi trở thành con đường thải nhiệt quyết định.",
+    "optionExplanations": {
+      "B": "Bức xạ chỉ giúp thải nhiệt khi vật xung quanh mát hơn bề mặt da.",
+      "C": "Dẫn truyền chỉ truyền nhiệt từ nơi nóng hơn sang nơi lạnh hơn nên không thải được nhiệt ra môi trường $40^\\circ\\text{C}$.",
+      "D": "Đối lưu với không khí $40^\\circ\\text{C}$ sẽ làm cơ thể nhận thêm nhiệt thay vì thải nhiệt."
+    }
+  },
+  {
+    "prompt": "Ba đáp ứng chính của cơ thể để chống nóng gồm:",
+    "options": [
+      { "key": "A", "text": "Bài tiết mồ hôi, giãn mạch da và tăng thông khí ở đường hô hấp trên." },
+      { "key": "B", "text": "Co mạch da, run cơ và sinh nhiệt không run ở mô mỡ nâu." },
+      { "key": "C", "text": "Giảm tiết mồ hôi, co mạch ngoại vi và giảm nhịp thở." },
+      { "key": "D", "text": "Tăng dự trữ triglycerid, giảm albumin và tăng tiết glucagon." }
+    ],
+    "correctKey": "A",
+    "explanation": "Để chống nóng, cơ thể huy động bài tiết mồ hôi (bay hơi giữ vai trò chủ đạo), giãn mạch da (tăng đưa máu ra ngoại vi thải nhiệt) và tăng thông khí ở đường hô hấp trên.",
+    "optionExplanations": {
+      "B": "Co mạch da, run cơ và mô mỡ nâu là cơ chế chống lạnh, không phải chống nóng.",
+      "C": "Giảm mồ hôi và co mạch da làm giữ nhiệt, khiến cơ thể bị quá nhiệt thêm.",
+      "D": "Đây là các quá trình chuyển hóa và protein huyết tương, không phải bộ ba đáp ứng chống nóng."
+    }
+  },
+  {
+    "prompt": "Cơ chế chống lạnh ở người lớn dựa vào hai nhóm đáp ứng chủ yếu nào?",
+    "options": [
+      { "key": "A", "text": "Co mạch da để giảm mất nhiệt và tăng sinh nhiệt chủ yếu nhờ co cơ và run." },
+      { "key": "B", "text": "Giãn mạch da để tăng thải nhiệt và vã mồ hôi liên tục." },
+      { "key": "C", "text": "Tăng thông khí đường hô hấp trên và giảm chuyển hóa cơ sở." },
+      { "key": "D", "text": "Chỉ dùng sinh nhiệt không run ở mô mỡ nâu, hoàn toàn không có run cơ." }
+    ],
+    "correctKey": "A",
+    "explanation": "Cơ thể chống lạnh bằng cách co mạch da để hạn chế mất nhiệt ra ngoại vi, đồng thời tăng sinh nhiệt chủ yếu qua co cơ và run cơ.",
+    "optionExplanations": {
+      "B": "Giãn mạch da và vã mồ hôi là phản ứng chống nóng.",
+      "C": "Giảm chuyển hóa cơ sở sẽ làm giảm sinh nhiệt, bất lợi khi trời lạnh.",
+      "D": "Sinh nhiệt không run ở mô mỡ nâu quan trọng ở trẻ sơ sinh, còn ở người lớn chủ yếu nhờ co cơ và run."
+    }
+  },
+  {
+    "prompt": "Sinh nhiệt không run ở mô mỡ nâu có vai trò đặc biệt quan trọng ở đối tượng nào?",
+    "options": [
+      { "key": "A", "text": "Trẻ sơ sinh." },
+      { "key": "B", "text": "Người cao tuổi trên $70$ tuổi." },
+      { "key": "C", "text": "Vận động viên đang chạy marathon." },
+      { "key": "D", "text": "Bệnh nhân đang ở giai đoạn sốt lui." }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo tài liệu, sinh nhiệt không run ở mô mỡ nâu rất quan trọng ở trẻ sơ sinh để chống lạnh khi hệ thống run cơ chưa phát triển hoàn chỉnh.",
+    "optionExplanations": {
+      "B": "Ở người lớn và người cao tuổi, mô mỡ nâu rất ít nên sinh nhiệt chống lạnh chủ yếu qua co cơ và run.",
+      "C": "Vận động viên chạy marathon sinh nhiệt chủ yếu từ vận cơ và cần thải nhiệt chứ không chống lạnh.",
+      "D": "Ở giai đoạn sốt lui, cơ thể đang giảm sinh nhiệt và tăng thải nhiệt để hạ thân nhiệt."
+    }
+  },
+  {
+    "prompt": "Khoảng nhiệt độ môi trường mà cơ thể người có thể điều nhiệt được theo sách giáo khoa là:",
+    "options": [
+      { "key": "A", "text": "$0\\text{--}50^\\circ\\text{C}$ (tùy độ ẩm, gió và điều kiện tiếp xúc)." },
+      { "key": "B", "text": "$15\\text{--}37^\\circ\\text{C}$ bất kể độ ẩm và gió." },
+      { "key": "C", "text": "$-20\\text{--}100^\\circ\\text{C}$ trong mọi điều kiện." },
+      { "key": "D", "text": "$36\\text{--}37{,}5^\\circ\\text{C}$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Khoảng điều nhiệt theo sách là $0\\text{--}50^\\circ\\text{C}$, phụ thuộc vào độ ẩm, tốc độ gió và điều kiện tiếp xúc.",
+    "optionExplanations": {
+      "B": "Giới hạn thực tế rộng hơn $15\\text{--}37^\\circ\\text{C}$ và luôn chịu ảnh hưởng bởi độ ẩm và gió.",
+      "C": "$-20\\text{--}100^\\circ\\text{C}$ vượt quá ngưỡng chịu đựng sinh lý nếu không có phương tiện bảo hộ.",
+      "D": "$36\\text{--}37{,}5^\\circ\\text{C}$ là khoảng trị số của thân nhiệt trung tâm, không phải khoảng nhiệt độ môi trường điều nhiệt."
+    }
+  },
+  {
+    "prompt": "Vì sao độ ẩm không khí cao lại thu hẹp khả năng chịu nóng của cơ thể trong khoảng điều nhiệt?",
+    "options": [
+      { "key": "A", "text": "Vì không khí ẩm bão hòa làm cản trở sự bay hơi mồ hôi – phương thức thải nhiệt quan trọng nhất." },
+      { "key": "B", "text": "Vì độ ẩm cao kích thích co mạch da và gây rét run." },
+      { "key": "C", "text": "Vì độ ẩm cao làm vùng dưới đồi ngừng hoạt động hoàn toàn." },
+      { "key": "D", "text": "Vì hơi nước làm giảm áp suất keo huyết tương ngay lập tức." }
+    ],
+    "correctKey": "A",
+    "explanation": "Bay hơi mồ hôi là phương thức thải nhiệt quan trọng nhất khi trời nóng; khi độ ẩm cao, mồ hôi khó bay hơi nên hiệu quả thải nhiệt giảm mạnh.",
+    "optionExplanations": {
+      "B": "Trời nóng ẩm không gây co mạch da hay rét run như khi gặp lạnh.",
+      "C": "Vùng dưới đồi vẫn hoạt động bình thường nhưng hiệu quả làm mát bị giới hạn do trở ngại vật lý ở da.",
+      "D": "Độ ẩm không khí không làm tụt áp suất keo huyết tương."
+    }
+  },
+  {
+    "prompt": "Trung tâm điều nhiệt của cơ thể nằm ở cấu trúc nào của hệ thần kinh?",
+    "options": [
+      { "key": "A", "text": "Vùng dưới đồi." },
+      { "key": "B", "text": "Tiểu não." },
+      { "key": "C", "text": "Hành não." },
+      { "key": "D", "text": "Tủy sống đoạn thắt lưng." }
+    ],
+    "correctKey": "A",
+    "explanation": "Trung tâm điều nhiệt nằm ở vùng dưới đồi, nơi tiếp nhận tín hiệu nhiệt và thiết lập nhiệt độ chuẩn (set-point).",
+    "optionExplanations": {
+      "B": "Tiểu não điều hòa thăng bằng và phối hợp vận động, không phải trung tâm điều nhiệt.",
+      "C": "Hành não chứa trung tâm hô hấp và vận mạch, không phải trung tâm điều nhiệt chính.",
+      "D": "Tủy sống chỉ dẫn truyền và thực hiện phản xạ tủy, không giữ vai trò trung tâm điều nhiệt."
+    }
+  },
+  {
+    "prompt": "Bản chất của \"sốt\" khác với tăng thân nhiệt đơn thuần do môi trường nóng ở điểm nào?",
+    "options": [
+      { "key": "A", "text": "Sốt là tăng thân nhiệt do tăng nhiệt độ chuẩn (set-point) ở vùng dưới đồi." },
+      { "key": "B", "text": "Sốt xảy ra khi vùng dưới đồi hạ thấp nhiệt độ chuẩn xuống dưới $35^\\circ\\text{C}$." },
+      { "key": "C", "text": "Sốt hoàn toàn không có sự tham gia của hệ điều nhiệt vùng dưới đồi." },
+      { "key": "D", "text": "Sốt luôn làm tỷ lệ sinh nhiệt trên thải nhiệt nhỏ hơn $1$ ở mọi giai đoạn." }
+    ],
+    "correctKey": "A",
+    "explanation": "Sốt là tình trạng tăng thân nhiệt chủ động do điểm đặt nhiệt độ chuẩn ở vùng dưới đồi bị nâng lên cao hơn bình thường.",
+    "optionExplanations": {
+      "B": "Nếu hạ nhiệt độ chuẩn xuống thấp thì cơ thể sẽ tăng thải nhiệt để hạ thân nhiệt chứ không gây sốt.",
+      "C": "Ngược lại, sự thay đổi nhiệt độ chuẩn tại vùng dưới đồi là cơ chế trung tâm của sốt.",
+      "D": "Ở giai đoạn sốt tăng, sinh nhiệt lớn hơn thải nhiệt ($\\text{SN}/\\text{TN} > 1$); chỉ đến sốt lui mới $< 1$."
+    }
+  },
+  {
+    "prompt": "Trong giai đoạn \"sốt tăng\", biểu hiện lâm sàng, cơ chế và tỷ số sinh nhiệt/thải nhiệt ($\\text{SN}/\\text{TN}$) đúng là:",
+    "options": [
+      { "key": "A", "text": "Nhiệt độ chuẩn tăng; co mạch da, rét run để nâng thân nhiệt; $\\text{SN}/\\text{TN} > 1$." },
+      { "key": "B", "text": "Nhiệt độ chuẩn giảm; giãn mạch da, vã mồ hôi; $\\text{SN}/\\text{TN} < 1$." },
+      { "key": "C", "text": "Thân nhiệt đạt mức chuẩn mới; da nóng, thân nhiệt cao ổn định; $\\text{SN}/\\text{TN} \\approx 1$." },
+      { "key": "D", "text": "Co mạch da, vã mồ hôi ồ ạt; $\\text{SN}/\\text{TN} = 0$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Ở giai đoạn sốt tăng, vùng dưới đồi nâng nhiệt độ chuẩn lên cao nên cơ thể phản ứng như đang bị lạnh: co mạch da, rét run để sinh nhiệt và giảm thải nhiệt, làm $\\text{SN}/\\text{TN} > 1$.",
+    "optionExplanations": {
+      "B": "Giãn mạch da, vã mồ hôi với $\\text{SN}/\\text{TN} < 1$ là đặc trưng của giai đoạn sốt lui.",
+      "C": "Da nóng, thân nhiệt cao tương đối ổn định với $\\text{SN}/\\text{TN} \\approx 1$ là giai đoạn sốt đứng.",
+      "D": "Không có sự kết hợp co mạch da với vã mồ hôi ồ ạt trong sốt tăng và $\\text{SN}/\\text{TN}$ không bằng $0$."
+    }
+  },
+  {
+    "prompt": "Một bệnh nhân đang sốt có biểu hiện da nóng đỏ, không còn rét run, thân nhiệt duy trì ổn định ở $39^\\circ\\text{C}$. Bệnh nhân đang ở giai đoạn nào của sốt và tỷ số $\\text{SN}/\\text{TN}$ lúc này ra sao?",
+    "options": [
+      { "key": "A", "text": "Sốt đứng; $\\text{SN}/\\text{TN} \\approx 1$." },
+      { "key": "B", "text": "Sốt tăng; $\\text{SN}/\\text{TN} > 1$." },
+      { "key": "C", "text": "Sốt lui; $\\text{SN}/\\text{TN} < 1$." },
+      { "key": "D", "text": "Hạ thân nhiệt; $\\text{SN}/\\text{TN} < 1$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Khi thân nhiệt đã đạt mức chuẩn mới, da nóng và thân nhiệt cao tương đối ổn định tức là đang ở giai đoạn sốt đứng, cân bằng sinh nhiệt và thải nhiệt ($\\text{SN}/\\text{TN} \\approx 1$).",
+    "optionExplanations": {
+      "B": "Sốt tăng có đặc trưng là rét run và thân nhiệt đang đi lên chứ chưa ổn định ở mức cao.",
+      "C": "Sốt lui có biểu hiện vã mồ hôi nhiều và thân nhiệt đang hạ xuống.",
+      "D": "Thân nhiệt $39^\\circ\\text{C}$ là sốt cao, không phải hạ thân nhiệt."
+    }
+  },
+  {
+    "prompt": "Ở giai đoạn \"sốt lui\", cơ chế nào giúp thân nhiệt hạ xuống về mức bình thường?",
+    "options": [
+      { "key": "A", "text": "Nhiệt độ chuẩn hạ; cơ thể giãn mạch da, vã mồ hôi để tăng thải nhiệt ($\\text{SN}/\\text{TN} < 1$)." },
+      { "key": "B", "text": "Nhiệt độ chuẩn tiếp tục tăng; cơ thể co mạch da và rét run ($\\text{SN}/\\text{TN} > 1$)." },
+      { "key": "C", "text": "Nhiệt độ chuẩn giữ nguyên ở $39^\\circ\\text{C}$; cơ thể ngừng bài tiết mồ hôi ($\\text{SN}/\\text{TN} \\approx 1$)." },
+      { "key": "D", "text": "Cơ thể tăng cường run cơ và đốt cháy mô mỡ nâu." }
+    ],
+    "correctKey": "A",
+    "explanation": "Trong giai đoạn sốt lui, điểm chuẩn ở vùng dưới đồi hạ xuống bình thường, cơ thể kích hoạt giãn mạch da và vã mồ hôi mạnh để thải nhiệt, đưa $\\text{SN}/\\text{TN} < 1$.",
+    "optionExplanations": {
+      "B": "Đây là cơ chế của giai đoạn sốt tăng làm nhiệt độ tăng thêm.",
+      "C": "Giữ nguyên mức chuẩn cao và $\\text{SN}/\\text{TN} \\approx 1$ là giai đoạn sốt đứng.",
+      "D": "Run cơ và mô mỡ nâu làm tăng sinh nhiệt, ngược lại với quá trình hạ sốt."
+    }
+  },
+  {
+    "prompt": "Tác động hai mặt của sốt đối với cơ thể là:",
+    "options": [
+      { "key": "A", "text": "Có thể hỗ trợ đáp ứng bảo vệ, nhưng sốt quá cao hoặc kéo dài làm tăng tiêu hao năng lượng và mất nước." },
+      { "key": "B", "text": "Luôn có hại tuyệt đối và không bao giờ hỗ trợ đáp ứng miễn dịch." },
+      { "key": "C", "text": "Giúp tiết kiệm năng lượng tối đa và làm giảm chuyển hóa cơ sở." },
+      { "key": "D", "text": "Chỉ làm tăng thể tích huyết tương mà không gây mất nước." }
+    ],
+    "correctKey": "A",
+    "explanation": "Sốt vừa phải có thể hỗ trợ đáp ứng bảo vệ chống tác nhân gây bệnh, nhưng nếu quá cao hoặc kéo dài sẽ làm tăng tiêu hao năng lượng (CHCS tăng) và mất nước (qua mồ hôi, hô hấp).",
+    "optionExplanations": {
+      "B": "Sốt là phản ứng bảo vệ có lợi trong giới hạn nhất định, không phải luôn có hại tuyệt đối.",
+      "C": "Sốt làm tăng chuyển hóa cơ sở (tăng $1^\\circ\\text{C}$ làm CHCS tăng trung bình $10\\%$), không giúp tiết kiệm năng lượng.",
+      "D": "Sốt kéo dài và vã mồ hôi làm cơ thể mất nước chứ không làm tăng thể tích huyết tương."
+    }
+  },
+  {
+    "prompt": "Một người bệnh bị nhiễm trùng bắt đầu cảm thấy ớn lạnh, nổi da gà, da tay chân lạnh tái và run lập cập, cặp nhiệt độ thấy $37{,}8^\\circ\\text{C}$ và đang tiếp tục tăng. Đây là biểu hiện của:",
+    "options": [
+      { "key": "A", "text": "Giai đoạn sốt tăng với tình trạng co mạch da và rét run." },
+      { "key": "B", "text": "Giai đoạn sốt đứng với tình trạng cân bằng nhiệt." },
+      { "key": "C", "text": "Giai đoạn sốt lui với giãn mạch và vã mồ hôi." },
+      { "key": "D", "text": "Đáp ứng chống nóng do nhiệt độ môi trường quá cao." }
+    ],
+    "correctKey": "A",
+    "explanation": "Cảm giác lạnh, da tái (co mạch da) và run cơ là dấu hiệu điển hình của giai đoạn sốt tăng khi vùng dưới đồi nâng mức chuẩn nhiệt độ lên cao.",
+    "optionExplanations": {
+      "B": "Ở giai đoạn sốt đứng, bệnh nhân hết rét run, da nóng và thân nhiệt đã ổn định ở đỉnh mới.",
+      "C": "Ở giai đoạn sốt lui, bệnh nhân cảm thấy nóng bừng, giãn mạch da và vã mồ hôi.",
+      "D": "Đáp ứng chống nóng gây giãn mạch da và tiết mồ hôi chứ không gây co mạch và run."
+    }
+  },
+  {
+    "prompt": "Khi so sánh giữa \"tăng thân nhiệt do say nắng\" và \"sốt\", điểm khác biệt mấu chốt về mặt điều hòa nhiệt là:",
+    "options": [
+      { "key": "A", "text": "Trong sốt có sự nâng nhiệt độ chuẩn ở vùng dưới đồi, nên ở giai đoạn đầu cơ thể chủ động co mạch và rét run." },
+      { "key": "B", "text": "Trong sốt vùng dưới đồi luôn cố gắng hạ nhiệt độ ngay từ phút đầu tiên bằng vã mồ hôi." },
+      { "key": "C", "text": "Trong say nắng nhiệt độ chuẩn ở vùng dưới đồi tăng lên $42^\\circ\\text{C}$." },
+      { "key": "D", "text": "Say nắng luôn đi kèm tỷ số $\\text{SN}/\\text{TN} < 1$ do vã mồ hôi quá mức." }
+    ],
+    "correctKey": "A",
+    "explanation": "Sốt bắt nguồn từ việc vùng dưới đồi nâng nhiệt độ chuẩn lên cao, khiến cơ thể chủ động sinh nhiệt và giữ nhiệt để đạt ngưỡng mới.",
+    "optionExplanations": {
+      "B": "Vã mồ hôi để hạ nhiệt chỉ xảy ra ở giai đoạn sốt lui (khi hết sốt) hoặc khi chống nóng.",
+      "C": "Say nắng là quá tải thải nhiệt từ môi trường nóng chứ không phải do vùng dưới đồi nâng điểm chuẩn.",
+      "D": "Say nắng xảy ra khi thải nhiệt kém hơn nhiệt nhận/sinh ra, dẫn đến tích nhiệt và tăng thân nhiệt."
+    }
+  },
+  {
+    "prompt": "Trong phản ứng viêm cấp tại da, nguyên nhân gây đau tại chỗ KHÔNG bao gồm yếu tố nào sau đây?",
+    "options": [
+      { "key": "A", "text": "Sự tăng dự trữ glycogen trong tế bào cơ." },
+      { "key": "B", "text": "Các chất trung gian viêm được giải phóng tại ổ viêm." },
+      { "key": "C", "text": "Tình trạng phù mô kẽ làm tăng áp lực chèn ép tại chỗ." },
+      { "key": "D", "text": "Tăng tính thấm thành mạch góp phần gây phù mô." }
+    ],
+    "correctKey": "A",
+    "explanation": "Đau trong viêm do các chất trung gian viêm và phù mô (hệ quả của tăng tính thấm thành mạch) gây ra; dự trữ glycogen không phải nguyên nhân gây đau trong viêm.",
+    "optionExplanations": {
+      "B": "Chất trung gian viêm kích thích trực tiếp các thụ thể đau tại ổ viêm.",
+      "C": "Phù mô chèn ép vào các đầu mút thần kinh cảm giác gây đau.",
+      "D": "Tăng tính thấm thành mạch tạo nên phù mô, từ đó góp phần gây đau và sưng."
+    }
+  },
+  {
+    "prompt": "Nếu đo nhiệt độ ở da bàn tay ngoài trời lạnh thấy $28^\\circ\\text{C}$ trong khi nhiệt độ mô sâu vẫn là $36{,}8^\\circ\\text{C}$, nhận định nào đúng?",
+    "options": [
+      { "key": "A", "text": "Thân nhiệt ngoại vi thấp hơn và biến đổi theo môi trường, còn thân nhiệt trung tâm vẫn ổn định trong ngưỡng $36\\text{--}37{,}5^\\circ\\text{C}$." },
+      { "key": "B", "text": "Cơ thể đang bị hạ thân nhiệt trung tâm nặng cần cấp cứu." },
+      { "key": "C", "text": "Cơ thể đang ở giai đoạn sốt đứng vì nhiệt độ mô sâu là $36{,}8^\\circ\\text{C}$." },
+      { "key": "D", "text": "Trung tâm điều nhiệt ở hành não đã ngừng co mạch da." }
+    ],
+    "correctKey": "A",
+    "explanation": "Đây là hiện tượng sinh lý bình thường: thân nhiệt ngoại vi ở da và chi thấp hơn và thay đổi theo môi trường (do co mạch giữ nhiệt), trong khi thân nhiệt trung tâm giữ ổn định ở $36\\text{--}37{,}5^\\circ\\text{C}$.",
+    "optionExplanations": {
+      "B": "Thân nhiệt trung tâm $36{,}8^\\circ\\text{C}$ nằm hoàn toàn trong giới hạn bình thường $36\\text{--}37{,}5^\\circ\\text{C}$.",
+      "C": "$36{,}8^\\circ\\text{C}$ là thân nhiệt bình thường, không phải sốt.",
+      "D": "Trung tâm điều nhiệt nằm ở vùng dưới đồi (không phải hành não) và chính nhờ co mạch da mà thân nhiệt trung tâm được bảo vệ."
+    }
+  },
+  {
+    "prompt": "Xét theo đúng trình tự ba giai đoạn của sốt: (1) Sốt tăng, (2) Sốt đứng, (3) Sốt lui. Tỷ số sinh nhiệt trên thải nhiệt ($\\text{SN}/\\text{TN}$) tương ứng lần lượt là:",
+    "options": [
+      { "key": "A", "text": "$\\text{SN}/\\text{TN} > 1$; $\\text{SN}/\\text{TN} \\approx 1$; $\\text{SN}/\\text{TN} < 1$." },
+      { "key": "B", "text": "$\\text{SN}/\\text{TN} < 1$; $\\text{SN}/\\text{TN} \\approx 1$; $\\text{SN}/\\text{TN} > 1$." },
+      { "key": "C", "text": "$\\text{SN}/\\text{TN} \\approx 1$; $\\text{SN}/\\text{TN} > 1$; $\\text{SN}/\\text{TN} < 1$." },
+      { "key": "D", "text": "$\\text{SN}/\\text{TN} > 1$; $\\text{SN}/\\text{TN} < 1$; $\\text{SN}/\\text{TN} \\approx 1$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Trong sốt tăng, cơ thể tích lũy nhiệt để nâng thân nhiệt nên $\\text{SN}/\\text{TN} > 1$; đến sốt đứng thân nhiệt ổn định ở mức chuẩn mới nên $\\text{SN}/\\text{TN} \\approx 1$; đến sốt lui cơ thể thải nhiệt để hạ sốt nên $\\text{SN}/\\text{TN} < 1$.",
+    "optionExplanations": {
+      "B": "Phương án này đảo ngược hoàn toàn giai đoạn sốt tăng và sốt lui.",
+      "C": "Giai đoạn sốt tăng có $\\text{SN}/\\text{TN} > 1$ chứ không phải $\\approx 1$.",
+      "D": "Sốt lui mới có $\\text{SN}/\\text{TN} < 1$, còn sốt đứng có $\\text{SN}/\\text{TN} \\approx 1$."
+    }
+  },
+  {
+    "prompt": "Ghép đúng bốn dấu hiệu viêm với cơ chế tương ứng theo thứ tự: (1) Nóng và đỏ; (2) Sưng; (3) Đau:",
+    "options": [
+      { "key": "A", "text": "Giãn mạch – Tăng tính thấm thành mạch – Chất trung gian viêm và phù mô." },
+      { "key": "B", "text": "Co mạch – Giảm tính thấm thành mạch – Mất nước qua mồ hôi." },
+      { "key": "C", "text": "Tăng tính thấm thành mạch – Giãn mạch – Tăng áp suất keo albumin." },
+      { "key": "D", "text": "Run cơ – Giãn mạch – Giảm thông khí phổi." }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo đề cương: giãn mạch gây nóng và đỏ; tăng tính thấm thành mạch gây sưng; chất trung gian viêm và phù mô gây đau.",
+    "optionExplanations": {
+      "B": "Co mạch làm tái lạnh chứ không gây nóng đỏ, và giảm tính thấm không gây sưng.",
+      "C": "Phương án này hoán đổi cơ chế gây sưng với cơ chế gây nóng, đỏ.",
+      "D": "Run cơ thuộc cơ chế sinh nhiệt chống lạnh hoặc sốt tăng, không phải cơ chế gây nóng đỏ tại ổ viêm."
+    }
+  },
+  {
+    "prompt": "Cho các phát biểu về phản ứng viêm:\n(1) Bốn dấu hiệu kinh điển tại chỗ của viêm là sưng, nóng, đỏ, đau.\n(2) Giãn mạch gây sưng, còn tăng tính thấm thành mạch gây nóng và đỏ.\n(3) Viêm chỉ do vi khuẩn và virus gây ra, không có nguyên nhân vô khuẩn.\n(4) Viêm giúp khu trú, loại bỏ tác nhân và khởi động sửa chữa mô.\nTổ hợp các phát biểu ĐÚNG là:",
+    "options": [
+      { "key": "A", "text": "(1) và (4)." },
+      { "key": "B", "text": "(1), (2) và (4)." },
+      { "key": "C", "text": "(2) và (3)." },
+      { "key": "D", "text": "(1), (3) và (4)." }
+    ],
+    "correctKey": "A",
+    "explanation": "Phát biểu (1) và (4) đúng. Phát biểu (2) đảo ngược vai trò giãn mạch (gây nóng, đỏ) và tăng tính thấm thành mạch (gây sưng); phát biểu (3) sai vì viêm còn do chấn thương, bỏng, hóa chất, hoại tử mô và miễn dịch.",
+    "optionExplanations": {
+      "B": "Phát biểu (2) sai về cơ chế của nóng/đỏ và sưng.",
+      "C": "Cả hai phát biểu (2) và (3) đều sai về cơ chế dấu hiệu viêm và nguyên nhân gây viêm.",
+      "D": "Phát biểu (3) sai vì bỏ qua các nguyên nhân viêm không nhiễm trùng."
+    }
+  },
+  {
+    "prompt": "Xét các phát biểu về điều nhiệt và thân nhiệt:\n(1) Thân nhiệt trung tâm ổn định trong khoảng $36\\text{--}37{,}5^\\circ\\text{C}$.\n(2) Thân nhiệt thấp nhất lúc $14\\text{--}17$ giờ và cao nhất lúc $3\\text{--}6$ giờ sáng.\n(3) Tháng cuối thai kỳ thân nhiệt có thể tăng $0{,}5\\text{--}0{,}8^\\circ\\text{C}$.\n(4) Trung tâm điều nhiệt nằm ở vùng dưới đồi.\nSố phát biểu ĐÚNG là:",
+    "options": [
+      { "key": "A", "text": "$3$." },
+      { "key": "B", "text": "$4$." },
+      { "key": "C", "text": "$2$." },
+      { "key": "D", "text": "$1$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Có $3$ phát biểu đúng là (1), (3) và (4). Phát biểu (2) sai vì theo nhịp ngày đêm, thân nhiệt thấp nhất lúc $3\\text{--}6$ giờ sáng và cao nhất lúc $14\\text{--}17$ giờ.",
+    "optionExplanations": {
+      "B": "Phát biểu (2) đảo ngược giờ thấp nhất và cao nhất trong ngày.",
+      "C": "Cả ba phát biểu (1), (3), (4) đều đúng theo sách giáo khoa.",
+      "D": "Số phát biểu đúng nhiều hơn $1$."
+    }
+  },
+  {
+    "prompt": "Một thai phụ bình thường có thân nhiệt trung tâm trước mang thai là $36{,}7^\\circ\\text{C}$. Đến tháng cuối thai kỳ, thân nhiệt của chị có thể đạt khoảng bao nhiêu theo mức tăng sinh lý ghi trong sách?",
+    "options": [
+      { "key": "A", "text": "$37{,}2\\text{--}37{,}5^\\circ\\text{C}$." },
+      { "key": "B", "text": "$35{,}9\\text{--}36{,}2^\\circ\\text{C}$." },
+      { "key": "C", "text": "$38{,}5\\text{--}39{,}0^\\circ\\text{C}$." },
+      { "key": "D", "text": "$36{,}0\\text{--}36{,}1^\\circ\\text{C}$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo sách giáo khoa, tháng cuối thai kỳ thân nhiệt có thể tăng thêm $0{,}5\\text{--}0{,}8^\\circ\\text{C}$: $36{,}7 + 0{,}5 = 37{,}2^\\circ\\text{C}$ đến $36{,}7 + 0{,}8 = 37{,}5^\\circ\\text{C}$.",
+    "optionExplanations": {
+      "B": "Đây là kết quả nếu trừ đi $0{,}5\\text{--}0{,}8^\\circ\\text{C}$ thay vì cộng thêm.",
+      "C": "Mức $38{,}5\\text{--}39{,}0^\\circ\\text{C}$ tương ứng tăng $1{,}8\\text{--}2{,}3^\\circ\\text{C}$, là sốt bệnh lý chứ không phải biến đổi sinh lý thai kỳ.",
+      "D": "Thân nhiệt không giảm xuống dưới mức nền trong tháng cuối thai kỳ."
+    }
+  },
+  {
+    "prompt": "Một bệnh nhân có thân nhiệt đo được là $37{,}0^\\circ\\text{C}$. Theo thang Kelvin ($T(\\text{K}) = t(^\\circ\\text{C}) + 273$), nhiệt độ này tương ứng gần đúng là:",
+    "options": [
+      { "key": "A", "text": "$310\\text{ K}$." },
+      { "key": "B", "text": "$300\\text{ K}$." },
+      { "key": "C", "text": "$273\\text{ K}$." },
+      { "key": "D", "text": "$320\\text{ K}$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Quy đổi đơn vị nhiệt độ tuyệt đối: $T = 37 + 273 = 310\\text{ K}$ (nằm trong dải thân nhiệt trung tâm chuẩn $36\\text{--}37{,}5^\\circ\\text{C}$).",
+    "optionExplanations": {
+      "B": "$300\\text{ K}$ tương ứng $27^\\circ\\text{C}$ (nhiệt độ phòng ấm), quá thấp so với thân nhiệt trung tâm.",
+      "C": "$273\\text{ K}$ tương ứng $0^\\circ\\text{C}$ (giới hạn dưới của khoảng điều nhiệt).",
+      "D": "$320\\text{ K}$ tương ứng $47^\\circ\\text{C}$, vượt quá giới hạn sống của thân nhiệt trung tâm."
+    }
+  },
+  {
+    "prompt": "Quy đổi khoảng điều nhiệt của cơ thể người theo sách ($0\\text{--}50^\\circ\\text{C}$) sang thang đo Kelvin ($T = t + 273$), ta được khoảng:",
+    "options": [
+      { "key": "A", "text": "$273\\text{--}323\\text{ K}$." },
+      { "key": "B", "text": "$250\\text{--}300\\text{ K}$." },
+      { "key": "C", "text": "$309\\text{--}310{,}5\\text{ K}$." },
+      { "key": "D", "text": "$223\\text{--}273\\text{ K}$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Với $0^\\circ\\text{C} = 273\\text{ K}$ và $50^\\circ\\text{C} = 50 + 273 = 323\\text{ K}$, khoảng điều nhiệt tương ứng $273\\text{--}323\\text{ K}$.",
+    "optionExplanations": {
+      "B": "$250\\text{--}300\\text{ K}$ tương ứng $-23^\\circ\\text{C}$ đến $27^\\circ\\text{C}$.",
+      "C": "$309\\text{--}310{,}5\\text{ K}$ tương ứng $36\\text{--}37{,}5^\\circ\\text{C}$, là dải thân nhiệt trung tâm chứ không phải khoảng điều nhiệt môi trường.",
+      "D": "$223\\text{--}273\\text{ K}$ tương ứng $-50^\\circ\\text{C}$ đến $0^\\circ\\text{C}$."
+    }
+  },
+  {
+    "prompt": "So sánh ba tình huống tiếp xúc nhiệt: (1) Nằm trên nền đá lạnh; (2) Đứng trước quạt gió mát; (3) Đứng gần lò sưởi hồng ngoại. Hình thức trao đổi nhiệt tương ứng chủ yếu là:",
+    "options": [
+      { "key": "A", "text": "Dẫn truyền – Đối lưu – Bức xạ." },
+      { "key": "B", "text": "Đối lưu – Dẫn truyền – Bay hơi." },
+      { "key": "C", "text": "Bức xạ – Bay hơi – Dẫn truyền." },
+      { "key": "D", "text": "Bay hơi – Đối lưu – Dẫn truyền." }
+    ],
+    "correctKey": "A",
+    "explanation": "Tiếp xúc trực tiếp với vật rắn (nền đá) là dẫn truyền; trao đổi qua dòng khí chuyển động (quạt gió) là đối lưu; truyền qua tia hồng ngoại (lò sưởi) là bức xạ.",
+    "optionExplanations": {
+      "B": "Phương án này đảo ngược dẫn truyền và đối lưu, đồng thời gán nhầm lò sưởi hồng ngoại là bay hơi.",
+      "C": "Tiếp xúc nền đá không phải bức xạ, và gió mát không phải bay hơi đơn thuần.",
+      "D": "Bay hơi là khi nước chuyển thành hơi (mồ hôi), không phải nằm trên nền đá lạnh."
+    }
+  },
+  {
+    "prompt": "Trong một căn phòng kín có nhiệt độ không khí $38^\\circ\\text{C}$, độ ẩm bão hòa gần $100\\%$ và hoàn toàn lặng gió, cơ thể người rất dễ bị sốc nhiệt vì:",
+    "options": [
+      { "key": "A", "text": "Dẫn truyền, đối lưu và bức xạ không thải được nhiệt ra môi trường nóng hơn, trong khi độ ẩm bão hòa chặn đứng sự bay hơi mồ hôi." },
+      { "key": "B", "text": "Vùng dưới đồi tự động hạ thân nhiệt chuẩn xuống $0^\\circ\\text{C}$." },
+      { "key": "C", "text": "Cơ thể chuyển sang cơ chế co mạch da và run cơ để chống nóng." },
+      { "key": "D", "text": "Mô mỡ nâu tăng cường sinh nhiệt không run trong phòng nóng." }
+    ],
+    "correctKey": "A",
+    "explanation": "Khi môi trường nóng hơn thân nhiệt ($38^\\circ\\text{C}$), thải nhiệt chỉ còn trông cậy vào bay hơi mồ hôi. Không khí bão hòa ẩm và lặng gió làm mồ hôi không bay hơi được, dẫn tới tích nhiệt nhanh.",
+    "optionExplanations": {
+      "B": "Vùng dưới đồi không hạ nhiệt độ chuẩn xuống $0^\\circ\\text{C}$.",
+      "C": "Co mạch da và run cơ là đáp ứng chống lạnh, không phải đáp ứng khi ở phòng $38^\\circ\\text{C}$.",
+      "D": "Mô mỡ nâu sinh nhiệt không run chỉ hoạt động mạnh khi chống lạnh (nhất là ở trẻ sơ sinh)."
+    }
+  },
+  {
+    "prompt": "Phát biểu nào sau đây là SAI khi so sánh giữa cơ chế chống nóng và cơ chế chống lạnh của cơ thể?",
+    "options": [
+      { "key": "A", "text": "Khi chống nóng, cơ thể co mạch da và giảm thông khí đường hô hấp trên để giữ nước." },
+      { "key": "B", "text": "Khi chống nóng, bay hơi mồ hôi giữ vai trò thải nhiệt chủ đạo." },
+      { "key": "C", "text": "Khi chống lạnh, cơ thể co mạch da để giảm mất nhiệt và tăng sinh nhiệt qua co cơ, run." },
+      { "key": "D", "text": "Sinh nhiệt không run ở mô mỡ nâu có vai trò quan trọng ở trẻ sơ sinh khi chống lạnh." }
+    ],
+    "correctKey": "A",
+    "explanation": "Để chống nóng, cơ thể phải giãn mạch da (đưa máu ra bề mặt thải nhiệt) và tăng thông khí đường hô hấp trên, không phải co mạch và giảm thông khí.",
+    "optionExplanations": {
+      "B": "Đây là thông tin đúng về vai trò chủ đạo của bay hơi mồ hôi khi chống nóng.",
+      "C": "Đây là cơ chế đúng của đáp ứng chống lạnh.",
+      "D": "Đây là đặc điểm đúng ở trẻ sơ sinh theo giáo trình."
+    }
+  },
+  {
+    "prompt": "Một bệnh nhân đang trong giai đoạn sốt lui được đắp chăn bông thật dày và đóng kín cửa phòng không thoáng khí. Nguy cơ chính của việc làm này là:",
+    "options": [
+      { "key": "A", "text": "Cản trở quá trình giãn mạch da, bay hơi mồ hôi và đối lưu thải nhiệt, làm thân nhiệt khó hạ." },
+      { "key": "B", "text": "Làm bệnh nhân mất sạch glycogen dự trữ trong cơ ngay lập tức." },
+      { "key": "C", "text": "Kích thích vùng dưới đồi tăng nhiệt độ chuẩn lên $42^\\circ\\text{C}$." },
+      { "key": "D", "text": "Làm giảm áp suất keo huyết tương gây phù phổi cấp." }
+    ],
+    "correctKey": "A",
+    "explanation": "Trong giai đoạn sốt lui ($\\text{SN}/\\text{TN} < 1$), cơ thể cần giãn mạch da và vã mồ hôi để thải nhiệt. Ủ ấm kín và chặn thông gió làm cản trở bay hơi và đối lưu, khiến hạ sốt chậm lại.",
+    "optionExplanations": {
+      "B": "Đắp chăn dày ở giai đoạn sốt lui không gây cạn kiệt glycogen tức thì.",
+      "C": "Chăn dày cản trở thải nhiệt ngoại vi chứ không trực tiếp đặt lại set-point lên $42^\\circ\\text{C}$.",
+      "D": "Ủ ấm không làm giảm nồng độ albumin hay áp suất keo huyết tương."
+    }
+  },
+  {
+    "prompt": "Xét các nhận định về sốt:\n(1) Sốt là tăng thân nhiệt do tăng nhiệt độ chuẩn ở vùng dưới đồi.\n(2) Trong giai đoạn sốt đứng, bệnh nhân rét run dữ dội và $\\text{SN}/\\text{TN} > 1$.\n(3) Sốt quá cao hoặc kéo dài làm tăng tiêu hao năng lượng và mất nước.\n(4) Sốt vừa phải có thể hỗ trợ đáp ứng bảo vệ của cơ thể.\nTổ hợp các nhận định ĐÚNG là:",
+    "options": [
+      { "key": "A", "text": "(1), (3) và (4)." },
+      { "key": "B", "text": "(1), (2) và (3)." },
+      { "key": "C", "text": "(2) và (4)." },
+      { "key": "D", "text": "(1) và (2)." }
+    ],
+    "correctKey": "A",
+    "explanation": "Các nhận định (1), (3) và (4) đúng. Nhận định (2) sai vì rét run với $\\text{SN}/\\text{TN} > 1$ là biểu hiện của giai đoạn sốt tăng; còn sốt đứng có da nóng, thân nhiệt cao ổn định và $\\text{SN}/\\text{TN} \\approx 1$.",
+    "optionExplanations": {
+      "B": "Nhận định (2) mô tả nhầm sốt tăng thành sốt đứng.",
+      "C": "Nhận định (2) sai về giai đoạn sốt đứng.",
+      "D": "Nhận định (2) sai và bỏ sót (3), (4)."
+    }
+  },
+  {
+    "prompt": "Trong phản ứng viêm, nếu dùng thuốc ức chế hoàn toàn sự phóng thích các chất trung gian gây giãn mạch và tăng tính thấm thành mạch tại ổ viêm, hai dấu hiệu nào tại chỗ sẽ giảm rõ rệt nhất?",
+    "options": [
+      { "key": "A", "text": "Nóng, đỏ (do giãn mạch) và sưng (do tăng tính thấm thành mạch)." },
+      { "key": "B", "text": "Rét run và vã mồ hôi toàn thân." },
+      { "key": "C", "text": "Đái nhiều và khát nước nhiều." },
+      { "key": "D", "text": "Co mạch da và sinh nhiệt mô mỡ nâu." }
+    ],
+    "correctKey": "A",
+    "explanation": "Giãn mạch tạo nóng và đỏ, còn tăng tính thấm thành mạch tạo sưng (và góp phần gây đau qua phù mô). Ức chế hai cơ chế này làm giảm trực tiếp sưng, nóng, đỏ tại ổ viêm.",
+    "optionExplanations": {
+      "B": "Rét run và vã mồ hôi là biểu hiện toàn thân của sốt tăng/sốt lui chứ không phải dấu hiệu tại chỗ của ổ viêm.",
+      "C": "Tiểu nhiều, uống nhiều là triệu chứng của đái tháo đường.",
+      "D": "Co mạch da và mô mỡ nâu là đáp ứng chống lạnh."
+    }
+  },
+  {
+    "prompt": "Tại sao khi nhúng tay vào nước $15^\\circ\\text{C}$ lại thấy lạnh buốt nhanh hơn nhiều so với đứng trong không khí $15^\\circ\\text{C}$?",
+    "options": [
+      { "key": "A", "text": "Vì dẫn truyền và đối lưu nhiệt từ da sang nước diễn ra mạnh hơn nhiều so với sang không khí." },
+      { "key": "B", "text": "Vì nước $15^\\circ\\text{C}$ làm ngừng hoàn toàn hoạt động của vùng dưới đồi." },
+      { "key": "C", "text": "Vì nước $15^\\circ\\text{C}$ làm tăng bay hơi mồ hôi ở bàn tay ngập nước." },
+      { "key": "D", "text": "Vì thân nhiệt trung tâm tụt xuống $15^\\circ\\text{C}$ ngay lập tức." }
+    ],
+    "correctKey": "A",
+    "explanation": "Dẫn truyền qua tiếp xúc trực tiếp và đối lưu qua dòng nước lấy nhiệt khỏi bề mặt da nhanh hơn không khí rất nhiều ở cùng nhiệt độ $15^\\circ\\text{C}$.",
+    "optionExplanations": {
+      "B": "Vùng dưới đồi không ngừng hoạt động mà kích thích co mạch da để giữ nhiệt.",
+      "C": "Khi tay ngập trong nước, nước không thể bay hơi mồ hôi trên bề mặt da ngập nước được.",
+      "D": "Thân nhiệt trung tâm được bảo vệ ổn định ở $36\\text{--}37{,}5^\\circ\\text{C}$, không tụt xuống $15^\\circ\\text{C}$ ngay."
+    }
+  },
+  {
+    "prompt": "Trong điều kiện bình thường không vận động gắng sức, các yếu tố nào sau đây cùng làm tăng nhẹ thân nhiệt sinh lý?",
+    "options": [
+      { "key": "A", "text": "Thời điểm $14\\text{--}17$ giờ chiều và tháng cuối thai kỳ." },
+      { "key": "B", "text": "Thời điểm $3\\text{--}6$ giờ sáng và trạng thái ngủ sâu." },
+      { "key": "C", "text": "Giai đoạn sốt lui và vã mồ hôi." },
+      { "key": "D", "text": "Thời điểm $3\\text{--}6$ giờ sáng và suy giáp nặng." }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo nhịp ngày đêm, thân nhiệt cao nhất vào $14\\text{--}17$ giờ; ngoài ra trong tháng cuối thai kỳ thân nhiệt cũng tăng sinh lý $0{,}5\\text{--}0{,}8^\\circ\\text{C}$.",
+    "optionExplanations": {
+      "B": "Khoảng $3\\text{--}6$ giờ sáng và khi ngủ là lúc thân nhiệt và chuyển hóa cơ sở ở mức thấp nhất.",
+      "C": "Sốt lui là quá trình hạ thân nhiệt bệnh lý về bình thường, không phải tăng nhẹ thân nhiệt sinh lý.",
+      "D": "Cả $3\\text{--}6$ giờ sáng lẫn suy giáp đều làm thân nhiệt/chuyển hóa giảm thấp."
+    }
+  },
+  {
+    "prompt": "So sánh ba đối tượng: (1) Trẻ sơ sinh gặp lạnh; (2) Người lớn gặp lạnh; (3) Người lớn gặp nóng. Cơ chế đáp ứng đặc trưng lần lượt là:",
+    "options": [
+      { "key": "A", "text": "Sinh nhiệt không run ở mô mỡ nâu – Co mạch da, co cơ và run – Bài tiết mồ hôi, giãn mạch da, tăng thông khí đường hô hấp trên." },
+      { "key": "B", "text": "Run cơ dữ dội – Sinh nhiệt mô mỡ nâu – Co mạch da." },
+      { "key": "C", "text": "Giãn mạch da – Run cơ – Giảm tiết mồ hôi." },
+      { "key": "D", "text": "Bài tiết mồ hôi – Giãn mạch da – Co cơ và run." }
+    ],
+    "correctKey": "A",
+    "explanation": "Sinh nhiệt không run ở mô mỡ nâu rất quan trọng ở trẻ sơ sinh khi chống lạnh; người lớn chống lạnh nhờ co mạch da, co cơ và run; chống nóng nhờ bài tiết mồ hôi (bay hơi chủ đạo), giãn mạch da và tăng thông khí đường hô hấp trên.",
+    "optionExplanations": {
+      "B": "Phương án này đảo ngược đặc điểm của trẻ sơ sinh và người lớn khi gặp lạnh, và gán nhầm co mạch da cho chống nóng.",
+      "C": "Trẻ sơ sinh chống lạnh không đáp ứng bằng giãn mạch da.",
+      "D": "Phương án này đảo ngược hoàn toàn cơ chế chống nóng và chống lạnh."
+    }
+  },
+  {
+    "prompt": "Khi so sánh thân nhiệt trung tâm và thân nhiệt ngoại vi ở cùng một người khỏe mạnh trong phòng mát $20^\\circ\\text{C}$, phát biểu nào đúng?",
+    "options": [
+      { "key": "A", "text": "Thân nhiệt trung tâm cao hơn và ổn định hơn thân nhiệt ngoại vi." },
+      { "key": "B", "text": "Thân nhiệt ngoại vi cao hơn thân nhiệt trung tâm và luôn cố định ở $37^\\circ\\text{C}$." },
+      { "key": "C", "text": "Cả hai đều biến đổi trực tiếp bằng $20^\\circ\\text{C}$." },
+      { "key": "D", "text": "Thân nhiệt trung tâm giảm xuống $20^\\circ\\text{C}$ để giảm chênh lệch thải nhiệt." }
+    ],
+    "correctKey": "A",
+    "explanation": "Thân nhiệt trung tâm (mô sâu) tương đối ổn định ở $36\\text{--}37{,}5^\\circ\\text{C}$, còn thân nhiệt ngoại vi (da và chi) thường thấp hơn và thay đổi theo vị trí, môi trường.",
+    "optionExplanations": {
+      "B": "Thân nhiệt ngoại vi thấp hơn và biến thiên nhiều hơn chứ không cao hơn hay cố định ở $37^\\circ\\text{C}$.",
+      "C": "Người là động vật hằng nhiệt, thân nhiệt trung tâm không hạ theo nhiệt độ phòng $20^\\circ\\text{C}$.",
+      "D": "Mục đích điều nhiệt là giữ nhiệt độ mô sâu ổn định để các phản ứng hóa sinh diễn ra bình thường."
+    }
+  },
+  {
+    "prompt": "Trong bốn nguyên nhân gây sốt/tăng thân nhiệt sau đây, cơ chế nào KHÔNG thuộc phản ứng bảo vệ hoặc thích nghi sinh lý của cơ thể?",
+    "options": [
+      { "key": "A", "text": "Sốt quá cao kéo dài gây mất nước và tăng tiêu hao năng lượng quá mức." },
+      { "key": "B", "text": "Viêm tại chỗ giúp khu trú và loại bỏ tác nhân gây bệnh." },
+      { "key": "C", "text": "Sốt vừa phải hỗ trợ đáp ứng bảo vệ miễn dịch." },
+      { "key": "D", "text": "Giãn mạch da và bay hơi mồ hôi khi trời nóng." }
+    ],
+    "correctKey": "A",
+    "explanation": "Sốt vừa phải có thể hỗ trợ đáp ứng bảo vệ, nhưng khi sốt quá cao hoặc kéo dài thì gây hại do tăng tiêu hao năng lượng và mất nước.",
+    "optionExplanations": {
+      "B": "Viêm có vai trò khu trú, loại bỏ tác nhân và khởi động sửa chữa mô.",
+      "C": "Sốt vừa phải hỗ trợ đáp ứng bảo vệ của cơ thể.",
+      "D": "Giãn mạch và bay hơi mồ hôi là phản xạ điều nhiệt sinh lý chống nóng."
+    }
+  },
+  {
+    "prompt": "Theo nhịp ngày đêm trong giáo trình, hãy điền khung giờ thân nhiệt đạt mức thấp nhất (từ giờ đến giờ) và giờ bắt đầu đạt vùng cao nhất (buổi chiều):",
+    "options": [],
+    "correctKey": null,
+    "inputFields": [
+      { "key": "thap_tu", "label": "Thấp nhất từ (giờ)", "type": "integer", "answer": 3 },
+      { "key": "thap_den", "label": "Thấp nhất đến (giờ)", "type": "integer", "answer": 6 },
+      { "key": "cao_tu", "label": "Cao nhất từ (giờ)", "type": "integer", "answer": 14 }
+    ],
+    "explanation": "Theo sách giáo khoa, thân nhiệt theo nhịp ngày đêm thấp nhất vào khoảng $3\\text{--}6$ giờ sáng và cao nhất vào khoảng $14\\text{--}17$ giờ chiều."
+  },
+  {
+    "prompt": "Điền các giá trị số nguyên theo giáo trình điều nhiệt: cận dưới và cận trên của khoảng điều nhiệt ($^\\circ\\text{C}$), cùng tổng số hình thức thải nhiệt của cơ thể:",
+    "options": [],
+    "correctKey": null,
+    "inputFields": [
+      { "key": "min_c", "label": "Cận dưới (°C)", "type": "integer", "answer": 0 },
+      { "key": "max_c", "label": "Cận trên (°C)", "type": "integer", "answer": 50 },
+      { "key": "hinh_thuc", "label": "Số hình thức thải nhiệt", "type": "integer", "answer": 4 }
+    ],
+    "explanation": "Khoảng điều nhiệt theo sách là $0\\text{--}50^\\circ\\text{C}$ (tùy độ ẩm, gió và điều kiện tiếp xúc), và cơ thể thải nhiệt qua $4$ hình thức: dẫn truyền, đối lưu, bức xạ và bay hơi."
+  }
+]

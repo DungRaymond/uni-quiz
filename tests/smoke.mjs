@@ -31,6 +31,8 @@ try {
   assert.ok(ready, `Production server failed to start: ${logs}`);
   const html = await (await fetch(base)).text();
   assert.ok(html.includes('Bắt đầu luyện'));
+  assert.ok(html.includes('Khối Y – Dược'));
+  assert.ok(html.includes('Khối Đại cương'));
   assert.ok(html.includes('Pháp luật đại cương'));
   const bankResponse = await fetch(base + '/api/quiz/bank');
   assert.equal(bankResponse.status, 200);
@@ -73,6 +75,32 @@ try {
   assert.equal(sampleCachedQuestions(cachedLdHard).length, 40);
   assert.ok(!html.includes(ldHardPayload.questions[0].prompt), 'SSR must not expose Ly Duoc hard questions.');
 
+  const yduocResponse = await fetch(base + '/api/quiz/bank?subject=modul-y-duoc');
+  assert.equal(yduocResponse.status, 200);
+  const yduocPayload = await yduocResponse.json();
+  assert.equal(yduocPayload.questions.length, 300);
+  assert.equal(yduocPayload.answerKeys.length, 300);
+  assert.ok(yduocPayload.questions.every((q) => q.chapterId && q.chapterName));
+  const publicYDuocForms = yduocPayload.questions.filter((q) => q.inputFields);
+  assert.equal(publicYDuocForms.length, 15);
+  assert.ok(publicYDuocForms.every((q) => q.inputFields.every((f) => !('answer' in f))));
+  const cachedYDuoc = validateCache({
+    ...yduocPayload,
+    questions: yduocPayload.questions.map((question) => {
+      const key = yduocPayload.answerKeys.find((item) => item.id === question.id);
+      return {
+        ...question,
+        correctKey: question.inputFields ? null : key?.correctKey,
+        explanation: key?.explanation,
+        ...(question.inputFields ? { inputFields: question.inputFields.map((f) => ({ ...f, answer: key?.fieldAnswers?.[f.key] })) } : {}),
+        ...(key?.optionExplanations ? { optionExplanations: key.optionExplanations } : {}),
+      };
+    }),
+  });
+  assert.equal(cachedYDuoc.questions.filter((q) => q.inputFields && q.inputFields.every((f) => Number.isSafeInteger(f.answer))).length, 15);
+  assert.equal(sampleCachedQuestions(cachedYDuoc).length, 40);
+  assert.ok(!html.includes(yduocPayload.questions[0].prompt), 'SSR must not expose Modul Y Duoc questions.');
+
   assert.equal((await fetch(base + '/api/quiz/bank?subject=invalid')).status, 400);
 
   const mindmapResponse = await fetch(base + '/pldc/mindmap');
@@ -94,8 +122,9 @@ try {
     assert.ok(!code.includes(bank[0].explanation), `Answer bank leaked into client bundle: ${name}`);
     assert.ok(!code.includes(hardPayload.questions[0].prompt), `PLDC hard bank leaked into client bundle: ${name}`);
     assert.ok(!code.includes(ldHardPayload.questions[0].prompt), `Ly Duoc hard bank leaked into client bundle: ${name}`);
+    assert.ok(!code.includes(yduocPayload.questions[0].prompt), `Modul Y Duoc bank leaked into client bundle: ${name}`);
   }
-  for (const question of [...bank, ...cachedLdHard.questions]) {
+  for (const question of [...bank, ...cachedLdHard.questions, ...cachedYDuoc.questions]) {
     const texts = [question.prompt, question.explanation, ...question.options.map((option) => option.text)];
     for (const text of texts) {
       for (const [, formula] of text.matchAll(/\$([^$\n]+)\$/g)) katex.renderToString(formula, { throwOnError: true, trust: false, strict: 'ignore' });

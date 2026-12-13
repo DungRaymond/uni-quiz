@@ -4,7 +4,8 @@ import { readFile } from 'node:fs/promises';
 import { parseQuestions, createSeed, source } from '../scripts/import-questions.mjs';
 import { ABBR_RE, buildPldcHardBank, pldcHardOutputPath } from '../scripts/build-pldc-hard.mjs';
 import { buildLyDuocHardBank, lyDuocHardOutputPath } from '../scripts/build-ly-duoc-hard.mjs';
-import { LY_DUOC_HARD_CHAPTERS, PLDC_HARD_CHAPTERS } from '../lib/subjects.mjs';
+import { buildModulYDuocBank, modulYDuocOutputPath } from '../scripts/build-modul-y-duoc.mjs';
+import { LY_DUOC_HARD_CHAPTERS, MODUL_Y_DUOC_CHAPTERS, PLDC_HARD_CHAPTERS } from '../lib/subjects.mjs';
 import { validateBank, sampleQuestions, publicQuestion, bankVersion, signAttempt, verifyAttempt, signBankVersion, verifyCachedAttempt, gradeQuestions, TOKEN_TTL } from '../lib/quiz-core.mjs';
 
 const markdown = await readFile(source, 'utf8');
@@ -184,6 +185,50 @@ test('Ly Duoc hard bank JSON has 210 tricky intro-level questions (30/chapter), 
   }
   assert.ok(Object.values(keyCounts).every((n) => n >= 35 && n <= 70), `Unbalanced keys: ${JSON.stringify(keyCounts)}`);
   assert.equal(sampleQuestions(ldHardJson).length, 40);
+});
+
+test('Modul Y Duoc bank JSON has 300 valid questions (285 MCQ + 15 integer form) across 6 chapters, balanced keys, valid KaTeX and non-spoiler explanations', async () => {
+  const yduocJson = JSON.parse(await readFile(modulYDuocOutputPath, 'utf8'));
+  assert.equal(yduocJson.length, 300);
+  assert.equal(validateBank(yduocJson), yduocJson);
+  assert.deepEqual(yduocJson, await buildModulYDuocBank());
+
+  const expectedCounts = [40, 50, 50, 50, 60, 50];
+  MODUL_Y_DUOC_CHAPTERS.forEach((chapter, idx) => {
+    const count = yduocJson.filter((q) => q.chapterId === chapter.id).length;
+    assert.equal(count, expectedCounts[idx], `Expected ${expectedCounts[idx]} questions for ${chapter.id}, got ${count}`);
+  });
+
+  const formQuestions = yduocJson.filter((q) => Boolean(q.inputFields));
+  const choiceQuestions = yduocJson.filter((q) => !q.inputFields);
+  assert.equal(formQuestions.length, 15);
+  assert.equal(choiceQuestions.length, 285);
+
+  for (const fq of formQuestions) {
+    assert.equal(fq.options.length, 0);
+    assert.equal(fq.correctKey, null);
+    assert.equal(fq.optionExplanations, undefined);
+    assert.ok(fq.explanation.length >= 35);
+    assert.ok(fq.inputFields.length >= 2 && fq.inputFields.length <= 3);
+    assert.ok(fq.inputFields.every((f) => Number.isSafeInteger(f.answer)));
+  }
+
+  const keyCounts = { A: 0, B: 0, C: 0, D: 0 };
+  for (const q of choiceQuestions) {
+    keyCounts[q.correctKey]++;
+    assert.equal(q.options.length, 4);
+    assert.ok(q.explanation.length >= 35);
+    assert.ok(q.optionExplanations);
+    for (const opt of q.options) {
+      if (opt.key !== q.correctKey) {
+        const wrongExp = q.optionExplanations[opt.key];
+        assert.ok(wrongExp && wrongExp.length >= 25, `Missing wrong explanation for ${q.id}.${opt.key}`);
+        assert.equal(/đáp án đúng là|phương án đúng là|chọn đáp án [A-E]/i.test(wrongExp), false);
+      }
+    }
+  }
+  assert.ok(Object.values(keyCounts).every((n) => n >= 50 && n <= 95), `Unbalanced keys: ${JSON.stringify(keyCounts)}`);
+  assert.equal(sampleQuestions(yduocJson).length, 40);
 });
 
 test('curated PLDC chat seed has 244 valid questions with zero legal abbreviations', async () => {

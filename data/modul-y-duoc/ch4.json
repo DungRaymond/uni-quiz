@@ -1,0 +1,785 @@
+[
+  {
+    "prompt": "Ba nhóm chất dinh dưỡng chính cung cấp năng lượng cho cơ thể gồm:",
+    "options": [
+      { "key": "A", "text": "Glucid, lipid và protid." },
+      { "key": "B", "text": "Vitamin, muối khoáng và nước." },
+      { "key": "C", "text": "Albumin, fibrinogen và globulin." },
+      { "key": "D", "text": "Sắt, acid folic và vitamin B12." }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo bài chuyển hóa, ba chất cung cấp năng lượng cho cơ thể là glucid, lipid và protid.",
+    "optionExplanations": {
+      "B": "Vitamin, chất khoáng và nước rất cần thiết cho sự sống nhưng không cung cấp năng lượng trực tiếp.",
+      "C": "Đây là các protein huyết tương thực hiện chức năng vận chuyển, đông máu và miễn dịch, không phải ba nhóm chất dinh dưỡng sinh năng lượng.",
+      "D": "Sắt, acid folic và B12 là nguyên liệu tạo máu, không phải nhóm chất sinh năng lượng chính."
+    }
+  },
+  {
+    "prompt": "Trong khẩu phần ăn thông thường theo sách giáo khoa, chất nào chiếm tỷ lệ cung cấp năng lượng cao nhất và khoảng bao nhiêu phần trăm?",
+    "options": [
+      { "key": "A", "text": "Glucid, chiếm khoảng $70\\%$." },
+      { "key": "B", "text": "Lipid, chiếm khoảng $70\\%$." },
+      { "key": "C", "text": "Protid, chiếm khoảng $50\\%$." },
+      { "key": "D", "text": "Glucid, chiếm khoảng $30\\%$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo sách giáo khoa, glucid chiếm tỷ lệ năng lượng cao nhất trong khẩu phần ăn, khoảng $70\\%$.",
+    "optionExplanations": {
+      "B": "Lipid không chiếm tới $70\\%$ năng lượng khẩu phần chuẩn theo sách.",
+      "C": "Protid chủ yếu cung cấp acid amin tạo hình và chỉ đóng góp phần nhỏ năng lượng hơn glucid rất nhiều.",
+      "D": "$30\\%$ là trị số SDA của protid, không phải tỷ lệ năng lượng khẩu phần của glucid."
+    }
+  },
+  {
+    "prompt": "Dạng vận chuyển chủ yếu trong máu và dạng dự trữ chủ yếu của glucid trong cơ thể lần lượt là:",
+    "options": [
+      { "key": "A", "text": "Vận chuyển dưới dạng glucose trong máu; dự trữ dưới dạng glycogen ở gan và cơ." },
+      { "key": "B", "text": "Vận chuyển dưới dạng glycogen trong máu; dự trữ dưới dạng triglycerid ở gan." },
+      { "key": "C", "text": "Vận chuyển dưới dạng saccharose trong máu; dự trữ dưới dạng tinh bột ở mô mỡ." },
+      { "key": "D", "text": "Vận chuyển dưới dạng acid béo tự do; dự trữ dưới dạng albumin ở huyết tương." }
+    ],
+    "correctKey": "A",
+    "explanation": "Glucid lưu hành và vận chuyển trong máu chủ yếu dưới dạng glucose, còn khi dư thừa được dự trữ dưới dạng glycogen tại gan và cơ.",
+    "optionExplanations": {
+      "B": "Glycogen là dạng dự trữ trong tế bào gan và cơ, không phải dạng vận chuyển chủ yếu trong máu.",
+      "C": "Saccharose và tinh bột là carbohydrate thực vật, không phải dạng vận chuyển và dự trữ nội sinh của người.",
+      "D": "Acid béo và albumin không phải dạng vận chuyển và dự trữ của glucid."
+    }
+  },
+  {
+    "prompt": "Cơ chế bệnh sinh cốt lõi gây tăng glucose máu trong bệnh đái tháo đường là:",
+    "options": [
+      { "key": "A", "text": "Do giảm tiết insulin, giảm tác dụng insulin hoặc cả hai." },
+      { "key": "B", "text": "Do tăng tiết quá mức insulin làm gan phân giải hết glycogen." },
+      { "key": "C", "text": "Do thận tăng tái hấp thu glucose và giảm tiết glucagon tuyệt đối." },
+      { "key": "D", "text": "Do khẩu phần ăn hoàn toàn không có protid và lipid." }
+    ],
+    "correctKey": "A",
+    "explanation": "Đái tháo đường là nhóm bệnh tăng glucose máu mạn tính do tụy giảm tiết insulin, mô đích giảm đáp ứng (giảm tác dụng) với insulin hoặc phối hợp cả hai cơ chế.",
+    "optionExplanations": {
+      "B": "Insulin làm hạ đường huyết bằng cách đưa glucose vào tế bào; tăng tiết insulin sẽ gây hạ đường huyết chứ không gây đái tháo đường.",
+      "C": "Bệnh đái tháo đường không xuất phát từ việc giảm tiết glucagon tuyệt đối.",
+      "D": "Đái tháo đường liên quan rối loạn tiết/tác dụng insulin, không phải do thiếu protid và lipid."
+    }
+  },
+  {
+    "prompt": "Bốn biểu hiện lâm sàng kinh điển của bệnh đái tháo đường là:",
+    "options": [
+      { "key": "A", "text": "Ăn nhiều, uống nhiều, tiểu nhiều và gầy sút." },
+      { "key": "B", "text": "Sưng, nóng, đỏ và đau." },
+      { "key": "C", "text": "Sốt cao, rét run, vã mồ hôi và co giật." },
+      { "key": "D", "text": "Chán ăn, tiểu ít, tăng cân nhanh và phù toàn thân." }
+    ],
+    "correctKey": "A",
+    "explanation": "Bốn triệu chứng kinh điển của đái tháo đường gồm: ăn nhiều, uống nhiều, tiểu nhiều và gầy sút.",
+    "optionExplanations": {
+      "B": "Sưng, nóng, đỏ, đau là bốn dấu hiệu kinh điển của phản ứng viêm.",
+      "C": "Đây là triệu chứng của hội chứng sốt cao, không phải bốn biểu hiện kinh điển của đái tháo đường.",
+      "D": "Đái tháo đường kinh điển gây tiểu nhiều, khát uống nhiều và gầy sút chứ không phải tiểu ít và tăng cân."
+    }
+  },
+  {
+    "prompt": "Các biến chứng mạn tính thường gặp của bệnh đái tháo đường được nêu trong đề cương gồm:",
+    "options": [
+      { "key": "A", "text": "Bệnh võng mạc, bệnh thận, bệnh thần kinh, loét bàn chân và bệnh mạch máu." },
+      { "key": "B", "text": "Suy giáp bẩm sinh, thiếu men G6PD và tan máu cấp." },
+      { "key": "C", "text": "Viêm da tiếp xúc dị ứng, mày đay cấp và sốc phản vệ." },
+      { "key": "D", "text": "Hội chứng tăng thông khí cấp và giảm thân nhiệt ngoại vi." }
+    ],
+    "correctKey": "A",
+    "explanation": "Đái tháo đường kéo dài gây tổn thương mạch máu nhỏ và lớn dẫn đến các biến chứng mạn: bệnh võng mạc, bệnh thận, bệnh thần kinh, loét bàn chân và bệnh mạch máu.",
+    "optionExplanations": {
+      "B": "Đây là các bệnh lý nội tiết hoặc huyết học khác, không phải nhóm biến chứng mạn thường gặp của đái tháo đường.",
+      "C": "Mày đay, sốc phản vệ và viêm da tiếp xúc thuộc nhóm bệnh quá mẫn miễn dịch.",
+      "D": "Tăng thông khí hay hạ thân nhiệt ngoại vi không phải bộ biến chứng mạn của đái tháo đường."
+    }
+  },
+  {
+    "prompt": "Theo tiêu chuẩn ADA 2026 ở người không mang thai, ngưỡng glucose huyết tương lúc đói (nhịn ít nhất $8$ giờ) để chẩn đoán đái tháo đường là:",
+    "options": [
+      { "key": "A", "text": "$\\ge 7{,}0\\text{ mmol/L}$." },
+      { "key": "B", "text": "$\\ge 6{,}5\\text{ mmol/L}$." },
+      { "key": "C", "text": "$\\ge 11{,}1\\text{ mmol/L}$." },
+      { "key": "D", "text": "$\\ge 5{,}6\\text{ mmol/L}$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo ADA 2026, ngưỡng chẩn đoán đái tháo đường bằng glucose huyết tương lúc đói (nhịn ăn ít nhất $8$ giờ) là $\\ge 7{,}0\\text{ mmol/L}$.",
+    "optionExplanations": {
+      "B": "$6{,}5$ là ngưỡng phần trăm ($\\ge 6{,}5\\%$) của xét nghiệm HbA1c chuẩn hóa, không phải ngưỡng mmol/L của đường huyết đói.",
+      "C": "$\\ge 11{,}1\\text{ mmol/L}$ là ngưỡng của nghiệm pháp dung nạp glucose $2$ giờ hoặc glucose huyết tương bất kỳ kèm triệu chứng điển hình.",
+      "D": "$5{,}6\\text{ mmol/L}$ chưa đạt ngưỡng chẩn đoán đái tháo đường ($\\ge 7{,}0\\text{ mmol/L}$)."
+    }
+  },
+  {
+    "prompt": "Theo tiêu chuẩn ADA 2026 ở người không mang thai, ngưỡng chẩn đoán đái tháo đường đối với xét nghiệm glucose huyết tương $2$ giờ sau uống $75\\text{ g}$ glucose là:",
+    "options": [
+      { "key": "A", "text": "$\\ge 11{,}1\\text{ mmol/L}$." },
+      { "key": "B", "text": "$\\ge 7{,}0\\text{ mmol/L}$." },
+      { "key": "C", "text": "$\\ge 6{,}5\\text{ mmol/L}$." },
+      { "key": "D", "text": "$\\ge 8{,}5\\text{ mmol/L}$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Ngưỡng glucose huyết tương $2$ giờ sau uống $75\\text{ g}$ glucose để chẩn đoán đái tháo đường theo ADA 2026 là $\\ge 11{,}1\\text{ mmol/L}$.",
+    "optionExplanations": {
+      "B": "$\\ge 7{,}0\\text{ mmol/L}$ là ngưỡng áp dụng cho glucose huyết tương lúc đói.",
+      "C": "$6{,}5\\%$ là ngưỡng của xét nghiệm HbA1c chuẩn hóa.",
+      "D": "$8{,}5\\text{ mmol/L}$ không phải ngưỡng chẩn đoán đái tháo đường sau $2$ giờ nghiệm pháp dung nạp glucose."
+    }
+  },
+  {
+    "prompt": "Theo ADA 2026, giá trị HbA1c chuẩn hóa đạt ngưỡng chẩn đoán đái tháo đường ở người không mang thai khi:",
+    "options": [
+      { "key": "A", "text": "$\\ge 6{,}5\\%$." },
+      { "key": "B", "text": "$\\ge 7{,}0\\%$." },
+      { "key": "C", "text": "$\\ge 11{,}1\\%$." },
+      { "key": "D", "text": "$\\ge 5{,}7\\%$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo bảng ngưỡng chẩn đoán ADA 2026, HbA1c chuẩn hóa đạt ngưỡng chẩn đoán đái tháo đường khi $\\ge 6{,}5\\%$.",
+    "optionExplanations": {
+      "B": "$7{,}0\\text{ mmol/L}$ là ngưỡng của glucose huyết tương lúc đói, không phải phần trăm HbA1c.",
+      "C": "$11{,}1\\text{ mmol/L}$ là ngưỡng đường huyết $2$ giờ sau uống $75\\text{ g}$ glucose hoặc đường huyết bất kỳ.",
+      "D": "Mức $5{,}7\\%$ chưa đạt ngưỡng chẩn đoán đái tháo đường ($\\ge 6{,}5\\%$)."
+    }
+  },
+  {
+    "prompt": "Một bệnh nhân nam không có triệu chứng điển hình đi khám sức khỏe, làm xét nghiệm lần đầu có glucose huyết tương lúc đói (nhịn $10$ giờ) là $7{,}4\\text{ mmol/L}$. Theo hướng dẫn ADA 2026, bước xử trí đúng để xác nhận chẩn đoán là:",
+    "options": [
+      { "key": "A", "text": "Cần có thêm một kết quả đạt ngưỡng nữa (hai kết quả đạt ngưỡng) vì tăng đường huyết chưa rõ ràng." },
+      { "key": "B", "text": "Chẩn đoán xác định ngay chỉ với một lần đo vì đã vượt $7{,}0\\text{ mmol/L}$." },
+      { "key": "C", "text": "Loại trừ hoàn toàn đái tháo đường vì glucose lúc đói chưa đạt $11{,}1\\text{ mmol/L}$." },
+      { "key": "D", "text": "Chỉ được chẩn đoán nếu bệnh nhân có thêm triệu chứng sốt và phù mô kẽ." }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo quy tắc ADA 2026, khi tăng đường huyết chưa rõ ràng (không có triệu chứng điển hình hoặc cơn tăng đường huyết cấp), cần hai kết quả đạt ngưỡng để xác nhận chẩn đoán.",
+    "optionExplanations": {
+      "B": "Một kết quả đơn độc chỉ đủ chẩn đoán ngay khi có glucose huyết tương bất kỳ $\\ge 11{,}1\\text{ mmol/L}$ kèm triệu chứng điển hình hoặc cơn tăng đường huyết cấp.",
+      "C": "Ngưỡng glucose lúc đói là $\\ge 7{,}0\\text{ mmol/L}$ chứ không phải $11{,}1\\text{ mmol/L}$.",
+      "D": "Sốt và phù mô kẽ không phải tiêu chuẩn chẩn đoán đái tháo đường."
+    }
+  },
+  {
+    "prompt": "Trường hợp nào sau đây đủ tiêu chuẩn chẩn đoán đái tháo đường ngay theo ADA 2026 mà không cần chờ xét nghiệm lặp lại lần hai?",
+    "options": [
+      { "key": "A", "text": "Người gầy sút, tiểu nhiều, khát nhiều có glucose huyết tương bất kỳ là $12{,}8\\text{ mmol/L}$." },
+      { "key": "B", "text": "Người hoàn toàn không triệu chứng có HbA1c một lần đo là $6{,}6\\%$." },
+      { "key": "C", "text": "Người không triệu chứng có glucose huyết tương đói một lần đo là $7{,}2\\text{ mmol/L}$." },
+      { "key": "D", "text": "Người uống nhiều, tiểu nhiều có glucose huyết tương bất kỳ là $9{,}5\\text{ mmol/L}$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Glucose huyết tương bất kỳ $\\ge 11{,}1\\text{ mmol/L}$ kèm triệu chứng kinh điển (ăn nhiều, uống nhiều, tiểu nhiều, gầy sút) hoặc cơn tăng đường huyết cấp đủ để chẩn đoán xác định.",
+    "optionExplanations": {
+      "B": "Khi không có triệu chứng tăng đường huyết rõ ràng, cần hai kết quả đạt ngưỡng để xác nhận.",
+      "C": "Một lần đường huyết đói $\\ge 7{,}0\\text{ mmol/L}$ ở người không triệu chứng cần thêm kết quả thứ hai xác nhận.",
+      "D": "Giá trị $9{,}5\\text{ mmol/L}$ chưa đạt ngưỡng $\\ge 11{,}1\\text{ mmol/L}$ đối với glucose bất kỳ."
+    }
+  },
+  {
+    "prompt": "Trong cơ thể người, lipid được dự trữ chủ yếu dưới dạng nào và ở đâu?",
+    "options": [
+      { "key": "A", "text": "Dưới dạng triglycerid trong mô mỡ." },
+      { "key": "B", "text": "Dưới dạng glycogen trong hồng cầu." },
+      { "key": "C", "text": "Dưới dạng cholesterol tự do trong dịch não tủy." },
+      { "key": "D", "text": "Dưới dạng albumin trong huyết tương." }
+    ],
+    "correctKey": "A",
+    "explanation": "Lipid được dự trữ chủ yếu dưới dạng triglycerid tập trung trong các tế bào của mô mỡ.",
+    "optionExplanations": {
+      "B": "Glycogen là dạng dự trữ của glucid ở gan và cơ, không phải lipid và hồng cầu không dự trữ glycogen kiểu này.",
+      "C": "Dịch não tủy có chức năng đệm bảo vệ não, không phải kho dự trữ lipid chính.",
+      "D": "Albumin là protein huyết tương tạo áp suất keo, không phải dạng dự trữ lipid."
+    }
+  },
+  {
+    "prompt": "Ba nhóm tiêu hao năng lượng lớn của cơ thể theo giáo trình là:",
+    "options": [
+      { "key": "A", "text": "Duy trì cơ thể, phát triển cơ thể và sinh sản." },
+      { "key": "B", "text": "Đồng hóa, dị hóa và phản xạ tủy." },
+      { "key": "C", "text": "Chuyển hóa cơ sở, dẫn truyền thần kinh và thực bào." },
+      { "key": "D", "text": "Hô hấp ngoài, lọc cầu thận và đông máu." }
+    ],
+    "correctKey": "A",
+    "explanation": "Năng lượng tiêu hao của cơ thể được chia thành ba nhóm chính: duy trì cơ thể, phát triển cơ thể và sinh sản.",
+    "optionExplanations": {
+      "B": "Đồng hóa và dị hóa là hai mặt của chuyển hóa vật chất, không phải phân loại ba nhóm tiêu hao năng lượng.",
+      "C": "Chuyển hóa cơ sở chỉ là một khoản thuộc nhóm duy trì cơ thể.",
+      "D": "Đây là các chức năng sinh lý cơ quan riêng lẻ, không phải ba nhóm tiêu hao năng lượng tổng quát."
+    }
+  },
+  {
+    "prompt": "Trong ba nhóm tiêu hao năng lượng của cơ thể, nhóm nào tiêu hao nhiều năng lượng nhất?",
+    "options": [
+      { "key": "A", "text": "Duy trì cơ thể." },
+      { "key": "B", "text": "Phát triển cơ thể." },
+      { "key": "C", "text": "Sinh sản." },
+      { "key": "D", "text": "Cả ba nhóm tiêu hao bằng nhau tuyệt đối." }
+    ],
+    "correctKey": "A",
+    "explanation": "Trong ba nhóm tiêu hao năng lượng (duy trì cơ thể, phát triển cơ thể, sinh sản), nhóm duy trì cơ thể chiếm tỷ trọng tiêu hao nhiều nhất.",
+    "optionExplanations": {
+      "B": "Phát triển cơ thể chỉ chiếm một phần trong giai đoạn tăng trưởng, không nhiều bằng duy trì cơ thể.",
+      "C": "Sinh sản không tiêu hao nhiều năng lượng nhất so với duy trì cơ thể hằng ngày.",
+      "D": "Nhóm duy trì cơ thể vượt trội so với hai nhóm còn lại."
+    }
+  },
+  {
+    "prompt": "Trong nhóm tiêu hao năng lượng cho \"duy trì cơ thể\", khoản nào tiêu hao nhiều nhất và các khoản còn lại gồm những gì?",
+    "options": [
+      { "key": "A", "text": "Chuyển hóa cơ sở tiêu hao nhiều nhất; các khoản còn lại gồm vận cơ, điều nhiệt và tiêu hóa." },
+      { "key": "B", "text": "Tiêu hóa tiêu hao nhiều nhất; các khoản còn lại gồm sinh sản và phát triển." },
+      { "key": "C", "text": "Điều nhiệt tiêu hao nhiều nhất; các khoản còn lại gồm lọc máu và tạo hồng cầu." },
+      { "key": "D", "text": "Vận cơ tiêu hao ít nhất; các khoản còn lại chỉ gồm hô hấp và tuần hoàn." }
+    ],
+    "correctKey": "A",
+    "explanation": "Trong nhóm duy trì cơ thể, chuyển hóa cơ sở (CHCS) tiêu hao nhiều nhất; các khoản còn lại gồm vận cơ, điều nhiệt và tiêu hóa (SDA).",
+    "optionExplanations": {
+      "B": "Sinh sản và phát triển là hai nhóm riêng biệt bên ngoài nhóm duy trì cơ thể, còn tiêu hóa không tiêu hao nhiều nhất.",
+      "C": "Chuyển hóa cơ sở mới là khoản tiêu hao lớn nhất trong nhóm duy trì cơ thể.",
+      "D": "Các khoản còn lại của nhóm duy trì cơ thể theo giáo trình là vận cơ, điều nhiệt và tiêu hóa."
+    }
+  },
+  {
+    "prompt": "Chuyển hóa cơ sở (CHCS) được định nghĩa chính xác là:",
+    "options": [
+      { "key": "A", "text": "Mức tiêu hao năng lượng tối thiểu để duy trì các chức năng sống như hô hấp, tuần hoàn và hoạt động tế bào khi cơ thể ở điều kiện cơ sở." },
+      { "key": "B", "text": "Tổng năng lượng tiêu hao khi cơ thể vận động thể lực tối đa trong môi trường lạnh." },
+      { "key": "C", "text": "Phần năng lượng tăng thêm ngay sau khi ăn một bữa ăn giàu protid." },
+      { "key": "D", "text": "Năng lượng dùng riêng cho quá trình co cơ vân khi rét run." }
+    ],
+    "correctKey": "A",
+    "explanation": "CHCS là mức tiêu hao năng lượng tối thiểu cần thiết để duy trì các chức năng sống thiết yếu (hô hấp, tuần hoàn, hoạt động tế bào) ở trạng thái cơ sở.",
+    "optionExplanations": {
+      "B": "Vận động tối đa và môi trường lạnh làm tăng vận cơ và điều nhiệt, vi phạm điều kiện cơ sở.",
+      "C": "Năng lượng tăng thêm sau bữa ăn là tác dụng làm tăng chuyển hóa sau ăn (SDA).",
+      "D": "Run cơ là cơ chế sinh nhiệt chống lạnh hoặc sốt tăng, không phải chuyển hóa cơ sở."
+    }
+  },
+  {
+    "prompt": "Ba điều kiện cơ sở bắt buộc khi đo chuyển hóa cơ sở (CHCS) là:",
+    "options": [
+      { "key": "A", "text": "Không vận cơ, không tiêu hóa và không phải tăng điều nhiệt." },
+      { "key": "B", "text": "Đang ngủ sâu, vừa ăn no và ở trong phòng lạnh $10^\\circ\\text{C}$." },
+      { "key": "C", "text": "Đang đi bộ nhẹ, nhịn đói $24$ giờ và đang sốt nhẹ." },
+      { "key": "D", "text": "Đang làm việc trí óc căng thẳng, không tiêu hóa và không vận cơ." }
+    ],
+    "correctKey": "A",
+    "explanation": "Ba điều kiện cơ sở gồm: (1) không vận cơ (nằm nghỉ, thư giãn, tỉnh táo, không làm việc trí óc), (2) không tiêu hóa (đo lúc đói), (3) không phải tăng điều nhiệt (nhiệt độ môi trường dễ chịu).",
+    "optionExplanations": {
+      "B": "Vừa ăn no vi phạm điều kiện không tiêu hóa, phòng lạnh $10^\\circ\\text{C}$ bắt cơ thể tăng điều nhiệt, và khi đo người bệnh cần tỉnh táo chứ không ngủ sâu.",
+      "C": "Đi bộ làm tăng vận cơ và sốt làm tăng CHCS bệnh lý.",
+      "D": "Điều kiện không vận cơ yêu cầu người được đo thư giãn và không làm việc trí óc."
+    }
+  },
+  {
+    "prompt": "Một kỹ thuật viên đo chuyển hóa cơ sở cho người tình nguyện vừa ăn bữa sáng giàu đạm cách đó $1$ giờ trong phòng $16^\\circ\\text{C}$. Kết quả đo sẽ sai lệch vì vi phạm các điều kiện cơ sở nào?",
+    "options": [
+      { "key": "A", "text": "Vi phạm cả điều kiện không tiêu hóa (do SDA sau ăn) lẫn điều kiện không phải tăng điều nhiệt (phòng lạnh)." },
+      { "key": "B", "text": "Chỉ vi phạm điều kiện không vận cơ vì người này đang thức." },
+      { "key": "C", "text": "Không vi phạm điều kiện nào vì $1$ giờ sau ăn là đã hoàn toàn đói." },
+      { "key": "D", "text": "Chỉ vi phạm điều kiện tuổi và giới tính." }
+    ],
+    "correctKey": "A",
+    "explanation": "Sau ăn $1$ giờ tác dụng làm tăng chuyển hóa sau bữa ăn (SDA) vẫn còn mạnh (nhất là bữa giàu protid), đồng thời phòng $16^\\circ\\text{C}$ buộc cơ thể tăng sinh nhiệt chống lạnh.",
+    "optionExplanations": {
+      "B": "Người đo CHCS cần tỉnh táo thư giãn, nên thức không phải là vi phạm; vi phạm nằm ở bữa ăn và nhiệt độ phòng.",
+      "C": "Tác dụng SDA của bữa ăn, đặc biệt giàu protid, chưa qua hết chỉ sau $1$ giờ.",
+      "D": "Tuổi và giới là yếu tố ảnh hưởng tự nhiên tới trị số CHCS, không phải điều kiện kỹ thuật khi đo."
+    }
+  },
+  {
+    "prompt": "Về ảnh hưởng của tuổi và giới tính lên chuyển hóa cơ sở (CHCS):",
+    "options": [
+      { "key": "A", "text": "CHCS giảm khi tuổi tăng và thấp hơn ở nữ so với nam cùng độ tuổi." },
+      { "key": "B", "text": "CHCS tăng dần theo tuổi và cao hơn ở nữ so với nam cùng độ tuổi." },
+      { "key": "C", "text": "CHCS không đổi từ lúc mới sinh đến khi về già." },
+      { "key": "D", "text": "CHCS chỉ phụ thuộc giới tính ở trẻ sơ sinh, người lớn thì bằng nhau." }
+    ],
+    "correctKey": "A",
+    "explanation": "CHCS thường giảm dần khi tuổi càng cao, và ở cùng độ tuổi thì CHCS của nữ giới thấp hơn nam giới.",
+    "optionExplanations": {
+      "B": "Xu hướng đúng là giảm theo tuổi và nữ thấp hơn nam chứ không phải ngược lại.",
+      "C": "Tuổi tác là một trong những yếu tố ảnh hưởng rõ rệt nhất đến CHCS.",
+      "D": "Sự khác biệt CHCS giữa nam và nữ vẫn duy trì ở người trưởng thành cùng độ tuổi."
+    }
+  },
+  {
+    "prompt": "Trong các trạng thái sinh lý sau, trạng thái nào làm GIẢM chuyển hóa cơ sở?",
+    "options": [
+      { "key": "A", "text": "Khi ngủ." },
+      { "key": "B", "text": "Khi mang thai." },
+      { "key": "C", "text": "Ở nửa sau chu kỳ kinh nguyệt." },
+      { "key": "D", "text": "Trong giai đoạn sốt tăng $39^\\circ\\text{C}$." }
+    ],
+    "correctKey": "A",
+    "explanation": "CHCS thay đổi theo nhịp ngày đêm và giảm khi ngủ; ngược lại, CHCS tăng khi mang thai và ở nửa sau chu kỳ kinh nguyệt.",
+    "optionExplanations": {
+      "B": "Mang thai làm tăng chuyển hóa cơ sở.",
+      "C": "Nửa sau chu kỳ kinh nguyệt làm tăng nhẹ chuyển hóa cơ sở.",
+      "D": "Sốt là yếu tố bệnh lý làm tăng mạnh chuyển hóa cơ sở."
+    }
+  },
+  {
+    "prompt": "Nhóm bệnh lý nào sau đây làm TĂNG chuyển hóa cơ sở và nhóm nào làm GIẢM chuyển hóa cơ sở?",
+    "options": [
+      { "key": "A", "text": "Tăng khi cường giáp hoặc sốt; giảm khi suy giáp hoặc suy dinh dưỡng protein–năng lượng." },
+      { "key": "B", "text": "Tăng khi suy giáp hoặc suy dinh dưỡng; giảm khi cường giáp hoặc sốt." },
+      { "key": "C", "text": "Tăng khi suy thận mạn; giảm khi mang thai." },
+      { "key": "D", "text": "Tăng khi ngủ sâu; giảm khi sốt cao kéo dài." }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo giáo trình, CHCS tăng trong cường giáp hoặc sốt, và giảm trong suy giáp hoặc suy dinh dưỡng protein–năng lượng.",
+    "optionExplanations": {
+      "B": "Phương án này đảo ngược hoàn toàn ảnh hưởng của cường giáp/sốt và suy giáp/suy dinh dưỡng.",
+      "C": "Mang thai làm tăng CHCS chứ không làm giảm.",
+      "D": "Ngủ làm giảm CHCS, còn sốt làm tăng CHCS."
+    }
+  },
+  {
+    "prompt": "Theo giáo trình, khi thân nhiệt tăng thêm $1^\\circ\\text{C}$ (trong sốt), chuyển hóa cơ sở (CHCS) tăng trung bình bao nhiêu phần trăm?",
+    "options": [
+      { "key": "A", "text": "Tăng trung bình $10\\%$." },
+      { "key": "B", "text": "Tăng trung bình $1\\%$." },
+      { "key": "C", "text": "Tăng trung bình $30\\%$." },
+      { "key": "D", "text": "Không đổi ($0\\%$)." }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo giáo trình, thân nhiệt tăng $1^\\circ\\text{C}$ thì CHCS tăng trung bình $10\\%$.",
+    "optionExplanations": {
+      "B": "Mức $1\\%$ là quá thấp so với quy luật $+10\\%$ mỗi $1^\\circ\\text{C}$ trong giáo trình.",
+      "C": "$30\\%$ là giá trị SDA của protid, không phải mức tăng CHCS trên mỗi $1^\\circ\\text{C}$ thân nhiệt.",
+      "D": "Tăng thân nhiệt làm tăng tốc độ phản ứng chuyển hóa nên CHCS tăng rõ rệt."
+    }
+  },
+  {
+    "prompt": "Một bệnh nhân có CHCS bình thường là $1\\,500\\text{ kcal/ngày}$ ở $37^\\circ\\text{C}$. Nếu bệnh nhân sốt lên $39^\\circ\\text{C}$, ước tính theo giáo trình mức CHCS lúc này vào khoảng:",
+    "options": [
+      { "key": "A", "text": "$1\\,800\\text{ kcal/ngày}$." },
+      { "key": "B", "text": "$1\\,530\\text{ kcal/ngày}$." },
+      { "key": "C", "text": "$1\\,650\\text{ kcal/ngày}$." },
+      { "key": "D", "text": "$1\\,200\\text{ kcal/ngày}$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Thân nhiệt tăng $39 - 37 = 2^\\circ\\text{C}$, mỗi $1^\\circ\\text{C}$ làm CHCS tăng trung bình $10\\%$, nên tăng $20\\%$: $1\\,500 \\times 1{,}2 = 1\\,800\\text{ kcal/ngày}$.",
+    "optionExplanations": {
+      "B": "$1\\,530\\text{ kcal/ngày}$ tương ứng mức tăng chỉ $2\\%$ ($1\\%$ mỗi độ), sai với mốc $10\\%$/độ.",
+      "C": "$1\\,650\\text{ kcal/ngày}$ chỉ mới tăng $10\\%$ (ứng với tăng $1^\\circ\\text{C}$ chứ không phải $2^\\circ\\text{C}$).",
+      "D": "Sốt làm tăng CHCS chứ không làm giảm xuống $1\\,200\\text{ kcal/ngày}$."
+    }
+  },
+  {
+    "prompt": "Tác dụng động lực đặc hiệu của thức ăn (SDA) là:",
+    "options": [
+      { "key": "A", "text": "Mức tăng tiêu hao năng lượng sau ăn so với trước ăn." },
+      { "key": "B", "text": "Mức giảm thân nhiệt trung tâm ngay sau khi uống nước ấm." },
+      { "key": "C", "text": "Tổng năng lượng dự trữ trong mô mỡ dưới dạng triglycerid." },
+      { "key": "D", "text": "Năng lượng tối thiểu duy trì nhịp tim khi đang ngủ say." }
+    ],
+    "correctKey": "A",
+    "explanation": "SDA là mức tăng tiêu hao năng lượng của cơ thể sau khi ăn so với mức trước khi ăn (do quá trình tiêu hóa, hấp thu và chuyển hóa chất dinh dưỡng).",
+    "optionExplanations": {
+      "B": "SDA phản ánh tăng tiêu hao năng lượng sau ăn, không phải giảm thân nhiệt.",
+      "C": "Triglycerid mô mỡ là năng lượng dự trữ, không phải định nghĩa của SDA.",
+      "D": "Năng lượng tối thiểu ở trạng thái cơ sở là CHCS, không phải SDA."
+    }
+  },
+  {
+    "prompt": "Theo cách tính và trị số trong giáo trình (tr. 80), giá trị SDA của protid, lipid, glucid và bữa ăn hỗn hợp lần lượt là:",
+    "options": [
+      { "key": "A", "text": "Protid $30\\%$, lipid $14\\%$, glucid $6\\%$, bữa ăn hỗn hợp $10\\%$." },
+      { "key": "B", "text": "Protid $6\\%$, lipid $14\\%$, glucid $30\\%$, bữa ăn hỗn hợp $10\\%$." },
+      { "key": "C", "text": "Protid $14\\%$, lipid $30\\%$, glucid $10\\%$, bữa ăn hỗn hợp $6\\%$." },
+      { "key": "D", "text": "Protid $70\\%$, lipid $20\\%$, glucid $10\\%$, bữa ăn hỗn hợp $15\\%$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo giáo trình, trị số SDA cao nhất ở protid ($30\\%$), tiếp theo là lipid ($14\\%$), thấp nhất ở glucid ($6\\%$), còn bữa ăn hỗn hợp trung bình là $10\\%$.",
+    "optionExplanations": {
+      "B": "Phương án này đảo ngược trị số SDA của protid ($30\\%$) và glucid ($6\\%$).",
+      "C": "Các con số $14\\%$, $30\\%$, $10\\%$, $6\\%$ bị gán sai nhóm chất.",
+      "D": "$70\\%$ là tỷ lệ năng lượng của glucid trong khẩu phần, không phải trị số SDA của protid."
+    }
+  },
+  {
+    "prompt": "Trong điều hòa chuyển hóa năng lượng ở mức tế bào, phân tử nào đóng vai trò điều hòa ngược trực tiếp đối với tốc độ tạo ATP?",
+    "options": [
+      { "key": "A", "text": "ADP (ADP tăng $\\rightarrow$ tăng tạo ATP; ADP giảm $\\rightarrow$ giảm tạo ATP)." },
+      { "key": "B", "text": "Glycogen (glycogen tăng $\\rightarrow$ ngừng tạo ATP hoàn toàn)." },
+      { "key": "C", "text": "Albumin (albumin tăng $\\rightarrow$ tăng tạo ATP trong ty thể)." },
+      { "key": "D", "text": "Insulin (insulin trực tiếp thay thế ADP trong chuỗi hô hấp tế bào)." }
+    ],
+    "correctKey": "A",
+    "explanation": "Ở mức tế bào, ADP điều hòa chuyển hóa năng lượng theo cơ chế điều hòa ngược: khi tế bào tiêu thụ ATP tạo nhiều ADP, ADP tăng kích thích tăng tổng hợp ATP; khi ADP giảm thì giảm tạo ATP.",
+    "optionExplanations": {
+      "B": "Glycogen là chất dự trữ glucose, không đóng vai trò tín hiệu điều hòa ngược trực tiếp như ADP.",
+      "C": "Albumin nằm ngoài tế bào trong huyết tương, không đi vào ty thể điều hòa tạo ATP.",
+      "D": "Insulin là hormon điều hòa đường huyết toàn thân, không thay thế ADP trong ty thể."
+    }
+  },
+  {
+    "prompt": "Khi một tế bào cơ hoạt động mạnh làm ATP bị thủy phân nhanh chóng thành ADP, đáp ứng điều hòa chuyển hóa năng lượng tại chỗ là:",
+    "options": [
+      { "key": "A", "text": "Nồng độ ADP tăng kích thích tăng tốc độ tạo ATP." },
+      { "key": "B", "text": "Nồng độ ADP tăng làm giảm tạo ATP xuống mức $0$." },
+      { "key": "C", "text": "Tế bào chuyển toàn bộ glucose máu thành triglycerid ngay lập tức." },
+      { "key": "D", "text": "Bơm $\\text{Na}^+/\\text{K}^+$ tăng tạo ADP mà không cần tiêu thụ năng lượng." }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo cơ chế điều hòa ngược bởi ADP ở mức tế bào (tr. 84), ADP tăng sẽ thúc đẩy quá trình tạo ATP để bù đắp năng lượng tiêu hao.",
+    "optionExplanations": {
+      "B": "Tăng ADP là tín hiệu thiếu năng lượng nên kích thích tạo ATP chứ không ức chế.",
+      "C": "Khi đang hoạt động mạnh cần ATP, tế bào tăng phân giải chất sinh năng lượng chứ không ưu tiên tích trữ triglycerid.",
+      "D": "Bơm $\\text{Na}^+/\\text{K}^+$ là quá trình tiêu thụ ATP để tạo ADP, không phải cơ chế sinh ATP."
+    }
+  },
+  {
+    "prompt": "Nếu một người không mang thai có kết quả hai lần xét nghiệm ở hai ngày khác nhau đều cho HbA1c chuẩn hóa là $6{,}7\\%$ và $6{,}8\\%$, kết luận theo ADA 2026 là:",
+    "options": [
+      { "key": "A", "text": "Đủ tiêu chuẩn xác nhận chẩn đoán đái tháo đường vì có hai kết quả đạt ngưỡng $\\ge 6{,}5\\%$." },
+      { "key": "B", "text": "Chưa đủ tiêu chuẩn vì bắt buộc phải có thêm đường huyết đói $\\ge 11{,}1\\text{ mmol/L}$." },
+      { "key": "C", "text": "Chưa đạt ngưỡng vì HbA1c phải $\\ge 7{,}0\\%$ mới chẩn đoán." },
+      { "key": "D", "text": "Chỉ có giá trị chẩn đoán nếu kèm nghiệm pháp dung nạp glucose $2$ giờ $\\ge 15\\text{ mmol/L}$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Ngưỡng chẩn đoán của HbA1c chuẩn hóa theo ADA 2026 là $\\ge 6{,}5\\%$. Có hai kết quả đạt ngưỡng đã thỏa mãn yêu cầu xác nhận khi tăng đường huyết chưa rõ ràng.",
+    "optionExplanations": {
+      "B": "Ngưỡng đường huyết đói là $\\ge 7{,}0\\text{ mmol/L}$ (không phải $11{,}1$) và hai kết quả HbA1c đạt ngưỡng đã đủ xác nhận.",
+      "C": "Ngưỡng HbA1c là $\\ge 6{,}5\\%$, không phải $7{,}0\\%$.",
+      "D": "Không có yêu cầu mốc $15\\text{ mmol/L}$ trong tiêu chuẩn ADA 2026."
+    }
+  },
+  {
+    "prompt": "Trong điều kiện cơ sở, hai đối tượng nam và nữ đều $25$ tuổi, khỏe mạnh, cùng chiều cao cân nặng tương đương. So sánh chuyển hóa cơ sở (CHCS) giữa hai người:",
+    "options": [
+      { "key": "A", "text": "CHCS của nữ thấp hơn so với nam cùng độ tuổi." },
+      { "key": "B", "text": "CHCS của nữ luôn cao hơn nam gấp $1{,}5$ lần." },
+      { "key": "C", "text": "CHCS của hai người hoàn toàn bằng nhau vì cùng độ tuổi." },
+      { "key": "D", "text": "CHCS của nam thấp hơn nữ do nam vận cơ nhiều hơn." }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo giáo trình, CHCS chịu ảnh hưởng của tuổi và giới: thường giảm khi tuổi tăng và thấp hơn ở nữ so với nam cùng độ tuổi.",
+    "optionExplanations": {
+      "B": "Nữ có CHCS thấp hơn nam cùng độ tuổi chứ không cao hơn.",
+      "C": "Cùng độ tuổi nhưng giới tính vẫn tạo khác biệt rõ về CHCS.",
+      "D": "CHCS đo khi không vận cơ, và ở cùng tuổi thì nam có CHCS cao hơn nữ."
+    }
+  },
+  {
+    "prompt": "Xét nghiệm nào sau đây KHÔNG nằm trong bốn xét nghiệm chẩn đoán đái tháo đường ở người không mang thai theo bảng ADA 2026?",
+    "options": [
+      { "key": "A", "text": "Định lượng nồng độ albumin huyết tương lúc đói." },
+      { "key": "B", "text": "Glucose huyết tương lúc đói (nhịn ít nhất $8$ giờ)." },
+      { "key": "C", "text": "Glucose huyết tương $2$ giờ sau uống $75\\text{ g}$ glucose." },
+      { "key": "D", "text": "HbA1c chuẩn hóa hoặc glucose huyết tương bất kỳ kèm triệu chứng điển hình." }
+    ],
+    "correctKey": "A",
+    "explanation": "Bảng tiêu chuẩn ADA 2026 gồm: glucose huyết tương lúc đói, glucose huyết tương $2$ giờ sau uống $75\\text{ g}$ glucose, HbA1c chuẩn hóa và glucose huyết tương bất kỳ kèm triệu chứng điển hình hoặc cơn tăng đường huyết cấp.",
+    "optionExplanations": {
+      "B": "Glucose huyết tương lúc đói ($\\ge 7{,}0\\text{ mmol/L}$) là một trong bốn tiêu chuẩn chính.",
+      "C": "Glucose $2$ giờ sau uống $75\\text{ g}$ glucose ($\\ge 11{,}1\\text{ mmol/L}$) là tiêu chuẩn chính thức.",
+      "D": "Cả HbA1c ($\\ge 6{,}5\\%$) và glucose bất kỳ ($\\ge 11{,}1\\text{ mmol/L}$ kèm triệu chứng/cơn cấp) đều thuộc bảng ADA 2026."
+    }
+  },
+  {
+    "prompt": "Một người trưởng thành khỏe mạnh có khẩu phần ăn cung cấp $2\\,200\\text{ kcal/ngày}$. Theo tỷ lệ năng lượng của glucid trong khẩu phần sách giáo khoa (khoảng $70\\%$), lượng năng lượng do glucid cung cấp ước tính là:",
+    "options": [
+      { "key": "A", "text": "$1\\,540\\text{ kcal/ngày}$." },
+      { "key": "B", "text": "$660\\text{ kcal/ngày}$." },
+      { "key": "C", "text": "$220\\text{ kcal/ngày}$." },
+      { "key": "D", "text": "$1\\,320\\text{ kcal/ngày}$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo sách giáo khoa, glucid chiếm khoảng $70\\%$ tổng năng lượng khẩu phần: $2\\,200 \\times 70\\% = 1\\,540\\text{ kcal/ngày}$.",
+    "optionExplanations": {
+      "B": "$660\\text{ kcal}$ ứng với $30\\%$ khẩu phần (phần còn lại của lipid và protid, không phải glucid).",
+      "C": "$220\\text{ kcal}$ chỉ bằng $10\\%$ (dễ nhầm với SDA bữa ăn hỗn hợp).",
+      "D": "$1\\,320\\text{ kcal}$ ứng với $60\\%$ khẩu phần chứ không phải $70\\%$."
+    }
+  },
+  {
+    "prompt": "So sánh giá trị tác dụng động lực đặc hiệu (SDA) theo giáo trình: ăn một bữa thuần protid cung cấp $500\\text{ kcal}$ sẽ làm tăng tiêu hao năng lượng sau ăn nhiều hơn bao nhiêu lần so với bữa thuần glucid cùng $500\\text{ kcal}$?",
+    "options": [
+      { "key": "A", "text": "Gấp $5$ lần ($150\\text{ kcal}$ so với $30\\text{ kcal}$)." },
+      { "key": "B", "text": "Gấp $2$ lần ($100\\text{ kcal}$ so với $50\\text{ kcal}$)." },
+      { "key": "C", "text": "Gấp $3$ lần ($150\\text{ kcal}$ so với $50\\text{ kcal}$)." },
+      { "key": "D", "text": "Bằng nhau ($50\\text{ kcal}$ cho cả hai bữa)." }
+    ],
+    "correctKey": "A",
+    "explanation": "SDA của protid là $30\\%$ ($500 \\times 30\\% = 150\\text{ kcal}$), còn SDA của glucid là $6\\%$ ($500 \\times 6\\% = 30\\text{ kcal}$). Như vậy protid làm tăng tiêu hao sau ăn gấp $30 / 6 = 5$ lần glucid.",
+    "optionExplanations": {
+      "B": "Tỷ lệ đúng là $30\\% / 6\\% = 5$ lần chứ không phải $2$ lần.",
+      "C": "Không chia $30\\%$ cho $10\\%$ (SDA bữa hỗn hợp) mà phải chia cho $6\\%$ (SDA glucid).",
+      "D": "$50\\text{ kcal}$ ($10\\%$) là mức của bữa ăn hỗn hợp, không phải của riêng protid hay glucid."
+    }
+  },
+  {
+    "prompt": "Một bệnh nhân cường giáp hoặc đang sốt cao $39{,}5^\\circ\\text{C}$ (nền bình thường $37^\\circ\\text{C}$ với $\\text{CHCS} = 1\\,600\\text{ kcal/ngày}$). Theo quy tắc trung bình $+10\\%$ mỗi $1^\\circ\\text{C}$ tăng thân nhiệt trong giáo trình, CHCS ở $39{,}5^\\circ\\text{C}$ ước tính bằng:",
+    "options": [
+      { "key": "A", "text": "$2\\,000\\text{ kcal/ngày}$." },
+      { "key": "B", "text": "$1\\,760\\text{ kcal/ngày}$." },
+      { "key": "C", "text": "$1\\,920\\text{ kcal/ngày}$." },
+      { "key": "D", "text": "$2\\,400\\text{ kcal/ngày}$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Thân nhiệt tăng $39{,}5 - 37 = 2{,}5^\\circ\\text{C}$, tương ứng CHCS tăng $2{,}5 \\times 10\\% = 25\\%$. Vậy $\\text{CHCS} = 1\\,600 \\times 1{,}25 = 2\\,000\\text{ kcal/ngày}$.",
+    "optionExplanations": {
+      "B": "$1\\,760\\text{ kcal/ngày}$ chỉ mới cộng $10\\%$ (ứng với tăng $1^\\circ\\text{C}$).",
+      "C": "$1\\,920\\text{ kcal/ngày}$ ứng với tăng $20\\%$ ($2^\\circ\\text{C}$), thiếu mất $0{,}5^\\circ\\text{C}$.",
+      "D": "$2\\,400\\text{ kcal/ngày}$ tương ứng tăng $50\\%$ ($5^\\circ\\text{C}$), vượt quá mức tăng $2{,}5^\\circ\\text{C}$."
+    }
+  },
+  {
+    "prompt": "Một người đang sốt $38^\\circ\\text{C}$ (cao hơn mức chuẩn $37^\\circ\\text{C}$ đúng $1^\\circ\\text{C}$) đo được CHCS là $1\\,650\\text{ kcal/ngày}$. Theo quy luật $+10\\%/1^\\circ\\text{C}$ trong giáo trình, mức CHCS bình thường của người này khi hết sốt ($37^\\circ\\text{C}$) ước tính là:",
+    "options": [
+      { "key": "A", "text": "$1\\,500\\text{ kcal/ngày}$." },
+      { "key": "B", "text": "$1\\,485\\text{ kcal/ngày}$." },
+      { "key": "C", "text": "$1\\,815\\text{ kcal/ngày}$." },
+      { "key": "D", "text": "$1\\,550\\text{ kcal/ngày}$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Ở $38^\\circ\\text{C}$, CHCS đã tăng $10\\%$ so với nền bình thường ($\\text{CHCS}_{38} = 1{,}1 \\times \\text{CHCS}_{37}$). Do đó $\\text{CHCS}_{37} = 1\\,650 / 1{,}1 = 1\\,500\\text{ kcal/ngày}$.",
+    "optionExplanations": {
+      "B": "$1\\,485$ là do lấy $1\\,650 \\times 0{,}9$, nhầm giữa trừ $10\\%$ của $1\\,650$ với chia cho $1{,}1$.",
+      "C": "$1\\,815$ là do tiếp tục nhân thêm $1{,}1$ thay vì chia ngược để tìm giá trị nền.",
+      "D": "Không trừ tuyến tính $100\\text{ kcal}$ mà phải chia cho hệ số $1{,}1$."
+    }
+  },
+  {
+    "prompt": "Ghép đúng bốn xét nghiệm chẩn đoán đái tháo đường theo ADA 2026 với ngưỡng chẩn đoán tương ứng cho người không mang thai theo thứ tự: (1) Glucose huyết tương đói ($\\ge 8$ giờ); (2) Glucose $2$ giờ sau uống $75\\text{ g}$ glucose; (3) HbA1c chuẩn hóa; (4) Glucose bất kỳ kèm triệu chứng điển hình:",
+    "options": [
+      { "key": "A", "text": "$\\ge 7{,}0\\text{ mmol/L}$ – $\\ge 11{,}1\\text{ mmol/L}$ – $\\ge 6{,}5\\%$ – $\\ge 11{,}1\\text{ mmol/L}$." },
+      { "key": "B", "text": "$\\ge 6{,}5\\text{ mmol/L}$ – $\\ge 11{,}1\\text{ mmol/L}$ – $\\ge 7{,}0\\%$ – $\\ge 11{,}1\\text{ mmol/L}$." },
+      { "key": "C", "text": "$\\ge 7{,}0\\text{ mmol/L}$ – $\\ge 7{,}0\\text{ mmol/L}$ – $\\ge 6{,}5\\%$ – $\\ge 11{,}1\\text{ mmol/L}$." },
+      { "key": "D", "text": "$\\ge 11{,}1\\text{ mmol/L}$ – $\\ge 7{,}0\\text{ mmol/L}$ – $\\ge 6{,}5\\%$ – $\\ge 7{,}0\\text{ mmol/L}$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Bảng ADA 2026 quy định: đường huyết đói $\\ge 7{,}0\\text{ mmol/L}$; $2$ giờ sau uống $75\\text{ g}$ glucose $\\ge 11{,}1\\text{ mmol/L}$; HbA1c chuẩn hóa $\\ge 6{,}5\\%$; đường huyết bất kỳ kèm triệu chứng điển hình/cơn cấp $\\ge 11{,}1\\text{ mmol/L}$.",
+    "optionExplanations": {
+      "B": "Phương án này đảo ngược hai con số $7{,}0$ (đói) và $6{,}5\\%$ (HbA1c).",
+      "C": "Ngưỡng sau uống $75\\text{ g}$ glucose là $\\ge 11{,}1\\text{ mmol/L}$, không phải $\\ge 7{,}0\\text{ mmol/L}$.",
+      "D": "Phương án này đảo ngược ngưỡng đường huyết đói và đường huyết $2$ giờ."
+    }
+  },
+  {
+    "prompt": "Xét bốn tình huống bệnh nhân không mang thai sau đây:\n(1) Bệnh nhân A: Không triệu chứng, glucose đói một lần đo $= 7{,}3\\text{ mmol/L}$.\n(2) Bệnh nhân B: Uống nhiều, tiểu nhiều, gầy sút, glucose bất kỳ $= 11{,}8\\text{ mmol/L}$.\n(3) Bệnh nhân C: Không triệu chứng, ngày 1 có glucose đói $= 7{,}1\\text{ mmol/L}$, ngày 2 có $\\text{HbA1c} = 6{,}7\\%$.\n(4) Bệnh nhân D: Không triệu chứng, glucose $2$ giờ sau uống $75\\text{ g}$ glucose $= 10{,}5\\text{ mmol/L}$.\nNhững bệnh nhân nào ĐÃ ĐỦ cơ sở xác nhận đái tháo đường theo ADA 2026?",
+    "options": [
+      { "key": "A", "text": "Bệnh nhân B và bệnh nhân C." },
+      { "key": "B", "text": "Bệnh nhân A, B và C." },
+      { "key": "C", "text": "Chỉ bệnh nhân B." },
+      { "key": "D", "text": "Bệnh nhân C và bệnh nhân D." }
+    ],
+    "correctKey": "A",
+    "explanation": "Bệnh nhân B có triệu chứng điển hình kèm glucose bất kỳ $\\ge 11{,}1\\text{ mmol/L}$ nên đủ chẩn đoán; bệnh nhân C không triệu chứng nhưng đã có $2$ kết quả đạt ngưỡng ($7{,}1\\text{ mmol/L}$ và $6{,}7\\%$). Bệnh nhân A mới có $1$ kết quả và không triệu chứng; bệnh nhân D có giá trị $10{,}5 < 11{,}1\\text{ mmol/L}$.",
+    "optionExplanations": {
+      "B": "Bệnh nhân A tăng đường huyết chưa rõ ràng mới có $1$ kết quả nên cần kết quả thứ hai để xác nhận.",
+      "C": "Bệnh nhân C có hai kết quả đạt ngưỡng cũng đã đủ xác nhận chẩn đoán.",
+      "D": "Bệnh nhân D chưa đạt ngưỡng $\\ge 11{,}1\\text{ mmol/L}$ ở nghiệm pháp $2$ giờ."
+    }
+  },
+  {
+    "prompt": "Cho các phát biểu về chuyển hóa năng lượng và điều kiện đo CHCS:\n(1) Trong ba nhóm tiêu hao năng lượng, nhóm duy trì cơ thể tiêu hao nhiều nhất.\n(2) Trong nhóm duy trì cơ thể, tiêu hóa (SDA) tiêu hao nhiều năng lượng nhất.\n(3) Đo CHCS phải thực hiện trong trạng thái ngủ sâu để loại bỏ hoàn toàn vận cơ.\n(4) CHCS tăng khi cường giáp, sốt và giảm khi suy giáp, suy dinh dưỡng protein–năng lượng.\nTổ hợp các phát biểu ĐÚNG là:",
+    "options": [
+      { "key": "A", "text": "(1) và (4)." },
+      { "key": "B", "text": "(1), (2) và (4)." },
+      { "key": "C", "text": "(2) và (3)." },
+      { "key": "D", "text": "(1), (3) và (4)." }
+    ],
+    "correctKey": "A",
+    "explanation": "Phát biểu (1) và (4) đúng. Phát biểu (2) sai vì trong nhóm duy trì cơ thể, CHCS (không phải tiêu hóa) tiêu hao nhiều nhất; phát biểu (3) sai vì khi đo CHCS người đo phải nằm nghỉ thư giãn và tỉnh táo (không ngủ, vì khi ngủ CHCS bị giảm thấp hơn mức cơ sở).",
+    "optionExplanations": {
+      "B": "Phát biểu (2) sai vì CHCS mới là khoản tiêu hao nhiều nhất trong duy trì cơ thể.",
+      "C": "Cả hai phát biểu (2) và (3) đều sai về khoản tiêu hao CHCS và điều kiện tỉnh táo.",
+      "D": "Phát biểu (3) sai vì điều kiện cơ sở yêu cầu người đo vẫn tỉnh táo, thư giãn."
+    }
+  },
+  {
+    "prompt": "Xét các phát biểu về các yếu tố ảnh hưởng đến CHCS:\n(1) CHCS thường giảm khi tuổi tăng.\n(2) CHCS ở nữ cao hơn nam cùng độ tuổi.\n(3) CHCS giảm khi ngủ và tăng khi mang thai hoặc ở nửa sau chu kỳ kinh nguyệt.\n(4) Tăng $1^\\circ\\text{C}$ thân nhiệt làm CHCS tăng trung bình $10\\%$.\nSố phát biểu ĐÚNG là:",
+    "options": [
+      { "key": "A", "text": "$3$." },
+      { "key": "B", "text": "$4$." },
+      { "key": "C", "text": "$2$." },
+      { "key": "D", "text": "$1$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Có $3$ phát biểu đúng là (1), (3) và (4). Phát biểu (2) sai vì CHCS ở nữ thấp hơn so với nam cùng độ tuổi.",
+    "optionExplanations": {
+      "B": "Phát biểu (2) sai vì nữ có CHCS thấp hơn nam cùng tuổi.",
+      "C": "Cả ba phát biểu (1), (3), (4) đều đúng.",
+      "D": "Có nhiều hơn $1$ phát biểu đúng."
+    }
+  },
+  {
+    "prompt": "Vì sao khi đo chuyển hóa cơ sở (CHCS), người được đo phải nằm nghỉ ở nhiệt độ môi trường dễ chịu (không quá nóng, không quá lạnh)?",
+    "options": [
+      { "key": "A", "text": "Để cơ thể không phải tiêu hao thêm năng lượng cho điều nhiệt (sinh nhiệt chống lạnh hoặc thải nhiệt chống nóng)." },
+      { "key": "B", "text": "Để làm tăng tối đa tác dụng động lực đặc hiệu của bữa ăn trước đó." },
+      { "key": "C", "text": "Để kích thích mô mỡ nâu sinh nhiệt không run." },
+      { "key": "D", "text": "Để hạ nồng độ ADP trong ty thể xuống bằng $0$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Điều kiện thứ ba của đo CHCS là \"không phải tăng điều nhiệt\": môi trường dễ chịu giúp loại bỏ phần năng lượng phụ trội cho chống nóng hoặc chống lạnh, chỉ đo mức tối thiểu duy trì sự sống.",
+    "optionExplanations": {
+      "B": "Đo CHCS yêu cầu đo lúc đói sau khi tác dụng SDA của bữa ăn đã qua, không phải để tăng SDA.",
+      "C": "Môi trường dễ chịu nhằm tránh kích thích sinh nhiệt chống lạnh.",
+      "D": "Tế bào sống luôn có chuyển hóa cơ sở và chu trình ATP–ADP, ADP không thể bằng $0$."
+    }
+  },
+  {
+    "prompt": "Nếu đo CHCS cho một người đang làm bài thi trí óc căng thẳng hoặc đang lo lắng hồi hộp, kết quả đo sẽ thay đổi như thế nào và vì sao?",
+    "options": [
+      { "key": "A", "text": "Tăng sai lệch cao hơn mức cơ sở vì vi phạm điều kiện không vận cơ (yêu cầu thư giãn, không làm việc trí óc)." },
+      { "key": "B", "text": "Giảm thấp hơn mức cơ sở giống như khi đang ngủ." },
+      { "key": "C", "text": "Hoàn toàn không đổi vì làm việc trí óc không thuộc nhóm duy trì cơ thể." },
+      { "key": "D", "text": "Giảm về $0$ vì não chuyển sang dùng triglycerid dự trữ." }
+    ],
+    "correctKey": "A",
+    "explanation": "Điều kiện \"không vận cơ\" khi đo CHCS ghi rõ phải nằm nghỉ, thư giãn, vẫn tỉnh táo và không làm việc trí óc. Căng thẳng hay làm việc trí óc làm kết quả đo cao hơn CHCS thực.",
+    "optionExplanations": {
+      "B": "Chỉ khi ngủ CHCS mới giảm, còn làm việc trí óc căng thẳng làm tăng tiêu hao năng lượng.",
+      "C": "Hoạt động trí óc căng thẳng vẫn ảnh hưởng đến kết quả đo nên bị cấm trong điều kiện cơ sở.",
+      "D": "Không bao giờ CHCS giảm về $0$ ở người sống."
+    }
+  },
+  {
+    "prompt": "Sắp xếp các nhóm chất dinh dưỡng sau theo thứ tự giá trị SDA GIẢM DẦN theo giáo trình:",
+    "options": [
+      { "key": "A", "text": "Protid ($30\\%$) $>$ Lipid ($14\\%$) $>$ Bữa ăn hỗn hợp ($10\\%$) $>$ Glucid ($6\\%$)." },
+      { "key": "B", "text": "Glucid ($30\\%$) $>$ Protid ($14\\%$) $>$ Bữa ăn hỗn hợp ($10\\%$) $>$ Lipid ($6\\%$)." },
+      { "key": "C", "text": "Lipid ($30\\%$) $>$ Protid ($14\\%$) $>$ Glucid ($10\\%$) $>$ Bữa ăn hỗn hợp ($6\\%$)." },
+      { "key": "D", "text": "Protid ($70\\%$) $>$ Glucid ($30\\%$) $>$ Lipid ($14\\%$) $>$ Bữa ăn hỗn hợp ($10\\%$)." }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo trị số giáo trình (tr. 80), SDA giảm dần từ protid ($30\\%$), đến lipid ($14\\%$), bữa ăn hỗn hợp ($10\\%$) và thấp nhất là glucid ($6\\%$).",
+    "optionExplanations": {
+      "B": "Glucid có SDA thấp nhất ($6\\%$) chứ không phải cao nhất ($30\\%$).",
+      "C": "Protid mới có SDA cao nhất ($30\\%$), còn lipid là $14\\%$.",
+      "D": "$70\\%$ là tỷ lệ năng lượng của glucid trong khẩu phần, không phải SDA."
+    }
+  },
+  {
+    "prompt": "Trong điều hòa chuyển hóa năng lượng mức tế bào, nếu tế bào đang nghỉ ngơi hoàn toàn và lượng ATP dồi dào làm nồng độ ADP giảm xuống thấp, hệ quả điều hòa ngược là:",
+    "options": [
+      { "key": "A", "text": "ADP giảm $\\rightarrow$ giảm tạo ATP (tránh sản xuất dư thừa lãng phí)." },
+      { "key": "B", "text": "ADP giảm $\\rightarrow$ tăng tạo ATP lên mức cực đại." },
+      { "key": "C", "text": "ADP giảm $\\rightarrow$ tế bào lập tức vỡ màng." },
+      { "key": "D", "text": "ADP giảm $\\rightarrow$ kích thích tụy tiết glucagon." }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo cơ chế điều hòa ngược bởi ADP ở mức tế bào (tr. 84): ADP tăng $\\rightarrow$ tăng tạo ATP; ngược lại ADP giảm $\\rightarrow$ giảm tạo ATP.",
+    "optionExplanations": {
+      "B": "Khi ATP đã đủ và ADP giảm thì tốc độ tạo ATP phải giảm xuống chứ không tăng cực đại.",
+      "C": "ADP giảm là tín hiệu điều hòa sinh lý bình thường, không làm vỡ màng tế bào.",
+      "D": "Glucagon do tụy tiết đáp ứng với đường huyết giảm, không phải trực tiếp do ADP nội bào."
+    }
+  },
+  {
+    "prompt": "So sánh dạng dự trữ chính của glucid và lipid trong cơ thể người trưởng thành khỏe mạnh:",
+    "options": [
+      { "key": "A", "text": "Glucid dự trữ chủ yếu dưới dạng glycogen ở gan và cơ; lipid dự trữ chủ yếu dưới dạng triglycerid trong mô mỡ." },
+      { "key": "B", "text": "Glucid dự trữ chủ yếu ở mô mỡ; lipid dự trữ chủ yếu dưới dạng glucose trong máu." },
+      { "key": "C", "text": "Cả glucid và lipid đều dự trữ chủ yếu trong hồng cầu." },
+      { "key": "D", "text": "Glucid dự trữ dưới dạng albumin; lipid dự trữ dưới dạng fibrinogen." }
+    ],
+    "correctKey": "A",
+    "explanation": "Glucid được vận chuyển chủ yếu dạng glucose trong máu và dự trữ dạng glycogen ở gan và cơ; lipid dự trữ chủ yếu dạng triglycerid trong mô mỡ.",
+    "optionExplanations": {
+      "B": "Mô mỡ dự trữ triglycerid (lipid), còn glucose trong máu là dạng vận chuyển chứ không phải kho dự trữ.",
+      "C": "Hồng cầu chứa hemoglobin để chở $\\text{O}_2$, không phải kho dự trữ chính của glucid và lipid.",
+      "D": "Albumin và fibrinogen là các protein huyết tương, không phải dạng dự trữ glucid hay lipid."
+    }
+  },
+  {
+    "prompt": "Phát biểu nào sau đây là SAI khi nói về bệnh đái tháo đường và biến chứng mạn tính của bệnh?",
+    "options": [
+      { "key": "A", "text": "Người bệnh đái tháo đường luôn có lượng insulin máu tăng rất cao kèm hạ đường huyết nặng." },
+      { "key": "B", "text": "Bốn biểu hiện kinh điển gồm ăn nhiều, uống nhiều, tiểu nhiều và gầy sút." },
+      { "key": "C", "text": "Bệnh có thể do giảm tiết insulin, giảm tác dụng insulin hoặc cả hai." },
+      { "key": "D", "text": "Biến chứng mạn thường gặp gồm bệnh võng mạc, thận, thần kinh, loét bàn chân và bệnh mạch máu." }
+    ],
+    "correctKey": "A",
+    "explanation": "Đái tháo đường là nhóm bệnh tăng glucose máu (không phải hạ đường huyết) do giảm tiết insulin, giảm tác dụng insulin hoặc cả hai.",
+    "optionExplanations": {
+      "B": "Đây là bộ bốn triệu chứng kinh điển đúng của đái tháo đường.",
+      "C": "Đây là cơ chế bệnh sinh đúng của đái tháo đường.",
+      "D": "Đây là danh sách đúng các biến chứng mạn thường gặp theo tài liệu."
+    }
+  },
+  {
+    "prompt": "Một người mắc bệnh suy dinh dưỡng protein–năng lượng nặng kéo dài sẽ có biểu hiện CHCS như thế nào so với người khỏe mạnh cùng tuổi và giới?",
+    "options": [
+      { "key": "A", "text": "CHCS giảm xuống." },
+      { "key": "B", "text": "CHCS tăng vọt giống cường giáp." },
+      { "key": "C", "text": "CHCS tăng trung bình $10\\%$ mỗi ngày." },
+      { "key": "D", "text": "CHCS hoàn toàn không bị ảnh hưởng bởi tình trạng dinh dưỡng." }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo mục yếu tố bệnh lý ảnh hưởng CHCS, CHCS tăng khi cường giáp hoặc sốt, và giảm khi suy giáp hoặc suy dinh dưỡng protein–năng lượng.",
+    "optionExplanations": {
+      "B": "Cường giáp làm tăng CHCS, ngược lại với suy dinh dưỡng protein–năng lượng.",
+      "C": "Mức tăng trung bình $10\\%$ là ứng với mỗi $1^\\circ\\text{C}$ tăng thân nhiệt khi sốt.",
+      "D": "Suy dinh dưỡng protein–năng lượng là một trong hai nguyên nhân bệnh lý làm giảm CHCS nêu rõ trong giáo trình."
+    }
+  },
+  {
+    "prompt": "Khoản tiêu hao năng lượng nào sau đây KHÔNG thuộc nhóm \"duy trì cơ thể\" trong ba nhóm tiêu hao năng lượng của cơ thể?",
+    "options": [
+      { "key": "A", "text": "Tiêu hao năng lượng cho sinh sản." },
+      { "key": "B", "text": "Chuyển hóa cơ sở (CHCS)." },
+      { "key": "C", "text": "Tiêu hao cho vận cơ và điều nhiệt." },
+      { "key": "D", "text": "Tiêu hao cho tiêu hóa (SDA)." }
+    ],
+    "correctKey": "A",
+    "explanation": "Ba nhóm tiêu hao năng lượng lớn gồm: duy trì cơ thể, phát triển cơ thể và sinh sản. Riêng nhóm duy trì cơ thể gồm CHCS, vận cơ, điều nhiệt và tiêu hóa.",
+    "optionExplanations": {
+      "B": "CHCS là khoản tiêu hao lớn nhất trong nhóm duy trì cơ thể.",
+      "C": "Vận cơ và điều nhiệt thuộc các khoản còn lại của nhóm duy trì cơ thể.",
+      "D": "Tiêu hóa (SDA) thuộc nhóm duy trì cơ thể."
+    }
+  },
+  {
+    "prompt": "Một người bình thường đi ngủ sâu vào ban đêm (không sốt, không mang thai) so với lúc thức nằm nghỉ tỉnh táo ở điều kiện cơ sở thì mức tiêu hao năng lượng sẽ:",
+    "options": [
+      { "key": "A", "text": "Thấp hơn một chút vì CHCS giảm khi ngủ." },
+      { "key": "B", "text": "Cao hơn $30\\%$ vì đang tổng hợp protein." },
+      { "key": "C", "text": "Cao hơn $10\\%$ vì thân nhiệt tăng về đêm." },
+      { "key": "D", "text": "Không thể đo được vì mất hoàn toàn hoạt động tế bào." }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo mục yếu tố sinh lý ảnh hưởng CHCS, CHCS giảm khi ngủ (và theo nhịp ngày đêm thân nhiệt cũng thấp nhất lúc $3\\text{--}6$ giờ sáng).",
+    "optionExplanations": {
+      "B": "$30\\%$ là trị số SDA của protid sau ăn, không phải mức tăng khi ngủ.",
+      "C": "Ban đêm thân nhiệt giảm thấp nhất ($3\\text{--}6$ giờ sáng) chứ không tăng $1^\\circ\\text{C}$.",
+      "D": "Khi ngủ, hoạt động hô hấp, tuần hoàn và tế bào vẫn duy trì liên tục."
+    }
+  },
+  {
+    "prompt": "Theo cách tính và trị số trong giáo trình (tr. 80), hãy điền giá trị SDA ($\\%$) của ba chất dinh dưỡng thuần khiết: protid, lipid và glucid:",
+    "options": [],
+    "correctKey": null,
+    "inputFields": [
+      { "key": "protid", "label": "SDA protid (%)", "type": "integer", "answer": 30 },
+      { "key": "lipid", "label": "SDA lipid (%)", "type": "integer", "answer": 14 },
+      { "key": "glucid", "label": "SDA glucid (%)", "type": "integer", "answer": 6 }
+    ],
+    "explanation": "Theo giáo trình (tr. 80), giá trị SDA của protid là $30\\%$, lipid là $14\\%$ và glucid là $6\\%$ (bữa ăn hỗn hợp là $10\\%$)."
+  },
+  {
+    "prompt": "Một người ăn khẩu phần $2\\,000\\text{ kcal/ngày}$ với tỷ lệ năng lượng từ glucid là $70\\%$, và ăn một bữa hỗn hợp $1\\,000\\text{ kcal}$ có $\\text{SDA} = 10\\%$. Hãy điền năng lượng do glucid cung cấp ($\\text{kcal}$) và năng lượng tiêu hao tăng thêm do SDA của bữa hỗn hợp ($\\text{kcal}$):",
+    "options": [],
+    "correctKey": null,
+    "inputFields": [
+      { "key": "glucid_kcal", "label": "Glucid (kcal)", "type": "integer", "answer": 1400 },
+      { "key": "sda_hon_hop", "label": "SDA hỗn hợp (kcal)", "type": "integer", "answer": 100 }
+    ],
+    "explanation": "Lượng năng lượng từ glucid chiếm $70\\% \\times 2\\,000 = 1\\,400\\text{ kcal}$; mức tăng tiêu hao năng lượng sau bữa ăn hỗn hợp $1\\,000\\text{ kcal}$ với $\\text{SDA} = 10\\%$ là $10\\% \\times 1\\,000 = 100\\text{ kcal}$."
+  },
+  {
+    "prompt": "Một bệnh nhân có CHCS nền ở $37^\\circ\\text{C}$ là $1\\,600\\text{ kcal/ngày}$. Khi bệnh nhân sốt lên $39^\\circ\\text{C}$ (quy tắc $+10\\%$ mỗi $1^\\circ\\text{C}$), hãy điền tỷ lệ phần trăm CHCS tăng thêm ($\\%$) và mức CHCS mới ($\\text{kcal/ngày}$):",
+    "options": [],
+    "correctKey": null,
+    "inputFields": [
+      { "key": "tang_pct", "label": "Tăng thêm (%)", "type": "integer", "answer": 20 },
+      { "key": "chcs_moi", "label": "CHCS mới (kcal/ngày)", "type": "integer", "answer": 1920 }
+    ],
+    "explanation": "Thân nhiệt tăng $39 - 37 = 2^\\circ\\text{C}$, mỗi $1^\\circ\\text{C}$ làm CHCS tăng trung bình $10\\%$, nên tăng thêm $20\\%$. Mức CHCS mới là $1\\,600 \\times 1{,}20 = 1\\,920\\text{ kcal/ngày}$."
+  }
+]
