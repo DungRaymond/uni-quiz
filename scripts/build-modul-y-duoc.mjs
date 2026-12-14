@@ -108,8 +108,8 @@ export async function buildModulYDuocBank() {
     seenPrompts.set(norm, `${id} (${item.shardFile})`);
 
     const explanation = String(item.explanation ?? '').trim();
-    if (explanation.length < 35) {
-      throw new Error(`${id} (${item.shardFile}) có giải thích quá ngắn (< 35 ký tự).`);
+    if (explanation.length < 120) {
+      throw new Error(`${id} (${item.shardFile}) có giải thích quá ngắn (< 120 ký tự).`);
     }
 
     if (item.inputFields !== undefined) {

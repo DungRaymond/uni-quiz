@@ -57,7 +57,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Đặc điểm thay cũ đổi mới của sự sống diễn ra qua đồng hóa (tổng hợp chất mới, tích lũy năng lượng) và dị hóa (phân giải chất, giải phóng năng lượng).",
+    "explanation": "Quá trình thay cũ đổi mới của sự sống luôn gồm hai mặt thống nhất: đồng hóa (tổng hợp chất mới cấu tạo cơ thể và tích lũy năng lượng) và dị hóa (phân giải chất để giải phóng năng lượng cho hoạt động sống), nhờ đó cơ thể không ngừng đổi mới thành phần.",
     "optionExplanations": {
       "A": "Điều hòa ngược là cơ chế kiểm soát hằng tính nội môi hoặc khuếch đại đáp ứng, không phải hai mặt chuyển hóa vật chất.",
       "C": "Khử cực và tái cực là hai pha của điện thế hoạt động ở màng tế bào hưng phấn.",
@@ -90,7 +90,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Sinh sản giống mình giúp tạo ra các tế bào mới thay thế tế bào già chết và tạo thế hệ mới để duy trì nòi giống.",
+    "explanation": "Sinh sản giống mình tạo ra các tế bào mới thay thế tế bào già chết trong cơ thể và tạo thế hệ cá thể mới để duy trì nòi giống liên tục qua các thế hệ.",
     "optionExplanations": {
       "A": "Thải nhiệt khi nóng là cơ chế điều nhiệt qua giãn mạch da và bay hơi mồ hôi.",
       "C": "Đáp ứng với kích thích thuộc đặc điểm chịu kích thích của cơ thể sống.",
@@ -123,7 +123,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Ngưỡng kích thích là cường độ kích thích nhỏ nhất đủ để gây ra đáp ứng của tế bào hoặc cơ quan trong một điều kiện xác định.",
+    "explanation": "Ngưỡng kích thích là cường độ kích thích nhỏ nhất đủ để gây ra đáp ứng (như khởi phát điện thế hoạt động) trong một điều kiện xác định; mọi kích thích yếu hơn ngưỡng đều không đủ tạo đáp ứng.",
     "optionExplanations": {
       "A": "Mức chênh lệch điện thế tối đa của điện thế hoạt động là biên độ đỉnh khử cực, không phải định nghĩa ngưỡng kích thích.",
       "C": "Cường độ cực đại gây tổn thương hoặc hoại tử không phải là ngưỡng kích thích.",
@@ -156,7 +156,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Vì ngưỡng kích thích là cường độ nhỏ nhất đủ gây đáp ứng, mọi kích thích dưới ngưỡng đều không đủ tạo ra đáp ứng (như điện thế hoạt động lan truyền).",
+    "explanation": "Vì ngưỡng kích thích là cường độ tối thiểu để gây đáp ứng, kích thích dưới ngưỡng không đủ mở ồ ạt kênh $\\text{Na}^+$ phụ thuộc điện thế nên không tạo được điện thế hoạt động lan truyền.",
     "optionExplanations": {
       "A": "Kích thích dưới ngưỡng không thể khởi phát đáp ứng tối đa hay vòng dương tính.",
       "C": "Kích thích dưới ngưỡng không gây ức chế hay bất hoạt bơm $\\text{Na}^+/\\text{K}^+\\text{-ATPase}$.",
@@ -189,7 +189,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Nội môi là dịch ngoại bào (gồm dịch kẽ và huyết tương), bao quanh và trực tiếp làm môi trường sống trao đổi chất của tế bào.",
+    "explanation": "Nội môi là toàn bộ dịch ngoại bào (gồm dịch kẽ và huyết tương), bao quanh trực tiếp từng tế bào; tế bào lấy $\\text{O}_2$, chất dinh dưỡng từ dịch ngoại bào và thải sản phẩm chuyển hóa vào đó.",
     "optionExplanations": {
       "B": "Dịch nội bào nằm trong tế bào, không phải môi trường bên ngoài bao quanh tế bào (nội môi).",
       "C": "Tổng lượng nước $60\\%$ gồm cả dịch nội bào ($40\\%$) và dịch ngoại bào ($20\\%$), trong khi nội môi chỉ là dịch ngoại bào.",
@@ -222,7 +222,7 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Hằng tính nội môi là sự duy trì tương đối ổn định (trong giới hạn sinh lý hẹp) các điều kiện của dịch ngoại bào như pH, đường huyết, áp suất thẩm thấu.",
+    "explanation": "Hằng tính nội môi là sự duy trì tương đối ổn định trong giới hạn sinh lý hẹp các điều kiện của dịch ngoại bào (như pH, đường huyết, áp suất thẩm thấu) để tế bào và enzym hoạt động bình thường.",
     "optionExplanations": {
       "A": "Khuếch đại biến đổi ban đầu là điều hòa ngược dương tính, ngược lại với mục đích giữ ổn định nội môi.",
       "B": "Các chỉ số nội môi luôn dao động động trong giới hạn sinh lý chứ không đứng yên tuyệt đối.",
@@ -255,7 +255,7 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Trong điều hòa ngược, âm tính tạo tác động ngược chiều làm giảm sai lệch để ổn định nội môi, còn dương tính khuếch đại biến đổi ban đầu cho đến khi quá trình hoàn tất.",
+    "explanation": "Điều hòa ngược âm tính là cơ chế chủ đạo giữ hằng tính nội môi bằng cách tạo tác động ngược chiều làm giảm sai lệch (ví dụ đường huyết, thân nhiệt); ngược lại, dương tính khuếch đại biến đổi ban đầu cho đến khi quá trình kết thúc (như chuyển dạ).",
     "optionExplanations": {
       "A": "Ngược lại, điều hòa ngược âm tính là cơ chế chủ đạo ở người khỏe mạnh để giữ hằng tính nội môi.",
       "B": "Mô tả này đảo ngược hoàn toàn bản chất của điều hòa ngược âm tính và dương tính.",
@@ -288,7 +288,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Kết quả (đường huyết giảm) chống lại biến đổi ban đầu (đường huyết tăng) để giảm sai lệch và duy trì hằng tính nội môi, nên đây là điều hòa ngược âm tính.",
+    "explanation": "Khi đường huyết tăng, tụy tăng tiết insulin giúp tế bào thu nhận glucose và hạ đường huyết về mức bình thường; kết quả ngược chiều với kích thích ban đầu nên đây là điều hòa ngược âm tính.",
     "optionExplanations": {
       "A": "Quá mẫn tức thì là phản ứng miễn dịch qua IgE gây tổn thương mô, không liên quan điều hòa insulin.",
       "C": "Vòng xoắn bệnh lý là quá trình hậu quả làm nặng thêm rối loạn bệnh lý ban đầu.",
@@ -321,7 +321,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Đường huyết giảm kích thích tiết glucagon để nâng đường huyết trở lại bình thường, tức làm giảm sai lệch ban đầu, là điều hòa ngược âm tính.",
+    "explanation": "Khi đường huyết giảm lúc đói, glucagon kích thích gan phân giải glycogen giải phóng glucose để nâng đường huyết trở lại mức ổn định, tức làm giảm sai lệch ban đầu theo cơ chế điều hòa ngược âm tính.",
     "optionExplanations": {
       "B": "Đây là phản ứng điều hòa sinh lý hiệu quả bình thường, không phải bù trừ thất bại.",
       "C": "Điều hòa ngược dương tính sẽ làm đường huyết tụt sâu hơn thay vì kéo lên mức ổn định.",
@@ -387,7 +387,7 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Thân nhiệt tăng kích hoạt giãn mạch và tiết mồ hôi để thải nhiệt, đưa thân nhiệt giảm về mức chuẩn, là điều hòa ngược âm tính.",
+    "explanation": "Thân nhiệt tăng kích hoạt giãn mạch da và tiết mồ hôi để tăng thải nhiệt, kéo thân nhiệt hạ về mức chuẩn; đáp ứng chống lại biến đổi ban đầu này là điều hòa ngược âm tính.",
     "optionExplanations": {
       "A": "Trong giai đoạn sốt tăng, cơ thể co mạch da và rét run để nâng thân nhiệt, ngược với giãn mạch và vã mồ hôi.",
       "B": "Dương tính sẽ khuếch đại sự tăng nhiệt chứ không làm mát cơ thể.",
@@ -420,7 +420,7 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Co mạch da và run cơ giúp giữ nhiệt và sinh nhiệt để bù lại xu hướng giảm thân nhiệt, giữ ổn định thân nhiệt trung tâm theo điều hòa ngược âm tính.",
+    "explanation": "Khi gặp lạnh, co mạch da giúp giảm mất nhiệt qua bề mặt còn run cơ làm tăng sinh nhiệt, giúp bù lại xu hướng tụt thân nhiệt và giữ ổn định thân nhiệt trung tâm theo điều hòa ngược âm tính.",
     "optionExplanations": {
       "A": "Viêm cấp có biểu hiện giãn mạch gây nóng, đỏ, hoàn toàn khác với co mạch da chống lạnh.",
       "B": "Cơ chế này chống lại sự hạ thân nhiệt thay vì khuếch đại sự mất nhiệt.",
@@ -453,7 +453,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Đây là cơ chế điều hòa ngược âm tính: $\\text{CO}_2$ tăng làm $\\text{H}^+$ tăng, kích thích thụ thể hóa học gây tăng thông khí để thải bớt $\\text{CO}_2$ ra ngoài.",
+    "explanation": "Đây là chuỗi điều hòa ngược âm tính của hô hấp: $\\text{CO}_2$ tăng làm $\\text{H}^+$ tăng, kích thích thụ thể hóa học gây tăng thông khí phổi để thải bớt $\\text{CO}_2$ ra ngoài, đưa $\\text{CO}_2$ máu về mức ổn định.",
     "optionExplanations": {
       "A": "EPO do thận tiết khi mô thiếu $\\text{O}_2$ để kích thích tạo hồng cầu, không phải đáp ứng thải $\\text{CO}_2$ cấp thời.",
       "C": "Phản ứng chính với tăng $\\text{CO}_2$ và $\\text{H}^+$ là tăng thông khí phổi chứ không phải giảm nhịp thở.",
@@ -486,7 +486,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Tăng thông khí giúp thải thêm $\\text{CO}_2$, làm giảm lượng $\\text{CO}_2$ đang tăng cao ban đầu, nên đây là điều hòa ngược âm tính.",
+    "explanation": "Tăng thông khí giúp thải thêm $\\text{CO}_2$ qua phổi, làm giảm nồng độ $\\text{CO}_2$ và $\\text{H}^+$ đang tăng cao ban đầu; vì kết quả làm giảm sai lệch nên đây là điều hòa ngược âm tính.",
     "optionExplanations": {
       "B": "Thụ thể hóa học và trung tâm hô hấp điều khiển thông khí không thuộc miễn dịch dịch thể.",
       "C": "Ở người bình thường, đây là cơ chế điều hòa bù trừ sinh lý giúp ổn định nội môi.",
@@ -717,7 +717,7 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Bốn giai đoạn lâm sàng của diễn biến bệnh theo đúng trình tự thời gian là: tiềm tàng, khởi phát, toàn phát và kết thúc.",
+    "explanation": "Diễn biến lâm sàng một bệnh theo trình tự: tiềm tàng (ủ bệnh, chưa rõ triệu chứng) $\\rightarrow$ khởi phát (xuất hiện dấu hiệu đầu tiên) $\\rightarrow$ toàn phát (triệu chứng rầm rộ, điển hình nhất) $\\rightarrow$ kết thúc (lui bệnh, khỏi, chuyển mạn hoặc tử vong).",
     "optionExplanations": {
       "A": "Toàn phát là lúc triệu chứng rầm rộ nhất, phải đến sau giai đoạn khởi phát.",
       "B": "Trình tự này đảo ngược hoàn toàn tiến trình phát triển tự nhiên của bệnh.",
@@ -948,7 +948,7 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Ngưỡng kích thích là cường độ kích thích nhỏ nhất (không phải lớn nhất) đủ gây ra đáp ứng trong điều kiện xác định.",
+    "explanation": "Phát biểu này SAI vì ngưỡng kích thích là cường độ kích thích nhỏ nhất đủ gây đáp ứng, không phải cường độ cực đại chịu được trước khi chết (mức đó là kích thích gây tổn thương/tử vong). Ba đặc điểm sự sống gồm thay cũ đổi mới, chịu kích thích và sinh sản giống mình.",
     "optionExplanations": {
       "A": "Đây là định nghĩa đúng của tính chịu kích thích.",
       "B": "Đây là mô tả đúng của đặc điểm thay cũ đổi mới.",
@@ -1014,7 +1014,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Có $3$ nhận định đúng là (2), (3) và (4). Nhận định (1) sai vì trong quá trình bệnh luôn có cả tổn thương lẫn phản ứng bảo vệ, bù trừ.",
+    "explanation": "Có $3$ nhận định đúng: (2) bệnh phát sinh do tương tác tác nhân–cơ thể–môi trường; (3) vòng xoắn bệnh lý làm nặng thêm rối loạn ban đầu; (4) lâm sàng chia $4$ giai đoạn. Nhận định (1) sai vì trong bệnh luôn có cả tổn thương lẫn phản ứng bảo vệ, bù trừ.",
     "optionExplanations": {
       "A": "Cả ba nhận định (2), (3), (4) đều đúng theo giáo trình.",
       "C": "Số nhận định đúng nhiều hơn $1$.",
@@ -1245,7 +1245,7 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Đề cương nêu hằng tính nội môi là sự duy trì tương đối ổn định các điều kiện của nội môi như pH, đường huyết và áp suất thẩm thấu; tổng hợp melanin không thuộc bộ ví dụ này.",
+    "explanation": "Tổng hợp melanin là quá trình tạo sắc tố da giúp bảo vệ da trước tia cực tím, không phải thông số cân bằng nội môi chung của cơ thể. Bộ ba ví dụ hằng tính nội môi được đề cương nêu trực tiếp là độ pH, nồng độ đường huyết và áp suất thẩm thấu của dịch ngoại bào.",
     "optionExplanations": {
       "A": "pH nội môi là một trong ba ví dụ trực tiếp được đề cập.",
       "B": "Đường huyết là một trong ba ví dụ trực tiếp được đề cập.",
@@ -1258,24 +1258,32 @@
     "sourceNumber": 39,
     "chapterId": "dai-cuong-benh-sinh",
     "chapterName": "Chương 1: Đại cương cơ thể người & Bệnh sinh",
-    "prompt": "Trong 4 ví dụ về điều hòa ngược của giáo trình (đường huyết, co tử cung khi chuyển dạ, điều hòa thân nhiệt, $\\text{CO}_2$ máu tăng), hãy điền số lượng ví dụ thuộc mỗi loại điều hòa ngược:",
-    "options": [],
-    "correctKey": null,
-    "inputFields": [
+    "prompt": "Trong bốn ví dụ về điều hòa ngược của giáo trình (đường huyết, co tử cung khi chuyển dạ, điều hòa thân nhiệt, $\\text{CO}_2$ máu tăng), số lượng ví dụ thuộc điều hòa ngược âm tính và dương tính lần lượt là:",
+    "options": [
       {
-        "key": "am_tinh",
-        "label": "Số ví dụ âm tính",
-        "type": "integer",
-        "answer": 3
+        "key": "A",
+        "text": "$3$ âm tính và $1$ dương tính."
       },
       {
-        "key": "duong_tinh",
-        "label": "Số ví dụ dương tính",
-        "type": "integer",
-        "answer": 1
+        "key": "B",
+        "text": "$2$ âm tính và $2$ dương tính."
+      },
+      {
+        "key": "C",
+        "text": "$1$ âm tính và $3$ dương tính."
+      },
+      {
+        "key": "D",
+        "text": "$4$ âm tính và $0$ dương tính."
       }
     ],
-    "explanation": "Trong 4 ví dụ ở bảng điều hòa ngược: đường huyết, điều hòa thân nhiệt và $\\text{CO}_2$ máu tăng là 3 ví dụ điều hòa ngược âm tính; co tử cung khi chuyển dạ là 1 ví dụ điều hòa ngược dương tính.",
+    "correctKey": "A",
+    "explanation": "Trong $4$ ví dụ của bảng điều hòa ngược: đường huyết (insulin/glucagon), điều hòa thân nhiệt (nóng/lạnh) và $\\text{CO}_2$ máu tăng (tăng thông khí) là $3$ ví dụ điều hòa ngược âm tính giúp giảm sai lệch; co tử cung khi chuyển dạ (oxytocin) là $1$ ví dụ điều hòa ngược dương tính.",
+    "optionExplanations": {
+      "B": "Trong bốn ví dụ này không chia đều $2$–$2$ vì điều hòa thân nhiệt và thải $\\text{CO}_2$ đều là âm tính.",
+      "C": "Đảo ngược số lượng: điều hòa ngược âm tính mới chiếm đa số ($3$ ví dụ), chỉ có chuyển dạ là dương tính.",
+      "D": "Co tử cung khi chuyển dạ khuếch đại cơn co đến khi sổ thai nên là điều hòa ngược dương tính, không phải $0$."
+    },
     "active": true
   },
   {
@@ -1283,24 +1291,32 @@
     "sourceNumber": 40,
     "chapterId": "dai-cuong-benh-sinh",
     "chapterName": "Chương 1: Đại cương cơ thể người & Bệnh sinh",
-    "prompt": "Điền các số lượng tương ứng trong đại cương sinh lý – bệnh sinh: số đặc điểm cơ bản của sự sống và số giai đoạn lâm sàng của diễn biến bệnh:",
-    "options": [],
-    "correctKey": null,
-    "inputFields": [
+    "prompt": "Theo đề cương đại cương cơ thể người và bệnh sinh, số đặc điểm cơ bản của sự sống và số giai đoạn lâm sàng của diễn biến bệnh lần lượt là:",
+    "options": [
       {
-        "key": "dac_diem_su_song",
-        "label": "Đặc điểm sự sống",
-        "type": "integer",
-        "answer": 3
+        "key": "A",
+        "text": "$4$ đặc điểm và $3$ giai đoạn."
       },
       {
-        "key": "giai_doan_lam_sang",
-        "label": "Giai đoạn lâm sàng",
-        "type": "integer",
-        "answer": 4
+        "key": "B",
+        "text": "$3$ đặc điểm và $3$ giai đoạn."
+      },
+      {
+        "key": "C",
+        "text": "$4$ đặc điểm và $4$ giai đoạn."
+      },
+      {
+        "key": "D",
+        "text": "$3$ đặc điểm và $4$ giai đoạn."
       }
     ],
-    "explanation": "Sự sống có 3 đặc điểm cơ bản (thay cũ đổi mới, chịu kích thích, sinh sản giống mình); về lâm sàng, diễn biến bệnh chia thành 4 giai đoạn (tiềm tàng, khởi phát, toàn phát, kết thúc).",
+    "correctKey": "D",
+    "explanation": "Sự sống có $3$ đặc điểm cơ bản (thay cũ đổi mới qua đồng hóa/dị hóa, chịu kích thích, sinh sản giống mình); còn về lâm sàng, diễn biến của một bệnh thường chia làm $4$ giai đoạn (tiềm tàng, khởi phát, toàn phát, kết thúc).",
+    "optionExplanations": {
+      "A": "Đảo ngược giữa số đặc điểm sự sống ($3$) và số giai đoạn lâm sàng của bệnh ($4$).",
+      "B": "Diễn biến lâm sàng của bệnh gồm đủ $4$ giai đoạn (tiềm tàng, khởi phát, toàn phát, kết thúc), không phải $3$.",
+      "C": "Sự sống chỉ nêu $3$ đặc điểm cơ bản trong giáo trình, không phải $4$."
+    },
     "active": true
   },
   {
@@ -1328,7 +1344,7 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Ở nam trẻ khỏe mạnh $70\\text{ kg}$, tổng lượng nước chiếm $60\\%$ trọng lượng cơ thể, tức $0{,}6 \\times 70 = 42\\text{ L}$.",
+    "explanation": "Ở nam trẻ khỏe mạnh $70\\text{ kg}$, tổng lượng nước chiếm $60\\%$ trọng lượng cơ thể ($0{,}6 \\times 70 = 42\\text{ L}$), phân bố vào khoang nội bào ($40\\% = 28\\text{ L}$) và khoang ngoại bào ($20\\% = 14\\text{ L}$).",
     "optionExplanations": {
       "A": "$70\\%$ ($49\\text{ L}$) không phải mốc chuẩn trong bảng phân bố dịch của giáo trình.",
       "B": "$40\\%$ ($28\\text{ L}$) là tỷ lệ và thể tích của riêng khoang dịch nội bào.",
@@ -1493,7 +1509,7 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Theo tài liệu, chức năng quan trọng nhất của dịch não tủy là làm lớp đệm cơ học và bảo vệ não bộ bên trong hộp sọ.",
+    "explanation": "Não bộ nằm trong hộp sọ cứng không giãn nở; dịch não tủy bao quanh não và tủy sống đóng vai trò lớp đệm lỏng hấp thụ sang chấn cơ học, giúp nâng đỡ và bảo vệ mô não khỏi va đập.",
     "optionExplanations": {
       "A": "Glycogen được dự trữ chủ yếu ở gan và cơ, không phải chức năng chính của dịch não tủy.",
       "B": "Tạo $80\\%$ áp suất keo huyết tương là vai trò của albumin trong máu.",
@@ -1922,7 +1938,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Khuếch tán diễn ra nhanh hơn khi chất có kích thước nhỏ hơn và độ tan trong lipid cao hơn, nên X khuếch tán nhanh hơn Y.",
+    "explanation": "Tốc độ khuếch tán qua lớp lipid kép tỉ lệ thuận với độ tan trong lipid và tỉ lệ nghịch với kích thước phân tử: phân tử nhỏ hơn và dễ tan trong lipid hơn (X) thấm qua lõi kỵ nước của màng nhanh hơn (Y).",
     "optionExplanations": {
       "B": "Phân tử lớn hơn và kém tan trong lipid (Y) gặp lực cản lớn hơn khi qua lớp lipid kép.",
       "C": "Khuếch tán thụ động không đòi hỏi năng lượng ATP.",
@@ -2516,7 +2532,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Có $3$ phát biểu đúng là (2), (3) và (4). Phát biểu (1) sai vì ở trạng thái nghỉ, mặt trong màng âm hơn mặt ngoài.",
+    "explanation": "Có $3$ phát biểu đúng: (2) nêu đủ $3$ yếu tố tạo điện thế nghỉ; (3) khử cực do kênh $\\text{Na}^+$ mở nhanh cho $\\text{Na}^+$ vào; (4) tái cực do kênh $\\text{Na}^+$ bất hoạt và kênh $\\text{K}^+$ mở cho $\\text{K}^+$ ra. Phát biểu (1) sai vì lúc nghỉ mặt trong màng âm hơn mặt ngoài (khoảng $-90\\text{ mV}$).",
     "optionExplanations": {
       "B": "Cả ba phát biểu (2), (3), (4) đều đúng.",
       "C": "Có nhiều hơn $1$ phát biểu đúng.",
@@ -2549,7 +2565,7 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Albumin tạo khoảng $80\\%$ áp suất keo giúp giữ nước trong lòng mạch; do đó tăng albumin sẽ tăng giữ nước trong mạch chứ không gây phù mô kẽ.",
+    "explanation": "Albumin huyết tương tạo khoảng $80\\%$ áp suất keo giúp kéo và giữ nước ở lại trong lòng mạch, nên tăng albumin làm tăng giữ nước trong mạch (chống phù) chứ không gây phù mô kẽ. Phù xảy ra khi tăng áp lực thủy tĩnh mao mạch đẩy dịch ra hoặc giảm áp suất keo huyết tương.",
     "optionExplanations": {
       "A": "Tăng áp lực thủy tĩnh mao mạch là cơ chế đẩy dịch ra mô kẽ gây phù.",
       "B": "Giảm áp suất keo huyết tương làm giảm lực kéo nước lại vào mạch nên gây phù.",
@@ -2714,7 +2730,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Khuếch tán nhanh hơn khi diện tích màng lớn hơn và màng mỏng hơn; kết hợp cả hai thay đổi này làm tốc độ khuếch tán tăng lên rõ rệt.",
+    "explanation": "Tốc độ khuếch tán thụ động tỉ lệ thuận với diện tích màng và tỉ lệ nghịch với bề dày màng: màng mỏng hơn một nửa giúp rút ngắn quãng đường khuếch tán (tăng $2$ lần) và diện tích lớn gấp $3$ lần giúp tăng lưu lượng qua màng rõ rệt.",
     "optionExplanations": {
       "A": "Màng càng mỏng thì quãng đường khuếch tán càng ngắn nên khuếch tán càng nhanh chứ không giảm.",
       "C": "Tốc độ khuếch tán không chỉ phụ thuộc chênh lệch nồng độ mà còn phụ thuộc diện tích và bề dày màng.",
@@ -2747,7 +2763,7 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Cả khuếch tán trực tiếp qua lớp lipid kép lẫn khuếch tán qua kênh protein đều là khuếch tán thụ động: đi xuôi bậc thang điện hóa và không cần năng lượng chuyển hóa.",
+    "explanation": "Cả khuếch tán trực tiếp qua lớp lipid kép (cho chất tan trong lipid như $\\text{O}_2, \\text{CO}_2$) lẫn khuếch tán qua kênh protein (cho ion) đều là vận chuyển thụ động: chất đi xuôi bậc thang điện hóa mà không tiêu tốn năng lượng chuyển hóa (ATP).",
     "optionExplanations": {
       "A": "Albumin là đại phân tử không khuếch tán tự do qua kênh ion hay lớp lipid kép.",
       "B": "Đi ngược bậc thang nồng độ bằng ATP là vận chuyển tích cực.",
@@ -2780,7 +2796,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Pha khử cực nhanh của điện thế hoạt động do kênh $\\text{Na}^+$ phụ thuộc điện thế mở nhanh gây ra, không phải do bơm $\\text{Na}^+/\\text{K}^+\\text{-ATPase}$.",
+    "explanation": "Bơm $\\text{Na}^+/\\text{K}^+\\text{-ATPase}$ dùng $1\\text{ ATP}$ đưa $3\\text{ Na}^+$ ra và $2\\text{ K}^+$ vào để duy trì chênh lệch ion, hạn chế tế bào trương và góp phần tạo điện thế nghỉ ($-4\\text{ mV}$). Bơm KHÔNG tạo pha khử cực nhanh; pha này do kênh $\\text{Na}^+$ phụ thuộc điện thế mở nhanh gây ra.",
     "optionExplanations": {
       "A": "Duy trì chênh lệch nồng độ $\\text{Na}^+$ và $\\text{K}^+$ là chức năng nền tảng của bơm.",
       "C": "Bơm góp phần tạo điện thế nghỉ cả gián tiếp (duy trì gradient) lẫn trực tiếp ($-4\\text{ mV}$).",
@@ -2846,7 +2862,7 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Nhiệt độ cao hơn là một trong những yếu tố làm khuếch tán diễn ra nhanh hơn, bên cạnh đặc tính phân tử nhỏ và dễ tan trong lipid của chất X.",
+    "explanation": "Nhiệt độ cao hơn làm tăng động năng chuyển động nhiệt của các phân tử và tăng tính lỏng của màng, từ đó làm tăng tốc độ khuếch tán thụ động của chất X tan trong lipid qua màng.",
     "optionExplanations": {
       "A": "Tăng nhiệt độ làm tăng động năng phân tử và tính lỏng màng nên khuếch tán nhanh hơn, không phải đông đặc.",
       "B": "Chất tan trong lipid chính là nhóm đi trực tiếp qua lớp lipid kép dễ dàng nhất.",
@@ -2859,30 +2875,32 @@
     "sourceNumber": 88,
     "chapterId": "dich-te-bao-dien-the",
     "chapterName": "Chương 2: Dịch cơ thể, Muối nước, Tế bào & Điện thế",
-    "prompt": "Theo bảng phân bố dịch của mẫu nam trẻ khỏe mạnh trong giáo trình, hãy điền tỷ lệ phần trăm ($\\%$) so với trọng lượng cơ thể của tổng lượng nước, dịch nội bào và dịch ngoại bào:",
-    "options": [],
-    "correctKey": null,
-    "inputFields": [
+    "prompt": "Theo bảng phân bố dịch của mẫu nam trẻ khỏe mạnh $70\\text{ kg}$ trong giáo trình, tỷ lệ phần trăm theo trọng lượng cơ thể của tổng lượng nước, dịch nội bào và dịch ngoại bào lần lượt là:",
+    "options": [
       {
-        "key": "tong_nuoc",
-        "label": "Tổng lượng nước (%)",
-        "type": "integer",
-        "answer": 60
+        "key": "A",
+        "text": "$60\\%$ – $40\\%$ – $20\\%$."
       },
       {
-        "key": "noi_bao",
-        "label": "Dịch nội bào (%)",
-        "type": "integer",
-        "answer": 40
+        "key": "B",
+        "text": "$60\\%$ – $45\\%$ – $15\\%$."
       },
       {
-        "key": "ngoai_bao",
-        "label": "Dịch ngoại bào (%)",
-        "type": "integer",
-        "answer": 20
+        "key": "C",
+        "text": "$70\\%$ – $50\\%$ – $20\\%$."
+      },
+      {
+        "key": "D",
+        "text": "$60\\%$ – $55\\%$ – $5\\%$."
       }
     ],
-    "explanation": "Theo bảng tỷ lệ dịch mẫu nam $70\\text{ kg}$: tổng lượng nước chiếm $60\\%$ ($42\\text{ L}$), dịch nội bào chiếm $40\\%$ ($28\\text{ L}$) và dịch ngoại bào chiếm $20\\%$ ($14\\text{ L}$).",
+    "correctKey": "A",
+    "explanation": "Ở mẫu nam trẻ khỏe mạnh $70\\text{ kg}$, tổng lượng nước chiếm $60\\%$ ($42\\text{ L}$), gồm dịch nội bào $40\\%$ ($28\\text{ L}$) và dịch ngoại bào $20\\%$ ($14\\text{ L}$, trong đó $15\\%$ dịch kẽ và $5\\%$ huyết tương).",
+    "optionExplanations": {
+      "B": "Mốc $15\\%$ là của riêng dịch kẽ, chưa cộng thêm $5\\%$ huyết tương để ra đủ $20\\%$ dịch ngoại bào.",
+      "C": "Tổng lượng nước ở nam trưởng thành trong sách là $60\\%$ và nội bào là $40\\%$, không phải $70\\%$ và $50\\%$.",
+      "D": "Bẫy đề nhầm: mốc $5\\%$ thuộc về huyết tương chứ không phải toàn bộ dịch ngoại bào ($20\\%$)."
+    },
     "active": true
   },
   {
@@ -2890,30 +2908,32 @@
     "sourceNumber": 89,
     "chapterId": "dich-te-bao-dien-the",
     "chapterName": "Chương 2: Dịch cơ thể, Muối nước, Tế bào & Điện thế",
-    "prompt": "Khi bơm $\\text{Na}^+/\\text{K}^+\\text{-ATPase}$ sử dụng hết $5$ phân tử ATP, hãy điền số ion $\\text{Na}^+$ được đưa ra ngoài, số ion $\\text{K}^+$ được đưa vào trong và độ chênh số ion ròng bị bơm ra ngoài (số $\\text{Na}^+$ ra trừ số $\\text{K}^+$ vào):",
-    "options": [],
-    "correctKey": null,
-    "inputFields": [
+    "prompt": "Khi bơm $\\text{Na}^+/\\text{K}^+\\text{-ATPase}$ sử dụng hết $5$ phân tử ATP, số ion $\\text{Na}^+$ được đưa ra ngoài, số ion $\\text{K}^+$ được đưa vào trong và độ chênh số ion dương ròng bị bơm ra ngoài lần lượt là:",
+    "options": [
       {
-        "key": "na_ra",
-        "label": "Số Na⁺ ra ngoài",
-        "type": "integer",
-        "answer": 15
+        "key": "A",
+        "text": "$12\\text{ Na}^+$ ra; $8\\text{ K}^+$ vào; chênh ròng $4$ ion."
       },
       {
-        "key": "k_vao",
-        "label": "Số K⁺ vào trong",
-        "type": "integer",
-        "answer": 10
+        "key": "B",
+        "text": "$10\\text{ Na}^+$ ra; $15\\text{ K}^+$ vào; chênh ròng $5$ ion."
       },
       {
-        "key": "chenh_rong",
-        "label": "Chênh ion ròng ra",
-        "type": "integer",
-        "answer": 5
+        "key": "C",
+        "text": "$15\\text{ Na}^+$ ra; $10\\text{ K}^+$ vào; chênh ròng $5$ ion."
+      },
+      {
+        "key": "D",
+        "text": "$15\\text{ Na}^+$ ra; $15\\text{ K}^+$ vào; chênh ròng $0$ ion."
       }
     ],
-    "explanation": "Mỗi $1\\text{ ATP}$ bơm $3\\text{ Na}^+$ ra và $2\\text{ K}^+$ vào (đưa ròng $1$ ion dương ra ngoài). Với $5\\text{ ATP}$: đưa $5 \\times 3 = 15\\text{ Na}^+$ ra ngoài, $5 \\times 2 = 10\\text{ K}^+$ vào trong, chênh ròng là $15 - 10 = 5$ ion dương ra ngoài.",
+    "correctKey": "C",
+    "explanation": "Mỗi $1\\text{ ATP}$ bơm $3\\text{ Na}^+$ ra ngoài và $2\\text{ K}^+$ vào trong (tạo chênh ròng $1$ ion dương ra ngoài). Với $5\\text{ ATP}$: $5 \\times 3 = 15\\text{ Na}^+$ ra ngoài, $5 \\times 2 = 10\\text{ K}^+$ vào trong và chênh ròng là $15 - 10 = 5$ ion dương ra ngoài.",
+    "optionExplanations": {
+      "A": "Bộ số $12$ – $8$ – $4$ tương ứng với $4\\text{ ATP}$, không phải $5\\text{ ATP}$.",
+      "B": "Đảo ngược hệ số vận chuyển của bơm: đúng ra là $3\\text{ Na}^+$ ra và $2\\text{ K}^+$ vào chứ không phải $2\\text{ Na}^+$ và $3\\text{ K}^+$.",
+      "D": "Bơm $\\text{Na}^+/\\text{K}^+\\text{-ATPase}$ là bơm sinh điện không đối xứng ($3:2$), không bơm tỷ lệ $1:1$."
+    },
     "active": true
   },
   {
@@ -2921,30 +2941,32 @@
     "sourceNumber": 90,
     "chapterId": "dich-te-bao-dien-the",
     "chapterName": "Chương 2: Dịch cơ thể, Muối nước, Tế bào & Điện thế",
-    "prompt": "Trong ví dụ tr. 55 của giáo trình về điện thế nghỉ (nhập cả dấu trừ $-$), hãy điền giá trị đóng góp của khuếch tán $\\text{Na}^+$/$\\text{K}^+$, đóng góp trực tiếp của bơm $\\text{Na}^+/\\text{K}^+\\text{-ATPase}$ và tổng điện thế nghỉ (theo đơn vị $\\text{mV}$):",
-    "options": [],
-    "correctKey": null,
-    "inputFields": [
+    "prompt": "Trong ví dụ tr. 55 của giáo trình về điện thế nghỉ, phần đóng góp của khuếch tán $\\text{Na}^+$/$\\text{K}^+$, phần đóng góp trực tiếp của bơm $\\text{Na}^+/\\text{K}^+\\text{-ATPase}$ và tổng điện thế nghỉ lần lượt bằng:",
+    "options": [
       {
-        "key": "khuech_tan",
-        "label": "Khuếch tán (mV)",
-        "type": "integer",
-        "answer": -86
+        "key": "A",
+        "text": "$-80\\text{ mV}$; $-10\\text{ mV}$; $-90\\text{ mV}$."
       },
       {
-        "key": "bom",
-        "label": "Bơm góp (mV)",
-        "type": "integer",
-        "answer": -4
+        "key": "B",
+        "text": "$-86\\text{ mV}$; $-4\\text{ mV}$; $-90\\text{ mV}$."
       },
       {
-        "key": "tong",
-        "label": "Tổng điện thế (mV)",
-        "type": "integer",
-        "answer": -90
+        "key": "C",
+        "text": "$-86\\text{ mV}$; $+4\\text{ mV}$; $-82\\text{ mV}$."
+      },
+      {
+        "key": "D",
+        "text": "$-70\\text{ mV}$; $-20\\text{ mV}$; $-90\\text{ mV}$."
       }
     ],
-    "explanation": "Theo ví dụ tr. 55 giáo trình, khuếch tán $\\text{Na}^+$ và $\\text{K}^+$ tạo khoảng $-86\\text{ mV}$, bơm $\\text{Na}^+/\\text{K}^+\\text{-ATPase}$ góp trực tiếp thêm $-4\\text{ mV}$, tổng cộng tạo ra điện thế nghỉ $-90\\text{ mV}$.",
+    "correctKey": "B",
+    "explanation": "Theo ví dụ tr. 55 giáo trình, khuếch tán thụ động $\\text{Na}^+$ và $\\text{K}^+$ tạo khoảng $-86\\text{ mV}$, còn bơm $\\text{Na}^+/\\text{K}^+\\text{-ATPase}$ (đưa $3\\text{ Na}^+$ ra, $2\\text{ K}^+$ vào) góp trực tiếp thêm $-4\\text{ mV}$, tổng cộng tạo điện thế nghỉ $-90\\text{ mV}$.",
+    "optionExplanations": {
+      "A": "Các trị số $-80\\text{ mV}$ và $-10\\text{ mV}$ không đúng với ví dụ tr. 55 trong giáo trình.",
+      "C": "Bơm đưa ròng $1$ ion dương ra ngoài mỗi chu kỳ nên làm mặt trong âm thêm ($-4\\text{ mV}$) chứ không phải $+4\\text{ mV}$.",
+      "D": "Bơm chỉ góp trực tiếp $-4\\text{ mV}$ chứ không tới $-20\\text{ mV}$, và khuếch tán tạo $-86\\text{ mV}$ chứ không phải $-70\\text{ mV}$."
+    },
     "active": true
   },
   {
@@ -2972,7 +2994,7 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Viêm có bốn dấu hiệu kinh điển là sưng, nóng, đỏ và đau, phản ánh các biến đổi mạch máu và tác động của chất trung gian viêm tại mô tổn thương.",
+    "explanation": "Phản ứng viêm tạo ra bốn dấu hiệu kinh điển tại chỗ gồm sưng, nóng, đỏ, đau; các dấu hiệu này phản ánh tình trạng giãn mạch, tăng tính thấm thành mạch và kích thích đầu mút thần kinh tại mô tổn thương.",
     "optionExplanations": {
       "A": "Sốt cao, rét run, vã mồ hôi là diễn biến các giai đoạn của sốt toàn thân, còn xuất huyết là hậu quả giảm tiểu cầu.",
       "B": "Ăn nhiều, uống nhiều, tiểu nhiều, gầy sút là bốn biểu hiện kinh điển của bệnh đái tháo đường.",
@@ -3005,7 +3027,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Tại ổ viêm, giãn mạch làm tăng lượng máu ấm giàu oxy tới mô tổn thương, trực tiếp tạo ra dấu hiệu nóng và đỏ.",
+    "explanation": "Tại ổ viêm, sự giãn tiểu động mạch làm tăng lưu lượng máu ấm giàu oxy đổ về mô tổn thương, trực tiếp làm vùng viêm đỏ lên và nóng hơn so với mô lành xung quanh.",
     "optionExplanations": {
       "A": "Mô mỡ nâu sinh nhiệt không run giúp trẻ sơ sinh chống lạnh, không phải cơ chế gây nóng đỏ tại ổ viêm.",
       "C": "Co mạch làm giảm máu đến mô nên gây tái nhợt và lạnh chứ không gây nóng, đỏ.",
@@ -3071,7 +3093,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Viêm là phản ứng bảo vệ giúp khu trú ổ tổn thương, huy động yếu tố miễn dịch loại bỏ tác nhân gây hại và khởi động sửa chữa mô.",
+    "explanation": "Viêm là phản ứng bảo vệ tích cực giúp khu trú ổ tổn thương không cho tác nhân lan rộng, huy động bạch cầu và bổ thể loại bỏ tác nhân gây hại, đồng thời khởi động quá trình sửa chữa, tái tạo mô.",
     "optionExplanations": {
       "A": "Viêm thường đi kèm phóng thích chất gây sốt làm tăng thân nhiệt chứ không hạ xuống dưới $35^\\circ\\text{C}$.",
       "C": "Viêm tăng cường huy động bạch cầu và bổ thể để thực bào chứ không ngăn cản thực bào.",
@@ -3104,7 +3126,7 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Viêm có thể do nhiều nguyên nhân nhiễm trùng hoặc vô khuẩn gồm: nhiễm trùng, chấn thương cơ học, bỏng, hóa chất, hoại tử mô và phản ứng miễn dịch.",
+    "explanation": "Viêm không chỉ do nhiễm trùng mà có thể khởi phát bởi cả tác nhân vô khuẩn: nhiễm trùng, chấn thương cơ học, bỏng nhiệt, hóa chất, hoại tử mô và các phản ứng miễn dịch.",
     "optionExplanations": {
       "A": "Bỏng nhiệt chỉ là một trong nhiều nguyên nhân; viêm không giới hạn ở nhiệt độ trên $50^\\circ\\text{C}$.",
       "B": "Viêm cũng xảy ra do nguyên nhân vô khuẩn như chấn thương, bỏng, hóa chất, hoại tử mô hay miễn dịch.",
@@ -3170,7 +3192,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Các enzym và phản ứng hóa sinh trong cơ thể hoạt động tối ưu trong dải nhiệt độ hẹp, nên điều nhiệt nhằm giữ ổn định nhiệt độ mô sâu ($36\\text{--}37{,}5^\\circ\\text{C}$).",
+    "explanation": "Các enzym và phản ứng hóa sinh trong cơ thể hoạt động tối ưu trong một dải nhiệt độ hẹp ($36\\text{--}37{,}5^\\circ\\text{C}$), nên điều nhiệt giữ ổn định nhiệt độ mô sâu để bảo đảm chức năng các cơ quan sống còn.",
     "optionExplanations": {
       "A": "Người là động vật hằng nhiệt, không để thân nhiệt trung tâm chạy theo nhiệt độ môi trường.",
       "C": "Chuyển hóa cơ sở luôn sinh nhiệt liên tục để duy trì sự sống ngay cả khi nghỉ ngơi.",
@@ -3203,7 +3225,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Theo giáo trình, thân nhiệt dao động theo nhịp ngày đêm: thấp nhất vào khoảng $3\\text{--}6$ giờ sáng và cao nhất vào khoảng $14\\text{--}17$ giờ chiều.",
+    "explanation": "Theo nhịp ngày đêm sinh lý, thân nhiệt đạt mức thấp nhất vào khoảng $3\\text{--}6$ giờ sáng (khi chuyển hóa và hoạt động cơ giảm) và cao nhất vào khoảng $14\\text{--}17$ giờ chiều.",
     "optionExplanations": {
       "B": "Khoảng $23\\text{--}2$ giờ đêm thân nhiệt đang xu hướng giảm về mức thấp chứ không đạt đỉnh.",
       "C": "Nhịp ngày đêm là một trong các yếu tố sinh lý ảnh hưởng rõ đến thân nhiệt.",
@@ -3236,7 +3258,7 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Giáo trình ghi nhận thai kỳ ảnh hưởng đến thân nhiệt; vào tháng cuối thai kỳ, thân nhiệt có thể tăng thêm $0{,}5\\text{--}0{,}8^\\circ\\text{C}$.",
+    "explanation": "Thai kỳ là một yếu tố sinh lý làm tăng chuyển hóa và biến đổi nội tiết; theo giáo trình, vào tháng cuối thai kỳ thân nhiệt của thai phụ có thể tăng thêm $0{,}5\\text{--}0{,}8^\\circ\\text{C}$.",
     "optionExplanations": {
       "A": "Mức tăng $3{,}0^\\circ\\text{C}$ là sốt cao bệnh lý chứ không phải biến đổi sinh lý của thai kỳ.",
       "B": "Thai kỳ và chu kỳ kinh nguyệt đều là các yếu tố sinh lý ảnh hưởng đến thân nhiệt.",
@@ -3269,7 +3291,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Các yếu tố ảnh hưởng đến thân nhiệt gồm tuổi, nhịp ngày đêm, vận cơ, môi trường, chu kỳ kinh nguyệt, thai kỳ và bệnh lý; nhóm máu ABO/Rh không ảnh hưởng đến thân nhiệt.",
+    "explanation": "Nhóm máu hệ ABO và Rh là đặc điểm kháng nguyên trên màng hồng cầu (quyết định tương hợp truyền máu), hoàn toàn không ảnh hưởng đến cơ chế sinh nhiệt hay thải nhiệt. Các yếu tố ảnh hưởng thân nhiệt gồm tuổi, nhịp ngày đêm, vận cơ, môi trường, chu kỳ kinh nguyệt, thai kỳ và bệnh lý.",
     "optionExplanations": {
       "A": "Tuổi, nhịp ngày đêm và vận cơ đều tác động trực tiếp lên sinh nhiệt và thải nhiệt.",
       "C": "Nhiệt độ, độ ẩm môi trường và bệnh lý (như sốt, cường giáp) đều ảnh hưởng rõ rệt tới thân nhiệt.",
@@ -3302,7 +3324,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Sinh nhiệt bắt nguồn từ các phản ứng chuyển hóa, trong đó vận cơ và run cơ làm tăng mức sinh nhiệt lên rất rõ rệt.",
+    "explanation": "Sinh nhiệt bắt nguồn từ các phản ứng chuyển hóa trong cơ thể; khi vận cơ hoặc run cơ, hoạt động co cơ tiêu thụ ATP mạnh và giải phóng phần lớn năng lượng dưới dạng nhiệt, làm tăng sinh nhiệt rõ rệt nhất.",
     "optionExplanations": {
       "B": "Bay hơi mồ hôi là phương thức thải nhiệt quan trọng nhất, làm mất nhiệt ra môi trường.",
       "C": "Giãn mạch da là cơ chế tăng thải nhiệt chứ không phải sinh nhiệt.",
@@ -3335,7 +3357,7 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Cơ thể thải nhiệt qua bốn hình thức vật lý: dẫn truyền (qua tiếp xúc), đối lưu (qua dòng khí/nước), bức xạ (qua tia hồng ngoại) và bay hơi (khi nước chuyển thành hơi).",
+    "explanation": "Cơ thể thải nhiệt ra môi trường qua bốn hình thức vật lý: dẫn truyền (truyền trực tiếp qua bề mặt tiếp xúc), đối lưu (qua dòng khí hoặc nước chuyển động), bức xạ (phát tia hồng ngoại) và bay hơi (nước lỏng chuyển thành hơi mang theo nhiệt).",
     "optionExplanations": {
       "A": "Đây là các cơ chế vận chuyển vật chất qua màng tế bào và mao mạch, không phải bốn hình thức thải nhiệt.",
       "B": "Co mạch và run cơ là cơ chế chống lạnh để giữ nhiệt và sinh nhiệt, không phải bốn hình thức thải nhiệt.",
@@ -3368,7 +3390,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Sách xác định bay hơi mồ hôi là phương thức thải nhiệt quan trọng nhất, đặc biệt khi nhiệt độ môi trường cao hơn hoặc bằng thân nhiệt.",
+    "explanation": "Trong bốn hình thức thải nhiệt, bay hơi mồ hôi giữ vai trò quan trọng nhất vì nó vẫn thải nhiệt hiệu quả ngay cả khi nhiệt độ môi trường bằng hoặc cao hơn thân nhiệt.",
     "optionExplanations": {
       "A": "Dẫn truyền chỉ chiếm phần nhỏ khi tiếp xúc trực tiếp với vật lạnh hơn.",
       "C": "Đối lưu phụ thuộc dòng khí hoặc nước lưu thông và chênh lệch nhiệt độ, không quan trọng bằng bay hơi khi chống nóng.",
@@ -3467,7 +3489,7 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Để chống nóng, cơ thể huy động bài tiết mồ hôi (bay hơi giữ vai trò chủ đạo), giãn mạch da (tăng đưa máu ra ngoại vi thải nhiệt) và tăng thông khí ở đường hô hấp trên.",
+    "explanation": "Để chống nóng, cơ thể huy động đồng thời ba đáp ứng: bài tiết mồ hôi (bay hơi giữ vai trò chủ đạo), giãn mạch da (đưa máu ấm ra bề mặt tăng thải nhiệt) và tăng thông khí ở đường hô hấp trên.",
     "optionExplanations": {
       "A": "Co mạch da, run cơ và mô mỡ nâu là cơ chế chống lạnh, không phải chống nóng.",
       "B": "Giảm mồ hôi và co mạch da làm giữ nhiệt, khiến cơ thể bị quá nhiệt thêm.",
@@ -3500,7 +3522,7 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Cơ thể chống lạnh bằng cách co mạch da để hạn chế mất nhiệt ra ngoại vi, đồng thời tăng sinh nhiệt chủ yếu qua co cơ và run cơ.",
+    "explanation": "Khi gặp lạnh, cơ thể vừa giảm mất nhiệt bằng cách co mạch da (giảm máu ra ngoại vi), vừa tăng sinh nhiệt chủ yếu nhờ co cơ và run cơ để giữ vững thân nhiệt trung tâm.",
     "optionExplanations": {
       "A": "Giảm chuyển hóa cơ sở sẽ làm giảm sinh nhiệt, bất lợi khi trời lạnh.",
       "B": "Giãn mạch da và vã mồ hôi là phản ứng chống nóng.",
@@ -3533,7 +3555,7 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Theo tài liệu, sinh nhiệt không run ở mô mỡ nâu rất quan trọng ở trẻ sơ sinh để chống lạnh khi hệ thống run cơ chưa phát triển hoàn chỉnh.",
+    "explanation": "Trẻ sơ sinh chưa phát triển hoàn chỉnh phản xạ run cơ chống lạnh nên sinh nhiệt không run ở mô mỡ nâu giữ vai trò đặc biệt quan trọng giúp tạo nhiệt nhanh bảo vệ trẻ khỏi hạ thân nhiệt.",
     "optionExplanations": {
       "A": "Ở giai đoạn sốt lui, cơ thể đang giảm sinh nhiệt và tăng thải nhiệt để hạ thân nhiệt.",
       "B": "Vận động viên chạy marathon sinh nhiệt chủ yếu từ vận cơ và cần thải nhiệt chứ không chống lạnh.",
@@ -3566,7 +3588,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Khoảng điều nhiệt theo sách là $0\\text{--}50^\\circ\\text{C}$, phụ thuộc vào độ ẩm, tốc độ gió và điều kiện tiếp xúc.",
+    "explanation": "Theo giáo trình, khoảng nhiệt độ môi trường mà cơ thể người có thể điều nhiệt được là $0\\text{--}50^\\circ\\text{C}$, nhưng giới hạn thực tế còn phụ thuộc chặt chẽ vào độ ẩm không khí, tốc độ gió và điều kiện tiếp xúc.",
     "optionExplanations": {
       "B": "Giới hạn thực tế rộng hơn $15\\text{--}37^\\circ\\text{C}$ và luôn chịu ảnh hưởng bởi độ ẩm và gió.",
       "C": "$36\\text{--}37{,}5^\\circ\\text{C}$ là khoảng trị số của thân nhiệt trung tâm, không phải khoảng nhiệt độ môi trường điều nhiệt.",
@@ -3632,7 +3654,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Trung tâm điều nhiệt nằm ở vùng dưới đồi, nơi tiếp nhận tín hiệu nhiệt và thiết lập nhiệt độ chuẩn (set-point).",
+    "explanation": "Trung tâm điều nhiệt nằm ở vùng dưới đồi, nơi tiếp nhận thông tin từ thụ thể nhiệt ngoại vi và trung tâm để thiết lập nhiệt độ chuẩn (set-point) và điều phối các đáp ứng giữ hoặc thải nhiệt.",
     "optionExplanations": {
       "A": "Tiểu não điều hòa thăng bằng và phối hợp vận động, không phải trung tâm điều nhiệt.",
       "C": "Tủy sống chỉ dẫn truyền và thực hiện phản xạ tủy, không giữ vai trò trung tâm điều nhiệt.",
@@ -3665,7 +3687,7 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Sốt là tình trạng tăng thân nhiệt chủ động do điểm đặt nhiệt độ chuẩn ở vùng dưới đồi bị nâng lên cao hơn bình thường.",
+    "explanation": "Khác với tăng thân nhiệt thụ động do môi trường nóng (set-point không đổi), sốt là sự tăng thân nhiệt chủ động do vùng dưới đồi nâng nhiệt độ chuẩn (set-point) lên cao hơn bình thường.",
     "optionExplanations": {
       "A": "Ở giai đoạn sốt tăng, sinh nhiệt lớn hơn thải nhiệt ($\\text{SN}/\\text{TN} > 1$); chỉ đến sốt lui mới $< 1$.",
       "B": "Nếu hạ nhiệt độ chuẩn xuống thấp thì cơ thể sẽ tăng thải nhiệt để hạ thân nhiệt chứ không gây sốt.",
@@ -3797,7 +3819,7 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Sốt vừa phải có thể hỗ trợ đáp ứng bảo vệ chống tác nhân gây bệnh, nhưng nếu quá cao hoặc kéo dài sẽ làm tăng tiêu hao năng lượng (CHCS tăng) và mất nước (qua mồ hôi, hô hấp).",
+    "explanation": "Sốt mức độ vừa có thể hỗ trợ đáp ứng bảo vệ (tăng hoạt động miễn dịch, ức chế một số tác nhân), nhưng nếu sốt quá cao hoặc kéo dài sẽ làm tăng chuyển hóa tiêu hao năng lượng và gây mất nước nặng qua mồ hôi, hô hấp.",
     "optionExplanations": {
       "A": "Sốt là phản ứng bảo vệ có lợi trong giới hạn nhất định, không phải luôn có hại tuyệt đối.",
       "B": "Sốt làm tăng chuyển hóa cơ sở (tăng $1^\\circ\\text{C}$ làm CHCS tăng trung bình $10\\%$), không giúp tiết kiệm năng lượng.",
@@ -3896,7 +3918,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Đau trong viêm do các chất trung gian viêm và phù mô (hệ quả của tăng tính thấm thành mạch) gây ra; dự trữ glycogen không phải nguyên nhân gây đau trong viêm.",
+    "explanation": "Glycogen là dạng dự trữ glucid trong tế bào gan và cơ để cung cấp năng lượng, hoàn toàn không tham gia gây đau tại ổ viêm. Đau trong viêm do các chất trung gian viêm kích thích thụ thể đau và tình trạng phù mô (hệ quả của tăng tính thấm thành mạch) chèn ép đầu mút thần kinh.",
     "optionExplanations": {
       "A": "Phù mô chèn ép vào các đầu mút thần kinh cảm giác gây đau.",
       "C": "Chất trung gian viêm kích thích trực tiếp các thụ thể đau tại ổ viêm.",
@@ -3995,7 +4017,7 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Theo đề cương: giãn mạch gây nóng và đỏ; tăng tính thấm thành mạch gây sưng; chất trung gian viêm và phù mô gây đau.",
+    "explanation": "Tại ổ viêm, giãn mạch đưa nhiều máu ấm tới mô gây nóng và đỏ; tăng tính thấm thành mạch làm dịch thoát ra mô kẽ gây sưng; các chất trung gian viêm kích thích thụ thể đau kết hợp phù mô chèn ép gây đau.",
     "optionExplanations": {
       "A": "Phương án này hoán đổi cơ chế gây sưng với cơ chế gây nóng, đỏ.",
       "B": "Co mạch làm tái lạnh chứ không gây nóng đỏ, và giảm tính thấm không gây sưng.",
@@ -4028,7 +4050,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Phát biểu (1) và (4) đúng. Phát biểu (2) đảo ngược vai trò giãn mạch (gây nóng, đỏ) và tăng tính thấm thành mạch (gây sưng); phát biểu (3) sai vì viêm còn do chấn thương, bỏng, hóa chất, hoại tử mô và miễn dịch.",
+    "explanation": "Phát biểu (1) đúng ($4$ dấu hiệu viêm) và (4) đúng (ý nghĩa bảo vệ của viêm). Phát biểu (2) sai vì giãn mạch gây nóng đỏ còn tăng tính thấm thành mạch gây sưng; (3) sai vì viêm còn do chấn thương, bỏng, hóa chất, hoại tử mô và phản ứng miễn dịch.",
     "optionExplanations": {
       "B": "Phát biểu (2) sai về cơ chế của nóng/đỏ và sưng.",
       "C": "Cả hai phát biểu (2) và (3) đều sai về cơ chế dấu hiệu viêm và nguyên nhân gây viêm.",
@@ -4061,7 +4083,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Có $3$ phát biểu đúng là (1), (3) và (4). Phát biểu (2) sai vì theo nhịp ngày đêm, thân nhiệt thấp nhất lúc $3\\text{--}6$ giờ sáng và cao nhất lúc $14\\text{--}17$ giờ.",
+    "explanation": "Có $3$ phát biểu đúng: (1) thân nhiệt trung tâm $36\\text{--}37{,}5^\\circ\\text{C}$, (3) tháng cuối thai kỳ tăng $0{,}5\\text{--}0{,}8^\\circ\\text{C}$, (4) trung tâm điều nhiệt ở vùng dưới đồi. Phát biểu (2) sai vì thân nhiệt thấp nhất lúc $3\\text{--}6$ giờ sáng và cao nhất lúc $14\\text{--}17$ giờ.",
     "optionExplanations": {
       "A": "Số phát biểu đúng nhiều hơn $1$.",
       "C": "Phát biểu (2) đảo ngược giờ thấp nhất và cao nhất trong ngày.",
@@ -4259,7 +4281,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Để chống nóng, cơ thể phải giãn mạch da (đưa máu ra bề mặt thải nhiệt) và tăng thông khí đường hô hấp trên, không phải co mạch và giảm thông khí.",
+    "explanation": "Phát biểu này SAI vì khi chống nóng cơ thể phải giãn mạch da (đưa máu ra ngoài thải nhiệt) và tăng thông khí đường hô hấp trên, không phải co mạch và giảm thông khí. Co mạch da là đáp ứng chống lạnh để giữ nhiệt.",
     "optionExplanations": {
       "B": "Đây là thông tin đúng về vai trò chủ đạo của bay hơi mồ hôi khi chống nóng.",
       "C": "Đây là cơ chế đúng của đáp ứng chống lạnh.",
@@ -4325,7 +4347,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Các nhận định (1), (3) và (4) đúng. Nhận định (2) sai vì rét run với $\\text{SN}/\\text{TN} > 1$ là biểu hiện của giai đoạn sốt tăng; còn sốt đứng có da nóng, thân nhiệt cao ổn định và $\\text{SN}/\\text{TN} \\approx 1$.",
+    "explanation": "Có $3$ nhận định đúng là (1) sốt do tăng set-point ở vùng dưới đồi, (3) sốt cao/kéo dài gây hao năng lượng và mất nước, (4) sốt vừa hỗ trợ bảo vệ. Nhận định (2) sai vì rét run và $\\text{SN}/\\text{TN} > 1$ thuộc giai đoạn sốt tăng, không phải sốt đứng ($\\text{SN}/\\text{TN} \\approx 1$).",
     "optionExplanations": {
       "A": "Nhận định (2) mô tả nhầm sốt tăng thành sốt đứng.",
       "C": "Nhận định (2) sai về giai đoạn sốt đứng.",
@@ -4523,7 +4545,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Sốt vừa phải có thể hỗ trợ đáp ứng bảo vệ, nhưng khi sốt quá cao hoặc kéo dài thì gây hại do tăng tiêu hao năng lượng và mất nước.",
+    "explanation": "Sốt vừa phải hỗ trợ đáp ứng bảo vệ, viêm khu trú tác nhân và vã mồ hôi giúp chống nóng; riêng sốt quá cao hoặc kéo dài là tình trạng bất lợi vì làm tăng tiêu hao năng lượng quá mức (tăng $1^\\circ\\text{C}$ làm CHCS tăng $\\approx 10\\%$) và mất nước.",
     "optionExplanations": {
       "B": "Giãn mạch và bay hơi mồ hôi là phản xạ điều nhiệt sinh lý chống nóng.",
       "C": "Viêm có vai trò khu trú, loại bỏ tác nhân và khởi động sửa chữa mô.",
@@ -4536,30 +4558,32 @@
     "sourceNumber": 139,
     "chapterId": "viem-dieu-nhiet-sot",
     "chapterName": "Chương 3: Viêm, Điều nhiệt & Sốt",
-    "prompt": "Theo nhịp ngày đêm trong giáo trình, hãy điền khung giờ thân nhiệt đạt mức thấp nhất (từ giờ đến giờ) và giờ bắt đầu đạt vùng cao nhất (buổi chiều):",
-    "options": [],
-    "correctKey": null,
-    "inputFields": [
+    "prompt": "Theo nhịp ngày đêm trong giáo trình, thân nhiệt đạt mức thấp nhất và lên mức cao nhất vào những khung giờ nào trong ngày?",
+    "options": [
       {
-        "key": "thap_tu",
-        "label": "Thấp nhất từ (giờ)",
-        "type": "integer",
-        "answer": 3
+        "key": "A",
+        "text": "Thấp nhất khoảng $0\\text{--}3$ giờ sáng; cao nhất khoảng $11\\text{--}14$ giờ."
       },
       {
-        "key": "thap_den",
-        "label": "Thấp nhất đến (giờ)",
-        "type": "integer",
-        "answer": 6
+        "key": "B",
+        "text": "Thấp nhất khoảng $5\\text{--}8$ giờ sáng; cao nhất khoảng $17\\text{--}20$ giờ tối."
       },
       {
-        "key": "cao_tu",
-        "label": "Cao nhất từ (giờ)",
-        "type": "integer",
-        "answer": 14
+        "key": "C",
+        "text": "Thấp nhất khoảng $3\\text{--}6$ giờ sáng; cao nhất khoảng $14\\text{--}17$ giờ chiều."
+      },
+      {
+        "key": "D",
+        "text": "Thấp nhất khoảng $22\\text{--}5$ giờ; cao nhất khoảng $12\\text{--}15$ giờ trưa."
       }
     ],
-    "explanation": "Theo sách giáo khoa, thân nhiệt theo nhịp ngày đêm thấp nhất vào khoảng $3\\text{--}6$ giờ sáng và cao nhất vào khoảng $14\\text{--}17$ giờ chiều.",
+    "correctKey": "C",
+    "explanation": "Theo sách giáo khoa Sinh lý học, thân nhiệt dao động theo nhịp ngày đêm: thấp nhất vào khoảng $3\\text{--}6$ giờ sáng (khi chuyển hóa cơ sở và vận cơ ở mức thấp) và cao nhất vào khoảng $14\\text{--}17$ giờ chiều.",
+    "optionExplanations": {
+      "A": "Mốc $0\\text{--}3$ giờ sáng là lúc thân nhiệt đang tiếp tục hạ xuống đáy ($3\\text{--}6$ giờ), chưa đạt đáy sớm ở $0\\text{--}3$ giờ.",
+      "B": "Lúc $5\\text{--}8$ giờ sáng thân nhiệt đã bắt đầu tăng lại sau khi thức dậy, còn $17\\text{--}20$ giờ tối thân nhiệt đã bắt đầu giảm.",
+      "D": "Khung $22\\text{--}5$ giờ là thời gian ngủ thông thường chứ không phải khung giờ đặc trưng của sách, và đỉnh thân nhiệt rơi vào $14\\text{--}17$ giờ chiều."
+    },
     "active": true
   },
   {
@@ -4567,30 +4591,32 @@
     "sourceNumber": 140,
     "chapterId": "viem-dieu-nhiet-sot",
     "chapterName": "Chương 3: Viêm, Điều nhiệt & Sốt",
-    "prompt": "Điền các giá trị số nguyên theo giáo trình điều nhiệt: cận dưới và cận trên của khoảng điều nhiệt ($^\\circ\\text{C}$), cùng tổng số hình thức thải nhiệt của cơ thể:",
-    "options": [],
-    "correctKey": null,
-    "inputFields": [
+    "prompt": "Theo giáo trình điều nhiệt, khoảng nhiệt độ môi trường cơ thể người có thể điều nhiệt được và số hình thức thải nhiệt của cơ thể lần lượt là:",
+    "options": [
       {
-        "key": "min_c",
-        "label": "Cận dưới (°C)",
-        "type": "integer",
-        "answer": 0
+        "key": "A",
+        "text": "$36\\text{--}37{,}5^\\circ\\text{C}$ và $4$ hình thức."
       },
       {
-        "key": "max_c",
-        "label": "Cận trên (°C)",
-        "type": "integer",
-        "answer": 50
+        "key": "B",
+        "text": "$10\\text{--}45^\\circ\\text{C}$ và $4$ hình thức."
       },
       {
-        "key": "hinh_thuc",
-        "label": "Số hình thức thải nhiệt",
-        "type": "integer",
-        "answer": 4
+        "key": "C",
+        "text": "$0\\text{--}50^\\circ\\text{C}$ và $4$ hình thức."
+      },
+      {
+        "key": "D",
+        "text": "$0\\text{--}50^\\circ\\text{C}$ và $3$ hình thức."
       }
     ],
-    "explanation": "Khoảng điều nhiệt theo sách là $0\\text{--}50^\\circ\\text{C}$ (tùy độ ẩm, gió và điều kiện tiếp xúc), và cơ thể thải nhiệt qua $4$ hình thức: dẫn truyền, đối lưu, bức xạ và bay hơi.",
+    "correctKey": "C",
+    "explanation": "Khoảng nhiệt độ môi trường cơ thể có thể điều nhiệt theo sách là $0\\text{--}50^\\circ\\text{C}$ (tùy độ ẩm, gió và tiếp xúc), và cơ thể thải nhiệt qua $4$ hình thức vật lý: dẫn truyền, đối lưu, bức xạ và bay hơi.",
+    "optionExplanations": {
+      "A": "$36\\text{--}37{,}5^\\circ\\text{C}$ là dải trị số của thân nhiệt trung tâm, không phải khoảng nhiệt độ môi trường điều nhiệt.",
+      "B": "Giới hạn trong sách rộng hơn $10\\text{--}45^\\circ\\text{C}$, cụ thể là $0\\text{--}50^\\circ\\text{C}$.",
+      "D": "Cơ thể có đủ $4$ hình thức thải nhiệt (dẫn truyền, đối lưu, bức xạ, bay hơi), không phải $3$."
+    },
     "active": true
   },
   {
@@ -4618,7 +4644,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Theo bài chuyển hóa, ba chất cung cấp năng lượng cho cơ thể là glucid, lipid và protid.",
+    "explanation": "Ba nhóm chất dinh dưỡng sinh năng lượng cho cơ thể là glucid, lipid và protid; trong đó glucid và lipid là nguồn cung cấp năng lượng chính, còn protid chủ yếu tạo hình nhưng vẫn tham gia sinh năng lượng khi cần. Vitamin, muối khoáng và nước không sinh năng lượng.",
     "optionExplanations": {
       "A": "Sắt, acid folic và B12 là nguyên liệu tạo máu, không phải nhóm chất sinh năng lượng chính.",
       "C": "Vitamin, chất khoáng và nước rất cần thiết cho sự sống nhưng không cung cấp năng lượng trực tiếp.",
@@ -4651,7 +4677,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Theo sách giáo khoa, glucid chiếm tỷ lệ năng lượng cao nhất trong khẩu phần ăn, khoảng $70\\%$.",
+    "explanation": "Theo sách giáo khoa, glucid là nguồn cung cấp năng lượng chính và chiếm tỷ lệ cao nhất trong khẩu phần ăn thông thường, khoảng $70\\%$ tổng năng lượng khẩu phần.",
     "optionExplanations": {
       "A": "Protid chủ yếu cung cấp acid amin tạo hình và chỉ đóng góp phần nhỏ năng lượng hơn glucid rất nhiều.",
       "C": "Lipid không chiếm tới $70\\%$ năng lượng khẩu phần chuẩn theo sách.",
@@ -4717,7 +4743,7 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Đái tháo đường là nhóm bệnh tăng glucose máu mạn tính do tụy giảm tiết insulin, mô đích giảm đáp ứng (giảm tác dụng) với insulin hoặc phối hợp cả hai cơ chế.",
+    "explanation": "Đái tháo đường là nhóm bệnh rối loạn chuyển hóa gây tăng glucose máu mạn tính do tụy giảm tiết insulin, mô đích giảm nhạy cảm (giảm tác dụng) với insulin, hoặc phối hợp cả hai cơ chế khiến glucose không vào tế bào hiệu quả.",
     "optionExplanations": {
       "A": "Đái tháo đường liên quan rối loạn tiết/tác dụng insulin, không phải do thiếu protid và lipid.",
       "B": "Bệnh đái tháo đường không xuất phát từ việc giảm tiết glucagon tuyệt đối.",
@@ -4750,7 +4776,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Bốn triệu chứng kinh điển của đái tháo đường gồm: ăn nhiều, uống nhiều, tiểu nhiều và gầy sút.",
+    "explanation": "Khi đường huyết tăng cao vượt ngưỡng tái hấp thu của thận gây mất glucose qua nước tiểu (tiểu nhiều, kéo theo mất nước làm uống nhiều) và tế bào thiếu năng lượng nội bào (gây ăn nhiều nhưng vẫn gầy sút), tạo nên bốn triệu chứng kinh điển.",
     "optionExplanations": {
       "B": "Đái tháo đường kinh điển gây tiểu nhiều, khát uống nhiều và gầy sút chứ không phải tiểu ít và tăng cân.",
       "C": "Đây là triệu chứng của hội chứng sốt cao, không phải bốn biểu hiện kinh điển của đái tháo đường.",
@@ -4783,7 +4809,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Đái tháo đường kéo dài gây tổn thương mạch máu nhỏ và lớn dẫn đến các biến chứng mạn: bệnh võng mạc, bệnh thận, bệnh thần kinh, loét bàn chân và bệnh mạch máu.",
+    "explanation": "Tăng glucose máu kéo dài làm tổn thương cả mạch máu nhỏ lẫn mạch máu lớn và dây thần kinh, dẫn đến các biến chứng mạn tính thường gặp: bệnh võng mạc, bệnh thận, bệnh thần kinh, loét bàn chân và bệnh mạch máu.",
     "optionExplanations": {
       "A": "Mày đay, sốc phản vệ và viêm da tiếp xúc thuộc nhóm bệnh quá mẫn miễn dịch.",
       "C": "Tăng thông khí hay hạ thân nhiệt ngoại vi không phải bộ biến chứng mạn của đái tháo đường.",
@@ -4816,7 +4842,7 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Theo ADA 2026, ngưỡng chẩn đoán đái tháo đường bằng glucose huyết tương lúc đói (nhịn ăn ít nhất $8$ giờ) là $\\ge 7{,}0\\text{ mmol/L}$.",
+    "explanation": "Theo bảng ngưỡng chẩn đoán đái tháo đường ở người không mang thai của ADA 2026, glucose huyết tương lúc đói (nhịn ăn ít nhất $8$ giờ) đạt ngưỡng chẩn đoán khi $\\ge 7{,}0\\text{ mmol/L}$.",
     "optionExplanations": {
       "A": "$\\ge 11{,}1\\text{ mmol/L}$ là ngưỡng của nghiệm pháp dung nạp glucose $2$ giờ hoặc glucose huyết tương bất kỳ kèm triệu chứng điển hình.",
       "B": "$6{,}5$ là ngưỡng phần trăm ($\\ge 6{,}5\\%$) của xét nghiệm HbA1c chuẩn hóa, không phải ngưỡng mmol/L của đường huyết đói.",
@@ -4849,7 +4875,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Ngưỡng glucose huyết tương $2$ giờ sau uống $75\\text{ g}$ glucose để chẩn đoán đái tháo đường theo ADA 2026 là $\\ge 11{,}1\\text{ mmol/L}$.",
+    "explanation": "Theo bảng ngưỡng chẩn đoán ADA 2026, trong nghiệm pháp dung nạp glucose đường uống ($75\\text{ g}$ glucose), giá trị glucose huyết tương sau $2$ giờ đạt ngưỡng chẩn đoán đái tháo đường khi $\\ge 11{,}1\\text{ mmol/L}$.",
     "optionExplanations": {
       "A": "$\\ge 7{,}0\\text{ mmol/L}$ là ngưỡng áp dụng cho glucose huyết tương lúc đói.",
       "C": "$6{,}5\\%$ là ngưỡng của xét nghiệm HbA1c chuẩn hóa.",
@@ -4882,7 +4908,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Theo bảng ngưỡng chẩn đoán ADA 2026, HbA1c chuẩn hóa đạt ngưỡng chẩn đoán đái tháo đường khi $\\ge 6{,}5\\%$.",
+    "explanation": "HbA1c phản ánh mức đường huyết trung bình trong khoảng $2\\text{--}3$ tháng qua; theo bảng ngưỡng chẩn đoán ADA 2026 ở người không mang thai, HbA1c chuẩn hóa đạt ngưỡng đái tháo đường khi $\\ge 6{,}5\\%$.",
     "optionExplanations": {
       "A": "$11{,}1\\text{ mmol/L}$ là ngưỡng đường huyết $2$ giờ sau uống $75\\text{ g}$ glucose hoặc đường huyết bất kỳ.",
       "C": "Mức $5{,}7\\%$ chưa đạt ngưỡng chẩn đoán đái tháo đường ($\\ge 6{,}5\\%$).",
@@ -4981,7 +5007,7 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Lipid được dự trữ chủ yếu dưới dạng triglycerid tập trung trong các tế bào của mô mỡ.",
+    "explanation": "Lipid được dự trữ chủ yếu dưới dạng triglycerid trong các tế bào của mô mỡ, đóng vai trò kho dự trữ năng lượng đậm đặc và lâu dài nhất cho cơ thể.",
     "optionExplanations": {
       "A": "Glycogen là dạng dự trữ của glucid ở gan và cơ, không phải lipid và hồng cầu không dự trữ glycogen kiểu này.",
       "B": "Dịch não tủy có chức năng đệm bảo vệ não, không phải kho dự trữ lipid chính.",
@@ -5014,7 +5040,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Năng lượng tiêu hao của cơ thể được chia thành ba nhóm chính: duy trì cơ thể, phát triển cơ thể và sinh sản.",
+    "explanation": "Năng lượng tiêu hao của cơ thể được phân thành ba nhóm chính: duy trì cơ thể (chức năng sống hằng ngày), phát triển cơ thể (tăng trưởng mô) và sinh sản.",
     "optionExplanations": {
       "B": "Đây là các chức năng sinh lý cơ quan riêng lẻ, không phải ba nhóm tiêu hao năng lượng tổng quát.",
       "C": "Chuyển hóa cơ sở chỉ là một khoản thuộc nhóm duy trì cơ thể.",
@@ -5047,7 +5073,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Trong ba nhóm tiêu hao năng lượng (duy trì cơ thể, phát triển cơ thể, sinh sản), nhóm duy trì cơ thể chiếm tỷ trọng tiêu hao nhiều nhất.",
+    "explanation": "Trong ba nhóm tiêu hao năng lượng (duy trì cơ thể, phát triển cơ thể, sinh sản), nhóm duy trì cơ thể hoạt động liên tục suốt đời cho hô hấp, tuần hoàn, chuyển hóa tế bào nên tiêu hao nhiều năng lượng nhất.",
     "optionExplanations": {
       "A": "Nhóm duy trì cơ thể vượt trội so với hai nhóm còn lại.",
       "C": "Phát triển cơ thể chỉ chiếm một phần trong giai đoạn tăng trưởng, không nhiều bằng duy trì cơ thể.",
@@ -5113,7 +5139,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "CHCS là mức tiêu hao năng lượng tối thiểu cần thiết để duy trì các chức năng sống thiết yếu (hô hấp, tuần hoàn, hoạt động tế bào) ở trạng thái cơ sở.",
+    "explanation": "Chuyển hóa cơ sở (CHCS) là mức tiêu hao năng lượng tối thiểu để duy trì các chức năng sống thiết yếu (hô hấp, tuần hoàn, hoạt động tế bào) khi cơ thể ở trạng thái cơ sở (không vận cơ, không tiêu hóa, không phải tăng điều nhiệt).",
     "optionExplanations": {
       "A": "Run cơ là cơ chế sinh nhiệt chống lạnh hoặc sốt tăng, không phải chuyển hóa cơ sở.",
       "C": "Vận động tối đa và môi trường lạnh làm tăng vận cơ và điều nhiệt, vi phạm điều kiện cơ sở.",
@@ -5212,7 +5238,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "CHCS thường giảm dần khi tuổi càng cao, và ở cùng độ tuổi thì CHCS của nữ giới thấp hơn nam giới.",
+    "explanation": "Theo yếu tố tuổi và giới: trẻ càng nhỏ tốc độ tăng trưởng và chuyển hóa càng cao nên CHCS cao, sau đó giảm dần khi tuổi tăng; ở cùng độ tuổi, CHCS của nữ giới thấp hơn nam giới.",
     "optionExplanations": {
       "B": "Tuổi tác là một trong những yếu tố ảnh hưởng rõ rệt nhất đến CHCS.",
       "C": "Xu hướng đúng là giảm theo tuổi và nữ thấp hơn nam chứ không phải ngược lại.",
@@ -5245,7 +5271,7 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "CHCS thay đổi theo nhịp ngày đêm và giảm khi ngủ; ngược lại, CHCS tăng khi mang thai và ở nửa sau chu kỳ kinh nguyệt.",
+    "explanation": "Trong các trạng thái sinh lý, CHCS giảm khi ngủ (nhịp tim, nhịp thở và trương lực cơ đều hạ thấp); ngược lại CHCS tăng khi mang thai và tăng nhẹ ở nửa sau chu kỳ kinh nguyệt.",
     "optionExplanations": {
       "A": "Nửa sau chu kỳ kinh nguyệt làm tăng nhẹ chuyển hóa cơ sở.",
       "B": "Sốt là yếu tố bệnh lý làm tăng mạnh chuyển hóa cơ sở.",
@@ -5278,7 +5304,7 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Theo giáo trình, CHCS tăng trong cường giáp hoặc sốt, và giảm trong suy giáp hoặc suy dinh dưỡng protein–năng lượng.",
+    "explanation": "Theo giáo trình, CHCS tăng trong bệnh cường giáp (tăng hormon giáp kích thích chuyển hóa) hoặc sốt (nhiệt độ cao tăng tốc phản ứng), và giảm trong suy giáp hoặc suy dinh dưỡng protein–năng lượng (thiếu cơ chất và giảm khối nạc).",
     "optionExplanations": {
       "A": "Phương án này đảo ngược hoàn toàn ảnh hưởng của cường giáp/sốt và suy giáp/suy dinh dưỡng.",
       "B": "Ngủ làm giảm CHCS, còn sốt làm tăng CHCS.",
@@ -5311,7 +5337,7 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Theo giáo trình, thân nhiệt tăng $1^\\circ\\text{C}$ thì CHCS tăng trung bình $10\\%$.",
+    "explanation": "Theo quy luật trong giáo trình, thân nhiệt tăng thêm $1^\\circ\\text{C}$ làm tốc độ các phản ứng chuyển hóa tăng lên, khiến chuyển hóa cơ sở (CHCS) tăng trung bình $10\\%$.",
     "optionExplanations": {
       "A": "$30\\%$ là giá trị SDA của protid, không phải mức tăng CHCS trên mỗi $1^\\circ\\text{C}$ thân nhiệt.",
       "B": "Mức $1\\%$ là quá thấp so với quy luật $+10\\%$ mỗi $1^\\circ\\text{C}$ trong giáo trình.",
@@ -5377,7 +5403,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "SDA là mức tăng tiêu hao năng lượng của cơ thể sau khi ăn so với mức trước khi ăn (do quá trình tiêu hóa, hấp thu và chuyển hóa chất dinh dưỡng).",
+    "explanation": "SDA (tác dụng động lực đặc hiệu của thức ăn) là mức tăng tiêu hao năng lượng sau ăn so với trước ăn, phát sinh do chi phí năng lượng cho tiêu hóa, hấp thu, vận chuyển và chuyển hóa chất dinh dưỡng.",
     "optionExplanations": {
       "B": "Triglycerid mô mỡ là năng lượng dự trữ, không phải định nghĩa của SDA.",
       "C": "SDA phản ánh tăng tiêu hao năng lượng sau ăn, không phải giảm thân nhiệt.",
@@ -5410,7 +5436,7 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Theo giáo trình, trị số SDA cao nhất ở protid ($30\\%$), tiếp theo là lipid ($14\\%$), thấp nhất ở glucid ($6\\%$), còn bữa ăn hỗn hợp trung bình là $10\\%$.",
+    "explanation": "Theo giáo trình (tr. 80), protid có SDA cao nhất ($30\\%$) do chi phí khử amin và tổng hợp urê lớn, tiếp đến là lipid ($14\\%$), thấp nhất là glucid ($6\\%$), còn bữa ăn hỗn hợp trung bình là $10\\%$.",
     "optionExplanations": {
       "A": "Phương án này đảo ngược trị số SDA của protid ($30\\%$) và glucid ($6\\%$).",
       "B": "Các con số $14\\%$, $30\\%$, $10\\%$, $6\\%$ bị gán sai nhóm chất.",
@@ -5443,7 +5469,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Ở mức tế bào, ADP điều hòa chuyển hóa năng lượng theo cơ chế điều hòa ngược: khi tế bào tiêu thụ ATP tạo nhiều ADP, ADP tăng kích thích tăng tổng hợp ATP; khi ADP giảm thì giảm tạo ATP.",
+    "explanation": "Ở mức tế bào (tr. 84), ADP đóng vai trò tín hiệu điều hòa ngược: khi tế bào tiêu thụ ATP tạo nhiều ADP, nồng độ ADP tăng kích thích ty thể tăng tạo ATP; khi nhu cầu giảm và ADP giảm thì tốc độ tạo ATP giảm theo.",
     "optionExplanations": {
       "B": "Insulin là hormon điều hòa đường huyết toàn thân, không thay thế ADP trong ty thể.",
       "C": "Glycogen là chất dự trữ glucose, không đóng vai trò tín hiệu điều hòa ngược trực tiếp như ADP.",
@@ -5542,7 +5568,7 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Theo giáo trình, CHCS chịu ảnh hưởng của tuổi và giới: thường giảm khi tuổi tăng và thấp hơn ở nữ so với nam cùng độ tuổi.",
+    "explanation": "Theo yếu tố tuổi và giới ảnh hưởng đến chuyển hóa cơ sở, CHCS thường giảm dần khi tuổi tăng và thấp hơn ở nữ giới so với nam giới cùng độ tuổi (do khác biệt về khối cơ nạc và nội tiết).",
     "optionExplanations": {
       "A": "CHCS đo khi không vận cơ, và ở cùng tuổi thì nam có CHCS cao hơn nữ.",
       "B": "Nữ có CHCS thấp hơn nam cùng độ tuổi chứ không cao hơn.",
@@ -5575,7 +5601,7 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Bảng tiêu chuẩn ADA 2026 gồm: glucose huyết tương lúc đói, glucose huyết tương $2$ giờ sau uống $75\\text{ g}$ glucose, HbA1c chuẩn hóa và glucose huyết tương bất kỳ kèm triệu chứng điển hình hoặc cơn tăng đường huyết cấp.",
+    "explanation": "Albumin huyết tương là protein do gan tổng hợp, tạo khoảng $80\\%$ áp suất keo giúp giữ nước trong lòng mạch; xét nghiệm albumin dùng để đánh giá tình trạng dinh dưỡng, chức năng gan hoặc nguy cơ phù chứ không phản ánh nồng độ glucose máu nên không dùng chẩn đoán đái tháo đường. Bốn xét nghiệm chuẩn theo ADA 2026 là glucose đói ($\\ge 7{,}0\\text{ mmol/L}$), glucose $2$ giờ sau uống $75\\text{ g}$ glucose ($\\ge 11{,}1\\text{ mmol/L}$), HbA1c chuẩn hóa ($\\ge 6{,}5\\%$) và glucose bất kỳ ($\\ge 11{,}1\\text{ mmol/L}$) kèm triệu chứng điển hình/cơn cấp.",
     "optionExplanations": {
       "A": "Glucose huyết tương lúc đói ($\\ge 7{,}0\\text{ mmol/L}$) là một trong bốn tiêu chuẩn chính.",
       "B": "Glucose $2$ giờ sau uống $75\\text{ g}$ glucose ($\\ge 11{,}1\\text{ mmol/L}$) là tiêu chuẩn chính thức.",
@@ -5806,7 +5832,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Phát biểu (1) và (4) đúng. Phát biểu (2) sai vì trong nhóm duy trì cơ thể, CHCS (không phải tiêu hóa) tiêu hao nhiều nhất; phát biểu (3) sai vì khi đo CHCS người đo phải nằm nghỉ thư giãn và tỉnh táo (không ngủ, vì khi ngủ CHCS bị giảm thấp hơn mức cơ sở).",
+    "explanation": "Phát biểu (1) và (4) đúng theo giáo trình. Phát biểu (2) sai vì trong nhóm duy trì cơ thể, chuyển hóa cơ sở (CHCS) mới là khoản tiêu hao nhiều nhất chứ không phải tiêu hóa (SDA); (3) sai vì khi đo CHCS người đo phải nằm nghỉ thư giãn và vẫn tỉnh táo (không ngủ, vì ngủ làm CHCS giảm thấp hơn mức cơ sở).",
     "optionExplanations": {
       "B": "Cả hai phát biểu (2) và (3) đều sai về khoản tiêu hao CHCS và điều kiện tỉnh táo.",
       "C": "Phát biểu (3) sai vì điều kiện cơ sở yêu cầu người đo vẫn tỉnh táo, thư giãn.",
@@ -5839,7 +5865,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Có $3$ phát biểu đúng là (1), (3) và (4). Phát biểu (2) sai vì CHCS ở nữ thấp hơn so với nam cùng độ tuổi.",
+    "explanation": "Có $3$ phát biểu đúng là (1), (3) và (4). Phát biểu (2) sai vì theo quy luật tuổi và giới, CHCS ở nữ thấp hơn so với nam cùng độ tuổi.",
     "optionExplanations": {
       "A": "Cả ba phát biểu (1), (3), (4) đều đúng.",
       "C": "Có nhiều hơn $1$ phát biểu đúng.",
@@ -5938,7 +5964,7 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Theo trị số giáo trình (tr. 80), SDA giảm dần từ protid ($30\\%$), đến lipid ($14\\%$), bữa ăn hỗn hợp ($10\\%$) và thấp nhất là glucid ($6\\%$).",
+    "explanation": "Theo trị số trong giáo trình (tr. 80), mức tăng tiêu hao năng lượng sau ăn (SDA) giảm dần theo thứ tự: protid ($30\\%$) $>$ lipid ($14\\%$) $>$ bữa ăn hỗn hợp ($10\\%$) $>$ glucid ($6\\%$).",
     "optionExplanations": {
       "A": "$70\\%$ là tỷ lệ năng lượng của glucid trong khẩu phần, không phải SDA.",
       "B": "Protid mới có SDA cao nhất ($30\\%$), còn lipid là $14\\%$.",
@@ -5971,7 +5997,7 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Theo cơ chế điều hòa ngược bởi ADP ở mức tế bào (tr. 84): ADP tăng $\\rightarrow$ tăng tạo ATP; ngược lại ADP giảm $\\rightarrow$ giảm tạo ATP.",
+    "explanation": "Theo cơ chế điều hòa ngược bởi ADP ở mức tế bào (tr. 84): khi ATP dồi dào và ADP giảm xuống thấp, tín hiệu kích thích giảm đi nên tế bào giảm tạo ATP để tránh sản xuất dư thừa lãng phí.",
     "optionExplanations": {
       "A": "ADP giảm là tín hiệu điều hòa sinh lý bình thường, không làm vỡ màng tế bào.",
       "B": "Glucagon do tụy tiết đáp ứng với đường huyết giảm, không phải trực tiếp do ADP nội bào.",
@@ -6004,7 +6030,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Glucid được vận chuyển chủ yếu dạng glucose trong máu và dự trữ dạng glycogen ở gan và cơ; lipid dự trữ chủ yếu dạng triglycerid trong mô mỡ.",
+    "explanation": "Trong cơ thể, glucid lưu hành dạng glucose trong máu và dự trữ chủ yếu dưới dạng glycogen ở gan (giữ ổn định đường huyết) và cơ (cung cấp năng lượng tại chỗ); còn lipid dự trữ chủ yếu dạng triglycerid trong mô mỡ.",
     "optionExplanations": {
       "B": "Albumin và fibrinogen là các protein huyết tương, không phải dạng dự trữ glucid hay lipid.",
       "C": "Hồng cầu chứa hemoglobin để chở $\\text{O}_2$, không phải kho dự trữ chính của glucid và lipid.",
@@ -6037,7 +6063,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Đái tháo đường là nhóm bệnh tăng glucose máu (không phải hạ đường huyết) do giảm tiết insulin, giảm tác dụng insulin hoặc cả hai.",
+    "explanation": "Phát biểu này SAI vì đái tháo đường là nhóm bệnh tăng glucose máu mạn tính (không phải hạ đường huyết), phát sinh do giảm tiết insulin, giảm tác dụng insulin hoặc cả hai. Bốn biểu hiện kinh điển gồm ăn nhiều, uống nhiều, tiểu nhiều, gầy sút và dễ dẫn tới biến chứng võng mạc, thận, thần kinh, loét bàn chân, mạch máu.",
     "optionExplanations": {
       "B": "Đây là danh sách đúng các biến chứng mạn thường gặp theo tài liệu.",
       "C": "Đây là cơ chế bệnh sinh đúng của đái tháo đường.",
@@ -6070,7 +6096,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Theo mục yếu tố bệnh lý ảnh hưởng CHCS, CHCS tăng khi cường giáp hoặc sốt, và giảm khi suy giáp hoặc suy dinh dưỡng protein–năng lượng.",
+    "explanation": "Trong suy dinh dưỡng protein–năng lượng nặng kéo dài, cơ thể thiếu hụt cơ chất, giảm khối cơ hoạt động và thích nghi tiết kiệm năng lượng nên CHCS giảm xuống (ngược với cường giáp hay sốt làm tăng CHCS).",
     "optionExplanations": {
       "A": "Suy dinh dưỡng protein–năng lượng là một trong hai nguyên nhân bệnh lý làm giảm CHCS nêu rõ trong giáo trình.",
       "C": "Cường giáp làm tăng CHCS, ngược lại với suy dinh dưỡng protein–năng lượng.",
@@ -6103,7 +6129,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Ba nhóm tiêu hao năng lượng lớn gồm: duy trì cơ thể, phát triển cơ thể và sinh sản. Riêng nhóm duy trì cơ thể gồm CHCS, vận cơ, điều nhiệt và tiêu hóa.",
+    "explanation": "Sinh sản là một trong ba nhóm tiêu hao năng lượng lớn độc lập của cơ thể (duy trì cơ thể, phát triển cơ thể, sinh sản) dùng cho việc tạo thế hệ mới, nên không thuộc nhóm duy trì cơ thể. Nhóm duy trì cơ thể chỉ gồm CHCS, vận cơ, điều nhiệt và tiêu hóa (SDA).",
     "optionExplanations": {
       "B": "CHCS là khoản tiêu hao lớn nhất trong nhóm duy trì cơ thể.",
       "C": "Tiêu hóa (SDA) thuộc nhóm duy trì cơ thể.",
@@ -6136,7 +6162,7 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Theo mục yếu tố sinh lý ảnh hưởng CHCS, CHCS giảm khi ngủ (và theo nhịp ngày đêm thân nhiệt cũng thấp nhất lúc $3\\text{--}6$ giờ sáng).",
+    "explanation": "Khi ngủ sâu, trương lực cơ giảm, nhịp tim và nhịp thở chậm lại làm CHCS giảm xuống thấp hơn lúc thức nằm nghỉ tỉnh táo ở điều kiện cơ sở (đây cũng là lý do đo CHCS chuẩn yêu cầu người đo phải tỉnh táo, thư giãn).",
     "optionExplanations": {
       "A": "$30\\%$ là trị số SDA của protid sau ăn, không phải mức tăng khi ngủ.",
       "B": "Ban đêm thân nhiệt giảm thấp nhất ($3\\text{--}6$ giờ sáng) chứ không tăng $1^\\circ\\text{C}$.",
@@ -6149,30 +6175,32 @@
     "sourceNumber": 188,
     "chapterId": "chuyen-hoa",
     "chapterName": "Chương 4: Chuyển hóa năng lượng & Đái tháo đường",
-    "prompt": "Theo cách tính và trị số trong giáo trình (tr. 80), hãy điền giá trị SDA ($\\%$) của ba chất dinh dưỡng thuần khiết: protid, lipid và glucid:",
-    "options": [],
-    "correctKey": null,
-    "inputFields": [
+    "prompt": "Theo cách tính và trị số trong giáo trình (tr. 80), giá trị tác dụng động lực đặc hiệu (SDA) của ba chất dinh dưỡng thuần khiết protid, lipid và glucid lần lượt là:",
+    "options": [
       {
-        "key": "protid",
-        "label": "SDA protid (%)",
-        "type": "integer",
-        "answer": 30
+        "key": "A",
+        "text": "$30\\%$ – $10\\%$ – $6\\%$."
       },
       {
-        "key": "lipid",
-        "label": "SDA lipid (%)",
-        "type": "integer",
-        "answer": 14
+        "key": "B",
+        "text": "$30\\%$ – $14\\%$ – $6\\%$."
       },
       {
-        "key": "glucid",
-        "label": "SDA glucid (%)",
-        "type": "integer",
-        "answer": 6
+        "key": "C",
+        "text": "$14\\%$ – $30\\%$ – $6\\%$."
+      },
+      {
+        "key": "D",
+        "text": "$25\\%$ – $15\\%$ – $10\\%$."
       }
     ],
-    "explanation": "Theo giáo trình (tr. 80), giá trị SDA của protid là $30\\%$, lipid là $14\\%$ và glucid là $6\\%$ (bữa ăn hỗn hợp là $10\\%$).",
+    "correctKey": "B",
+    "explanation": "Theo giáo trình (tr. 80), mức tăng tiêu hao năng lượng sau ăn (SDA) cao nhất ở protid ($30\\%$) do chi phí chuyển hóa acid amin lớn, tiếp đến là lipid ($14\\%$) và thấp nhất là glucid ($6\\%$), còn bữa ăn hỗn hợp là $10\\%$.",
+    "optionExplanations": {
+      "A": "Mốc $10\\%$ là SDA của bữa ăn hỗn hợp, không phải của riêng lipid ($14\\%$).",
+      "C": "Đảo ngược trị số giữa protid ($30\\%$) và lipid ($14\\%$).",
+      "D": "Các con số $25\\%$, $15\\%$, $10\\%$ không phải trị số chuẩn trong giáo trình."
+    },
     "active": true
   },
   {
@@ -6180,24 +6208,32 @@
     "sourceNumber": 189,
     "chapterId": "chuyen-hoa",
     "chapterName": "Chương 4: Chuyển hóa năng lượng & Đái tháo đường",
-    "prompt": "Một người ăn khẩu phần $2\\,000\\text{ kcal/ngày}$ với tỷ lệ năng lượng từ glucid là $70\\%$, và ăn một bữa hỗn hợp $1\\,000\\text{ kcal}$ có $\\text{SDA} = 10\\%$. Hãy điền năng lượng do glucid cung cấp ($\\text{kcal}$) và năng lượng tiêu hao tăng thêm do SDA của bữa hỗn hợp ($\\text{kcal}$):",
-    "options": [],
-    "correctKey": null,
-    "inputFields": [
+    "prompt": "Một người có khẩu phần $2\\,000\\text{ kcal/ngày}$ với tỷ lệ năng lượng từ glucid là $70\\%$, đồng thời ăn một bữa hỗn hợp $1\\,000\\text{ kcal}$ có $\\text{SDA} = 10\\%$. Năng lượng do glucid cung cấp và năng lượng tiêu hao tăng thêm do SDA của bữa hỗn hợp lần lượt là:",
+    "options": [
       {
-        "key": "glucid_kcal",
-        "label": "Glucid (kcal)",
-        "type": "integer",
-        "answer": 1400
+        "key": "A",
+        "text": "$1\\,200\\text{ kcal}$ và $100\\text{ kcal}$."
       },
       {
-        "key": "sda_hon_hop",
-        "label": "SDA hỗn hợp (kcal)",
-        "type": "integer",
-        "answer": 100
+        "key": "B",
+        "text": "$1\\,400\\text{ kcal}$ và $100\\text{ kcal}$."
+      },
+      {
+        "key": "C",
+        "text": "$1\\,400\\text{ kcal}$ và $60\\text{ kcal}$."
+      },
+      {
+        "key": "D",
+        "text": "$1\\,400\\text{ kcal}$ và $300\\text{ kcal}$."
       }
     ],
-    "explanation": "Lượng năng lượng từ glucid chiếm $70\\% \\times 2\\,000 = 1\\,400\\text{ kcal}$; mức tăng tiêu hao năng lượng sau bữa ăn hỗn hợp $1\\,000\\text{ kcal}$ với $\\text{SDA} = 10\\%$ là $10\\% \\times 1\\,000 = 100\\text{ kcal}$.",
+    "correctKey": "B",
+    "explanation": "Trong khẩu phần $2\\,000\\text{ kcal/ngày}$, glucid chiếm $70\\%$ nên cung cấp $2\\,000 \\times 70\\% = 1\\,400\\text{ kcal}$. Bữa ăn hỗn hợp $1\\,000\\text{ kcal}$ có $\\text{SDA} = 10\\%$ làm tiêu hao năng lượng tăng thêm $1\\,000 \\times 10\\% = 100\\text{ kcal}$.",
+    "optionExplanations": {
+      "A": "$1\\,200\\text{ kcal}$ ứng với tỷ lệ $60\\%$, không phải mốc $70\\%$ của glucid trong sách.",
+      "C": "$60\\text{ kcal}$ ($6\\%$) là tính nhầm theo SDA của bữa thuần glucid thay vì bữa hỗn hợp ($10\\%$).",
+      "D": "$300\\text{ kcal}$ ($30\\%$) là tính nhầm theo SDA của bữa thuần protid thay vì bữa hỗn hợp ($10\\%$)."
+    },
     "active": true
   },
   {
@@ -6205,24 +6241,32 @@
     "sourceNumber": 190,
     "chapterId": "chuyen-hoa",
     "chapterName": "Chương 4: Chuyển hóa năng lượng & Đái tháo đường",
-    "prompt": "Một bệnh nhân có CHCS nền ở $37^\\circ\\text{C}$ là $1\\,600\\text{ kcal/ngày}$. Khi bệnh nhân sốt lên $39^\\circ\\text{C}$ (quy tắc $+10\\%$ mỗi $1^\\circ\\text{C}$), hãy điền tỷ lệ phần trăm CHCS tăng thêm ($\\%$) và mức CHCS mới ($\\text{kcal/ngày}$):",
-    "options": [],
-    "correctKey": null,
-    "inputFields": [
+    "prompt": "Một bệnh nhân có chuyển hóa cơ sở (CHCS) nền ở $37^\\circ\\text{C}$ là $1\\,600\\text{ kcal/ngày}$. Khi bệnh nhân sốt lên $39^\\circ\\text{C}$ (quy tắc $+10\\%$ mỗi $1^\\circ\\text{C}$), tỷ lệ tăng CHCS và mức CHCS mới lần lượt là:",
+    "options": [
       {
-        "key": "tang_pct",
-        "label": "Tăng thêm (%)",
-        "type": "integer",
-        "answer": 20
+        "key": "A",
+        "text": "Tăng $10\\%$; $1\\,760\\text{ kcal/ngày}$."
       },
       {
-        "key": "chcs_moi",
-        "label": "CHCS mới (kcal/ngày)",
-        "type": "integer",
-        "answer": 1920
+        "key": "B",
+        "text": "Tăng $20\\%$; $1\\,800\\text{ kcal/ngày}$."
+      },
+      {
+        "key": "C",
+        "text": "Tăng $30\\%$; $2\\,080\\text{ kcal/ngày}$."
+      },
+      {
+        "key": "D",
+        "text": "Tăng $20\\%$; $1\\,920\\text{ kcal/ngày}$."
       }
     ],
-    "explanation": "Thân nhiệt tăng $39 - 37 = 2^\\circ\\text{C}$, mỗi $1^\\circ\\text{C}$ làm CHCS tăng trung bình $10\\%$, nên tăng thêm $20\\%$. Mức CHCS mới là $1\\,600 \\times 1{,}20 = 1\\,920\\text{ kcal/ngày}$.",
+    "correctKey": "D",
+    "explanation": "Thân nhiệt tăng $39 - 37 = 2^\\circ\\text{C}$, theo giáo trình mỗi $1^\\circ\\text{C}$ làm CHCS tăng trung bình $10\\%$, nên tăng $20\\%$. Mức CHCS mới bằng $1\\,600 \\times 1{,}20 = 1\\,920\\text{ kcal/ngày}$.",
+    "optionExplanations": {
+      "A": "Mức tăng $10\\%$ ($1\\,760\\text{ kcal/ngày}$) chỉ tương ứng với tăng $1^\\circ\\text{C}$ (sốt $38^\\circ\\text{C}$), không phải $39^\\circ\\text{C}$.",
+      "B": "Tính sai phép nhân $1\\,600 \\times 1{,}20 = 1\\,920$, không phải $1\\,800$.",
+      "C": "Mức tăng $30\\%$ ($2\\,080\\text{ kcal/ngày}$) tương ứng với tăng $3^\\circ\\text{C}$ (sốt $40^\\circ\\text{C}$)."
+    },
     "active": true
   },
   {
@@ -6382,7 +6426,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Theo tài liệu, lượng máu trong cơ thể người chiếm khoảng $6\\text{--}8\\%$ trọng lượng cơ thể.",
+    "explanation": "Ở người trưởng thành khỏe mạnh, thể tích máu toàn phần chiếm khoảng $6\\text{--}8\\%$ trọng lượng cơ thể (ví dụ khoảng $4{,}2\\text{--}5{,}6\\text{ L}$ ở người $70\\text{ kg}$), lưu thông để vận chuyển chất, bảo vệ và giữ hằng tính nội môi.",
     "optionExplanations": {
       "A": "$1\\text{--}2\\%$ là quá thấp so với thể tích máu sinh lý bình thường.",
       "C": "$40\\%$ là tỷ lệ của dịch nội bào trong cơ thể.",
@@ -6415,7 +6459,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Ở thời kỳ bào thai, cơ quan tạo máu chính chuyển dịch lần lượt từ túi noãn hoàng sang gan và lách, rồi cuối cùng về tủy xương.",
+    "explanation": "Trong quá trình phát triển phôi thai, vị trí tạo máu chính chuyển dịch theo đúng trình tự giải phẫu: túi noãn hoàng (phôi sớm) $\\rightarrow$ gan và lách (giữa thai kỳ) $\\rightarrow$ tủy xương (cuối thai kỳ và duy trì sau sinh).",
     "optionExplanations": {
       "B": "Tủy xương là giai đoạn muộn của bào thai và là nơi tạo máu chính sau sinh, không phải nơi khởi đầu.",
       "C": "Túi noãn hoàng xuất hiện trước gan và lách trong giai đoạn phôi sớm.",
@@ -6514,7 +6558,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Thành phần đặc trưng của hồng cầu là hemoglobin (Hb) giúp gắn và vận chuyển $\\text{O}_2$, với đời sống trung bình của hồng cầu là $120$ ngày.",
+    "explanation": "Hồng cầu chứa protein đặc trưng là hemoglobin (Hb) có nhân hem gắn thuận nghịch với $\\text{O}_2$; do không có nhân và ty thể để tự sửa chữa, hồng cầu có đời sống trung bình khoảng $120$ ngày trước khi bị loại bỏ.",
     "optionExplanations": {
       "A": "Myoglobin là protein gắn $\\text{O}_2$ trong cơ vân, và đời sống hồng cầu là $120$ ngày chứ không phải $365$ ngày.",
       "C": "Albumin là protein huyết tương, không nằm trong hồng cầu để gắn $\\text{O}_2$.",
@@ -6580,7 +6624,7 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Trong suy thận mạn, mô thận bị tổn thương nên tiết EPO không đủ so với nhu cầu, khiến tủy xương giảm sinh hồng cầu và dẫn tới thiếu máu.",
+    "explanation": "Trong suy thận mạn, nhu mô thận bị tổn thương nên không sản xuất đủ hormon erythropoietin (EPO) so với nhu cầu; thiếu tín hiệu EPO khiến tủy xương giảm tạo hồng cầu và dẫn tới thiếu máu mạn.",
     "optionExplanations": {
       "A": "Suy thận mạn gây thiếu hụt EPO chứ không gây tăng tiết EPO.",
       "B": "Cơ chế thiếu máu trong suy thận mạn là thiếu hormon kích thích sinh hồng cầu (EPO), không phải tủy chuyển hết sang tạo tiểu cầu.",
@@ -6646,7 +6690,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Theo bảng WHO 2024, thiếu máu khi Hb $< 130\\text{ g/L}$ ở nam $15\\text{--}65$ tuổi và $< 120\\text{ g/L}$ ở nữ $15\\text{--}65$ tuổi không mang thai.",
+    "explanation": "Theo bảng WHO 2024, ngưỡng thiếu máu ở nam $15\\text{--}65$ tuổi là $\\text{Hb} < 130\\text{ g/L}$ và ở nữ $15\\text{--}65$ tuổi không mang thai là $\\text{Hb} < 120\\text{ g/L}$ (thấp hơn ở nữ do khác biệt sinh lý khối hồng cầu theo giới tính).",
     "optionExplanations": {
       "A": "$< 115\\text{ g/L}$ áp dụng cho trẻ $5\\text{--}11$ tuổi và $< 110\\text{ g/L}$ cho trẻ $24\\text{--}59$ tháng hoặc thai kỳ quý I, III.",
       "C": "$< 120\\text{ g/L}$ là ngưỡng của nữ không mang thai (hoặc trẻ $12\\text{--}14$ tuổi), còn $< 105\\text{ g/L}$ là ngưỡng của trẻ $6\\text{--}23$ tháng hoặc thai kỳ quý II.",
@@ -6679,7 +6723,7 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Theo bảng WHO 2024 trong đề cương, ngưỡng thiếu máu ở thai kỳ là quý I $< 110\\text{ g/L}$, quý II $< 105\\text{ g/L}$ và quý III $< 110\\text{ g/L}$.",
+    "explanation": "Theo bảng WHO 2024, ngưỡng thiếu máu thai kỳ giảm nhẹ ở quý II ($< 105\\text{ g/L}$) so với quý I và quý III ($< 110\\text{ g/L}$) do hiện tượng tăng thể tích huyết tương sinh lý (pha loãng máu) đạt đỉnh vào giữa thai kỳ.",
     "optionExplanations": {
       "A": "$< 120\\text{ g/L}$ là ngưỡng của nữ không mang thai, không áp dụng cho thai kỳ quý I.",
       "B": "$< 130\\text{ g/L}$ là ngưỡng của nam $15\\text{--}65$ tuổi.",
@@ -6745,7 +6789,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Bên cạnh bảng WHO 2024, đề cương lưu ý riêng trẻ sơ sinh có mốc theo giáo trình Y Hà Nội là $\\text{Hb} < 140\\text{ g/L}$ (đối chiếu thêm tuổi thai và tuổi sau sinh).",
+    "explanation": "Riêng trẻ sơ sinh có nồng độ Hb sinh lý ban đầu cao hơn trẻ lớn và người trưởng thành, nên giáo trình Y Hà Nội ghi nhận mốc chẩn đoán thiếu máu là $\\text{Hb} < 140\\text{ g/L}$ (khi áp dụng cần đối chiếu thêm tuổi thai và tuổi sau sinh).",
     "optionExplanations": {
       "A": "$< 120\\text{ g/L}$ là mốc WHO 2024 cho trẻ $12\\text{--}14$ tuổi và nữ $15\\text{--}65$ tuổi không mang thai.",
       "C": "$< 110\\text{ g/L}$ là mốc WHO 2024 cho trẻ $24\\text{--}59$ tháng tuổi và thai kỳ quý I, III.",
@@ -6976,7 +7020,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Kháng thể anti-A và anti-B hình thành tự nhiên sau sinh, chủ yếu thuộc lớp IgM; riêng ở người nhóm O có thể có thêm thành phần IgG.",
+    "explanation": "Kháng thể anti-A và anti-B hình thành tự nhiên sau sinh (do tiếp xúc các kháng nguyên giống A, B từ hệ vi sinh vật/thức ăn) và chủ yếu thuộc lớp IgM; riêng ở người nhóm O có thể có cả thành phần IgG.",
     "optionExplanations": {
       "A": "Cơ thể không tạo kháng thể tự nhiên chống lại kháng nguyên ABO mà chính hồng cầu mình đang mang.",
       "C": "Hình thành sau phơi nhiễm (truyền máu/thai kỳ) và thuộc lớp IgG là đặc điểm của anti-D (hệ Rh), không phải anti-A/anti-B; IgE liên quan dị ứng.",
@@ -7009,7 +7053,7 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Theo số liệu trong đề cương, ở Việt Nam nhóm máu O có tần suất cao nhất và nhóm máu AB có tần suất thấp nhất.",
+    "explanation": "Theo thống kê tần suất phân bố hệ nhóm máu ABO tại Việt Nam được nêu trong đề cương, nhóm máu O có tỷ lệ cao nhất trong dân số, còn nhóm máu AB có tỷ lệ thấp nhất.",
     "optionExplanations": {
       "A": "Nhóm AB là nhóm hiếm nhất ở Việt Nam nên không thể cùng nhóm A chiếm trên $90\\%$.",
       "B": "Tần suất các nhóm máu không chia đều $25\\%$ mỗi nhóm.",
@@ -7042,7 +7086,7 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Người có kháng nguyên D trên bề mặt hồng cầu là $\\text{Rh}^+$, còn người thiếu kháng nguyên D là $\\text{Rh}^-$.",
+    "explanation": "Hệ nhóm máu Rh phân loại dựa vào kháng nguyên D trên màng hồng cầu: người có kháng nguyên D là $\\text{Rh}^+$ (thường do có ít nhất một bản sao gen RHD hoạt động), còn người thiếu kháng nguyên D là $\\text{Rh}^-$.",
     "optionExplanations": {
       "A": "Kháng nguyên B thuộc hệ nhóm máu ABO.",
       "B": "Kháng nguyên A thuộc hệ nhóm máu ABO, không phải hệ Rh.",
@@ -7075,7 +7119,7 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Chỉ cần có ít nhất một bản sao gen RHD hoạt động thì cơ thể thường biểu hiện kháng nguyên D trên hồng cầu ($\\text{Rh}^+$).",
+    "explanation": "Kháng nguyên D được tổng hợp khi có ít nhất một bản sao gen RHD hoạt động ($\\text{Rh}^+$); chỉ khi không có bản sao gen RHD hoạt động nào thì hồng cầu mới thiếu kháng nguyên D ($\\text{Rh}^-$).",
     "optionExplanations": {
       "A": "Thiếu bản sao gen RHD hoạt động dẫn đến không có kháng nguyên D, tức là $\\text{Rh}^-$.",
       "B": "Sự biểu hiện kháng nguyên D là do di truyền gen RHD chứ không do truyền anti-D.",
@@ -7207,7 +7251,7 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Giảm bạch cầu, đặc biệt là bạch cầu trung tính, làm suy yếu hàng rào chống vi sinh vật nên hậu quả nổi bật là tăng nguy cơ nhiễm trùng.",
+    "explanation": "Giảm bạch cầu, đặc biệt là bạch cầu trung tính (tuyến phòng ngự thực bào chủ lực chống vi khuẩn), làm suy yếu khả năng tiêu diệt mầm bệnh nên hậu quả nổi bật nhất là tăng nguy cơ nhiễm trùng.",
     "optionExplanations": {
       "A": "Giảm gắn và vận chuyển $\\text{O}_2$ là hậu quả của thiếu máu (giảm Hb/hồng cầu).",
       "B": "Giảm áp suất keo gây phù là do giảm protein huyết tương, chủ yếu là albumin.",
@@ -7339,7 +7383,7 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Albumin huyết tương tạo phần lớn áp suất keo (khoảng $80\\%$), giúp kéo và giữ nước ở lại bên trong lòng mạch.",
+    "explanation": "Albumin do gan tổng hợp lưu hành trong huyết tương, tạo khoảng $80\\%$ áp suất keo huyết tương; lực keo này kéo giữ nước ở lại trong lòng mạch, chống thoát dịch gây phù mô kẽ.",
     "optionExplanations": {
       "A": "Hemoglobin nằm trong hồng cầu, không tạo áp suất keo huyết tương.",
       "B": "Bicarbonat tham gia đệm pH và vận chuyển $\\text{CO}_2$, không tạo áp suất keo.",
@@ -7372,7 +7416,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Theo đề cương, tiền thân lympho T xuất phát từ tủy xương rồi di chuyển đến trưởng thành ở tuyến ức (không phải đi theo chiều ngược lại).",
+    "explanation": "Phát biểu này SAI vì sau sinh, tiền thân lympho T xuất phát từ tủy xương rồi di chuyển đến tuyến ức để trưởng thành (chứ không phải từ tuyến ức vào tủy xương). Hồng cầu và đa số bạch cầu tạo tại tủy xương đỏ, còn tiểu cầu là mảnh bào tương của mẫu tiểu cầu.",
     "optionExplanations": {
       "A": "Đây là thông tin đúng về nơi tạo hồng cầu và đa số bạch cầu sau sinh.",
       "C": "Đây là mô tả chính xác nguồn gốc của tiểu cầu từ mẫu tiểu cầu.",
@@ -7669,7 +7713,7 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Phát biểu (1), (3) và (4) đúng. Phát biểu (2) sai vì ngoài chức năng chủ yếu là vận chuyển $\\text{O}_2$, hồng cầu còn tham gia vận chuyển $\\text{CO}_2$ từ mô về phổi và đệm pH máu.",
+    "explanation": "Phát biểu (1), (3) và (4) đúng theo đề cương. Phát biểu (2) sai vì ngoài chức năng chính vận chuyển $\\text{O}_2$ từ phổi đến mô, hồng cầu còn tham gia vận chuyển $\\text{CO}_2$ từ mô về phổi và đệm pH máu nhờ hệ đệm hemoglobin.",
     "optionExplanations": {
       "A": "Phát biểu (2) sai vì hồng cầu có tham gia chở $\\text{CO}_2$ và đệm pH máu.",
       "B": "Phát biểu (2) sai vì hồng cầu có tham gia chở $\\text{CO}_2$ và đệm pH máu.",
@@ -7702,7 +7746,7 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Có $3$ phát biểu đúng là (1), (2) và (4). Phát biểu (3) sai vì người $\\text{Rh}^-$ không có sẵn anti-D tự nhiên mà chỉ có thể tạo anti-D sau khi tiếp xúc hồng cầu $\\text{Rh}^+$ qua truyền máu hoặc thai kỳ.",
+    "explanation": "Có $3$ phát biểu đúng: (1) tần suất ABO ở Việt Nam O cao nhất, AB thấp nhất; (2) anti-A/anti-B tự nhiên chủ yếu IgM (nhóm O có thể có IgG); (4) anti-D chủ yếu IgG. Phát biểu (3) sai vì người $\\text{Rh}^-$ không có sẵn anti-D tự nhiên mà chỉ tạo anti-D sau khi tiếp xúc hồng cầu $\\text{Rh}^+$.",
     "optionExplanations": {
       "A": "Phát biểu (3) sai vì anti-D là kháng thể miễn dịch, không hình thành tự nhiên ngay sau sinh.",
       "B": "Cả ba phát biểu (1), (2) và (4) đều đúng.",
@@ -7801,7 +7845,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Phần lớn $\\text{O}_2$ được chuyên chở bởi hemoglobin trong hồng cầu, chỉ một lượng nhỏ $\\text{O}_2$ hòa tan tự do trong huyết tương.",
+    "explanation": "Phát biểu này SAI vì phần lớn $\\text{O}_2$ được hemoglobin trong hồng cầu chuyên chở (chỉ một phần rất nhỏ hòa tan trong huyết tương). Ngược lại, phần lớn $\\text{CO}_2$ lưu hành trong huyết tương dưới dạng ion bicarbonat ($\\text{HCO}_3^-$), đồng thời bicarbonat và protein huyết tương tham gia đệm pH.",
     "optionExplanations": {
       "B": "Đây là thông tin đúng về hệ đệm của huyết tương.",
       "C": "Đây là thông tin đúng về dạng lưu hành chính của $\\text{CO}_2$ trong huyết tương.",
@@ -7999,7 +8043,7 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Theo bảng WHO 2024, ngưỡng thiếu máu ở nữ $15\\text{--}65$ tuổi không mang thai là $\\text{Hb} < 120\\text{ g/L}$, còn $< 130\\text{ g/L}$ là ngưỡng của nam $15\\text{--}65$ tuổi.",
+    "explanation": "Theo bảng WHO 2024, ngưỡng thiếu máu ở nữ $15\\text{--}65$ tuổi không mang thai là $\\text{Hb} < 120\\text{ g/L}$, không phải $< 130\\text{ g/L}$ ($< 130\\text{ g/L}$ là ngưỡng của nam $15\\text{--}65$ tuổi). Các mốc trẻ $24\\text{--}59$ tháng ($< 110\\text{ g/L}$) và trẻ $5\\text{--}11$ tuổi ($< 115\\text{ g/L}$) đều chính xác.",
     "optionExplanations": {
       "A": "Mốc $< 115\\text{ g/L}$ cho trẻ $5\\text{--}11$ tuổi là chính xác.",
       "B": "Mốc $< 110\\text{ g/L}$ cho trẻ $24\\text{--}59$ tháng tuổi là chính xác.",
@@ -8111,30 +8155,32 @@
     "sourceNumber": 248,
     "chapterId": "mau-tao-mau",
     "chapterName": "Chương 5: Máu, Nhóm máu & Rối loạn tạo máu",
-    "prompt": "Theo bảng WHO 2024, hãy điền ngưỡng chẩn đoán thiếu máu (đơn vị $\\text{g/L}$, viết giá trị nguyên đứng sau dấu $<$) cho các đối tượng: nam $15\\text{--}65$ tuổi, nữ $15\\text{--}65$ tuổi không mang thai và thai kỳ quý II:",
-    "options": [],
-    "correctKey": null,
-    "inputFields": [
+    "prompt": "Theo bảng WHO 2024 trong đề cương, ngưỡng Hb chẩn đoán thiếu máu (tính theo $\\text{g/L}$) của nam $15\\text{--}65$ tuổi, nữ $15\\text{--}65$ tuổi không mang thai và phụ nữ mang thai quý II lần lượt là:",
+    "options": [
       {
-        "key": "nam",
-        "label": "Nam 15–65t (g/L)",
-        "type": "integer",
-        "answer": 130
+        "key": "A",
+        "text": "$< 140\\text{ g/L}$; $< 120\\text{ g/L}$; $< 110\\text{ g/L}$."
       },
       {
-        "key": "nu",
-        "label": "Nữ không thai (g/L)",
-        "type": "integer",
-        "answer": 120
+        "key": "B",
+        "text": "$< 130\\text{ g/L}$; $< 120\\text{ g/L}$; $< 105\\text{ g/L}$."
       },
       {
-        "key": "thai_quy_2",
-        "label": "Thai kỳ quý II (g/L)",
-        "type": "integer",
-        "answer": 105
+        "key": "C",
+        "text": "$< 135\\text{ g/L}$; $< 120\\text{ g/L}$; $< 105\\text{ g/L}$."
+      },
+      {
+        "key": "D",
+        "text": "$< 130\\text{ g/L}$; $< 120\\text{ g/L}$; $< 110\\text{ g/L}$."
       }
     ],
-    "explanation": "Theo bảng WHO 2024: thiếu máu khi $\\text{Hb} < 130\\text{ g/L}$ ở nam $15\\text{--}65$ tuổi, $< 120\\text{ g/L}$ ở nữ $15\\text{--}65$ tuổi không mang thai và $< 105\\text{ g/L}$ ở thai kỳ quý II.",
+    "correctKey": "B",
+    "explanation": "Theo bảng WHO 2024: thiếu máu khi $\\text{Hb} < 130\\text{ g/L}$ ở nam $15\\text{--}65$ tuổi, $< 120\\text{ g/L}$ ở nữ $15\\text{--}65$ tuổi không mang thai và $< 105\\text{ g/L}$ ở thai kỳ quý II (do pha loãng máu sinh lý mạnh nhất vào quý II).",
+    "optionExplanations": {
+      "A": "Mốc $< 140\\text{ g/L}$ là của trẻ sơ sinh theo giáo trình Y Hà Nội, không phải của nam trưởng thành.",
+      "C": "Ngưỡng WHO 2024 của nam $15\\text{--}65$ tuổi là $< 130\\text{ g/L}$, không phải $< 135\\text{ g/L}$.",
+      "D": "Mốc $< 110\\text{ g/L}$ áp dụng cho thai kỳ quý I và quý III, còn quý II giảm xuống $< 105\\text{ g/L}$."
+    },
     "active": true
   },
   {
@@ -8142,30 +8188,32 @@
     "sourceNumber": 249,
     "chapterId": "mau-tao-mau",
     "chapterName": "Chương 5: Máu, Nhóm máu & Rối loạn tạo máu",
-    "prompt": "Hãy điền ngưỡng Hb chẩn đoán thiếu máu (đơn vị $\\text{g/L}$, số nguyên sau dấu $<$) theo giáo trình Y Hà Nội cho trẻ sơ sinh và theo WHO 2024 cho trẻ $6\\text{--}23$ tháng tuổi, trẻ $5\\text{--}11$ tuổi:",
-    "options": [],
-    "correctKey": null,
-    "inputFields": [
+    "prompt": "Ngưỡng Hb chẩn đoán thiếu máu của trẻ sơ sinh (giáo trình Y Hà Nội), trẻ $6\\text{--}23$ tháng tuổi và trẻ $5\\text{--}11$ tuổi (theo WHO 2024) lần lượt là:",
+    "options": [
       {
-        "key": "so_sinh",
-        "label": "Trẻ sơ sinh (g/L)",
-        "type": "integer",
-        "answer": 140
+        "key": "A",
+        "text": "$< 140\\text{ g/L}$; $< 110\\text{ g/L}$; $< 120\\text{ g/L}$."
       },
       {
-        "key": "nho",
-        "label": "Trẻ 6–23 tháng (g/L)",
-        "type": "integer",
-        "answer": 105
+        "key": "B",
+        "text": "$< 130\\text{ g/L}$; $< 105\\text{ g/L}$; $< 115\\text{ g/L}$."
       },
       {
-        "key": "nhi_dong",
-        "label": "Trẻ 5–11 tuổi (g/L)",
-        "type": "integer",
-        "answer": 115
+        "key": "C",
+        "text": "$< 140\\text{ g/L}$; $< 105\\text{ g/L}$; $< 115\\text{ g/L}$."
+      },
+      {
+        "key": "D",
+        "text": "$< 140\\text{ g/L}$; $< 105\\text{ g/L}$; $< 110\\text{ g/L}$."
       }
     ],
-    "explanation": "Giáo trình Y Hà Nội ghi mốc riêng trẻ sơ sinh là $\\text{Hb} < 140\\text{ g/L}$; bảng WHO 2024 quy định $< 105\\text{ g/L}$ cho trẻ $6\\text{--}23$ tháng và $< 115\\text{ g/L}$ cho trẻ $5\\text{--}11$ tuổi.",
+    "correctKey": "C",
+    "explanation": "Giáo trình Y Hà Nội ghi mốc riêng trẻ sơ sinh là $\\text{Hb} < 140\\text{ g/L}$ (do Hb sơ sinh sinh lý rất cao); còn theo bảng WHO 2024, ngưỡng của trẻ $6\\text{--}23$ tháng là $< 105\\text{ g/L}$ và trẻ $5\\text{--}11$ tuổi là $< 115\\text{ g/L}$.",
+    "optionExplanations": {
+      "A": "Mốc $< 110\\text{ g/L}$ là của trẻ $24\\text{--}59$ tháng và $< 120\\text{ g/L}$ là của trẻ $12\\text{--}14$ tuổi.",
+      "B": "Mốc $< 130\\text{ g/L}$ là của nam $15\\text{--}65$ tuổi, còn trẻ sơ sinh là $< 140\\text{ g/L}$.",
+      "D": "Trẻ $5\\text{--}11$ tuổi có ngưỡng $< 115\\text{ g/L}$ chứ không phải $< 110\\text{ g/L}$."
+    },
     "active": true
   },
   {
@@ -8173,30 +8221,32 @@
     "sourceNumber": 250,
     "chapterId": "mau-tao-mau",
     "chapterName": "Chương 5: Máu, Nhóm máu & Rối loạn tạo máu",
-    "prompt": "Điền các thông số sinh lý máu theo đề cương: đời sống trung bình của hồng cầu (ngày), cận dưới và cận trên của tỷ lệ lượng máu theo trọng lượng cơ thể ($\\%$)",
-    "options": [],
-    "correctKey": null,
-    "inputFields": [
+    "prompt": "Theo đề cương sinh lý máu, đời sống trung bình của hồng cầu người và tỷ lệ thể tích máu so với trọng lượng cơ thể lần lượt là:",
+    "options": [
       {
-        "key": "doi_song",
-        "label": "Đời sống HC (ngày)",
-        "type": "integer",
-        "answer": 120
+        "key": "A",
+        "text": "$90$ ngày và $6\\text{--}8\\%$ trọng lượng cơ thể."
       },
       {
-        "key": "mau_min",
-        "label": "Lượng máu min (%)",
-        "type": "integer",
-        "answer": 6
+        "key": "B",
+        "text": "$120$ ngày và $10\\text{--}12\\%$ trọng lượng cơ thể."
       },
       {
-        "key": "mau_max",
-        "label": "Lượng máu max (%)",
-        "type": "integer",
-        "answer": 8
+        "key": "C",
+        "text": "$120$ ngày và $5\\text{--}7\\%$ trọng lượng cơ thể."
+      },
+      {
+        "key": "D",
+        "text": "$120$ ngày và $6\\text{--}8\\%$ trọng lượng cơ thể."
       }
     ],
-    "explanation": "Hồng cầu có đời sống trung bình là $120$ ngày, và tổng lượng máu chiếm khoảng $6\\text{--}8\\%$ trọng lượng cơ thể.",
+    "correctKey": "D",
+    "explanation": "Hồng cầu trưởng thành không có nhân và ty thể nên có đời sống trung bình khoảng $120$ ngày trước khi bị loại bỏ ở hệ võng nội mô; tổng lượng máu trong cơ thể chiếm khoảng $6\\text{--}8\\%$ trọng lượng cơ thể.",
+    "optionExplanations": {
+      "A": "Đời sống trung bình của hồng cầu là $120$ ngày, không phải $90$ ngày.",
+      "B": "Mốc $10\\text{--}12\\%$ cao hơn tỷ lệ sinh lý $6\\text{--}8\\%$ của máu.",
+      "C": "Tỷ lệ máu trong đề cương ghi rõ khoảng $6\\text{--}8\\%$, không phải $5\\text{--}7\\%$ (dễ nhầm với $5\\%$ huyết tương)."
+    },
     "active": true
   },
   {
@@ -8290,7 +8340,7 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Lympho B trưởng thành chủ yếu tại tủy xương và đảm nhiệm miễn dịch dịch thể (thông qua kháng thể).",
+    "explanation": "Lympho B trưởng thành chủ yếu ở tủy xương và đảm nhiệm miễn dịch dịch thể; khi được hoạt hóa bởi kháng nguyên phù hợp, lympho B biệt hóa thành tương bào tiết kháng thể và tạo tế bào B nhớ.",
     "optionExplanations": {
       "A": "Vận chuyển $\\text{O}_2$ là chức năng của hồng cầu, không phải lympho B.",
       "B": "Gan là cơ quan tạo máu thời kỳ bào thai, không phải nơi trưởng thành của lympho B sau sinh và không tạo hàng rào da.",
@@ -8356,7 +8406,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Tiền thân lympho T từ tủy xương đến trưởng thành tại tuyến ức và đảm nhiệm miễn dịch qua trung gian tế bào.",
+    "explanation": "Tiền thân lympho T xuất phát từ tủy xương rồi di chuyển đến trưởng thành tại tuyến ức, đảm nhiệm miễn dịch qua trung gian tế bào (gồm T CD4 hỗ trợ, điều phối và T CD8 tiêu diệt tế bào nhiễm virus, tế bào u).",
     "optionExplanations": {
       "A": "Trưởng thành ở tủy xương và tạo tương bào tiết IgG là của lympho B.",
       "C": "Mô mỡ nâu sinh nhiệt không run ở trẻ sơ sinh, không liên quan trưởng thành lympho T.",
@@ -8488,7 +8538,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Cả ba con đường hoạt hóa bổ thể (cổ điển, lectin và thay thế) đều hội tụ tại bước hoạt hóa phân tử C3.",
+    "explanation": "Dù khởi đầu khác nhau (cổ điển do phức hợp kháng nguyên–kháng thể; lectin nhận diện đường trên vi sinh vật; thay thế do tự thủy phân C3 mức thấp), cả ba con đường bổ thể đều hội tụ tại bước hoạt hóa C3 để tạo ra các mảnh hiệu lực C3b, C3a, C5a và C5b–C9.",
     "optionExplanations": {
       "A": "Fibrinogen thuộc hệ đông máu, không phải bước hội tụ của bổ thể.",
       "C": "Tương bào biệt hóa từ lympho B chứ không từ lympho T và không phải điểm hội tụ của bổ thể.",
@@ -8554,7 +8604,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "C3b bám lên bề mặt vi sinh vật để đánh dấu, giúp đại thực bào và bạch cầu trung tính dễ dàng bắt giữ và thực bào.",
+    "explanation": "C3b bám lên bề mặt vi sinh vật (opsonin hóa), đóng vai trò cầu nối đánh dấu để các tế bào thực bào (đại thực bào, bạch cầu trung tính) nhận diện, bắt giữ và tiêu diệt vi sinh vật dễ dàng hơn.",
     "optionExplanations": {
       "A": "Tạo lỗ trên màng làm ly giải tế bào đích là chức năng của phức hợp tấn công màng C5b–C9.",
       "C": "Bổ thể thúc đẩy viêm và thu hút bạch cầu (qua C3a, C5a) chứ không ức chế viêm.",
@@ -9115,7 +9165,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Sữa mẹ cung cấp kháng thể IgA tiết cho trẻ theo cơ chế miễn dịch thụ động tự nhiên, giúp bảo vệ bề mặt niêm mạc của trẻ.",
+    "explanation": "Sữa mẹ truyền cho trẻ kháng thể IgA tiết theo cơ chế miễn dịch thụ động tự nhiên; IgA tiết bền vững trên bề mặt niêm mạc tiêu hóa và hô hấp, giúp bảo vệ trực tiếp niêm mạc của trẻ trong những tháng đầu đời.",
     "optionExplanations": {
       "B": "Anti-D là kháng thể hệ Rh (chủ yếu IgG) xuất hiện khi người $\\text{Rh}^-$ phơi nhiễm $\\text{Rh}^+$.",
       "C": "IgE gắn trên dưỡng bào gây phản ứng dị ứng typ I, không phải kháng thể bảo vệ niêm mạc qua sữa mẹ.",
@@ -9577,7 +9627,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Sốc phản vệ qua IgE thuộc quá mẫn typ I (phản ứng nhanh), còn viêm da tiếp xúc dị ứng sau vài ngày thuộc quá mẫn typ IV (phản ứng muộn qua lympho T).",
+    "explanation": "Phát biểu này SAI vì sốc phản vệ qua IgE là phản ứng nhanh thuộc quá mẫn typ I, còn viêm da tiếp xúc dị ứng xuất hiện sau vài ngày ($48\\text{--}72$ giờ) qua trung gian lympho T thuộc quá mẫn typ IV. Các thông tin về tương bào, tuyến ức và C5b–C9 đều đúng.",
     "optionExplanations": {
       "B": "Đây là chức năng chính xác của phức hợp tấn công màng C5b–C9.",
       "C": "Đây là kiến thức chính xác về nơi trưởng thành lympho T.",
@@ -9788,30 +9838,32 @@
     "sourceNumber": 299,
     "chapterId": "mien-dich",
     "chapterName": "Chương 6: Miễn dịch, Bổ thể, Quá mẫn & Suy giảm miễn dịch",
-    "prompt": "Hãy điền các con số theo đề cương miễn dịch: tỷ lệ phần trăm ($\\%$) của IgG trong tổng lượng globulin miễn dịch huyết thanh, tổng số con đường hoạt hóa bổ thể và tổng số typ quá mẫn:",
-    "options": [],
-    "correctKey": null,
-    "inputFields": [
+    "prompt": "Theo đề cương miễn dịch, tỷ lệ của IgG trong tổng lượng globulin miễn dịch huyết thanh, tổng số con đường hoạt hóa bổ thể và tổng số typ quá mẫn lần lượt là:",
+    "options": [
       {
-        "key": "igg_pct",
-        "label": "Tỷ lệ IgG (%)",
-        "type": "integer",
-        "answer": 75
+        "key": "A",
+        "text": "Khoảng $80\\%$; $2$ con đường; $4$ typ."
       },
       {
-        "key": "duong_bo_the",
-        "label": "Số đường bổ thể",
-        "type": "integer",
-        "answer": 3
+        "key": "B",
+        "text": "Khoảng $60\\%$; $3$ con đường; $4$ typ."
       },
       {
-        "key": "typ_qua_man",
-        "label": "Số typ quá mẫn",
-        "type": "integer",
-        "answer": 4
+        "key": "C",
+        "text": "Khoảng $75\\%$; $3$ con đường; $4$ typ."
+      },
+      {
+        "key": "D",
+        "text": "Khoảng $75\\%$; $4$ con đường; $4$ typ."
       }
     ],
-    "explanation": "IgG chiếm khoảng $75\\%$ tổng lượng globulin miễn dịch huyết thanh; bổ thể có $3$ con đường hoạt hóa (cổ điển, lectin, thay thế); quá mẫn được phân thành $4$ typ (I, II, III, IV).",
+    "correctKey": "C",
+    "explanation": "IgG là lớp kháng thể nhiều nhất trong huyết thanh, chiếm khoảng $75\\%$ tổng globulin miễn dịch; hệ bổ thể hoạt hóa qua $3$ con đường (cổ điển, lectin, thay thế) đều hội tụ tại C3; và quá mẫn phân thành $4$ typ (I, II, III, IV).",
+    "optionExplanations": {
+      "A": "Ngoài cổ điển và thay thế còn có con đường lectin nên bổ thể có $3$ con đường, không phải $2$.",
+      "B": "IgG chiếm khoảng $75\\%$ tổng globulin miễn dịch huyết thanh, không phải $60\\%$.",
+      "D": "Hệ bổ thể có $3$ con đường (cổ điển, lectin, thay thế), không phải $4$ con đường."
+    },
     "active": true
   },
   {
@@ -9819,30 +9871,32 @@
     "sourceNumber": 300,
     "chapterId": "mien-dich",
     "chapterName": "Chương 6: Miễn dịch, Bổ thể, Quá mẫn & Suy giảm miễn dịch",
-    "prompt": "Hãy xác định typ quá mẫn (điền 1, 2, 3 hoặc 4) cho ba bệnh cảnh: sốc phản vệ sau tiêm penicillin, tan máu cấp do truyền nhầm nhóm máu ABO, và viêm da tiếp xúc dị ứng xuất hiện 48–72 giờ sau khi tiếp xúc lại với dị nguyên.",
-    "options": [],
-    "correctKey": null,
-    "inputFields": [
+    "prompt": "Xác định đúng typ quá mẫn cho ba bệnh cảnh sau theo thứ tự: (1) sốc phản vệ sau tiêm penicillin; (2) tan máu cấp do truyền nhầm nhóm máu ABO; (3) viêm da tiếp xúc dị ứng xuất hiện $48\\text{--}72$ giờ sau khi tiếp xúc lại với dị nguyên:",
+    "options": [
       {
-        "key": "soc_phan_ve",
-        "label": "Sốc phản vệ (typ)",
-        "type": "integer",
-        "answer": 1
+        "key": "A",
+        "text": "Typ I – Typ III – Typ IV."
       },
       {
-        "key": "truyen_nham_abo",
-        "label": "Truyền nhầm ABO (typ)",
-        "type": "integer",
-        "answer": 2
+        "key": "B",
+        "text": "Typ I – Typ II – Typ IV."
       },
       {
-        "key": "viem_da_tiep_xuc",
-        "label": "Viêm da tiếp xúc (typ)",
-        "type": "integer",
-        "answer": 4
+        "key": "C",
+        "text": "Typ II – Typ I – Typ IV."
+      },
+      {
+        "key": "D",
+        "text": "Typ I – Typ II – Typ III."
       }
     ],
-    "explanation": "Sốc phản vệ sau tiêm penicillin là phản ứng nhanh qua IgE thuộc quá mẫn typ $1$; tan máu cấp do truyền nhầm nhóm máu ABO thuộc quá mẫn typ $2$ (kháng thể gắn lên hồng cầu và hoạt hóa bổ thể); viêm da tiếp xúc dị ứng xuất hiện $48\\text{--}72$ giờ sau khi tiếp xúc lại với dị nguyên là phản ứng muộn qua lympho T thuộc quá mẫn typ $4$.",
+    "correctKey": "B",
+    "explanation": "Sốc phản vệ sau tiêm penicillin là phản ứng nhanh qua IgE gắn dưỡng bào thuộc quá mẫn typ I; tan máu cấp do truyền nhầm nhóm ABO là kháng thể gắn trực tiếp lên hồng cầu hoạt hóa bổ thể thuộc typ II; viêm da tiếp xúc dị ứng xuất hiện $48\\text{--}72$ giờ qua lympho T thuộc typ IV.",
+    "optionExplanations": {
+      "A": "Tan máu truyền nhầm ABO là kháng thể gắn lên kháng nguyên tế bào hồng cầu (typ II), không phải lắng đọng phức hợp hòa tan (typ III).",
+      "C": "Đảo ngược cơ chế của sốc phản vệ (typ I) và tan máu truyền nhầm ABO (typ II).",
+      "D": "Viêm da tiếp xúc dị ứng sau $48\\text{--}72$ giờ do lympho T gây ra (typ IV), không phải typ III."
+    },
     "active": true
   },
   {
@@ -9969,7 +10023,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "IgE gắn ái lực cao lên thụ thể $\\text{Fc}\\varepsilon\\text{RI}$ biểu hiện trên bề mặt dưỡng bào (tại mô) và bạch cầu ái kiềm (trong máu).",
+    "explanation": "Trong pha mẫn cảm của quá mẫn typ I, IgE tạo ra dưới tác động của đáp ứng Th2 (IL-4/IL-13) sẽ gắn ái lực cao lên thụ thể đặc hiệu $\\text{Fc}\\varepsilon\\text{RI}$ trên bề mặt dưỡng bào (ở mô) và bạch cầu ái kiềm (trong máu).",
     "optionExplanations": {
       "A": "Thụ thể CD4 là dấu ấn của lympho T hỗ trợ (cũng là đích của HIV), không phải thụ thể gắn IgE gây phóng hạt.",
       "C": "C3b là mảnh bổ thể gắn vi sinh vật để thực bào, không phải thụ thể gắn IgE.",
@@ -10200,7 +10254,7 @@
       }
     ],
     "correctKey": "B",
-    "explanation": "Cơ chế quá mẫn typ I qua IgE gây các biểu hiện dị ứng từ nhẹ/khu trú đến nặng/toàn thân gồm: mề đay, viêm mũi dị ứng, hen và có thể gây phản vệ.",
+    "explanation": "Phản ứng quá mẫn typ I qua trung gian IgE gây giải phóng histamin, leukotrien, prostaglandin (pha sớm) và huy động eosinophil (pha muộn), tạo nên các bệnh cảnh dị ứng từ nhẹ đến nặng gồm mề đay, viêm mũi dị ứng, hen và phản vệ.",
     "optionExplanations": {
       "A": "HIV là suy giảm miễn dịch mắc phải và bệnh võng mạc là biến chứng đái tháo đường.",
       "C": "Mề đay, viêm mũi dị ứng và hen đều là các biểu hiện thường gặp của quá mẫn typ I bên cạnh phản vệ.",
@@ -10299,7 +10353,7 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Tiêm bắp adrenalin vào mặt ngoài giữa đùi giúp thuốc hấp thu nhanh và an toàn hơn tiêm tĩnh mạch, là lựa chọn chuẩn hàng đầu khi nghi ngờ phản vệ.",
+    "explanation": "Tiêm bắp adrenalin vào mặt ngoài giữa đùi là lựa chọn ưu tiên hàng đầu trong xử trí ban đầu phản vệ vì vùng cơ lớn giàu mạch máu giúp thuốc hấp thu nhanh mà vẫn an toàn, tránh nguy cơ rối loạn nhịp tim của tiêm tĩnh mạch.",
     "optionExplanations": {
       "A": "Uống không giúp hấp thu nhanh để xử trí cấp cứu phản vệ tức thì.",
       "B": "Tiêm tĩnh mạch có nguy cơ rối loạn nhịp tim và chỉ dành cho nhân viên y tế trong tình huống được theo dõi.",
@@ -10464,7 +10518,7 @@
       }
     ],
     "correctKey": "C",
-    "explanation": "Phát biểu sai vì thụ thể $\\text{Fc}\\varepsilon\\text{RI}$ gắn với IgE (không phải IgM) trên dưỡng bào và bạch cầu ái kiềm (không phải eosinophil) để phóng hạt trong pha sớm.",
+    "explanation": "Phát biểu này SAI vì trong quá mẫn typ I, thụ thể $\\text{Fc}\\varepsilon\\text{RI}$ gắn với IgE (không phải IgM) trên dưỡng bào và bạch cầu ái kiềm (không phải eosinophil) để phóng hạt pha sớm. Eosinophil chỉ được cytokine thu hút tới ở pha muộn sau vài giờ.",
     "optionExplanations": {
       "A": "Đây là mô tả đúng về thời gian khởi phát $48\\text{--}72$ giờ và cơ chế qua lympho T của typ IV.",
       "B": "Đây là mô tả đúng toàn diện về các chất trung gian và tác dụng pha sớm của typ I.",
@@ -10477,30 +10531,32 @@
     "sourceNumber": 320,
     "chapterId": "mien-dich",
     "chapterName": "Chương 6: Miễn dịch, Bổ thể, Quá mẫn & Suy giảm miễn dịch",
-    "prompt": "Theo ghi chú cơ chế quá mẫn typ I và cấp cứu phản vệ, hãy điền các con số nguyên tương ứng: số lần tiếp xúc dị nguyên trong cơ chế chuẩn (mẫn cảm và tái tiếp xúc), số pha đáp ứng sau khi tái tiếp xúc (sớm và muộn), và số cơ chế tác dụng chính của adrenalin (co mạch, giãn phế quản, hỗ trợ tim):",
-    "options": [],
-    "correctKey": null,
-    "inputFields": [
+    "prompt": "Trong cơ chế quá mẫn typ I và cấp cứu phản vệ, số lần tiếp xúc dị nguyên trong cơ chế chuẩn (mẫn cảm và tái tiếp xúc), số pha đáp ứng sau tái tiếp xúc (sớm và muộn) và số cơ chế tác dụng chính của adrenalin (co mạch, giãn phế quản, hỗ trợ tim) lần lượt là:",
+    "options": [
       {
-        "key": "so_lan_tiep_xuc",
-        "label": "Số lần tiếp xúc",
-        "type": "integer",
-        "answer": 2
+        "key": "A",
+        "text": "$2$ lần tiếp xúc – $2$ pha – $2$ tác dụng."
       },
       {
-        "key": "so_pha",
-        "label": "Số pha sau tái tiếp xúc",
-        "type": "integer",
-        "answer": 2
+        "key": "B",
+        "text": "$2$ lần tiếp xúc – $3$ pha – $3$ tác dụng."
       },
       {
-        "key": "tac_dung_adrenaline",
-        "label": "Số tác dụng adrenalin",
-        "type": "integer",
-        "answer": 3
+        "key": "C",
+        "text": "$2$ lần tiếp xúc – $2$ pha – $3$ tác dụng."
+      },
+      {
+        "key": "D",
+        "text": "$1$ lần tiếp xúc – $2$ pha – $3$ tác dụng."
       }
     ],
-    "explanation": "Cơ chế quá mẫn typ I gồm $2$ lần tiếp xúc (mẫn cảm lần đầu và tái tiếp xúc), sau tái tiếp xúc diễn ra qua $2$ pha (pha sớm vài phút và pha muộn vài giờ), và trong cấp cứu phản vệ adrenalin tác động lên $3$ cơ chế chính (co mạch, giãn phế quản, hỗ trợ tim).",
+    "correctKey": "C",
+    "explanation": "Cơ chế quá mẫn typ I gồm $2$ lần tiếp xúc (mẫn cảm lần đầu tạo IgE gắn $\\text{Fc}\\varepsilon\\text{RI}$ và tái tiếp xúc bắt chéo IgE), sau tái tiếp xúc gồm $2$ pha (pha sớm vài phút và pha muộn vài giờ), còn adrenalin cứu phản vệ qua $3$ tác dụng chính (co mạch, giãn phế quản, hỗ trợ tim).",
+    "optionExplanations": {
+      "A": "Adrenalin tác động lên đủ $3$ cơ chế (co mạch, giãn phế quản, hỗ trợ tim), không chỉ $2$.",
+      "B": "Sau khi tái tiếp xúc chỉ chia $2$ pha (sớm và muộn), không phải $3$ pha.",
+      "D": "Lần đầu chỉ mới mẫn cảm tạo IgE gắn dưỡng bào; cần có $2$ lần tiếp xúc mới kích hoạt phóng hạt."
+    },
     "active": true
   }
 ]

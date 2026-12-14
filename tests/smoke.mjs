@@ -82,22 +82,19 @@ try {
   assert.equal(yduocPayload.answerKeys.length, 320);
   assert.ok(yduocPayload.questions.every((q) => q.chapterId && q.chapterName));
   const publicYDuocForms = yduocPayload.questions.filter((q) => q.inputFields);
-  assert.equal(publicYDuocForms.length, 16);
-  assert.ok(publicYDuocForms.every((q) => q.inputFields.every((f) => !('answer' in f))));
+  assert.equal(publicYDuocForms.length, 0);
   const cachedYDuoc = validateCache({
     ...yduocPayload,
     questions: yduocPayload.questions.map((question) => {
       const key = yduocPayload.answerKeys.find((item) => item.id === question.id);
       return {
         ...question,
-        correctKey: question.inputFields ? null : key?.correctKey,
+        correctKey: key?.correctKey,
         explanation: key?.explanation,
-        ...(question.inputFields ? { inputFields: question.inputFields.map((f) => ({ ...f, answer: key?.fieldAnswers?.[f.key] })) } : {}),
         ...(key?.optionExplanations ? { optionExplanations: key.optionExplanations } : {}),
       };
     }),
   });
-  assert.equal(cachedYDuoc.questions.filter((q) => q.inputFields && q.inputFields.every((f) => Number.isSafeInteger(f.answer))).length, 16);
   assert.equal(sampleCachedQuestions(cachedYDuoc).length, 40);
   assert.ok(!html.includes(yduocPayload.questions[0].prompt), 'SSR must not expose Modul Y Duoc questions.');
 

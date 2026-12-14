@@ -140,7 +140,7 @@ test('PLDC hard bank JSON has 500 tricky questions (100/chapter), balanced keys,
   for (const q of hardJson) {
     keyCounts[q.correctKey]++;
     assert.equal(q.options.length, 4);
-    assert.ok(q.explanation.length >= 35);
+    assert.ok(q.explanation.length >= 120);
     assert.ok(q.optionExplanations);
     for (const opt of q.options) {
       if (opt.key !== q.correctKey) {
@@ -187,7 +187,7 @@ test('Ly Duoc hard bank JSON has 210 tricky intro-level questions (30/chapter), 
   assert.equal(sampleQuestions(ldHardJson).length, 40);
 });
 
-test('Modul Y Duoc bank JSON has 320 valid questions (304 MCQ + 16 integer form) across 6 chapters, balanced keys, valid KaTeX and non-spoiler explanations', async () => {
+test('Modul Y Duoc bank JSON has 320 valid 4-option MCQs across 6 chapters, balanced keys, valid KaTeX and non-spoiler explanations', async () => {
   const yduocJson = JSON.parse(await readFile(modulYDuocOutputPath, 'utf8'));
   assert.equal(yduocJson.length, 320);
   assert.equal(validateBank(yduocJson), yduocJson);
@@ -201,23 +201,14 @@ test('Modul Y Duoc bank JSON has 320 valid questions (304 MCQ + 16 integer form)
 
   const formQuestions = yduocJson.filter((q) => Boolean(q.inputFields));
   const choiceQuestions = yduocJson.filter((q) => !q.inputFields);
-  assert.equal(formQuestions.length, 16);
-  assert.equal(choiceQuestions.length, 304);
-
-  for (const fq of formQuestions) {
-    assert.equal(fq.options.length, 0);
-    assert.equal(fq.correctKey, null);
-    assert.equal(fq.optionExplanations, undefined);
-    assert.ok(fq.explanation.length >= 35);
-    assert.ok(fq.inputFields.length >= 2 && fq.inputFields.length <= 3);
-    assert.ok(fq.inputFields.every((f) => Number.isSafeInteger(f.answer)));
-  }
+  assert.equal(formQuestions.length, 0);
+  assert.equal(choiceQuestions.length, 320);
 
   const keyCounts = { A: 0, B: 0, C: 0, D: 0 };
   for (const q of choiceQuestions) {
     keyCounts[q.correctKey]++;
     assert.equal(q.options.length, 4);
-    assert.ok(q.explanation.length >= 35);
+    assert.ok(q.explanation.length >= 120);
     assert.ok(q.optionExplanations);
     for (const opt of q.options) {
       if (opt.key !== q.correctKey) {
@@ -227,7 +218,7 @@ test('Modul Y Duoc bank JSON has 320 valid questions (304 MCQ + 16 integer form)
       }
     }
   }
-  assert.ok(Object.values(keyCounts).every((n) => n >= 55 && n <= 100), `Unbalanced keys: ${JSON.stringify(keyCounts)}`);
+  assert.ok(Object.values(keyCounts).every((n) => n >= 60 && n <= 105), `Unbalanced keys: ${JSON.stringify(keyCounts)}`);
   assert.equal(sampleQuestions(yduocJson).length, 40);
 });
 

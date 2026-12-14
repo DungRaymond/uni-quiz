@@ -20,7 +20,7 @@ test('Hóa vô cơ restores form answers and feedback for every wrong choice whi
   const sourceBank = validateBank(JSON.parse(await readFile(new URL('../data/hoa-vo-co-bank.json', import.meta.url), 'utf8')));
   const active = sourceBank.filter((question) => question.active);
   assert.deepEqual(sourceBank.filter((question) => !question.active).map((question) => question.sourceNumber), [20]);
-  assert.equal(active.length, 319);
+  assert.equal(active.length, 400);
   const publicQuestions = active.map(publicQuestion);
   const publicForm = publicQuestions.find((question) => question.sourceNumber === 15);
   assert.deepEqual(publicForm.inputFields.map((field) => field.key), ['n', 'l', 'm']);
@@ -38,6 +38,19 @@ test('Hóa vô cơ restores form answers and feedback for every wrong choice whi
   }), 'hoa-vo-co');
   const form = cache.questions.find((question) => question.sourceNumber === 15);
   assert.deepEqual(form.inputFields.map((field) => field.answer), [3, 0, 0]);
+  for (const [num, expected] of [
+    [335, [8, 5, 3]],
+    [338, [-103, 103, -206]],
+    [347, [1, -2, 0]],
+    [362, [3, 8, 4]],
+    [370, [2, 11, 7]],
+    [378, [2, 1560, 4]],
+    [393, [4, 3, 2]],
+    [401, [1, 2, 3]],
+  ]) {
+    const fq = cache.questions.find((question) => question.sourceNumber === num);
+    assert.deepEqual(fq.inputFields.map((field) => field.answer), expected);
+  }
   const choices = cache.questions.filter((question) => !question.inputFields);
   for (const question of choices) {
     assert.deepEqual(Object.keys(question.optionExplanations).sort(),

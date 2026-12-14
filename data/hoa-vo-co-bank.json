@@ -10227,5 +10227,2581 @@
       "B": "49 g/đương lượng ứng với n(H⁺) = 2 (khi H₃PO₄ nhường 2 proton để tạo muối Na₂HPO₄), không khớp sản phẩm NaH₂PO₄.",
       "D": "20 g/đương lượng không phù hợp với công thức Đ = M / n(H⁺) của H₃PO₄ (M = 98 g/mol)."
     }
+  },
+  {
+    "id": "hoa-vo-co-321",
+    "sourceNumber": 321,
+    "prompt": "Dạng tích phân của phương trình đẳng áp van 't Hoff (khi coi $\\Delta H^\\circ$ không đổi theo nhiệt độ) liên hệ hằng số cân bằng $K_1, K_2$ ở hai nhiệt độ tuyệt đối $T_1, T_2$ là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\ln\\frac{K_2}{K_1} = -\\frac{\\Delta H^\\circ}{R}\\left(\\frac{1}{T_2} - \\frac{1}{T_1}\\right)$"
+      },
+      {
+        "key": "B",
+        "text": "$\\ln\\frac{K_2}{K_1} = +\\frac{\\Delta H^\\circ}{R}\\left(\\frac{1}{T_2} - \\frac{1}{T_1}\\right)$"
+      },
+      {
+        "key": "C",
+        "text": "$\\ln\\frac{K_2}{K_1} = -\\frac{\\Delta G^\\circ}{R}\\left(\\frac{1}{T_2} - \\frac{1}{T_1}\\right)$"
+      },
+      {
+        "key": "D",
+        "text": "$\\ln\\frac{K_2}{K_1} = -\\frac{\\Delta H^\\circ}{R}(T_2 - T_1)$"
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Tích phân phương trình đẳng áp van 't Hoff $\\frac{d\\ln K}{dT} = \\frac{\\Delta H^\\circ}{RT^2}$ (với $\\Delta H^\\circ$ hằng định) thu được $\\ln\\frac{K_2}{K_1} = -\\frac{\\Delta H^\\circ}{R}\\left(\\frac{1}{T_2} - \\frac{1}{T_1}\\right) = \\frac{\\Delta H^\\circ}{R}\\left(\\frac{1}{T_1} - \\frac{1}{T_2}\\right)$.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "Ngược dấu ở vế phải; nếu dùng dấu cộng trước $(1/T_2 - 1/T_1)$ thì khi $T_2 > T_1$ và $\\Delta H^\\circ > 0$ sẽ cho $\\ln(K_2/K_1) < 0$, trái nguyên lý Le Chatelier.",
+      "C": "Đại lượng ở tử số trong phương trình van 't Hoff là biến thiên enthalpy chuẩn $\\Delta H^\\circ$, không phải $\\Delta G^\\circ$.",
+      "D": "Nhiệt độ phải nằm ở dạng nghịch đảo $\\left(\\frac{1}{T_2} - \\frac{1}{T_1}\\right)$ sau khi lấy nguyên hàm của $1/T^2$, không phải $(T_2 - T_1)$."
+    }
+  },
+  {
+    "id": "hoa-vo-co-322",
+    "sourceNumber": 322,
+    "prompt": "Từ dạng vi phân phương trình van 't Hoff $\\frac{d\\ln K}{dT} = \\frac{\\Delta H^\\circ}{RT^2}$, khi tăng nhiệt độ ($T_2 > T_1$), hằng số cân bằng $K$ biến đổi như thế nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Giảm đối với phản ứng thu nhiệt ($\\Delta H^\\circ > 0$) và tăng đối với phản ứng tỏa nhiệt ($\\Delta H^\\circ < 0$)."
+      },
+      {
+        "key": "B",
+        "text": "Tăng đối với phản ứng thu nhiệt ($\\Delta H^\\circ > 0$) và giảm đối với phản ứng tỏa nhiệt ($\\Delta H^\\circ < 0$)."
+      },
+      {
+        "key": "C",
+        "text": "Luôn tăng đối với mọi phản ứng hóa học bất kể dấu của $\\Delta H^\\circ$."
+      },
+      {
+        "key": "D",
+        "text": "Không thay đổi vì $K$ chỉ phụ thuộc vào xúc tác và áp suất."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Vì $R > 0$ và $T^2 > 0$, dấu của $\\frac{d\\ln K}{dT}$ cùng dấu với $\\Delta H^\\circ$: khi tăng $T$, nếu phản ứng thu nhiệt ($\\Delta H^\\circ > 0$) thì $\\ln K$ tăng ($K$ tăng); nếu tỏa nhiệt ($\\Delta H^\\circ < 0$) thì $\\ln K$ giảm ($K$ giảm).",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Đảo ngược dấu của $\\Delta H^\\circ$: phản ứng thu nhiệt ($\\Delta H^\\circ > 0$) phải dịch chuyển theo chiều thuận làm $K$ tăng khi tăng nhiệt độ.",
+      "C": "Nhầm lẫn giữa hằng số cân bằng $K$ (phụ thuộc dấu $\\Delta H^\\circ$) với hằng số tốc độ $k$ (luôn tăng theo $T$ khi $E_a > 0$).",
+      "D": "Xúc tác không làm đổi $K$, nhưng nhiệt độ luôn làm thay đổi $K$ khi $\\Delta H^\\circ \\ne 0$."
+    }
+  },
+  {
+    "id": "hoa-vo-co-323",
+    "sourceNumber": 323,
+    "prompt": "Một phản ứng thu nhiệt có $\\Delta H^\\circ = +40{,}0\\text{ kJ/mol}$ (coi không đổi theo nhiệt độ). Ở $T_1 = 300\\text{ K}$, phản ứng có $K_1 = 1{,}00$. Lấy $R = 8{,}314\\text{ J/(mol}\\cdot\\text{K)}$, giá trị $K_2$ ở $T_2 = 310\\text{ K}$ gần nhất với:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$0{,}60$"
+      },
+      {
+        "key": "B",
+        "text": "$1{,}00$"
+      },
+      {
+        "key": "C",
+        "text": "$1{,}68$"
+      },
+      {
+        "key": "D",
+        "text": "$5{,}35$"
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Áp dụng phương trình van 't Hoff: $\\ln\\frac{K_2}{K_1} = -\\frac{\\Delta H^\\circ}{R}\\left(\\frac{1}{T_2}-\\frac{1}{T_1}\\right) = -\\frac{40\\,000}{8{,}314}\\left(\\frac{1}{310}-\\frac{1}{300}\\right) \\approx +0{,}5173 \\Rightarrow K_2 = 1{,}00 \\times e^{0{,}5173} \\approx 1{,}68$.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "$0{,}60 \\approx e^{-0{,}5173}$ là kết quả khi tính ngược dấu (nhầm thành tỏa nhiệt hoặc đảo $T_1, T_2$).",
+      "B": "Khi $\\Delta H^\\circ \\ne 0$ và nhiệt độ thay đổi thì $K_2$ không thể giữ nguyên bằng $K_1 = 1{,}00$.",
+      "D": "$5{,}35$ là kết quả quá lớn, thường do nhầm đơn vị hoặc sai thừa số khi tính hiệu nghịch đảo nhiệt độ."
+    }
+  },
+  {
+    "id": "hoa-vo-co-324",
+    "sourceNumber": 324,
+    "prompt": "Một phản ứng tỏa nhiệt có $\\Delta H^\\circ = -60{,}0\\text{ kJ/mol}$ và hằng số cân bằng $K_1 = 10{,}0$ ở $T_1 = 300\\text{ K}$. Lấy $R = 8{,}314\\text{ J/(mol}\\cdot\\text{K)}$, giá trị $K_2$ ở $T_2 = 320\\text{ K}$ gần nhất là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$45{,}0$"
+      },
+      {
+        "key": "B",
+        "text": "$6{,}50$"
+      },
+      {
+        "key": "C",
+        "text": "$0{,}22$"
+      },
+      {
+        "key": "D",
+        "text": "$2{,}22$"
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Áp dụng phương trình van 't Hoff: $\\ln\\frac{K_2}{10{,}0} = -\\frac{-60\\,000}{8{,}314}\\left(\\frac{1}{320}-\\frac{1}{300}\\right) \\approx -1{,}5035 \\Rightarrow K_2 = 10{,}0 \\times e^{-1{,}5035} \\approx 2{,}22$. Phản ứng tỏa nhiệt tăng $T$ làm $K$ giảm.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "$45{,}0$ là giá trị nếu cộng nhầm dấu thành $+1{,}5035$ ($10 \\times e^{+1{,}5035}$), trái với quy luật tỏa nhiệt giảm $K$ khi tăng $T$.",
+      "B": "$6{,}50$ là ước lượng giảm quá ít, không khớp với $\\Delta H^\\circ = -60{,}0\\text{ kJ/mol}$ trên khoảng $20\\text{ K}$.",
+      "C": "$0{,}22$ là tỉ số $K_2/K_1 = e^{-1{,}5035}$, quên nhân lại với $K_1 = 10{,}0$."
+    }
+  },
+  {
+    "id": "hoa-vo-co-325",
+    "sourceNumber": 325,
+    "prompt": "Một cân bằng hóa học có hằng số cân bằng $K_1 = 2{,}0$ ở $T_1 = 300\\text{ K}$ và $K_2 = 8{,}0$ ở $T_2 = 320\\text{ K}$. Coi $\\Delta H^\\circ$ không đổi trong khoảng nhiệt độ này và lấy $R = 8{,}314\\text{ J/(mol}\\cdot\\text{K)}$, giá trị $\\Delta H^\\circ$ gần nhất là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$+55{,}3\\text{ kJ/mol}$"
+      },
+      {
+        "key": "B",
+        "text": "$-55{,}3\\text{ kJ/mol}$"
+      },
+      {
+        "key": "C",
+        "text": "$+24{,}0\\text{ kJ/mol}$"
+      },
+      {
+        "key": "D",
+        "text": "$+110{,}6\\text{ kJ/mol}$"
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Từ $\\ln\\frac{K_2}{K_1} = \\frac{\\Delta H^\\circ}{R}\\left(\\frac{1}{T_1}-\\frac{1}{T_2}\\right) \\Rightarrow \\Delta H^\\circ = \\frac{R\\ln(K_2/K_1)}{\\frac{1}{T_1}-\\frac{1}{T_2}} = \\frac{8{,}314 \\times \\ln 4}{\\frac{1}{300}-\\frac{1}{320}} \\approx +55\\,327\\text{ J/mol} \\approx +55{,}3\\text{ kJ/mol}$.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "Khi tăng nhiệt độ từ $300\\text{ K}$ lên $320\\text{ K}$ mà $K$ tăng từ $2{,}0$ lên $8{,}0$ thì phản ứng phải thu nhiệt ($\\Delta H^\\circ > 0$), không thể âm.",
+      "C": "$+24{,}0\\text{ kJ/mol}$ là kết quả khi dùng $\\log_{10}4$ mà quên nhân hệ số $\\ln 10 \\approx 2{,}303$.",
+      "D": "$+110{,}6\\text{ kJ/mol}$ bị gấp đôi giá trị đúng do nhầm tỉ số $K_2/K_1$ hoặc nhầm chênh lệch nhiệt độ."
+    }
+  },
+  {
+    "id": "hoa-vo-co-326",
+    "sourceNumber": 326,
+    "prompt": "Khi biểu diễn đồ thị van 't Hoff tuyến tính với trục tung là $\\ln K$ và trục hoành là $1/T$ (với $\\Delta H^\\circ, \\Delta S^\\circ$ coi không đổi), đường thẳng thu được có hệ số góc là bao nhiêu và khi nào hệ số góc âm?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hệ số góc là $+\\Delta H^\\circ / R$; âm khi phản ứng tỏa nhiệt ($\\Delta H^\\circ < 0$)."
+      },
+      {
+        "key": "B",
+        "text": "Hệ số góc là $-\\Delta H^\\circ / R$; âm khi phản ứng thu nhiệt ($\\Delta H^\\circ > 0$)."
+      },
+      {
+        "key": "C",
+        "text": "Hệ số góc là $-\\Delta S^\\circ / R$; luôn âm ở mọi phản ứng."
+      },
+      {
+        "key": "D",
+        "text": "Hệ số góc là $-\\Delta G^\\circ / R$; âm khi phản ứng tự diễn biến."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Từ $\\Delta G^\\circ = \\Delta H^\\circ - T\\Delta S^\\circ = -RT\\ln K$, chia hai vế cho $-RT$ được $\\ln K = -\\frac{\\Delta H^\\circ}{R}\\cdot\\frac{1}{T} + \\frac{\\Delta S^\\circ}{R}$. Đường thẳng $\\ln K$ theo $1/T$ có hệ số góc $-\\Delta H^\\circ/R$, nên hệ số góc âm khi $\\Delta H^\\circ > 0$ (thu nhiệt).",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Thiếu dấu trừ trong hệ số góc: $-\\frac{\\Delta H^\\circ}{R}$ mới là hệ số góc của đồ thị $\\ln K$ theo $1/T$.",
+      "C": "$\\Delta S^\\circ / R$ là tung độ gốc (hệ số tự do), không phải hệ số góc của $1/T$.",
+      "D": "$\\Delta G^\\circ$ phụ thuộc vào nhiệt độ $T$, không phải hằng số làm hệ số góc của đường thẳng van 't Hoff."
+    }
+  },
+  {
+    "id": "hoa-vo-co-327",
+    "sourceNumber": 327,
+    "prompt": "Khi viết phương trình đẳng áp van 't Hoff dưới dạng logarit thập phân ($\\log_{10}$), biểu thức đúng là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\log_{10}\\frac{K_2}{K_1} = -\\frac{\\Delta H^\\circ}{R}\\left(\\frac{1}{T_2} - \\frac{1}{T_1}\\right)$"
+      },
+      {
+        "key": "B",
+        "text": "$\\log_{10}\\frac{K_2}{K_1} = -\\frac{2{,}303\\,\\Delta H^\\circ}{R}\\left(\\frac{1}{T_2} - \\frac{1}{T_1}\\right)$"
+      },
+      {
+        "key": "C",
+        "text": "$\\log_{10}\\frac{K_2}{K_1} = -\\frac{\\Delta H^\\circ}{2{,}303\\,R}\\left(\\frac{1}{T_2} - \\frac{1}{T_1}\\right)$"
+      },
+      {
+        "key": "D",
+        "text": "$\\log_{10}\\frac{K_2}{K_1} = -\\frac{\\Delta H^\\circ}{2{,}303\\,R}\\left(\\frac{1}{t_2(^\\circ\\text{C})} - \\frac{1}{t_1(^\\circ\\text{C})}\\right)$"
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Do $\\ln x = 2{,}303\\,\\log_{10} x$, chia hai vế phương trình van 't Hoff dạng $\\ln$ cho $2{,}303$ ta thu được $\\log_{10}\\frac{K_2}{K_1} = -\\frac{\\Delta H^\\circ}{2{,}303\\,R}\\left(\\frac{1}{T_2} - \\frac{1}{T_1}\\right)$ với $T$ tính bằng Kelvin.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Thiếu hệ số chuyển đổi $2{,}303$ ở mẫu số khi đổi từ $\\ln$ sang $\\log_{10}$.",
+      "B": "Nhân nhầm $2{,}303$ lên tử số thay vì chia ở mẫu số.",
+      "D": "Nhiệt độ trong phương trình van 't Hoff bắt buộc phải dùng nhiệt độ tuyệt đối Kelvin ($T$), không thay bằng độ Celsius ($t$)."
+    }
+  },
+  {
+    "id": "hoa-vo-co-328",
+    "sourceNumber": 328,
+    "prompt": "Biểu thức quy tắc kinh nghiệm van 't Hoff về ảnh hưởng của nhiệt độ lên tốc độ phản ứng hóa học là $\\frac{v_2}{v_1} = \\gamma^{(T_2 - T_1)/10}$. Ý nghĩa của hệ số nhiệt độ $\\gamma$ (thường từ $2$ đến $4$) là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Khi nhiệt độ tăng thêm mỗi $10^\\circ\\text{C}$ (hoặc $10\\text{ K}$), tốc độ phản ứng tăng thêm $\\gamma$ lần."
+      },
+      {
+        "key": "B",
+        "text": "Khi nhiệt độ tăng thêm mỗi $1^\\circ\\text{C}$, tốc độ phản ứng tăng thêm $\\gamma$ lần."
+      },
+      {
+        "key": "C",
+        "text": "Khi nhiệt độ tăng thêm $10^\\circ\\text{C}$, thời gian phản ứng tăng lên $\\gamma$ lần."
+      },
+      {
+        "key": "D",
+        "text": "Khi nồng độ chất phản ứng tăng $10$ lần, tốc độ phản ứng tăng $\\gamma$ lần."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Trong biểu thức $\\frac{v_2}{v_1} = \\gamma^{(T_2 - T_1)/10}$, nếu $T_2 - T_1 = 10\\text{ K}$ (tức tăng $10^\\circ\\text{C}$) thì số mũ bằng $1$ và $v_2 = \\gamma v_1$, nghĩa là tốc độ phản ứng tăng lên $\\gamma$ lần.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "Mốc chuẩn trong quy tắc van 't Hoff là mỗi $10^\\circ\\text{C}$, không phải mỗi $1^\\circ\\text{C}$.",
+      "C": "Tốc độ tăng $\\gamma$ lần thì thời gian hoàn thành phản ứng phải giảm đi $\\gamma$ lần, không phải tăng lên.",
+      "D": "Hệ số $\\gamma$ phản ánh ảnh hưởng của nhiệt độ chứ không phải ảnh hưởng của nồng độ."
+    }
+  },
+  {
+    "id": "hoa-vo-co-329",
+    "sourceNumber": 329,
+    "prompt": "Một phản ứng phân hủy dược chất trong dung dịch có hệ số nhiệt độ van 't Hoff $\\gamma = 3$. Khi nhiệt độ bảo quản tăng từ $20^\\circ\\text{C}$ lên $50^\\circ\\text{C}$, tốc độ phản ứng tăng lên bao nhiêu lần?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$9$ lần"
+      },
+      {
+        "key": "B",
+        "text": "$27$ lần"
+      },
+      {
+        "key": "C",
+        "text": "$6$ lần"
+      },
+      {
+        "key": "D",
+        "text": "$81$ lần"
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Áp dụng quy tắc van 't Hoff: $\\frac{v_2}{v_1} = \\gamma^{(T_2 - T_1)/10} = 3^{(50 - 20)/10} = 3^3 = 27$ lần.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "$9 = 3^2$ ứng với độ tăng nhiệt độ chỉ $20^\\circ\\text{C}$, trong khi từ $20^\\circ\\text{C}$ lên $50^\\circ\\text{C}$ là $30^\\circ\\text{C}$.",
+      "C": "Nhân nhầm số mũ $(50-20)/10 = 3$ với $2$ hoặc cộng nhầm tuyến tính.",
+      "D": "$81 = 3^4$ ứng với độ tăng nhiệt độ $40^\\circ\\text{C}$ chứ không phải $30^\\circ\\text{C}$."
+    }
+  },
+  {
+    "id": "hoa-vo-co-330",
+    "sourceNumber": 330,
+    "prompt": "Khi tăng nhiệt độ của một phản ứng hóa học từ $25^\\circ\\text{C}$ lên $55^\\circ\\text{C}$, người ta đo được tốc độ phản ứng tăng $8$ lần. Hệ số nhiệt độ van 't Hoff $\\gamma$ của phản ứng này bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$2$"
+      },
+      {
+        "key": "B",
+        "text": "$3$"
+      },
+      {
+        "key": "C",
+        "text": "$4$"
+      },
+      {
+        "key": "D",
+        "text": "$2{,}67$"
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Ta có $\\frac{v_2}{v_1} = \\gamma^{(55 - 25)/10} = \\gamma^3 = 8 \\Rightarrow \\gamma = \\sqrt[3]{8} = 2$.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "Nếu $\\gamma = 3$ thì khi tăng $30^\\circ\\text{C}$ tốc độ phải tăng $3^3 = 27$ lần, không phải $8$ lần.",
+      "C": "Nếu $\\gamma = 4$ thì tốc độ sẽ tăng $4^3 = 64$ lần.",
+      "D": "$2{,}67 \\approx 8/3$ là do chia tuyến tính $8$ cho $3$ thay vì lấy căn bậc ba."
+    }
+  },
+  {
+    "id": "hoa-vo-co-331",
+    "sourceNumber": 331,
+    "prompt": "Một phản ứng có hệ số nhiệt độ van 't Hoff $\\gamma = 2$. Ở $30^\\circ\\text{C}$, phản ứng kết thúc sau $80$ phút. Nếu thực hiện phản ứng ở $50^\\circ\\text{C}$ thì thời gian kết thúc phản ứng là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$40$ phút"
+      },
+      {
+        "key": "B",
+        "text": "$10$ phút"
+      },
+      {
+        "key": "C",
+        "text": "$20$ phút"
+      },
+      {
+        "key": "D",
+        "text": "$320$ phút"
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Khi tăng từ $30^\\circ\\text{C}$ lên $50^\\circ\\text{C}$, tốc độ tăng $\\frac{v_2}{v_1} = 2^{(50-30)/10} = 2^2 = 4$ lần. Vì thời gian phản ứng tỉ lệ nghịch với tốc độ, $t_2 = \\frac{80}{4} = 20$ phút.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "$40$ phút chỉ mới chia cho $2$ (ứng với tăng $10^\\circ\\text{C}$ chứ không phải $20^\\circ\\text{C}$).",
+      "B": "$10$ phút ứng với chia cho $8$ (tăng $30^\\circ\\text{C}$).",
+      "D": "Tăng nhiệt độ làm phản ứng nhanh hơn nên thời gian phải giảm chứ không tăng gấp $4$ lần lên $320$ phút."
+    }
+  },
+  {
+    "id": "hoa-vo-co-332",
+    "sourceNumber": 332,
+    "prompt": "Theo định luật áp suất thẩm thấu van 't Hoff $\\Pi = i \\cdot C_M \\cdot R \\cdot T$ với $i = 1 + \\alpha(n - 1)$, ở cùng nồng độ mol $0{,}10\\text{ M}$ và cùng nhiệt độ $25^\\circ\\text{C}$, thứ tự GIẢM DẦN áp suất thẩm thấu của ba dung dịch nước coi phân ly hoàn toàn ($\\alpha = 1$) là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\text{NaCl} > \\text{CaCl}_2 > \\text{Glucose}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\text{Glucose} > \\text{NaCl} > \\text{CaCl}_2$"
+      },
+      {
+        "key": "C",
+        "text": "$\\text{CaCl}_2 = \\text{NaCl} > \\text{Glucose}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\text{CaCl}_2 > \\text{NaCl} > \\text{Glucose}$"
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Ở cùng $C_M$ và $T$, $\\Pi$ tỉ lệ thuận với hệ số van 't Hoff $i$. Khi phân ly hoàn toàn ($\\alpha = 1$): $\\text{CaCl}_2 \\rightarrow \\text{Ca}^{2+} + 2\\text{Cl}^-$ có $i = 3$; $\\text{NaCl} \\rightarrow \\text{Na}^+ + \\text{Cl}^-$ có $i = 2$; glucose không điện ly có $i = 1$. Do đó $\\Pi(\\text{CaCl}_2) > \\Pi(\\text{NaCl}) > \\Pi(\\text{Glucose})$.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "$\\text{CaCl}_2$ phân ly tạo $3$ ion ($i=3$) nhiều hơn $\\text{NaCl}$ tạo $2$ ion ($i=2$).",
+      "B": "Glucose không điện ly ($i=1$) nên có áp suất thẩm thấu nhỏ nhất trong ba dung dịch.",
+      "C": "Hai muối có số ion tạo thành khác nhau ($3$ so với $2$) nên áp suất thẩm thấu không bằng nhau."
+    }
+  },
+  {
+    "id": "hoa-vo-co-333",
+    "sourceNumber": 333,
+    "prompt": "Áp dụng công thức áp suất thẩm thấu van 't Hoff $\\Pi = i \\cdot C_M \\cdot R \\cdot T$ cho dung dịch glucose $0{,}30\\text{ mol/L}$ (chất không điện ly, $i = 1$) ở $37^\\circ\\text{C}$ ($T = 310\\text{ K}$), biết $R = 0{,}082\\text{ L}\\cdot\\text{atm}\\cdot\\text{mol}^{-1}\\cdot\\text{K}^{-1}$. Giá trị $\\Pi$ gần nhất là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$7{,}63\\text{ atm}$"
+      },
+      {
+        "key": "B",
+        "text": "$0{,}91\\text{ atm}$"
+      },
+      {
+        "key": "C",
+        "text": "$15{,}25\\text{ atm}$"
+      },
+      {
+        "key": "D",
+        "text": "$2{,}46\\text{ atm}$"
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Thay số vào biểu thức van 't Hoff: $\\Pi = 1 \\times 0{,}30 \\times 0{,}082 \\times 310 = 7{,}626\\text{ atm} \\approx 7{,}63\\text{ atm}$.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "$0{,}91\\text{ atm}$ là kết quả sai khi quên đổi $37^\\circ\\text{C}$ sang Kelvin ($310\\text{ K}$).",
+      "C": "$15{,}25\\text{ atm}$ là giá trị nếu nhân nhầm $i = 2$, trong khi glucose là chất không điện ly ($i = 1$).",
+      "D": "$2{,}46\\text{ atm}$ không khớp với $0{,}30 \\times 0{,}082 \\times 310$."
+    }
+  },
+  {
+    "id": "hoa-vo-co-334",
+    "sourceNumber": 334,
+    "prompt": "Một dung dịch $\\text{CaCl}_2$ $0{,}10\\text{ mol/L}$ ở $300\\text{ K}$ có độ điện ly biểu kiến $\\alpha = 0{,}80$. Lấy $R = 0{,}082\\text{ L}\\cdot\\text{atm}\\cdot\\text{mol}^{-1}\\cdot\\text{K}^{-1}$, hệ số van 't Hoff $i$ và áp suất thẩm thấu $\\Pi$ lần lượt là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$i = 2{,}40$; $\\Pi \\approx 5{,}90\\text{ atm}$"
+      },
+      {
+        "key": "B",
+        "text": "$i = 2{,}60$; $\\Pi \\approx 6{,}40\\text{ atm}$"
+      },
+      {
+        "key": "C",
+        "text": "$i = 3{,}00$; $\\Pi \\approx 7{,}38\\text{ atm}$"
+      },
+      {
+        "key": "D",
+        "text": "$i = 1{,}80$; $\\Pi \\approx 4{,}43\\text{ atm}$"
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Vì $\\text{CaCl}_2 \\rightarrow \\text{Ca}^{2+} + 2\\text{Cl}^-$ có $n = 3$, hệ số van 't Hoff là $i = 1 + \\alpha(n - 1) = 1 + 0{,}80(3 - 1) = 2{,}60$. Áp suất thẩm thấu $\\Pi = i \\cdot C_M \\cdot R \\cdot T = 2{,}60 \\times 0{,}10 \\times 0{,}082 \\times 300 = 6{,}396\\text{ atm} \\approx 6{,}40\\text{ atm}$.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Nhân nhầm $i = 3 \\times 0{,}80 = 2{,}40$ thay vì dùng công thức $i = 1 + \\alpha(n - 1)$.",
+      "C": "$i = 3{,}00$ chỉ đúng khi điện ly hoàn toàn ($\\alpha = 1$), chưa tính đến $\\alpha = 0{,}80$.",
+      "D": "$i = 1{,}80 = 1 + 0{,}80(2 - 1)$ là giá trị của chất điện ly $2$ ion (như $\\text{NaCl}$), không phải $\\text{CaCl}_2$ ($n = 3$)."
+    }
+  },
+  {
+    "id": "hoa-vo-co-335",
+    "sourceNumber": 335,
+    "prompt": "Một phản ứng có hệ số nhiệt độ van 't Hoff $\\gamma = 2$, ở $20^\\circ\\text{C}$ hoàn thành sau $40$ phút; và một dung dịch $\\text{CaCl}_2$ loãng coi điện ly hoàn toàn ($\\alpha = 1$). Hãy điền 3 giá trị nguyên: hệ số tăng tốc độ phản ứng khi nâng nhiệt độ từ $20^\\circ\\text{C}$ lên $50^\\circ\\text{C}$, thời gian hoàn thành phản ứng ở $50^\\circ\\text{C}$ (phút), và hệ số van 't Hoff $i$ của $\\text{CaCl}_2$:",
+    "options": [],
+    "correctKey": null,
+    "explanation": "Khi tăng nhiệt độ từ $20^\\circ\\text{C}$ lên $50^\\circ\\text{C}$, tốc độ phản ứng tăng $2^{(50-20)/10} = 2^3 = 8$ lần; thời gian hoàn thành giảm $8$ lần còn $40 / 8 = 5$ phút; với $\\text{CaCl}_2 \\rightarrow \\text{Ca}^{2+} + 2\\text{Cl}^-$ ($n = 3$) và $\\alpha = 1$, hệ số van 't Hoff $i = 1 + 1(3 - 1) = 3$.",
+    "active": true,
+    "exclusionReason": null,
+    "inputFields": [
+      {
+        "key": "tang_toc",
+        "label": "Tăng tốc (lần)",
+        "type": "integer",
+        "answer": 8
+      },
+      {
+        "key": "thoi_gian",
+        "label": "Thời gian ở 50°C (phút)",
+        "type": "integer",
+        "answer": 5
+      },
+      {
+        "key": "he_so_i",
+        "label": "Hệ số i của CaCl₂",
+        "type": "integer",
+        "answer": 3
+      }
+    ]
+  },
+  {
+    "id": "hoa-vo-co-336",
+    "sourceNumber": 336,
+    "prompt": "Cho nhiệt tạo thành chuẩn $\\Delta H_f^\\circ$ ($\\text{kJ/mol}$): $\\text{SO}_2(k) = -297{,}0$; $\\text{SO}_3(k) = -396{,}0$. Biến thiên enthalpy chuẩn của phản ứng $2\\text{SO}_2(k) + \\text{O}_2(k) \\rightarrow 2\\text{SO}_3(k)$ là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$-198{,}0\\text{ kJ}$"
+      },
+      {
+        "key": "B",
+        "text": "$-99{,}0\\text{ kJ}$"
+      },
+      {
+        "key": "C",
+        "text": "$+198{,}0\\text{ kJ}$"
+      },
+      {
+        "key": "D",
+        "text": "$-1\\,386{,}0\\text{ kJ}$"
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Áp dụng định luật Hess: $\\Delta H^\\circ_{\\text{pư}} = 2\\Delta H_f^\\circ(\\text{SO}_3) - [2\\Delta H_f^\\circ(\\text{SO}_2) + \\Delta H_f^\\circ(\\text{O}_2)] = 2(-396{,}0) - [2(-297{,}0) + 0] = -198{,}0\\text{ kJ}$.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "$-99{,}0\\text{ kJ}$ là giá trị cho $1\\text{ mol }\\text{SO}_3$ tạo thành, quên nhân hệ số $2$ của phương trình.",
+      "C": "Sai dấu do lấy tổng nhiệt tạo thành chất đầu trừ sản phẩm.",
+      "D": "Cộng nhầm hai trị số thay vì lấy sản phẩm trừ chất đầu."
+    }
+  },
+  {
+    "id": "hoa-vo-co-337",
+    "sourceNumber": 337,
+    "prompt": "Phản ứng đốt cháy $1\\text{ mol }\\text{CH}_4(k)$: $\\text{CH}_4(k) + 2\\text{O}_2(k) \\rightarrow \\text{CO}_2(k) + 2\\text{H}_2\\text{O}(l)$ có $\\Delta H^\\circ = -891{,}0\\text{ kJ}$. Biết $\\Delta H_f^\\circ(\\text{CO}_2, k) = -394{,}0\\text{ kJ/mol}$ và $\\Delta H_f^\\circ(\\text{H}_2\\text{O}, l) = -286{,}0\\text{ kJ/mol}$. Nhiệt tạo thành chuẩn $\\Delta H_f^\\circ$ của $\\text{CH}_4(k)$ bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$+75{,}0\\text{ kJ/mol}$"
+      },
+      {
+        "key": "B",
+        "text": "$-75{,}0\\text{ kJ/mol}$"
+      },
+      {
+        "key": "C",
+        "text": "$-211{,}0\\text{ kJ/mol}$"
+      },
+      {
+        "key": "D",
+        "text": "$-1\\,857{,}0\\text{ kJ/mol}$"
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Ta có $\\Delta H^\\circ_{\\text{pư}} = \\Delta H_f^\\circ(\\text{CO}_2) + 2\\Delta H_f^\\circ(\\text{H}_2\\text{O}) - \\Delta H_f^\\circ(\\text{CH}_4) \\Rightarrow -891{,}0 = -394{,}0 + 2(-286{,}0) - \\Delta H_f^\\circ(\\text{CH}_4) \\Rightarrow \\Delta H_f^\\circ(\\text{CH}_4) = -966{,}0 + 891{,}0 = -75{,}0\\text{ kJ/mol}$.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Ngược dấu khi chuyển vế phương trình định luật Hess.",
+      "C": "Quên nhân hệ số $2$ cho $\\Delta H_f^\\circ(\\text{H}_2\\text{O})$ trước khi tính.",
+      "D": "Cộng nhầm $\\Delta H^\\circ_{\\text{pư}}$ với tổng $\\Delta H_f^\\circ$ của sản phẩm."
+    }
+  },
+  {
+    "id": "hoa-vo-co-338",
+    "sourceNumber": 338,
+    "prompt": "Cho năng lượng liên kết ($\\text{kJ/mol}$): $E(\\text{H–H}) = 436$, $E(\\text{Br–Br}) = 193$, $E(\\text{H–Br}) = 366$. Hãy điền 3 giá trị nguyên ($\\text{kJ}$, kèm dấu $-$ nếu âm) cho biến thiên enthalpy của: (1) phản ứng thuận $\\text{H}_2(k) + \\text{Br}_2(k) \\rightarrow 2\\text{HBr}(k)$; (2) phản ứng nghịch $2\\text{HBr}(k) \\rightarrow \\text{H}_2(k) + \\text{Br}_2(k)$; và (3) phản ứng nhân đôi $2\\text{H}_2(k) + 2\\text{Br}_2(k) \\rightarrow 4\\text{HBr}(k)$:",
+    "options": [],
+    "correctKey": null,
+    "explanation": "$\\Delta H_{\\text{thuận}} = \\sum E_{\\text{đứt}} - \\sum E_{\\text{tạo}} = (436 + 193) - 2 \\times 366 = 629 - 732 = -103\\text{ kJ}$. Đảo chiều phản ứng đổi dấu thành $+103\\text{ kJ}$; nhân đôi phương trình thì nhân đôi $\\Delta H$ thành $-206\\text{ kJ}$.",
+    "active": true,
+    "exclusionReason": null,
+    "inputFields": [
+      {
+        "key": "dh_thuan",
+        "label": "ΔH thuận (kJ)",
+        "type": "integer",
+        "answer": -103
+      },
+      {
+        "key": "dh_nghich",
+        "label": "ΔH nghịch (kJ)",
+        "type": "integer",
+        "answer": 103
+      },
+      {
+        "key": "dh_gap_doi",
+        "label": "ΔH nhân đôi (kJ)",
+        "type": "integer",
+        "answer": -206
+      }
+    ]
+  },
+  {
+    "id": "hoa-vo-co-339",
+    "sourceNumber": 339,
+    "prompt": "Ở $298\\text{ K}$, một phản ứng có $\\Delta G^\\circ = +20{,}0\\text{ kJ/mol}$. Tại thời điểm xét, thương số phản ứng $Q = 1{,}0 \\times 10^{-5}$. Lấy $R = 8{,}314\\text{ J/(mol}\\cdot\\text{K)}$, giá trị $\\Delta G$ thực tế và chiều tự diễn biến của phản ứng là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\Delta G \\approx +48{,}5\\text{ kJ/mol}$; tự diễn biến theo chiều nghịch."
+      },
+      {
+        "key": "B",
+        "text": "$\\Delta G \\approx +20{,}0\\text{ kJ/mol}$; hệ đang ở trạng thái cân bằng."
+      },
+      {
+        "key": "C",
+        "text": "$\\Delta G \\approx -8{,}52\\text{ kJ/mol}$; tự diễn biến theo chiều thuận."
+      },
+      {
+        "key": "D",
+        "text": "$\\Delta G \\approx +7{,}60\\text{ kJ/mol}$; tự diễn biến theo chiều nghịch."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Áp dụng $\\Delta G = \\Delta G^\\circ + RT\\ln Q = 20\\,000 + 8{,}314 \\times 298 \\times \\ln(10^{-5}) \\approx 20\\,000 - 28\\,525 = -8\\,525\\text{ J/mol} \\approx -8{,}52\\text{ kJ/mol} < 0$, nên ở điều kiện này phản ứng tự diễn biến theo chiều thuận.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Cộng nhầm dấu của $\\ln(10^{-5})$ (vì $Q < 1$ nên $\\ln Q < 0$, làm $\\Delta G$ nhỏ hơn $\\Delta G^\\circ$).",
+      "B": "Chỉ khi $Q = 1$ thì $\\Delta G = \\Delta G^\\circ$, và khi đó $\\Delta G = +20{,}0 > 0$ không phải cân bằng.",
+      "D": "Dùng $\\log_{10}(10^{-5}) = -5$ thay vì $\\ln(10^{-5}) \\approx -11{,}513$ dẫn đến sai lệch kết quả."
+    }
+  },
+  {
+    "id": "hoa-vo-co-340",
+    "sourceNumber": 340,
+    "prompt": "Ở $298\\text{ K}$, dùng dạng thập phân $\\Delta G^\\circ \\approx -5{,}708\\,\\log_{10} K\\text{ (kJ/mol)}$. Nếu một phản ứng có $\\Delta G^\\circ = -17{,}12\\text{ kJ/mol}$ thì hằng số cân bằng $K$ gần nhất là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$10^3$"
+      },
+      {
+        "key": "B",
+        "text": "$10^{-3}$"
+      },
+      {
+        "key": "C",
+        "text": "$3{,}0$"
+      },
+      {
+        "key": "D",
+        "text": "$10^{17}$"
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Từ $-17{,}12 = -5{,}708\\,\\log_{10} K \\Rightarrow \\log_{10} K \\approx 3{,}00 \\Rightarrow K \\approx 10^3$.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "$10^{-3}$ ứng với $\\Delta G^\\circ = +17{,}12\\text{ kJ/mol}$ (sai dấu).",
+      "C": "$3{,}0$ là giá trị của $\\log_{10} K$, chưa lấy lũy thừa $10^3$.",
+      "D": "$10^{17}$ là nhầm $\\log_{10} K$ bằng chính trị số $\\Delta G^\\circ$ mà chưa chia cho $5{,}708$."
+    }
+  },
+  {
+    "id": "hoa-vo-co-341",
+    "sourceNumber": 341,
+    "prompt": "Xét các phát biểu về mối liên hệ giữa $\\Delta G^\\circ$, $\\Delta G$ và hằng số cân bằng $K$:\\n(1) Nếu $\\Delta G^\\circ < 0$ thì $K > 1$ (sản phẩm chiếm ưu thế ở cân bằng chuẩn).\\n(2) Nếu $\\Delta G^\\circ = 0$ thì $K = 1$.\\n(3) Phản ứng có $\\Delta G^\\circ > 0$ thì không bao giờ xảy ra được theo chiều thuận dù thay đổi nồng độ.\\n(4) Tại cân bằng thực tế của hệ ở $T, P$ không đổi, $\\Delta G = 0$ và $Q = K$.\\nTổ hợp các phát biểu ĐÚNG là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "(1) và (3)."
+      },
+      {
+        "key": "B",
+        "text": "(1), (2) và (3)."
+      },
+      {
+        "key": "C",
+        "text": "(2), (3) và (4)."
+      },
+      {
+        "key": "D",
+        "text": "(1), (2) và (4)."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Các phát biểu (1), (2) và (4) đúng theo $\\Delta G^\\circ = -RT\\ln K$ và $\\Delta G = RT\\ln(Q/K)$. Phát biểu (3) sai vì ngay cả khi $\\Delta G^\\circ > 0$, nếu giữ $Q < K$ đủ nhỏ thì $\\Delta G = \\Delta G^\\circ + RT\\ln Q < 0$ và phản ứng vẫn tự diễn biến theo chiều thuận.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Phát biểu (3) sai và bỏ sót (2), (4).",
+      "B": "Phát biểu (3) sai vì nhầm điều kiện chuẩn ($\\Delta G^\\circ$) với điều kiện thực tế ($\\Delta G$).",
+      "C": "Phát biểu (3) sai và bỏ sót (1)."
+    }
+  },
+  {
+    "id": "hoa-vo-co-342",
+    "sourceNumber": 342,
+    "prompt": "Mối liên hệ đúng giữa hằng số cân bằng áp suất $K_p$ và hằng số cân bằng nồng độ $K_c$ đối với cân bằng pha khí ở nhiệt độ $T$ (với $\\Delta n = \\sum n_{\\text{khí, sp}} - \\sum n_{\\text{khí, cđ}}$) là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$K_p = K_c(RT)^{\\Delta n}$"
+      },
+      {
+        "key": "B",
+        "text": "$K_c = K_p(RT)^{\\Delta n}$"
+      },
+      {
+        "key": "C",
+        "text": "$K_p = K_c + \\Delta n RT$"
+      },
+      {
+        "key": "D",
+        "text": "$K_p = K_c$ với mọi phản ứng"
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Từ phương trình khí lý tưởng $P_i = C_i RT$, thay vào biểu thức $K_p$ thu được $K_p = K_c(RT)^{\\Delta n}$. Chỉ khi $\\Delta n = 0$ thì $K_p = K_c$.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "Ngược dấu số mũ; đúng ra $K_c = K_p(RT)^{-\\Delta n}$.",
+      "C": "Nhầm sang dạng cộng của liên hệ $\\Delta H = \\Delta U + \\Delta n RT$.",
+      "D": "Chỉ đúng khi $\\Delta n = 0$, không đúng với phản ứng có thay đổi số mol khí."
+    }
+  },
+  {
+    "id": "hoa-vo-co-343",
+    "sourceNumber": 343,
+    "prompt": "Cho cân bằng $\\text{N}_2\\text{O}_4(k) \\rightleftharpoons 2\\text{NO}_2(k)$ ở $298\\text{ K}$ có $K_c = 0{,}140$. Lấy $R = 0{,}082\\text{ L}\\cdot\\text{atm}\\cdot\\text{mol}^{-1}\\cdot\\text{K}^{-1}$, giá trị $K_p$ gần nhất là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$0{,}140$"
+      },
+      {
+        "key": "B",
+        "text": "$3{,}42$"
+      },
+      {
+        "key": "C",
+        "text": "$0{,}0057$"
+      },
+      {
+        "key": "D",
+        "text": "$10{,}5$"
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Phản ứng có $\\Delta n = 2 - 1 = +1$. Áp dụng $K_p = K_c(RT)^{\\Delta n} = 0{,}140 \\times (0{,}082 \\times 298)^1 \\approx 0{,}140 \\times 24{,}436 \\approx 3{,}42$.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Bỏ qua thừa số $(RT)^{\\Delta n}$ (chỉ đúng khi $\\Delta n = 0$).",
+      "C": "Chia nhầm $K_c$ cho $RT$ như thể $\\Delta n = -1$.",
+      "D": "Dùng sai giá trị $R$ (như $0{,}25$ hay nhân thêm nhiệt độ sai đơn vị)."
+    }
+  },
+  {
+    "id": "hoa-vo-co-344",
+    "sourceNumber": 344,
+    "prompt": "Xét phản ứng thuận nghịch $A(k) + B(k) \\rightleftharpoons 2C(k)$ trong bình dung tích không đổi. Ban đầu cho $[A]_0 = 1{,}00\\text{ M}$, $[B]_0 = 1{,}00\\text{ M}$ và $[C]_0 = 0$. Khi đạt cân bằng đo được $[C]_{\\text{cb}} = 0{,}80\\text{ M}$. Hằng số cân bằng $K_c$ của phản ứng bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$0{,}56$"
+      },
+      {
+        "key": "B",
+        "text": "$2{,}22$"
+      },
+      {
+        "key": "C",
+        "text": "$1{,}78$"
+      },
+      {
+        "key": "D",
+        "text": "$0{,}64$"
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Theo bảng ICE: lượng $C$ tạo thành là $2x = 0{,}80\\text{ M} \\Rightarrow x = 0{,}40\\text{ M}$. Tại cân bằng $[A] = 1{,}00 - 0{,}40 = 0{,}60\\text{ M}$ và $[B] = 0{,}60\\text{ M}$. Do đó $K_c = \\frac{[C]^2}{[A][B]} = \\frac{0{,}80^2}{0{,}60 \\times 0{,}60} = \\frac{0{,}64}{0{,}36} \\approx 1{,}78$.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Ngược tỉ số $1/K_c = 0{,}36/0{,}64 \\approx 0{,}56$.",
+      "B": "Quên bình phương $[C]$ ở tử số ($\\frac{0{,}80}{0{,}36} \\approx 2{,}22$).",
+      "D": "Quên chia cho $[A][B] = 0{,}36$ ở mẫu số."
+    }
+  },
+  {
+    "id": "hoa-vo-co-345",
+    "sourceNumber": 345,
+    "prompt": "Cho cân bằng $2\\text{SO}_2(k) + \\text{O}_2(k) \\rightleftharpoons 2\\text{SO}_3(k)$ có $K_c = 4{,}0$. Tại một thời điểm, nồng độ các khí là $[\\text{SO}_2] = 0{,}50\\text{ M}$, $[\\text{O}_2] = 0{,}50\\text{ M}$ và $[\\text{SO}_3] = 1{,}0\\text{ M}$. Giá trị $Q_c$ và chiều dịch chuyển cân bằng là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$Q_c = 2{,}0 < K_c$; chuyển dịch theo chiều thuận."
+      },
+      {
+        "key": "B",
+        "text": "$Q_c = 4{,}0 = K_c$; hệ đã ở cân bằng."
+      },
+      {
+        "key": "C",
+        "text": "$Q_c = 16{,}0 > K_c$; chuyển dịch theo chiều thuận."
+      },
+      {
+        "key": "D",
+        "text": "$Q_c = 8{,}0 > K_c$; chuyển dịch theo chiều nghịch."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Thương số phản ứng $Q_c = \\frac{[\\text{SO}_3]^2}{[\\text{SO}_2]^2[\\text{O}_2]} = \\frac{1{,}0^2}{0{,}50^2 \\times 0{,}50} = \\frac{1}{0{,}125} = 8{,}0$. Vì $Q_c = 8{,}0 > K_c = 4{,}0$, hệ phải chuyển dịch theo chiều nghịch để giảm $Q_c$ về $K_c$.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Tính sai mẫu số (quên bình phương $[\\text{SO}_2]$ hoặc nhân sai) dẫn đến $Q_c = 2{,}0$.",
+      "B": "Bỏ sót nồng độ $[\\text{O}_2] = 0{,}50\\text{ M}$ ở mẫu số nên tính ra $Q_c = 4{,}0$.",
+      "C": "Dù $Q_c > K_c$ thì hệ phải dịch chuyển theo chiều nghịch chứ không phải chiều thuận."
+    }
+  },
+  {
+    "id": "hoa-vo-co-346",
+    "sourceNumber": 346,
+    "prompt": "Cho hai cân bằng ở cùng nhiệt độ: (1) $A \\rightleftharpoons B$ có $K_1 = 4{,}0$; (2) $B \\rightleftharpoons C$ có $K_2 = 0{,}50$. Hằng số cân bằng $K_3$ của phản ứng $2C \\rightleftharpoons 2A$ là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$0{,}25$"
+      },
+      {
+        "key": "B",
+        "text": "$4{,}0$"
+      },
+      {
+        "key": "C",
+        "text": "$2{,}0$"
+      },
+      {
+        "key": "D",
+        "text": "$0{,}50$"
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Cộng (1) và (2) được $A \\rightleftharpoons C$ với $K = K_1 \\cdot K_2 = 4{,}0 \\times 0{,}50 = 2{,}0$. Đảo chiều và nhân đôi thành $2C \\rightleftharpoons 2A$ thì $K_3 = (1/K)^2 = (1/2{,}0)^2 = 0{,}25$.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "$4{,}0 = 2^2$ là giá trị của phản ứng $2A \\rightleftharpoons 2C$ (quên đảo chiều).",
+      "C": "$2{,}0$ là giá trị của phản ứng $A \\rightleftharpoons C$, chưa đảo chiều và nhân đôi.",
+      "D": "$0{,}50 = 1/2{,}0$ là giá trị của phản ứng $C \\rightleftharpoons A$, quên bình phương khi nhân đôi phương trình."
+    }
+  },
+  {
+    "id": "hoa-vo-co-347",
+    "sourceNumber": 347,
+    "prompt": "Điền giá trị số nguyên $\\Delta n_{\\text{khí}}$ trong công thức $K_p = K_c(RT)^{\\Delta n}$ cho 3 cân bằng sau (kèm dấu $-$ nếu âm): (1) $\\text{CaCO}_3(r) \\rightleftharpoons \\text{CaO}(r) + \\text{CO}_2(k)$; (2) $\\text{N}_2(k) + 3\\text{H}_2(k) \\rightleftharpoons 2\\text{NH}_3(k)$; (3) $\\text{H}_2(k) + \\text{I}_2(k) \\rightleftharpoons 2\\text{HI}(k)$:",
+    "options": [],
+    "correctKey": null,
+    "explanation": "$\\Delta n_{\\text{khí}}$ chỉ tính các chất ở pha khí: (1) $1 - 0 = 1$ (chất rắn không tính); (2) $2 - (1 + 3) = -2$; (3) $2 - (1 + 1) = 0$.",
+    "active": true,
+    "exclusionReason": null,
+    "inputFields": [
+      {
+        "key": "dn_1",
+        "label": "Δn cân bằng (1)",
+        "type": "integer",
+        "answer": 1
+      },
+      {
+        "key": "dn_2",
+        "label": "Δn cân bằng (2)",
+        "type": "integer",
+        "answer": -2
+      },
+      {
+        "key": "dn_3",
+        "label": "Δn cân bằng (3)",
+        "type": "integer",
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "hoa-vo-co-348",
+    "sourceNumber": 348,
+    "prompt": "Phương trình Arrhenius mô tả sự phụ thuộc của hằng số tốc độ $k$ vào nhiệt độ tuyệt đối $T$ có dạng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$k = A\\,e^{E_a/(RT)}$"
+      },
+      {
+        "key": "B",
+        "text": "$k = A\\,e^{-E_a/(RT)}$"
+      },
+      {
+        "key": "C",
+        "text": "$k = A\\ln\\left(\\frac{E_a}{RT}\\right)$"
+      },
+      {
+        "key": "D",
+        "text": "$k = \\frac{E_a}{RT}\\,e^{-A}$"
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Phương trình Arrhenius có dạng $k = A\\,e^{-E_a/(RT)}$, trong đó $A$ là thừa số tần số, $E_a$ là năng lượng hoạt hóa và $T$ là nhiệt độ tuyệt đối (Kelvin).",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Thiếu dấu trừ trong số mũ; nếu dùng dấu cộng thì $k$ sẽ giảm khi tăng $T$ (với $E_a > 0$), trái thực nghiệm.",
+      "C": "Hằng số tốc độ liên hệ theo hàm mũ chứ không phải $\\ln(E_a/RT)$.",
+      "D": "Cấu trúc công thức này hoàn toàn không phải phương trình Arrhenius."
+    }
+  },
+  {
+    "id": "hoa-vo-co-349",
+    "sourceNumber": 349,
+    "prompt": "Khi tuyến tính hóa phương trình Arrhenius thành đồ thị $\\ln k$ theo $1/T$, đường thẳng thu được có hệ số góc và tung độ gốc lần lượt là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hệ số góc $+E_a/R$; tung độ gốc $A$."
+      },
+      {
+        "key": "B",
+        "text": "Hệ số góc $-E_a/R$; tung độ gốc $\\ln A$."
+      },
+      {
+        "key": "C",
+        "text": "Hệ số góc $-E_a$; tung độ gốc $\\ln A$."
+      },
+      {
+        "key": "D",
+        "text": "Hệ số góc $-\\ln A$; tung độ gốc $-E_a/R$."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Lấy logarit tự nhiên hai vế của $k = A\\,e^{-E_a/(RT)}$ được $\\ln k = -\\frac{E_a}{R}\\cdot\\frac{1}{T} + \\ln A$, nên hệ số góc là $-E_a/R$ và tung độ gốc là $\\ln A$.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Thiếu dấu trừ ở hệ số góc và quên lấy $\\ln$ cho thừa số $A$.",
+      "C": "Thiếu hằng số khí $R$ ở mẫu số của hệ số góc.",
+      "D": "Đảo ngược vai trò hệ số góc và tung độ gốc."
+    }
+  },
+  {
+    "id": "hoa-vo-co-350",
+    "sourceNumber": 350,
+    "prompt": "Dạng tích phân hai nhiệt độ $T_1, T_2$ của phương trình Arrhenius (với $\\log_{10}$) là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\log_{10}\\frac{k_2}{k_1} = \\frac{E_a}{R}\\left(\\frac{1}{T_1} - \\frac{1}{T_2}\\right)$"
+      },
+      {
+        "key": "B",
+        "text": "$\\log_{10}\\frac{k_2}{k_1} = \\frac{E_a}{2{,}303\\,R}\\left(\\frac{1}{T_2} - \\frac{1}{T_1}\\right)$"
+      },
+      {
+        "key": "C",
+        "text": "$\\log_{10}\\frac{k_2}{k_1} = \\frac{E_a}{2{,}303\\,R}\\left(\\frac{1}{T_1} - \\frac{1}{T_2}\\right)$"
+      },
+      {
+        "key": "D",
+        "text": "$\\log_{10}\\frac{k_2}{k_1} = \\frac{2{,}303\\,E_a}{R}\\left(\\frac{1}{T_1} - \\frac{1}{T_2}\\right)$"
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Từ $\\ln\\frac{k_2}{k_1} = \\frac{E_a}{R}\\left(\\frac{1}{T_1} - \\frac{1}{T_2}\\right)$, chia cho $2{,}303$ để đổi sang $\\log_{10}$ được $\\log_{10}\\frac{k_2}{k_1} = \\frac{E_a}{2{,}303\\,R}\\left(\\frac{1}{T_1} - \\frac{1}{T_2}\\right)$.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Thiếu hệ số $2{,}303$ ở mẫu số khi chuyển từ $\\ln$ sang $\\log_{10}$.",
+      "B": "Ngược hiệu $(1/T_2 - 1/T_1)$ làm cho $k_2 < k_1$ khi $T_2 > T_1$.",
+      "D": "Nhân nhầm $2{,}303$ lên tử số thay vì đặt ở mẫu số."
+    }
+  },
+  {
+    "id": "hoa-vo-co-351",
+    "sourceNumber": 351,
+    "prompt": "Một dược chất bị thủy phân theo phản ứng có năng lượng hoạt hóa $E_a = 60{,}0\\text{ kJ/mol}$. Khi tăng nhiệt độ bảo quản từ $298\\text{ K}$ lên $308\\text{ K}$, lấy $R = 8{,}314\\text{ J/(mol}\\cdot\\text{K)}$, tỉ số hằng số tốc độ $k_{308}/k_{298}$ gần nhất là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$0{,}46$"
+      },
+      {
+        "key": "B",
+        "text": "$1{,}20$"
+      },
+      {
+        "key": "C",
+        "text": "$4{,}38$"
+      },
+      {
+        "key": "D",
+        "text": "$2{,}20$"
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Áp dụng $\\ln\\frac{k_{308}}{k_{298}} = \\frac{60\\,000}{8{,}314}\\left(\\frac{1}{298} - \\frac{1}{308}\\right) \\approx 7\\,216{,}74 \\times 1{,}0895\\times 10^{-4} \\approx 0{,}7863 \\Rightarrow \\frac{k_{308}}{k_{298}} = e^{0{,}7863} \\approx 2{,}20$.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "$0{,}46 \\approx e^{-0{,}7863}$ là nghịch đảo $k_{298}/k_{308}$ do ngược dấu.",
+      "B": "$1{,}20$ đánh giá quá thấp ảnh hưởng của $E_a = 60\\text{ kJ/mol}$.",
+      "C": "$4{,}38$ bị gấp đôi kết quả đúng."
+    }
+  },
+  {
+    "id": "hoa-vo-co-352",
+    "sourceNumber": 352,
+    "prompt": "Khi tăng nhiệt độ của một phản ứng từ $300\\text{ K}$ lên $310\\text{ K}$, hằng số tốc độ $k$ tăng đúng gấp $2$ lần. Lấy $R = 8{,}314\\text{ J/(mol}\\cdot\\text{K)}$, năng lượng hoạt hóa $E_a$ của phản ứng gần nhất với:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$53{,}6\\text{ kJ/mol}$"
+      },
+      {
+        "key": "B",
+        "text": "$23{,}3\\text{ kJ/mol}$"
+      },
+      {
+        "key": "C",
+        "text": "$107{,}2\\text{ kJ/mol}$"
+      },
+      {
+        "key": "D",
+        "text": "$5{,}36\\text{ kJ/mol}$"
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Từ $\\ln 2 = \\frac{E_a}{8{,}314}\\left(\\frac{1}{300} - \\frac{1}{310}\\right) \\Rightarrow E_a = \\frac{8{,}314 \\times \\ln 2}{\\frac{10}{300 \\times 310}} \\approx 53\\,594\\text{ J/mol} \\approx 53{,}6\\text{ kJ/mol}$.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "$23{,}3\\text{ kJ/mol}$ là kết quả khi dùng nhầm $\\log_{10} 2$ thay vì $\\ln 2$.",
+      "C": "$107{,}2\\text{ kJ/mol}$ bị gấp đôi do nhầm bước tính $T_2 - T_1$.",
+      "D": "$5{,}36\\text{ kJ/mol}$ bị sai một bậc lũy thừa $10$ khi đổi từ J sang kJ."
+    }
+  },
+  {
+    "id": "hoa-vo-co-353",
+    "sourceNumber": 353,
+    "prompt": "Trong phương trình Arrhenius, chất xúc tác làm tăng tốc độ phản ứng bằng cơ chế trực tiếp nào sau đây?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Làm tăng $\\Delta H^\\circ$ của phản ứng để tạo nhiệt nhiều hơn."
+      },
+      {
+        "key": "B",
+        "text": "Mở con đường phản ứng mới có năng lượng hoạt hóa $E_a$ thấp hơn, làm tăng cả $k_{\\text{thuận}}$ và $k_{\\text{nghịch}}$ nhưng không làm đổi $K$."
+      },
+      {
+        "key": "C",
+        "text": "Làm giảm nhiệt độ tuyệt đối $T$ của hệ phản ứng."
+      },
+      {
+        "key": "D",
+        "text": "Chỉ làm giảm $E_a$ của chiều thuận mà giữ nguyên chiều nghịch để dịch chuyển cân bằng."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Chất xúc tác hạ thấp năng lượng hoạt hóa $E_a$ của cả chiều thuận và chiều nghịch cùng một lượng, nên làm tăng tốc độ đạt cân bằng mà không làm thay đổi $\\Delta H^\\circ$, $\\Delta G^\\circ$ hay hằng số cân bằng $K$.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Xúc tác không làm thay đổi các hàm trạng thái nhiệt động như $\\Delta H^\\circ$ hay $\\Delta G^\\circ$.",
+      "C": "Xúc tác không hoạt động bằng cách hạ nhiệt độ hệ.",
+      "D": "Xúc tác hạ $E_a$ đồng thời cho cả hai chiều nên không làm dịch chuyển vị trí cân bằng."
+    }
+  },
+  {
+    "id": "hoa-vo-co-354",
+    "sourceNumber": 354,
+    "prompt": "Xét hai phản ứng (1) và (2) có năng lượng hoạt hóa $E_{a1} = 90\\text{ kJ/mol}$ và $E_{a2} = 40\\text{ kJ/mol}$. Khi cùng tăng nhiệt độ từ $300\\text{ K}$ lên $310\\text{ K}$, nhận định nào đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tỉ số tăng tốc độ $k_2/k_1$ của phản ứng (1) lớn hơn phản ứng (2) vì $E_{a1} > E_{a2}$."
+      },
+      {
+        "key": "B",
+        "text": "Tỉ số tăng tốc độ của phản ứng (2) lớn hơn phản ứng (1) vì $E_{a2}$ nhỏ hơn."
+      },
+      {
+        "key": "C",
+        "text": "Cả hai phản ứng tăng tốc độ chính xác bằng nhau vì có cùng khoảng tăng $\\Delta T = 10\\text{ K}$."
+      },
+      {
+        "key": "D",
+        "text": "Phản ứng có $E_a$ lớn hơn sẽ bị chậm lại khi tăng nhiệt độ."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo $\\ln\\frac{k_{310}}{k_{300}} = \\frac{E_a}{R}\\left(\\frac{1}{300}-\\frac{1}{310}\\right)$, với cùng $T_1, T_2$, phản ứng nào có $E_a$ lớn hơn thì hệ số tăng tốc $k_{310}/k_{300}$ lớn hơn (nhạy với nhiệt độ hơn).",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "$E_a$ nhỏ hơn chỉ giúp phản ứng xảy ra nhanh hơn ở cùng nhiệt độ, nhưng độ nhạy tương đối $k_{310}/k_{300}$ khi tăng nhiệt độ lại nhỏ hơn.",
+      "C": "Trong số mũ Arrhenius còn có $E_a$ nên mức tăng tương đối phụ thuộc trực tiếp vào $E_a$.",
+      "D": "Với $E_a > 0$, tăng nhiệt độ luôn làm tăng hằng số tốc độ $k$."
+    }
+  },
+  {
+    "id": "hoa-vo-co-355",
+    "sourceNumber": 355,
+    "prompt": "Cho các phát biểu về phương trình Arrhenius:\\n(1) Khi tính $\\frac{E_a}{RT}$, nếu dùng $R = 8{,}314\\text{ J/(mol}\\cdot\\text{K)}$ thì bắt buộc đổi $E_a$ sang $\\text{J/mol}$ và $T$ sang Kelvin.\\n(2) Đồ thị $\\ln k$ theo $1/T$ có hệ số góc dương nếu $E_a > 0$.\\n(3) Thêm chất xúc tác giúp giảm $E_a$ và do đó làm tăng hằng số tốc độ $k$.\\n(4) Hằng số tốc độ $k$ tăng tuyến tính bậc nhất theo $T$ với mọi phản ứng.\\nSố phát biểu ĐÚNG là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$1$"
+      },
+      {
+        "key": "B",
+        "text": "$2$"
+      },
+      {
+        "key": "C",
+        "text": "$3$"
+      },
+      {
+        "key": "D",
+        "text": "$4$"
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Có $2$ phát biểu đúng là (1) và (3). (2) sai vì hệ số góc là $-E_a/R < 0$; (4) sai vì $k$ phụ thuộc hàm mũ vào $-1/T$ chứ không tăng tuyến tính bậc nhất theo $T$.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Cả (1) và (3) đều đúng nên nhiều hơn $1$ phát biểu đúng.",
+      "C": "Cả (2) và (4) đều sai về dấu hệ số góc và dạng hàm mũ.",
+      "D": "Không phải cả $4$ phát biểu đều đúng."
+    }
+  },
+  {
+    "id": "hoa-vo-co-356",
+    "sourceNumber": 356,
+    "prompt": "Chu kỳ bán hủy $t_{1/2}$ của phản ứng một chiều bậc 0, bậc 1 và bậc 2 theo nồng độ đầu $[A]_0$ lần lượt có biểu thức nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bậc 0: $\\frac{[A]_0}{2k}$; Bậc 1: $\\frac{\\ln 2}{k}$; Bậc 2: $\\frac{1}{k[A]_0}$."
+      },
+      {
+        "key": "B",
+        "text": "Bậc 0: $\\frac{\\ln 2}{k}$; Bậc 1: $\\frac{[A]_0}{2k}$; Bậc 2: $\\frac{1}{k[A]_0}$."
+      },
+      {
+        "key": "C",
+        "text": "Bậc 0: $\\frac{1}{k[A]_0}$; Bậc 1: $\\frac{\\ln 2}{k}$; Bậc 2: $\\frac{[A]_0}{2k}$."
+      },
+      {
+        "key": "D",
+        "text": "Cả ba bậc phản ứng đều có $t_{1/2} = \\frac{\\ln 2}{k}$ không phụ thuộc $[A]_0$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo động hóa học: $t_{1/2}$ bậc 0 tỉ lệ thuận $[A]_0$ ($\\frac{[A]_0}{2k}$), bậc 1 không phụ thuộc $[A]_0$ ($\\frac{\\ln 2}{k} \\approx \\frac{0{,}693}{k}$), và bậc 2 tỉ lệ nghịch $[A]_0$ ($\\frac{1}{k[A]_0}$).",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "Đảo ngược công thức giữa bậc 0 và bậc 1.",
+      "C": "Đảo ngược công thức giữa bậc 0 và bậc 2.",
+      "D": "Chỉ riêng phản ứng bậc 1 mới có $t_{1/2}$ độc lập với nồng độ đầu $[A]_0$."
+    }
+  },
+  {
+    "id": "hoa-vo-co-357",
+    "sourceNumber": 357,
+    "prompt": "Một thuốc thải trừ theo động học bậc nhất có chu kỳ bán hủy $t_{1/2} = 6{,}93\\text{ giờ}$. Hằng số tốc độ thải trừ $k$ và đơn vị đúng của nó là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$k = 0{,}10\\text{ giờ}^{-1}$"
+      },
+      {
+        "key": "B",
+        "text": "$k = 0{,}10\\text{ mol}\\cdot\\text{L}^{-1}\\cdot\\text{giờ}^{-1}$"
+      },
+      {
+        "key": "C",
+        "text": "$k = 10{,}0\\text{ giờ}^{-1}$"
+      },
+      {
+        "key": "D",
+        "text": "$k = 4{,}80\\text{ giờ}^{-1}$"
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Với phản ứng bậc 1, $t_{1/2} = \\frac{\\ln 2}{k} \\approx \\frac{0{,}693}{k} \\Rightarrow k = \\frac{0{,}693}{6{,}93} = 0{,}10\\text{ giờ}^{-1}$ (đơn vị hằng số tốc độ bậc 1 là $\\text{thời gian}^{-1}$).",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "Đơn vị $\\text{mol}\\cdot\\text{L}^{-1}\\cdot\\text{giờ}^{-1}$ là đơn vị của $k$ bậc 0, không phải bậc 1.",
+      "C": "Chia nhầm $6{,}93 / 0{,}693 = 10{,}0$ thay vì $0{,}693 / 6{,}93$.",
+      "D": "Nhân nhầm $6{,}93 \\times 0{,}693 \\approx 4{,}80$."
+    }
+  },
+  {
+    "id": "hoa-vo-co-358",
+    "sourceNumber": 358,
+    "prompt": "Từ phương trình động học bậc nhất $\\ln\\frac{[A]_0}{[A]_t} = kt$, một thuốc tiêm ban đầu có nồng độ $100\\text{ mg/mL}$ phân hủy bậc nhất với $k = 0{,}050\\text{ ngày}^{-1}$. Sau $20\\text{ ngày}$, nồng độ còn lại gần nhất là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$50{,}0\\text{ mg/mL}$"
+      },
+      {
+        "key": "B",
+        "text": "$36{,}8\\text{ mg/mL}$"
+      },
+      {
+        "key": "C",
+        "text": "$13{,}5\\text{ mg/mL}$"
+      },
+      {
+        "key": "D",
+        "text": "$63{,}2\\text{ mg/mL}$"
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Ta có $\\ln\\frac{100}{[A]_t} = 0{,}050 \\times 20 = 1{,}00 \\Rightarrow [A]_t = 100 \\times e^{-1} \\approx 36{,}8\\text{ mg/mL}$.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "$50{,}0\\text{ mg/mL}$ ứng với thời gian đúng bằng $t_{1/2} = \\frac{0{,}693}{0{,}050} \\approx 13{,}9\\text{ ngày}$, không phải $20\\text{ ngày}$.",
+      "C": "$13{,}5\\text{ mg/mL} \\approx 100 \\times e^{-2}$ ứng với $40\\text{ ngày}$.",
+      "D": "$63{,}2\\text{ mg/mL}$ là lượng thuốc đã bị phân hủy ($100 - 36{,}8$), không phải lượng còn lại."
+    }
+  },
+  {
+    "id": "hoa-vo-co-359",
+    "sourceNumber": 359,
+    "prompt": "Khảo sát tốc độ đầu của phản ứng $A + B \\rightarrow C$ ở nhiệt độ không đổi: khi giữ nguyên $[B]$ và tăng $[A]$ lên $2$ lần thì $v$ tăng $4$ lần; khi giữ nguyên $[A]$ và tăng $[B]$ lên $2$ lần thì $v$ tăng $2$ lần. Phương trình tốc độ và bậc tổng của phản ứng là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$v = k[A][B]^2$, bậc $3$."
+      },
+      {
+        "key": "B",
+        "text": "$v = k[A][B]$, bậc $2$."
+      },
+      {
+        "key": "C",
+        "text": "$v = k[A]^2[B]$, bậc $3$."
+      },
+      {
+        "key": "D",
+        "text": "$v = k[A]^2[B]^2$, bậc $4$."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Khi $[A]$ tăng $2$ lần làm $v$ tăng $2^2 = 4$ lần $\\Rightarrow$ bậc theo $A$ là $2$. Khi $[B]$ tăng $2$ lần làm $v$ tăng $2^1 = 2$ lần $\\Rightarrow$ bậc theo $B$ là $1$. Vậy $v = k[A]^2[B]$, bậc tổng là $2 + 1 = 3$.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Đổi nhầm số mũ của $[A]$ và $[B]$.",
+      "B": "Nếu bậc theo $A$ là $1$ thì khi $[A]$ tăng $2$ lần, $v$ chỉ tăng $2$ lần.",
+      "D": "Bậc theo $B$ là $1$ chứ không phải $2$."
+    }
+  },
+  {
+    "id": "hoa-vo-co-360",
+    "sourceNumber": 360,
+    "prompt": "Một phản ứng phân hủy tuân theo động học bậc hai ($v = k[A]^2$) có $t_{1/2} = 40\\text{ phút}$ khi nồng độ đầu $[A]_0 = 0{,}20\\text{ M}$. Nếu pha đặc gấp đôi thành $[A]_0 = 0{,}40\\text{ M}$ ở cùng nhiệt độ, chu kỳ bán hủy đầu tiên $t_{1/2}$ mới sẽ là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$80\\text{ phút}$"
+      },
+      {
+        "key": "B",
+        "text": "$40\\text{ phút}$"
+      },
+      {
+        "key": "C",
+        "text": "$10\\text{ phút}$"
+      },
+      {
+        "key": "D",
+        "text": "$20\\text{ phút}$"
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Với phản ứng bậc 2, $t_{1/2} = \\frac{1}{k[A]_0}$ tỉ lệ nghịch với $[A]_0$. Khi $[A]_0$ tăng gấp $2$ lần thì $t_{1/2}$ giảm đi $2$ lần, còn $\\frac{40}{2} = 20\\text{ phút}$.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "$80\\text{ phút}$ (tỉ lệ thuận với $[A]_0$) là tính chất của phản ứng bậc 0, không phải bậc 2.",
+      "B": "$40\\text{ phút}$ (không đổi theo $[A]_0$) là tính chất của phản ứng bậc 1.",
+      "C": "Chia nhầm cho $4$ thay vì chia cho $2$."
+    }
+  },
+  {
+    "id": "hoa-vo-co-361",
+    "sourceNumber": 361,
+    "prompt": "Trong bảo quản thuốc, hạn dùng $t_{90}$ là thời gian để nồng độ hoạt chất giảm xuống còn $90\\%$ ban đầu ($[A]_t = 0{,}90[A]_0$). Nếu thuốc phân hủy bậc nhất với $k = 0{,}021\\text{ tháng}^{-1}$ (biết $\\ln(1/0{,}90) \\approx 0{,}105$), giá trị $t_{90}$ gần nhất là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$5{,}0\\text{ tháng}$"
+      },
+      {
+        "key": "B",
+        "text": "$33{,}0\\text{ tháng}$"
+      },
+      {
+        "key": "C",
+        "text": "$4{,}3\\text{ tháng}$"
+      },
+      {
+        "key": "D",
+        "text": "$21{,}0\\text{ tháng}$"
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Áp dụng $\\ln\\frac{[A]_0}{0{,}90[A]_0} = kt_{90} \\Rightarrow t_{90} = \\frac{\\ln(1/0{,}90)}{k} \\approx \\frac{0{,}105}{0{,}021} = 5{,}0\\text{ tháng}$.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "$33{,}0\\text{ tháng} \\approx \\frac{0{,}693}{0{,}021}$ là chu kỳ bán hủy $t_{50}$ (còn $50\\%$), không phải $t_{90}$ (còn $90\\%$).",
+      "C": "$4{,}3\\text{ tháng}$ là tính nhầm bằng $\\ln(0{,}9)/(-0{,}021)$ sai hoặc dùng $\\log_{10}$ thiếu $2{,}303$.",
+      "D": "$21{,}0\\text{ tháng}$ không khớp công thức động học bậc nhất."
+    }
+  },
+  {
+    "id": "hoa-vo-co-362",
+    "sourceNumber": 362,
+    "prompt": "Cho phản ứng (1) có phương trình tốc độ $v = k[A]^2[B]$ và phản ứng bậc nhất (2) có chu kỳ bán hủy $t_{1/2} = 15\\text{ phút}$. Hãy điền 3 số nguyên: bậc tổng của phản ứng (1), số lần tăng tốc độ của phản ứng (1) khi tăng đồng thời $[A]$ và $[B]$ lên $2$ lần, và số chu kỳ bán hủy đã qua sau $60\\text{ phút}$ của phản ứng (2):",
+    "options": [],
+    "correctKey": null,
+    "explanation": "Phản ứng (1) có bậc tổng $2 + 1 = 3$; khi tăng $[A]$ và $[B]$ lên $2$ lần thì $v$ tăng $2^2 \\times 2^1 = 8$ lần. Sau $60\\text{ phút}$, phản ứng (2) trải qua $60 / 15 = 4$ chu kỳ bán hủy.",
+    "active": true,
+    "exclusionReason": null,
+    "inputFields": [
+      {
+        "key": "bac_tong",
+        "label": "Bậc tổng (1)",
+        "type": "integer",
+        "answer": 3
+      },
+      {
+        "key": "tang_toc",
+        "label": "Tăng tốc (lần)",
+        "type": "integer",
+        "answer": 8
+      },
+      {
+        "key": "so_chu_ky",
+        "label": "Số chu kỳ (2)",
+        "type": "integer",
+        "answer": 4
+      }
+    ]
+  },
+  {
+    "id": "hoa-vo-co-363",
+    "sourceNumber": 363,
+    "prompt": "Ở $25^\\circ\\text{C}$ ($K_w = 10^{-14}$), với một cặp axit–bazơ liên hợp $\\text{HA}/\\text{A}^-$, mối liên hệ đúng giữa $K_a, K_b$ và $\\text{p}K_a, \\text{p}K_b$ là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$K_a + K_b = 10^{-14}$ và $\\text{p}K_a \\cdot \\text{p}K_b = 14$."
+      },
+      {
+        "key": "B",
+        "text": "$K_a / K_b = 10^{-14}$ và $\\text{p}K_a - \\text{p}K_b = 14$."
+      },
+      {
+        "key": "C",
+        "text": "$K_a \\cdot K_b = 10^{-14}$ và $\\text{p}K_a + \\text{p}K_b = 14$."
+      },
+      {
+        "key": "D",
+        "text": "$K_a = K_b = 10^{-7}$ với mọi cặp axit–bazơ."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Cộng hai cân bằng điện ly của $\\text{HA}$ và $\\text{A}^-$ cho phản ứng tự điện ly nước, nên $K_a \\cdot K_b = K_w = 10^{-14}$; lấy $-\\log_{10}$ hai vế được $\\text{p}K_a + \\text{p}K_b = 14$.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Hằng số cân bằng nhân nhau khi cộng phương trình chứ không cộng nhau.",
+      "B": "Sai cả phép nhân/chia hằng số lẫn phép cộng/trừ $\\text{p}K$.",
+      "D": "Chỉ đúng với trường hợp đặc biệt có $\\text{p}K_a = \\text{p}K_b = 7$, không đúng tổng quát."
+    }
+  },
+  {
+    "id": "hoa-vo-co-364",
+    "sourceNumber": 364,
+    "prompt": "Tính $\\text{pH}$ gần đúng của dung dịch axit yếu $\\text{CH}_3\\text{COOH } 0{,}10\\text{ M}$ ở $25^\\circ\\text{C}$, biết $K_a = 1{,}8 \\times 10^{-5}$ (dùng công thức gần đúng $[\\text{H}^+] \\approx \\sqrt{K_a C_a}$):",
+    "options": [
+      {
+        "key": "A",
+        "text": "$1{,}00$"
+      },
+      {
+        "key": "B",
+        "text": "$2{,}87$"
+      },
+      {
+        "key": "C",
+        "text": "$4{,}74$"
+      },
+      {
+        "key": "D",
+        "text": "$5{,}74$"
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Vì $C_a / K_a \\gg 400$, ta dùng $[\\text{H}^+] \\approx \\sqrt{1{,}8 \\times 10^{-5} \\times 0{,}10} = \\sqrt{1{,}8 \\times 10^{-6}} \\approx 1{,}34 \\times 10^{-3}\\text{ M} \\Rightarrow \\text{pH} = -\\log(1{,}34 \\times 10^{-3}) \\approx 2{,}87$.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "$1{,}00$ là $\\text{pH}$ nếu coi $\\text{CH}_3\\text{COOH}$ điện ly hoàn toàn như axit mạnh $0{,}10\\text{ M}$.",
+      "C": "$4{,}74 = -\\log(1{,}8 \\times 10^{-5})$ là giá trị $\\text{p}K_a$, không phải $\\text{pH}$ dung dịch $0{,}10\\text{ M}$.",
+      "D": "$5{,}74$ là giá trị nếu quên lấy căn bậc hai khi tính $[\\text{H}^+]$ từ $K_a C_a = 1{,}8 \\times 10^{-6}$."
+    }
+  },
+  {
+    "id": "hoa-vo-co-365",
+    "sourceNumber": 365,
+    "prompt": "Tính $\\text{pH}$ gần đúng của dung dịch bazơ yếu $\\text{NH}_3\\ 0{,}10\\text{ M}$ ở $25^\\circ\\text{C}$, biết $K_b = 1{,}8 \\times 10^{-5}$:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$2{,}87$"
+      },
+      {
+        "key": "B",
+        "text": "$13{,}00$"
+      },
+      {
+        "key": "C",
+        "text": "$9{,}26$"
+      },
+      {
+        "key": "D",
+        "text": "$11{,}13$"
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Ta có $[\\text{OH}^-] \\approx \\sqrt{K_b C_b} = \\sqrt{1{,}8 \\times 10^{-5} \\times 0{,}10} \\approx 1{,}34 \\times 10^{-3}\\text{ M} \\Rightarrow \\text{pOH} \\approx 2{,}87 \\Rightarrow \\text{pH} = 14 - 2{,}87 = 11{,}13$.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "$2{,}87$ là giá trị $\\text{pOH}$, quên lấy $14 - \\text{pOH}$ để ra $\\text{pH}$.",
+      "B": "$13{,}00$ là $\\text{pH}$ của bazơ mạnh $0{,}10\\text{ M}$ (như $\\text{NaOH}$).",
+      "C": "$9{,}26 = 14 - 4{,}74$ là $\\text{p}K_a$ của $\\text{NH}_4^+$, không phải $\\text{pH}$ của $\\text{NH}_3\\ 0{,}10\\text{ M}$."
+    }
+  },
+  {
+    "id": "hoa-vo-co-366",
+    "sourceNumber": 366,
+    "prompt": "Biết ion amoni $\\text{NH}_4^+$ có $\\text{p}K_a = 9{,}25$ ở $25^\\circ\\text{C}$. Giá trị $\\text{p}K_b$ và $K_b$ của bazơ liên hợp $\\text{NH}_3$ lần lượt gần nhất là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\text{p}K_b = 4{,}75$; $K_b \\approx 1{,}78 \\times 10^{-5}$."
+      },
+      {
+        "key": "B",
+        "text": "$\\text{p}K_b = 9{,}25$; $K_b \\approx 5{,}62 \\times 10^{-10}$."
+      },
+      {
+        "key": "C",
+        "text": "$\\text{p}K_b = 4{,}75$; $K_b \\approx 5{,}62 \\times 10^{-5}$."
+      },
+      {
+        "key": "D",
+        "text": "$\\text{p}K_b = 14{,}0$; $K_b = 10^{-14}$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Ta có $\\text{p}K_b = 14{,}00 - \\text{p}K_a = 14{,}00 - 9{,}25 = 4{,}75 \\Rightarrow K_b = 10^{-4{,}75} \\approx 1{,}78 \\times 10^{-5}$.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "Lấy nhầm $\\text{p}K_b = \\text{p}K_a$ mà không trừ từ $14$.",
+      "C": "$10^{-4{,}75} = 10^{0{,}25} \\times 10^{-5} \\approx 1{,}78 \\times 10^{-5}$, không phải $5{,}62 \\times 10^{-5}$.",
+      "D": "$14{,}0$ và $10^{-14}$ là $\\text{p}K_w$ và $K_w$ của nước."
+    }
+  },
+  {
+    "id": "hoa-vo-co-367",
+    "sourceNumber": 367,
+    "prompt": "Áp dụng phương trình Henderson–Hasselbalch $\\text{pH} = \\text{p}K_a + \\log_{10}\\frac{[\\text{A}^-]}{[\\text{HA}]}$ cho dung dịch đệm axetat ($\\text{p}K_a = 4{,}76$). Khi tỉ lệ nồng độ $[\\text{CH}_3\\text{COO}^-] / [\\text{CH}_3\\text{COOH}] = 10$ thì $\\text{pH}$ của dung dịch đệm bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$3{,}76$"
+      },
+      {
+        "key": "B",
+        "text": "$4{,}76$"
+      },
+      {
+        "key": "C",
+        "text": "$5{,}76$"
+      },
+      {
+        "key": "D",
+        "text": "$10{,}0$"
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Thay vào phương trình Henderson–Hasselbalch: $\\text{pH} = 4{,}76 + \\log_{10}(10) = 4{,}76 + 1 = 5{,}76$.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "$3{,}76$ ứng với tỉ lệ $[\\text{A}^-]/[\\text{HA}] = 0{,}1$ (dạng axit nhiều gấp $10$ lần bazơ liên hợp).",
+      "B": "$4{,}76$ ứng với khi $[\\text{A}^-] = [\\text{HA}]$ (tỉ lệ bằng $1$).",
+      "D": "Nhầm $\\text{pH}$ bằng luôn tỉ số nồng độ $10$."
+    }
+  },
+  {
+    "id": "hoa-vo-co-368",
+    "sourceNumber": 368,
+    "prompt": "Một dược chất là axit yếu $\\text{HA}$ có $\\text{p}K_a = 3{,}5$. Khi thuốc đi vào dịch ruột có $\\text{pH} = 5{,}5$, theo phương trình Henderson–Hasselbalch, tỉ lệ nồng độ dạng ion hóa $[\\text{A}^-]$ so với dạng không ion hóa $[\\text{HA}]$ là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$0{,}01$ (dạng không ion hóa gấp $100$ lần)"
+      },
+      {
+        "key": "B",
+        "text": "$2{,}0$ (dạng ion hóa gấp $2$ lần)"
+      },
+      {
+        "key": "C",
+        "text": "$100$ (dạng ion hóa gấp $100$ lần)"
+      },
+      {
+        "key": "D",
+        "text": "$1$ (hai dạng bằng nhau)"
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Từ $\\text{pH} - \\text{p}K_a = \\log_{10}\\frac{[\\text{A}^-]}{[\\text{HA}]} \\Rightarrow \\log_{10}\\frac{[\\text{A}^-]}{[\\text{HA}]} = 5{,}5 - 3{,}5 = 2{,}0 \\Rightarrow \\frac{[\\text{A}^-]}{[\\text{HA}]} = 10^2 = 100$. Dạng ion hóa $\\text{A}^-$ chiếm ưu thế.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Đảo ngược hiệu $\\text{p}K_a - \\text{pH}$ hoặc đảo phân số $[\\text{HA}]/[\\text{A}^-]$.",
+      "B": "Quên giải lũy thừa $10^2$, lấy trực tiếp hiệu $\\text{pH} - \\text{p}K_a = 2{,}0$.",
+      "D": "Hai dạng chỉ bằng nhau khi $\\text{pH} = \\text{p}K_a = 3{,}5$."
+    }
+  },
+  {
+    "id": "hoa-vo-co-369",
+    "sourceNumber": 369,
+    "prompt": "Trộn thể tích bằng nhau của dung dịch $\\text{CH}_3\\text{COOH } 0{,}20\\text{ M}$ và $\\text{CH}_3\\text{COONa } 0{,}40\\text{ M}$ (biết $\\text{p}K_a = 4{,}76$). Giá trị $\\text{pH}$ của dung dịch đệm thu được và vùng đệm hiệu quả nhất của hệ này lần lượt là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\text{pH} \\approx 5{,}06$; vùng đệm hiệu quả $3{,}76\\text{--}5{,}76$."
+      },
+      {
+        "key": "B",
+        "text": "$\\text{pH} \\approx 4{,}46$; vùng đệm hiệu quả $3{,}76\\text{--}5{,}76$."
+      },
+      {
+        "key": "C",
+        "text": "$\\text{pH} \\approx 5{,}06$; vùng đệm hiệu quả $6{,}0\\text{--}8{,}0$."
+      },
+      {
+        "key": "D",
+        "text": "$\\text{pH} \\approx 4{,}76$; vùng đệm hiệu quả $0\\text{--}14$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Sau trộn, tỉ lệ $[\\text{A}^-]/[\\text{HA}] = 0{,}40 / 0{,}20 = 2{,}0$, nên $\\text{pH} = 4{,}76 + \\log_{10}(2) \\approx 4{,}76 + 0{,}30 = 5{,}06$. Dung dịch đệm hoạt động hiệu quả trong khoảng $\\text{p}K_a \\pm 1$, tức $3{,}76\\text{--}5{,}76$.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "Trừ nhầm $\\log_{10}(2)$ thay vì cộng ($[\\text{A}^-] > [\\text{HA}]$ nên $\\text{pH} > \\text{p}K_a$).",
+      "C": "Vùng đệm hiệu quả phụ thuộc $\\text{p}K_a \\pm 1$, không phải cố định $6{,}0\\text{--}8{,}0$.",
+      "D": "Tỉ lệ muối/axit là $2:1$ chứ không phải $1:1$, và vùng đệm chỉ hiệu quả trong dải $\\text{p}K_a \\pm 1$."
+    }
+  },
+  {
+    "id": "hoa-vo-co-370",
+    "sourceNumber": 370,
+    "prompt": "Ở $25^\\circ\\text{C}$, coi các chất điện ly mạnh phân ly hoàn toàn và bỏ qua sự tự điện ly của nước với $\\text{HCl}, \\text{NaOH}$. Hãy điền giá trị số nguyên $\\text{pH}$ cho 3 dung dịch: (1) $\\text{HCl } 0{,}01\\text{ M}$; (2) $\\text{NaOH } 0{,}001\\text{ M}$; và (3) nước tinh khiết ở $25^\\circ\\text{C}$:",
+    "options": [],
+    "correctKey": null,
+    "explanation": "Với $\\text{HCl } 10^{-2}\\text{ M}$: $\\text{pH} = -\\log(10^{-2}) = 2$. Với $\\text{NaOH } 10^{-3}\\text{ M}$: $\\text{pOH} = 3 \\Rightarrow \\text{pH} = 14 - 3 = 11$. Nước tinh khiết ở $25^\\circ\\text{C}$ có $\\text{pH} = 7$.",
+    "active": true,
+    "exclusionReason": null,
+    "inputFields": [
+      {
+        "key": "ph_hcl",
+        "label": "pH HCl 0,01 M",
+        "type": "integer",
+        "answer": 2
+      },
+      {
+        "key": "ph_naoh",
+        "label": "pH NaOH 0,001 M",
+        "type": "integer",
+        "answer": 11
+      },
+      {
+        "key": "ph_nuoc",
+        "label": "pH nước 25°C",
+        "type": "integer",
+        "answer": 7
+      }
+    ]
+  },
+  {
+    "id": "hoa-vo-co-371",
+    "sourceNumber": 371,
+    "prompt": "Cho thế điện cực chuẩn $E^\\circ(\\text{Cu}^{2+}/\\text{Cu}) = +0{,}34\\text{ V}$ và $E^\\circ(\\text{Zn}^{2+}/\\text{Zn}) = -0{,}76\\text{ V}$. Suất điện động chuẩn $E^\\circ_{\\text{pin}}$ của pin Daniell $\\text{Zn}(r) \\mid \\text{Zn}^{2+}(1\\text{ M}) \\parallel \\text{Cu}^{2+}(1\\text{ M}) \\mid \\text{Cu}(r)$ là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$+0{,}42\\text{ V}$"
+      },
+      {
+        "key": "B",
+        "text": "$-1{,}10\\text{ V}$"
+      },
+      {
+        "key": "C",
+        "text": "$+1{,}10\\text{ V}$"
+      },
+      {
+        "key": "D",
+        "text": "$+2{,}20\\text{ V}$"
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Catot (cực dương, xảy ra khử) là $\\text{Cu}^{2+}/\\text{Cu}$ ($E^\\circ$ lớn hơn) và anot là $\\text{Zn}^{2+}/\\text{Zn}$. Vậy $E^\\circ_{\\text{pin}} = E^\\circ_{\\text{catot}} - E^\\circ_{\\text{anot}} = +0{,}34 - (-0{,}76) = +1{,}10\\text{ V}$.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Cộng nhầm $0{,}34 + (-0{,}76) = -0{,}42$ rồi lấy trị tuyệt đối thay vì lấy $E^\\circ_{\\text{catot}} - E^\\circ_{\\text{anot}}$.",
+      "B": "Tính ngược $E^\\circ_{\\text{anot}} - E^\\circ_{\\text{catot}}$; pin điện tự phát luôn có $E^\\circ_{\\text{pin}} > 0$.",
+      "D": "Nhân đôi suất điện động do thấy có $n = 2$ electron trao đổi ($E^\\circ$ không nhân hệ số $n$)."
+    }
+  },
+  {
+    "id": "hoa-vo-co-372",
+    "sourceNumber": 372,
+    "prompt": "Từ biểu thức $\\Delta G^\\circ = -nFE^\\circ_{\\text{pin}}$, xét một phản ứng oxi hóa–khử trong pin điện hóa ở điều kiện chuẩn:\\n(1) Pin hoạt động tự phát theo chiều thuận khi $E^\\circ_{\\text{pin}} > 0$ ($\\Delta G^\\circ < 0$).\\n(2) Khi nhân đôi toàn bộ hệ số phương trình phản ứng pin thì $E^\\circ_{\\text{pin}}$ tăng gấp đôi.\\n(3) Khi nhân đôi phương trình thì $\\Delta G^\\circ$ tăng gấp đôi (vì $n$ tăng gấp đôi) còn $E^\\circ_{\\text{pin}}$ giữ nguyên.\\n(4) Nếu $E^\\circ_{\\text{pin}} = 0$ thì $K = 1$.\\nTổ hợp các phát biểu ĐÚNG là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "(1), (2) và (4)."
+      },
+      {
+        "key": "B",
+        "text": "(1), (3) và (4)."
+      },
+      {
+        "key": "C",
+        "text": "(2) và (3)."
+      },
+      {
+        "key": "D",
+        "text": "(1) và (2)."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Các phát biểu (1), (3) và (4) đúng. Phát biểu (2) sai vì thế điện cực và suất điện động $E^\\circ_{\\text{pin}}$ là đại lượng cường độ (không phụ thuộc hệ số tỉ lượng phương trình), chỉ có $\\Delta G^\\circ$ là đại lượng dung độ nên nhân đôi theo $n$.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Phát biểu (2) sai vì $E^\\circ_{\\text{pin}}$ không nhân đôi khi nhân đôi phương trình.",
+      "C": "(2) và (3) mâu thuẫn nhau; chỉ (3) đúng.",
+      "D": "Phát biểu (2) sai và bỏ sót (3), (4)."
+    }
+  },
+  {
+    "id": "hoa-vo-co-373",
+    "sourceNumber": 373,
+    "prompt": "Ở $25^\\circ\\text{C}$ ($298\\text{ K}$), khi quy đổi từ $\\ln$ sang $\\log_{10}$ với $\\frac{2{,}303\\,RT}{F} \\approx 0{,}0592\\text{ V}$, phương trình Nernst cho điện cực hoặc pin điện có dạng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$E = E^\\circ - \\frac{0{,}0592}{n}\\log_{10} Q$"
+      },
+      {
+        "key": "B",
+        "text": "$E = E^\\circ + \\frac{0{,}0592}{n}\\log_{10} Q$"
+      },
+      {
+        "key": "C",
+        "text": "$E = E^\\circ - 0{,}0592\\,n\\log_{10} Q$"
+      },
+      {
+        "key": "D",
+        "text": "$E = E^\\circ - \\frac{0{,}0592}{n}\\ln Q$"
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Từ $E = E^\\circ - \\frac{RT}{nF}\\ln Q$, ở $298\\text{ K}$ thay $\\frac{2{,}303\\,RT}{F} \\approx 0{,}0592\\text{ V}$ được $E = E^\\circ - \\frac{0{,}0592}{n}\\log_{10} Q$.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "Sai dấu trước số hạng $\\frac{0{,}0592}{n}\\log_{10} Q$ (khi $Q$ là thương số sản phẩm/chất đầu).",
+      "C": "Số electron trao đổi $n$ phải nằm ở mẫu số, không nhân lên tử số.",
+      "D": "Đã nhân hệ số $2{,}303$ vào $0{,}0592$ thì phải dùng $\\log_{10} Q$, không dùng $\\ln Q$."
+    }
+  },
+  {
+    "id": "hoa-vo-co-374",
+    "sourceNumber": 374,
+    "prompt": "Áp dụng phương trình Nernst ở $25^\\circ\\text{C}$ cho bán phản ứng khử $\\text{Cu}^{2+}(dd) + 2e^- \\rightarrow \\text{Cu}(r)$ (biết $E^\\circ = +0{,}340\\text{ V}$). Khi $[\\text{Cu}^{2+}] = 0{,}010\\text{ M}$, thế điện cực $E(\\text{Cu}^{2+}/\\text{Cu})$ gần nhất là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$+0{,}399\\text{ V}$"
+      },
+      {
+        "key": "B",
+        "text": "$+0{,}222\\text{ V}$"
+      },
+      {
+        "key": "C",
+        "text": "$+0{,}340\\text{ V}$"
+      },
+      {
+        "key": "D",
+        "text": "$+0{,}281\\text{ V}$"
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Với bán phản ứng khử $\\text{Cu}^{2+} + 2e^- \\rightarrow \\text{Cu}$, $Q = \\frac{1}{[\\text{Cu}^{2+}]} = 100$. Áp dụng Nernst: $E = 0{,}340 - \\frac{0{,}0592}{2}\\log_{10}(100) = 0{,}340 - 0{,}0592 = +0{,}2808\\text{ V} \\approx +0{,}281\\text{ V}$.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Cộng nhầm $0{,}0592$ vào $E^\\circ$; giảm nồng độ chất oxi hóa $\\text{Cu}^{2+}$ phải làm thế điện cực giảm.",
+      "B": "Quên chia $0{,}0592$ cho $n = 2$ (trừ đi tới $0{,}1184\\text{ V}$).",
+      "C": "Chỉ bằng $E^\\circ = +0{,}340\\text{ V}$ khi $[\\text{Cu}^{2+}] = 1{,}0\\text{ M}$."
+    }
+  },
+  {
+    "id": "hoa-vo-co-375",
+    "sourceNumber": 375,
+    "prompt": "Một pin điện hóa có $E^\\circ_{\\text{pin}} = 1{,}100\\text{ V}$ và trao đổi $n = 2$ electron ở $25^\\circ\\text{C}$. Tại thời điểm thương số phản ứng của pin là $Q = 100$, suất điện động thực tế $E_{\\text{pin}}$ gần nhất là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$1{,}041\\text{ V}$"
+      },
+      {
+        "key": "B",
+        "text": "$1{,}159\\text{ V}$"
+      },
+      {
+        "key": "C",
+        "text": "$0{,}982\\text{ V}$"
+      },
+      {
+        "key": "D",
+        "text": "$1{,}070\\text{ V}$"
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Áp dụng Nernst ở $25^\\circ\\text{C}$: $E_{\\text{pin}} = 1{,}100 - \\frac{0{,}0592}{2}\\log_{10}(100) = 1{,}100 - 0{,}0296 \\times 2 = 1{,}0408\\text{ V} \\approx 1{,}041\\text{ V}$.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "Sai dấu cộng; khi $Q > 1$ (sản phẩm tích tụ) thì $E_{\\text{pin}}$ phải giảm nhỏ hơn $E^\\circ_{\\text{pin}}$.",
+      "C": "Quên chia cho $n = 2$ ở mẫu số.",
+      "D": "Chỉ trừ $0{,}0296$ (tính nhầm $\\log_{10}(100) = 1$ thay vì $2$)."
+    }
+  },
+  {
+    "id": "hoa-vo-co-376",
+    "sourceNumber": 376,
+    "prompt": "Ở trạng thái cân bằng ($E_{\\text{pin}} = 0$ và $Q = K$) tại $25^\\circ\\text{C}$, từ phương trình Nernst suy ra $\\log_{10} K = \\frac{nE^\\circ_{\\text{pin}}}{0{,}0592}$. Một pin có $n = 2$ và $E^\\circ_{\\text{pin}} = 0{,}296\\text{ V}$ có hằng số cân bằng $K$ bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$10^5$"
+      },
+      {
+        "key": "B",
+        "text": "$10^{10}$"
+      },
+      {
+        "key": "C",
+        "text": "$10$"
+      },
+      {
+        "key": "D",
+        "text": "$10^{-10}$"
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Áp dụng $\\log_{10} K = \\frac{2 \\times 0{,}296}{0{,}0592} = \\frac{0{,}592}{0{,}0592} = 10 \\Rightarrow K = 10^{10}$.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Quên nhân với $n = 2$ ở tử số ($\\frac{0{,}296}{0{,}0592} = 5$).",
+      "C": "$10$ là giá trị của $\\log_{10} K$, chưa lấy $10^{10}$.",
+      "D": "$10^{-10}$ ứng với pin có $E^\\circ_{\\text{pin}} < 0$."
+    }
+  },
+  {
+    "id": "hoa-vo-co-377",
+    "sourceNumber": 377,
+    "prompt": "Một phản ứng pin trao đổi $n = 2$ electron có $\\Delta G^\\circ = -192{,}97\\text{ kJ/mol}$. Lấy $F = 96\\,485\\text{ C/mol}$, suất điện động chuẩn $E^\\circ_{\\text{pin}}$ của pin là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$+2{,}00\\text{ V}$"
+      },
+      {
+        "key": "B",
+        "text": "$-1{,}00\\text{ V}$"
+      },
+      {
+        "key": "C",
+        "text": "$+1{,}00\\text{ V}$"
+      },
+      {
+        "key": "D",
+        "text": "$+0{,}50\\text{ V}$"
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Từ $\\Delta G^\\circ = -nFE^\\circ_{\\text{pin}} \\Rightarrow E^\\circ_{\\text{pin}} = \\frac{-\\Delta G^\\circ}{nF} = \\frac{192\\,970}{2 \\times 96\\,485} = +1{,}00\\text{ V}$.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Quên chia cho $n = 2$ ở mẫu số.",
+      "B": "Sai dấu: $\\Delta G^\\circ < 0$ phải tương ứng $E^\\circ_{\\text{pin}} > 0$.",
+      "D": "Chia nhầm thêm cho $2$ lần nữa."
+    }
+  },
+  {
+    "id": "hoa-vo-co-378",
+    "sourceNumber": 378,
+    "prompt": "Cho pin điện $\\text{Zn}(r) + 2\\text{Ag}^+(dd) \\rightarrow \\text{Zn}^{2+}(dd) + 2\\text{Ag}(r)$ với $E^\\circ(\\text{Ag}^+/\\text{Ag}) = +0{,}80\\text{ V}$, $E^\\circ(\\text{Zn}^{2+}/\\text{Zn}) = -0{,}76\\text{ V}$. Hãy điền 3 số nguyên: số electron trao đổi $n$ của phương trình trên, suất điện động chuẩn $E^\\circ_{\\text{pin}}$ tính theo milivôn ($\\text{mV}$), và giá trị $\\log_{10} K$ ở $25^\\circ\\text{C}$ của một pin khác có $n = 2$ và $E^\\circ_{\\text{pin}} = 0{,}1184\\text{ V}$:",
+    "options": [],
+    "correctKey": null,
+    "explanation": "Phương trình trao đổi $n = 2$ electron; $E^\\circ_{\\text{pin}} = +0{,}80 - (-0{,}76) = 1{,}56\\text{ V} = 1\\,560\\text{ mV}$; với pin khác có $n = 2$ và $E^\\circ = 0{,}1184\\text{ V}$, $\\log_{10} K = \\frac{2 \\times 0{,}1184}{0{,}0592} = 4$.",
+    "active": true,
+    "exclusionReason": null,
+    "inputFields": [
+      {
+        "key": "so_e",
+        "label": "Số electron n",
+        "type": "integer",
+        "answer": 2
+      },
+      {
+        "key": "e_mv",
+        "label": "E° pin (mV)",
+        "type": "integer",
+        "answer": 1560
+      },
+      {
+        "key": "log_k",
+        "label": "log10(K) pin khác",
+        "type": "integer",
+        "answer": 4
+      }
+    ]
+  },
+  {
+    "id": "hoa-vo-co-379",
+    "sourceNumber": 379,
+    "prompt": "Áp dụng phương trình khí lý tưởng $PV = nRT$ (lấy $R = 0{,}082\\text{ L}\\cdot\\text{atm}\\cdot\\text{mol}^{-1}\\cdot\\text{K}^{-1}$), thể tích của $0{,}25\\text{ mol}$ khí ở $27^\\circ\\text{C}$ và áp suất $1{,}50\\text{ atm}$ là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$4{,}10\\text{ L}$"
+      },
+      {
+        "key": "B",
+        "text": "$0{,}37\\text{ L}$"
+      },
+      {
+        "key": "C",
+        "text": "$6{,}15\\text{ L}$"
+      },
+      {
+        "key": "D",
+        "text": "$9{,}23\\text{ L}$"
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Đổi $T = 27 + 273 = 300\\text{ K}$. Suy ra $V = \\frac{nRT}{P} = \\frac{0{,}25 \\times 0{,}082 \\times 300}{1{,}50} = 4{,}10\\text{ L}$.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "Quên đổi $27^\\circ\\text{C}$ sang Kelvin ($300\\text{ K}$).",
+      "C": "Quên chia cho $P = 1{,}50\\text{ atm}$ ($0{,}25 \\times 0{,}082 \\times 300 = 6{,}15\\text{ L}$).",
+      "D": "Nhân nhầm $P = 1{,}50$ lên tử số thay vì chia ở mẫu số."
+    }
+  },
+  {
+    "id": "hoa-vo-co-380",
+    "sourceNumber": 380,
+    "prompt": "Một lượng khí lý tưởng xác định chiếm thể tích $V_1 = 2{,}00\\text{ L}$ ở $27^\\circ\\text{C}$ và $1{,}00\\text{ atm}$. Khi tăng áp suất lên $2{,}50\\text{ atm}$ và đun nóng lên $102^\\circ\\text{C}$ ($375\\text{ K}$), thể tích mới $V_2$ bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$1{,}00\\text{ L}$"
+      },
+      {
+        "key": "B",
+        "text": "$3{,}02\\text{ L}$"
+      },
+      {
+        "key": "C",
+        "text": "$0{,}64\\text{ L}$"
+      },
+      {
+        "key": "D",
+        "text": "$6{,}25\\text{ L}$"
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Áp dụng định luật khí kết hợp $\\frac{P_1 V_1}{T_1} = \\frac{P_2 V_2}{T_2}$ với $T_1 = 300\\text{ K}$, $T_2 = 375\\text{ K}$: $V_2 = \\frac{1{,}00 \\times 2{,}00 \\times 375}{300 \\times 2{,}50} = 1{,}00\\text{ L}$.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "Dùng trực tiếp nhiệt độ Celsius $102 / 27$ thay vì Kelvin $375 / 300$.",
+      "C": "Đảo ngược tỉ số $T_1 / T_2$.",
+      "D": "Nhân nhầm $P_2 = 2{,}50$ lên tử số thay vì chia ở mẫu số."
+    }
+  },
+  {
+    "id": "hoa-vo-co-381",
+    "sourceNumber": 381,
+    "prompt": "Một khí lý tưởng ở $300\\text{ K}$ và $1{,}00\\text{ atm}$ có khối lượng riêng $d = 1{,}80\\text{ g/L}$. Lấy $R = 0{,}082\\text{ L}\\cdot\\text{atm}\\cdot\\text{mol}^{-1}\\cdot\\text{K}^{-1}$, khối lượng mol phân tử $M$ của khí gần nhất là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$24{,}6\\text{ g/mol}$"
+      },
+      {
+        "key": "B",
+        "text": "$44{,}3\\text{ g/mol}$"
+      },
+      {
+        "key": "C",
+        "text": "$13{,}7\\text{ g/mol}$"
+      },
+      {
+        "key": "D",
+        "text": "$60{,}0\\text{ g/mol}$"
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Từ $PV = \\frac{m}{M}RT \\Rightarrow d = \\frac{m}{V} = \\frac{PM}{RT} \\Rightarrow M = \\frac{dRT}{P} = \\frac{1{,}80 \\times 0{,}082 \\times 300}{1{,}00} \\approx 44{,}3\\text{ g/mol}$.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Quên nhân với khối lượng riêng $d = 1{,}80\\text{ g/L}$ ($0{,}082 \\times 300 = 24{,}6$).",
+      "C": "Chia nhầm $0{,}082 \\times 300$ cho $1{,}80$.",
+      "D": "Không khớp công thức $M = dRT/P$."
+    }
+  },
+  {
+    "id": "hoa-vo-co-382",
+    "sourceNumber": 382,
+    "prompt": "Một bình chứa hỗn hợp khí lý tưởng gồm $0{,}30\\text{ mol }\\text{O}_2$ và $0{,}70\\text{ mol }\\text{N}_2$ ở áp suất tổng cộng $2{,}00\\text{ atm}$. Theo định luật Dalton, áp suất riêng phần của $\\text{O}_2$ là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$0{,}30\\text{ atm}$"
+      },
+      {
+        "key": "B",
+        "text": "$1{,}40\\text{ atm}$"
+      },
+      {
+        "key": "C",
+        "text": "$0{,}60\\text{ atm}$"
+      },
+      {
+        "key": "D",
+        "text": "$1{,}00\\text{ atm}$"
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Phân mol của $\\text{O}_2$ là $x_{\\text{O}_2} = \\frac{0{,}30}{0{,}30 + 0{,}70} = 0{,}30$. Theo định luật Dalton, $P_{\\text{O}_2} = x_{\\text{O}_2} P_{\\text{tổng}} = 0{,}30 \\times 2{,}00 = 0{,}60\\text{ atm}$.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "$0{,}30$ là phân mol $x_{\\text{O}_2}$, quên nhân với áp suất tổng $2{,}00\\text{ atm}$.",
+      "B": "$1{,}40\\text{ atm}$ là áp suất riêng phần của $\\text{N}_2$ ($0{,}70 \\times 2{,}00$).",
+      "D": "Áp suất riêng phần tỉ lệ theo phân mol chứ không chia đều $50/50$."
+    }
+  },
+  {
+    "id": "hoa-vo-co-383",
+    "sourceNumber": 383,
+    "prompt": "Ở nhiệt độ không đổi, một xilanh chứa $60\\text{ mL}$ không khí (coi là khí lý tưởng) ở áp suất $1{,}0\\text{ atm}$. Đẩy pit-tông nén thể tích xuống còn $20\\text{ mL}$, áp suất khí mới trong xilanh là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$0{,}33\\text{ atm}$"
+      },
+      {
+        "key": "B",
+        "text": "$2{,}0\\text{ atm}$"
+      },
+      {
+        "key": "C",
+        "text": "$3{,}0\\text{ atm}$"
+      },
+      {
+        "key": "D",
+        "text": "$1{,}5\\text{ atm}$"
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Theo định luật Boyle ($T, n$ không đổi): $P_1 V_1 = P_2 V_2 \\Rightarrow P_2 = \\frac{1{,}0 \\times 60}{20} = 3{,}0\\text{ atm}$.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Nén thể tích giảm $3$ lần thì áp suất phải tăng $3$ lần chứ không giảm xuống $0{,}33\\text{ atm}$.",
+      "B": "Sai phép chia $60 / 20 = 3$, không phải $2$.",
+      "D": "Không khớp tỉ lệ nghịch của định luật Boyle."
+    }
+  },
+  {
+    "id": "hoa-vo-co-384",
+    "sourceNumber": 384,
+    "prompt": "Một bình oxy y tế dung tích $10{,}0\\text{ L}$ chứa khí $\\text{O}_2$ ở $27^\\circ\\text{C}$ ($300\\text{ K}$) có áp suất $2{,}46\\text{ atm}$. Lấy $R = 0{,}082\\text{ L}\\cdot\\text{atm}\\cdot\\text{mol}^{-1}\\cdot\\text{K}^{-1}$, số mol khí $\\text{O}_2$ trong bình bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$1{,}00\\text{ mol}$"
+      },
+      {
+        "key": "B",
+        "text": "$11{,}1\\text{ mol}$"
+      },
+      {
+        "key": "C",
+        "text": "$0{,}50\\text{ mol}$"
+      },
+      {
+        "key": "D",
+        "text": "$2{,}00\\text{ mol}$"
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Áp dụng $n = \\frac{PV}{RT} = \\frac{2{,}46 \\times 10{,}0}{0{,}082 \\times 300} = \\frac{24{,}6}{24{,}6} = 1{,}00\\text{ mol}$.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "Quên đổi $27^\\circ\\text{C}$ sang Kelvin ($300\\text{ K}$), dùng $27$ ở mẫu số ra $\\approx 11{,}1\\text{ mol}$.",
+      "C": "Chia nhầm cho $2$ hoặc sai đơn vị $R$.",
+      "D": "Nhân nhầm lên $2{,}00\\text{ mol}$."
+    }
+  },
+  {
+    "id": "hoa-vo-co-385",
+    "sourceNumber": 385,
+    "prompt": "Cho các phát biểu về phương trình khí lý tưởng $PV = nRT$ và định luật Dalton:\\n(1) Nếu $P$ tính bằng $\\text{atm}$ và $V$ tính bằng $\\text{L}$ thì dùng $R \\approx 0{,}082\\text{ L}\\cdot\\text{atm}\\cdot\\text{mol}^{-1}\\cdot\\text{K}^{-1}$.\\n(2) Trong hệ SI ($P$ tính bằng $\\text{Pa}$, $V$ tính bằng $\\text{m}^3$), $R \\approx 8{,}314\\text{ J/(mol}\\cdot\\text{K)}$.\\n(3) Khi áp suất và số mol không đổi, thể tích $V$ tỉ lệ thuận với nhiệt độ Celsius $t(^\\circ\\text{C})$.\\n(4) Áp suất tổng của hỗn hợp khí lý tưởng bằng tổng áp suất riêng phần của các khí thành phần.\\nTổ hợp các phát biểu ĐÚNG là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "(1), (2) và (3)."
+      },
+      {
+        "key": "B",
+        "text": "(1), (3) và (4)."
+      },
+      {
+        "key": "C",
+        "text": "(1), (2) và (4)."
+      },
+      {
+        "key": "D",
+        "text": "(2), (3) và (4)."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Các phát biểu (1), (2) và (4) đúng. Phát biểu (3) sai vì thể tích $V$ tỉ lệ thuận với nhiệt độ tuyệt đối Kelvin ($T$), không phải nhiệt độ Celsius ($t$).",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Phát biểu (3) sai vì nhầm thang Kelvin với thang Celsius.",
+      "B": "Phát biểu (3) sai và bỏ sót (2).",
+      "D": "Phát biểu (3) sai và bỏ sót (1)."
+    }
+  },
+  {
+    "id": "hoa-vo-co-386",
+    "sourceNumber": 386,
+    "prompt": "Với một muối ít tan dạng $A_2B$ (phân ly $A_2B(r) \\rightleftharpoons 2A^+ + B^{2-}$) có độ tan mol trong nước tinh khiết là $S\\text{ (mol/L)}$, biểu thức đúng của tích số tan $K_{sp}$ theo $S$ là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$K_{sp} = S^2$"
+      },
+      {
+        "key": "B",
+        "text": "$K_{sp} = 2S^3$"
+      },
+      {
+        "key": "C",
+        "text": "$K_{sp} = 4S^3$"
+      },
+      {
+        "key": "D",
+        "text": "$K_{sp} = 27S^4$"
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Khi hòa tan $S\\text{ mol/L}$ muối $A_2B$, ta có $[A^+] = 2S$ và $[B^{2-}] = S$. Vậy $K_{sp} = [A^+]^2[B^{2-}] = (2S)^2 \\cdot S = 4S^3$.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "$K_{sp} = S^2$ là biểu thức của muối dạng $AB$ ($1:1$), không phải $A_2B$.",
+      "B": "Quên bình phương hệ số $2$ của $[A^+] = 2S$ trong biểu thức $[A^+]^2$.",
+      "D": "$K_{sp} = 27S^4$ là biểu thức của muối dạng $AB_3$ hoặc $A_3B$."
+    }
+  },
+  {
+    "id": "hoa-vo-co-387",
+    "sourceNumber": 387,
+    "prompt": "Bari sunfat ($\\text{BaSO}_4$, dùng làm chất cản quang trong chụp X-quang đường tiêu hóa) có tích số tan $K_{sp} = 1{,}0 \\times 10^{-10}$ ở $25^\\circ\\text{C}$. Độ tan mol $S$ của $\\text{BaSO}_4$ trong nước nguyên chất là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$1{,}0 \\times 10^{-5}\\text{ mol/L}$"
+      },
+      {
+        "key": "B",
+        "text": "$1{,}0 \\times 10^{-10}\\text{ mol/L}$"
+      },
+      {
+        "key": "C",
+        "text": "$5{,}0 \\times 10^{-6}\\text{ mol/L}$"
+      },
+      {
+        "key": "D",
+        "text": "$2{,}0 \\times 10^{-4}\\text{ mol/L}$"
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "$\\text{BaSO}_4(r) \\rightleftharpoons \\text{Ba}^{2+} + \\text{SO}_4^{2-}$ thuộc dạng $AB$ nên $K_{sp} = S^2 \\Rightarrow S = \\sqrt{1{,}0 \\times 10^{-10}} = 1{,}0 \\times 10^{-5}\\text{ mol/L}$.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "Quên lấy căn bậc hai của $K_{sp}$.",
+      "C": "Chia đôi số $10^{-10}$ thay vì lấy căn bậc hai.",
+      "D": "Áp dụng nhầm công thức $4S^3$ của muối dạng $AB_2$."
+    }
+  },
+  {
+    "id": "hoa-vo-co-388",
+    "sourceNumber": 388,
+    "prompt": "Canxi florua ($\\text{CaF}_2$) ít tan có $K_{sp} = 3{,}2 \\times 10^{-11}$ ở $25^\\circ\\text{C}$. Độ tan mol $S$ của $\\text{CaF}_2$ trong nước nguyên chất bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$5{,}66 \\times 10^{-6}\\text{ mol/L}$"
+      },
+      {
+        "key": "B",
+        "text": "$2{,}0 \\times 10^{-4}\\text{ mol/L}$"
+      },
+      {
+        "key": "C",
+        "text": "$3{,}2 \\times 10^{-4}\\text{ mol/L}$"
+      },
+      {
+        "key": "D",
+        "text": "$8{,}0 \\times 10^{-12}\\text{ mol/L}$"
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "$\\text{CaF}_2 \\rightleftharpoons \\text{Ca}^{2+} + 2\\text{F}^-$ nên $K_{sp} = S(2S)^2 = 4S^3 = 3{,}2 \\times 10^{-11} = 32 \\times 10^{-12} \\Rightarrow S^3 = 8{,}0 \\times 10^{-12} \\Rightarrow S = 2{,}0 \\times 10^{-4}\\text{ mol/L}$.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Dùng nhầm công thức $S = \\sqrt{K_{sp}}$ của muối $AB$.",
+      "C": "Quên chia cho hệ số $4$ trước khi lấy căn bậc ba.",
+      "D": "$8{,}0 \\times 10^{-12}$ là giá trị của $S^3$, chưa lấy căn bậc ba."
+    }
+  },
+  {
+    "id": "hoa-vo-co-389",
+    "sourceNumber": 389,
+    "prompt": "Đo được độ tan mol của $\\text{Ag}_2\\text{CrO}_4$ trong nước nguyên chất ở $25^\\circ\\text{C}$ là $S = 1{,}0 \\times 10^{-4}\\text{ mol/L}$. Tích số tan $K_{sp}$ của $\\text{Ag}_2\\text{CrO}_4$ bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$1{,}0 \\times 10^{-8}$"
+      },
+      {
+        "key": "B",
+        "text": "$1{,}0 \\times 10^{-12}$"
+      },
+      {
+        "key": "C",
+        "text": "$4{,}0 \\times 10^{-12}$"
+      },
+      {
+        "key": "D",
+        "text": "$2{,}0 \\times 10^{-12}$"
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "$\\text{Ag}_2\\text{CrO}_4 \\rightleftharpoons 2\\text{Ag}^+ + \\text{CrO}_4^{2-}$ có $K_{sp} = (2S)^2 \\cdot S = 4S^3 = 4 \\times (1{,}0 \\times 10^{-4})^3 = 4{,}0 \\times 10^{-12}$.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Tính nhầm theo công thức $S^2$ của muối $1:1$.",
+      "B": "Quên hệ số $4$ trong biểu thức $4S^3$.",
+      "D": "Nhân nhầm hệ số $2$ thay vì $2^2 = 4$."
+    }
+  },
+  {
+    "id": "hoa-vo-co-390",
+    "sourceNumber": 390,
+    "prompt": "Cho biết $K_{sp}(\\text{AgCl}) = 1{,}8 \\times 10^{-10}$ ở $25^\\circ\\text{C}$. Khi trộn hai dung dịch sao cho nồng độ tức thời ngay sau trộn là $[\\text{Ag}^+] = 1{,}0 \\times 10^{-4}\\text{ M}$ và $[\\text{Cl}^-] = 1{,}0 \\times 10^{-4}\\text{ M}$, hiện tượng nào xảy ra?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Xuất hiện kết tủa $\\text{AgCl}$ vì $Q_{sp} = 1{,}0 \\times 10^{-8} > K_{sp}$."
+      },
+      {
+        "key": "B",
+        "text": "Không có kết tủa vì $Q_{sp} = 1{,}0 \\times 10^{-8} < K_{sp}$."
+      },
+      {
+        "key": "C",
+        "text": "Dung dịch vừa bão hòa vì $Q_{sp} = K_{sp}$."
+      },
+      {
+        "key": "D",
+        "text": "Không thể dự đoán vì thiếu hệ số van 't Hoff."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Tích số ion tức thời $Q_{sp} = [\\text{Ag}^+][\\text{Cl}^-] = 10^{-4} \\times 10^{-4} = 1{,}0 \\times 10^{-8}$. Vì $Q_{sp} = 10^{-8} > K_{sp} = 1{,}8 \\times 10^{-10}$, dung dịch quá bão hòa và xuất hiện kết tủa $\\text{AgCl}$.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "So sánh ngược dấu lũy thừa âm: $10^{-8}$ lớn hơn $1{,}8 \\times 10^{-10}$ khoảng $55$ lần.",
+      "C": "Hai giá trị $10^{-8}$ và $1{,}8 \\times 10^{-10}$ không bằng nhau.",
+      "D": "Dự đoán kết tủa dựa vào so sánh $Q_{sp}$ và $K_{sp}$, không cần hệ số thẩm thấu."
+    }
+  },
+  {
+    "id": "hoa-vo-co-391",
+    "sourceNumber": 391,
+    "prompt": "Biết $K_{sp}(\\text{AgCl}) = 1{,}8 \\times 10^{-10}$ ở $25^\\circ\\text{C}$. Độ tan mol $S'$ của $\\text{AgCl}$ trong dung dịch $\\text{NaCl } 0{,}10\\text{ M}$ (do hiệu ứng ion chung $\\text{Cl}^-$) gần nhất là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$1{,}34 \\times 10^{-5}\\text{ mol/L}$"
+      },
+      {
+        "key": "B",
+        "text": "$1{,}8 \\times 10^{-9}\\text{ mol/L}$"
+      },
+      {
+        "key": "C",
+        "text": "$1{,}8 \\times 10^{-11}\\text{ mol/L}$"
+      },
+      {
+        "key": "D",
+        "text": "$1{,}8 \\times 10^{-10}\\text{ mol/L}$"
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Trong $\\text{NaCl } 0{,}10\\text{ M}$, $[\\text{Cl}^-] = 0{,}10 + S' \\approx 0{,}10\\text{ M}$. Từ $K_{sp} = [\\text{Ag}^+][\\text{Cl}^-] = S' \\times 0{,}10 = 1{,}8 \\times 10^{-10} \\Rightarrow S' = 1{,}8 \\times 10^{-9}\\text{ mol/L}$ (giảm mạnh so với $1{,}34 \\times 10^{-5}\\text{ M}$ trong nước nguyên chất).",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "$1{,}34 \\times 10^{-5}\\text{ mol/L}$ là độ tan trong nước nguyên chất, chưa tính hiệu ứng ion chung.",
+      "C": "Nhân nhầm $K_{sp}$ với $0{,}10$ thay vì chia cho $0{,}10$.",
+      "D": "Quên chia cho $[\\text{Cl}^-] = 0{,}10\\text{ M}$."
+    }
+  },
+  {
+    "id": "hoa-vo-co-392",
+    "sourceNumber": 392,
+    "prompt": "Phát biểu nào sau đây là ĐÚNG về tích số tan $K_{sp}$ và hiệu ứng ion chung ở nhiệt độ không đổi?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Thêm ion chung làm giảm cả độ tan $S$ lẫn hằng số $K_{sp}$."
+      },
+      {
+        "key": "B",
+        "text": "Muối nào có $K_{sp}$ nhỏ hơn thì luôn có độ tan mol $S$ nhỏ hơn bất kể kiểu công thức."
+      },
+      {
+        "key": "C",
+        "text": "Khi $Q_{sp} < K_{sp}$, nếu thêm kết tủa rắn vào thì một phần chất rắn tiếp tục tan thêm đến bão hòa."
+      },
+      {
+        "key": "D",
+        "text": "Hằng số $K_{sp}$ phụ thuộc vào nồng độ ion chung ban đầu trong dung dịch."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Khi $Q_{sp} < K_{sp}$, dung dịch chưa bão hòa nên chất rắn ít tan tiếp tục hòa tan. Ở nhiệt độ không đổi $K_{sp}$ là hằng số không đổi khi thêm ion chung (chỉ độ tan $S$ giảm), và chỉ so sánh trực tiếp $K_{sp}$ để suy ra độ tan khi các muối cùng kiểu công thức.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Thêm ion chung làm giảm độ tan $S$, nhưng $K_{sp}$ chỉ phụ thuộc nhiệt độ nên không đổi.",
+      "B": "Không thể so sánh trực tiếp $K_{sp}$ giữa muối khác kiểu (ví dụ $AB$ với $AB_2$).",
+      "D": "$K_{sp}$ là hằng số cân bằng chỉ phụ thuộc bản chất chất tan và nhiệt độ."
+    }
+  },
+  {
+    "id": "hoa-vo-co-393",
+    "sourceNumber": 393,
+    "prompt": "Trong biểu thức liên hệ giữa tích số tan và độ tan mol dạng $K_{sp} = a \\cdot S^b$, hãy điền 3 số nguyên: hệ số $a$ và số mũ $b$ cho muối ít tan dạng $AB_2$ (như $\\text{PbI}_2$), và số mũ của $S$ cho muối dạng $AB$ (như $\\text{AgCl}$):",
+    "options": [],
+    "correctKey": null,
+    "explanation": "Muối dạng $AB_2$ phân ly $AB_2 \\rightleftharpoons A^{2+} + 2B^-$ nên $K_{sp} = S(2S)^2 = 4S^3$ ($a = 4$, $b = 3$). Muối dạng $AB$ có $K_{sp} = S^2$ (số mũ $2$).",
+    "active": true,
+    "exclusionReason": null,
+    "inputFields": [
+      {
+        "key": "he_so_a",
+        "label": "Hệ số a (AB₂)",
+        "type": "integer",
+        "answer": 4
+      },
+      {
+        "key": "so_mu_b",
+        "label": "Số mũ b (AB₂)",
+        "type": "integer",
+        "answer": 3
+      },
+      {
+        "key": "so_mu_ab",
+        "label": "Số mũ S (AB)",
+        "type": "integer",
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "hoa-vo-co-394",
+    "sourceNumber": 394,
+    "prompt": "Theo định luật Raoult I đối với dung dịch loãng chứa chất tan không bay hơi, không điện ly, áp suất hơi bão hòa $P$ của dung môi trên bề mặt dung dịch và độ hạ áp suất hơi tương đối $\\frac{\\Delta P}{P^\\circ}$ lần lượt bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$P = P^\\circ \\cdot x_{\\text{ct}}$ và $\\frac{\\Delta P}{P^\\circ} = x_{\\text{dm}}$."
+      },
+      {
+        "key": "B",
+        "text": "$P = P^\\circ \\cdot x_{\\text{dm}}$ và $\\frac{\\Delta P}{P^\\circ} = x_{\\text{ct}}$."
+      },
+      {
+        "key": "C",
+        "text": "$P = P^\\circ + x_{\\text{ct}}$ và $\\frac{\\Delta P}{P^\\circ} = C_M$."
+      },
+      {
+        "key": "D",
+        "text": "$P = P^\\circ \\cdot C_m$ và $\\Delta P = P^\\circ \\cdot K_s$."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Định luật Raoult I phát biểu áp suất hơi bão hòa của dung môi tỉ lệ với phân mol dung môi ($P = P^\\circ x_{\\text{dm}}$); vì $x_{\\text{dm}} + x_{\\text{ct}} = 1$ nên độ hạ áp suất hơi tương đối $\\frac{P^\\circ - P}{P^\\circ} = x_{\\text{ct}}$.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Đảo ngược hai phân mol của dung môi ($x_{\\text{dm}}$) và chất tan ($x_{\\text{ct}}$).",
+      "C": "Áp suất hơi không cộng tuyến tính với phân mol và độ hạ tương đối tỉ lệ với phân mol chất tan $x_{\\text{ct}}$.",
+      "D": "Nhầm lẫn công thức Raoult với công thức độ tăng điểm sôi $\\Delta T_s = i K_s C_m$."
+    }
+  },
+  {
+    "id": "hoa-vo-co-395",
+    "sourceNumber": 395,
+    "prompt": "Hòa tan $0{,}10\\text{ mol}$ glucose (không bay hơi, không điện ly) vào $0{,}90\\text{ mol}$ nước ở $25^\\circ\\text{C}$. Biết áp suất hơi bão hòa của nước nguyên chất ở $25^\\circ\\text{C}$ là $P^\\circ = 23{,}80\\text{ mmHg}$. Áp suất hơi bão hòa của dung dịch gần nhất là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$2{,}38\\text{ mmHg}$"
+      },
+      {
+        "key": "B",
+        "text": "$23{,}80\\text{ mmHg}$"
+      },
+      {
+        "key": "C",
+        "text": "$21{,}42\\text{ mmHg}$"
+      },
+      {
+        "key": "D",
+        "text": "$26{,}18\\text{ mmHg}$"
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Phân mol nước là $x_{\\text{dm}} = \\frac{0{,}90}{0{,}10 + 0{,}90} = 0{,}90$. Theo định luật Raoult: $P = P^\\circ x_{\\text{dm}} = 23{,}80 \\times 0{,}90 = 21{,}42\\text{ mmHg}$.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "$2{,}38\\text{ mmHg}$ là độ hạ áp suất hơi $\\Delta P = P^\\circ x_{\\text{ct}} = 23{,}80 \\times 0{,}10$, không phải áp suất hơi $P$ của dung dịch.",
+      "B": "Thêm chất tan không bay hơi làm giảm áp suất hơi bão hòa của dung môi chứ không giữ nguyên $23{,}80\\text{ mmHg}$.",
+      "D": "Chất tan không bay hơi luôn làm hạ áp suất hơi dung môi, không thể tăng lên $26{,}18\\text{ mmHg}$."
+    }
+  },
+  {
+    "id": "hoa-vo-co-396",
+    "sourceNumber": 396,
+    "prompt": "Trong công thức độ tăng điểm sôi $\\Delta T_s = i \\cdot K_s \\cdot C_m$ và độ hạ điểm đông $\\Delta T_{\\text{đ}} = i \\cdot K_{\\text{đ}} \\cdot C_m$ của dung dịch loãng, đại lượng $C_m$ là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nồng độ molan ($\\text{mol}$ chất tan trên $1\\text{ kg}$ dung môi)."
+      },
+      {
+        "key": "B",
+        "text": "Nồng độ mol/L ($C_M$, $\\text{mol}$ chất tan trên $1\\text{ L}$ dung dịch)."
+      },
+      {
+        "key": "C",
+        "text": "Nồng độ phần trăm khối lượng ($C\\%$)."
+      },
+      {
+        "key": "D",
+        "text": "Nồng độ đương lượng gam ($C_N$)."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Độ tăng điểm sôi và độ hạ điểm đông sử dụng nồng độ molan $C_m$ (số mol chất tan hòa tan trong $1\\text{ kg}$ dung môi, không phụ thuộc nhiệt độ), khác với công thức áp suất thẩm thấu dùng $C_M$.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "B": "$C_M$ dùng trong công thức áp suất thẩm thấu $\\Pi = i C_M RT$, không phải $\\Delta T_s, \\Delta T_{\\text{đ}}$.",
+      "C": "Nồng độ phần trăm khối lượng không trực tiếp nhân với hằng số nghiệm sôi/nghiệm đông $K_s, K_{\\text{đ}}$.",
+      "D": "Nồng độ đương lượng $C_N$ dùng trong chuẩn độ, không phải $C_m$."
+    }
+  },
+  {
+    "id": "hoa-vo-co-397",
+    "sourceNumber": 397,
+    "prompt": "Tính nhiệt độ đông đặc của dung dịch glucose $0{,}50\\text{ mol/kg}$ trong nước (chất không điện ly $i = 1$). Biết nước nguyên chất đông đặc ở $0{,}00^\\circ\\text{C}$ và $K_{\\text{đ}} = 1{,}86^\\circ\\text{C}\\cdot\\text{kg/mol}$:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$+0{,}93^\\circ\\text{C}$"
+      },
+      {
+        "key": "B",
+        "text": "$-1{,}86^\\circ\\text{C}$"
+      },
+      {
+        "key": "C",
+        "text": "$-0{,}47^\\circ\\text{C}$"
+      },
+      {
+        "key": "D",
+        "text": "$-0{,}93^\\circ\\text{C}$"
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Độ hạ điểm đông $\\Delta T_{\\text{đ}} = i \\cdot K_{\\text{đ}} \\cdot C_m = 1 \\times 1{,}86 \\times 0{,}50 = 0{,}93^\\circ\\text{C}$. Vậy nhiệt độ đông đặc mới của dung dịch là $0{,}00 - 0{,}93 = -0{,}93^\\circ\\text{C}$.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Chất tan làm hạ điểm đông xuống dưới $0^\\circ\\text{C}$ chứ không tăng lên $+0{,}93^\\circ\\text{C}$.",
+      "B": "Quên nhân với nồng độ molan $C_m = 0{,}50\\text{ mol/kg}$.",
+      "C": "Chia nhầm thêm cho $2$ như thể nhầm ngược hệ số."
+    }
+  },
+  {
+    "id": "hoa-vo-co-398",
+    "sourceNumber": 398,
+    "prompt": "Tính nhiệt độ sôi của dung dịch $\\text{NaCl } 0{,}50\\text{ mol/kg}$ trong nước ở $1\\text{ atm}$ (coi $\\text{NaCl}$ điện ly hoàn toàn $i = 2$, nước nguyên chất sôi ở $100{,}00^\\circ\\text{C}$ và $K_s = 0{,}512^\\circ\\text{C}\\cdot\\text{kg/mol}$):",
+    "options": [
+      {
+        "key": "A",
+        "text": "$100{,}26^\\circ\\text{C}$"
+      },
+      {
+        "key": "B",
+        "text": "$100{,}51^\\circ\\text{C}$"
+      },
+      {
+        "key": "C",
+        "text": "$99{,}49^\\circ\\text{C}$"
+      },
+      {
+        "key": "D",
+        "text": "$101{,}02^\\circ\\text{C}$"
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Độ tăng điểm sôi $\\Delta T_s = i \\cdot K_s \\cdot C_m = 2 \\times 0{,}512 \\times 0{,}50 = 0{,}512^\\circ\\text{C}$. Vậy nhiệt độ sôi của dung dịch là $100{,}00 + 0{,}512 \\approx 100{,}51^\\circ\\text{C}$.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "$100{,}26^\\circ\\text{C}$ là kết quả nếu quên nhân hệ số van 't Hoff $i = 2$ của $\\text{NaCl}$.",
+      "C": "Chất tan không bay hơi làm tăng điểm sôi lên trên $100^\\circ\\text{C}$ chứ không hạ xuống $99{,}49^\\circ\\text{C}$.",
+      "D": "Quên nhân với $C_m = 0{,}50\\text{ mol/kg}$."
+    }
+  },
+  {
+    "id": "hoa-vo-co-399",
+    "sourceNumber": 399,
+    "prompt": "Trong bào chế thuốc nhỏ mắt và dịch truyền đẳng trương, huyết tương người có độ hạ băng điểm chuẩn $\\Delta T_{\\text{đ}} \\approx 0{,}52^\\circ\\text{C}$. Với nước có $K_{\\text{đ}} = 1{,}86^\\circ\\text{C}\\cdot\\text{kg/mol}$, nồng độ molan $C_m$ của dung dịch glucose ($i = 1$) đẳng trương với huyết tương gần nhất là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$0{,}14\\text{ mol/kg}$"
+      },
+      {
+        "key": "B",
+        "text": "$0{,}52\\text{ mol/kg}$"
+      },
+      {
+        "key": "C",
+        "text": "$0{,}28\\text{ mol/kg}$"
+      },
+      {
+        "key": "D",
+        "text": "$0{,}97\\text{ mol/kg}$"
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Từ $\\Delta T_{\\text{đ}} = i \\cdot K_{\\text{đ}} \\cdot C_m \\Rightarrow C_m = \\frac{\\Delta T_{\\text{đ}}}{i \\cdot K_{\\text{đ}}} = \\frac{0{,}52}{1 \\times 1{,}86} \\approx 0{,}28\\text{ mol/kg}$.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "$0{,}14\\text{ mol/kg}$ là nồng độ của $\\text{NaCl}$ ($i \\approx 2$), không phải glucose ($i = 1$).",
+      "B": "$0{,}52$ là trị số độ hạ băng điểm ($^\\circ\\text{C}$), chưa chia cho $K_{\\text{đ}} = 1{,}86$.",
+      "D": "Nhân nhầm $0{,}52 \\times 1{,}86 \\approx 0{,}97$ thay vì chia."
+    }
+  },
+  {
+    "id": "hoa-vo-co-400",
+    "sourceNumber": 400,
+    "prompt": "Hòa tan $9{,}0\\text{ g}$ một chất hữu cơ X không điện ly ($i = 1$) vào $100\\text{ g}$ nước thấy nhiệt độ đông đặc của dung dịch là $-0{,}93^\\circ\\text{C}$. Biết nước có $K_{\\text{đ}} = 1{,}86^\\circ\\text{C}\\cdot\\text{kg/mol}$, khối lượng mol $M$ của X bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$90\\text{ g/mol}$"
+      },
+      {
+        "key": "B",
+        "text": "$180\\text{ g/mol}$"
+      },
+      {
+        "key": "C",
+        "text": "$45\\text{ g/mol}$"
+      },
+      {
+        "key": "D",
+        "text": "$360\\text{ g/mol}$"
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Từ $\\Delta T_{\\text{đ}} = 0{,}93 = 1 \\times 1{,}86 \\times C_m \\Rightarrow C_m = 0{,}50\\text{ mol/kg}$. Với $0{,}100\\text{ kg}$ nước, số mol X là $n = 0{,}50 \\times 0{,}100 = 0{,}050\\text{ mol} \\Rightarrow M = \\frac{9{,}0}{0{,}050} = 180\\text{ g/mol}$.",
+    "active": true,
+    "exclusionReason": null,
+    "optionExplanations": {
+      "A": "Sai một thừa số $2$ khi tính $C_m$ hoặc $n$.",
+      "C": "Sai một thừa số $4$ trong phép chia.",
+      "D": "Nhầm lẫn do nhân đôi khối lượng mol."
+    }
+  },
+  {
+    "id": "hoa-vo-co-401",
+    "sourceNumber": 401,
+    "prompt": "Khi áp dụng công thức độ hạ điểm đông $\\Delta T_{\\text{đ}} = i \\cdot K_{\\text{đ}} \\cdot C_m$ cho 3 dung dịch nước loãng (coi chất điện ly phân ly hoàn toàn $\\alpha = 1$), hãy điền hệ số van 't Hoff lý tưởng $i$ (số nguyên) cho: (1) dung dịch urê $\\text{CO(NH}_2)_2$; (2) dung dịch $\\text{NaCl}$; và (3) dung dịch $\\text{Na}_2\\text{SO}_4$:",
+    "options": [],
+    "correctKey": null,
+    "explanation": "Urê không điện ly nên $i = 1$; $\\text{NaCl} \\rightarrow \\text{Na}^+ + \\text{Cl}^-$ cho $2$ ion nên $i = 2$; $\\text{Na}_2\\text{SO}_4 \\rightarrow 2\\text{Na}^+ + \\text{SO}_4^{2-}$ cho $3$ ion nên $i = 3$.",
+    "active": true,
+    "exclusionReason": null,
+    "inputFields": [
+      {
+        "key": "i_ure",
+        "label": "Hệ số i urê",
+        "type": "integer",
+        "answer": 1
+      },
+      {
+        "key": "i_nacl",
+        "label": "Hệ số i NaCl",
+        "type": "integer",
+        "answer": 2
+      },
+      {
+        "key": "i_na2so4",
+        "label": "Hệ số i Na₂SO₄",
+        "type": "integer",
+        "answer": 3
+      }
+    ]
   }
 ]
