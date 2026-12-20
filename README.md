@@ -58,7 +58,7 @@ Bộ test hiện có **41 unit test** (`tests/*.test.mjs`) và **production smok
 
 ## Supabase
 
-- Migration nằm tại `supabase/migrations/` (`001_quiz_schema.sql`..`004_pldc_chapters_and_archive.sql`).
+- Migration nằm tại `supabase/migrations/` (`001_quiz_schema.sql` và `002_import_question_bank.sql`).
 - Hai bảng `public.questions` và `public.question_answer_keys` bật RLS, chặn hoàn toàn `anon` và `authenticated`; chỉ Next.js server dùng `SUPABASE_SERVICE_ROLE_KEY`.
 - `npm.cmd run sync:supabase` upsert bộ `ly-duoc` (140 câu) qua RPC `import_question_bank` và đối chiếu từng trường.
 - `supabase/seed-pldc-chat.sql` chứa seed SQL cho 320 câu `pldc-chat`.
