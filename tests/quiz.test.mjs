@@ -5,6 +5,7 @@ import { parseQuestions, createSeed, source } from '../scripts/import-questions.
 import { ABBR_RE, buildPldcHardBank, pldcHardOutputPath } from '../scripts/build-pldc-hard.mjs';
 import { buildLyDuocHardBank, lyDuocHardOutputPath } from '../scripts/build-ly-duoc-hard.mjs';
 import { buildModulYDuocBank, modulYDuocOutputPath } from '../scripts/build-modul-y-duoc.mjs';
+import { additions as pldcCoverageAdditions } from '../scripts/extra/pldc-coverage-additions.mjs';
 import { LY_DUOC_HARD_CHAPTERS, MODUL_Y_DUOC_CHAPTERS, PLDC_HARD_CHAPTERS } from '../lib/subjects.mjs';
 import { validateBank, sampleQuestions, publicQuestion, bankVersion, signAttempt, verifyAttempt, signBankVersion, verifyCachedAttempt, gradeQuestions, TOKEN_TTL } from '../lib/quiz-core.mjs';
 
@@ -245,4 +246,17 @@ test('curated PLDC chat seed has 320 valid questions with zero legal abbreviatio
     const exp = rawExp.replaceAll("''", "'");
     assert.equal(chatAbbrRe.test(exp), false, `Abbreviation found in ${id} explanation: ${exp}`);
   }
+});
+
+test('PLDC coverage additions cover chapters 4-6 and corruption prevention', () => {
+  assert.equal(pldcCoverageAdditions.length, 30);
+  assert.deepEqual(
+    Object.fromEntries(['chuong-4', 'chuong-5', 'chuong-6'].map((chapterId) => [
+      chapterId,
+      pldcCoverageAdditions.filter((question) => question.chapterId === chapterId).length,
+    ])),
+    { 'chuong-4': 5, 'chuong-5': 5, 'chuong-6': 20 },
+  );
+  assert.equal(pldcCoverageAdditions.filter((question) => question.chapterId === 'chuong-6' && question.sourceNumber >= 345).length, 6);
+  assert.ok(validateBank(pldcCoverageAdditions).every((question) => question.options.length === 4 && question.explanation));
 });

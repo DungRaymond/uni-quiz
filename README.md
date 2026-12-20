@@ -10,7 +10,7 @@ Next.js `16.4.6` (App Router) + React `19.3.1` + TypeScript `5.9`. CSS thuần, 
   - **Hóa vô cơ – Dược** (`hoa-vo-co`): **628 câu nguồn / 627 câu khả dụng** (loại trừ câu `#20`), gồm **462 câu trắc nghiệm A–D** + **165 câu tự luận điền kết quả** (số nguyên & số thập phân), chia **7 chương** (JSON tĩnh).
   - **Module Y Dược (YDCS1 – P1)** (`modul-y-duoc`): **420 câu** (6 chương, JSON tĩnh).
 - **Khối Đại cương:**
-  - **Pháp luật đại cương** (`pldc`): **320 câu** (6 chương, nguồn Supabase `data->>subject=eq.pldc&id=like.pldc-chat-*`), kèm sơ đồ tư duy OOP tại `/pldc/mindmap`.
+  - **Pháp luật đại cương** (`pldc`): **350 câu** (6 chương, nguồn Supabase `data->>subject=eq.pldc&id=like.pldc-chat-*`), kèm sơ đồ tư duy OOP tại `/pldc/mindmap`.
   - **Pháp luật đại cương · Nâng cao & Đánh đố** (`pldc-hard`): **600 câu** (5 chương × 120 câu, JSON tĩnh).
 
 ## Chạy local
@@ -54,15 +54,15 @@ npm.cmd run check:pldc-hard       # PLDC nâng cao (600 câu)
 python scripts/import-hoa-vo-co.py --check   # Hóa vô cơ (627/628 câu khả dụng)
 ```
 
-Bộ test hiện có **41 unit test** (`tests/*.test.mjs`) và **production smoke test** (`tests/smoke.mjs`, chạy với mock Supabase riêng `tests/supabase-mock.mjs` và kiểm tra toàn bộ công thức KaTeX lẫn rò rỉ client bundle).
+Bộ test hiện có **42 unit test** (`tests/*.test.mjs`) và **production smoke test** (`tests/smoke.mjs`, chạy với mock Supabase riêng `tests/supabase-mock.mjs` và kiểm tra toàn bộ công thức KaTeX lẫn rò rỉ client bundle).
 
 ## Supabase
 
 - Migration nằm tại `supabase/migrations/` (`001_quiz_schema.sql` và `002_import_question_bank.sql`).
 - Hai bảng `public.questions` và `public.question_answer_keys` bật RLS, chặn hoàn toàn `anon` và `authenticated`; chỉ Next.js server dùng `SUPABASE_SERVICE_ROLE_KEY`.
 - `npm.cmd run sync:supabase` upsert bộ `ly-duoc` (140 câu) qua RPC `import_question_bank` và đối chiếu từng trường.
-- `supabase/seed-pldc-chat.sql` chứa seed SQL cho 320 câu `pldc-chat`.
-- Trạng thái live hiện tại (`rjlcdoysrroxgyzqufno.supabase.co`): đã đồng bộ đủ **460 câu** (`140 ly-duoc` + `320 pldc-chat`), xác minh qua `npm.cmd run check:supabase`.
+- `supabase/seed-pldc-chat.sql` chứa seed SQL gốc cho 320 câu `pldc-chat`; chạy thêm `supabase/seed-pldc-chat-coverage.sql` để nạp 30 câu bổ sung về các khoảng trống chương 4–6 và phòng, chống tham nhũng.
+- Trạng thái live hiện tại (`rjlcdoysrroxgyzqufno.supabase.co`): đã đồng bộ đủ **490 câu** (`140 ly-duoc` + `350 pldc-chat`), xác minh qua `npm.cmd run check:supabase`.
 
 ## Deploy Vercel
 
