@@ -1,0 +1,282 @@
+[
+  {
+    "prompt": "Một phản ứng nhiệt hóa có $\\Delta H^\\circ = -20\\text{ kJ}$ và $\\Delta S^\\circ = -100\\text{ J/K}$. Tại nhiệt độ $T = 300\\text{ K}$, dấu của $\\Delta G^\\circ$ là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dương ($+10\\text{ kJ}$), phản ứng không tự phát theo chiều thuận."
+      },
+      {
+        "key": "B",
+        "text": "Âm ($-50\\text{ kJ}$), phản ứng tự phát mạnh."
+      },
+      {
+        "key": "C",
+        "text": "Bằng $0$, hệ ở trạng thái cân bằng."
+      },
+      {
+        "key": "D",
+        "text": "Dương ($+29\\,980\\text{ kJ}$) do quên đổi đơn vị."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Đổi $\\Delta S^\\circ = -0{,}100\\text{ kJ/K}$ trước khi tính: $\\Delta G^\\circ = -20 - 300 \\times (-0{,}100) = -20 + 30 = +10\\text{ kJ} > 0$, nên phản ứng không tự phát theo chiều thuận ở $300\\text{ K}$ (nhiệt độ ngưỡng là $200\\text{ K}$).",
+    "optionExplanations": {
+      "B": "$-50\\text{ kJ}$ là kết quả sai dấu khi trừ nhầm thành $-20 - 30$.",
+      "C": "Trạng thái cân bằng chỉ đạt ở $T = \\Delta H/\\Delta S = 20\\,000/100 = 200\\text{ K}$, không phải $300\\text{ K}$.",
+      "D": "Lẫn đơn vị kJ và J tạo con số phi lý $+29\\,980$; phải đổi đồng nhất hai đại lượng trước khi cộng trừ."
+    }
+  },
+  {
+    "prompt": "Trong quá trình đẳng tích ($\\Delta V = 0$), một bình kín cứng chứa khí lý tưởng được truyền nhiệt lượng $Q = +500\\text{ J}$. Độ biến thiên nội năng $\\Delta U$ và công $W$ lần lượt là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\Delta U = +500\\text{ J}$ và $W = 0\\text{ J}$."
+      },
+      {
+        "key": "B",
+        "text": "$\\Delta U = 0\\text{ J}$ và $W = -500\\text{ J}$."
+      },
+      {
+        "key": "C",
+        "text": "$\\Delta U = +250\\text{ J}$ và $W = +250\\text{ J}$."
+      },
+      {
+        "key": "D",
+        "text": "$\\Delta U = -500\\text{ J}$ và $W = 0\\text{ J}$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Quá trình đẳng tích có thể tích không đổi ($dV = 0$) nên công cơ học $W = -\\int P dV = 0$. Theo nguyên lý I, $\\Delta U = Q + W = +500\\text{ J}$, toàn bộ nhiệt truyền vào dùng để tăng nội năng của khí.",
+    "optionExplanations": {
+      "B": "$\\Delta U = 0$ chỉ xảy ra trong quá trình đẳng nhiệt của khí lý tưởng, không phải đẳng tích.",
+      "C": "Vì vách bình cứng không dịch chuyển nên khí không thực hiện hay nhận công thể tích.",
+      "D": "Dấu âm của $\\Delta U$ mâu thuẫn với việc hệ hấp thụ nhiệt lượng dương ($+500\\text{ J}$)."
+    }
+  },
+  {
+    "prompt": "Xét phản ứng có $\\Delta H = +100\\text{ kJ}$ và $\\Delta S = +200\\text{ J/K}$. Nhiệt độ tối thiểu để phản ứng bắt đầu tự phát theo chiều thuận (giả sử $\\Delta H, \\Delta S$ không đổi theo $T$) là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Trên $500\\text{ K}$ (khoảng $227^\\circ\\text{C}$)."
+      },
+      {
+        "key": "B",
+        "text": "Trên $0{,}5\\text{ K}$."
+      },
+      {
+        "key": "C",
+        "text": "Dưới $500\\text{ K}$."
+      },
+      {
+        "key": "D",
+        "text": "Trên $500^\\circ\\text{C}$ ($773\\text{ K}$)."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Điều kiện tự phát $\\Delta G = \\Delta H - T\\Delta S < 0 \\Leftrightarrow T > \\Delta H / \\Delta S = 100\\,000 / 200 = 500\\text{ K}$. Quy đổi ra Celsius là $500 - 273 = 227^\\circ\\text{C}$.",
+    "optionExplanations": {
+      "B": "$0{,}5\\text{ K}$ là do quên đổi $100\\text{ kJ}$ sang $100\\,000\\text{ J}$ trước khi chia cho $200\\text{ J/K}$.",
+      "C": "Dưới $500\\text{ K}$, số hạng enthalpy dương chiếm ưu thế làm $\\Delta G > 0$, phản ứng không tự phát.",
+      "D": "Đơn vị của thương số $\\Delta H / \\Delta S$ luôn là Kelvin, không phải độ Celsius."
+    }
+  },
+  {
+    "prompt": "Nhiệt dung mol đẳng áp $C_p$ của khí lý tưởng luôn lớn hơn nhiệt dung mol đẳng tích $C_V$ một lượng bằng $R$ ($C_p - C_V = R$) vì:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Khi nung nóng đẳng áp, ngoài nhiệt lượng dùng tăng nội năng (như đẳng tích), hệ còn cần thêm nhiệt để sinh công giãn nở $P\\Delta V = R\\Delta T$."
+      },
+      {
+        "key": "B",
+        "text": "Khi nung nóng đẳng tích, khí tự sinh thêm công cơ học."
+      },
+      {
+        "key": "C",
+        "text": "Nội năng của khí lý tưởng phụ thuộc hoàn toàn vào áp suất."
+      },
+      {
+        "key": "D",
+        "text": "Hằng số $R$ chỉ có ý nghĩa với chất rắn."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Với $1\\text{ mol}$ khí lý tưởng ở đẳng áp: $\\delta Q_p = dU + PdV = C_V dT + R dT = (C_V + R)dT$, nên $C_p = C_V + R$. Phần nhiệt dư $R$ chuyển trực tiếp thành công giãn nở đẩy môi trường.",
+    "optionExplanations": {
+      "B": "Trong bình kín đẳng tích, thể tích không đổi nên khí không thể sinh công giãn nở.",
+      "C": "Nội năng khí lý tưởng chỉ phụ thuộc nhiệt độ tuyệt đối $T$ (theo định luật Joule).",
+      "D": "Hệ thức Mayer $C_p - C_V = R$ là tính chất đặc trưng của khí lý tưởng chứ không riêng chất rắn."
+    }
+  },
+  {
+    "prompt": "Vì sao độ tan của khí $\\text{O}_2$ trong nước (như trong máu hay dung dịch tiêm) giảm đi khi nhiệt độ tăng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quá trình hòa tan khí trong nước tỏa nhiệt ($\\Delta H < 0$) và làm giảm entropy ($\\Delta S < 0$), nên tăng $T$ làm $\\Delta G = \\Delta H - T\\Delta S$ tăng dần lên dương."
+      },
+      {
+        "key": "B",
+        "text": "Tăng nhiệt độ làm tăng lực liên kết hydro giữa $\\text{O}_2$ và nước."
+      },
+      {
+        "key": "C",
+        "text": "Khí $\\text{O}_2$ bị phân hủy thành nguyên tử khi đun đến $40^\\circ\\text{C}$."
+      },
+      {
+        "key": "D",
+        "text": "Áp suất khí quyển luôn bằng $0$ ở nhiệt độ cao."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Đưa phân tử khí tự do vào trong lỏng giam giữ làm giảm mạnh mức độ hỗn loạn ($\\Delta S < 0$). Theo Le Chatelier và phương trình Gibbs, tăng $T$ thúc đẩy chiều thu nhiệt ngược lại (thoát khí khỏi dung dịch).",
+    "optionExplanations": {
+      "B": "Phân tử $\\text{O}_2$ không phân cực và không tạo liên kết hydro với nước.",
+      "C": "Liên kết đôi trong $\\text{O}_2$ rất bền (cần hàng nghìn độ C mới phân ly đáng kể), không phân hủy ở $40^\\circ\\text{C}$.",
+      "D": "Độ tan giảm được quan sát ngay cả khi giữ nguyên áp suất khí quyển $1\\text{ atm}$."
+    }
+  },
+  {
+    "prompt": "Hai quá trình đều đưa khí lý tưởng từ trạng thái $1$ đến trạng thái $2$, trong đó quá trình (I) diễn ra thuận nghịch còn quá trình (II) diễn ra bất thuận nghịch. So sánh biến thiên entropy $\\Delta S$ của hệ:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\Delta S_{\\text{I}} = \\Delta S_{\\text{II}}$ vì entropy là hàm trạng thái."
+      },
+      {
+        "key": "B",
+        "text": "$\\Delta S_{\\text{I}} > \\Delta S_{\\text{II}}$ vì quá trình thuận nghịch luôn sinh nhiều nhiệt."
+      },
+      {
+        "key": "C",
+        "text": "$\\Delta S_{\\text{II}} > \\Delta S_{\\text{I}}$ do ma sát trong hệ."
+      },
+      {
+        "key": "D",
+        "text": "Không so sánh được vì $\\Delta S$ là hàm quá trình."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Entropy $S$ là hàm trạng thái nên $\\Delta S_{\\text{hệ}}$ chỉ phụ thuộc trạng thái đầu và cuối, hoàn toàn bằng nhau ở cả hai quá trình. Sự khác biệt chỉ nằm ở $\\Delta S_{\\text{vũ trụ}} = \\Delta S_{\\text{hệ}} + \\Delta S_{\\text{môi trường}}$ (lớn hơn $0$ ở quá trình bất thuận nghịch).",
+    "optionExplanations": {
+      "B": "Tỉ số $q/T$ thuận nghịch lớn hơn $q_{\\text{btn}}/T$, nhưng chính $\\Delta S_{\\text{hệ}}$ vẫn bằng nhau ở hai đường đi.",
+      "C": "Ma sát làm tăng $\\Delta S_{\\text{vũ trụ}}$ chứ không thay đổi hiệu $S_2 - S_1$ của riêng hệ khí.",
+      "D": "Entropy là hàm trạng thái giống nội năng $U$, không phải hàm quá trình như nhiệt $q$ hay công $w$."
+    }
+  },
+  {
+    "prompt": "Công cực đại mà một máy nhiệt lý tưởng (Carnot) thu nhiệt từ nguồn nóng $600\\text{ K}$ và thải nhiệt ra nguồn lạnh $300\\text{ K}$ có thể sinh ra khi nhận $1\\,000\\text{ J}$ nhiệt là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$500\\text{ J}$ (hiệu suất $50\\%$)."
+      },
+      {
+        "key": "B",
+        "text": "$1\\,000\\text{ J}$ (hiệu suất $100\\%$)."
+      },
+      {
+        "key": "C",
+        "text": "$250\\text{ J}$ (hiệu suất $25\\%$)."
+      },
+      {
+        "key": "D",
+        "text": "$2\\,000\\text{ J}$ (hiệu suất $200\\%$)."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Hiệu suất cực đại Carnot là $\\eta = 1 - \\frac{T_{\\text{lạnh}}}{T_{\\text{nóng}}} = 1 - \\frac{300}{600} = 0{,}50$. Công tối đa thu được bằng $W = \\eta \\cdot Q_1 = 0{,}50 \\times 1\\,000 = 500\\text{ J}$.",
+    "optionExplanations": {
+      "B": "Nguyên lý II nhiệt động học nghiêm cấm động cơ nhiệt đạt hiệu suất $100\\%$ chuyển toàn bộ nhiệt thành công.",
+      "C": "$250\\text{ J}$ ứng với hiệu suất $25\\%$, chỉ đúng khi $T_{\\text{lạnh}}/T_{\\text{nóng}} = 0{,}75$.",
+      "D": "Hiệu suất của mọi máy nhiệt luôn nhỏ hơn $100\\%$ vì năng lượng phải được bảo toàn."
+    }
+  },
+  {
+    "prompt": "Trong định luật bảo toàn năng lượng sinh học, hệ số hô hấp ($RQ = V_{\\text{CO}_2}/V_{\\text{O}_2}$) khi tế bào oxy hóa hoàn toàn phân tử glucose ($\\text{C}_6\\text{H}_{12}\\text{O}_6 + 6\\text{O}_2 \\to 6\\text{CO}_2 + 6\\text{H}_2\\text{O}$) bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$1{,}0$ (bằng đúng $6/6$)."
+      },
+      {
+        "key": "B",
+        "text": "$0{,}7$ (như khi oxy hóa lipid)."
+      },
+      {
+        "key": "C",
+        "text": "$0{,}8$ (như khi oxy hóa protein)."
+      },
+      {
+        "key": "D",
+        "text": "$2{,}0$ (vì sinh gấp đôi $\\text{CO}_2$)."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Phương trình oxy hóa hoàn toàn $1\\text{ mol}$ glucose tiêu thụ $6\\text{ mol O}_2$ và giải phóng đúng $6\\text{ mol CO}_2$, nên $RQ = 6/6 = 1{,}0$. Chỉ số này cao hơn lipid ($0{,}7$) vì phân tử đường vốn giàu oxy hơn.",
+    "optionExplanations": {
+      "B": "$0{,}7$ là hệ số hô hấp điển hình của chất béo (acid béo nghèo oxy nên cần nhiều $\\text{O}_2$ hơn).",
+      "C": "$0{,}8$ là hệ số hô hấp trung bình khi cơ thể oxy hóa hỗn hợp protein.",
+      "D": "Tổng số mol $\\text{CO}_2$ và $\\text{O}_2$ bằng nhau nên thương số không thể bằng $2{,}0$."
+    }
+  },
+  {
+    "prompt": "Mối liên hệ nhiệt động giữa biến thiên năng lượng tự do chuẩn $\\Delta G^\\circ$ và hằng số cân bằng $K$ cho thấy nếu một phản ứng có $\\Delta G^\\circ > 0$ thì:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$K < 1$ (ở trạng thái cân bằng, nồng độ chất đầu chiếm ưu thế hơn sản phẩm)."
+      },
+      {
+        "key": "B",
+        "text": "$K > 1$ (phản ứng gần như chuyển hóa hết sang sản phẩm)."
+      },
+      {
+        "key": "C",
+        "text": "$K = 0$ (phản ứng bị cấm tuyệt đối về mọi mặt)."
+      },
+      {
+        "key": "D",
+        "text": "$K$ âm ($K < 0$)."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Từ $\\Delta G^\\circ = -RT\\ln K$, khi $\\Delta G^\\circ > 0$ thì $\\ln K < 0$, suy ra $0 < K < 1$. Lưu ý phản ứng vẫn xảy ra được một phần nhỏ (hay dịch chuyển nếu lấy bớt sản phẩm) chứ không bị cấm với $K = 0$.",
+    "optionExplanations": {
+      "B": "$K > 1$ đòi hỏi $\\ln K > 0$, tức $\\Delta G^\\circ < 0$ (thuận lợi theo chiều thuận).",
+      "C": "Không có phản ứng hóa học thuận nghịch ở nhiệt độ hữu hạn nào có $K$ đúng bằng $0$ ($\\Delta G^\\circ$ phải tiến tới $+\\infty$).",
+      "D": "Hằng số cân bằng $K = e^{-\\Delta G^\\circ/(RT)}$ là hàm mũ nên luôn luôn dương ($K > 0$)."
+    }
+  },
+  {
+    "prompt": "Khi cơ thể người ở trạng thái cân bằng nhiệt trong môi trường nóng $40^\\circ\\text{C}$ (cao hơn thân nhiệt $37^\\circ\\text{C}$), cơ chế thải nhiệt vật lý duy nhất còn hoạt động hiệu quả để làm mát cơ thể là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bay hơi mồ hôi (thu nhiệt hóa hơi khoảng $2{,}4\\text{ kJ}$ cho mỗi gam nước bay hơi)."
+      },
+      {
+        "key": "B",
+        "text": "Truyền dẫn nhiệt trực tiếp qua da sang không khí nóng."
+      },
+      {
+        "key": "C",
+        "text": "Bức xạ nhiệt ròng từ da ra môi trường nóng $40^\\circ\\text{C}$."
+      },
+      {
+        "key": "D",
+        "text": "Đối lưu không khí nóng thổi qua da."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Khi nhiệt độ môi trường cao hơn nhiệt độ da, dẫn nhiệt, đối lưu và bức xạ đều đảo chiều truyền nhiệt VÀO cơ thể. Chỉ sự bay hơi nước (mồ hôi) mới thu nhiệt ẩn hóa hơi lớn để tiếp tục thải nhiệt làm mát.",
+    "optionExplanations": {
+      "B": "Theo nguyên lý II nhiệt động, nhiệt không tự truyền từ da $37^\\circ\\text{C}$ sang không khí nóng hơn $40^\\circ\\text{C}$.",
+      "C": "Bức xạ nhiệt ròng đi từ vật có nhiệt độ cao hơn ($40^\\circ\\text{C}$) tới vật lạnh hơn ($37^\\circ\\text{C}$).",
+      "D": "Đối lưu gió nóng $40^\\circ\\text{C}$ thực chất làm cơ thể nhận thêm nhiệt thay vì mất nhiệt."
+    }
+  }
+]

@@ -1,0 +1,142 @@
+[
+  {
+    "prompt": "Trong điện di thuốc (iontophoresis) bằng dòng một chiều, một thuốc mang điện tích dương được đưa qua da. Điện cực chứa thuốc phải được nối với:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cực dương của nguồn."
+      },
+      {
+        "key": "B",
+        "text": "Cực âm của nguồn."
+      },
+      {
+        "key": "C",
+        "text": "Cực nào cũng được vì dòng điện đổi chiều."
+      },
+      {
+        "key": "D",
+        "text": "Chỉ nối với đất, không nối nguồn."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Ion dương bị cực dương đẩy và bị cực âm hút. Đặt thuốc ở điện cực nối cực dương sẽ đẩy ion thuốc xuyên qua da về phía điện cực âm.",
+    "optionExplanations": {
+      "B": "Đặt ở cực âm thì thuốc dương bị hút ngược về điện cực chứa thuốc.",
+      "C": "Dòng một chiều không đổi chiều nên chiều của điện cực là quan trọng.",
+      "D": "Không nối nguồn thì không có điện trường để đẩy ion qua da."
+    }
+  },
+  {
+    "prompt": "Trong MRI, tần số Larmor của proton $f = \\gamma B_0$. Khi chuyển từ máy $1{,}5\\text{ T}$ sang máy $3{,}0\\text{ T}$, tần số cộng hưởng của proton:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tăng gấp đôi."
+      },
+      {
+        "key": "B",
+        "text": "Giảm một nửa."
+      },
+      {
+        "key": "C",
+        "text": "Không đổi."
+      },
+      {
+        "key": "D",
+        "text": "Tăng gấp bốn."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "$f$ tỉ lệ thuận với $B_0$ nên $B_0$ tăng gấp đôi thì $f$ tăng gấp đôi (từ khoảng $64\\text{ MHz}$ lên khoảng $128\\text{ MHz}$).",
+    "optionExplanations": {
+      "B": "Giảm một nửa sẽ trái với quan hệ tỉ lệ thuận giữa $f$ và $B_0$.",
+      "C": "Hệ số $\\gamma$ không đổi nên $f$ phải đổi theo $B_0$.",
+      "D": "Tăng gấp bốn là do nhầm với quan hệ bậc hai."
+    }
+  },
+  {
+    "prompt": "Màng tế bào có điện dung $1\\,\\mu\\text{F/cm}^2$ và hiệu điện thế màng $70\\text{ mV}$. Điện tích tích trên mỗi $\\text{cm}^2$ màng là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$70\\text{ nC}$."
+      },
+      {
+        "key": "B",
+        "text": "$70\\,\\mu\\text{C}$."
+      },
+      {
+        "key": "C",
+        "text": "$0{,}7\\text{ nC}$."
+      },
+      {
+        "key": "D",
+        "text": "$7\\text{ pC}$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "$Q = CV = 1\\times10^{-6}\\text{ F} \\times 0{,}070\\text{ V} = 7{,}0\\times10^{-8}\\text{ C} = 70\\text{ nC}$ trên mỗi $\\text{cm}^2$.",
+    "optionExplanations": {
+      "B": "70 μC là do nhân sai thừa số $10^3$.",
+      "C": "0,7 nC là do chia $V$ cho 100 khi đổi đơn vị mV.",
+      "D": "7 pC bé hơn kết quả đúng $10^4$ lần."
+    }
+  },
+  {
+    "prompt": "Dùng $E_K = 61{,}5\\log([K^+]_o/[K^+]_i)$ (mV, ở $37\\,^\\circ\\text{C}$) với $[K^+]_o = 5\\text{ mM}$ và $[K^+]_i = 150\\text{ mM}$. Thế cân bằng của $K^+$ xấp xỉ:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$-91\\text{ mV}$."
+      },
+      {
+        "key": "B",
+        "text": "$+91\\text{ mV}$."
+      },
+      {
+        "key": "C",
+        "text": "$-61\\text{ mV}$."
+      },
+      {
+        "key": "D",
+        "text": "$-30\\text{ mV}$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "$E_K = 61{,}5\\log(5/150) = 61{,}5 \\times (-1{,}477) \\approx -91\\text{ mV}$. Dấu âm vì nồng độ $K^+$ trong tế bào lớn hơn ngoài tế bào.",
+    "optionExplanations": {
+      "B": "Dấu dương chỉ xuất hiện nếu nồng độ ngoài bào lớn hơn nồng độ nội bào.",
+      "C": "−61 mV ứng với $\\log = -1$, tức tỉ số nồng độ $1/10$ chứ không phải $1/30$.",
+      "D": "−30 mV ứng với tỉ số nồng độ chỉ khoảng $1/3$."
+    }
+  },
+  {
+    "prompt": "Một dây dẫn có điện trở $R = \\rho\\,l/S$. Nếu chiều dài và đường kính dây đều tăng gấp đôi (cùng vật liệu) thì điện trở:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Giảm còn một nửa."
+      },
+      {
+        "key": "B",
+        "text": "Tăng gấp đôi."
+      },
+      {
+        "key": "C",
+        "text": "Không đổi."
+      },
+      {
+        "key": "D",
+        "text": "Giảm còn một phần tư."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Chiều dài gấp đôi làm tử tăng 2, đường kính gấp đôi làm tiết diện $S \\propto d^2$ tăng 4 nên $R$ đổi theo hệ số $2/4 = 1/2$.",
+    "optionExplanations": {
+      "B": "Tăng gấp đôi chỉ đúng nếu tiết diện không đổi.",
+      "C": "Không đổi chỉ đúng nếu tiết diện tăng cùng hệ số 2 như chiều dài.",
+      "D": "Giảm còn một phần tư chỉ đúng nếu chiều dài không đổi."
+    }
+  }
+]

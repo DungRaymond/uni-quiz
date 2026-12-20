@@ -1,0 +1,282 @@
+[
+  {
+    "prompt": "Một ống tiêm nối kim có sức cản thủy lực $R = 8\\eta L / (\\pi r^4)$. Nếu thay bằng kim cùng chiều dài nhưng bán kính trong tăng gấp đôi thì lực cần thiết để giữ nguyên lưu lượng tiêm thay đổi thế nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Giảm đi $16$ lần vì chênh áp $\\Delta P = Q \\cdot R$ tỉ lệ với $1/r^4$."
+      },
+      {
+        "key": "B",
+        "text": "Giảm đi $2$ lần vì đường kính tăng gấp đôi."
+      },
+      {
+        "key": "C",
+        "text": "Giảm đi $4$ lần vì tiết diện tăng $4$ lần."
+      },
+      {
+        "key": "D",
+        "text": "Không đổi vì lưu lượng tiêm giữ nguyên."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo định luật Poiseuille, $\\Delta P = Q \\cdot \\frac{8\\eta L}{\\pi r^4}$. Khi $Q, \\eta, L$ giữ nguyên và $r$ tăng $2$ lần, chênh áp cần tạo giảm $2^4 = 16$ lần, nhờ đó lực đẩy piston giảm mạnh.",
+    "optionExplanations": {
+      "B": "Tỉ lệ $1/r$ bỏ qua lũy thừa bậc bốn đặc trưng cho sức cản thủy lực của dòng chảy tầng trong ống trụ.",
+      "C": "Tỉ lệ $1/r^2$ chỉ phản ánh thay đổi diện tích tiết diện mà không tính gradient vận tốc giữa các lớp chất lỏng.",
+      "D": "Dù lưu lượng giữ nguyên nhưng kim rộng hơn làm giảm mạnh ma sát nhớt giữa các lớp dịch."
+    }
+  },
+  {
+    "prompt": "Độ chênh áp suất $\\Delta p = 2\\sigma / r$ bên trong một phế nang bán kính $r$ không có surfactant sẽ thay đổi thế nào khi phế nang thu nhỏ bán kính còn $1/3$ ở thì thở ra?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tăng gấp $3$ lần, gây xu hướng đẩy khí sang phế nang lớn hơn và xẹp phế nang."
+      },
+      {
+        "key": "B",
+        "text": "Giảm còn $1/3$ vì phế nang chứa ít khí hơn."
+      },
+      {
+        "key": "C",
+        "text": "Tăng gấp $9$ lần do diện tích giảm $9$ lần."
+      },
+      {
+        "key": "D",
+        "text": "Không đổi vì sức căng bề mặt $\\sigma$ giữ nguyên."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo định luật Laplace cho mặt cầu đơn $\\Delta p = 2\\sigma / r$, khi $\\sigma$ không đổi và $r$ giảm còn $r/3$ thì $\\Delta p$ tăng lên $3$ lần. Surfactant phổi khắc phục điều này bằng cách giảm mạnh $\\sigma$ khi phế nang co nhỏ.",
+    "optionExplanations": {
+      "B": "Áp suất phụ tỉ lệ nghịch với bán kính nên khi bán kính nhỏ đi, áp suất co kéo lại tăng lên.",
+      "C": "Công thức Laplace tỉ lệ với $1/r$ (bậc một) chứ không phải $1/r^2$ (bậc hai).",
+      "D": "Dù $\\sigma$ không đổi nhưng bán kính $r$ xuất hiện ở mẫu số nên $\\Delta p$ bắt buộc biến đổi."
+    }
+  },
+  {
+    "prompt": "Một giọt nước dâng cao $h = 2\\text{ cm}$ trong mao quản thủy tinh bán kính $r$. Nếu dùng mao quản cùng chất liệu nhưng bán kính nhỏ còn một nửa ($r/2$), độ cao cột nước $h$ theo định luật Jurin sẽ là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$4\\text{ cm}$ (tăng gấp đôi)."
+      },
+      {
+        "key": "B",
+        "text": "$1\\text{ cm}$ (giảm một nửa)."
+      },
+      {
+        "key": "C",
+        "text": "$8\\text{ cm}$ (tăng gấp bốn)."
+      },
+      {
+        "key": "D",
+        "text": "$2\\text{ cm}$ (không đổi)."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo định luật Jurin, $h = \\frac{2\\sigma\\cos\\theta}{\\rho g r}$. Độ cao dâng mao quản tỉ lệ nghịch với bán kính ống $r$, nên khi $r$ giảm một nửa thì $h$ tăng gấp đôi từ $2\\text{ cm}$ lên $4\\text{ cm}$.",
+    "optionExplanations": {
+      "B": "Giảm còn $1\\text{ cm}$ nhầm sang quan hệ tỉ lệ thuận giữa độ cao dâng và bán kính.",
+      "C": "Tăng gấp bốn chỉ xảy ra nếu độ cao tỉ lệ với $1/r^2$, không đúng với công thức Jurin.",
+      "D": "Chỉ khi không thay đổi bán kính và tính chất chất lỏng thì độ cao dâng mới giữ nguyên."
+    }
+  },
+  {
+    "prompt": "Nhũ tương có khối lượng riêng giọt dầu $\\rho_p < \\rho_m$ (pha nước liên tục). Theo định luật Stokes $v = \\frac{2r^2(\\rho_p - \\rho_m)g}{9\\eta}$, dấu âm của vận tốc lắng $v$ có ý nghĩa vật lý gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Các giọt dầu nổi lên trên tạo hiện tượng tách kem (creaming) thay vì lắng xuống đáy."
+      },
+      {
+        "key": "B",
+        "text": "Hỗn dịch trở nên vĩnh cửu không bao giờ tách lớp."
+      },
+      {
+        "key": "C",
+        "text": "Các giọt dầu bị nén vỡ thành dung dịch thật."
+      },
+      {
+        "key": "D",
+        "text": "Trọng lực bị đảo chiều tại mặt thoáng chất lỏng."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Khi $\\rho_p < \\rho_m$, lực đẩy Archimedes lớn hơn trọng lực làm hiệu $(\\rho_p - \\rho_m) < 0$; giọt dầu chuyển động ngược lên bề mặt tạo lớp váng kem (creaming), đặc trưng cho nhũ tương D/N kém bền.",
+    "optionExplanations": {
+      "B": "Tốc độ khác $0$ (dù âm) vẫn cho thấy hệ không bền về động học và vẫn tách pha theo hướng nổi lên.",
+      "C": "Hiện tượng chuyển động nhiệt cơ học theo Stokes không làm giọt dầu hòa tan thành dung dịch thật.",
+      "D": "Trọng lực luôn hướng xuống dưới; dấu âm phản ánh lực đẩy Archimedes lớn hơn trọng lượng giọt."
+    }
+  },
+  {
+    "prompt": "Nước chảy ổn định qua ống nằm ngang từ vùng rộng $A_1 = 4\\text{ cm}^2$ ($v_1 = 0{,}5\\text{ m/s}$) sang chỗ hẹp $A_2 = 1\\text{ cm}^2$. Độ giảm áp suất tĩnh $p_1 - p_2$ ($\\rho = 1\\,000\\text{ kg/m}^3$) bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$1\\,875\\text{ Pa}$."
+      },
+      {
+        "key": "B",
+        "text": "$125\\text{ Pa}$."
+      },
+      {
+        "key": "C",
+        "text": "$3\\,750\\text{ Pa}$."
+      },
+      {
+        "key": "D",
+        "text": "$1\\,000\\text{ Pa}$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo phương trình liên tục, $v_2 = v_1(A_1/A_2) = 0{,}5 \\times 4 = 2{,}0\\text{ m/s}$. Áp dụng Bernoulli: $p_1 - p_2 = \\tfrac{1}{2}\\rho(v_2^2 - v_1^2) = 500 \\times (4{,}0 - 0{,}25) = 500 \\times 3{,}75 = 1\\,875\\text{ Pa}$.",
+    "optionExplanations": {
+      "B": "$125\\text{ Pa}$ chỉ là động năng đơn vị thể tích tại đoạn rộng ($\\tfrac{1}{2}\\rho v_1^2$), chưa trừ khỏi đoạn hẹp.",
+      "C": "$3\\,750\\text{ Pa}$ bị gấp đôi kết quả đúng do quên thừa số $\\tfrac{1}{2}$ trong biểu thức động năng Bernoulli.",
+      "D": "$1\\,000\\text{ Pa}$ là phép tính nhầm lấy hiệu vận tốc thẳng mà không bình phương $v_2^2 - v_1^2$."
+    }
+  },
+  {
+    "prompt": "Trên thành một động mạch bị xơ vữa hẹp cục bộ, áp suất tĩnh thành mạch tại điểm hẹp nhất bị giảm thấp theo hiệu ứng Venturi (Bernoulli). Nguy cơ huyết động nào có thể xảy ra?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vận tốc dòng máu tăng vọt tạo ứng suất cắt lớn làm tổn thương mảng xơ vữa và dễ gây xoáy tạo cục máu đông."
+      },
+      {
+        "key": "B",
+        "text": "Vận tốc dòng máu giảm về $0$ khiến mạch không còn lưu lượng."
+      },
+      {
+        "key": "C",
+        "text": "Áp suất tĩnh tăng vô cực làm động mạch luôn giãn phình ngay tại chỗ hẹp."
+      },
+      {
+        "key": "D",
+        "text": "Độ nhớt máu tự giảm xuống bằng không khi đi qua chỗ hẹp."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Chỗ hẹp làm $v$ tăng mạnh và kéo số Reynolds tăng vượt ngưỡng gây dòng rối kèm ứng suất cắt cao trên mảng xơ vữa, dễ gây nứt vỡ mảng và kích hoạt tạo huyết khối gây tắc mạch cấp.",
+    "optionExplanations": {
+      "B": "Theo phương trình liên tục, thu hẹp tiết diện làm vận tốc tăng lên chứ không giảm về $0$.",
+      "C": "Tại chỗ hẹp nhất áp suất tĩnh giảm xuống chứ không tăng vọt; hiện tượng giãn chỉ gặp sau chỗ hẹp do mất ổn định dòng.",
+      "D": "Tăng vận tốc không làm độ nhớt của máu (thực tế là chất lỏng phi Newton giảm nhẹ độ nhớt) bằng $0$."
+    }
+  },
+  {
+    "prompt": "Đơn vị của hệ số độ nhớt động lực $\\eta$ trong hệ SI tương đương với biểu thức nào sau đây?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\text{Pa}\\cdot\\text{s}$ (hoặc $\\text{kg/(m}\\cdot\\text{s)}$, bằng $10\\text{ Poise}$)."
+      },
+      {
+        "key": "B",
+        "text": "$\\text{N/m}$ (Newton trên mét)."
+      },
+      {
+        "key": "C",
+        "text": "$\\text{m}^2/\\text{s}$ (mét vuông trên giây)."
+      },
+      {
+        "key": "D",
+        "text": "$\\text{Pa/s}$ (Pascal trên giây)."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Từ $\\tau = \\eta \\frac{dv}{dx}$, suy ra thứ nguyên $\\eta$ bằng (ứng suất Pa) chia cho (tốc độ cắt $\\text{s}^{-1}$), cho đơn vị $\\text{Pa}\\cdot\\text{s} = \\text{N}\\cdot\\text{s/m}^2 = \\text{kg/(m}\\cdot\\text{s)}$, gấp $10$ lần đơn vị cũ Poise.",
+    "optionExplanations": {
+      "B": "$\\text{N/m}$ là đơn vị của sức căng bề mặt $\\sigma$ hoặc độ cứng lò xo, không phải độ nhớt.",
+      "C": "$\\text{m}^2/\\text{s}$ là đơn vị của độ nhớt động học $\\nu = \\eta / \\rho$, khác độ nhớt động lực $\\eta$.",
+      "D": "$\\text{Pa/s}$ là tốc độ biến thiên áp suất theo thời gian, nhầm giữa nhân và chia $\\text{s}$."
+    }
+  },
+  {
+    "prompt": "Máu người là chất lỏng phi Newton giả dẻo (shear-thinning) khi chảy trong vi mạch. Khi tốc độ cắt (vận tốc trượt giữa các lớp máu) tăng cao, độ nhớt biểu kiến của máu sẽ:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Giảm xuống do các chuỗi hồng cầu (rouleaux) bị phá vỡ và định hướng song song theo chiều dòng chảy."
+      },
+      {
+        "key": "B",
+        "text": "Tăng vọt lên gấp hàng trăm lần làm máu đông cứng."
+      },
+      {
+        "key": "C",
+        "text": "Không đổi ở mọi tốc độ cắt vì máu chứa nước."
+      },
+      {
+        "key": "D",
+        "text": "Đạt giá trị âm khiến máu tự chảy ngược về tim."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Ở tốc độ chảy thấp, hồng cầu có xu hướng xếp chồng thành chuỗi làm tăng độ nhớt; khi tốc độ cắt tăng cao, lực thủy động tách rời và sắp xếp các hồng cầu thẳng hàng nên độ nhớt biểu kiến giảm xuống.",
+    "optionExplanations": {
+      "B": "Hiện tượng tăng độ nhớt khi khuấy mạnh là đặc trưng của chất lỏng giãn nở (dilatant), ngược với máu.",
+      "C": "Độ nhớt không đổi chỉ áp dụng cho chất lỏng Newton như huyết tương tinh khiết, không đúng với máu toàn phần.",
+      "D": "Độ nhớt biểu kiến luôn là đại lượng dương phản ánh lực nội ma sát cản trở chuyển động."
+    }
+  },
+  {
+    "prompt": "Khi dùng nhiệt kế y khoa hoặc bầu áp kế chất lỏng, lực đẩy Archimedes tác dụng lên một vật thể nhúng chìm hoàn toàn trong dung dịch phụ thuộc trực tiếp vào:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Khối lượng riêng chất lỏng, gia tốc trọng trường và thể tích phần chất lỏng bị vật chiếm chỗ ($\\rho_l g V$)."
+      },
+      {
+        "key": "B",
+        "text": "Khối lượng riêng của bản thân vật chìm."
+      },
+      {
+        "key": "C",
+        "text": "Độ cứng bề mặt và màu sắc của vật."
+      },
+      {
+        "key": "D",
+        "text": "Hình dạng dẹt hay tròn của vật khi thể tích không đổi."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo nguyên lý Archimedes, $F_A = \\rho_{\\text{lỏng}} g V_{\\text{chiếm chỗ}}$. Hai vật cùng thể tích nhúng chìm hoàn toàn trong cùng chất lỏng luôn chịu lực đẩy Archimedes hoàn toàn bằng nhau bất kể khối lượng riêng hay hình dạng.",
+    "optionExplanations": {
+      "B": "Khối lượng riêng của vật quyết định trọng lượng $P$ của nó chứ không quyết định lực đẩy $F_A$ của chất lỏng.",
+      "C": "Màu sắc và độ cứng bề mặt không xuất hiện trong công thức lực đẩy thủy tĩnh.",
+      "D": "Hai vật cùng thể tích bị chất lỏng đẩy lên với lực như nhau dù hình khối khác nhau."
+    }
+  },
+  {
+    "prompt": "Một ống truyền dịch đặt nối bình kín chứa khí phía trên mặt thoáng dịch. Khi chảy bớt dịch mà chưa có lỗ thông khí bù vào bình, tốc độ truyền dịch giảm dần rồi ngừng hẳn vì:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Thể tích khí trên mặt thoáng tăng làm áp suất khí trong bình giảm theo định luật Boyle, khiến áp suất tổng tại đầu kim không còn thắng áp suất tĩnh mạch."
+      },
+      {
+        "key": "B",
+        "text": "Khối lượng riêng của dịch truyền tăng gấp đôi khi cạn."
+      },
+      {
+        "key": "C",
+        "text": "Bầu nhỏ giọt tự hút ngược khí từ tĩnh mạch vào bình."
+      },
+      {
+        "key": "D",
+        "text": "Độ nhớt dịch tăng đột ngột lên vô cực khi còn nửa bình."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Khi không khí bên ngoài không vào được bình cứng, phần khí phía trên giãn nở làm áp suất $P_{\\text{khí}}$ giảm thấp dưới khí quyển. Đến khi $P_{\\text{khí}} + \\rho g h = P_{\\text{tĩnh mạch}}$, chênh áp bằng $0$ và dịch ngừng chảy.",
+    "optionExplanations": {
+      "B": "Thành phần và khối lượng riêng của dịch truyền đồng nhất hoàn toàn không đổi trong lúc chảy.",
+      "C": "Máu tĩnh mạch chỉ có nguy cơ trào ngược nếu áp suất tĩnh mạch vượt áp suất cột dịch, không thể bơm khí.",
+      "D": "Độ nhớt dung dịch loãng chỉ phụ thuộc nhiệt độ chứ không tăng khi thể tích trong bình giảm."
+    }
+  }
+]

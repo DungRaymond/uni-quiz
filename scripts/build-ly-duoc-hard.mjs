@@ -19,6 +19,20 @@ const SHARD_CHAPTERS = [
   { file: 'ch5.json', chapterId: 'dien-tu', expectedCount: 30 },
   { file: 'ch6.json', chapterId: 'quang-hoc', expectedCount: 30 },
   { file: 'ch7.json', chapterId: 'buc-xa', expectedCount: 30 },
+  { file: 'ch1-b.json', chapterId: 'chat-luu', expectedCount: 5 },
+  { file: 'ch2-b.json', chapterId: 'van-chuyen', expectedCount: 5 },
+  { file: 'ch3-b.json', chapterId: 'nhiet-dong', expectedCount: 5 },
+  { file: 'ch4-b.json', chapterId: 'sieu-am', expectedCount: 5 },
+  { file: 'ch5-b.json', chapterId: 'dien-tu', expectedCount: 5 },
+  { file: 'ch6-b.json', chapterId: 'quang-hoc', expectedCount: 5 },
+  { file: 'ch7-b.json', chapterId: 'buc-xa', expectedCount: 5 },
+  { file: 'ch1-c.json', chapterId: 'chat-luu', expectedCount: 10 },
+  { file: 'ch2-c.json', chapterId: 'van-chuyen', expectedCount: 10 },
+  { file: 'ch3-c.json', chapterId: 'nhiet-dong', expectedCount: 10 },
+  { file: 'ch4-c.json', chapterId: 'sieu-am', expectedCount: 10 },
+  { file: 'ch5-c.json', chapterId: 'dien-tu', expectedCount: 10 },
+  { file: 'ch6-c.json', chapterId: 'quang-hoc', expectedCount: 10 },
+  { file: 'ch7-c.json', chapterId: 'buc-xa', expectedCount: 10 },
 ];
 
 const FILLER_RE =
@@ -125,8 +139,8 @@ export async function buildLyDuocHardBank() {
     }
 
     const explanation = String(item.explanation ?? '').trim();
-    if (explanation.length < 35) {
-      throw new Error(`${id} (${item.shardFile}) có giải thích quá ngắn (< 35 ký tự).`);
+    if (explanation.length < 110) {
+      throw new Error(`${id} (${item.shardFile}) có giải thích quá ngắn (< 110 ký tự).`);
     }
 
     const wrongKeys = item.options.map((o) => o.key).filter((k) => k !== item.correctKey);
@@ -170,8 +184,8 @@ export async function buildLyDuocHardBank() {
     return fullRecord;
   });
 
-  if (bank.length !== 210) {
-    throw new Error(`Ngân hàng Lý – Dược nâng cao phải có đúng 210 câu (hiện có ${bank.length}).`);
+  if (bank.length !== 315) {
+    throw new Error(`Ngân hàng Lý – Dược nâng cao phải có đúng 315 câu (hiện có ${bank.length}).`);
   }
 
   return validateBank(bank);

@@ -1,0 +1,142 @@
+[
+  {
+    "prompt": "Một mạch máu được mô hình hóa là ống trụ. Giữ nguyên chênh áp, chiều dài và độ nhớt, nếu bán kính lòng mạch giảm còn một nửa thì lưu lượng máu theo định luật Poiseuille thay đổi thế nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Giảm còn $1/16$ so với ban đầu."
+      },
+      {
+        "key": "B",
+        "text": "Giảm còn $1/2$ so với ban đầu."
+      },
+      {
+        "key": "C",
+        "text": "Giảm còn $1/4$ so với ban đầu."
+      },
+      {
+        "key": "D",
+        "text": "Giảm còn $1/8$ so với ban đầu."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Lưu lượng theo Poiseuille $Q = \\pi r^4 \\Delta P/(8\\eta L)$ tỉ lệ với $r^4$. Khi $r$ giảm một nửa thì $Q$ giảm $2^4 = 16$ lần, vì vậy hẹp lòng mạch nhẹ cũng làm giảm lưu lượng rất mạnh.",
+    "optionExplanations": {
+      "B": "Giảm một nửa chỉ đúng nếu lưu lượng tỉ lệ bậc nhất với bán kính, trong khi thực tế phụ thuộc bậc bốn.",
+      "C": "Giảm còn một phần tư chỉ đúng nếu lưu lượng tỉ lệ với diện tích tiết diện, tức bậc hai của bán kính.",
+      "D": "Giảm còn một phần tám chỉ đúng nếu lưu lượng tỉ lệ với bậc ba của bán kính, điều này không có trong công thức."
+    }
+  },
+  {
+    "prompt": "Dịch truyền ($\\rho = 1\\,000\\text{ kg/m}^3$, $\\eta = 1{,}0\\times10^{-3}\\text{ Pa·s}$) chảy với vận tốc $0{,}05\\text{ m/s}$ trong ống đường kính $1{,}0\\text{ cm}$. Số Reynolds và kiểu dòng chảy là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$Re = 500$, dòng chảy tầng."
+      },
+      {
+        "key": "B",
+        "text": "$Re = 500$, dòng chảy rối."
+      },
+      {
+        "key": "C",
+        "text": "$Re = 5\\,000$, dòng chảy rối."
+      },
+      {
+        "key": "D",
+        "text": "$Re = 50$, dòng chảy rối."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Số Reynolds $Re = \\rho v d/\\eta = 1\\,000 \\times 0{,}05 \\times 0{,}01/10^{-3} = 500$. Giá trị này thấp hơn ngưỡng khoảng $2\\,000$ nên dòng chảy tầng, các lớp chất lỏng trượt song song và không xoáy.",
+    "optionExplanations": {
+      "B": "Dòng rối chỉ xuất hiện khi $Re$ vượt xa ngưỡng khoảng $2\\,000$, trong khi $Re = 500$ còn rất thấp.",
+      "C": "Giá trị $5\\,000$ là do đổi sai đơn vị đường kính từ cm sang m (nhân dư 10).",
+      "D": "Giá trị $50$ là do đổi sai đơn vị theo hướng ngược lại, và dù thế $Re$ nhỏ vẫn là dòng tầng."
+    }
+  },
+  {
+    "prompt": "Hạt hỗn dịch lắng theo định luật Stokes với vận tốc $v \\propto r^2/\\eta$. Nếu bán kính hạt tăng gấp đôi và độ nhớt môi trường cũng tăng gấp bốn thì vận tốc lắng thay đổi thế nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Không đổi."
+      },
+      {
+        "key": "B",
+        "text": "Tăng gấp đôi."
+      },
+      {
+        "key": "C",
+        "text": "Giảm một nửa."
+      },
+      {
+        "key": "D",
+        "text": "Tăng gấp bốn."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Vận tốc lắng tỉ lệ $r^2/\\eta$. Bán kính tăng 2 lần làm $r^2$ tăng 4 lần, độ nhớt tăng 4 lần làm chia thêm 4 nên hai tác động triệt tiêu và vận tốc lắng không đổi.",
+    "optionExplanations": {
+      "B": "Tăng gấp đôi chỉ đúng nếu chỉ tính tăng bán kính theo bậc nhất mà quên hiệu ứng của độ nhớt.",
+      "C": "Giảm một nửa không khớp phép tính $4/4 = 1$ nên tỉ số vận tốc vẫn bằng 1.",
+      "D": "Tăng gấp bốn chỉ đúng khi độ nhớt không đổi, còn ở đây độ nhớt cũng tăng bốn lần."
+    }
+  },
+  {
+    "prompt": "Một ống dẫn dịch bị thu hẹp tiết diện còn $1/4$. Theo phương trình liên tục và Bernoulli (dòng ổn định, ống nằm ngang), tại chỗ hẹp:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vận tốc tăng gấp 4 lần và áp suất tĩnh giảm."
+      },
+      {
+        "key": "B",
+        "text": "Vận tốc giảm còn $1/4$ và áp suất tĩnh tăng."
+      },
+      {
+        "key": "C",
+        "text": "Vận tốc không đổi và áp suất tĩnh giảm."
+      },
+      {
+        "key": "D",
+        "text": "Vận tốc tăng gấp 4 lần và áp suất tĩnh tăng."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Phương trình liên tục $A_1v_1 = A_2v_2$ cho $v_2 = 4v_1$. Bernoulli $p + \\tfrac{1}{2}\\rho v^2 = \\text{const}$ nên động năng đơn vị thể tích tăng thì áp suất tĩnh giảm.",
+    "optionExplanations": {
+      "B": "Vận tốc giảm ở chỗ hẹp trái với phương trình liên tục đối với chất lỏng không nén được.",
+      "C": "Vận tốc phải thay đổi để bảo toàn lưu lượng khi tiết diện thay đổi.",
+      "D": "Nếu vận tốc tăng thì áp suất tĩnh phải giảm để bảo toàn năng lượng theo Bernoulli."
+    }
+  },
+  {
+    "prompt": "Giọt chất lỏng hình cầu có sức căng bề mặt $\\sigma$ và bán kính $r$ chịu áp suất phụ $\\Delta p = 2\\sigma/r$. Nếu bán kính giọt giảm còn một nửa thì áp suất phụ trong giọt:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tăng gấp đôi."
+      },
+      {
+        "key": "B",
+        "text": "Giảm còn một nửa."
+      },
+      {
+        "key": "C",
+        "text": "Tăng gấp bốn."
+      },
+      {
+        "key": "D",
+        "text": "Không đổi."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo công thức Laplace $\\Delta p = 2\\sigma/r$, $\\Delta p$ tỉ lệ nghịch với $r$. Khi $r$ giảm một nửa thì $\\Delta p$ tăng gấp đôi, vì vậy giọt nhỏ bị nén mạnh hơn giọt lớn.",
+    "optionExplanations": {
+      "B": "Áp suất phụ tỉ lệ nghịch với bán kính nên không thể giảm khi bán kính giảm.",
+      "C": "Tăng gấp bốn xảy ra khi áp suất phụ tỉ lệ $1/r^2$, điều này không đúng với công thức Laplace.",
+      "D": "Áp suất phụ phụ thuộc vào $r$ nên thay đổi bán kính chắc chắn làm thay đổi áp suất."
+    }
+  }
+]

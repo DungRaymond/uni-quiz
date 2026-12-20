@@ -1,0 +1,282 @@
+[
+  {
+    "prompt": "Iod-131 ($^{131}\\text{I}$) dùng điều trị bệnh tuyến giáp có chu kỳ bán rã vật lý $T_{vl} = 8$ ngày và giả sử chu kỳ bán thải sinh học khỏi tuyến giáp là $T_{sh} = 24$ ngày. Chu kỳ bán rã hiệu dụng $T_{eff}$ bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$6$ ngày."
+      },
+      {
+        "key": "B",
+        "text": "$16$ ngày."
+      },
+      {
+        "key": "C",
+        "text": "$32$ ngày."
+      },
+      {
+        "key": "D",
+        "text": "$12$ ngày."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Áp dụng trung bình điều hòa: $\\frac{1}{T_{eff}} = \\frac{1}{8} + \\frac{1}{24} = \\frac{3 + 1}{24} = \\frac{4}{24} = \\frac{1}{6} \\Rightarrow T_{eff} = 6$ ngày (ngắn hơn cả $T_{vl}$ lẫn $T_{sh}$).",
+    "optionExplanations": {
+      "B": "$16$ ngày là trung bình cộng hai chu kỳ, sai bản chất vì phải cộng hằng số tốc độ phân rã và thải trừ.",
+      "C": "$32$ ngày là phép cộng trực tiếp, mâu thuẫn vì hai cơ chế cùng làm giảm nhanh hoạt độ.",
+      "D": "$12$ ngày là phép tính nhầm chia đôi $24$, bỏ qua tốc độ phân rã nhanh của $8$ ngày."
+    }
+  },
+  {
+    "prompt": "Khi khoảng cách giữa kỹ thuật viên và nguồn tia gamma điểm tăng từ $1\\text{ m}$ lên $3\\text{ m}$ (không có màn chắn thêm), suất liều bức xạ chiếu ngoài giảm đi bao nhiêu lần?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Giảm đi $9$ lần (theo quy luật nghịch đảo bình phương $1/r^2$)."
+      },
+      {
+        "key": "B",
+        "text": "Giảm đi $3$ lần."
+      },
+      {
+        "key": "C",
+        "text": "Giảm đi $6$ lần."
+      },
+      {
+        "key": "D",
+        "text": "Không đổi vì tia gamma không bị cản bởi không khí."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Bức xạ phát đẳng hướng từ nguồn điểm phân bố trên mặt cầu diện tích $4\\pi r^2$. Khi $r$ tăng gấp $3$, cường độ và suất liều giảm theo hệ số $1/3^2 = 1/9$.",
+    "optionExplanations": {
+      "B": "Giảm $3$ lần bỏ qua lũy thừa bậc hai của quy luật diện tích mặt cầu.",
+      "C": "Giảm $6$ lần là nhầm nhân đôi thay vì bình phương khoảng cách.",
+      "D": "Ngay cả khi không khí ít hấp thụ, sự giãn nở hình học của chùm tia vẫn làm cường độ giảm theo $1/r^2$."
+    }
+  },
+  {
+    "prompt": "Một ống phát tia X hoạt động ở hiệu điện thế cực đại $U = 100\\text{ kV}$. Bước sóng ngắn nhất $\\lambda_{\\min} = \\frac{hc}{eU}$ của phổ tia X hãm phát ra xấp xỉ:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$0{,}0124\\text{ nm}$ ($12{,}4\\text{ pm}$)."
+      },
+      {
+        "key": "B",
+        "text": "$0{,}124\\text{ nm}$."
+      },
+      {
+        "key": "C",
+        "text": "$1{,}24\\text{ nm}$."
+      },
+      {
+        "key": "D",
+        "text": "$124\\text{ nm}$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Áp dụng công thức Duane–Hunt tiện dụng $\\lambda_{\\min}(\\text{nm}) \\approx \\frac{1{,}24}{U(\\text{kV})}$. Với $U = 100\\text{ kV}$, $\\lambda_{\\min} \\approx 0{,}0124\\text{ nm}$ (điện áp càng cao, tia X càng cứng và càng đâm xuyên).",
+    "optionExplanations": {
+      "B": "$0{,}124\\text{ nm}$ tương ứng hiệu điện thế chỉ $10\\text{ kV}$, nhỏ hơn $10$ lần.",
+      "C": "$1{,}24\\text{ nm}$ tương ứng hiệu điện thế $1\\text{ kV}$ (tia X rất mềm).",
+      "D": "$124\\text{ nm}$ thuộc vùng tử ngoại chân không chứ không phải tia X."
+    }
+  },
+  {
+    "prompt": "Trong dải năng lượng tia X chẩn đoán thấp ($20\\text{--}50\\text{ keV}$), hiệu ứng quang điện chiếm ưu thế và xác suất hấp thụ tăng xấp xỉ theo $Z^3$ (số hiệu nguyên tử). Hệ quả y học rõ rệt nhất là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Xương (chứa $\\text{Ca}, Z = 20$) hấp thụ tia X mạnh hơn rất nhiều so với mô mềm ($Z_{\\text{eff}} \\approx 7{,}4$), tạo độ tương phản sắc nét trên phim X-quang."
+      },
+      {
+        "key": "B",
+        "text": "Mô mềm và xương có màu xám giống hệt nhau trên mọi phim chụp."
+      },
+      {
+        "key": "C",
+        "text": "Tia X xuyên qua xương dễ hơn xuyên qua không khí."
+      },
+      {
+        "key": "D",
+        "text": "Chì ($Z = 82$) kém hiệu quả hơn nhựa để che chắn tia X."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Hệ số hấp thụ quang điện tỉ lệ mạnh với $Z^3 / E^3$. Vì $Z$ của canxi cao gần gấp $3$ mô mềm nên $(20/7{,}4)^3 \\approx 20$, khiến xương cản tia X vượt trội và hiện màu trắng sáng trên phim.",
+    "optionExplanations": {
+      "B": "Độ tương phản rõ rệt giữa xương trắng và mô mềm xám/đen chính là nhờ sự khác biệt $Z$ trong hiệu ứng quang điện.",
+      "C": "Không khí mật độ rất thấp hầu như không cản tia X nên vùng phổi giàu khí có màu đen trên phim.",
+      "D": "Với $Z = 82$, chì cản tia X mạnh hơn nhựa hàng nghìn lần nhờ hiệu ứng quang điện."
+    }
+  },
+  {
+    "prompt": "Lò phản ứng hay máy gia tốc cung cấp đồng vị $^{18}\\text{F}$-FDG chụp PET có chu kỳ bán rã $110$ phút. Để đến khi tiêm cho bệnh nhân sau vận chuyển $110$ phút mà vẫn còn $370\\text{ MBq}$, hoạt độ tối thiểu phải điều chế ban đầu là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$740\\text{ MBq}$ ($10\\text{ mCi}$ gấp đôi liều dùng)."
+      },
+      {
+        "key": "B",
+        "text": "$370\\text{ MBq}$ (không bị suy giảm)."
+      },
+      {
+        "key": "C",
+        "text": "$185\\text{ MBq}$ (chia đôi liều)."
+      },
+      {
+        "key": "D",
+        "text": "$1\\,480\\text{ MBq}$ (gấp $4$ lần)."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Thời gian vận chuyển $110$ phút đúng bằng $1$ chu kỳ bán rã nên hoạt độ giảm còn một nửa. Muốn còn $370\\text{ MBq}$ lúc tiêm thì ban đầu phải có $A_0 = 2 \\times 370 = 740\\text{ MBq}$.",
+    "optionExplanations": {
+      "B": "Sau $110$ phút đồng vị $^{18}\\text{F}$ phân rã mất một nửa chứ không giữ nguyên.",
+      "C": "Nếu ban đầu chỉ $185\\text{ MBq}$ thì tới lúc tiêm chỉ còn $92{,}5\\text{ MBq}$, không đủ tạo ảnh chuẩn.",
+      "D": "$1\\,480\\text{ MBq}$ tương ứng trường hợp vận chuyển kéo dài $2$ chu kỳ bán rã ($220$ phút)."
+    }
+  },
+  {
+    "prompt": "Hiệu ứng tán xạ Compton (photon X/gamma năng lượng trung bình va chạm đàn hồi với electron vỏ ngoài làm lệch hướng và giảm năng lượng) gây ra bất lợi chính nào trong chụp X-quang?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tạo bức xạ tán xạ làm mờ giảm độ tương phản ảnh và tăng liều phơi nhiễm không mong muốn cho nhân viên đứng gần bệnh nhân."
+      },
+      {
+        "key": "B",
+        "text": "Làm bệnh nhân không hấp thụ bất kỳ năng lượng nào."
+      },
+      {
+        "key": "C",
+        "text": "Biến tia X thành sóng siêu âm phát ra tiếng kêu lớn."
+      },
+      {
+        "key": "D",
+        "text": "Làm ảnh X-quang nét hơn vô hạn mà không cần lưới lọc."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Photon Compton bị bẻ hướng ngẫu nhiên không còn phản ánh đúng đường truyền thẳng từ bóng tới phim, tạo nền sương mờ ảnh (phải đặt lưới chống tán xạ grid) đồng thời chiếu sang người đứng xung quanh.",
+    "optionExplanations": {
+      "B": "Electron bị bật ra vẫn truyền năng lượng ion hóa cho mô bệnh nhân.",
+      "C": "Tương tác photon–electron là tán xạ điện từ, không tạo ra sóng cơ siêu âm.",
+      "D": "Chính tia tán xạ Compton làm giảm tương phản chứ không làm nét ảnh."
+    }
+  },
+  {
+    "prompt": "So với chụp X-quang quy ước (2D) hay CT (cắt lớp vi tính), ưu điểm an toàn bức xạ nổi bật của siêu âm và chụp cộng hưởng từ (MRI) là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cả hai đều không sử dụng bức xạ ion hóa nên an toàn hơn cho phụ nữ mang thai và trẻ em (khi tuân thủ an toàn từ trường)."
+      },
+      {
+        "key": "B",
+        "text": "Cả hai đều dùng liều tia gamma cực lớn nhưng thời gian ngắn."
+      },
+      {
+        "key": "C",
+        "text": "MRI dùng tia X cường độ thấp hơn $10$ lần còn siêu âm dùng tia alpha."
+      },
+      {
+        "key": "D",
+        "text": "Cả hai đều tiêu diệt toàn bộ tế bào ung thư trong một lần quét."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Siêu âm sử dụng sóng cơ học tần số cao, còn MRI sử dụng từ trường tĩnh và sóng vô tuyến tần số thấp (năng lượng $\\sim 10^{-7}\\text{ eV}$), đều thuộc nhóm phi ion hóa không làm đứt gãy DNA.",
+    "optionExplanations": {
+      "B": "Tia gamma chỉ dùng trong y học hạt nhân (SPECT/PET) và xạ trị, không có trong siêu âm hay MRI.",
+      "C": "Cả MRI lẫn siêu âm hoàn toàn không dùng tia X hay tia alpha phóng xạ.",
+      "D": "Hai phương pháp này dùng để chẩn đoán hình ảnh chứ không dùng xạ trị tiêu diệt khối u."
+    }
+  },
+  {
+    "prompt": "Khi một bệnh nhân nhận đồng thời liều hấp thụ $0{,}05\\text{ Gy}$ tia X ($w_R = 1$) và $0{,}01\\text{ Gy}$ tia alpha ($w_R = 20$) vào cùng một mô, tổng liều tương đương $H = \\sum w_R D_R$ bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$0{,}25\\text{ Sv}$ ($250\\text{ mSv}$)."
+      },
+      {
+        "key": "B",
+        "text": "$0{,}06\\text{ Sv}$."
+      },
+      {
+        "key": "C",
+        "text": "$1{,}20\\text{ Sv}$."
+      },
+      {
+        "key": "D",
+        "text": "$0{,}05\\text{ Sv}$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Cộng liều tương đương từng loại tia: $H = (1 \\times 0{,}05) + (20 \\times 0{,}01) = 0{,}05 + 0{,}20 = 0{,}25\\text{ Sv} = 250\\text{ mSv}$.",
+    "optionExplanations": {
+      "B": "$0{,}06\\text{ Sv}$ là do cộng thẳng các Gray mà quên nhân hệ số trọng số bức xạ $w_R = 20$ của tia alpha.",
+      "C": "$1{,}20\\text{ Sv}$ bị sai khi nhân $w_R = 20$ cho tổng cả hai loại tia.",
+      "D": "$0{,}05\\text{ Sv}$ bỏ qua hoàn toàn đóng góp sinh học cực lớn của tia alpha."
+    }
+  },
+  {
+    "prompt": "Trong an toàn bức xạ, liều hiệu dụng $E = \\sum w_T H_T$ tính thêm hệ số trọng số mô $w_T$ nhằm mục đích:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phản ánh độ nhạy cảm bức xạ khác nhau giữa các cơ quan (như tủy xương, tuyến sinh dục, tuyến giáp nhạy hơn da và xương)."
+      },
+      {
+        "key": "B",
+        "text": "Chuyển đổi đơn vị từ mét sang kilôgam."
+      },
+      {
+        "key": "C",
+        "text": "Triệt tiêu toàn bộ nguy cơ đột biến gen."
+      },
+      {
+        "key": "D",
+        "text": "Đo nhiệt độ bề mặt nguồn phóng xạ."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Cùng một liều tương đương (Sv), nguy cơ gây ung thư ngẫu nhiên hay tổn thương di truyền ở tủy đỏ ($w_T = 0{,}12$) lớn hơn rất nhiều so với da ($w_T = 0{,}01$). Liều hiệu dụng tổng hợp rủi ro sinh học cho toàn cơ thể.",
+    "optionExplanations": {
+      "B": "Hệ số $w_T$ không thứ nguyên dùng để hiệu chỉnh nguy cơ sinh học, không đổi đơn vị cơ học.",
+      "C": "Liều hiệu dụng chỉ lượng hóa rủi ro chứ không làm biến mất nguy cơ sinh học của bức xạ.",
+      "D": "Nhiệt độ nguồn được đo bằng nhiệt kế chứ không liên quan trọng số mô $w_T$."
+    }
+  },
+  {
+    "prompt": "Một mẫu chất phóng xạ có chu kỳ bán rã $10\\text{ ngày}$. Độ lớn hoạt độ phóng xạ của mẫu giảm đi từ $800\\text{ Bq}$ xuống còn $100\\text{ Bq}$ sau thời gian đúng bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$30\\text{ ngày}$ ($3$ chu kỳ bán rã)."
+      },
+      {
+        "key": "B",
+        "text": "$20\\text{ ngày}$."
+      },
+      {
+        "key": "C",
+        "text": "$40\\text{ ngày}$."
+      },
+      {
+        "key": "D",
+        "text": "$80\\text{ ngày}$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Tỉ số suy giảm là $A / A_0 = 100 / 800 = 1/8 = (1/2)^3$, ứng với đúng $n = 3$ chu kỳ bán rã. Tổng thời gian $t = 3 \\times 10 = 30\\text{ ngày}$.",
+    "optionExplanations": {
+      "B": "$20\\text{ ngày}$ ứng với $2$ chu kỳ bán rã, khi đó hoạt độ vẫn còn $200\\text{ Bq}$.",
+      "C": "$40\\text{ ngày}$ ứng với $4$ chu kỳ bán rã, hoạt độ giảm xuống chỉ còn $50\\text{ Bq}$.",
+      "D": "$80\\text{ ngày}$ là kết quả nhầm tỉ lệ tuyến tính sai ($800/100 \\times 10$)."
+    }
+  }
+]

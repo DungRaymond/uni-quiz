@@ -216,7 +216,7 @@
       { "key": "D", "text": "Tăng $16$ lần." }
     ],
     "correctKey": "A",
-    "explanation": "Vì $Q$ tỷ lệ thuận với $r^4$ khi giữ nguyên $\\Delta p$, nên khi $r$ giảm $2$ lần thì $Q$ giảm $2^4 = 16$ lần.",
+    "explanation": "Theo định luật Poiseuille, lưu lượng $Q$ tỷ lệ thuận với $r^4$ khi giữ nguyên $\\Delta p$, chiều dài và độ nhớt, nên khi $r$ giảm $2$ lần thì $Q$ giảm $2^4 = 16$ lần.",
     "optionExplanations": {
       "B": "Giảm $4$ lần là mức giảm của tiết diện ngang $A = \\pi r^2$, chưa tính tới ảnh hưởng của ma sát nhớt sát thành ống.",
       "C": "Lũy thừa bán kính trong công thức Poiseuille là bậc $4$, không phải bậc $1$.",

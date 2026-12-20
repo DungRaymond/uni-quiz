@@ -16498,5 +16498,3305 @@
       "C": "Mệnh đề này sai vì đặc trưng cốt lõi phân biệt pháp luật với đạo đức và tập quán là tính quy phạm bắt buộc chung được bảo đảm thực hiện bằng cưỡng chế nhà nước."
     },
     "active": true
+  },
+  {
+    "id": "pldc-h-501",
+    "sourceNumber": 501,
+    "chapterId": "nha-nuoc",
+    "chapterName": "Chương 1: Nhà nước và Bộ máy Nhà nước",
+    "prompt": "Việt Nam là nhà nước đơn nhất. Đặc điểm nào sau đây phù hợp nhất với hình thức cấu trúc đó?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nhà nước được hợp thành từ các bang có chủ quyền riêng và cùng tham gia liên minh."
+      },
+      {
+        "key": "B",
+        "text": "Có một hệ thống pháp luật thống nhất, một Hiến pháp chung và các đơn vị hành chính lãnh thổ không có chủ quyền riêng."
+      },
+      {
+        "key": "C",
+        "text": "Mỗi đơn vị hành chính cấp tỉnh có Hiến pháp và hệ thống tòa án riêng."
+      },
+      {
+        "key": "D",
+        "text": "Các địa phương có quyền ly khai khi không đồng ý với chính sách chung."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Nhà nước đơn nhất có chủ quyền chung, một hệ thống cơ quan quyền lực và một hệ thống pháp luật thống nhất trong cả nước. Các đơn vị hành chính chỉ là bộ phận lãnh thổ, không có chủ quyền riêng như các bang trong nhà nước liên bang.",
+    "optionExplanations": {
+      "A": "Mô hình các bang có chủ quyền riêng cùng liên kết là đặc điểm của nhà nước liên bang.",
+      "C": "Việc mỗi tỉnh có Hiến pháp riêng là đặc trưng của nhà nước liên bang, không phải nhà nước đơn nhất.",
+      "D": "Quyền ly khai không tồn tại trong nhà nước đơn nhất vì chủ quyền thuộc về toàn quốc gia."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-502",
+    "sourceNumber": 502,
+    "chapterId": "nha-nuoc",
+    "chapterName": "Chương 1: Nhà nước và Bộ máy Nhà nước",
+    "prompt": "Dấu hiệu nào phân biệt rõ nhất hình thức chính thể cộng hòa với chính thể quân chủ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quyền lực nhà nước hoàn toàn thuộc về một cá nhân."
+      },
+      {
+        "key": "B",
+        "text": "Người đứng đầu nhà nước hoặc cơ quan quyền lực tối cao được bầu ra trong một nhiệm kỳ nhất định."
+      },
+      {
+        "key": "C",
+        "text": "Người đứng đầu nhà nước nắm quyền suốt đời và truyền ngôi cho con cháu."
+      },
+      {
+        "key": "D",
+        "text": "Nhà nước không có cơ quan lập pháp."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Trong chính thể cộng hòa, quyền lực tối cao thuộc về cơ quan hoặc người đứng đầu do bầu cử mà có và chỉ giữ chức theo nhiệm kỳ. Chính thể quân chủ có người đứng đầu thường nắm quyền suốt đời và truyền ngôi theo thế tập.",
+    "optionExplanations": {
+      "A": "Quyền lực hoàn toàn thuộc một cá nhân là đặc điểm của chính thể quân chủ chuyên chế.",
+      "C": "Nắm quyền suốt đời và truyền ngôi là dấu hiệu đặc trưng của quân chủ, không phải cộng hòa.",
+      "D": "Nhiều nhà nước cộng hòa vẫn có cơ quan lập pháp, nên đây không phải dấu hiệu phân biệt."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-503",
+    "sourceNumber": 503,
+    "chapterId": "nha-nuoc",
+    "chapterName": "Chương 1: Nhà nước và Bộ máy Nhà nước",
+    "prompt": "Theo Hiến pháp năm 2013, nguyên tắc tổ chức quyền lực nhà nước Việt Nam là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quyền lực nhà nước tập trung hoàn toàn vào Chính phủ."
+      },
+      {
+        "key": "B",
+        "text": "Quyền lực nhà nước được phân chia độc lập tuyệt đối giữa lập pháp, hành pháp và tư pháp."
+      },
+      {
+        "key": "C",
+        "text": "Mỗi địa phương tự quyết định việc tổ chức quyền lực nhà nước."
+      },
+      {
+        "key": "D",
+        "text": "Quyền lực nhà nước là thống nhất, có sự phân công, phối hợp và kiểm soát giữa các cơ quan trong thực hiện quyền lập pháp, hành pháp, tư pháp."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Khoản 3 Điều 2 Hiến pháp năm 2013 xác định quyền lực nhà nước là thống nhất, có sự phân công, phối hợp và kiểm soát giữa các cơ quan nhà nước trong việc thực hiện các quyền lập pháp, hành pháp, tư pháp.",
+    "optionExplanations": {
+      "A": "Hiến pháp không tập trung toàn bộ quyền lực vào Chính phủ, vì Quốc hội và Tòa án cũng thực hiện quyền riêng.",
+      "B": "Phân chia độc lập tuyệt đối là mô hình phân quyền cứng, không phải nguyên tắc thống nhất quyền lực của Việt Nam.",
+      "C": "Tổ chức quyền lực nhà nước do Hiến pháp quy định thống nhất cho cả nước."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-504",
+    "sourceNumber": 504,
+    "chapterId": "nha-nuoc",
+    "chapterName": "Chương 1: Nhà nước và Bộ máy Nhà nước",
+    "prompt": "Theo Hiến pháp năm 2013, cơ quan nào thực hiện quyền lập hiến và lập pháp?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chủ tịch nước."
+      },
+      {
+        "key": "B",
+        "text": "Quốc hội."
+      },
+      {
+        "key": "C",
+        "text": "Chính phủ."
+      },
+      {
+        "key": "D",
+        "text": "Tòa án nhân dân tối cao."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Quốc hội là cơ quan đại biểu cao nhất của Nhân dân, cơ quan quyền lực nhà nước cao nhất, thực hiện quyền lập hiến, quyền lập pháp, quyết định các vấn đề quan trọng của đất nước và giám sát tối cao.",
+    "optionExplanations": {
+      "A": "Chủ tịch nước là người đứng đầu Nhà nước, thay mặt nước về đối nội và đối ngoại nhưng không thực hiện quyền lập pháp.",
+      "C": "Chính phủ là cơ quan hành chính nhà nước cao nhất, thực hiện quyền hành pháp.",
+      "D": "Tòa án nhân dân tối cao là cơ quan xét xử cao nhất, thực hiện quyền tư pháp."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-505",
+    "sourceNumber": 505,
+    "chapterId": "phap-luat",
+    "chapterName": "Chương 2: Những vấn đề cơ bản về Pháp luật",
+    "prompt": "Điểm khác biệt cơ bản giữa quy phạm pháp luật và quy phạm đạo đức là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quy phạm pháp luật được Nhà nước bảo đảm thực hiện bằng sức mạnh cưỡng chế khi bị vi phạm."
+      },
+      {
+        "key": "B",
+        "text": "Quy phạm pháp luật chỉ do dư luận xã hội bảo vệ."
+      },
+      {
+        "key": "C",
+        "text": "Quy phạm pháp luật không có tính bắt buộc chung."
+      },
+      {
+        "key": "D",
+        "text": "Quy phạm đạo đức luôn có chế tài do cơ quan nhà nước áp dụng."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Pháp luật do Nhà nước ban hành hoặc thừa nhận và được bảo đảm thực hiện bằng cưỡng chế nhà nước khi bị vi phạm. Đạo đức được duy trì chủ yếu nhờ dư luận xã hội và lương tâm, không có cưỡng chế nhà nước.",
+    "optionExplanations": {
+      "B": "Bảo vệ bằng dư luận là đặc điểm của đạo đức, không phải của pháp luật.",
+      "C": "Pháp luật có tính bắt buộc chung đối với mọi chủ thể thuộc phạm vi điều chỉnh.",
+      "D": "Chế tài do cơ quan nhà nước áp dụng là đặc điểm của pháp luật, không phải đạo đức."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-506",
+    "sourceNumber": 506,
+    "chapterId": "phap-luat",
+    "chapterName": "Chương 2: Những vấn đề cơ bản về Pháp luật",
+    "prompt": "Việc Nhà nước thừa nhận một tập quán đã tồn tại trong xã hội và bảo đảm thực hiện nó bằng quyền lực nhà nước là biểu hiện của hình thức pháp luật nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tiền lệ pháp."
+      },
+      {
+        "key": "B",
+        "text": "Điều ước quốc tế."
+      },
+      {
+        "key": "C",
+        "text": "Văn bản quy phạm pháp luật."
+      },
+      {
+        "key": "D",
+        "text": "Tập quán pháp."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Tập quán pháp là hình thức Nhà nước thừa nhận những tập quán đã có sẵn trong xã hội, phù hợp với lợi ích của giai cấp cầm quyền và nâng chúng thành quy tắc có giá trị pháp lý.",
+    "optionExplanations": {
+      "A": "Tiền lệ pháp là việc thừa nhận các quyết định của cơ quan hành chính hoặc xét xử làm khuôn mẫu cho các vụ việc sau.",
+      "B": "Điều ước quốc tế là thỏa thuận được ký kết giữa các chủ thể của luật quốc tế.",
+      "C": "Văn bản quy phạm pháp luật do cơ quan nhà nước có thẩm quyền ban hành theo trình tự luật định."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-507",
+    "sourceNumber": 507,
+    "chapterId": "phap-luat",
+    "chapterName": "Chương 2: Những vấn đề cơ bản về Pháp luật",
+    "prompt": "Về án lệ trong hệ thống pháp luật Việt Nam, phát biểu nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mọi bản án của Tòa án nhân dân cấp huyện đều tự động trở thành án lệ."
+      },
+      {
+        "key": "B",
+        "text": "Án lệ chỉ có giá trị khi được Chính phủ phê duyệt."
+      },
+      {
+        "key": "C",
+        "text": "Án lệ do Quốc hội ban hành bằng nghị quyết."
+      },
+      {
+        "key": "D",
+        "text": "Án lệ do Hội đồng Thẩm phán Tòa án nhân dân tối cao lựa chọn, công bố và được các Tòa án nghiên cứu, áp dụng trong xét xử."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Án lệ là những lập luận, phán quyết trong bản án đã có hiệu lực pháp luật được Hội đồng Thẩm phán Tòa án nhân dân tối cao lựa chọn, công bố theo quy trình và các Tòa án nghiên cứu, áp dụng khi xét xử các vụ việc tương tự.",
+    "optionExplanations": {
+      "A": "Chỉ bản án được Hội đồng Thẩm phán lựa chọn và công bố mới là án lệ, không phải mọi bản án cấp huyện.",
+      "B": "Việc công bố án lệ thuộc thẩm quyền của hệ thống Tòa án, không cần Chính phủ phê duyệt.",
+      "C": "Án lệ không do Quốc hội ban hành mà do cơ quan tư pháp tối cao công bố."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-508",
+    "sourceNumber": 508,
+    "chapterId": "phap-luat",
+    "chapterName": "Chương 2: Những vấn đề cơ bản về Pháp luật",
+    "prompt": "Việc pháp luật quy định các biện pháp xử lý người xâm hại các quan hệ xã hội được bảo vệ thể hiện chức năng nào của pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chức năng thông tin."
+      },
+      {
+        "key": "B",
+        "text": "Chức năng bảo vệ các quan hệ xã hội."
+      },
+      {
+        "key": "C",
+        "text": "Chức năng giáo dục."
+      },
+      {
+        "key": "D",
+        "text": "Chức năng điều chỉnh các quan hệ xã hội."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Chức năng bảo vệ thể hiện ở chỗ pháp luật bảo vệ các quan hệ xã hội đã được thiết lập, ngăn ngừa và xử lý hành vi xâm hại thông qua chế tài và cưỡng chế nhà nước.",
+    "optionExplanations": {
+      "A": "Thông tin chỉ là phương tiện truyền tải, không phải chức năng cơ bản nêu trong đề.",
+      "C": "Chức năng giáo dục tác động đến ý thức pháp luật của công dân bằng cách khuyến khích và định hướng.",
+      "D": "Chức năng điều chỉnh là xác lập khuôn mẫu xử sự, ghi nhận và củng cố các quan hệ xã hội mới."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-509",
+    "sourceNumber": 509,
+    "chapterId": "quy-pham-van-ban",
+    "chapterName": "Chương 3: Quy phạm và Văn bản quy phạm pháp luật",
+    "prompt": "Trong quy phạm pháp luật: \"Người nào cố ý gây thương tích cho người khác thì bị phạt tù từ sáu tháng đến ba năm\". Cụm từ \"thì bị phạt tù từ sáu tháng đến ba năm\" thuộc bộ phận nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chế tài."
+      },
+      {
+        "key": "B",
+        "text": "Giả định và quy định."
+      },
+      {
+        "key": "C",
+        "text": "Giả định."
+      },
+      {
+        "key": "D",
+        "text": "Quy định."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Chế tài nêu biện pháp tác động nhà nước đối với chủ thể vi phạm, ở đây là hình phạt tù với mức xác định. Phần \"người nào cố ý gây thương tích\" là giả định nêu điều kiện, hoàn cảnh áp dụng.",
+    "optionExplanations": {
+      "B": "Cụm từ chỉ nêu hậu quả bất lợi, không nêu điều kiện hay cách xử sự.",
+      "C": "Giả định nêu hoàn cảnh, điều kiện áp dụng quy phạm, ở đây là hành vi cố ý gây thương tích.",
+      "D": "Quy định nêu cách xử sự bắt buộc, không phải hậu quả pháp lý bất lợi."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-510",
+    "sourceNumber": 510,
+    "chapterId": "quy-pham-van-ban",
+    "chapterName": "Chương 3: Quy phạm và Văn bản quy phạm pháp luật",
+    "prompt": "Theo Luật Ban hành văn bản quy phạm pháp luật năm 2015, văn bản quy phạm pháp luật có hiệu lực hồi tố trong trường hợp nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ trong trường hợp thật cần thiết để bảo đảm lợi ích chung của xã hội hoặc thực hiện quyền, lợi ích của tổ chức, cá nhân theo Hiến pháp, và không được quy định trách nhiệm pháp lý bất lợi hơn."
+      },
+      {
+        "key": "B",
+        "text": "Mọi văn bản đều tự động có hiệu lực hồi tố."
+      },
+      {
+        "key": "C",
+        "text": "Không bao giờ được quy định hiệu lực hồi tố."
+      },
+      {
+        "key": "D",
+        "text": "Có thể hồi tố để tăng mức xử phạt đối với hành vi đã xảy ra."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Điều 152 Luật Ban hành văn bản quy phạm pháp luật năm 2015 chỉ cho phép hồi tố trong trường hợp thật cần thiết vì lợi ích chung hoặc để bảo đảm quyền, lợi ích của chủ thể, và không được quy định trách nhiệm pháp lý bất lợi đối với hành vi trước đó.",
+    "optionExplanations": {
+      "B": "Hồi tố là ngoại lệ chứ không phải nguyên tắc chung nên không thể áp dụng tự động.",
+      "C": "Luật vẫn cho phép hồi tố trong các trường hợp ngoại lệ luật định, không cấm tuyệt đối.",
+      "D": "Không được quy định trách nhiệm pháp lý bất lợi hơn đối với hành vi đã xảy ra, nên không thể tăng nặng bằng hồi tố."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-511",
+    "sourceNumber": 511,
+    "chapterId": "quy-pham-van-ban",
+    "chapterName": "Chương 3: Quy phạm và Văn bản quy phạm pháp luật",
+    "prompt": "Hai luật do Quốc hội ban hành, cùng điều chỉnh một vấn đề nhưng quy định khác nhau. Nguyên tắc áp dụng pháp luật theo Luật Ban hành văn bản quy phạm pháp luật là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Áp dụng văn bản có nhiều điều khoản hơn."
+      },
+      {
+        "key": "B",
+        "text": "Áp dụng văn bản có số thứ tự nhỏ hơn."
+      },
+      {
+        "key": "C",
+        "text": "Áp dụng văn bản được ban hành sau."
+      },
+      {
+        "key": "D",
+        "text": "Áp dụng văn bản được ban hành trước."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Khi các văn bản do cùng một cơ quan ban hành có quy định khác nhau về cùng một vấn đề thì áp dụng văn bản ban hành sau, vì văn bản sau phản ánh ý chí mới nhất của cơ quan có thẩm quyền.",
+    "optionExplanations": {
+      "A": "Số lượng điều khoản không quyết định việc lựa chọn văn bản áp dụng.",
+      "B": "Số thứ tự văn bản không phải tiêu chí xác định hiệu lực áp dụng.",
+      "D": "Áp dụng văn bản ban hành trước làm mất ý nghĩa của văn bản mới."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-512",
+    "sourceNumber": 512,
+    "chapterId": "quy-pham-van-ban",
+    "chapterName": "Chương 3: Quy phạm và Văn bản quy phạm pháp luật",
+    "prompt": "Trong các văn bản dưới đây, văn bản nào có hiệu lực pháp lý cao nhất sau Hiến pháp?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Thông tư của Bộ trưởng."
+      },
+      {
+        "key": "B",
+        "text": "Luật do Quốc hội ban hành."
+      },
+      {
+        "key": "C",
+        "text": "Nghị định của Chính phủ."
+      },
+      {
+        "key": "D",
+        "text": "Quyết định của Ủy ban nhân dân cấp tỉnh."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Hệ thống văn bản quy phạm pháp luật có thứ bậc hiệu lực: Hiến pháp cao nhất, sau đó là luật, bộ luật do Quốc hội ban hành, rồi các văn bản dưới luật. Văn bản dưới luật không được trái với luật.",
+    "optionExplanations": {
+      "A": "Thông tư của Bộ trưởng có hiệu lực thấp hơn nghị định của Chính phủ.",
+      "C": "Nghị định của Chính phủ là văn bản dưới luật, ban hành để hướng dẫn thi hành luật.",
+      "D": "Quyết định của Ủy ban nhân dân cấp tỉnh chỉ có hiệu lực trong phạm vi địa phương và thấp hơn các văn bản trung ương."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-513",
+    "sourceNumber": 513,
+    "chapterId": "quan-he-phap-luat",
+    "chapterName": "Chương 4: Quan hệ pháp luật và Sự kiện pháp lý",
+    "prompt": "Bạn H 16 tuổi dùng tiền tiêu vặt do cha mẹ cho để mua sách tham khảo phục vụ việc học. Theo Bộ luật Dân sự năm 2015, giao dịch này:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vô hiệu, vì chỉ người từ đủ 18 tuổi mới được mua hàng."
+      },
+      {
+        "key": "B",
+        "text": "Chỉ hợp pháp khi có xác nhận của Ủy ban nhân dân cấp xã."
+      },
+      {
+        "key": "C",
+        "text": "Hợp pháp, vì người từ đủ 15 tuổi đến chưa đủ 18 tuổi tự xác lập giao dịch phục vụ nhu cầu sinh hoạt, học tập phù hợp với lứa tuổi."
+      },
+      {
+        "key": "D",
+        "text": "Vô hiệu, vì mọi giao dịch của người chưa thành niên đều phải có người đại diện."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Người chưa thành niên có năng lực hành vi dân sự một phần. Theo Điều 21 Bộ luật Dân sự năm 2015, họ có thể tự xác lập giao dịch phục vụ nhu cầu sinh hoạt hằng ngày phù hợp với lứa tuổi mà không cần người đại diện, như mua sách vở bằng tiền tiêu vặt.",
+    "optionExplanations": {
+      "A": "Pháp luật dân sự không cấm người chưa thành niên mua đồ phục vụ sinh hoạt, học tập.",
+      "B": "Giao dịch nhỏ phục vụ sinh hoạt không cần xác nhận của cơ quan nhà nước.",
+      "D": "Không phải mọi giao dịch của người chưa thành niên đều cần người đại diện, ngoại lệ là giao dịch phục vụ sinh hoạt hằng ngày."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-514",
+    "sourceNumber": 514,
+    "chapterId": "quan-he-phap-luat",
+    "chapterName": "Chương 4: Quan hệ pháp luật và Sự kiện pháp lý",
+    "prompt": "Giao dịch dân sự của người dưới sáu tuổi được xác lập, thực hiện như thế nào theo Bộ luật Dân sự năm 2015?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Do chính người đó tự xác lập, thực hiện."
+      },
+      {
+        "key": "B",
+        "text": "Do người đó tự xác lập nếu cha mẹ đồng ý bằng miệng."
+      },
+      {
+        "key": "C",
+        "text": "Do Ủy ban nhân dân cấp xã xác lập thay."
+      },
+      {
+        "key": "D",
+        "text": "Do người đại diện theo pháp luật xác lập, thực hiện."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Người dưới sáu tuổi không có năng lực hành vi dân sự nên mọi giao dịch dân sự phải do người đại diện theo pháp luật, thường là cha mẹ, xác lập và thực hiện thay.",
+    "optionExplanations": {
+      "A": "Người dưới sáu tuổi không thể tự mình xác lập giao dịch dân sự.",
+      "B": "Sự đồng ý bằng miệng của cha mẹ không thay thế được việc người đại diện trực tiếp xác lập giao dịch.",
+      "C": "Ủy ban nhân dân cấp xã không đại diện thay cho người dưới sáu tuổi khi vẫn còn cha mẹ."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-515",
+    "sourceNumber": 515,
+    "chapterId": "quan-he-phap-luat",
+    "chapterName": "Chương 4: Quan hệ pháp luật và Sự kiện pháp lý",
+    "prompt": "Cái chết tự nhiên của người để lại tài sản làm phát sinh quan hệ thừa kế thuộc loại sự kiện pháp lý nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hành vi pháp lý hợp pháp."
+      },
+      {
+        "key": "B",
+        "text": "Quyết định hành chính."
+      },
+      {
+        "key": "C",
+        "text": "Sự biến pháp lý."
+      },
+      {
+        "key": "D",
+        "text": "Hành vi pháp lý bất hợp pháp."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Sự biến pháp lý là sự kiện xảy ra không phụ thuộc ý chí con người nhưng làm phát sinh, thay đổi hoặc chấm dứt quan hệ pháp luật. Cái chết tự nhiên làm mở thừa kế là ví dụ điển hình.",
+    "optionExplanations": {
+      "A": "Hành vi hợp pháp gắn với ý chí của chủ thể, trong khi cái chết tự nhiên không phụ thuộc ý chí.",
+      "B": "Quyết định hành chính do cơ quan nhà nước ban hành, không liên quan đến sự kiện tự nhiên này.",
+      "D": "Hành vi bất hợp pháp là hành vi trái luật, không phải cái chết tự nhiên."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-516",
+    "sourceNumber": 516,
+    "chapterId": "quan-he-phap-luat",
+    "chapterName": "Chương 4: Quan hệ pháp luật và Sự kiện pháp lý",
+    "prompt": "Năng lực pháp luật dân sự của pháp nhân phát sinh vào thời điểm nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Khi người sáng lập quyết định hoạt động."
+      },
+      {
+        "key": "B",
+        "text": "Từ thời điểm pháp nhân được thành lập và chấm dứt khi pháp nhân chấm dứt tồn tại."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ khi pháp nhân có lợi nhuận."
+      },
+      {
+        "key": "D",
+        "text": "Từ khi người đại diện đủ 18 tuổi."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Theo Bộ luật Dân sự năm 2015, năng lực pháp luật dân sự của pháp nhân phát sinh từ thời điểm pháp nhân được thành lập và chấm dứt từ thời điểm chấm dứt tồn tại, không phụ thuộc tuổi hay lợi nhuận.",
+    "optionExplanations": {
+      "A": "Quyết định hoạt động của người sáng lập không thay thế thủ tục thành lập theo luật.",
+      "C": "Lợi nhuận không phải điều kiện phát sinh năng lực pháp luật của pháp nhân.",
+      "D": "Độ tuổi của người đại diện không quyết định thời điểm phát sinh năng lực pháp luật của pháp nhân."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-517",
+    "sourceNumber": 517,
+    "chapterId": "vi-pham-trach-nhiem",
+    "chapterName": "Chương 5: Vi phạm pháp luật và Trách nhiệm pháp lý",
+    "prompt": "Một người không mong muốn hậu quả nguy hại cho xã hội xảy ra nhưng có ý thức để mặc cho hậu quả đó xảy ra. Hình thức lỗi này là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vô ý vì quá tự tin."
+      },
+      {
+        "key": "B",
+        "text": "Vô ý do cẩu thả."
+      },
+      {
+        "key": "C",
+        "text": "Cố ý gián tiếp."
+      },
+      {
+        "key": "D",
+        "text": "Cố ý trực tiếp."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Lỗi cố ý gián tiếp là trường hợp chủ thể nhận thức rõ hành vi có thể gây hậu quả nguy hại, không mong muốn nhưng có ý thức để mặc hậu quả xảy ra.",
+    "optionExplanations": {
+      "A": "Vô ý vì quá tự tin là tin rằng hậu quả không xảy ra hoặc có thể ngăn chặn được.",
+      "B": "Vô ý do cẩu thả là không thấy trước hậu quả dù phải thấy trước và có thể thấy trước.",
+      "D": "Cố ý trực tiếp là chủ thể mong muốn hậu quả xảy ra."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-518",
+    "sourceNumber": 518,
+    "chapterId": "vi-pham-trach-nhiem",
+    "chapterName": "Chương 5: Vi phạm pháp luật và Trách nhiệm pháp lý",
+    "prompt": "Người lái xe quá mệt mỏi, không nhận ra có người qua đường, dù trong hoàn cảnh đó họ có nghĩa vụ và có khả năng nhận ra, và đã gây tai nạn. Hình thức lỗi là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vô ý do cẩu thả."
+      },
+      {
+        "key": "B",
+        "text": "Cố ý gián tiếp."
+      },
+      {
+        "key": "C",
+        "text": "Vô ý vì quá tự tin."
+      },
+      {
+        "key": "D",
+        "text": "Không có lỗi vì là sự kiện bất ngờ."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Vô ý do cẩu thả là không thấy trước hành vi của mình có thể gây hậu quả nguy hại, mặc dù buộc phải thấy trước và có thể thấy trước. Người lái xe có nghĩa vụ quan sát và có khả năng nhận ra người qua đường.",
+    "optionExplanations": {
+      "B": "Cố ý gián tiếp đòi hỏi chủ thể nhận thức được khả năng hậu quả và để mặc nó xảy ra.",
+      "C": "Vô ý vì quá tự tin là có thấy trước hậu quả nhưng tin hậu quả không xảy ra.",
+      "D": "Sự kiện bất ngờ là trường hợp chủ thể không buộc và không thể thấy trước, không đúng với tình huống này."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-519",
+    "sourceNumber": 519,
+    "chapterId": "vi-pham-trach-nhiem",
+    "chapterName": "Chương 5: Vi phạm pháp luật và Trách nhiệm pháp lý",
+    "prompt": "Theo Bộ luật Hình sự năm 2015, hành vi chống trả cần thiết của người đang bị tấn công trái pháp luật để bảo vệ lợi ích chính đáng của mình được xem là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hành vi phạm tội với tình tiết tăng nặng."
+      },
+      {
+        "key": "B",
+        "text": "Phòng vệ chính đáng, không phải là tội phạm."
+      },
+      {
+        "key": "C",
+        "text": "Tội phạm vì đã gây thiệt hại cho người khác."
+      },
+      {
+        "key": "D",
+        "text": "Vi phạm nhưng được giảm nhẹ hình phạt."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Phòng vệ chính đáng là hành vi của người vì bảo vệ lợi ích chính đáng của mình hoặc người khác mà chống trả lại một cách cần thiết người đang có hành vi xâm phạm các lợi ích đó, theo Điều 22 Bộ luật Hình sự năm 2015, nên không phải là tội phạm.",
+    "optionExplanations": {
+      "A": "Đây không phải tình tiết tăng nặng mà là tình tiết loại trừ tính chất tội phạm của hành vi.",
+      "C": "Pháp luật loại trừ trách nhiệm hình sự khi chống trả trong giới hạn cần thiết.",
+      "D": "Phòng vệ chính đáng không chỉ được giảm nhẹ mà không phải là tội phạm nếu không vượt quá giới hạn."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-520",
+    "sourceNumber": 520,
+    "chapterId": "vi-pham-trach-nhiem",
+    "chapterName": "Chương 5: Vi phạm pháp luật và Trách nhiệm pháp lý",
+    "prompt": "Người từ đủ 14 tuổi đến dưới 16 tuổi chịu trách nhiệm hình sự về loại tội phạm nào theo Bộ luật Hình sự năm 2015?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Không chịu trách nhiệm hình sự về tội nào."
+      },
+      {
+        "key": "B",
+        "text": "Tội phạm rất nghiêm trọng do cố ý hoặc tội phạm đặc biệt nghiêm trọng."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ tội phạm ít nghiêm trọng."
+      },
+      {
+        "key": "D",
+        "text": "Mọi loại tội phạm."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Điều 12 Bộ luật Hình sự năm 2015 quy định người từ đủ 14 tuổi đến dưới 16 tuổi chỉ chịu trách nhiệm hình sự về tội phạm rất nghiêm trọng do cố ý hoặc tội phạm đặc biệt nghiêm trọng; người từ đủ 16 tuổi trở lên chịu trách nhiệm về mọi tội phạm.",
+    "optionExplanations": {
+      "A": "Nhóm tuổi này vẫn chịu trách nhiệm hình sự trong phạm vi luật định.",
+      "C": "Tội phạm ít nghiêm trọng không thuộc phạm vi trách nhiệm hình sự của nhóm tuổi này.",
+      "D": "Chịu trách nhiệm về mọi loại tội phạm là quy định đối với người từ đủ 16 tuổi trở lên."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-521",
+    "sourceNumber": 521,
+    "chapterId": "nha-nuoc",
+    "chapterName": "Chương 1: Nhà nước và Bộ máy Nhà nước",
+    "prompt": "Một nước cộng hòa trao quyền cho Tổng thống trực tiếp đứng đầu nhánh hành pháp, thành lập nội các không chịu trách nhiệm trước Nghị viện và do cử tri bầu độc lập theo nhiệm kỳ. Nếu Nghị viện không thể bỏ phiếu bất tín nhiệm nội các, đây là dạng chính thể nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cộng hòa tổng thống."
+      },
+      {
+        "key": "B",
+        "text": "Quân chủ lập hiến đại nghị."
+      },
+      {
+        "key": "C",
+        "text": "Cộng hòa lưỡng tính."
+      },
+      {
+        "key": "D",
+        "text": "Cộng hòa đại nghị."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Trong cộng hòa tổng thống (như Hoa Kỳ), Tổng thống vừa là nguyên thủ quốc gia vừa đứng đầu Chính phủ, do nhân dân bầu độc lập với Nghị viện nên Nghị viện không có quyền bỏ phiếu bất tín nhiệm để giải tán nội các.",
+    "optionExplanations": {
+      "B": "Quân chủ lập hiến vẫn giữ ngôi vị nhà vua truyền ngôi làm nguyên thủ chứ không do cử tri bầu Tổng thống.",
+      "C": "Cộng hòa lưỡng tính (bán tổng thống) vẫn duy trì chức danh Thủ tướng và nội các chịu trách nhiệm trước Nghị viện.",
+      "D": "Trong cộng hòa đại nghị, Chính phủ thành lập từ phe đa số trong Nghị viện và phải chịu trách nhiệm trước Nghị viện."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-522",
+    "sourceNumber": 522,
+    "chapterId": "nha-nuoc",
+    "chapterName": "Chương 1: Nhà nước và Bộ máy Nhà nước",
+    "prompt": "Khẳng định nào dưới đây là cái BẪY thường gặp khi phân biệt \"chính thể quân chủ tuyệt đối\" và \"chế độ chính trị phản dân chủ\"?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quân chủ tuyệt đối thuộc tiêu chí hình thức chính thể, còn phản dân chủ thuộc tiêu chí chế độ chính trị; không phải mọi chính thể cộng hòa đều tự động có chế độ dân chủ thực chất."
+      },
+      {
+        "key": "B",
+        "text": "Hai thuật ngữ quân chủ tuyệt đối và chế độ phản dân chủ là hoàn toàn đồng nhất trong mọi giáo trình."
+      },
+      {
+        "key": "C",
+        "text": "Chế độ chính trị chỉ phản ánh việc nhà vua có đội mũ miện hay không."
+      },
+      {
+        "key": "D",
+        "text": "Chính thể cộng hòa luôn luôn bảo đảm chế độ chính trị dân chủ hoàn hảo trong lịch sử."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Hình thức nhà nước gồm ba mặt độc lập tương đối: chính thể, cấu trúc lãnh thổ và chế độ chính trị. Trong thực tế lịch sử từng tồn tại nhiều nước cộng hòa nhưng áp dụng phương pháp cai trị độc tài, phát xít.",
+    "optionExplanations": {
+      "B": "Hai khái niệm thuộc hai mặt phân loại khác nhau dù trong thực tế chúng thường xuất hiện đồng thời.",
+      "C": "Chế độ chính trị phản ánh tổng thể phương pháp thực thi quyền lực nhà nước chứ không xét nghi lễ hoàng gia.",
+      "D": "Các chế độ phát xít hoặc độc tài quân sự vẫn có thể mang vỏ bọc hình thức cộng hòa nhưng thực chất phản dân chủ."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-523",
+    "sourceNumber": 523,
+    "chapterId": "nha-nuoc",
+    "chapterName": "Chương 1: Nhà nước và Bộ máy Nhà nước",
+    "prompt": "Trong bộ máy nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam, cơ quan nào thực hiện chức năng giám sát tối cao đối với việc tuân theo Hiến pháp, luật và nghị quyết của Quốc hội?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chính phủ."
+      },
+      {
+        "key": "B",
+        "text": "Tòa án nhân dân tối cao."
+      },
+      {
+        "key": "C",
+        "text": "Quốc hội."
+      },
+      {
+        "key": "D",
+        "text": "Bộ Tư pháp."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Điều 69 và Điều 70 Hiến pháp năm 2013 trao riêng cho Quốc hội quyền giám sát tối cao đối với hoạt động của Nhà nước, khác với quyền kiểm tra hành chính của Chính phủ hay kiểm sát tư pháp của Viện kiểm sát.",
+    "optionExplanations": {
+      "A": "Chính phủ chỉ tổ chức thi hành pháp luật và kiểm tra hành chính nội bộ cơ quan hành pháp trực thuộc.",
+      "B": "Tòa án nhân dân tối cao thực hiện quyền xét xử tư pháp, không thực hiện chức năng giám sát tối cao của Quốc hội.",
+      "D": "Bộ Tư pháp là cơ quan chuyên môn của Chính phủ giúp quản lý hành chính về công tác pháp luật."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-524",
+    "sourceNumber": 524,
+    "chapterId": "nha-nuoc",
+    "chapterName": "Chương 1: Nhà nước và Bộ máy Nhà nước",
+    "prompt": "Một sinh viên cho rằng: \"Vì Việt Nam có nhiều tỉnh, thành phố nên Việt Nam là nhà nước liên bang.\" Nhận định này sai ở điểm mấu chốt nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vì Việt Nam chỉ tồn tại trên một hòn đảo duy nhất ngoài biển khơi."
+      },
+      {
+        "key": "B",
+        "text": "Vì nhà nước liên bang bắt buộc chỉ được có tối đa hai bang thành viên."
+      },
+      {
+        "key": "C",
+        "text": "Vì Việt Nam thực tế không có bất kỳ đơn vị hành chính địa phương nào dưới trung ương."
+      },
+      {
+        "key": "D",
+        "text": "Việc chia đơn vị hành chính thành các tỉnh, thành phố nhằm thuận tiện quản lý nội bộ chứ không trao chủ quyền quốc gia riêng, Hiến pháp riêng hay pháp luật riêng cho từng tỉnh."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Mọi nhà nước đơn nhất lớn đều phân chia lãnh thổ thành nhiều tỉnh, huyện, xã để quản trị hiệu quả; điểm phân biệt với nhà nước liên bang nằm ở việc đơn vị địa phương không có chủ quyền nhà nước riêng và chịu chung một Hiến pháp.",
+    "optionExplanations": {
+      "A": "Đặc điểm địa lý đất liền hay hải đảo không quyết định bản chất cấu trúc đơn nhất hay liên bang.",
+      "B": "Nhà nước liên bang có thể gồm rất nhiều bang thành viên (chẳng hạn năm mươi bang ở Hoa Kỳ).",
+      "C": "Việt Nam vẫn tổ chức hệ thống chính quyền địa phương gồm các đơn vị hành chính dưới sự thống nhất của trung ương."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-525",
+    "sourceNumber": 525,
+    "chapterId": "nha-nuoc",
+    "chapterName": "Chương 1: Nhà nước và Bộ máy Nhà nước",
+    "prompt": "Theo Hiến pháp năm 2013, khi phân tích vị trí pháp lý của Chủ tịch nước, phát biểu nào sau đây DỄ gây nhầm lẫn nhưng là SAI?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chủ tịch nước là người đứng đầu Nhà nước, thay mặt nước về đối nội và đối ngoại."
+      },
+      {
+        "key": "B",
+        "text": "Chủ tịch nước thống lĩnh lực lượng vũ trang nhân dân và giữ chức Chủ tịch Hội đồng quốc phòng và an ninh."
+      },
+      {
+        "key": "C",
+        "text": "Chủ tịch nước trực tiếp đứng đầu Chính phủ và điều hành mọi hoạt động thường nhật của các Bộ."
+      },
+      {
+        "key": "D",
+        "text": "Chủ tịch nước do Quốc hội bầu trong số các đại biểu Quốc hội."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Cần tránh nhầm lẫn mô hình nguyên thủ Việt Nam với cộng hòa tổng thống: ở Việt Nam, Thủ tướng Chính phủ mới là người đứng đầu Chính phủ; Chủ tịch nước đứng đầu Nhà nước nhưng không trực tiếp điều hành Chính phủ.",
+    "optionExplanations": {
+      "A": "Đây là quy định chính xác tại Điều 86 Hiến pháp năm 2013 về địa vị pháp lý của Chủ tịch nước.",
+      "B": "Đây là thẩm quyền hiến định đúng của Chủ tịch nước theo Điều 88 Hiến pháp năm 2013.",
+      "D": "Đây là quy trình bầu cử đúng được nêu tại Điều 87 Hiến pháp năm 2013."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-526",
+    "sourceNumber": 526,
+    "chapterId": "nha-nuoc",
+    "chapterName": "Chương 1: Nhà nước và Bộ máy Nhà nước",
+    "prompt": "Hội đồng nhân dân và Ủy ban nhân dân ở địa phương khác nhau cơ bản ở chức năng nào theo Hiến pháp năm 2013?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hội đồng nhân dân là cơ quan quyền lực nhà nước ở địa phương đại diện cho Nhân dân; Ủy ban nhân dân là cơ quan chấp hành của Hội đồng nhân dân và là cơ quan hành chính nhà nước ở địa phương."
+      },
+      {
+        "key": "B",
+        "text": "Ủy ban nhân dân do cử tri toàn quốc trực tiếp bầu ra và giám sát ngược lại Quốc hội."
+      },
+      {
+        "key": "C",
+        "text": "Hội đồng nhân dân chỉ làm nhiệm vụ xét xử hình sự; Ủy ban nhân dân chỉ thực hiện kiểm sát tư pháp."
+      },
+      {
+        "key": "D",
+        "text": "Hai cơ quan hoàn toàn không có mối liên hệ tổ chức nào với nhau."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Ở cấp địa phương có tổ chức chính quyền, Hội đồng nhân dân giữ vai trò cơ quan đại biểu quyền lực do dân địa phương bầu ra và bầu ra Ủy ban nhân dân để tổ chức chấp hành, quản lý hành chính.",
+    "optionExplanations": {
+      "B": "Ủy ban nhân dân do Hội đồng nhân dân cùng cấp bầu ra chứ không do cử tri toàn quốc bầu trực tiếp.",
+      "C": "Chức năng xét xử thuộc hệ thống Tòa án nhân dân, còn công tố và kiểm sát thuộc Viện kiểm sát nhân dân.",
+      "D": "Ủy ban nhân dân chịu trách nhiệm báo cáo công tác trước Hội đồng nhân dân cùng cấp và cơ quan hành chính cấp trên."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-527",
+    "sourceNumber": 527,
+    "chapterId": "nha-nuoc",
+    "chapterName": "Chương 1: Nhà nước và Bộ máy Nhà nước",
+    "prompt": "Khi học thuyết Mác–Lênin khẳng định \"Nhà nước có tính giai cấp nhưng đồng thời phải thực hiện tính xã hội\", ý nghĩa đúng của nhận định này là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nhà nước chỉ mang tính giai cấp vào ngày thường và chỉ mang tính xã hội vào ngày lễ."
+      },
+      {
+        "key": "B",
+        "text": "Dù luôn phục vụ lợi ích căn bản của giai cấp thống trị, Nhà nước bắt buộc phải giải quyết các công việc chung (thủy lợi, trật tự, y tế) để duy trì sự tồn tại của chính xã hội đó."
+      },
+      {
+        "key": "C",
+        "text": "Tính giai cấp và tính xã hội hoàn toàn triệt tiêu lẫn nhau khiến không Nhà nước nào có cả hai."
+      },
+      {
+        "key": "D",
+        "text": "Nhà nước chỉ bảo vệ giai cấp bị trị và bỏ mặc hoàn toàn lợi ích của giai cấp cầm quyền."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Nếu một giai cấp thống trị chỉ đàn áp mà để xã hội sụp đổ vì thiếu trật tự, kinh tế đình trệ hay dịch bệnh tràn lan thì chính nền thống trị của họ cũng không thể tồn tại bền vững.",
+    "optionExplanations": {
+      "A": "Bản chất nhà nước mang tính ổn định xuyên suốt thời kỳ tồn tại của nó chứ không thay đổi theo lịch ngày lễ.",
+      "C": "Hai tính chất này luôn cùng tồn tại biện chứng trong mọi kiểu nhà nước lịch sử với mức độ biểu hiện khác nhau.",
+      "D": "Trong học thuyết Mác–Lênin, bản chất giai cấp gắn với giai cấp thống trị nắm giữ tư liệu sản xuất chủ yếu."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-528",
+    "sourceNumber": 528,
+    "chapterId": "nha-nuoc",
+    "chapterName": "Chương 1: Nhà nước và Bộ máy Nhà nước",
+    "prompt": "Tình huống nào minh họa chính xác \"chủ quyền quốc gia về mặt đối ngoại\" của một Nhà nước?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quốc gia tự quyết định đường lối ngoại giao, ký kết điều ước quốc tế và bình đẳng độc lập với các quốc gia khác mà không chịu sự áp đặt của nước ngoài."
+      },
+      {
+        "key": "B",
+        "text": "Nhà nước cưỡng chế thu thuế thu nhập cá nhân của công dân đang sinh sống tại nội địa."
+      },
+      {
+        "key": "C",
+        "text": "Cơ quan hành chính ban hành quy định về an toàn giao thông trong nội đô thành phố."
+      },
+      {
+        "key": "D",
+        "text": "Chính quyền địa phương tổ chức tiêm chủng mở rộng cho trẻ em trên địa bàn."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Chủ quyền quốc gia có hai mặt: đối nội (quyền tối cao trong phạm vi lãnh thổ) và đối ngoại (quyền độc lập, tự chủ, bình đẳng trong quan hệ quốc tế, không phụ thuộc nước khác).",
+    "optionExplanations": {
+      "B": "Thu thuế trong nước là biểu hiện của quyền lực công và chủ quyền đối nội.",
+      "C": "Quy định giao thông nội đô là thực thi thẩm quyền quản lý đối nội trong lãnh thổ quốc gia.",
+      "D": "Tổ chức tiêm chủng mở rộng là chức năng xã hội đối nội nhằm bảo vệ sức khỏe dân cư."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-529",
+    "sourceNumber": 529,
+    "chapterId": "nha-nuoc",
+    "chapterName": "Chương 1: Nhà nước và Bộ máy Nhà nước",
+    "prompt": "Phát biểu nào sau đây thể hiện sự phân biệt CHÍNH XÁC giữa \"bộ máy nhà nước\" và \"hệ thống chính trị\" ở Việt Nam?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hệ thống chính trị rộng hơn, bao gồm Đảng Cộng sản Việt Nam, Nhà nước và các tổ chức chính trị – xã hội; còn bộ máy nhà nước chỉ gồm hệ thống các cơ quan nhà nước từ trung ương đến địa phương."
+      },
+      {
+        "key": "B",
+        "text": "Đảng Cộng sản Việt Nam là một phòng ban hành chính trực thuộc Bộ Nội vụ."
+      },
+      {
+        "key": "C",
+        "text": "Hai khái niệm có phạm vi hoàn toàn trùng khớp từng thành viên một."
+      },
+      {
+        "key": "D",
+        "text": "Bộ máy nhà nước bao trùm cả các tổ chức xã hội nghề nghiệp và các doanh nghiệp tư nhân."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Nhà nước giữ vị trí trung tâm trong hệ thống chính trị nhưng không đồng nhất với toàn bộ hệ thống chính trị; cần tránh xếp nhầm tổ chức chính trị hay Mặt trận Tổ quốc vào cơ quan hành chính nhà nước.",
+    "optionExplanations": {
+      "B": "Đảng Cộng sản Việt Nam là lực lượng lãnh đạo Nhà nước và xã hội, hoàn toàn không trực thuộc cơ quan hành chính nhà nước.",
+      "C": "Hệ thống chính trị có phạm vi rộng hơn hẳn vì còn bao gồm Đảng lãnh đạo và Mặt trận Tổ quốc cùng các đoàn thể.",
+      "D": "Doanh nghiệp tư nhân và hội nghề nghiệp không phải cơ quan công quyền cấu thành bộ máy nhà nước."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-530",
+    "sourceNumber": 530,
+    "chapterId": "nha-nuoc",
+    "chapterName": "Chương 1: Nhà nước và Bộ máy Nhà nước",
+    "prompt": "Trong lịch sử các kiểu nhà nước, nhận định nào sau đây là SAI khi so sánh Nhà nước chủ nô và Nhà nước phong kiến?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cả hai kiểu nhà nước đều là công cụ bảo vệ quyền lợi của giai cấp bóc lột thiểu số."
+      },
+      {
+        "key": "B",
+        "text": "Ở Nhà nước chủ nô, nô lệ luôn được hưởng đầy đủ quyền công dân và quyền bầu cử ngang hàng với chủ nô."
+      },
+      {
+        "key": "C",
+        "text": "Nhà nước phong kiến gắn với chế độ sở hữu ruộng đất phong kiến và sự phụ thuộc đẳng cấp của nông nô."
+      },
+      {
+        "key": "D",
+        "text": "Nhà nước chủ nô gắn với chế độ chiếm hữu trực tiếp cả thân thể nô lệ như tài sản."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Ngay cả tại các nền \"dân chủ chủ nô\" cổ đại như Athens, nô lệ vẫn không được coi là công dân mà bị xem là công cụ biết nói thuộc sở hữu của chủ nô.",
+    "optionExplanations": {
+      "A": "Nhận định này đúng vì cả chủ nô và phong kiến đều là kiểu nhà nước dựa trên chế độ tư hữu và bóc lột giai cấp.",
+      "C": "Nhận định này đúng về nền tảng kinh tế địa tô và quan hệ đẳng cấp của nhà nước phong kiến.",
+      "D": "Nhận định này đúng về đặc điểm kinh tế – pháp lý cốt lõi của chế độ chiếm hữu nô lệ."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-531",
+    "sourceNumber": 531,
+    "chapterId": "nha-nuoc",
+    "chapterName": "Chương 1: Nhà nước và Bộ máy Nhà nước",
+    "prompt": "Theo học thuyết Mác–Lênin, lần phân công lao động xã hội thứ ba (thương nghiệp ra đời) có tác động đặc biệt nào thúc đẩy sự ra đời của Nhà nước?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Xóa bỏ hoàn toàn chế độ tư hữu và đưa xã hội quay trở lại săn bắt hái lượm."
+      },
+      {
+        "key": "B",
+        "text": "Làm xuất hiện tầng lớp thương nhân không trực tiếp sản xuất nhưng tích tụ nhanh chóng của cải, đẩy nhanh phân hóa giàu nghèo và sự tan rã của chế độ thị tộc."
+      },
+      {
+        "key": "C",
+        "text": "Khiến mọi thành viên trong thị tộc đều có thu nhập bằng nhau tuyệt đối."
+      },
+      {
+        "key": "D",
+        "text": "Thành lập ngay lập tức Liên hợp quốc để điều phối thương mại toàn cầu."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Ba lần phân công lao động xã hội lớn (chăn nuôi tách trồng trọt, thủ công nghiệp tách nông nghiệp, thương nghiệp ra đời) làm năng suất tăng mạnh, tư hữu củng cố và mâu thuẫn giai cấp gay gắt tới mức thị tộc không thể quản lý nổi.",
+    "optionExplanations": {
+      "A": "Thương nghiệp thúc đẩy mạnh mẽ trao đổi hàng hóa và tích tụ tư hữu chứ không xóa bỏ tư hữu.",
+      "C": "Phân hóa tài sản diễn ra sâu sắc hơn chứ không tạo bình quân thu nhập.",
+      "D": "Liên hợp quốc chỉ được thành lập năm 1945, sau khi Nhà nước ra đời hàng nghìn năm."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-532",
+    "sourceNumber": 532,
+    "chapterId": "nha-nuoc",
+    "chapterName": "Chương 1: Nhà nước và Bộ máy Nhà nước",
+    "prompt": "Cơ chế \"phân công, phối hợp và kiểm soát\" quyền lực nhà nước tại Việt Nam đòi hỏi điều nào sau đây giữa Quốc hội, Chính phủ và Tòa án?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chính phủ được quyền hủy bỏ bản án xét xử đã có hiệu lực của Tòa án nhân dân tối cao."
+      },
+      {
+        "key": "B",
+        "text": "Tòa án được quyền tự do ban hành luật thay cho Quốc hội bất cứ khi nào muốn."
+      },
+      {
+        "key": "C",
+        "text": "Quốc hội không được phép giám sát bất kỳ hoạt động chi tiêu ngân sách nào của Chính phủ."
+      },
+      {
+        "key": "D",
+        "text": "Mỗi cơ quan có chức năng hiến định riêng nhưng không tách biệt đối lập tuyệt đối, phải phối hợp thực hiện mục tiêu chung và kiểm soát lẫn nhau để ngăn lạm quyền."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Từ khóa \"kiểm soát\" được bổ sung vào Hiến pháp năm 2013 nhằm bảo đảm quyền lực thống nhất không dẫn đến tùy tiện, lạm quyền hay đùn đẩy trách nhiệm giữa lập pháp, hành pháp và tư pháp.",
+    "optionExplanations": {
+      "A": "Nguyên tắc độc lập xét xử cấm cơ quan hành pháp can thiệp hoặc hủy bỏ bản án tư pháp.",
+      "B": "Quyền lập hiến và lập pháp thuộc độc quyền của Quốc hội theo Hiến pháp năm 2013.",
+      "C": "Phê chuẩn quyết toán và giám sát ngân sách nhà nước là thẩm quyền quan trọng của Quốc hội đối với Chính phủ."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-533",
+    "sourceNumber": 533,
+    "chapterId": "nha-nuoc",
+    "chapterName": "Chương 1: Nhà nước và Bộ máy Nhà nước",
+    "prompt": "Sự khác biệt căn bản giữa \"tổ chức xã hội cộng sản nguyên thủy\" (thị tộc) với \"Nhà nước\" khi quản lý dân cư là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Thị tộc bắt buộc thu thuế thu nhập hằng tháng; Nhà nước hoàn toàn không có ngân sách."
+      },
+      {
+        "key": "B",
+        "text": "Thị tộc chỉ tồn tại trên đất liền; Nhà nước chỉ tồn tại trên tàu thủy."
+      },
+      {
+        "key": "C",
+        "text": "Thị tộc tập hợp thành viên dựa trên quan hệ huyết thống; Nhà nước phân chia và quản lý dân cư theo các đơn vị hành chính – lãnh thổ không phân biệt huyết thống."
+      },
+      {
+        "key": "D",
+        "text": "Thị tộc có bộ máy cảnh sát và nhà tù chuyên nghiệp; Nhà nước chỉ dựa vào lời khuyên."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Sự xáo trộn dân cư do buôn bán và di cư khiến quan hệ huyết thống không còn khả thi để quản lý xã hội, buộc Nhà nước phải ra đời và phân chia cư dân theo ranh giới lãnh thổ.",
+    "optionExplanations": {
+      "A": "Thuế là đặc trưng tài chính chỉ xuất hiện cùng Nhà nước để duy trì bộ máy công quyền.",
+      "B": "Cả thị tộc và Nhà nước đều gắn với khu vực cư trú trên đất liền chứ không giới hạn trên phương tiện di chuyển.",
+      "D": "Cảnh sát, quân đội và nhà tù là công cụ cưỡng chế đặc biệt chỉ xuất hiện từ khi có Nhà nước."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-534",
+    "sourceNumber": 534,
+    "chapterId": "nha-nuoc",
+    "chapterName": "Chương 1: Nhà nước và Bộ máy Nhà nước",
+    "prompt": "Một bạn cho rằng: \"Pháp luật chỉ xuất hiện để phục vụ bộ máy nhà nước nên Nhà nước không cần chịu sự ràng buộc của pháp luật.\" Nhận định này trái với nguyên tắc nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nguyên tắc quân chủ chuyên chế."
+      },
+      {
+        "key": "B",
+        "text": "Nguyên tắc tập quán bộ lạc nguyên thủy."
+      },
+      {
+        "key": "C",
+        "text": "Nguyên tắc Nhà nước pháp quyền."
+      },
+      {
+        "key": "D",
+        "text": "Nguyên tắc truyền ngôi theo huyết thống."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Trong Nhà nước pháp quyền xã hội chủ nghĩa Việt Nam, Hiến pháp và pháp luật giữ vị trí tối thượng; mọi cơ quan nhà nước và cán bộ công chức đều phải tổ chức, hoạt động trong khuôn khổ Hiến pháp và pháp luật.",
+    "optionExplanations": {
+      "A": "Quân chủ chuyên chế đặt ý chí nhà vua lên trên luật lệ, trái ngược nguyên tắc pháp quyền hiện đại.",
+      "B": "Tập quán nguyên thủy tồn tại khi chưa có Nhà nước lẫn pháp luật thành văn.",
+      "D": "Truyền ngôi theo huyết thống là quy tắc kế vị phong kiến, không liên quan việc ràng buộc quyền lực bằng pháp luật."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-535",
+    "sourceNumber": 535,
+    "chapterId": "nha-nuoc",
+    "chapterName": "Chương 1: Nhà nước và Bộ máy Nhà nước",
+    "prompt": "Chính phủ Việt Nam phải chịu trách nhiệm và báo cáo công tác trước hai chủ thể hiến định nào sau đây?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tòa án nhân dân cấp huyện và Hiệp hội doanh nghiệp."
+      },
+      {
+        "key": "B",
+        "text": "Viện kiểm sát nhân dân tối cao và Liên đoàn lao động."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ duy nhất cộng đồng dân cư tại thủ đô Hà Nội."
+      },
+      {
+        "key": "D",
+        "text": "Quốc hội và Chủ tịch nước (trong đó báo cáo công tác trước Quốc hội, Ủy ban Thường vụ Quốc hội và Chủ tịch nước)."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Điều 94 Hiến pháp năm 2013 quy định Chính phủ chịu trách nhiệm trước Quốc hội và báo cáo công tác trước Quốc hội, Ủy ban Thường vụ Quốc hội, Chủ tịch nước.",
+    "optionExplanations": {
+      "A": "Chính phủ là cơ quan hành pháp cao nhất, không chịu trách nhiệm báo cáo trước tòa án cấp huyện hay hiệp hội.",
+      "B": "Viện kiểm sát không phải cơ quan cấp trên quản lý hay nhận báo cáo công tác của Chính phủ.",
+      "C": "Chính phủ phục vụ và chịu sự giám sát đại diện của Nhân dân cả nước thông qua Quốc hội chứ không riêng thủ đô."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-536",
+    "sourceNumber": 536,
+    "chapterId": "nha-nuoc",
+    "chapterName": "Chương 1: Nhà nước và Bộ máy Nhà nước",
+    "prompt": "Chức năng nào dưới đây KHÔNG thuộc thẩm quyền đặc thù của Viện kiểm sát nhân dân theo Điều 107 Hiến pháp năm 2013?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Góp phần bảo đảm pháp luật được chấp hành nghiêm chỉnh và thống nhất."
+      },
+      {
+        "key": "B",
+        "text": "Trực tiếp tuyên bản án kết tội và quyết định mức hình phạt tù đối với bị cáo."
+      },
+      {
+        "key": "C",
+        "text": "Kiểm sát hoạt động tư pháp trong các giai đoạn tố tụng."
+      },
+      {
+        "key": "D",
+        "text": "Thực hành quyền công tố trong tố tụng hình sự."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Cần phân biệt rạch ròi vai trò buộc tội/kiểm sát của Viện kiểm sát nhân dân với quyền xét xử/tuyên án duy nhất của Tòa án nhân dân.",
+    "optionExplanations": {
+      "A": "Đây là mục tiêu bảo vệ pháp chế và quyền con người được nêu rõ tại khoản 3 Điều 107 Hiến pháp.",
+      "C": "Kiểm sát hoạt động tư pháp giúp phát hiện và yêu cầu khắc phục vi phạm pháp luật trong điều tra, xét xử, thi hành án.",
+      "D": "Thực hành quyền công tố là một trong hai chức năng hiến định trụ cột của Viện kiểm sát nhân dân."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-537",
+    "sourceNumber": 537,
+    "chapterId": "phap-luat",
+    "chapterName": "Chương 2: Những vấn đề cơ bản về Pháp luật",
+    "prompt": "Một quy tắc xử sự có tính chất bắt buộc rất cao trong nội bộ một tập đoàn lớn, có chế tài phạt tiền lương nội bộ do Tổng giám đốc ban hành. Quy tắc đó có phải là \"pháp luật\" không?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Có, vì hễ có hình phạt bằng tiền thì mặc nhiên trở thành luật quốc gia."
+      },
+      {
+        "key": "B",
+        "text": "Không, vì nó chỉ mang tính nội bộ tổ chức và không do Nhà nước ban hành hoặc thừa nhận với tính bắt buộc chung."
+      },
+      {
+        "key": "C",
+        "text": "Có, nếu tập đoàn đó có trên một nghìn nhân viên làm việc."
+      },
+      {
+        "key": "D",
+        "text": "Không, chỉ vì văn bản đó được soạn thảo trên máy tính văn phòng."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Dù nội quy doanh nghiệp có chế tài kỷ luật nội bộ nhưng phạm vi chỉ ràng buộc người lao động của riêng doanh nghiệp đó và không có quyền lực cưỡng chế công cộng như pháp luật nhà nước.",
+    "optionExplanations": {
+      "A": "Chế tài phạt tiền nội bộ khác về bản chất với chế tài nhà nước mang tính quyền lực công.",
+      "C": "Số lượng nhân viên đông không biến một công ty tư nhân thành chủ thể có quyền lập pháp.",
+      "D": "Soạn thảo bằng máy tính không ảnh hưởng tới giá trị pháp lý; vấn đề cốt lõi nằm ở chủ thể ban hành và thuộc tính bắt buộc chung."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-538",
+    "sourceNumber": 538,
+    "chapterId": "phap-luat",
+    "chapterName": "Chương 2: Những vấn đề cơ bản về Pháp luật",
+    "prompt": "Khi nói \"pháp luật vừa là sản phẩm của ý chí giai cấp thống trị vừa phải phản ánh nhu cầu khách quan của xã hội\", câu nào cảnh báo đúng sai lầm cần tránh?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Không được coi ý chí giai cấp là hoàn toàn tùy tiện tách rời quy luật kinh tế – xã hội khách quan."
+      },
+      {
+        "key": "B",
+        "text": "Nhu cầu khách quan của xã hội tự biến thành điều luật mà không cần qua bộ máy nhà nước."
+      },
+      {
+        "key": "C",
+        "text": "Giai cấp thống trị muốn đặt ra quy tắc gì bất chấp thực tế cũng luôn thi hành hoàn hảo."
+      },
+      {
+        "key": "D",
+        "text": "Pháp luật chỉ tồn tại trong sách vở triết học chứ không điều chỉnh đời sống thực tế."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Ý chí chủ quan của nhà lập pháp bị giới hạn bởi trình độ phát triển kinh tế, văn hóa và đạo đức; nếu luật đi ngược quy luật khách quan thì sẽ không đi vào cuộc sống hoặc sớm bị đào thải.",
+    "optionExplanations": {
+      "B": "Điều kiện khách quan phải được thể chế hóa thông qua hoạt động lập pháp của Nhà nước mới thành pháp luật.",
+      "C": "Luật xa rời thực tiễn sẽ vấp phải sự phản kháng xã hội và nhanh chóng mất tính khả thi.",
+      "D": "Pháp luật là công cụ quản lý thực tiễn hàng ngày của mọi quốc gia hiện đại."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-539",
+    "sourceNumber": 539,
+    "chapterId": "phap-luat",
+    "chapterName": "Chương 2: Những vấn đề cơ bản về Pháp luật",
+    "prompt": "Ở một quốc gia theo truyền thống pháp luật Anh – Mỹ (Common Law), khi Tòa án cấp dưới giải quyết vụ việc tương tự với bản án trước đó của Tòa án cấp trên, thẩm phán phải dựa vào hình thức pháp luật nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quy chế câu lạc bộ thể thao địa phương."
+      },
+      {
+        "key": "B",
+        "text": "Điều ước thương mại của một doanh nghiệp nước ngoài."
+      },
+      {
+        "key": "C",
+        "text": "Tập quán truyền miệng chưa từng được Tòa án xem xét."
+      },
+      {
+        "key": "D",
+        "text": "Tiền lệ pháp (án lệ)."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Đặc trưng nổi bật của dòng họ Common Law là nguyên tắc tuân theo án lệ (stare decisis), trong đó lập luận pháp lý cốt lõi từ phán quyết cấp trên ràng buộc vụ việc tương tự về sau.",
+    "optionExplanations": {
+      "A": "Quy chế câu lạc bộ không thuộc hệ thống nguồn pháp luật quốc gia.",
+      "B": "Hợp đồng hay điều ước riêng của doanh nghiệp không tạo chuẩn mực xét xử cho toàn hệ thống tòa án.",
+      "C": "Tập quán chưa được Tòa án thừa nhận không có hiệu lực ràng buộc của án lệ."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-540",
+    "sourceNumber": 540,
+    "chapterId": "phap-luat",
+    "chapterName": "Chương 2: Những vấn đề cơ bản về Pháp luật",
+    "prompt": "Phát biểu nào sau đây phân tích CHÍNH XÁC nhất sự khác nhau giữa \"áp dụng pháp luật tương tự\" và \"áp dụng tập quán pháp\"?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hai phương thức này hoàn toàn giống hệt nhau về nguồn gốc quy tắc."
+      },
+      {
+        "key": "B",
+        "text": "Áp dụng tập quán pháp luôn bắt buộc ưu tiên hơn cả quy định rõ ràng của luật thành văn."
+      },
+      {
+        "key": "C",
+        "text": "Áp dụng tập quán pháp viện dẫn quy tắc ứng xử sẵn có trong đời sống được Nhà nước thừa nhận; tương tự pháp luật vận dụng quy phạm điều chỉnh vụ việc gần giống trong luật thành văn."
+      },
+      {
+        "key": "D",
+        "text": "Áp dụng tương tự pháp luật cho phép thẩm phán tùy tiện bịa ra hình phạt hình sự mới."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Khi xảy ra khoảng trống pháp lý trong lĩnh vực dân sự, thứ tự ưu tiên theo Bộ luật Dân sự năm 2015 là: thỏa thuận hợp pháp -> luật -> tập quán -> tương tự pháp luật -> nguyên tắc cơ bản, án lệ và lẽ công bằng.",
+    "optionExplanations": {
+      "A": "Nguồn gốc khác hẳn nhau: một bên lấy từ phong tục cộng đồng, một bên suy chiếu từ điều luật tương tự sẵn có.",
+      "B": "Tập quán chỉ áp dụng khi luật không có quy định và các bên cũng không có thỏa thuận.",
+      "D": "Luật hình sự nghiêm cấm áp dụng tương tự để buộc tội hoặc đặt ra hình phạt mới."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-541",
+    "sourceNumber": 541,
+    "chapterId": "phap-luat",
+    "chapterName": "Chương 2: Những vấn đề cơ bản về Pháp luật",
+    "prompt": "Vì sao trong đời sống xã hội, có những hành vi bị lên án gay gắt về mặt đạo đức (ví dụ nói dối bạn thân để tránh đi chơi) nhưng KHÔNG bị xử lý bằng pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vì người nói dối tự động bị coi là người mất năng lực hành vi dân sự."
+      },
+      {
+        "key": "B",
+        "text": "Vì các quy tắc đạo đức chỉ có giá trị trong trường học chứ không có ngoài xã hội."
+      },
+      {
+        "key": "C",
+        "text": "Vì pháp luật luôn khuyến khích công dân nói dối trong mọi tình huống."
+      },
+      {
+        "key": "D",
+        "text": "Vì phạm vi điều chỉnh của đạo đức rộng hơn pháp luật; pháp luật chỉ can thiệp vào những hành vi xâm hại đến lợi ích mà Nhà nước thấy cần thiết phải bảo vệ bằng cưỡng chế."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Không phải mọi vi phạm đạo đức đều là vi phạm pháp luật; lạm dụng pháp luật cho những chuyện đời tư nhỏ nhặt sẽ xâm phạm quyền tự do cá nhân và làm quá tải bộ máy cưỡng chế.",
+    "optionExplanations": {
+      "A": "Nói dối thông thường hoàn toàn không liên quan tới năng lực hành vi dân sự.",
+      "B": "Chuẩn mực đạo đức điều chỉnh rộng rãi mọi lĩnh vực quan hệ người với người trong toàn xã hội.",
+      "C": "Nói dối trong một số bối cảnh nhất định như khai báo gian dối tại tòa hoặc lừa đảo chiếm đoạt tài sản vẫn bị xử lý nghiêm."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-542",
+    "sourceNumber": 542,
+    "chapterId": "phap-luat",
+    "chapterName": "Chương 2: Những vấn đề cơ bản về Pháp luật",
+    "prompt": "Khi một quy tắc tôn giáo mâu thuẫn trực tiếp với quy định cấm của pháp luật nhà nước (ví dụ hành vi xâm hại tính mạng người khác nhân danh tín ngưỡng), nguyên tắc nào được áp dụng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tín đồ tôn giáo được miễn hoàn toàn trách nhiệm hình sự khi xâm hại người khác."
+      },
+      {
+        "key": "B",
+        "text": "Quy tắc tôn giáo luôn đứng trên Hiến pháp trong mọi trường hợp."
+      },
+      {
+        "key": "C",
+        "text": "Cơ quan nhà nước phải tự động sửa luật cho phù hợp từng tín điều cực đoan."
+      },
+      {
+        "key": "D",
+        "text": "Pháp luật nhà nước có hiệu lực bắt buộc tối cao và mọi công dân đều phải tuân thủ pháp luật, không được viện dẫn tín ngưỡng để vi phạm."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Nhà nước tôn trọng quyền tự do tín ngưỡng, tôn giáo nhưng việc thực hành tín ngưỡng phải nằm trong khuôn khổ pháp luật và không xâm phạm quyền sống, quyền lợi hợp pháp của người khác.",
+    "optionExplanations": {
+      "A": "Không có quyền miễn trừ trách nhiệm hình sự nào cho hành vi bạo lực nhân danh tôn giáo.",
+      "B": "Hiến pháp và pháp luật giữ vị trí tối thượng thống nhất trên toàn lãnh thổ đối với mọi công dân.",
+      "C": "Nhà nước chỉ bảo vệ giá trị văn hóa lành mạnh chứ không hợp thức hóa hành vi gây hại."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-543",
+    "sourceNumber": 543,
+    "chapterId": "phap-luat",
+    "chapterName": "Chương 2: Những vấn đề cơ bản về Pháp luật",
+    "prompt": "Điểm yếu lớn nhất khiến hình thức \"tiền lệ pháp\" (án lệ) dễ gây khó khăn hơn so với văn bản quy phạm pháp luật đối với người dân bình thường là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Án lệ bị cấm lưu trữ bằng chữ viết nên không ai có thể đọc lại."
+      },
+      {
+        "key": "B",
+        "text": "Án lệ luôn hết hiệu lực chỉ sau đúng bảy ngày kể từ khi tuyên án."
+      },
+      {
+        "key": "C",
+        "text": "Án lệ không thể áp dụng cho bất kỳ tranh chấp tài sản nào."
+      },
+      {
+        "key": "D",
+        "text": "Án lệ nằm rải rác trong khối lượng lớn bản án dài và phức tạp nên khó tra cứu hệ thống hóa, đòi hỏi kỹ năng phân tích pháp lý cao."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Văn bản quy phạm pháp luật được pháp điển hóa theo chương, điều ngắn gọn nên dễ tiếp cận; còn án lệ gắn với bối cảnh tình tiết cụ thể nên cần sàng lọc kỹ yếu tố tương đồng khi áp dụng.",
+    "optionExplanations": {
+      "A": "Thực tế án lệ được công bố thành tuyển tập điện tử và sách in chính thức.",
+      "B": "Án lệ không có hạn dùng bảy ngày; nó có giá trị cho tới khi bị thay thế, bãi bỏ hoặc luật mới quy định khác.",
+      "C": "Phần lớn án lệ ở Việt Nam và thế giới giải quyết rất nhiều tranh chấp dân sự, kinh doanh và tài sản."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-544",
+    "sourceNumber": 544,
+    "chapterId": "phap-luat",
+    "chapterName": "Chương 2: Những vấn đề cơ bản về Pháp luật",
+    "prompt": "Trong lý luận về bản chất pháp luật, biểu hiện nào dưới đây phản ánh rõ nét nhất \"tính xã hội\" của pháp luật Việt Nam hiện nay?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pháp luật cho phép doanh nghiệp tự do xả thải độc hại ra sông không cần xử lý."
+      },
+      {
+        "key": "B",
+        "text": "Pháp luật cấm hoàn toàn công dân tiếp cận giáo dục và dịch vụ y tế cơ bản."
+      },
+      {
+        "key": "C",
+        "text": "Pháp luật quy định chuẩn mực an toàn giao thông, bảo vệ môi trường, phòng chống dịch bệnh và hỗ trợ người yếu thế vì lợi ích chung của cộng đồng."
+      },
+      {
+        "key": "D",
+        "text": "Pháp luật chỉ bảo vệ đặc quyền riêng cho một dòng họ quý tộc duy nhất."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Tính xã hội thể hiện vai trò phục vụ lợi ích cộng đồng rộng rãi, duy trì sự an toàn và thúc đẩy phát triển bền vững của toàn xã hội.",
+    "optionExplanations": {
+      "A": "Xả thải độc hại xâm hại trực tiếp đến môi trường chung nên bị pháp luật nghiêm cấm và xử lý.",
+      "B": "Hiến pháp Việt Nam bảo đảm quyền học tập và chăm sóc sức khỏe cho mọi công dân.",
+      "D": "Đặc quyền quý tộc là dấu hiệu đặc trưng của pháp luật phong kiến đẳng cấp."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-545",
+    "sourceNumber": 545,
+    "chapterId": "phap-luat",
+    "chapterName": "Chương 2: Những vấn đề cơ bản về Pháp luật",
+    "prompt": "Một sinh viên phát biểu: \"Pháp luật xã hội chủ nghĩa và pháp luật tư sản đều do giai cấp thống trị ban hành nên chúng không khác nhau về bản chất.\" Điểm sai của lập luận là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vì pháp luật tư sản hoàn toàn không có tính giai cấp."
+      },
+      {
+        "key": "B",
+        "text": "Vì hai kiểu pháp luật này không cùng sử dụng chữ viết để ban hành luật."
+      },
+      {
+        "key": "C",
+        "text": "Vì pháp luật xã hội chủ nghĩa không tồn tại bất kỳ quy tắc bắt buộc nào."
+      },
+      {
+        "key": "D",
+        "text": "Bỏ qua sự khác biệt căn bản về giai cấp thống trị đại diện: pháp luật xã hội chủ nghĩa thể hiện ý chí của đại đa số nhân dân lao động, còn pháp luật tư sản phản ánh ý chí của giai cấp tư sản thiểu số."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Mặc dù có thể kế thừa một số kỹ thuật lập pháp chung của nhân loại, các kiểu pháp luật khác nhau có cơ sở kinh tế và giai cấp nắm quyền hoàn toàn khác nhau.",
+    "optionExplanations": {
+      "A": "Theo học thuyết Mác–Lênin, mọi kiểu pháp luật đều mang tính giai cấp, kể cả pháp luật tư sản.",
+      "B": "Kỹ thuật văn bản thành văn là hình thức chung chứ không tạo nên sự khác biệt về bản chất giai cấp.",
+      "C": "Pháp luật xã hội chủ nghĩa vẫn mang đầy đủ thuộc tính bắt buộc chung và tính cưỡng chế nhà nước."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-546",
+    "sourceNumber": 546,
+    "chapterId": "phap-luat",
+    "chapterName": "Chương 2: Những vấn đề cơ bản về Pháp luật",
+    "prompt": "Khi xét đến \"nguồn pháp luật\" tại Việt Nam theo nghĩa hình thức, yếu tố nào dưới đây KHÔNG được coi là nguồn pháp luật chính thức?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Văn bản quy phạm pháp luật do cơ quan có thẩm quyền ban hành."
+      },
+      {
+        "key": "B",
+        "text": "Tập quán được Nhà nước thừa nhận áp dụng theo điều kiện luật định."
+      },
+      {
+        "key": "C",
+        "text": "Bình luận cá nhân trên mạng xã hội của một người có nhiều lượt theo dõi."
+      },
+      {
+        "key": "D",
+        "text": "Án lệ đã được Hội đồng Thẩm phán lựa chọn và Chánh án công bố."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Nguồn pháp luật phải bảo đảm tính chính danh từ Nhà nước (văn bản quy phạm pháp luật, điều ước quốc tế được phê chuẩn, tập quán được thừa nhận, án lệ được công bố), không bao gồm quan điểm tự phát cá nhân.",
+    "optionExplanations": {
+      "A": "Văn bản quy phạm pháp luật là nguồn chủ yếu và quan trọng nhất của pháp luật Việt Nam.",
+      "B": "Tập quán pháp là nguồn bổ trợ hợp pháp khi đáp ứng đầy đủ điều kiện tại Bộ luật Dân sự.",
+      "D": "Án lệ đã công bố được các Tòa án nghiên cứu, áp dụng khi xét xử vụ việc có tình huống tương tự."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-547",
+    "sourceNumber": 547,
+    "chapterId": "phap-luat",
+    "chapterName": "Chương 2: Những vấn đề cơ bản về Pháp luật",
+    "prompt": "Một học giả nói rằng: \"Pháp luật chỉ có ý nghĩa khi có hành vi vi phạm xảy ra.\" Nhận định này bỏ quên khía cạnh quan trọng nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chức năng bắt buộc mọi công dân phải phạm lỗi ít nhất một lần."
+      },
+      {
+        "key": "B",
+        "text": "Chức năng in ấn văn bản để bán thu lợi nhuận."
+      },
+      {
+        "key": "C",
+        "text": "Chức năng điều chỉnh và chức năng giáo dục hướng dẫn xử sự hợp pháp hằng ngày ngay cả khi không ai vi phạm."
+      },
+      {
+        "key": "D",
+        "text": "Chức năng thay thế hoàn toàn hệ thống giao thông vận tải."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Đại đa số công dân tuân thủ pháp luật tự giác hằng ngày (ký hợp đồng, đi đúng làn đường, nộp thuế) nhờ khuôn mẫu điều chỉnh và tác động giáo dục của pháp luật chứ không đợi đến lúc bị cưỡng chế.",
+    "optionExplanations": {
+      "A": "Mục tiêu cốt lõi của pháp luật là phòng ngừa vi phạm chứ không khuyến khích phạm lỗi.",
+      "B": "Ban hành pháp luật là nhiệm vụ công phi lợi nhuận chứ không phải kinh doanh in ấn.",
+      "D": "Pháp luật điều chỉnh hành vi người tham gia giao thông chứ không thay thế cơ sở hạ tầng."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-548",
+    "sourceNumber": 548,
+    "chapterId": "phap-luat",
+    "chapterName": "Chương 2: Những vấn đề cơ bản về Pháp luật",
+    "prompt": "So với pháp luật chủ nô và pháp luật phong kiến, điểm tiến bộ nổi bật về hình thức pháp lý của pháp luật tư sản là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ghi nhận rộng rãi nguyên tắc bình đẳng hình thức trước pháp luật và phát triển mạnh kỹ thuật lập pháp hiến pháp, pháp điển hóa."
+      },
+      {
+        "key": "B",
+        "text": "Xóa bỏ hoàn toàn sự chênh lệch giàu nghèo trong xã hội tư bản."
+      },
+      {
+        "key": "C",
+        "text": "Quay trở về sử dụng độc quyền tập quán truyền miệng bộ lạc."
+      },
+      {
+        "key": "D",
+        "text": "Cấm hoàn toàn quyền sở hữu tư nhân đối với mọi loại tài sản."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Cách mạng tư sản đã thay thế trật tự đặc quyền đẳng cấp cha truyền con nối bằng Hiến pháp, các đạo luật thành văn minh bạch và nguyên tắc mọi công dân đều bình đẳng về mặt pháp lý trước Tòa án.",
+    "optionExplanations": {
+      "B": "Bất bình đẳng kinh tế thực tế vẫn tồn tại sâu sắc dù về mặt hình thức luật ghi nhận bình đẳng.",
+      "C": "Pháp luật tư sản thúc đẩy mạnh mẽ lập hiến và pháp điển hóa thay vì dựa vào tập quán bộ lạc.",
+      "D": "Trái lại, pháp luật tư sản bảo vệ đặc biệt chặt chẽ chế độ sở hữu tư nhân về tư liệu sản xuất."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-549",
+    "sourceNumber": 549,
+    "chapterId": "phap-luat",
+    "chapterName": "Chương 2: Những vấn đề cơ bản về Pháp luật",
+    "prompt": "Điều gì chứng minh rằng \"tính cưỡng chế\" của pháp luật vẫn tồn tại ngay cả đối với một điều luật trao quyền (ví dụ quyền sở hữu nhà hợp pháp)?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Người sở hữu nhà bắt buộc phải tự đập bỏ ngôi nhà của mình mỗi năm."
+      },
+      {
+        "key": "B",
+        "text": "Người sở hữu nhà không bao giờ được phép bán hoặc cho thuê tài sản."
+      },
+      {
+        "key": "C",
+        "text": "Nhà nước sẽ tịch thu ngay lập tức tài sản của bất kỳ ai sống yên ổn."
+      },
+      {
+        "key": "D",
+        "text": "Mọi chủ thể khác đều bị buộc tôn trọng quyền đó và nếu xâm phạm sẽ phải đối mặt với biện pháp cưỡng chế của Nhà nước."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Tính cưỡng chế không đòi hỏi lúc nào cũng phải áp dụng hình phạt; nó là sức mạnh dự phòng bảo đảm quyền hợp pháp của chủ sở hữu không bị kẻ khác tự tiện xâm phạm.",
+    "optionExplanations": {
+      "A": "Quyền sở hữu bảo vệ tài sản hợp pháp của chủ sở hữu chứ không buộc phá hủy tài sản.",
+      "B": "Quyền định đoạt (bán, tặng cho, cho thuê) là một trong ba quyền năng cơ bản của chủ sở hữu.",
+      "C": "Pháp luật bảo vệ chặt chẽ tài sản hợp pháp và chỉ thu hồi trong trường hợp luật định có bồi thường."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-550",
+    "sourceNumber": 550,
+    "chapterId": "phap-luat",
+    "chapterName": "Chương 2: Những vấn đề cơ bản về Pháp luật",
+    "prompt": "Khái niệm \"chủ nghĩa lập hiến\" và việc xác lập vai trò tối cao của Hiến pháp hướng tới mục tiêu cốt lõi nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Loại bỏ hoàn toàn quyền tiếp cận thông tin pháp luật của công dân."
+      },
+      {
+        "key": "B",
+        "text": "Trao cho cơ quan hành pháp quyền tùy tiện sửa mọi đạo luật bằng thông báo nội bộ."
+      },
+      {
+        "key": "C",
+        "text": "Giới hạn quyền lực nhà nước trong khuôn khổ pháp lý và bảo vệ các quyền cơ bản của con người, công dân."
+      },
+      {
+        "key": "D",
+        "text": "Bắt buộc người dân tuân phục vô điều kiện mọi mệnh lệnh trái luật của quan chức."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Hiến pháp vừa trao thẩm quyền để bộ máy nhà nước hoạt động hiệu quả, vừa đặt ra ranh giới kiểm soát ngăn sự lạm quyền xâm hại quyền tự do, dân chủ của công dân.",
+    "optionExplanations": {
+      "A": "Công khai minh bạch Hiến pháp là nền tảng của xã hội pháp quyền dân chủ.",
+      "B": "Cơ quan hành pháp tuyệt đối không được dùng văn bản dưới luật để trái hoặc sửa đổi đạo luật gốc.",
+      "D": "Công dân có quyền khiếu nại, tố cáo các quyết định hoặc hành vi trái pháp luật của cán bộ công quyền."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-551",
+    "sourceNumber": 551,
+    "chapterId": "phap-luat",
+    "chapterName": "Chương 2: Những vấn đề cơ bản về Pháp luật",
+    "prompt": "Khi phân tích thuộc tính \"tính quy phạm phổ biến\" của pháp luật, trường hợp nào sau đây bị XẾP SAI nếu gọi là quy phạm phổ biến?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quy định mức thuế suất thu nhập doanh nghiệp theo luật thuế."
+      },
+      {
+        "key": "B",
+        "text": "Quy định thời hiệu khởi kiện tranh chấp hợp đồng dân sự."
+      },
+      {
+        "key": "C",
+        "text": "Quyết định cá biệt của Chủ tịch Ủy ban nhân dân tỉnh thưởng tiền cho anh A vì nhặt được của rơi."
+      },
+      {
+        "key": "D",
+        "text": "Quy định mọi người đi xe mô tô phải đội mũ bảo hiểm đạt chuẩn."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Quyết định khen thưởng cá nhân chỉ áp dụng đúng một lần cho đúng một người xác định nên là văn bản áp dụng cá biệt, thiếu tính quy phạm phổ biến lặp đi lặp lại.",
+    "optionExplanations": {
+      "A": "Mức thuế suất luật định ràng buộc chung tất cả các doanh nghiệp đáp ứng điều kiện pháp lý.",
+      "B": "Thời hiệu khởi kiện áp dụng thống nhất cho mọi tranh chấp hợp đồng thuộc phạm vi điều chỉnh.",
+      "D": "Quy định đội mũ bảo hiểm áp dụng lặp đi lặp lại cho mọi người tham gia giao thông bằng xe mô tô."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-552",
+    "sourceNumber": 552,
+    "chapterId": "phap-luat",
+    "chapterName": "Chương 2: Những vấn đề cơ bản về Pháp luật",
+    "prompt": "Trong mối quan hệ giữa \"ý thức pháp luật\" và \"hành vi thực hiện pháp luật\", nhận định nào sau đây là phù hợp thực tế nhất?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ý thức pháp luật chỉ bao gồm sự sợ hãi hình phạt mà không có yếu tố tri thức hay thái độ."
+      },
+      {
+        "key": "B",
+        "text": "Người hoàn toàn không biết gì về pháp luật thì không bao giờ phạm lỗi."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ cần thuộc lòng mọi điều luật thì tự động không bao giờ xảy ra tội phạm."
+      },
+      {
+        "key": "D",
+        "text": "Ý thức pháp luật đúng đắn là cơ sở quan trọng thúc đẩy tuân thủ tự giác, nhưng thực tế vẫn có người hiểu rõ luật vẫn cố tình vi phạm vì động cơ vụ lợi."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Ý thức pháp luật gồm cả tri thức (hiểu biết) lẫn tâm lý, thái độ tôn trọng; vì vậy hiểu luật là điều kiện cần nhưng chưa đủ nếu thiếu ý thức chấp hành nghiêm minh và cơ chế giám sát.",
+    "optionExplanations": {
+      "A": "Ý thức pháp luật là tổng thể tri thức, niềm tin, tình cảm và thái độ đánh giá về pháp luật chứ không riêng nỗi sợ.",
+      "B": "Nguyên tắc chung là không được lấy sự thiếu hiểu biết pháp luật để mặc nhiên miễn trừ mọi trách nhiệm.",
+      "C": "Thực tế nhiều vụ án tham nhũng hoặc lừa đảo do chính những người am hiểu sâu sắc quy định pháp luật thực hiện."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-553",
+    "sourceNumber": 553,
+    "chapterId": "quy-pham-van-ban",
+    "chapterName": "Chương 3: Quy phạm và Văn bản quy phạm pháp luật",
+    "prompt": "Xét câu luật: \"Công dân đủ tuổi theo luật định có nghĩa vụ tham gia nghĩa vụ quân sự.\" Nếu chia cấu trúc logic, bộ phận \"chế tài\" nằm ở đâu trong câu văn đó?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bị ẩn (không thể hiện trực tiếp trong cùng câu văn này mà được quy định ở điều khoản hoặc văn bản pháp luật khác)."
+      },
+      {
+        "key": "B",
+        "text": "Cụm từ \"có nghĩa vụ tham gia nghĩa vụ quân sự\"."
+      },
+      {
+        "key": "C",
+        "text": "Câu văn này hoàn toàn không có giả định lẫn quy định."
+      },
+      {
+        "key": "D",
+        "text": "Cụm từ \"công dân đủ tuổi theo luật định\"."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Một quy phạm pháp luật hoàn chỉnh theo logic gồm giả định, quy định và chế tài, nhưng khi thể hiện thành điều luật, phần chế tài rất thường nằm ở một điều khoản khác hoặc một văn bản xử phạt riêng.",
+    "optionExplanations": {
+      "B": "Cụm từ nêu yêu cầu phải làm gì thuộc bộ phận quy định bắt buộc chứ không phải hình phạt chế tài.",
+      "C": "Câu văn vẫn hiện rõ cả giả định và quy định, chỉ ẩn đi phần chế tài xử lý khi vi phạm.",
+      "D": "Cụm từ nêu chủ thể và điều kiện tuổi thuộc bộ phận giả định, không phải chế tài."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-554",
+    "sourceNumber": 554,
+    "chapterId": "quy-pham-van-ban",
+    "chapterName": "Chương 3: Quy phạm và Văn bản quy phạm pháp luật",
+    "prompt": "Điều 33 Bộ luật Dân sự quy định: \"Cá nhân có quyền sống, quyền được bảo đảm an toàn về tính mạng, sức khỏe, thân thể.\" Bộ phận \"có quyền sống...\" thuộc dạng quy định nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quy định cho phép (trao quyền)."
+      },
+      {
+        "key": "B",
+        "text": "Quy định bắt buộc phải hành động."
+      },
+      {
+        "key": "C",
+        "text": "Quy định nghiêm cấm (cấm đoán)."
+      },
+      {
+        "key": "D",
+        "text": "Chế tài hình sự nghiêm khắc."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Dựa vào tính chất mệnh lệnh, bộ phận quy định chia thành bắt buộc (\"phải\"), cấm đoán (\"không được/nghiêm cấm\") và cho phép/tùy nghi (\"có quyền\"). Câu này trao quyền nhân thân cho cá nhân.",
+    "optionExplanations": {
+      "B": "Quy định bắt buộc đòi hỏi chủ thể phải làm một nghĩa vụ nhất định không được từ chối.",
+      "C": "Quy định cấm đoán dùng các từ như \"cấm\", \"không được\" để ngăn chặn hành vi.",
+      "D": "Điều luật đang ghi nhận quyền nhân thân cơ bản chứ không nêu hình phạt tù hay phạt tiền."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-555",
+    "sourceNumber": 555,
+    "chapterId": "quy-pham-van-ban",
+    "chapterName": "Chương 3: Quy phạm và Văn bản quy phạm pháp luật",
+    "prompt": "Trong cấu trúc điều khoản: \"Nghiêm cấm mọi hành vi bạo lực gia đình\", vì sao sinh viên dễ nhầm từ \"nghiêm cấm\" là chế tài?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vì điều luật không hề chứa chủ thể hay đối tượng điều chỉnh nào."
+      },
+      {
+        "key": "B",
+        "text": "Vì từ \"nghiêm cấm\" luôn là tên gọi của một hình phạt chính trong Bộ luật Hình sự."
+      },
+      {
+        "key": "C",
+        "text": "Vì mọi điều khoản bắt đầu bằng chữ \"nghiêm cấm\" đều là văn bản áp dụng cá biệt."
+      },
+      {
+        "key": "D",
+        "text": "Vì thấy giọng văn nghiêm khắc, nhưng thực chất đó mới là bộ phận quy định cấm đoán (chưa nêu biện pháp xử phạt cụ thể nào)."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Ranh giới giữa quy định cấm đoán và chế tài là rất rõ: quy định cấm đoán nói \"không được làm gì\", còn chế tài mới nói \"nếu làm thì bị phạt gì\".",
+    "optionExplanations": {
+      "A": "Giả định ẩn ở đây chính là mọi cá nhân, tổ chức trong xã hội khi tham gia quan hệ gia đình.",
+      "B": "Hình phạt hình sự là cảnh cáo, phạt tiền, tù có thời hạn... chứ không mang tên \"nghiêm cấm\".",
+      "C": "Đây là quy tắc chung áp dụng lặp lại trên toàn quốc nên là quy phạm pháp luật, không phải cá biệt."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-556",
+    "sourceNumber": 556,
+    "chapterId": "quy-pham-van-ban",
+    "chapterName": "Chương 3: Quy phạm và Văn bản quy phạm pháp luật",
+    "prompt": "Một văn bản có tiêu đề \"Thông tư liên tịch giữa Chánh án Tòa án nhân dân tối cao và Viện trưởng Viện kiểm sát nhân dân tối cao\" có đặc điểm nào đáng lưu ý?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đây chỉ là thư trao đổi riêng tư không có giá trị pháp lý gì."
+      },
+      {
+        "key": "B",
+        "text": "Đây là văn bản quy phạm pháp luật do nhiều cơ quan trung ương có thẩm quyền cùng phối hợp ban hành theo luật định."
+      },
+      {
+        "key": "C",
+        "text": "Văn bản này chỉ có giá trị áp dụng cho duy nhất một phiên tòa rồi tự hủy."
+      },
+      {
+        "key": "D",
+        "text": "Văn bản này có hiệu lực cao hơn cả Hiến pháp và bộ luật của Quốc hội."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Thông tư liên tịch là một hình thức văn bản quy phạm pháp luật hợp pháp được Luật Ban hành văn bản quy phạm pháp luật quy định cho một số chủ thể phối hợp ban hành trong phạm vi nhiệm vụ liên quan.",
+    "optionExplanations": {
+      "A": "Thông tư liên tịch là văn bản quy phạm pháp luật chính thức, khác với công văn trao đổi hành chính.",
+      "C": "Nó đặt ra hướng dẫn thống nhất áp dụng lâu dài cho mọi vụ việc liên quan chứ không riêng một phiên tòa.",
+      "D": "Văn bản dưới luật không bao giờ được có hiệu lực cao hơn Hiến pháp hay đạo luật của Quốc hội."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-557",
+    "sourceNumber": 557,
+    "chapterId": "quy-pham-van-ban",
+    "chapterName": "Chương 3: Quy phạm và Văn bản quy phạm pháp luật",
+    "prompt": "Nếu Nghị định của Chính phủ có một điều khoản mâu thuẫn trực tiếp với quy định của một đạo luật do Quốc hội ban hành (đang có hiệu lực), cơ quan áp dụng pháp luật phải xử lý theo nguyên tắc nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Áp dụng quy định của đạo luật có hiệu lực pháp lý cao hơn."
+      },
+      {
+        "key": "B",
+        "text": "Áp dụng quy định của Nghị định vì Chính phủ ban hành chi tiết hơn."
+      },
+      {
+        "key": "C",
+        "text": "Tự động hủy bỏ đạo luật của Quốc hội để nhường chỗ cho Nghị định."
+      },
+      {
+        "key": "D",
+        "text": "Gắp thăm ngẫu nhiên chọn một trong hai văn bản để áp dụng."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Khi có xung đột giữa các văn bản quy phạm pháp luật khác cấp bậc hiệu lực pháp lý, bắt buộc áp dụng văn bản có hiệu lực pháp lý cao hơn (Luật cao hơn Nghị định).",
+    "optionExplanations": {
+      "B": "Mục đích quy định chi tiết không cho phép Nghị định trái với tinh thần hoặc nội dung của đạo luật gốc.",
+      "C": "Nghị định dưới luật không có thẩm quyền làm mất hiệu lực đạo luật của cơ quan quyền lực cao nhất.",
+      "D": "Hoạt động áp dụng pháp luật tuân thủ nguyên tắc thứ bậc nghiêm ngặt chứ không mang tính ngẫu nhiên."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-558",
+    "sourceNumber": 558,
+    "chapterId": "quy-pham-van-ban",
+    "chapterName": "Chương 3: Quy phạm và Văn bản quy phạm pháp luật",
+    "prompt": "Theo quy tắc chung về thứ tự ưu tiên văn bản trong trường hợp có quy định khác nhau giữa \"luật chung\" và \"luật chuyên ngành\" do cùng Quốc hội ban hành cùng hiệu lực, nhận định nào là hướng phân tích đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mọi luật có tên ngắn hơn luôn tự động thắng mọi luật có tên dài hơn."
+      },
+      {
+        "key": "B",
+        "text": "Nếu hai luật khác nhau thì công dân được quyền vi phạm cả hai."
+      },
+      {
+        "key": "C",
+        "text": "Cần kiểm tra điều khoản áp dụng của cả hai luật và nguyên tắc văn bản ban hành sau cũng như phạm vi điều chỉnh chuyên biệt, không áp dụng máy móc một khẩu hiệu chung chung."
+      },
+      {
+        "key": "D",
+        "text": "Mọi luật in trên giấy khổ lớn luôn có hiệu lực cao hơn luật khổ nhỏ."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Luật Ban hành văn bản quy phạm pháp luật đặt nguyên tắc văn bản ban hành sau ưu tiên hơn nếu cùng cơ quan ban hành; đồng thời nhiều đạo luật chuyên ngành có điều khoản riêng dẫn chiếu phạm vi áp dụng so với bộ luật chung (ví dụ giữa Bộ luật Dân sự và Luật Thương mại).",
+    "optionExplanations": {
+      "A": "Độ dài tên gọi văn bản hoàn toàn không phải tiêu chí xác định thứ bậc pháp lý.",
+      "B": "Xung đột kỹ thuật giữa các quy định phải giải quyết theo quy tắc áp dụng pháp luật chứ không được phép vi phạm.",
+      "D": "Hình thức trình bày khổ giấy không liên quan đến hiệu lực áp dụng pháp luật."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-559",
+    "sourceNumber": 559,
+    "chapterId": "quy-pham-van-ban",
+    "chapterName": "Chương 3: Quy phạm và Văn bản quy phạm pháp luật",
+    "prompt": "Một văn bản quy phạm pháp luật của trung ương được ký ban hành ngày 01/03 và ghi rõ có hiệu lực từ ngày 20/04 cùng năm (đủ từ 45 ngày trở lên theo khung thủ tục thông thường). Điều này phù hợp với quy tắc nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Văn bản trung ương phải chờ tròn đúng mười năm mới được có hiệu lực."
+      },
+      {
+        "key": "B",
+        "text": "Mọi văn bản ký ngày nào bắt buộc phải có hiệu lực ngay trong sáng hôm đó."
+      },
+      {
+        "key": "C",
+        "text": "Hiệu lực thời gian bắt đầu từ ngày ghi trong văn bản, miễn đáp ứng khoảng thời gian tối thiểu theo thủ tục luật định."
+      },
+      {
+        "key": "D",
+        "text": "Không văn bản nào được phép ghi sẵn ngày có hiệu lực ngay trong nội dung."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Khoảng đệm tối thiểu (45 ngày theo khung Luật 2015 cho văn bản trung ương thủ tục thông thường) giúp cơ quan nhà nước và nhân dân có thời gian tiếp cận, chuẩn bị điều kiện thi hành.",
+    "optionExplanations": {
+      "A": "Không có quy định nào buộc phải chờ mười năm để thi hành đạo luật mới.",
+      "B": "Thủ tục thông thường không áp dụng hiệu lực tức thì ngay ngày ký trừ một số thủ tục rút gọn thật sự cấp bách.",
+      "D": "Pháp luật yêu cầu văn bản phải nêu rõ ngày có hiệu lực thi hành."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-560",
+    "sourceNumber": 560,
+    "chapterId": "quy-pham-van-ban",
+    "chapterName": "Chương 3: Quy phạm và Văn bản quy phạm pháp luật",
+    "prompt": "Vì sao một \"công văn trả lời thắc mắc nghiệp vụ\" của Bộ gửi riêng cho một doanh nghiệp KHÔNG thể được trích dẫn như văn bản quy phạm pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vì mọi doanh nghiệp đều bị cấm gửi câu hỏi tới cơ quan nhà nước."
+      },
+      {
+        "key": "B",
+        "text": "Vì công văn là văn bản hành chính thông thường, không nằm trong hệ thống hình thức văn bản quy phạm pháp luật và không đặt ra quy tắc xử sự bắt buộc chung."
+      },
+      {
+        "key": "C",
+        "text": "Vì Bộ hoàn toàn không có thẩm quyền ban hành bất kỳ loại văn bản nào."
+      },
+      {
+        "key": "D",
+        "text": "Vì công văn không được phép đóng dấu đỏ của cơ quan ban hành."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Sinh viên rất dễ nhầm công văn hướng dẫn với thông tư: theo Luật Ban hành văn bản quy phạm pháp luật, công văn không thuộc danh mục văn bản quy phạm pháp luật dù được đăng công khai.",
+    "optionExplanations": {
+      "A": "Doanh nghiệp hoàn toàn có quyền gửi kiến nghị, hỏi hướng dẫn chính sách tới cơ quan quản lý.",
+      "C": "Bộ trưởng vẫn có thẩm quyền ban hành thông tư là văn bản quy phạm pháp luật theo đúng trình tự luật định.",
+      "D": "Công văn hành chính vẫn đóng dấu cơ quan bình thường nhưng không tạo nên nguồn quy phạm mới."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-561",
+    "sourceNumber": 561,
+    "chapterId": "quy-pham-van-ban",
+    "chapterName": "Chương 3: Quy phạm và Văn bản quy phạm pháp luật",
+    "prompt": "Khi một đạo luật sửa đổi, bổ sung chỉ sửa 5 điều của một đạo luật gồm 100 điều đang thi hành, hiệu lực của 95 điều còn lại sẽ như thế nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chuyển thành tập quán dân gian không còn giá trị pháp lý."
+      },
+      {
+        "key": "B",
+        "text": "Tiếp tục giữ nguyên hiệu lực thi hành bình thường."
+      },
+      {
+        "key": "C",
+        "text": "Phải tạm dừng thi hành cả 95 điều trong năm năm chờ đánh giá."
+      },
+      {
+        "key": "D",
+        "text": "Chấm dứt hiệu lực toàn bộ 95 điều kia ngay lập tức."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Sửa đổi, bổ sung một số điều chỉ thay đổi các điều khoản được liệt kê cụ thể; phần còn lại không bị ảnh hưởng vẫn duy trì đầy đủ hiệu lực pháp lý.",
+    "optionExplanations": {
+      "A": "Các điều luật còn nguyên hiệu lực vẫn mang giá trị văn bản quy phạm pháp luật thành văn.",
+      "C": "Không có quy định tạm ngưng năm năm đối với các điều khoản chưa bị sửa đổi.",
+      "D": "Chỉ văn bản thay thế toàn bộ mới làm hết hiệu lực đồng loạt toàn bộ đạo luật cũ."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-562",
+    "sourceNumber": 562,
+    "chapterId": "quy-pham-van-ban",
+    "chapterName": "Chương 3: Quy phạm và Văn bản quy phạm pháp luật",
+    "prompt": "Biện pháp nào dưới đây thuộc phạm vi \"ngưng hiệu lực\" của một văn bản quy phạm pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tạm dừng thi hành văn bản trong một thời gian nhất định theo quyết định của cơ quan có thẩm quyền khi xuất hiện dấu hiệu cần xem xét xử lý."
+      },
+      {
+        "key": "B",
+        "text": "Quốc hội ban hành một đạo luật hoàn toàn mới thay thế luật cũ."
+      },
+      {
+        "key": "C",
+        "text": "Hủy bỏ vĩnh viễn văn bản do hết hạn lịch sử."
+      },
+      {
+        "key": "D",
+        "text": "Áp dụng hồi tố để tăng mức phạt tiền cho người vi phạm năm ngoái."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Cần phân biệt \"ngưng hiệu lực\" (tạm thời dừng thi hành, có thể tiếp tục có hiệu lực trở lại hoặc bị bãi bỏ sau đó) với \"hết hiệu lực / bãi bỏ\" (chấm dứt hẳn giá trị pháp lý).",
+    "optionExplanations": {
+      "B": "Thay thế bằng luật mới làm chấm dứt hiệu lực luật cũ chứ không chỉ tạm ngưng.",
+      "C": "Hủy bỏ hoặc bãi bỏ vĩnh viễn là chấm dứt hiệu lực chứ không phải tạm ngưng.",
+      "D": "Tăng nặng trách nhiệm bằng hồi tố bị nghiêm cấm trong pháp luật Việt Nam."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-563",
+    "sourceNumber": 563,
+    "chapterId": "quy-pham-van-ban",
+    "chapterName": "Chương 3: Quy phạm và Văn bản quy phạm pháp luật",
+    "prompt": "Một văn bản quy phạm pháp luật do Ủy ban nhân dân tỉnh A ban hành hợp pháp thì phạm vi \"hiệu lực về không gian\" thông thường là ở đâu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ trong khuôn viên phòng làm việc của Chủ tịch tỉnh."
+      },
+      {
+        "key": "B",
+        "text": "Trong phạm vi địa giới hành chính của tỉnh A."
+      },
+      {
+        "key": "C",
+        "text": "Trên toàn bộ lãnh thổ của tất cả các nước láng giềng."
+      },
+      {
+        "key": "D",
+        "text": "Trên toàn bộ lãnh thổ quốc gia Việt Nam kể cả các tỉnh khác."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Hiệu lực không gian của văn bản do chính quyền địa phương cấp nào ban hành thì tương ứng giới hạn trong phạm vi đơn vị hành chính của cấp đó.",
+    "optionExplanations": {
+      "A": "Văn bản quy phạm địa phương áp dụng cho toàn bộ cư dân, tổ chức trong tỉnh chứ không riêng trụ sở cơ quan.",
+      "C": "Văn bản địa phương không có hiệu lực ngoài biên giới quốc gia.",
+      "D": "Văn bản của một tỉnh không thể tự tạo nghĩa vụ bắt buộc cho công dân đang cư trú tại tỉnh khác."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-564",
+    "sourceNumber": 564,
+    "chapterId": "quy-pham-van-ban",
+    "chapterName": "Chương 3: Quy phạm và Văn bản quy phạm pháp luật",
+    "prompt": "Giữa hai văn bản \"Bộ luật\" và \"Luật\" do Quốc hội Việt Nam ban hành (ví dụ Bộ luật Dân sự và Luật Hôn nhân và gia đình), mối quan hệ về thứ bậc hiệu lực pháp lý là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Luật chỉ ngang bậc với Thông tư của Bộ trưởng."
+      },
+      {
+        "key": "B",
+        "text": "Bộ luật luôn có hiệu lực cao hơn cả Hiến pháp quốc gia."
+      },
+      {
+        "key": "C",
+        "text": "Cùng một bậc hiệu lực pháp lý do đều là đạo luật do Quốc hội thông qua."
+      },
+      {
+        "key": "D",
+        "text": "Bộ luật thấp hơn Nghị định của Chính phủ vì nhiều chữ hơn."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Chữ \"Bộ luật\" chỉ thể hiện quy mô pháp điển hóa rộng và bao quát cả một lĩnh vực lớn, chứ không tạo ra một bậc hiến định cao hơn \"Luật\"; cả hai đều đứng ngay dưới Hiến pháp.",
+    "optionExplanations": {
+      "A": "Thông tư là văn bản dưới luật có thứ bậc thấp hơn rất nhiều so với Luật của Quốc hội.",
+      "B": "Hiến pháp là văn bản duy nhất có hiệu lực pháp lý tối cao đứng trên mọi bộ luật và luật.",
+      "D": "Nghị định là văn bản dưới luật nhằm quy định chi tiết luật và bộ luật, không thể cao hơn Bộ luật."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-565",
+    "sourceNumber": 565,
+    "chapterId": "quy-pham-van-ban",
+    "chapterName": "Chương 3: Quy phạm và Văn bản quy phạm pháp luật",
+    "prompt": "Khi một điều khoản ghi: \"Hợp đồng lao động hết hạn mà người lao động vẫn tiếp tục làm việc thì trong thời hạn 30 ngày hai bên phải ký kết hợp đồng mới.\" Bộ phận \"trong thời hạn 30 ngày hai bên phải ký kết hợp đồng mới\" là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Lời nói đầu không mang tính bắt buộc."
+      },
+      {
+        "key": "B",
+        "text": "Quy định."
+      },
+      {
+        "key": "C",
+        "text": "Chế tài."
+      },
+      {
+        "key": "D",
+        "text": "Giả định."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Phần mô tả tình huống \"hợp đồng hết hạn nhưng vẫn tiếp tục làm việc\" là giả định; phần nêu nghĩa vụ phải làm (\"phải ký kết hợp đồng mới trong 30 ngày\") là bộ phận quy định bắt buộc.",
+    "optionExplanations": {
+      "A": "Đây là quy phạm pháp luật bắt buộc thi hành chứ không phải lời tuyên ngôn mở đầu.",
+      "C": "Chế tài phải nêu hậu quả pháp lý bất lợi nếu vi phạm chứ không phải yêu cầu hành động bình thường.",
+      "D": "Giả định là vế đặt ra hoàn cảnh ban đầu trước khi nêu nghĩa vụ phải thực hiện."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-566",
+    "sourceNumber": 566,
+    "chapterId": "quy-pham-van-ban",
+    "chapterName": "Chương 3: Quy phạm và Văn bản quy phạm pháp luật",
+    "prompt": "Quyết định bãi bỏ một văn bản quy phạm pháp luật trái pháp luật của Bộ trưởng thuộc thẩm quyền của chủ thể nào theo nguyên tắc kiểm tra văn bản?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Giám đốc một công ty tư nhân đang bị thanh tra."
+      },
+      {
+        "key": "B",
+        "text": "Một nhóm công dân tự tổ chức biểu quyết ngoài công viên."
+      },
+      {
+        "key": "C",
+        "text": "Thủ tướng Chính phủ (hoặc cơ quan cấp trên có thẩm quyền theo luật định) đình chỉ việc thi hành hoặc bãi bỏ."
+      },
+      {
+        "key": "D",
+        "text": "Chủ tịch Ủy ban nhân dân một xã bất kỳ."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Thủ tướng Chính phủ có quyền đình chỉ việc thi hành, bãi bỏ văn bản của Bộ trưởng trái Hiến pháp, luật và nghị quyết của Quốc hội, Chính phủ để bảo đảm tính thống nhất pháp chế.",
+    "optionExplanations": {
+      "A": "Doanh nghiệp tư nhân chỉ có quyền kiến nghị, khiếu nại chứ không có quyền bãi bỏ văn bản nhà nước.",
+      "B": "Quyết định hành chính bãi bỏ chỉ do cơ quan công quyền có thẩm quyền ban hành theo trình tự luật định.",
+      "D": "Chính quyền cấp xã không có thẩm quyền hủy bỏ văn bản quy phạm của thành viên Chính phủ."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-567",
+    "sourceNumber": 567,
+    "chapterId": "quy-pham-van-ban",
+    "chapterName": "Chương 3: Quy phạm và Văn bản quy phạm pháp luật",
+    "prompt": "Mục tiêu lớn nhất của yêu cầu \"phải đăng Công báo\" đối với văn bản quy phạm pháp luật do cơ quan trung ương ban hành là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Thu lệ phí xuất bản bắt buộc từ từng hộ gia đình."
+      },
+      {
+        "key": "B",
+        "text": "Bảo đảm tính công khai, minh bạch để mọi cơ quan, tổ chức, cá nhân tiếp cận văn bản chính thống trước khi có hiệu lực thi hành."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ để lưu kho kín giữ bí mật tuyệt đối tránh cho người dân đọc."
+      },
+      {
+        "key": "D",
+        "text": "Xóa bỏ mọi bản thảo gốc đã lưu tại Quốc hội."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Công báo là ấn phẩm pháp lý chính thức của Nhà nước; theo nguyên tắc chung của Luật Ban hành văn bản quy phạm pháp luật, văn bản không đăng Công báo đúng quy định sẽ ảnh hưởng tới khả năng phát sinh hiệu lực.",
+    "optionExplanations": {
+      "A": "Công báo điện tử được cung cấp miễn phí rộng rãi cho nhân dân tra cứu.",
+      "C": "Ngược lại, đăng Công báo nhằm phổ biến rộng rãi công khai chứ không giữ bí mật.",
+      "D": "Bản gốc văn bản vẫn được lưu trữ chặt chẽ theo chế độ văn thư lưu trữ nhà nước."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-568",
+    "sourceNumber": 568,
+    "chapterId": "quy-pham-van-ban",
+    "chapterName": "Chương 3: Quy phạm và Văn bản quy phạm pháp luật",
+    "prompt": "Khi phân tích điều luật: \"Người điều khiển xe đạp không được buông cả hai tay\", chủ thể nào nằm trong phần giả định và cách xử sự cấm nằm ở phần quy định?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Giả định là \"không được buông\"; quy định là \"xe đạp\"."
+      },
+      {
+        "key": "B",
+        "text": "Giả định là \"người điều khiển xe đạp\"; quy định là \"không được buông cả hai tay\"."
+      },
+      {
+        "key": "C",
+        "text": "Câu văn hoàn toàn không có chủ thể lẫn hành vi."
+      },
+      {
+        "key": "D",
+        "text": "Toàn bộ câu chỉ chứa chế tài phạt tiền."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Việc tách chuẩn xác giả định (\"ai, trong hoàn cảnh nào\") và quy định (\"được làm, phải làm hay cấm làm gì\") giúp nhận diện nhanh các quy phạm thiếu chế tài trực tiếp.",
+    "optionExplanations": {
+      "A": "Bị đảo lộn vai trò logic giữa chủ thể thực hiện hoàn cảnh và nội dung quy tắc cấm.",
+      "C": "Chủ thể (người điều khiển xe đạp) và hành vi bị cấm (buông cả hai tay) đều hiện diện rất rõ.",
+      "D": "Câu văn không hề nhắc tới số tiền phạt hay hình thức xử lý vi phạm nào."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-569",
+    "sourceNumber": 569,
+    "chapterId": "quan-he-phap-luat",
+    "chapterName": "Chương 4: Quan hệ pháp luật và Sự kiện pháp lý",
+    "prompt": "Một người bị tuyên bố \"hạn chế năng lực hành vi dân sự\" do nghiện ma túy phá tán tài sản gia đình thì giao dịch tài sản của họ (trừ nhu cầu sinh hoạt hằng ngày) chịu cơ chế nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Họ vẫn tự do ký bán căn nhà duy nhất của gia đình mà không ai được cản."
+      },
+      {
+        "key": "B",
+        "text": "Họ bị cấm vĩnh viễn mua cả một ổ bánh mì ăn sáng."
+      },
+      {
+        "key": "C",
+        "text": "Phải có sự đồng ý của người đại diện theo pháp luật."
+      },
+      {
+        "key": "D",
+        "text": "Họ hoàn toàn mất năng lực pháp luật dân sự và không được thừa kế tài sản."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Điều 24 Bộ luật Dân sự năm 2015 quy định giao dịch liên quan đến tài sản của người bị hạn chế năng lực hành vi phải có sự đồng ý của người đại diện, trừ giao dịch phục vụ nhu cầu sinh hoạt hằng ngày.",
+    "optionExplanations": {
+      "A": "Mục đích chính của quy định này là ngăn ngừa việc tự ý phá tán tài sản quan trọng của gia đình.",
+      "B": "Luật vẫn cho phép tự thực hiện giao dịch phục vụ nhu cầu sinh hoạt hằng ngày thiết yếu.",
+      "D": "Hạn chế năng lực hành vi không làm mất năng lực pháp luật dân sự hay quyền thừa kế."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-570",
+    "sourceNumber": 570,
+    "chapterId": "quan-he-phap-luat",
+    "chapterName": "Chương 4: Quan hệ pháp luật và Sự kiện pháp lý",
+    "prompt": "So sánh trường hợp \"chết tự nhiên do tuổi già\" và \"bị sát hại có chủ đích\" khi làm chấm dứt quan hệ hôn nhân và mở thừa kế: yếu tố nào thuộc sự biến, yếu tố nào là hành vi?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chết tự nhiên do tuổi già là sự biến tuyệt đối; hành vi sát hại là hành vi trái pháp luật (tuy nhiên hậu quả cái chết mở thừa kế vẫn là hệ quả pháp lý)."
+      },
+      {
+        "key": "B",
+        "text": "Chết do tuổi già là hành vi cố ý của chính người đã khuất."
+      },
+      {
+        "key": "C",
+        "text": "Cả hai đều là sự biến tuyệt đối giống hệt nhau về bản chất."
+      },
+      {
+        "key": "D",
+        "text": "Cả hai sự kiện đều không bao giờ làm phát sinh quan hệ pháp luật thừa kế."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Cần phân biệt kỹ nguồn gốc phát sinh sự kiện: tự nhiên ngoài ý chí con người là sự biến, còn tác động có ý thức của con người là hành vi pháp lý.",
+    "optionExplanations": {
+      "B": "Lão hóa tự nhiên dẫn tới tử vong nằm ngoài ý muốn chủ quan của con người.",
+      "C": "Sát hại xuất phát trực tiếp từ hành vi chủ ý của hung thủ chứ không phải hiện tượng tự nhiên thuần túy.",
+      "D": "Theo Bộ luật Dân sự, thời điểm người đó chết (dù tự nhiên hay bị hại) đều mở thừa kế tài sản."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-571",
+    "sourceNumber": 571,
+    "chapterId": "quan-he-phap-luat",
+    "chapterName": "Chương 4: Quan hệ pháp luật và Sự kiện pháp lý",
+    "prompt": "Pháp nhân \"chi nhánh\" của một công ty cổ phần có được coi là một pháp nhân độc lập riêng biệt với công ty mẹ không?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Có, nếu chi nhánh đặt trụ sở ở một tỉnh khác với công ty mẹ."
+      },
+      {
+        "key": "B",
+        "text": "Không, vì chi nhánh chỉ là một hợp đồng mua bán hàng hóa tạm thời."
+      },
+      {
+        "key": "C",
+        "text": "Có, vì chi nhánh có tên bảng hiệu treo trước cửa khác với trụ sở chính."
+      },
+      {
+        "key": "D",
+        "text": "Không, chi nhánh là đơn vị phụ thuộc của pháp nhân, không có tư cách pháp nhân độc lập và nhân danh công ty mẹ theo ủy quyền."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Điều 84 Bộ luật Dân sự năm 2015 xác định chi nhánh và văn phòng đại diện là đơn vị phụ thuộc, không có tư cách pháp nhân độc lập; mọi nghĩa vụ phát sinh từ hoạt động chi nhánh thuộc trách nhiệm của pháp nhân công ty.",
+    "optionExplanations": {
+      "A": "Vị trí địa lý khác tỉnh không làm biến đơn vị phụ thuộc thành pháp nhân độc lập.",
+      "B": "Chi nhánh là cơ cấu tổ chức lâu dài đăng ký hợp pháp chứ không phải hợp đồng mua bán tạm thời.",
+      "C": "Có biển hiệu riêng chỉ là nhận diện địa điểm giao dịch chứ không tạo tài sản độc lập của pháp nhân mới."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-572",
+    "sourceNumber": 572,
+    "chapterId": "quan-he-phap-luat",
+    "chapterName": "Chương 4: Quan hệ pháp luật và Sự kiện pháp lý",
+    "prompt": "Một người đã thành niên hoàn toàn minh mẫn nhưng do bị tai nạn chấn thương gặp khó khăn trong giao tiếp, nhận thức nên không tự làm chủ hoàn toàn hành vi (chưa đến mức mất năng lực). Bộ luật Dân sự xếp họ vào diện nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Người chưa thành niên dưới sáu tuổi."
+      },
+      {
+        "key": "B",
+        "text": "Người không phải là công dân hợp pháp."
+      },
+      {
+        "key": "C",
+        "text": "Người có khó khăn trong nhận thức, làm chủ hành vi."
+      },
+      {
+        "key": "D",
+        "text": "Người bị tước vĩnh viễn toàn bộ năng lực pháp luật."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Điều 23 Bộ luật Dân sự năm 2015 bổ sung chế định \"người có khó khăn trong nhận thức, làm chủ hành vi\" để Tòa án chỉ định người giám hộ phù hợp nhằm bảo vệ tối đa quyền lợi người yếu thế.",
+    "optionExplanations": {
+      "A": "Tuổi tác thực tế của người thành niên không bị thay đổi thành trẻ dưới sáu tuổi.",
+      "B": "Tình trạng sức khỏe hoàn toàn không làm mất quốc tịch hay tư cách công dân.",
+      "D": "Người này vẫn giữ nguyên đầy đủ năng lực pháp luật dân sự cơ bản."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-573",
+    "sourceNumber": 573,
+    "chapterId": "quan-he-phap-luat",
+    "chapterName": "Chương 4: Quan hệ pháp luật và Sự kiện pháp lý",
+    "prompt": "Khi phân tích một quan hệ pháp luật vay tiền giữa anh K (cho vay) và anh L (đi vay), quyền yêu cầu trả nợ đúng hạn của anh K tương ứng với yếu tố nào của anh L?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nghĩa vụ pháp lý phải hoàn trả tiền gốc và lãi đúng thỏa thuận hợp pháp."
+      },
+      {
+        "key": "B",
+        "text": "Khách thể tự do đi lại của anh L."
+      },
+      {
+        "key": "C",
+        "text": "Quyền tùy ý xóa bỏ hợp đồng không cần trả tiền."
+      },
+      {
+        "key": "D",
+        "text": "Tư cách pháp nhân của ngân hàng nhà nước."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Trong quan hệ pháp luật song vụ, quyền chủ thể của bên này bao giờ cũng gắn kết đối xứng với nghĩa vụ pháp lý của bên kia.",
+    "optionExplanations": {
+      "B": "Quyền tự do đi lại không phải nghĩa vụ tài sản đối xứng trong giao dịch vay tiền.",
+      "C": "Bên vay không có quyền đơn phương hủy bỏ nghĩa vụ trả nợ đã cam kết hợp pháp.",
+      "D": "Giao dịch cá nhân giữa hai anh em không liên quan tư cách pháp nhân của ngân hàng nhà nước."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-574",
+    "sourceNumber": 574,
+    "chapterId": "quan-he-phap-luat",
+    "chapterName": "Chương 4: Quan hệ pháp luật và Sự kiện pháp lý",
+    "prompt": "Trong các sự kiện pháp lý sau, trường hợp nào là \"sự biến tương đối\" chứ KHÔNG phải \"sự biến tuyệt đối\"?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Người cao tuổi qua đời do suy tim tự nhiên tại nhà riêng."
+      },
+      {
+        "key": "B",
+        "text": "Một người châm lửa đốt cỏ bất cẩn làm bùng phát đám cháy rừng lan rộng khi gió lớn thổi tới gây thiệt hại nhà dân."
+      },
+      {
+        "key": "C",
+        "text": "Mưa đá tự nhiên làm vỡ kính nhà kính trồng hoa của nông dân."
+      },
+      {
+        "key": "D",
+        "text": "Động đất dưới đáy biển tạo sóng thần tràn vào bờ."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Sự biến tương đối có điểm khởi đầu bắt nguồn từ một hành vi của con người, sau đó phát triển tiếp ngoài tầm kiểm soát ý chí của họ theo quy luật tự nhiên gây ra hệ quả pháp lý.",
+    "optionExplanations": {
+      "A": "Cái chết tự nhiên do tuổi già/bệnh lý nằm ngoài ý chí con người nên là sự biến tuyệt đối.",
+      "C": "Mưa đá tự nhiên hoàn toàn không bắt nguồn từ hành vi nào của con người nên là sự biến tuyệt đối.",
+      "D": "Động đất và sóng thần tự nhiên là ví dụ điển hình của sự biến tuyệt đối."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-575",
+    "sourceNumber": 575,
+    "chapterId": "quan-he-phap-luat",
+    "chapterName": "Chương 4: Quan hệ pháp luật và Sự kiện pháp lý",
+    "prompt": "Một sinh viên năm nhất 18 tuổi đầy đủ nhận thức muốn lập di chúc hợp pháp để lại số tiền tiết kiệm riêng. Về năng lực chủ thể, điều này có được phép không?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Không, chỉ người đã kết hôn mới có quyền lập di chúc."
+      },
+      {
+        "key": "B",
+        "text": "Được phép hoàn toàn vì người từ đủ 18 tuổi có năng lực hành vi dân sự đầy đủ."
+      },
+      {
+        "key": "C",
+        "text": "Không, chỉ người từ đủ 60 tuổi mới có quyền lập di chúc."
+      },
+      {
+        "key": "D",
+        "text": "Phải đợi sau khi tốt nghiệp đại học mới có năng lực pháp luật."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Người thành niên từ đủ 18 tuổi không bị hạn chế hay mất năng lực hành vi đều có toàn quyền định đoạt tài sản hợp pháp của mình thông qua di chúc theo Bộ luật Dân sự.",
+    "optionExplanations": {
+      "A": "Tình trạng hôn nhân không phải điều kiện để có quyền định đoạt tài sản riêng bằng di chúc.",
+      "C": "Pháp luật không giới hạn độ tuổi lập di chúc ở mốc 60 tuổi; thậm chí người từ đủ 15 đến dưới 18 tuổi vẫn lập được nếu có sự đồng ý của cha mẹ hoặc người giám hộ.",
+      "D": "Năng lực pháp luật có từ lúc sinh ra, hoàn toàn không phụ thuộc bằng tốt nghiệp đại học."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-576",
+    "sourceNumber": 576,
+    "chapterId": "quan-he-phap-luat",
+    "chapterName": "Chương 4: Quan hệ pháp luật và Sự kiện pháp lý",
+    "prompt": "Khái niệm \"chủ thể đặc biệt\" trong quan hệ pháp luật dùng để chỉ chủ thể nào sau đây?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tất cả trẻ em dưới sáu tuổi đang học mẫu giáo."
+      },
+      {
+        "key": "B",
+        "text": "Mọi công ty trách nhiệm hữu hạn một thành viên."
+      },
+      {
+        "key": "C",
+        "text": "Mọi người lao động phổ thông làm việc theo ca."
+      },
+      {
+        "key": "D",
+        "text": "Nhà nước (trong một số quan hệ đặc thù như hiến pháp, hành chính, hình sự, sở hữu tài sản công hoặc phát hành công trái quốc gia)."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Nhà nước là chủ thể đặc biệt vì có chủ quyền quốc gia, quyền lực công và chỉ tham gia với tư cách đặc thù trong các lĩnh vực quan hệ pháp luật tối cao hoặc đối ngoại.",
+    "optionExplanations": {
+      "A": "Trẻ em dưới sáu tuổi là cá nhân tham gia quan hệ thông qua người đại diện.",
+      "B": "Công ty là pháp nhân thương mại thông thường tham gia quan hệ dân sự, kinh doanh.",
+      "C": "Người lao động là cá nhân bình thường tham gia quan hệ lao động."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-577",
+    "sourceNumber": 577,
+    "chapterId": "quan-he-phap-luat",
+    "chapterName": "Chương 4: Quan hệ pháp luật và Sự kiện pháp lý",
+    "prompt": "Nếu hai bên thỏa thuận ký hợp đồng mua bán ma túy trái phép thì giao dịch này có tạo thành một \"quan hệ pháp luật mua bán hợp pháp\" được Nhà nước bảo vệ không?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Có, nếu giá trị giao dịch lớn hơn một tỷ đồng."
+      },
+      {
+        "key": "B",
+        "text": "Không, hợp đồng vô hiệu do vi phạm điều cấm của pháp luật và không phát sinh quyền được Nhà nước cưỡng chế bảo vệ thực hiện giao dịch trái luật."
+      },
+      {
+        "key": "C",
+        "text": "Có, vì mọi thỏa thuận dân sự đều đứng trên quy định hình sự."
+      },
+      {
+        "key": "D",
+        "text": "Có, vì cả hai bên đều đã tự nguyện ký tên vào giấy tờ."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Quyền tự do thỏa thuận trong dân sự luôn bị giới hạn bởi điều cấm của luật và đạo đức xã hội; giao dịch ma túy vô hiệu ngay từ đầu và còn kéo theo trách nhiệm hình sự.",
+    "optionExplanations": {
+      "A": "Giá trị giao dịch càng lớn thì tính chất nguy hiểm hình sự càng nghiêm trọng.",
+      "C": "Không giao dịch tư nhân nào được phép trái với luật hình sự và điều cấm của luật.",
+      "D": "Sự tự nguyện không hợp pháp hóa được hành vi bị pháp luật nghiêm cấm."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-578",
+    "sourceNumber": 578,
+    "chapterId": "quan-he-phap-luat",
+    "chapterName": "Chương 4: Quan hệ pháp luật và Sự kiện pháp lý",
+    "prompt": "Sự khác biệt giữa \"quyền sở hữu\" và \"quyền sử dụng\" trên khía cạnh quan hệ pháp luật được minh họa chính xác nhất ở ví dụ nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Người thuê nhà được quyền tự ý bán đứt căn nhà cho người thứ ba mà không cần hỏi chủ."
+      },
+      {
+        "key": "B",
+        "text": "Người mượn xe máy không bao giờ được phép chạy xe ra đường."
+      },
+      {
+        "key": "C",
+        "text": "Người thuê nhà hợp pháp có quyền sử dụng căn nhà theo hợp đồng nhưng không phải chủ sở hữu nên không có quyền tự ý bán căn nhà đó."
+      },
+      {
+        "key": "D",
+        "text": "Chủ nhà cho thuê rồi thì vĩnh viễn mất luôn quyền sở hữu tài sản."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Quyền sở hữu gồm đủ ba quyền năng: chiếm hữu, sử dụng và định đoạt; người thuê hợp pháp chỉ nhận chuyển giao tạm thời quyền chiếm hữu và sử dụng chứ không nhận quyền định đoạt bán tài sản.",
+    "optionExplanations": {
+      "A": "Bán tài sản thuộc quyền định đoạt của chủ sở hữu; người thuê tự bán sẽ vi phạm pháp luật.",
+      "B": "Mượn xe máy hợp pháp chính là để thực hiện quyền sử dụng tạm thời tài sản theo thỏa thuận.",
+      "D": "Hết hạn hợp đồng thuê, chủ sở hữu vẫn nhận lại toàn bộ quyền trực tiếp khai thác tài sản của mình."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-579",
+    "sourceNumber": 579,
+    "chapterId": "quan-he-phap-luat",
+    "chapterName": "Chương 4: Quan hệ pháp luật và Sự kiện pháp lý",
+    "prompt": "Một tổ chức muốn có \"năng lực pháp luật hành chính\" với tư cách cơ quan quản lý nhà nước khác gì với một doanh nghiệp tư nhân?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hai chủ thể này hoàn toàn có thẩm quyền ban hành nghị định như nhau."
+      },
+      {
+        "key": "B",
+        "text": "Cơ quan nhà nước không cần căn cứ vào bất kỳ quy định pháp luật nào."
+      },
+      {
+        "key": "C",
+        "text": "Doanh nghiệp tư nhân có quyền tự ý lập tòa án riêng xử phạt đối thủ cạnh tranh."
+      },
+      {
+        "key": "D",
+        "text": "Thẩm quyền của cơ quan nhà nước xuất phát từ chức năng quyền lực công do Hiến pháp và pháp luật trao; doanh nghiệp hoạt động theo đăng ký kinh doanh bình đẳng."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Cơ quan hành chính nhà nước tham gia quan hệ pháp luật với tư cách mang quyền lực công để quản lý xã hội, khác hẳn địa vị bình đẳng của các pháp nhân kinh doanh tư nhân.",
+    "optionExplanations": {
+      "A": "Chỉ Chính phủ mới có thẩm quyền ban hành nghị định quy phạm pháp luật.",
+      "B": "Cơ quan nhà nước chỉ được làm những gì pháp luật cho phép theo nguyên tắc pháp quyền.",
+      "C": "Quyền tài phán thuộc độc quyền hệ thống Tòa án nhà nước chứ không trao cho doanh nghiệp tư."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-580",
+    "sourceNumber": 580,
+    "chapterId": "quan-he-phap-luat",
+    "chapterName": "Chương 4: Quan hệ pháp luật và Sự kiện pháp lý",
+    "prompt": "Điều gì xảy ra nếu một bên trong hợp đồng dân sự hợp pháp qua đời trước khi nghĩa vụ trả tiền vay hoàn tất (và tài sản người chết vẫn còn để lại)?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mọi khoản nợ hợp pháp tự động xóa sạch hoàn toàn bất kể di sản lớn thế nào."
+      },
+      {
+        "key": "B",
+        "text": "Người cho vay được phép bắt giữ con cái người chết để trừ nợ suốt đời."
+      },
+      {
+        "key": "C",
+        "text": "Toàn bộ tài sản của người chết tự động sung công mà chủ nợ không được đòi."
+      },
+      {
+        "key": "D",
+        "text": "Quan hệ nghĩa vụ tài sản không mặc nhiên biến mất mà người thừa kế có trách nhiệm thực hiện trong phạm vi di sản do người chết để lại."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Điều 615 Bộ luật Dân sự năm 2015 quy định người hưởng thừa kế phải thực hiện nghĩa vụ tài sản trong phạm vi di sản để lại (không phải lấy tài sản riêng vượt quá di sản để trả thay).",
+    "optionExplanations": {
+      "A": "Chủ nợ hợp pháp vẫn được ưu tiên thanh toán từ khối di sản trước khi chia phần còn lại cho người thừa kế.",
+      "B": "Pháp luật nghiêm cấm hành vi giam giữ người hoặc gán nợ thân thể.",
+      "C": "Di sản dùng để thanh toán nghĩa vụ hợp pháp và phân chia thừa kế theo quy định chứ không sung công tùy tiện."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-581",
+    "sourceNumber": 581,
+    "chapterId": "quan-he-phap-luat",
+    "chapterName": "Chương 4: Quan hệ pháp luật và Sự kiện pháp lý",
+    "prompt": "Trong quan hệ pháp luật lao động giữa công ty may và công nhân, đâu là \"sự kiện pháp lý\" trực tiếp làm chấm dứt quan hệ lao động hợp pháp?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mùa mưa bão kéo dài khiến đường phố ngập nhẹ."
+      },
+      {
+        "key": "B",
+        "text": "Công nhân đi ăn cơm trưa tại căn tin công ty."
+      },
+      {
+        "key": "C",
+        "text": "Hợp đồng lao động hết hạn và hai bên thỏa thuận không tiếp tục gia hạn thêm."
+      },
+      {
+        "key": "D",
+        "text": "Công ty thay đổi màu sơn logo ngoài cổng bảo vệ."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Sự kiện làm phát sinh, thay đổi hay chấm dứt quan hệ pháp luật phải là sự kiện được luật gắn trực tiếp với hệ quả đó (như hết hạn hợp đồng, nghỉ việc hợp pháp hoặc sa thải đúng luật).",
+    "optionExplanations": {
+      "A": "Ngập nhẹ giao thông không mặc nhiên chấm dứt hiệu lực hợp đồng lao động.",
+      "B": "Sinh hoạt ăn trưa thông thường không làm thay đổi hay chấm dứt tư cách người lao động.",
+      "D": "Thay đổi màu sơn logo không tác động tới quyền và nghĩa vụ trong hợp đồng lao động."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-582",
+    "sourceNumber": 582,
+    "chapterId": "quan-he-phap-luat",
+    "chapterName": "Chương 4: Quan hệ pháp luật và Sự kiện pháp lý",
+    "prompt": "Một cặp vợ chồng cùng làm thủ tục ly hôn tại Tòa án nhân dân. Quan hệ pháp luật hôn nhân chấm dứt chính thức vào thời điểm nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kể từ ngày bản án, quyết định ly hôn của Tòa án có hiệu lực pháp luật."
+      },
+      {
+        "key": "B",
+        "text": "Kể từ ngày hai người cãi nhau và dọn ra sống riêng."
+      },
+      {
+        "key": "C",
+        "text": "Kể từ lúc một người nói lời chia tay qua điện thoại."
+      },
+      {
+        "key": "D",
+        "text": "Kể từ ngày một người tự viết giấy ly hôn đặt trên bàn."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Ly hôn là sự kiện pháp lý đặc biệt đòi hỏi phán quyết công quyền của Tòa án; sống ly thân hay giấy viết tay riêng chưa làm chấm dứt quan hệ hôn nhân hợp pháp.",
+    "optionExplanations": {
+      "B": "Sống ly thân không làm chấm dứt quan hệ vợ chồng về mặt pháp lý tài sản và nhân thân.",
+      "C": "Lời nói chia tay qua điện thoại chỉ mang ý nghĩa tình cảm, không tạo hệ quả pháp lý chấm dứt hôn nhân.",
+      "D": "Giấy ly hôn viết tay không có giá trị pháp lý thay thế bản án, quyết định của Tòa án."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-583",
+    "sourceNumber": 583,
+    "chapterId": "quan-he-phap-luat",
+    "chapterName": "Chương 4: Quan hệ pháp luật và Sự kiện pháp lý",
+    "prompt": "Khi một công ty nước ngoài đầu tư mở dự án sản xuất tại Việt Nam và thuê nhân sự Việt Nam, nhận định nào sau đây về \"chủ thể nước ngoài\" là đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Người và tổ chức nước ngoài bị cấm tuyệt đối tham gia mọi giao dịch dân sự tại Việt Nam."
+      },
+      {
+        "key": "B",
+        "text": "Chủ thể nước ngoài luôn được miễn hoàn toàn nghĩa vụ nộp thuế và tuân thủ luật lao động."
+      },
+      {
+        "key": "C",
+        "text": "Mọi công ty nước ngoài tự động trở thành cơ quan lập pháp địa phương tại Việt Nam."
+      },
+      {
+        "key": "D",
+        "text": "Chủ thể nước ngoài vẫn được tham gia quan hệ pháp luật tại Việt Nam khi đáp ứng đầy đủ điều kiện về năng lực chủ thể và tuân thủ pháp luật Việt Nam (cùng điều ước quốc tế liên quan)."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Pháp luật Việt Nam bảo đảm quyền đầu tư, kinh doanh hợp pháp của cá nhân, tổ chức nước ngoài nhưng đặt trong khuôn khổ tôn trọng pháp luật nội địa và các cam kết quốc tế.",
+    "optionExplanations": {
+      "A": "Nhà nước Việt Nam khuyến khích thu hút đầu tư và giao lưu dân sự quốc tế hợp pháp.",
+      "B": "Mọi chủ thể hoạt động trên lãnh thổ Việt Nam đều phải tuân thủ pháp luật Việt Nam (trừ quyền miễn trừ ngoại giao theo luật).",
+      "C": "Tổ chức kinh doanh nước ngoài không bao giờ có thẩm quyền công quyền lập pháp."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-584",
+    "sourceNumber": 584,
+    "chapterId": "quan-he-phap-luat",
+    "chapterName": "Chương 4: Quan hệ pháp luật và Sự kiện pháp lý",
+    "prompt": "Điểm cốt lõi khiến \"quan hệ pháp luật\" khác với \"quan hệ xã hội thông thường\" (ví dụ tình bạn thân thiết) là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quan hệ pháp luật chỉ xảy ra khi hai bên đang có tranh chấp tại tòa án."
+      },
+      {
+        "key": "B",
+        "text": "Quan hệ pháp luật chỉ tồn tại giữa những người không quen biết nhau."
+      },
+      {
+        "key": "C",
+        "text": "Quan hệ pháp luật được điều chỉnh bởi quy phạm pháp luật, làm phát sinh quyền và nghĩa vụ pháp lý được Nhà nước bảo đảm thực hiện bằng cưỡng chế."
+      },
+      {
+        "key": "D",
+        "text": "Quan hệ bạn bè không bao giờ xuất hiện giữa hai người trưởng thành."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Cần nhớ rằng quan hệ xã hội khi chịu sự tác động của quy phạm pháp luật mới mang hình thức pháp lý và được bảo vệ bằng quyền lực nhà nước.",
+    "optionExplanations": {
+      "A": "Đa số quan hệ pháp luật diễn ra bình thường, êm đẹp mà không cần phát sinh tranh chấp ra Tòa.",
+      "B": "Hai người thân quen (vợ chồng, anh em, bạn bè) vẫn hoàn toàn có thể thiết lập nhiều quan hệ pháp luật với nhau.",
+      "D": "Tình bạn hoàn toàn phổ biến ở mọi lứa tuổi trong đời sống xã hội."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-585",
+    "sourceNumber": 585,
+    "chapterId": "vi-pham-trach-nhiem",
+    "chapterName": "Chương 5: Vi phạm pháp luật và Trách nhiệm pháp lý",
+    "prompt": "Một người cố tình đặt thuốc độc vào ly nước nhằm giết anh M. Tuy nhiên, anh M vô tình làm đổ ly nước nên không chết. Hành vi đặt thuốc độc có phải là vi phạm pháp luật hình sự không?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ bị nhắc nhở hành chính nhẹ vì chưa mất tiền."
+      },
+      {
+        "key": "B",
+        "text": "Không, vì chỉ khi nạn nhân chết thật mới được coi là có lỗi."
+      },
+      {
+        "key": "C",
+        "text": "Không, vì ly nước đổ xuống nền nhà chỉ là sự biến tuyệt đối."
+      },
+      {
+        "key": "D",
+        "text": "Có, đây là hành vi phạm tội chưa đạt về mặt hậu quả do yếu tố khách quan ngoài ý muốn, vẫn cấu thành tội phạm."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Trong pháp luật hình sự, với những hành vi nguy hiểm đặc biệt như giết người, việc chủ thể đã thực hiện hành vi với lỗi cố ý trực tiếp nhưng hậu quả chưa xảy ra ngoài ý muốn vẫn bị truy cứu trách nhiệm hình sự (phạm tội chưa đạt).",
+    "optionExplanations": {
+      "A": "Âm mưu đầu độc người khác xâm hại nghiêm trọng quyền sống nên không thể coi là lỗi hành chính nhẹ.",
+      "B": "Lỗi cố ý trực tiếp tồn tại ngay từ khi người đó mong muốn nạn nhân chết và bỏ thuốc độc.",
+      "C": "Ly nước bị đổ chỉ là nguyên nhân khách quan ngăn cản hậu quả, không xóa bỏ hành vi phạm pháp trước đó."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-586",
+    "sourceNumber": 586,
+    "chapterId": "vi-pham-trach-nhiem",
+    "chapterName": "Chương 5: Vi phạm pháp luật và Trách nhiệm pháp lý",
+    "prompt": "Anh T lái xe máy đúng tốc độ, đúng làn đường trong đêm mưa tối thì bất ngờ một người say rượu nhảy từ bụi cây ra ngay trước mũi xe khiến anh không thể kịp phanh và gây tai nạn. Anh T có bị coi là có lỗi không?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Không có lỗi, vì đây là sự kiện bất ngờ mà anh T không thể thấy trước và không buộc phải thấy trước."
+      },
+      {
+        "key": "B",
+        "text": "Có lỗi cố ý trực tiếp vì đã điều khiển xe ra ngoài đường."
+      },
+      {
+        "key": "C",
+        "text": "Có lỗi vô ý do quá tự tin vì không chạy ở vận tốc không kilômét trên giờ."
+      },
+      {
+        "key": "D",
+        "text": "Có lỗi hành chính mặc định bất kể hoàn cảnh khách quan thế nào."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Điều 20 Bộ luật Hình sự định nghĩa sự kiện bất ngờ là tình huống người thực hiện hành vi gây hậu quả nguy hại không thể thấy trước hoặc không buộc phải thấy trước hậu quả đó, nên được loại trừ trách nhiệm hình sự.",
+    "optionExplanations": {
+      "B": "Lái xe hợp pháp không thể bị coi là lỗi cố ý gây tai nạn cho người đột ngột lao ra.",
+      "C": "Người tham gia giao thông không bị bắt buộc chạy với tốc độ bằng không khi đi đúng luật.",
+      "D": "Pháp luật xử lý dựa trên lỗi thực tế chứ không quy kết mặc định trái chứng cứ khách quan."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-587",
+    "sourceNumber": 587,
+    "chapterId": "vi-pham-trach-nhiem",
+    "chapterName": "Chương 5: Vi phạm pháp luật và Trách nhiệm pháp lý",
+    "prompt": "Cần tránh bẫy gì khi đánh giá \"hành vi trái pháp luật\" của một người đang mắc bệnh tâm thần hoàn toàn mất khả năng nhận thức?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bất kỳ ai làm hỏng đồ của người khác dù mất ý thức cũng đều là tội phạm."
+      },
+      {
+        "key": "B",
+        "text": "Người bệnh tâm thần phải đi tù nghiêm khắc gấp đôi người khỏe mạnh."
+      },
+      {
+        "key": "C",
+        "text": "Mọi hành vi của người bệnh tâm thần đều hoàn toàn hợp pháp và đáng khuyến khích."
+      },
+      {
+        "key": "D",
+        "text": "Hành vi đó vẫn là hành vi trái pháp luật về mặt khách quan, nhưng không phải là vi phạm pháp luật do chủ thể thiếu năng lực trách nhiệm pháp lý và thiếu yếu tố lỗi."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Bốn dấu hiệu của vi phạm pháp luật phải hội tụ đủ cùng lúc; thiếu yếu tố năng lực chịu trách nhiệm pháp lý hoặc lỗi thì không được kết luận là vi phạm pháp luật dù thiệt hại khách quan vẫn có thể cần biện pháp y tế bắt buộc.",
+    "optionExplanations": {
+      "A": "Không thể buộc tội người không có lỗi và không có khả năng điều khiển hành vi.",
+      "B": "Pháp luật nhân đạo không áp dụng hình phạt tù đối với người mất hoàn toàn khả năng nhận thức khi gây hại.",
+      "C": "Xã hội không khuyến khích hành vi gây nguy hiểm mà áp dụng biện pháp chữa bệnh bắt buộc để bảo vệ cộng đồng."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-588",
+    "sourceNumber": 588,
+    "chapterId": "vi-pham-trach-nhiem",
+    "chapterName": "Chương 5: Vi phạm pháp luật và Trách nhiệm pháp lý",
+    "prompt": "Trong câu chuyện phân biệt \"động cơ\" và \"mục đích\" của vi phạm pháp luật, ví dụ nào sau đây ghép cặp CHÍNH XÁC?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ người vi phạm hành chính mới có động cơ; tội phạm không bao giờ có động cơ."
+      },
+      {
+        "key": "B",
+        "text": "Động cơ và mục đích bắt buộc phải xuất hiện giống nhau ở mọi vụ án."
+      },
+      {
+        "key": "C",
+        "text": "Mục đích luôn là quá khứ đã qua; động cơ luôn là tài sản chưa tạo ra."
+      },
+      {
+        "key": "D",
+        "text": "Bị túng quẫn nợ nần (động cơ), anh X trộm xe máy nhằm bán lấy tiền trả nợ (mục đích)."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Động cơ là sức thúc đẩy tâm lý bên trong dẫn tới hành vi (ví dụ ghen tuông, túng thiếu, thù tức), còn mục đích là kết quả cụ thể cuối cùng mà người vi phạm hướng tới đạt được.",
+    "optionExplanations": {
+      "A": "Các vụ án hình sự thường được điều tra kỹ cả động cơ lẫn mục đích để lượng hình công bằng.",
+      "B": "Hai yếu tố có thể rất khác nhau, ví dụ cùng mục đích chiếm đoạt tiền nhưng động cơ người thì do nghiện ngập, người do cờ bạc.",
+      "C": "Ngược lại, động cơ thường là nguyên nhân thúc đẩy xuất phát trước, còn mục đích là kết quả hướng tới ở tương lai."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-589",
+    "sourceNumber": 589,
+    "chapterId": "vi-pham-trach-nhiem",
+    "chapterName": "Chương 5: Vi phạm pháp luật và Trách nhiệm pháp lý",
+    "prompt": "Một người cố ý không trả tiền vay đúng hạn dù có dư khả năng thanh toán và bị bên cho vay khởi kiện dân sự. Trách nhiệm pháp lý phát sinh trực tiếp là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Trách nhiệm dân sự (buộc thực hiện nghĩa vụ trả nợ gốc và lãi/bồi thường theo hợp đồng và luật định)."
+      },
+      {
+        "key": "B",
+        "text": "Trách nhiệm kỷ luật của cơ quan hành chính nhà nước."
+      },
+      {
+        "key": "C",
+        "text": "Tước quyền công dân suốt đời đối với người đi vay."
+      },
+      {
+        "key": "D",
+        "text": "Trách nhiệm hình sự với hình phạt tù chung thân ngay lập tức."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Tranh chấp vi phạm hợp đồng vay dân sự thuần túy (không có hành vi gian dối hay bỏ trốn nhằm chiếm đoạt) được giải quyết bằng trách nhiệm dân sự chứ không hình sự hóa.",
+    "optionExplanations": {
+      "B": "Trách nhiệm kỷ luật chỉ phát sinh trong quan hệ công vụ nội bộ cơ quan hoặc kỷ luật lao động.",
+      "C": "Tước quyền công dân chỉ là hình phạt bổ sung hình sự cho một số tội nghiêm trọng.",
+      "D": "Không hình sự hóa các quan hệ dân sự vay mượn thông thường khi không cấu thành tội lừa đảo hoặc lạm dụng tín nhiệm."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-590",
+    "sourceNumber": 590,
+    "chapterId": "vi-pham-trach-nhiem",
+    "chapterName": "Chương 5: Vi phạm pháp luật và Trách nhiệm pháp lý",
+    "prompt": "So với \"trách nhiệm hành chính\", đặc điểm nổi bật nhất của \"trách nhiệm hình sự\" là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Không đòi hỏi phải chứng minh hành vi vi phạm bằng chứng cứ khách quan."
+      },
+      {
+        "key": "B",
+        "text": "Áp dụng cho cả những lỗi sơ suất nhỏ nhặt nhất như quên đội mũ bảo hiểm."
+      },
+      {
+        "key": "C",
+        "text": "Do Chủ tịch Ủy ban nhân dân xã trực tiếp áp dụng bằng biên bản nhắc nhở."
+      },
+      {
+        "key": "D",
+        "text": "Là loại trách nhiệm pháp lý nghiêm khắc nhất, chỉ do Tòa án áp dụng bằng bản án đối với hành vi cấu thành tội phạm và để lại án tích theo luật định."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Hậu quả pháp lý nặng nề nhất của trách nhiệm hình sự (phạt tù, cải tạo, tước tự do, án tích) đòi hỏi thủ tục tố tụng chặt chẽ và phán quyết độc lập từ Tòa án.",
+    "optionExplanations": {
+      "A": "Trách nhiệm hình sự tuân thủ nguyên tắc suy đoán vô tội và đòi hỏi bằng chứng rõ ràng vượt qua nghi ngờ hợp lý.",
+      "B": "Quên đội mũ bảo hiểm chỉ là vi phạm hành chính giao thông, không phải tội phạm hình sự.",
+      "C": "Ủy ban nhân dân cấp xã chỉ có thẩm quyền xử phạt một số vi phạm hành chính nhỏ theo luật định."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-591",
+    "sourceNumber": 591,
+    "chapterId": "vi-pham-trach-nhiem",
+    "chapterName": "Chương 5: Vi phạm pháp luật và Trách nhiệm pháp lý",
+    "prompt": "Hành vi nào sau đây là ví dụ điển hình cho \"lỗi vô ý vì quá tự tin\" trong đời sống?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Một người không chú ý nhìn đồng hồ nên đi làm trễ mười lăm phút."
+      },
+      {
+        "key": "B",
+        "text": "Kẻ gian rình lúc chủ nhà đi ngủ để cạy cửa trộm xe."
+      },
+      {
+        "key": "C",
+        "text": "Tài xế thấy trời mưa đường trơn vẫn cố phóng nhanh vượt ẩu vì tin chắc tay lái giỏi sẽ kịp xử lý, rốt cuộc trượt bánh gây tai nạn."
+      },
+      {
+        "key": "D",
+        "text": "Một bác sĩ cẩn thận làm đúng toàn bộ phác đồ điều trị nhưng bệnh nhân qua đời do bệnh hiểm nghèo giai đoạn cuối."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Dấu hiệu nhận diện quá tự tin gồm hai mảnh ghép: (1) đã thấy trước nguy hiểm có thể xảy ra, và (2) chủ quan tin vào kinh nghiệm hoặc hoàn cảnh rằng hậu quả sẽ tránh được nhưng thực tế lại xảy ra.",
+    "optionExplanations": {
+      "A": "Không chú ý nên không nhận ra khả năng hậu quả thuộc nhóm vô ý do cẩu thả chứ không phải quá tự tin.",
+      "B": "Rình trộm xe máy là lỗi cố ý trực tiếp nhằm chiếm đoạt tài sản.",
+      "D": "Làm đúng toàn bộ quy trình chuyên môn nhưng bệnh nhân mất do bệnh nặng là rủi ro không có lỗi."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-592",
+    "sourceNumber": 592,
+    "chapterId": "vi-pham-trach-nhiem",
+    "chapterName": "Chương 5: Vi phạm pháp luật và Trách nhiệm pháp lý",
+    "prompt": "Khi cơ quan nhà nước có thẩm quyền giải quyết một vụ vi phạm hành chính theo nguyên tắc \"một hành vi vi phạm hành chính chỉ bị xử phạt một lần\", điều đó có nghĩa gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mỗi công dân trong đời chỉ được phép bị xử phạt hành chính đúng một lần rồi về sau miễn hết."
+      },
+      {
+        "key": "B",
+        "text": "Người vi phạm hành chính không bao giờ phải khôi phục lại hiện trạng bị hư hại."
+      },
+      {
+        "key": "C",
+        "text": "Một người vừa vượt đèn đỏ vừa không đội mũ bảo hiểm thì chỉ được xử một lỗi còn lỗi kia miễn."
+      },
+      {
+        "key": "D",
+        "text": "Không được phạt tiền hai lần cho cùng đúng một hành vi vi phạm đó; tuy nhiên người vi phạm vẫn có thể đồng thời phải thực hiện biện pháp khắc phục hậu quả nếu luật quy định."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Nguyên tắc tránh phạt chồng phạt nhằm bảo đảm công bằng; còn nếu thực hiện nhiều hành vi vi phạm độc lập khác nhau thì vẫn xử phạt riêng từng hành vi.",
+    "optionExplanations": {
+      "A": "Lần vi phạm mới độc lập sau đó vẫn bị xử phạt bình thường (thậm chí có thể tính tình tiết tái phạm).",
+      "B": "Biện pháp khắc phục hậu quả được phép áp dụng kèm theo hình thức xử phạt để sửa chữa thiệt hại.",
+      "C": "Vượt đèn đỏ và không đội mũ bảo hiểm là hai hành vi vi phạm riêng biệt nên vẫn xử phạt từng hành vi."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-593",
+    "sourceNumber": 593,
+    "chapterId": "vi-pham-trach-nhiem",
+    "chapterName": "Chương 5: Vi phạm pháp luật và Trách nhiệm pháp lý",
+    "prompt": "Điểm khác biệt về \"tư cách người bị xử lý\" giữa trách nhiệm kỷ luật và trách nhiệm hành chính là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Trách nhiệm kỷ luật gắn với mối quan hệ lệ thuộc nội bộ (cơ quan – cán bộ, doanh nghiệp – nhân viên); trách nhiệm hành chính áp dụng cho bất kỳ chủ thể nào vi phạm trật tự quản lý công cộng."
+      },
+      {
+        "key": "B",
+        "text": "Người lao động tư nhân hoàn toàn không bao giờ chịu kỷ luật lao động."
+      },
+      {
+        "key": "C",
+        "text": "Trách nhiệm kỷ luật luôn nặng hơn phạt tù hình sự."
+      },
+      {
+        "key": "D",
+        "text": "Trách nhiệm hành chính chỉ áp dụng cho công chức trong giờ hành chính."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Trong quan hệ kỷ luật, thủ trưởng đơn vị hoặc người sử dụng lao động xử lý theo nội quy nội bộ; trong hành chính, cơ quan công quyền có thẩm quyền xử phạt chung theo luật nhà nước.",
+    "optionExplanations": {
+      "B": "Bộ luật Lao động quy định đầy đủ hình thức kỷ luật lao động đối với nhân viên khu vực tư nhân.",
+      "C": "Kỷ luật nội bộ tối đa là sa thải hoặc buộc thôi việc chứ không thể giam giữ tù tội.",
+      "D": "Bất kỳ cá nhân, tổ chức nào vi phạm giao thông, môi trường hay trật tự công đều có thể bị xử phạt hành chính."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-594",
+    "sourceNumber": 594,
+    "chapterId": "vi-pham-trach-nhiem",
+    "chapterName": "Chương 5: Vi phạm pháp luật và Trách nhiệm pháp lý",
+    "prompt": "Trong cấu thành vi phạm pháp luật, yếu tố \"hậu quả thiệt hại thực tế đã xảy ra\" có bắt buộc ở MỌI loại vi phạm pháp luật hay không?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Không, một số vi phạm có cấu thành hình thức (ví dụ lái xe khi say rượu vượt ngưỡng hoặc đi vào đường cấm) vẫn bị xử lý dù chưa xảy ra tai nạn thực tế."
+      },
+      {
+        "key": "B",
+        "text": "Có, nếu chưa có ai chết hoặc mất tiền thì tuyệt đối không được xử phạt vượt đèn đỏ."
+      },
+      {
+        "key": "C",
+        "text": "Không, vì luật pháp Việt Nam không bao giờ quan tâm đến hậu quả thiệt hại."
+      },
+      {
+        "key": "D",
+        "text": "Có, mọi vi phạm hành chính đều phải chờ xảy ra tai nạn nghiêm trọng mới lập biên bản."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Phân biệt cấu thành vật chất (bắt buộc có hậu quả thiệt hại) và cấu thành hình thức (chỉ cần thực hiện hành vi nguy hiểm trái luật là đủ cấu thành nhằm phòng ngừa kịp thời).",
+    "optionExplanations": {
+      "B": "Vượt đèn đỏ hoặc say xỉn lái xe đã tạo nguy cơ trực tiếp cực lớn cho an toàn chung nên phải xử phạt ngay.",
+      "C": "Hậu quả thiệt hại vẫn là tình tiết then chốt để xác định mức độ trách nhiệm và bồi thường ở nhiều vụ việc.",
+      "D": "Mục tiêu chính của kiểm soát giao thông là ngăn chặn tai nạn trước khi nó kịp xảy ra."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-595",
+    "sourceNumber": 595,
+    "chapterId": "vi-pham-trach-nhiem",
+    "chapterName": "Chương 5: Vi phạm pháp luật và Trách nhiệm pháp lý",
+    "prompt": "Trường hợp nào sau đây thuộc phạm vi \"miễn hoặc loại trừ trách nhiệm pháp lý\" hợp pháp?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Một người trộm tài sản của hàng xóm rồi nói mình đang buồn chuyện gia đình."
+      },
+      {
+        "key": "B",
+        "text": "Một tài xế phóng nhanh vượt đèn đỏ vì sợ trễ giờ hẹn xem phim."
+      },
+      {
+        "key": "C",
+        "text": "Một nhân viên làm giả hóa đơn thanh toán để lấy tiền mua quà cá nhân."
+      },
+      {
+        "key": "D",
+        "text": "Hành vi gây thiệt hại trong giới hạn phòng vệ chính đáng để tự bảo vệ tính mạng trước kẻ đang cầm dao tấn công."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Nguyên tắc xử lý nghiêm minh không bỏ lọt vi phạm nhưng vẫn bảo đảm tính hợp lý qua các trường hợp loại trừ như sự kiện bất ngờ, bất khả kháng, phòng vệ chính đáng, tình thế cấp thiết.",
+    "optionExplanations": {
+      "A": "Hoàn cảnh tâm lý buồn bã không phải lý do miễn trừ trách nhiệm khi xâm hại tài sản người khác.",
+      "B": "Lý do trễ giờ giải trí cá nhân càng làm rõ lỗi cố ý vi phạm quy tắc giao thông.",
+      "C": "Làm giả chứng từ nhằm trục lợi là hành vi gian dối bị xử lý nghiêm minh theo pháp luật."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-596",
+    "sourceNumber": 596,
+    "chapterId": "vi-pham-trach-nhiem",
+    "chapterName": "Chương 5: Vi phạm pháp luật và Trách nhiệm pháp lý",
+    "prompt": "Vì sao trong xét xử hình sự luôn phải đặt nguyên tắc \"cá thể hóa trách nhiệm pháp lý\"?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vì mức độ lỗi, tính chất nguy hiểm, vai trò đồng phạm và nhân thân từng người là khác nhau nên chế tài phải tương xứng riêng cho từng cá nhân."
+      },
+      {
+        "key": "B",
+        "text": "Vì cho phép cha mẹ chịu án tù thay cho con đã thành niên."
+      },
+      {
+        "key": "C",
+        "text": "Vì người phạm tội giàu có được phép trả tiền thay để xóa bỏ mọi án tù nghiêm trọng."
+      },
+      {
+        "key": "D",
+        "text": "Vì pháp luật bắt buộc phải xử phạt mọi người giống hệt nhau bất kể ai chủ mưu hay bị ép buộc."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Cá thể hóa giúp bản án vừa bảo đảm công bằng đúng người đúng tội, vừa phát huy tối đa hiệu quả giáo dục cải tạo đối với từng chủ thể cụ thể.",
+    "optionExplanations": {
+      "B": "Trách nhiệm hình sự gắn chặt với cá nhân người phạm tội, không chấp nhận hình thức đi tù thay.",
+      "C": "Nguyên tắc bình đẳng trước pháp luật nghiêm cấm mua chuộc hay dùng tiền né tránh công lý.",
+      "D": "Đánh đồng chủ mưu cầm đầu với người giúp sức thứ yếu sẽ vi phạm nghiêm trọng nguyên tắc công bằng."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-597",
+    "sourceNumber": 597,
+    "chapterId": "vi-pham-trach-nhiem",
+    "chapterName": "Chương 5: Vi phạm pháp luật và Trách nhiệm pháp lý",
+    "prompt": "Chủ thể thực hiện hành vi \"phát tán thông tin sai sự thật xúc phạm uy tín cá nhân trên mạng xã hội\" có thể đối mặt với những loại trách nhiệm pháp lý nào tùy mức độ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ bị nhắc nhở bởi người điều hành trang cá nhân mà pháp luật không được can thiệp."
+      },
+      {
+        "key": "B",
+        "text": "Hoàn toàn không chịu bất kỳ trách nhiệm nào vì mạng xã hội là thế giới ảo."
+      },
+      {
+        "key": "C",
+        "text": "Mặc định bị áp dụng ngay hình phạt tử hình dù mới bình luận một câu."
+      },
+      {
+        "key": "D",
+        "text": "Trách nhiệm hành chính, trách nhiệm dân sự bồi thường thiệt hại uy tín và thậm chí trách nhiệm hình sự nếu cấu thành tội vu khống hoặc làm nhục người khác."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Không gian mạng vẫn nằm trong phạm vi điều chỉnh của pháp luật; tùy hậu quả và mức độ nghiêm trọng, người vi phạm phải chịu chế tài từ hành chính, dân sự tới hình sự.",
+    "optionExplanations": {
+      "A": "Cơ quan nhà nước có thẩm quyền xử lý nghiêm các hành vi bôi nhọ xâm phạm nhân phẩm trên mạng.",
+      "B": "Quy định pháp luật về an ninh mạng, dân sự và hình sự đều áp dụng đầy đủ cho hành vi trên môi trường số.",
+      "C": "Hình phạt tử hình chỉ dành cho một số tội đặc biệt nghiêm trọng chứ không áp dụng cho vi phạm thông thường."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-598",
+    "sourceNumber": 598,
+    "chapterId": "vi-pham-trach-nhiem",
+    "chapterName": "Chương 5: Vi phạm pháp luật và Trách nhiệm pháp lý",
+    "prompt": "Phân tích câu nói: \"Lỗi càng nặng thì chế tài bồi thường dân sự càng cao.\" Câu nói này có chính xác hoàn toàn về mặt bản chất dân sự không?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sai vì pháp luật dân sự chỉ cho phép bồi thường bằng lời xin lỗi chứ không bằng tiền."
+      },
+      {
+        "key": "B",
+        "text": "Sai vì người gây thiệt hại do vô ý không bao giờ phải bồi thường bất kỳ đồng nào."
+      },
+      {
+        "key": "C",
+        "text": "Hoàn toàn chính xác vì dân sự luôn phạt tiền gấp mười lần giá trị thiệt hại để trừng trị."
+      },
+      {
+        "key": "D",
+        "text": "Không chính xác hoàn toàn, vì bồi thường thiệt hại dân sự trước hết căn cứ vào mức độ THIỆT HẠI THỰC TẾ đã xảy ra để khôi phục lại tình trạng cho bên bị hại."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Khác với hình phạt hình sự vốn nặng tính trừng trị theo lỗi, bồi thường dân sự chủ yếu mang tính bù đắp tương xứng thiệt hại thực tế (kể cả lỗi vô ý vẫn phải bồi thường toàn bộ trừ trường hợp luật định giảm mức).",
+    "optionExplanations": {
+      "A": "Bồi thường dân sự gồm cả chi phí vật chất bằng tiền lẫn tổn thất tinh thần hợp lý trong nhiều trường hợp.",
+      "B": "Theo nguyên tắc dân sự, gây thiệt hại do lỗi vô ý vẫn phát sinh nghĩa vụ bồi thường.",
+      "C": "Mục tiêu chính của bồi thường dân sự là khắc phục thiệt hại chứ không phải trừng phạt gấp mười lần."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-599",
+    "sourceNumber": 599,
+    "chapterId": "vi-pham-trach-nhiem",
+    "chapterName": "Chương 5: Vi phạm pháp luật và Trách nhiệm pháp lý",
+    "prompt": "Khi cơ quan nhà nước đánh giá \"dấu hiệu trái pháp luật\" của một hành vi, hành vi \"không làm\" điều mà pháp luật bắt buộc phải làm có được coi là hành vi trái pháp luật không?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ bị coi là trái pháp luật nếu người đó lên tiếng tự thú trên báo."
+      },
+      {
+        "key": "B",
+        "text": "Không, vì sự im lặng hoặc đứng nhìn luôn luôn được pháp luật bảo vệ."
+      },
+      {
+        "key": "C",
+        "text": "Không, chỉ hành vi dùng chân tay tác động trực tiếp mới bị coi là vi phạm."
+      },
+      {
+        "key": "D",
+        "text": "Có, đó là hành vi trái pháp luật dưới dạng không hành động (ví dụ bỏ mặc không cứu người đang nguy hiểm đến tính mạng dù có điều kiện cứu giúp)."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Hành vi pháp lý (bao gồm cả vi phạm pháp luật) tồn tại dưới hai dạng song song: hành động tích cực làm điều luật cấm và không hành động trước nghĩa vụ luật bắt buộc.",
+    "optionExplanations": {
+      "A": "Tính trái pháp luật dựa trên quy định khách quan chứ không phụ thuộc việc có tự thú trên báo hay không.",
+      "B": "Pháp luật không dung túng sự thờ ơ bỏ mặc khi có nghĩa vụ và điều kiện bảo vệ tính mạng người khác.",
+      "C": "Nhiều tội phạm và vi phạm hành chính nghiêm trọng xuất phát từ việc trốn tránh không thực hiện nghĩa vụ."
+    },
+    "active": true
+  },
+  {
+    "id": "pldc-h-600",
+    "sourceNumber": 600,
+    "chapterId": "vi-pham-trach-nhiem",
+    "chapterName": "Chương 5: Vi phạm pháp luật và Trách nhiệm pháp lý",
+    "prompt": "Một người đã chấp hành xong toàn bộ quyết định xử phạt vi phạm hành chính hoặc bản án hình sự thì việc \"giáo dục và phòng ngừa\" trong trách nhiệm pháp lý thể hiện điều gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Khẳng định pháp luật không còn tác dụng gì sau khi phiên tòa kết thúc."
+      },
+      {
+        "key": "B",
+        "text": "Tước bỏ vĩnh viễn mọi cơ hội làm việc và học tập chính đáng của người đó suốt phần đời còn lại."
+      },
+      {
+        "key": "C",
+        "text": "Cho phép mọi công dân khác tự do hành hung người đã từng phạm lỗi."
+      },
+      {
+        "key": "D",
+        "text": "Không chỉ trừng phạt quá khứ mà còn hướng tới cải tạo người vi phạm trở lại đời sống lương thiện và cảnh báo chung cho toàn xã hội tránh lặp lại."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Mục đích nhân đạo và phòng ngừa chung là chuẩn mực hiện đại của trách nhiệm pháp lý: hết thời hạn theo luật định, người vi phạm được xóa án tích và tái hòa nhập cộng đồng bình đẳng.",
+    "optionExplanations": {
+      "A": "Hiệu ứng răn đe và giáo dục tiếp tục phát huy lâu dài trong xã hội sau mỗi phán quyết nghiêm minh.",
+      "B": "Pháp luật khuyến khích tái hòa nhập cộng đồng chứ không kỳ thị loại bỏ vĩnh viễn.",
+      "C": "Hành hung người đã chấp hành xong án vẫn là hành vi vi phạm pháp luật bị xử lý bình thường."
+    },
+    "active": true
   }
 ]

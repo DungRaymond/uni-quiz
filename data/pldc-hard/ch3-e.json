@@ -1,0 +1,114 @@
+[
+  {
+    "prompt": "Trong quy phạm pháp luật: \"Người nào cố ý gây thương tích cho người khác thì bị phạt tù từ sáu tháng đến ba năm\". Cụm từ \"thì bị phạt tù từ sáu tháng đến ba năm\" thuộc bộ phận nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chế tài."
+      },
+      {
+        "key": "B",
+        "text": "Giả định."
+      },
+      {
+        "key": "C",
+        "text": "Quy định."
+      },
+      {
+        "key": "D",
+        "text": "Giả định và quy định."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Chế tài nêu biện pháp tác động nhà nước đối với chủ thể vi phạm, ở đây là hình phạt tù với mức xác định. Phần \"người nào cố ý gây thương tích\" là giả định nêu điều kiện, hoàn cảnh áp dụng.",
+    "optionExplanations": {
+      "B": "Giả định nêu hoàn cảnh, điều kiện áp dụng quy phạm, ở đây là hành vi cố ý gây thương tích.",
+      "C": "Quy định nêu cách xử sự bắt buộc, không phải hậu quả pháp lý bất lợi.",
+      "D": "Cụm từ chỉ nêu hậu quả bất lợi, không nêu điều kiện hay cách xử sự."
+    }
+  },
+  {
+    "prompt": "Theo Luật Ban hành văn bản quy phạm pháp luật năm 2015, văn bản quy phạm pháp luật có hiệu lực hồi tố trong trường hợp nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ trong trường hợp thật cần thiết để bảo đảm lợi ích chung của xã hội hoặc thực hiện quyền, lợi ích của tổ chức, cá nhân theo Hiến pháp, và không được quy định trách nhiệm pháp lý bất lợi hơn."
+      },
+      {
+        "key": "B",
+        "text": "Mọi văn bản đều tự động có hiệu lực hồi tố."
+      },
+      {
+        "key": "C",
+        "text": "Không bao giờ được quy định hiệu lực hồi tố."
+      },
+      {
+        "key": "D",
+        "text": "Có thể hồi tố để tăng mức xử phạt đối với hành vi đã xảy ra."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Điều 152 Luật Ban hành văn bản quy phạm pháp luật năm 2015 chỉ cho phép hồi tố trong trường hợp thật cần thiết vì lợi ích chung hoặc để bảo đảm quyền, lợi ích của chủ thể, và không được quy định trách nhiệm pháp lý bất lợi đối với hành vi trước đó.",
+    "optionExplanations": {
+      "B": "Hồi tố là ngoại lệ chứ không phải nguyên tắc chung nên không thể áp dụng tự động.",
+      "C": "Luật vẫn cho phép hồi tố trong các trường hợp ngoại lệ luật định, không cấm tuyệt đối.",
+      "D": "Không được quy định trách nhiệm pháp lý bất lợi hơn đối với hành vi đã xảy ra, nên không thể tăng nặng bằng hồi tố."
+    }
+  },
+  {
+    "prompt": "Hai luật do Quốc hội ban hành, cùng điều chỉnh một vấn đề nhưng quy định khác nhau. Nguyên tắc áp dụng pháp luật theo Luật Ban hành văn bản quy phạm pháp luật là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Áp dụng văn bản được ban hành sau."
+      },
+      {
+        "key": "B",
+        "text": "Áp dụng văn bản được ban hành trước."
+      },
+      {
+        "key": "C",
+        "text": "Áp dụng văn bản có số thứ tự nhỏ hơn."
+      },
+      {
+        "key": "D",
+        "text": "Áp dụng văn bản có nhiều điều khoản hơn."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Khi các văn bản do cùng một cơ quan ban hành có quy định khác nhau về cùng một vấn đề thì áp dụng văn bản ban hành sau, vì văn bản sau phản ánh ý chí mới nhất của cơ quan có thẩm quyền.",
+    "optionExplanations": {
+      "B": "Áp dụng văn bản ban hành trước làm mất ý nghĩa của văn bản mới.",
+      "C": "Số thứ tự văn bản không phải tiêu chí xác định hiệu lực áp dụng.",
+      "D": "Số lượng điều khoản không quyết định việc lựa chọn văn bản áp dụng."
+    }
+  },
+  {
+    "prompt": "Trong các văn bản dưới đây, văn bản nào có hiệu lực pháp lý cao nhất sau Hiến pháp?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Luật do Quốc hội ban hành."
+      },
+      {
+        "key": "B",
+        "text": "Nghị định của Chính phủ."
+      },
+      {
+        "key": "C",
+        "text": "Thông tư của Bộ trưởng."
+      },
+      {
+        "key": "D",
+        "text": "Quyết định của Ủy ban nhân dân cấp tỉnh."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Hệ thống văn bản quy phạm pháp luật có thứ bậc hiệu lực: Hiến pháp cao nhất, sau đó là luật, bộ luật do Quốc hội ban hành, rồi các văn bản dưới luật. Văn bản dưới luật không được trái với luật.",
+    "optionExplanations": {
+      "B": "Nghị định của Chính phủ là văn bản dưới luật, ban hành để hướng dẫn thi hành luật.",
+      "C": "Thông tư của Bộ trưởng có hiệu lực thấp hơn nghị định của Chính phủ.",
+      "D": "Quyết định của Ủy ban nhân dân cấp tỉnh chỉ có hiệu lực trong phạm vi địa phương và thấp hơn các văn bản trung ương."
+    }
+  }
+]

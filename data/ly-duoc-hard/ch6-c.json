@@ -1,0 +1,282 @@
+[
+  {
+    "prompt": "Trong định lượng UV–Vis, hai dung dịch thuốc có cùng nồng độ mol của chất X và chất Y đặt trong cùng cuvet $1\\text{ cm}$. Biết độ hấp thụ đo được $A_X = 0{,}8$ và $A_Y = 0{,}4$. Tỉ số hệ số hấp thụ mol $\\varepsilon_X / \\varepsilon_Y$ bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$2{,}0$."
+      },
+      {
+        "key": "B",
+        "text": "$0{,}5$."
+      },
+      {
+        "key": "C",
+        "text": "$4{,}0$."
+      },
+      {
+        "key": "D",
+        "text": "$10^{0{,}4}$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo Beer–Lambert $A = \\varepsilon l c$. Vì $l$ và $c$ bằng nhau ở hai mẫu, $\\varepsilon_X / \\varepsilon_Y = A_X / A_Y = 0{,}8 / 0{,}4 = 2{,}0$.",
+    "optionExplanations": {
+      "B": "$0{,}5$ là tỉ số nghịch đảo $\\varepsilon_Y / \\varepsilon_X$.",
+      "C": "$4{,}0$ nhầm lẫn giữa tỉ số $A$ với tỉ số bình phương.",
+      "D": "$10^{0{,}4}$ nhầm quan hệ giữa $A$ và $T$ (logarit) sang quan hệ tuyến tính giữa $A$ và $\\varepsilon$."
+    }
+  },
+  {
+    "prompt": "Độ truyền qua của hai cuvet liên tiếp giống hệt nhau là $T_1 = 50\\%$ và $T_2 = 50\\%$ khi đặt nối tiếp trên cùng một chùm tia đơn sắc. Độ truyền qua tổng $T_{\\text{tổng}}$ và độ hấp thụ tổng $A_{\\text{tổng}}$ lần lượt là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$T_{\\text{tổng}} = 25\\%$ và $A_{\\text{tổng}} = A_1 + A_2 \\approx 0{,}602$."
+      },
+      {
+        "key": "B",
+        "text": "$T_{\\text{tổng}} = 0\\%$ và $A_{\\text{tổng}} = \\infty$."
+      },
+      {
+        "key": "C",
+        "text": "$T_{\\text{tổng}} = 100\\%$ và $A_{\\text{tổng}} = 0$."
+      },
+      {
+        "key": "D",
+        "text": "$T_{\\text{tổng}} = 50\\%$ và $A_{\\text{tổng}} = 0{,}301$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Độ truyền qua qua hai lớp độc lập nhân với nhau ($T_{\\text{tổng}} = T_1 \\cdot T_2 = 0{,}5 \\times 0{,}5 = 0{,}25 = 25\\%$), còn độ hấp thụ có tính cộng tính ($A = -\\log(T_1T_2) = A_1 + A_2 \\approx 0{,}301 + 0{,}301 = 0{,}602$).",
+    "optionExplanations": {
+      "B": "Không cộng thẳng $50\\%$ suy giảm thành $100\\%$ chặn tia vì lớp thứ hai chỉ hấp thụ $50\\%$ phần sáng còn lại.",
+      "C": "Càng thêm cuvet hấp thụ thì ánh sáng lọt qua càng giảm chứ không tăng lên $100\\%$.",
+      "D": "Lớp thứ hai vẫn tiếp tục hấp thụ thêm ánh sáng nên $T$ tổng phải nhỏ hơn $50\\%$."
+    }
+  },
+  {
+    "prompt": "Chùm sáng đi qua hai kính phân cực (polarizer và analyzer) có trục truyền sáng hợp với nhau góc $90^\\circ$ (bắt chéo). Cường độ sáng sau kính thứ hai là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$0$ (tắt sáng hoàn toàn theo định luật Malus)."
+      },
+      {
+        "key": "B",
+        "text": "$I_0 / 2$."
+      },
+      {
+        "key": "C",
+        "text": "$I_0 / 4$."
+      },
+      {
+        "key": "D",
+        "text": "$I_0$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Áp dụng định luật Malus $I = I_1 \\cos^2\\theta$. Với $\\theta = 90^\\circ$, $\\cos 90^\\circ = 0$ nên $I = 0$. Hiện tượng này được khai thác trong phân cực kế để tìm điểm tối/góc quay cực.",
+    "optionExplanations": {
+      "B": "$I_0 / 2$ là cường độ sau kính phân cực ĐẦU TIÊN khi ánh sáng ban đầu là ánh sáng tự nhiên không phân cực.",
+      "C": "$I_0 / 4$ ứng với góc $60^\\circ$ giữa hai trục (với $I_1 = I_0$).",
+      "D": "Cường độ tối đa qua kính thứ hai chỉ đạt được khi hai trục song song ($\\theta = 0^\\circ$)."
+    }
+  },
+  {
+    "prompt": "Trong định lượng bằng phân cực kế, nếu tăng gấp đôi chiều dài ống đo (từ $1\\text{ dm}$ lên $2\\text{ dm}$) và giảm nồng độ dung dịch đường còn một nửa thì góc quay cực $\\alpha = [\\alpha] \\cdot l \\cdot c$ sẽ:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Không đổi."
+      },
+      {
+        "key": "B",
+        "text": "Tăng gấp đôi."
+      },
+      {
+        "key": "C",
+        "text": "Giảm một nửa."
+      },
+      {
+        "key": "D",
+        "text": "Tăng gấp bốn."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Góc quay cực $\\alpha$ tỉ lệ với tích $l \\cdot c$. Khi $l$ nhân $2$ và $c$ chia $2$, tích $l \\cdot c$ giữ nguyên nên $\\alpha$ không đổi.",
+    "optionExplanations": {
+      "B": "Tăng gấp đôi chỉ đúng khi giữ nguyên nồng độ mà tăng đôi chiều dài ống.",
+      "C": "Giảm một nửa chỉ đúng khi giữ nguyên ống đo mà pha loãng nồng độ một nửa.",
+      "D": "Cả hai biến đổi ngược chiều nên bù trừ nhau hoàn toàn."
+    }
+  },
+  {
+    "prompt": "Ánh sáng khả kiến bước sóng $\\lambda = 500\\text{ nm}$ ($5 \\times 10^{-7}\\text{ m}$) có năng lượng photon $E = hc/\\lambda$ ($h = 6{,}626\\times 10^{-34}\\text{ J}\\cdot\\text{s}$, $c = 3\\times 10^8\\text{ m/s}$) xấp xỉ:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$4{,}0 \\times 10^{-19}\\text{ J}$ (khoảng $2{,}48\\text{ eV}$)."
+      },
+      {
+        "key": "B",
+        "text": "$4{,}0 \\times 10^{-25}\\text{ J}$."
+      },
+      {
+        "key": "C",
+        "text": "$4{,}0 \\times 10^{-12}\\text{ J}$."
+      },
+      {
+        "key": "D",
+        "text": "$250\\text{ eV}$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "$E = \\frac{6{,}626\\times 10^{-34} \\times 3\\times 10^8}{5\\times 10^{-7}} = 3{,}98 \\times 10^{-19}\\text{ J}$. Chia cho $1{,}6\\times 10^{-19}\\text{ J/eV}$ thu được khoảng $2{,}48\\text{ eV}$, đúng vùng năng lượng nhìn thấy.",
+    "optionExplanations": {
+      "B": "$10^{-25}\\text{ J}$ là do đổi nhầm $\\text{nm}$ sang $\\text{mm}$ (sai $6$ bậc độ lớn).",
+      "C": "$10^{-12}\\text{ J}$ tương ứng photon tia gamma năng lượng rất cao ($\\sim 6\\text{ MeV}$).",
+      "D": "$250\\text{ eV}$ tương ứng bức xạ tử ngoại cực xa/tia X mềm ($\\lambda \\approx 5\\text{ nm}$)."
+    }
+  },
+  {
+    "prompt": "Vì sao trong quang phổ tử ngoại (UV, $\\lambda = 200\\text{--}400\\text{ nm}$), kỹ thuật viên kiểm nghiệm Dược bắt buộc dùng cuvet bằng THẠCH ANH (quartz) thay vì cuvet thủy tinh thường hay nhựa?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vì thủy tinh thường và nhựa hấp thụ rất mạnh tia UV, làm sai lệch hoàn toàn đường nền và tín hiệu mẫu."
+      },
+      {
+        "key": "B",
+        "text": "Vì cuvet thạch anh dẫn điện tốt hơn để điện phân dung dịch."
+      },
+      {
+        "key": "C",
+        "text": "Vì thủy tinh thường tự phát tia gamma khi gặp tia UV."
+      },
+      {
+        "key": "D",
+        "text": "Vì dung dịch thuốc luôn làm nóng chảy thủy tinh ở $25^\\circ\\text{C}$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Thủy tinh thường có ngưỡng cắt hấp thụ quanh $320\\text{--}340\\text{ nm}$, hấp thụ gần như toàn bộ tia UV bước sóng ngắn; trong khi thạch anh tinh khiết ($\\text{SiO}_2$) trong suốt xuống tận $\\sim 190\\text{ nm}$.",
+    "optionExplanations": {
+      "B": "Đo quang phổ UV–Vis chỉ cho ánh sáng đi qua dung dịch chứ không thực hiện điện phân.",
+      "C": "Ánh sáng tử ngoại năng lượng vài eV không gây phát xạ gamma hạt nhân.",
+      "D": "Thủy tinh hoàn toàn bền nhiệt ở nhiệt độ phòng; vấn đề duy nhất là tính hấp thụ quang học vùng UV."
+    }
+  },
+  {
+    "prompt": "Độ phân giải góc của kính hiển vi phụ thuộc tỉ lệ nghịch với khẩu độ số $\\text{NA} = n\\sin\\alpha$. Khi nhỏ một giọt dầu soi ($n = 1{,}5$) lấp đầy khe không khí ($n = 1{,}0$) giữa lam kính và vật kính dầu, điều gì xảy ra?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\text{NA}$ tăng lên giúp thu thêm nhiều tia nhiễu xạ góc rộng, phân giải được các vi khuẩn mảnh hơn."
+      },
+      {
+        "key": "B",
+        "text": "Ánh sáng bị chặn đứng hoàn toàn không vào được vật kính."
+      },
+      {
+        "key": "C",
+        "text": "Chiều dài bước sóng ánh sáng tăng gấp $1{,}5$ lần trong không khí."
+      },
+      {
+        "key": "D",
+        "text": "Thị kính tự đổi sang thấu kính phân kỳ."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Dầu soi có chiết suất gần bằng thủy tinh ($\\approx 1{,}515$) giúp loại bỏ sự khúc xạ mạnh và phản xạ toàn phần tại mặt lam kính–không khí, nâng $\\text{NA}$ từ $< 1{,}0$ lên $\\sim 1{,}25\\text{--}1{,}40$ và giảm $d_{\\min}$.",
+    "optionExplanations": {
+      "B": "Dầu soi trong suốt hoàn toàn đối với ánh sáng khả kiến, không chặn tia sáng.",
+      "C": "Bước sóng trong không khí không đổi; trong dầu soi bước sóng giảm đi $n$ lần giúp tăng độ phân giải.",
+      "D": "Thị kính giữ nguyên cấu tạo thấu kính khi nhỏ dầu ở đầu vật kính."
+    }
+  },
+  {
+    "prompt": "Một thấu kính hội tụ đặt cách vật $20\\text{ cm}$ tạo ảnh thật ngược chiều cùng kích thước ($|d'| = d = 20\\text{ cm}$). Tiêu cự $f$ và độ tụ $D$ của thấu kính lần lượt là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$f = 10\\text{ cm}$ và $D = +10\\text{ dp}$."
+      },
+      {
+        "key": "B",
+        "text": "$f = 20\\text{ cm}$ và $D = +5\\text{ dp}$."
+      },
+      {
+        "key": "C",
+        "text": "$f = 40\\text{ cm}$ và $D = +2{,}5\\text{ dp}$."
+      },
+      {
+        "key": "D",
+        "text": "$f = -10\\text{ cm}$ và $D = -10\\text{ dp}$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Áp dụng công thức thấu kính $\\frac{1}{f} = \\frac{1}{d} + \\frac{1}{d'} = \\frac{1}{20} + \\frac{1}{20} = \\frac{1}{10} \\Rightarrow f = 10\\text{ cm} = 0{,}10\\text{ m}$, độ tụ $D = 1/0{,}10 = +10\\text{ dp}$ (vật đặt đúng vị trí $2f$).",
+    "optionExplanations": {
+      "B": "Nếu $f = 20\\text{ cm}$, vật đặt ngay tiêu điểm sẽ cho ảnh ở vô cực chứ không phải ảnh thật tại $20\\text{ cm}$.",
+      "C": "$f = 40\\text{ cm}$ đặt vật trong tiêu cự nên tạo ảnh ảo cùng chiều lớn hơn vật.",
+      "D": "Thấu kính phân kỳ ($f < 0$) không bao giờ tạo được ảnh thật của một vật thật."
+    }
+  },
+  {
+    "prompt": "Theo định luật Beer–Lambert, nguyên nhân nào sau đây thường gây SAI LỆCH tuyến tính (đồ thị $A$ theo $c$ bị cong xuống) ở vùng nồng độ chất phân tích cao?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tương tác tĩnh điện, liên hợp phân tử (như dimer hóa) hoặc ánh sáng đo không đủ đơn sắc."
+      },
+      {
+        "key": "B",
+        "text": "Chiết suất chân không giảm về bằng $0$."
+      },
+      {
+        "key": "C",
+        "text": "Định luật chỉ đúng khi $A > 5{,}0$."
+      },
+      {
+        "key": "D",
+        "text": "Tần số photon tự động tăng lên tia X khi dung dịch đặc."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Định luật Beer–Lambert là định luật giới hạn cho dung dịch loãng và chùm sáng đơn sắc. Ở nồng độ cao, tương tác giữa các phân tử hấp thụ làm biến đổi $\\varepsilon$, đồng thời ánh sáng đa sắc/ánh sáng lạc làm đường chuẩn bị cong xuống.",
+    "optionExplanations": {
+      "B": "Chiết suất chân không luôn là hằng số tuyệt đối $n = 1$ bất kể nồng độ mẫu.",
+      "C": "Vùng tuyến tính đáng tin cậy nhất của máy UV–Vis nằm quanh $A \\approx 0{,}2\\text{--}0{,}8$, không phải $> 5{,}0$.",
+      "D": "Ánh sáng không tự biến đổi sang tia X khi đi qua dung dịch đậm đặc."
+    }
+  },
+  {
+    "prompt": "Trong huỳnh quang phân tử (spectrofluorometry) dùng định lượng dược chất nồng độ vết, bước sóng ánh sáng phát xạ huỳnh quang $\\lambda_{\\text{phát}}$ so với bước sóng ánh sáng kích thích $\\lambda_{\\text{kt}}$ tuân theo dịch chuyển Stokes là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\lambda_{\\text{phát}} > \\lambda_{\\text{kt}}$ (bước sóng dài hơn, năng lượng photon thấp hơn)."
+      },
+      {
+        "key": "B",
+        "text": "$\\lambda_{\\text{phát}} < \\lambda_{\\text{kt}}$ (năng lượng cao hơn ánh sáng kích thích)."
+      },
+      {
+        "key": "C",
+        "text": "Luôn bằng nhau tuyệt đối ($\\lambda_{\\text{phát}} = \\lambda_{\\text{kt}}$)."
+      },
+      {
+        "key": "D",
+        "text": "Tỉ lệ nghịch với thể tích cuvet."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Sau khi hấp thụ photon kích thích, phân tử mất một phần năng lượng qua hồi phục dao động không bức xạ (tỏa nhiệt nhỏ) trước khi phát huỳnh quang về trạng thái cơ bản, nên $E_{\\text{phát}} < E_{\\text{kt}} \\Rightarrow \\lambda_{\\text{phát}} > \\lambda_{\\text{kt}}$.",
+    "optionExplanations": {
+      "B": "Phát xạ có năng lượng cao hơn kích thích vi phạm bảo toàn năng lượng trong huỳnh quang Stokes thông thường.",
+      "C": "Bằng đúng bước sóng kích thích là tán xạ đàn hồi Rayleigh, không phải huỳnh quang.",
+      "D": "Dịch chuyển Stokes là tính chất nội tại của phân tử phát quang, không phụ thuộc thể tích cuvet."
+    }
+  }
+]

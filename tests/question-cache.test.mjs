@@ -1,4 +1,4 @@
-import test from 'node:test';
+﻿import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { parseQuestions, source } from '../scripts/import-questions.mjs';
@@ -20,7 +20,10 @@ test('Hóa vô cơ restores form answers and feedback for every wrong choice whi
   const sourceBank = validateBank(JSON.parse(await readFile(new URL('../data/hoa-vo-co-bank.json', import.meta.url), 'utf8')));
   const active = sourceBank.filter((question) => question.active);
   assert.deepEqual(sourceBank.filter((question) => !question.active).map((question) => question.sourceNumber), [20]);
-  assert.equal(active.length, 400);
+  assert.equal(active.length, 627);
+  assert.equal(active.filter((question) => question.inputFields).length, 165);
+  assert.ok(active.every((question) => question.chapterId && question.chapterName));
+  assert.equal(new Set(active.map((question) => question.chapterId)).size, 7);
   const publicQuestions = active.map(publicQuestion);
   const publicForm = publicQuestions.find((question) => question.sourceNumber === 15);
   assert.deepEqual(publicForm.inputFields.map((field) => field.key), ['n', 'l', 'm']);
@@ -68,7 +71,7 @@ test('persists questions and explanations on this device for self-study', () => 
   const disk = storage();
   writeCache(disk, bank);
   const cache = readCache(disk);
-  assert.equal(cache.questions.length, 71);
+  assert.equal(cache.questions.length, 140);
   assert.ok(cache.questions.every((q) => q.correctKey && q.explanation));
 });
 test('rejects corrupt cache and tolerates blocked storage', () => {
@@ -81,7 +84,7 @@ test('rejects corrupt cache and tolerates blocked storage', () => {
   assert.throws(() => validateCache(legacy));
 });
 test('unchanged background response refreshes answer data without rewriting cache', async () => {
-  const cache = validateCache(bank);
+  const cache = validateCache({ ...bank, questions: questions.slice(0, 71) });
   let writes = 0;
   const next = await refreshCache(cache, { setItem: () => { writes++; } }, async (url, init) => {
     assert.equal(url, '/api/quiz/bank');
@@ -108,7 +111,7 @@ test('changed background response updates cache; failed refresh never erases it'
   assert.equal(readCache(disk).version, changed.version);
 });
 test('local sampling makes no requests and returns 40 unique questions each attempt', () => {
-  const cache = validateCache(bank);
+  const cache = validateCache({ ...bank, questions: questions.slice(0, 71) });
   const before = JSON.stringify(cache);
   const samples = Array.from({ length: 10 }, () => sampleCachedQuestions(cache));
   for (const sample of samples) {
@@ -152,7 +155,7 @@ test('sampleUnseenQuestions avoids repeating until entire 71-question bank is ex
     getItem: (key) => disk.get(key) ?? null,
     setItem: (key, value) => disk.set(key, value),
   };
-  const cache = validateCache(bank);
+  const cache = validateCache({ ...bank, questions: questions.slice(0, 71) });
   const first = sampleUnseenQuestions(cache, multiStorage, 'ly-duoc');
   const second = sampleUnseenQuestions(cache, multiStorage, 'ly-duoc');
   assert.equal(first.questions.length, 40);
@@ -183,7 +186,7 @@ test('sampleUnseenQuestions handles exact multiple of 40, per-subject isolation,
     setItem: (key, value) => disk.set(key, value),
   };
   const eightyQuestions = [
-    ...questions,
+    ...questions.slice(0, 71),
     ...questions.slice(0, 9).map((q, idx) => ({ ...q, id: `extra-${idx + 1}`, sourceNumber: 72 + idx })),
   ];
   const eightyBank = validateCache({ ...bank, questions: eightyQuestions });

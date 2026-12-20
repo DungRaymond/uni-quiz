@@ -1,0 +1,114 @@
+[
+  {
+    "prompt": "Cơ chế chính gây phù ở bệnh nhân hội chứng thận hư là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Giảm áp lực keo huyết tương do mất albumin qua nước tiểu, làm nước thoát khỏi mao mạch ra khoảng kẽ."
+      },
+      {
+        "key": "B",
+        "text": "Tăng áp lực thủy tĩnh mao mạch do suy tim."
+      },
+      {
+        "key": "C",
+        "text": "Tắc nghẽn mạch bạch huyết dẫn lưu dịch kẽ."
+      },
+      {
+        "key": "D",
+        "text": "Tăng tính thấm thành mạch do phản ứng viêm cấp."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Hội chứng thận hư mất nhiều protein, chủ yếu albumin, qua nước tiểu làm giảm áp lực keo huyết tương. Theo cân bằng Starling, lực giữ nước trong lòng mạch giảm nên dịch thoát ra khoảng kẽ gây phù.",
+    "optionExplanations": {
+      "B": "Tăng áp lực thủy tĩnh do suy tim là cơ chế phù ở bệnh nhân suy tim phải, không phải cơ chế chính của hội chứng thận hư.",
+      "C": "Tắc mạch bạch huyết gây phù bạch huyết như trong bệnh giun chỉ, không đặc trưng cho hội chứng thận hư.",
+      "D": "Tăng tính thấm do viêm gây phù tại ổ viêm khu trú, không phải phù toàn thân do mất albumin."
+    }
+  },
+  {
+    "prompt": "Mỗi chu kỳ hoạt động của bơm $\\text{Na}^+/\\text{K}^+$-ATPase vận chuyển các ion như thế nào qua màng tế bào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bơm 3 ion $\\text{Na}^+$ ra ngoài và 2 ion $\\text{K}^+$ vào trong, tiêu tốn ATP."
+      },
+      {
+        "key": "B",
+        "text": "Bơm 2 ion $\\text{Na}^+$ ra ngoài và 3 ion $\\text{K}^+$ vào trong, tiêu tốn ATP."
+      },
+      {
+        "key": "C",
+        "text": "Bơm 3 ion $\\text{Na}^+$ vào trong và 2 ion $\\text{K}^+$ ra ngoài, không tiêu tốn ATP."
+      },
+      {
+        "key": "D",
+        "text": "Bơm 1 ion $\\text{Na}^+$ ra ngoài và 1 ion $\\text{K}^+$ vào trong theo gradient nồng độ."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Bơm $\\text{Na}^+/\\text{K}^+$-ATPase là vận chuyển tích cực nguyên phát, mỗi chu kỳ thủy phân 1 ATP để đưa 3 $\\text{Na}^+$ ra và 2 $\\text{K}^+$ vào. Tỉ lệ này tạo ra điện tích dương dư ngoài bào, góp phần duy trì điện thế nghỉ.",
+    "optionExplanations": {
+      "B": "Tỉ lệ 2 ra và 3 vào bị đảo ngược so với thực tế nên không tạo được chênh lệch điện thế phù hợp.",
+      "C": "Chiều bơm bị đảo ngược; $\\text{Na}^+$ luôn được bơm ra ngoài và vận chuyển tích cực cần năng lượng ATP.",
+      "D": "Tỉ lệ 1:1 không đúng với cơ chế của bơm, vận chuyển ngược gradient bắt buộc tiêu tốn năng lượng."
+    }
+  },
+  {
+    "prompt": "Trong thời kỳ trơ tuyệt đối của điện thế hoạt động, tế bào thần kinh không thể phát sinh điện thế hoạt động thứ hai dù kích thích rất mạnh vì:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Các kênh $\\text{Na}^+$ phụ thuộc điện thế đang ở trạng thái bất hoạt."
+      },
+      {
+        "key": "B",
+        "text": "Các kênh $\\text{K}^+$ đã đóng hoàn toàn."
+      },
+      {
+        "key": "C",
+        "text": "Nồng độ $\\text{Na}^+$ nội bào đã bằng ngoại bào."
+      },
+      {
+        "key": "D",
+        "text": "Bơm $\\text{Na}^+/\\text{K}^+$-ATPase đã ngừng hoạt động."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Sau khi kênh $\\text{Na}^+$ mở ở pha khử cực, cổng bất hoạt đóng lại và chỉ mở lại khi màng tái cực. Trong thời gian đó kênh không thể mở thêm nên không có điện thế hoạt động mới, đó chính là thời kỳ trơ tuyệt đối.",
+    "optionExplanations": {
+      "B": "Kênh $\\text{K}^+$ mở trong pha tái cực nên không thể là nguyên nhân khiến không có điện thế mới.",
+      "C": "Một điện thế hoạt động chỉ làm dịch chuyển rất ít ion nên chênh lệch nồng độ $\\text{Na}^+$ vẫn được duy trì.",
+      "D": "Bơm vẫn hoạt động liên tục sau điện thế hoạt động nên không phải lý do của thời kỳ trơ."
+    }
+  },
+  {
+    "prompt": "Vì sao sợi thần kinh có bao myelin dẫn truyền xung nhanh hơn sợi không có myelin cùng đường kính?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Xung chỉ khử cực tại các eo Ranvier và lan truyền theo kiểu nhảy cóc."
+      },
+      {
+        "key": "B",
+        "text": "Bao myelin tạo thêm năng lượng cho dòng ion."
+      },
+      {
+        "key": "C",
+        "text": "Bao myelin làm tăng số lượng kênh $\\text{K}^+$ dọc sợi."
+      },
+      {
+        "key": "D",
+        "text": "Bao myelin làm giảm điện thế nghỉ của sợi."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Bao myelin là chất cách điện nên điện thế hoạt động chỉ xuất hiện ở các eo Ranvier và dòng điện cục bộ truyền nhảy từ eo này sang eo kế tiếp. Dẫn truyền nhảy cóc nhanh hơn và tiết kiệm năng lượng hơn.",
+    "optionExplanations": {
+      "B": "Bao myelin là lớp cách điện, không sinh ra năng lượng cho dòng ion.",
+      "C": "Kênh ion tập trung chủ yếu ở eo Ranvier chứ không phân bố dọc cả sợi có myelin.",
+      "D": "Bao myelin không thay đổi điện thế nghỉ, tác dụng chính là cách điện và dẫn truyền nhảy cóc."
+    }
+  }
+]

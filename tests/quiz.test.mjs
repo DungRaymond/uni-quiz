@@ -13,8 +13,8 @@ const bank = parseQuestions(markdown);
 const secret = 'test-secret-at-least-thirty-two-characters';
 
 test('parses actual bank, preserves formulas and activates every source question', () => {
-  assert.equal(bank.length, 71);
-  assert.equal(bank.filter((question) => question.active).length, 71);
+  assert.equal(bank.length, 140);
+  assert.equal(bank.filter((question) => question.active).length, 140);
   assert.equal(bank.find((question) => question.sourceNumber === 62).active, true);
   assert.equal(bank.find((question) => question.sourceNumber === 23).active, true);
   assert.equal(bank[0].correctKey, 'C');
@@ -125,15 +125,15 @@ test('accepts 2, 3, and 5-option questions and rejects out-of-range correctKey',
   assert.throws(() => gradeQuestions([twoOpt], { [twoOpt.id]: 'D' }), /không hợp lệ/);
 });
 
-test('PLDC hard bank JSON has 500 tricky questions (100/chapter), balanced keys, non-spoiler explanations, zero abbreviations', async () => {
+test('PLDC hard bank JSON has 600 tricky questions (120/chapter), balanced keys, non-spoiler explanations, zero abbreviations', async () => {
   const hardJson = JSON.parse(await readFile(pldcHardOutputPath, 'utf8'));
-  assert.equal(hardJson.length, 500);
+  assert.equal(hardJson.length, 600);
   assert.equal(validateBank(hardJson), hardJson);
   assert.deepEqual(hardJson, await buildPldcHardBank());
 
   for (const chapter of PLDC_HARD_CHAPTERS) {
     const count = hardJson.filter((q) => q.chapterId === chapter.id).length;
-    assert.equal(count, 100, `Expected 100 questions for ${chapter.id}, got ${count}`);
+    assert.equal(count, 120, `Expected 120 questions for ${chapter.id}, got ${count}`);
   }
 
   const keyCounts = { A: 0, B: 0, C: 0, D: 0 };
@@ -154,26 +154,26 @@ test('PLDC hard bank JSON has 500 tricky questions (100/chapter), balanced keys,
       assert.equal(ABBR_RE.test(text), false, `Abbreviation in ${q.id}: ${text}`);
     }
   }
-  assert.ok(Object.values(keyCounts).every((n) => n >= 95 && n <= 155), `Unbalanced keys: ${JSON.stringify(keyCounts)}`);
+  assert.ok(Object.values(keyCounts).every((n) => n >= 110 && n <= 190), `Unbalanced keys: ${JSON.stringify(keyCounts)}`);
   assert.equal(sampleQuestions(hardJson).length, 40);
 });
 
-test('Ly Duoc hard bank JSON has 210 tricky intro-level questions (30/chapter), balanced keys, valid KaTeX and non-spoiler explanations', async () => {
+test('Ly Duoc hard bank JSON has 315 tricky intro-level questions (45/chapter), balanced keys, valid KaTeX and non-spoiler explanations', async () => {
   const ldHardJson = JSON.parse(await readFile(lyDuocHardOutputPath, 'utf8'));
-  assert.equal(ldHardJson.length, 210);
+  assert.equal(ldHardJson.length, 315);
   assert.equal(validateBank(ldHardJson), ldHardJson);
   assert.deepEqual(ldHardJson, await buildLyDuocHardBank());
 
   for (const chapter of LY_DUOC_HARD_CHAPTERS) {
     const count = ldHardJson.filter((q) => q.chapterId === chapter.id).length;
-    assert.equal(count, 30, `Expected 30 questions for ${chapter.id}, got ${count}`);
+    assert.equal(count, 45, `Expected 45 questions for ${chapter.id}, got ${count}`);
   }
 
   const keyCounts = { A: 0, B: 0, C: 0, D: 0 };
   for (const q of ldHardJson) {
     keyCounts[q.correctKey]++;
     assert.equal(q.options.length, 4);
-    assert.ok(q.explanation.length >= 35);
+    assert.ok(q.explanation.length >= 110);
     assert.ok(q.optionExplanations);
     for (const opt of q.options) {
       if (opt.key !== q.correctKey) {
@@ -183,17 +183,17 @@ test('Ly Duoc hard bank JSON has 210 tricky intro-level questions (30/chapter), 
       }
     }
   }
-  assert.ok(Object.values(keyCounts).every((n) => n >= 35 && n <= 70), `Unbalanced keys: ${JSON.stringify(keyCounts)}`);
+  assert.ok(Object.values(keyCounts).every((n) => n >= 55 && n <= 105), `Unbalanced keys: ${JSON.stringify(keyCounts)}`);
   assert.equal(sampleQuestions(ldHardJson).length, 40);
 });
 
-test('Modul Y Duoc bank JSON has 320 valid 4-option MCQs across 6 chapters, balanced keys, valid KaTeX and non-spoiler explanations', async () => {
+test('Modul Y Duoc bank JSON has 420 valid 4-option MCQs across 6 chapters, balanced keys, valid KaTeX and non-spoiler explanations', async () => {
   const yduocJson = JSON.parse(await readFile(modulYDuocOutputPath, 'utf8'));
-  assert.equal(yduocJson.length, 320);
+  assert.equal(yduocJson.length, 420);
   assert.equal(validateBank(yduocJson), yduocJson);
   assert.deepEqual(yduocJson, await buildModulYDuocBank());
 
-  const expectedCounts = [40, 50, 50, 50, 60, 70];
+  const expectedCounts = [60, 65, 65, 65, 75, 90];
   MODUL_Y_DUOC_CHAPTERS.forEach((chapter, idx) => {
     const count = yduocJson.filter((q) => q.chapterId === chapter.id).length;
     assert.equal(count, expectedCounts[idx], `Expected ${expectedCounts[idx]} questions for ${chapter.id}, got ${count}`);
@@ -202,7 +202,7 @@ test('Modul Y Duoc bank JSON has 320 valid 4-option MCQs across 6 chapters, bala
   const formQuestions = yduocJson.filter((q) => Boolean(q.inputFields));
   const choiceQuestions = yduocJson.filter((q) => !q.inputFields);
   assert.equal(formQuestions.length, 0);
-  assert.equal(choiceQuestions.length, 320);
+  assert.equal(choiceQuestions.length, 420);
 
   const keyCounts = { A: 0, B: 0, C: 0, D: 0 };
   for (const q of choiceQuestions) {
@@ -218,18 +218,18 @@ test('Modul Y Duoc bank JSON has 320 valid 4-option MCQs across 6 chapters, bala
       }
     }
   }
-  assert.ok(Object.values(keyCounts).every((n) => n >= 60 && n <= 105), `Unbalanced keys: ${JSON.stringify(keyCounts)}`);
+  assert.ok(Object.values(keyCounts).every((n) => n >= 80 && n <= 130), `Unbalanced keys: ${JSON.stringify(keyCounts)}`);
   assert.equal(sampleQuestions(yduocJson).length, 40);
 });
 
-test('curated PLDC chat seed has 244 valid questions with zero legal abbreviations', async () => {
+test('curated PLDC chat seed has 320 valid questions with zero legal abbreviations', async () => {
   const sql = await readFile(new URL('../supabase/seed-pldc-chat.sql', import.meta.url), 'utf8');
   const qRe = /^insert into public\.questions \(id, data, active, exclusion_reason\) values \('(pldc-chat-\d+)', '(.*)'::jsonb, (true|false), (null|'[^']*')\) on conflict/gm;
   const aRe = /^insert into public\.question_answer_keys \(question_id, correct_key, explanation\) values \('(pldc-chat-\d+)', '([A-D])', '(.*)'\) on conflict/gm;
   const qMatches = [...sql.matchAll(qRe)];
   const aMatches = [...sql.matchAll(aRe)];
-  assert.equal(qMatches.length, 244);
-  assert.equal(aMatches.length, 244);
+  assert.equal(qMatches.length, 320);
+  assert.equal(aMatches.length, 320);
 
   const chatAbbrRe = /(?<![\p{L}\p{N}/])(?:VBQPPL|VPPL|QHPL|TNPL|QPPL|HĐND|UBND|BLHS|BLDS|TANDTC|TAND|VKSND|CHXHCN|XHCN|VPHC|SHTT|ĐBQH|ĐCSVN|QHXH|TNHS|HĐTP|TNHH|TM)(?![\p{L}\p{N}-])|(?<![\p{L}\p{N}/])NĐ(?=\s+\d+\/)/u;
 

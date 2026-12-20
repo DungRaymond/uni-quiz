@@ -1,0 +1,450 @@
+[
+  {
+    "prompt": "So sánh cơ bản giữa miễn dịch bẩm sinh (không đặc hiệu) và miễn dịch thích nghi (đặc hiệu) về tốc độ đáp ứng và trí nhớ miễn dịch:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Miễn dịch bẩm sinh đáp ứng tức thì (phút–giờ) nhưng không có trí nhớ đặc hiệu; miễn dịch thích nghi cần vài ngày nhưng đặc hiệu cao và tạo trí nhớ lâu dài."
+      },
+      {
+        "key": "B",
+        "text": "Miễn dịch bẩm sinh cần $2$ tuần mới hoạt động và nhớ suốt đời."
+      },
+      {
+        "key": "C",
+        "text": "Miễn dịch thích nghi không có tính đặc hiệu kháng nguyên."
+      },
+      {
+        "key": "D",
+        "text": "Cả hai hệ thống hoàn toàn không tương tác với nhau."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Miễn dịch bẩm sinh dùng thụ thể mã hóa sẵn (TLR) nhận diện cấu trúc chung (PAMP) phản ứng nhanh như hàng rào tuyến đầu; miễn dịch thích nghi huy động tế bào B, T tái tổ hợp thụ thể đặc hiệu và sinh tế bào nhớ cho đáp ứng thứ phát nhanh mạnh.",
+    "optionExplanations": {
+      "B": "Thời gian trễ $1\\text{--}2$ tuần và trí nhớ miễn dịch dài hạn là đặc trưng của đáp ứng miễn dịch thích nghi tiên phát.",
+      "C": "Tính đặc hiệu cao nhận diện từng epitop riêng là bản chất định nghĩa của miễn dịch thích nghi.",
+      "D": "Hai hệ thống phối hợp chặt chẽ (ví dụ tế bào tua trình diện kháng nguyên kích hoạt tế bào T)."
+    }
+  },
+  {
+    "prompt": "Sự khác biệt nổi bật giữa đáp ứng kháng thể tiên phát (lần đầu gặp kháng nguyên) và thứ phát (lần gặp lại nhờ tế bào nhớ) là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đáp ứng tiên phát chậm hơn và ưu thế $\\text{IgM}$; đáp ứng thứ phát diễn ra nhanh, nồng độ cao hơn nhiều và ưu thế $\\text{IgG}$ ái lực cao."
+      },
+      {
+        "key": "B",
+        "text": "Đáp ứng tiên phát chủ yếu tiết $\\text{IgG}$ cao hơn thứ phát $100$ lần."
+      },
+      {
+        "key": "C",
+        "text": "Đáp ứng thứ phát chậm hơn vì tế bào nhớ đã chết hết."
+      },
+      {
+        "key": "D",
+        "text": "Cả hai lần tiếp xúc chỉ tạo duy nhất kháng thể $\\text{IgD}$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Khi tiêm nhắc lại vắc-xin hoặc tái nhiễm, các tế bào B nhớ đã trải qua chuyển lớp kháng thể và trưởng thành ái lực nên phản ứng chỉ sau vài ngày, tiết lượng lớn $\\text{IgG}$ bảo vệ bền vững — đó là cơ sở khoa học của tiêm chủng nhắc lại.",
+    "optionExplanations": {
+      "B": "Trong đáp ứng tiên phát, $\\text{IgM}$ xuất hiện đầu tiên còn $\\text{IgG}$ chỉ tăng dần về sau ở nồng độ thấp hơn nhiều so với thứ phát.",
+      "C": "Tế bào nhớ giúp đáp ứng thứ phát nhanh và mạnh vượt trội chứ không chậm hơn.",
+      "D": "$\\text{IgD}$ chủ yếu làm thụ thể màng trên tế bào B chưa trưởng thành, không phải kháng thể bảo vệ chính trong huyết thanh."
+    }
+  },
+  {
+    "prompt": "Trong giải phẫu hệ miễn dịch, cơ quan nào sau đây thuộc nhóm \"cơ quan lympho TRUNG ƯƠNG\" (nơi tế bào lympho sinh ra và trưởng thành huấn luyện chọn lọc)?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tủy xương và tuyến ức."
+      },
+      {
+        "key": "B",
+        "text": "Hạch bạch huyết và lách."
+      },
+      {
+        "key": "C",
+        "text": "Mảng Peyer ruột non và amidan."
+      },
+      {
+        "key": "D",
+        "text": "Phổi và cơ vân."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Tủy xương là nơi tạo mọi tế bào máu và huấn luyện tế bào lympho B trưởng thành; tuyến ức (thymus) là nơi tế bào tiền T đến biệt hóa, chọn lọc dương/âm để dung nạp bản thân và nhận diện MHC.",
+    "optionExplanations": {
+      "B": "Hạch bạch huyết và lách là cơ quan lympho NGOẠI VI, nơi diễn ra phản ứng miễn dịch với kháng nguyên.",
+      "C": "Amidan và mảng Peyer thuộc mô lympho gắn niêm mạc (MALT), cũng là cơ quan lympho ngoại vi.",
+      "D": "Phổi và cơ vân không phải cơ quan lympho trung ương."
+    }
+  },
+  {
+    "prompt": "Tế bào diệt tự nhiên (NK cell) thuộc miễn dịch bẩm sinh có khả năng nhận diện và tiêu diệt tế bào nhiễm virus hoặc tế bào ung thư theo cơ chế \"mất bản thân\" (missing-self) nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tế bào NK phát hiện tế bào đích bị mất hoặc giảm biểu hiện phân tử MHC lớp I trên bề mặt nên không nhận được tín hiệu ức chế."
+      },
+      {
+        "key": "B",
+        "text": "Tế bào NK tiết kháng thể $\\text{IgE}$ giống tương bào."
+      },
+      {
+        "key": "C",
+        "text": "Tế bào NK chỉ diệt các tế bào có thật nhiều MHC lớp I bình thường."
+      },
+      {
+        "key": "D",
+        "text": "Tế bào NK chỉ hoạt động khi được tiêm kháng sinh."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Một số virus và khối u né tránh tế bào $\\text{T}_{\\text{CD8}^+}$ bằng cách giấu phân tử MHC lớp I; tế bào NK có thụ thể ức chế đọc MHC lớp I, khi tín hiệu ức chế mất đi thì tín hiệu hoạt hóa thắng thế giải phóng perforin/granzyme diệt đích.",
+    "optionExplanations": {
+      "B": "Tiết kháng thể là chức năng duy nhất của tương bào (biệt hóa từ lympho B), không phải tế bào NK.",
+      "C": "Biểu hiện đầy đủ MHC lớp I bình thường gửi tín hiệu ức chế bảo vệ tế bào lành khỏi bị tế bào NK tiêu diệt.",
+      "D": "Tế bào NK là tuyến phòng thủ bẩm sinh tự nhiên hoạt động độc lập với kháng sinh."
+    }
+  },
+  {
+    "prompt": "Trong cấu trúc phân tử kháng thể (immunoglobulin), vùng nào chịu trách nhiệm gắn kết đặc hiệu với kháng nguyên (epitop) và vùng nào gắn thụ thể $\\text{Fc}$ trên dưỡng bào/đại thực bào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vùng Fab (vùng biến đổi đầu tận amin) gắn kháng nguyên; vùng Fc (vùng hằng định đầu tận carboxyl) gắn thụ thể tế bào miễn dịch và bổ thể."
+      },
+      {
+        "key": "B",
+        "text": "Vùng Fc gắn đặc hiệu kháng nguyên; vùng Fab gắn dưỡng bào."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ chuỗi nhẹ không có vùng biến đổi mới gắn bổ thể $\\text{C1q}$."
+      },
+      {
+        "key": "D",
+        "text": "Toàn bộ phân tử kháng thể gắn ngẫu nhiên mọi phân tử lipid không phân biệt."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Chữ Y của kháng thể gồm hai nhánh Fab mang vùng biến đổi (V) đặc hiệu cao cho kháng nguyên, và thân Fc mang các miền hằng định quyết định lớp kháng thể ($\\text{IgG, M, A, D, E}$) cùng chức năng hiệu ứng sinh học.",
+    "optionExplanations": {
+      "B": "Chức năng của hai vùng bị đảo ngược hoàn toàn: Fc là phần thực hiện chức năng hiệu ứng, không gắn kháng nguyên.",
+      "C": "C1q gắn vào vùng hằng định Fc (của IgG hoặc IgM), không gắn chuỗi nhẹ.",
+      "D": "Vùng gắn kháng nguyên có tính đặc hiệu rất cao nhờ tái tổ hợp gen V(D)J."
+    }
+  },
+  {
+    "prompt": "Lớp kháng thể nào chiếm ưu thế ở dịch tiết niêm mạc (nước mắt, nước bọt, sữa non, dịch đường hô hấp và tiêu hóa) dưới dạng dimer giúp ngăn vi khuẩn bám dính niêm mạc?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\text{IgA}$ (dạng $\\text{IgA}$ tiết — sIgA)."
+      },
+      {
+        "key": "B",
+        "text": "$\\text{IgE}$."
+      },
+      {
+        "key": "C",
+        "text": "$\\text{IgM}$."
+      },
+      {
+        "key": "D",
+        "text": "$\\text{IgD}$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Tại các mô lympho dưới niêm mạc, tương bào tiết $\\text{IgA}$ dimer nối nhau bởi chuỗi J rồi được tế bào biểu mô gắn thêm mảnh tiết giúp chống enzym tiêu hóa, tạo lá chắn miễn dịch bảo vệ bề mặt niêm mạc và trẻ bú mẹ.",
+    "optionExplanations": {
+      "B": "$\\text{IgE}$ có nồng độ huyết thanh rất thấp, gắn lên dưỡng bào và tham gia chống ký sinh trùng hoặc dị ứng.",
+      "C": "$\\text{IgM}$ dạng pentamer lưu hành chủ yếu trong lòng mạch ở giai đoạn đáp ứng tiên phát.",
+      "D": "$\\text{IgD}$ nằm chủ yếu trên bề mặt tế bào B trưởng thành chưa gặp kháng nguyên."
+    }
+  },
+  {
+    "prompt": "Quá trình chuyển hóa tín hiệu trong HIV/AIDS dẫn đến suy giảm miễn dịch nặng là do virus HIV xâm nhập và phá hủy chủ yếu loại tế bào nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tế bào lympho $\\text{T}_{\\text{CD4}^+}$ (T hỗ trợ), thông qua thụ thể CD4 và đồng thụ thể CCR5 hoặc CXCR4."
+      },
+      {
+        "key": "B",
+        "text": "Tế bào hồng cầu trưởng thành không nhân."
+      },
+      {
+        "key": "C",
+        "text": "Tế bào sừng ở lớp thượng bì ngoài da."
+      },
+      {
+        "key": "D",
+        "text": "Tiểu cầu tuần hoàn."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Glycoprotein gp120 trên vỏ HIV gắn đặc hiệu vào phân tử CD4 và đồng thụ thể chemokine (CCR5/CXCR4) trên tế bào $\\text{T}_{\\text{CD4}^+}$ (cùng đại thực bào). Mất $\\text{T}_{\\text{CD4}^+}$ làm sụp đổ cả miễn dịch dịch thể lẫn miễn dịch tế bào, mở đường cho nhiễm trùng cơ hội.",
+    "optionExplanations": {
+      "B": "Hồng cầu không có phân tử CD4 hay nhân tế bào để HIV nhân lên.",
+      "C": "Tế bào sừng da không biểu hiện thụ thể CD4 nên không phải đích của HIV.",
+      "D": "Tiểu cầu không phải tế bào đích chính mà HIV tấn công để gây hội chứng AIDS."
+    }
+  },
+  {
+    "prompt": "Trong 4 típ quá mẫn theo phân loại Gell và Coombs, phản ứng truyền nhầm nhóm máu ABO và bệnh thiếu máu tan máu tự miễn thuộc típ nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quá mẫn típ II (quá mẫn độc tế bào qua trung gian kháng thể $\\text{IgG}$ hoặc $\\text{IgM}$)."
+      },
+      {
+        "key": "B",
+        "text": "Quá mẫn típ I (tức thì qua $\\text{IgE}$)."
+      },
+      {
+        "key": "C",
+        "text": "Quá mẫn típ III (lắng đọng phức hợp miễn dịch)."
+      },
+      {
+        "key": "D",
+        "text": "Quá mẫn típ IV (muộn qua trung gian tế bào T)."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Ở quá mẫn típ II, kháng thể $\\text{IgG/IgM}$ gắn trực tiếp vào kháng nguyên cố định trên màng tế bào đích (như hồng cầu), hoạt hóa bổ thể hoặc tế bào NK/đại thực bào gây ly giải tế bào đó.",
+    "optionExplanations": {
+      "B": "Típ I do $\\text{IgE}$ gắn dưỡng bào gây phóng thích histamin như sốc phản vệ, mề đay, hen dị ứng.",
+      "C": "Típ III do phức hợp kháng nguyên – kháng thể hòa tan lắng đọng tại thành mạch hoặc cầu thận (như viêm cầu thận sau nhiễm liên cầu, bệnh huyết thanh).",
+      "D": "Típ IV không do kháng thể mà do tế bào T nhạy cảm, khởi phát chậm $24\\text{--}72$ giờ."
+    }
+  },
+  {
+    "prompt": "Bệnh huyết thanh (serum sickness), phản ứng Arthus và viêm cầu thận cấp sau nhiễm liên cầu khuẩn nhóm A là các ví dụ kinh điển của phản ứng quá mẫn típ nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quá mẫn típ III (qua trung gian phức hợp miễn dịch lưu hành lắng đọng tại mô)."
+      },
+      {
+        "key": "B",
+        "text": "Quá mẫn típ I."
+      },
+      {
+        "key": "C",
+        "text": "Quá mẫn típ II."
+      },
+      {
+        "key": "D",
+        "text": "Quá mẫn típ IV."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Khi kháng nguyên hòa tan kết hợp kháng thể $\\text{IgG/IgM}$ tạo phức hợp miễn dịch kích thước vừa khó bị thực bào dọn sạch, chúng lắng đọng ở màng đáy cầu thận, thành mạch, khớp rồi hoạt hóa bổ thể (C3a, C5a) lôi kéo bạch cầu trung tính gây viêm hoại tử.",
+    "optionExplanations": {
+      "B": "Típ I là phản ứng dị ứng tức thì qua $\\text{IgE}$ – dưỡng bào, không do lắng đọng phức hợp.",
+      "C": "Típ II nhắm vào kháng nguyên gắn cố định sẵn trên màng tế bào đích chứ không phải phức hợp hòa tan.",
+      "D": "Típ IV qua trung gian tế bào T (như viêm da tiếp xúc, phản ứng Mantoux)."
+    }
+  },
+  {
+    "prompt": "Phản ứng Mantoux (thử nghiệm tuberculin trên da đọc kết quả sau $48\\text{--}72$ giờ) và viêm da tiếp xúc do dị ứng kim loại niken là ví dụ chuẩn của típ quá mẫn nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quá mẫn típ IV (quá mẫn muộn qua trung gian tế bào lympho T, không cần kháng thể)."
+      },
+      {
+        "key": "B",
+        "text": "Quá mẫn típ I."
+      },
+      {
+        "key": "C",
+        "text": "Quá mẫn típ II."
+      },
+      {
+        "key": "D",
+        "text": "Quá mẫn típ III."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Quá mẫn típ IV được điều phối bởi tế bào $\\text{T}_{\\text{CD4}^+}$ (Th1 tiết IFN-$\\gamma$ hoạt hóa đại thực bào) hoặc $\\text{T}_{\\text{CD8}^+}$, cần $24\\text{--}72$ giờ để huy động tế bào đến vị trí tiếp xúc tạo cục cứng đỏ trên da.",
+    "optionExplanations": {
+      "B": "Típ I khởi phát rất nhanh trong vòng vài phút đến $1$ giờ qua $\\text{IgE}$, khác hẳn mốc $48\\text{--}72$ giờ.",
+      "C": "Típ II qua trung gian $\\text{IgG/IgM}$ trực tiếp trên bề mặt tế bào đích.",
+      "D": "Típ III do phức hợp kháng nguyên – kháng thể lắng đọng kích hoạt bổ thể."
+    }
+  },
+  {
+    "prompt": "Trong xử trí cấp cứu sốc phản vệ, tại sao phải ưu tiên dùng ADRENALINE tiêm bắp ngay lập tức thay vì chỉ tiêm thuốc kháng histamin đơn thuần?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vì adrenaline tác động đồng thời lên $\\alpha_1$ (co mạch nâng huyết áp, giảm phù nề thanh quản), $\\beta_1$ (tăng co bóp tim) và $\\beta_2$ (giãn phế quản, ức chế dưỡng bào giải phóng tiếp histamin); kháng histamin tác dụng chậm và không cứu được tụt huyết áp hay co thắt phế quản nặng."
+      },
+      {
+        "key": "B",
+        "text": "Vì thuốc kháng histamin gây co thắt phế quản nặng thêm."
+      },
+      {
+        "key": "C",
+        "text": "Vì adrenaline chỉ có tác dụng qua đường uống sau $6$ giờ."
+      },
+      {
+        "key": "D",
+        "text": "Vì sốc phản vệ không hề liên quan đến sự phóng thích histamin."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Sốc phản vệ đe dọa tử vong trong vài phút do tụt huyết áp và nghẹt thở thanh quản – phế quản. Adrenaline là thuốc đầu tay duy nhất đảo ngược toàn diện sinh lý bệnh phản vệ; kháng histamin và corticoid chỉ đóng vai trò hỗ trợ sau đó.",
+    "optionExplanations": {
+      "B": "Kháng histamin $\\text{H}_1$ giảm ngứa, mề đay chứ không gây co thắt phế quản, nhưng không đủ sức chặn sốc.",
+      "C": "Adrenaline cấp cứu dùng đường tiêm bắp (đùi giữa ngoài) cho tác dụng nhanh trong vài phút, không dùng đường uống.",
+      "D": "Histamin, tryptase và leukotriene từ dưỡng bào chính là các hóa chất gây bệnh sinh phản vệ."
+    }
+  },
+  {
+    "prompt": "Chức năng nổi bật của tế bào T điều hòa ($\\text{T}_{\\text{reg}}$, biểu hiện $\\text{CD4}^+\\text{CD25}^+\\text{FoxP3}^+$) trong hệ miễn dịch là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ức chế đáp ứng miễn dịch quá mức và duy trì dung nạp ngoại vi để ngăn ngừa bệnh tự miễn."
+      },
+      {
+        "key": "B",
+        "text": "Tiết kháng thể $\\text{IgM}$ trực tiếp diệt vi khuẩn."
+      },
+      {
+        "key": "C",
+        "text": "Phá hủy mọi tế bào lành trong tuyến ức."
+      },
+      {
+        "key": "D",
+        "text": "Kích hoạt sốc phản vệ bằng cách gắn $\\text{IgE}$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Bằng cách tiết cytokine ức chế (IL-10, TGF-$\\beta$) và tương tác trực tiếp qua CTLA-4, $\\text{T}_{\\text{reg}}$ kìm hãm các tế bào T phản ứng với kháng nguyên bản thân hoặc phản ứng viêm quá đà sau khi đã diệt xong mầm bệnh.",
+    "optionExplanations": {
+      "B": "Tiết kháng thể $\\text{IgM}$ là chức năng của tương bào (dòng lympho B), không phải tế bào T.",
+      "C": "Ngược lại, $\\text{T}_{\\text{reg}}$ bảo vệ mô lành khỏi bị tấn công tự miễn chứ không phá hủy chúng.",
+      "D": "Tế bào $\\text{T}_{\\text{reg}}$ giúp kiềm chế dị ứng chứ không gây sốc phản vệ qua $\\text{IgE}$."
+    }
+  },
+  {
+    "prompt": "Mỗi phân tử bổ thể trong hệ thống bổ thể đóng vai trò riêng biệt. Cặp mảnh bổ thể nào được gọi là \"phản vệ tố\" (anaphylatoxin) có khả năng kích thích dưỡng bào phóng thích histamin và hóa ứng động bạch cầu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\text{C3a}$ và $\\text{C5a}$ (mạnh nhất là $\\text{C5a}$)."
+      },
+      {
+        "key": "B",
+        "text": "$\\text{C1q}$ và $\\text{C1r}$."
+      },
+      {
+        "key": "C",
+        "text": "$\\text{C4b}$ và $\\text{C2a}$."
+      },
+      {
+        "key": "D",
+        "text": "$\\text{C8}$ và $\\text{C9}$ dạng tự do."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Khi dòng thác bổ thể phân cắt $\\text{C3}$ và $\\text{C5}$, các mảnh nhỏ $\\text{C3a}$ và $\\text{C5a}$ gắn thụ thể trên dưỡng bào và bạch cầu, gây giãn mạch, tăng tính thấm, co cơ trơn và thu hút bạch cầu trung tính mạnh mẽ tới ổ viêm.",
+    "optionExplanations": {
+      "B": "$\\text{C1q, C1r}$ là tiểu đơn vị nhận diện phức hợp kháng nguyên – kháng thể khởi phát con đường cổ điển.",
+      "C": "$\\text{C4b2a}$ là phức hợp enzym $\\text{C3 convertase}$ của con đường cổ điển và lectin, không phải phản vệ tố.",
+      "D": "$\\text{C8}$ và $\\text{C9}$ kết hợp $\\text{C5b-7}$ tạo phức hợp tấn công màng (MAC) đục lỗ vi khuẩn."
+    }
+  },
+  {
+    "prompt": "Ba con đường hoạt hóa bổ thể khác nhau ở khâu nhận diện ban đầu: con đường CỔ ĐIỂN được kích hoạt bởi yếu tố nào sau đây?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phức hợp kháng nguyên – kháng thể ($\\text{IgM}$ hoặc $\\text{IgG}$) gắn tiểu đơn vị $\\text{C1q}$."
+      },
+      {
+        "key": "B",
+        "text": "Lectin gắn mannose (MBL) gắn trực tiếp lên đường mannose trên màng vi khuẩn."
+      },
+      {
+        "key": "C",
+        "text": "Sự tự thủy phân ngẫu nhiên của $\\text{C3}$ trên bề mặt vi khuẩn (không cần kháng thể)."
+      },
+      {
+        "key": "D",
+        "text": "Thụ thể TLR4 gắn trên nhân tế bào."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Con đường cổ điển thuộc cầu nối giữa miễn dịch thích nghi và bổ thể: $\\text{C1q}$ chỉ được hoạt hóa khi gắn ít nhất hai vùng Fc gần nhau (trên $1$ pentamer $\\text{IgM}$ hoặc từ $2$ phân tử $\\text{IgG}$ trở lên).",
+    "optionExplanations": {
+      "B": "MBL nhận diện đường mannose là cơ chế khởi phát của con đường LECTIN.",
+      "C": "Hoạt hóa tự phát $\\text{C3b}$ không cần kháng thể là cơ chế của con đường THAY THẾ (cạnh).",
+      "D": "TLR4 là thụ thể nhận diện PAMP trên màng đại thực bào, không trực tiếp kích hoạt C1q."
+    }
+  },
+  {
+    "prompt": "Quá trình trình diện kháng nguyên NGOẠI SINH (như vi khuẩn bị đại thực bào hoặc tế bào tua thực bào) diễn ra trên loại phân tử MHC nào và hoạt hóa tế bào T nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "MHC lớp II, trình diện cho tế bào $\\text{T}_{\\text{CD4}^+}$ (T hỗ trợ)."
+      },
+      {
+        "key": "B",
+        "text": "MHC lớp I, trình diện cho tế bào $\\text{T}_{\\text{CD8}^+}$."
+      },
+      {
+        "key": "C",
+        "text": "MHC lớp I, trình diện cho tế bào hồng cầu."
+      },
+      {
+        "key": "D",
+        "text": "Không cần bất kỳ phân tử MHC nào."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Kháng nguyên ngoại sinh sau khi bị phân cắt trong phagolysosome được gắn lên MHC lớp II (chỉ có trên tế bào trình diện chuyên nghiệp APC: tế bào tua, đại thực bào, tế bào B) rồi trình diện cho tế bào $\\text{T}_{\\text{CD4}^+}$.",
+    "optionExplanations": {
+      "B": "MHC lớp I trình diện kháng nguyên NỘI SINH (như protein virus, protein khối u) cho $\\text{T}_{\\text{CD8}^+}$.",
+      "C": "Hồng cầu không có nhân và không tham gia trình diện kháng nguyên cho tế bào T.",
+      "D": "Tế bào T chỉ nhận diện peptide kháng nguyên khi được gắn trong rãnh phân tử MHC (hạn chế MHC)."
+    }
+  },
+  {
+    "prompt": "Trong cơ chế phân cực tế bào T hỗ trợ sau khi nhận tín hiệu từ tế bào tua, nhóm tế bào $\\text{Th2}$ chủ yếu tiết các cytokine như $\\text{IL-4, IL-5, IL-13}$ để phục vụ chức năng chính nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Thúc đẩy tế bào B chuyển lớp tạo $\\text{IgE}$, hoạt hóa bạch cầu ái toan chống giun sán và đóng vai trò trung tâm trong bệnh lý dị ứng/hen phế quản."
+      },
+      {
+        "key": "B",
+        "text": "Hoạt hóa đại thực bào diệt vi khuẩn nội bào (như vi khuẩn lao)."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ làm tăng sinh tế bào cơ xương."
+      },
+      {
+        "key": "D",
+        "text": "Ức chế hoàn toàn sự tạo kháng thể của tế bào B."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Tế bào Th1 (IFN-$\\gamma$) bảo vệ chống mầm bệnh nội bào; tế bào Th2 ($\\text{IL-4}$ đẩy chuyển lớp IgE, $\\text{IL-5}$ tuyển bạch cầu ái toan) chống ký sinh trùng ngoại bào lớn và khi mất cân bằng sẽ gây hen dị ứng, viêm mũi dị ứng.",
+    "optionExplanations": {
+      "B": "Hoạt hóa đại thực bào diệt vi khuẩn nội bào (như lao) là chức năng đặc trưng của tế bào $\\text{Th1}$ (qua IFN-$\\gamma$).",
+      "C": "Cytokine của Th2 điều phối đáp ứng miễn dịch và viêm dị ứng chứ không gây phì đại cơ xương.",
+      "D": "Ngược lại, Th2 kích thích rất mạnh tế bào B sản xuất kháng thể (đặc biệt IgE và IgG4)."
+    }
+  }
+]

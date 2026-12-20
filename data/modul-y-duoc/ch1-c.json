@@ -1,0 +1,450 @@
+[
+  {
+    "prompt": "Trong vòng xoắn bệnh lý của suy tim tiến triển, yếu tố nào sau đây tạo nên cơ chế tự khuếch đại làm bệnh ngày càng nặng hơn nếu không can thiệp thuốc?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cung lượng tim giảm kích hoạt hệ thần kinh giao cảm và hệ renin–angiotensin–aldosterone (RAAS), gây co mạch và giữ muối nước làm tăng gánh nặng cho tim."
+      },
+      {
+        "key": "B",
+        "text": "Tăng co bóp tim tự động đưa thể tích tuần hoàn về mức bình thường vĩnh viễn."
+      },
+      {
+        "key": "C",
+        "text": "Giảm sức cản ngoại vi làm tim ngừng tiêu thụ oxy."
+      },
+      {
+        "key": "D",
+        "text": "Ức chế hoàn toàn tiết aldosterone tại vỏ thượng thận."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Phản ứng bù trừ cấp thời (co mạch, giữ muối nước) giúp duy trì huyết áp tưới máu não và tim, nhưng về lâu dài lại làm tăng tiền gánh và hậu gánh, khiến cơ tim suy yếu thêm — tạo nên vòng xoắn bệnh lý kinh điển trong suy tim.",
+    "optionExplanations": {
+      "B": "Cơ chế bù trừ không giữ cung lượng tim ổn định vĩnh viễn mà lâu dần làm cơ tim tái cấu trúc và suy nặng hơn.",
+      "C": "Nếu giảm sức cản ngoại vi đến mức tim ngừng tiêu thụ oxy thì cơ tim không còn năng lượng co bóp.",
+      "D": "Hệ RAAS bị kích hoạt làm TĂNG tiết aldosterone chứ không phải ức chế hoàn toàn."
+    }
+  },
+  {
+    "prompt": "Trong bốn thời kỳ phát triển của một bệnh truyền nhiễm điển hình, thời kỳ nào các triệu chứng đặc hiệu của bệnh biểu hiện đầy đủ, rõ rệt nhất và thường dễ chẩn đoán xác định nhất?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Thời kỳ toàn phát."
+      },
+      {
+        "key": "B",
+        "text": "Thời kỳ ủ bệnh (tiềm tàng)."
+      },
+      {
+        "key": "C",
+        "text": "Thời kỳ khởi phát (tiền triệu)."
+      },
+      {
+        "key": "D",
+        "text": "Thời kỳ kết thúc (lui bệnh)."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Thời kỳ toàn phát là giai đoạn các rối loạn chức năng và tổn thương cơ quan đã phát triển đầy đủ nhất, bộc lộ các triệu chứng lâm sàng điển hình cho phép chẩn đoán chính xác và điều trị đặc hiệu.",
+    "optionExplanations": {
+      "B": "Trong thời kỳ ủ bệnh, người bệnh chưa có biểu hiện lâm sàng điển hình do tác nhân đang nhân lên.",
+      "C": "Thời kỳ khởi phát chỉ xuất hiện các triệu chứng mơ hồ, không đặc hiệu như mệt mỏi, sốt nhẹ.",
+      "D": "Thời kỳ kết thúc là lúc triệu chứng thoái lui dần, hồi phục hoặc để lại di chứng."
+    }
+  },
+  {
+    "prompt": "Vì sao trong bệnh lý học, tình trạng chết lâm sàng (ngừng thở, ngừng tim) vẫn có thể cứu sống được nếu cấp cứu hồi sức kịp thời, khác với chết sinh vật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vì trong giai đoạn chết lâm sàng ngắn đầu tiên, các tế bào (đặc biệt là tế bào vỏ não) chưa bị tổn thương không hồi phục hoàn toàn."
+      },
+      {
+        "key": "B",
+        "text": "Vì tim vẫn đập bình thường ở tần số $120$ lần/phút trong chết lâm sàng."
+      },
+      {
+        "key": "C",
+        "text": "Vì phổi vẫn tự trao đổi oxy bình thường khi đã ngừng thở."
+      },
+      {
+        "key": "D",
+        "text": "Vì chết sinh vật hoàn toàn có thể đảo ngược sau $24$ giờ ngừng tim."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Ở nhiệt độ thường, tế bào vỏ não chịu thiếu oxy hoàn toàn được khoảng $4\\text{--}6$ phút. Trong thời gian ngắn của chết lâm sàng, hồi sức tim phổi kịp thời có thể khôi phục tuần hoàn trước khi xảy ra hoại tử não không hồi phục (chết sinh vật).",
+    "optionExplanations": {
+      "B": "Chết lâm sàng được định nghĩa chính là trạng thái ngừng hoạt động của hệ tuần hoàn và hô hấp.",
+      "C": "Ngừng thở đồng nghĩa thông khí phế nang bằng $0$, không còn trao đổi khí tự nhiên.",
+      "D": "Chết sinh vật là tổn thương hủy hoại không hồi phục toàn bộ cơ thể, không thể đảo ngược."
+    }
+  },
+  {
+    "prompt": "Khi phân tích mối quan hệ nhân – quả trong bệnh sinh, một bệnh nhân tăng huyết áp kéo dài dẫn tới suy tim, suy tim lại gây ứ máu thận làm nặng thêm tăng huyết áp. Quy luật bệnh sinh được minh họa là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vòng xoắn bệnh lý (hậu quả quay lại làm tăng cường nguyên nhân)."
+      },
+      {
+        "key": "B",
+        "text": "Quy luật đồng nhất nguyên nhân cho mọi bệnh."
+      },
+      {
+        "key": "C",
+        "text": "Quy luật miễn dịch đặc hiệu thụ động."
+      },
+      {
+        "key": "D",
+        "text": "Quy luật bù trừ hoàn hảo không bao giờ mất bù."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Trong bệnh sinh, hậu quả của khâu trước trở thành nguyên nhân của khâu sau, và khi quay ngược lại làm nặng thêm chính khâu đầu tiên thì tạo thành vòng xoắn bệnh lý; điều trị hiệu quả cần cắt đứt một hoặc nhiều mắt xích trọng yếu.",
+    "optionExplanations": {
+      "B": "Cùng một nguyên nhân có thể gây biểu hiện khác nhau ở từng cá thể tùy cơ địa và điều kiện.",
+      "C": "Quan hệ tim – thận ở đây là tương tác huyết động và nội tiết chứ không phải miễn dịch thụ động.",
+      "D": "Sự khuếch đại qua lại giữa suy tim và tăng huyết áp dẫn tới mất bù nhanh hơn chứ không hoàn hảo."
+    }
+  },
+  {
+    "prompt": "Phát biểu nào sau đây phân biệt ĐÚNG nhất giữa \"bệnh nguyên học\" (etiology) và \"bệnh sinh học\" (pathogenesis)?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bệnh nguyên nghiên cứu nguyên nhân và điều kiện gây bệnh; bệnh sinh nghiên cứu quy luật và cơ chế phát sinh, phát triển, kết thúc của bệnh."
+      },
+      {
+        "key": "B",
+        "text": "Bệnh nguyên chỉ học về thuốc điều trị; bệnh sinh chỉ học về vi khuẩn học."
+      },
+      {
+        "key": "C",
+        "text": "Bệnh nguyên nghiên cứu triệu chứng lúc khỏi bệnh; bệnh sinh nghiên cứu di truyền học quần thể."
+      },
+      {
+        "key": "D",
+        "text": "Hai khái niệm hoàn toàn đồng nghĩa, không có khác biệt."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Bệnh nguyên trả lời câu hỏi \"do đâu mà có bệnh?\" (nhân tố gây bệnh và điều kiện thuận lợi), còn bệnh sinh trả lời \"bệnh diễn biến như thế nào trong cơ thể từ đầu đến cuối?\" (chuỗi cơ chế rối loạn).",
+    "optionExplanations": {
+      "B": "Bệnh nguyên và bệnh sinh đều thuộc sinh lý bệnh, không giới hạn ở dược lý học hay vi sinh đơn thuần.",
+      "C": "Phân tích triệu chứng hồi phục chỉ là một phần nhỏ của kết thúc bệnh, không định nghĩa toàn bộ bệnh nguyên.",
+      "D": "Đây là hai khái niệm gắn bó mật thiết nhưng có phạm vi câu hỏi hoàn toàn khác nhau."
+    }
+  },
+  {
+    "prompt": "Một người có tiền sử hút thuốc lá nhiều năm bị viêm phế quản mạn tính, dẫn đến biến đổi biểu mô trụ giả tầng có lông chuyển thành biểu mô lát tầng. Sự thích nghi tế bào này gọi là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dị sản (metaplasia)."
+      },
+      {
+        "key": "B",
+        "text": "Hoại tử đông (coagulative necrosis)."
+      },
+      {
+        "key": "C",
+        "text": "Chết theo chương trình (apoptosis)."
+      },
+      {
+        "key": "D",
+        "text": "Phì đại cơ vân (hypertrophy)."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Dị sản là sự thay thế có hồi phục một loại tế bào trưởng thành này bằng một loại tế bào trưởng thành khác chịu đựng kích thích mạn tính tốt hơn (như biểu mô lát tầng chịu khói thuốc), nhưng làm mất chức năng lông chuyển bảo vệ.",
+    "optionExplanations": {
+      "B": "Hoại tử là sự chết tế bào không kiểm soát kèm phản ứng viêm mạnh, không phải biến đổi thích nghi kiểu mô.",
+      "C": "Apoptosis là chết tế bào có lập trình sinh lý/bệnh lý sạch sẽ, không biến đổi loại biểu mô.",
+      "D": "Phì đại là sự tăng kích thước của cùng một loại tế bào sẵn có (như cơ tim tăng gánh)."
+    }
+  },
+  {
+    "prompt": "Cơ chế thích nghi sinh lý khi tăng huyết áp mạn tính khiến thành tâm thất trái dày lên do mỗi tế bào cơ tim tăng tổng hợp sợi actin – myosin là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phì đại (hypertrophy)."
+      },
+      {
+        "key": "B",
+        "text": "Tăng sản (hyperplasia)."
+      },
+      {
+        "key": "C",
+        "text": "Teo đét (atrophy)."
+      },
+      {
+        "key": "D",
+        "text": "Dị sản (metaplasia)."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Tế bào cơ tim trưởng thành hầu như không còn khả năng phân chia (không tăng số lượng tế bào). Khi quá tải áp lực kéo dài, chúng đáp ứng bằng cách tăng kích thước từng tế bào (phì đại) thông qua tăng sinh bào quan và protein co bóp.",
+    "optionExplanations": {
+      "B": "Tăng sản là tăng SỐ LƯỢNG tế bào qua nguyên phân, chỉ gặp ở mô còn khả năng phân chia như gan, nội mạc tử cung.",
+      "C": "Teo đét là giảm kích thước và chức năng tế bào do thiếu dinh dưỡng, bất động hoặc thiếu máu mạn.",
+      "D": "Dị sản là biến đổi từ loại biểu mô này sang loại biểu mô khác, không phải dày thành cơ tim."
+    }
+  },
+  {
+    "prompt": "Yếu tố nào dưới đây đóng vai trò là trung tâm tích hợp trong cung phản xạ điều hòa hằng tính huyết áp ngắn hạn (phản xạ áp lực)?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Trung tâm vận mạch và tim mạch ở hành não."
+      },
+      {
+        "key": "B",
+        "text": "Thụ thể áp lực tại xoang động mạch cảnh và quai động mạch chủ."
+      },
+      {
+        "key": "C",
+        "text": "Cơ trơn thành tiểu động mạch ngoại vi."
+      },
+      {
+        "key": "D",
+        "text": "Lớp biểu bì da cẳng tay."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Thụ thể áp lực ở xoang cảnh và quai động mạch chủ phát hiện thay đổi huyết áp rồi truyền xung hướng tâm về trung tâm tích hợp ở hành não; hành não điều chỉnh hoạt động giao cảm và phó giao cảm tới tim và mạch máu.",
+    "optionExplanations": {
+      "B": "Thụ thể áp lực đóng vai trò cảm biến (bộ phận nhận kích thích), không phải trung tâm tích hợp xử lý.",
+      "C": "Cơ trơn thành tiểu động mạch là cơ quan đáp ứng thực hiện co hay giãn mạch theo lệnh thần kinh.",
+      "D": "Biểu bì da không trực tiếp tham gia vòng phản xạ áp lực trung tâm."
+    }
+  },
+  {
+    "prompt": "Đặc điểm nào sau đây giúp phân biệt chết tế bào theo chương trình (apoptosis) với hoại tử (necrosis)?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Apoptosis diễn ra chủ động, tốn ATP, màng tế bào giữ nguyên tạo thể thực bào và không gây phản ứng viêm xung quanh."
+      },
+      {
+        "key": "B",
+        "text": "Apoptosis luôn gây vỡ màng ồ ạt, giải phóng enzym tiêu thể làm viêm lan rộng."
+      },
+      {
+        "key": "C",
+        "text": "Hoại tử là quá trình sinh lý bình thường giúp định hình ngón tay ở phôi thai."
+      },
+      {
+        "key": "D",
+        "text": "Apoptosis chỉ xảy ra khi tế bào bị bỏng nhiệt $100^\\circ\\text{C}$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Apoptosis là cơ chế tự hủy có kiểm soát (hoạt hóa caspase), không làm thoát chất nội bào ra gian bào nên không kích hoạt phản ứng viêm; ngược lại hoại tử luôn là quá trình bệnh lý gây vỡ màng và viêm mô lân cận.",
+    "optionExplanations": {
+      "B": "Vỡ màng giải phóng enzym tiêu thể gây viêm là đặc điểm điển hình của hoại tử chứ không phải apoptosis.",
+      "C": "Tách kẽ ngón tay phôi thai là ví dụ kinh điển của apoptosis sinh lý, không phải hoại tử.",
+      "D": "Bỏng nhiệt $100^\\circ\\text{C}$ làm đông vón protein đột ngột gây hoại tử đông, không phải apoptosis."
+    }
+  },
+  {
+    "prompt": "Trong các nhóm nhân tố bệnh nguyên dưới đây, tình huống nào thuộc nhóm nguyên nhân cơ học?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chấn thương sọ não do va đập mạnh gây tụ máu ngoài màng cứng."
+      },
+      {
+        "key": "B",
+        "text": "Nhiễm virus viêm gan B qua đường máu."
+      },
+      {
+        "key": "C",
+        "text": "Ngộ độc cấp tính paracetamol do uống quá liều."
+      },
+      {
+        "key": "D",
+        "text": "Bỏng lạnh khi tiếp xúc lâu với nitơ lỏng."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Va đập, nén ép, cắt xé, sóng xung kích là các tác nhân bệnh nguyên vật lý – cơ học truyền năng lượng cơ học trực tiếp gây rách mô, gãy xương hoặc xuất huyết.",
+    "optionExplanations": {
+      "B": "Virus viêm gan B là tác nhân bệnh nguyên sinh học.",
+      "C": "Quá liều paracetamol gây độc gan là tác nhân bệnh nguyên hóa học.",
+      "D": "Bỏng lạnh do nitơ lỏng là tác nhân vật lý – nhiệt độ, không phải cơ học."
+    }
+  },
+  {
+    "prompt": "Phát biểu nào phản ánh đúng khái niệm \"phục hồi bệnh lý\" (pathological recovery) sau giai đoạn toàn phát của bệnh?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quá trình bệnh kết thúc nhưng vẫn để lại di chứng hoặc khiếm khuyết nhất định về cấu trúc hoặc chức năng cơ quan."
+      },
+      {
+        "key": "B",
+        "text": "Cơ thể trở về hoàn toàn bình thường $100\\%$ cả giải phẫu lẫn chức năng."
+      },
+      {
+        "key": "C",
+        "text": "Bệnh tự phát sinh lại hoàn toàn mới mà không cần tác nhân."
+      },
+      {
+        "key": "D",
+        "text": "Người bệnh tử vong đột ngột trước khi có biểu hiện triệu chứng."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Khác với khỏi bệnh hoàn toàn (hồi phục hoàn toàn), hồi phục không hoàn toàn (bệnh lý) xảy ra khi cơ thể duy trì sống nhờ bù trừ nhưng còn lại di chứng như sẹo hẹp van tim, liệt nửa người sau đột quỵ hoặc xơ phổi.",
+    "optionExplanations": {
+      "B": "Trở về $100\\%$ bình thường là định nghĩa của khỏi bệnh hoàn toàn (phục hồi sinh lý).",
+      "C": "Tái phát bệnh là sự quay trở lại của triệu chứng cũ, không phải khái niệm phục hồi bệnh lý.",
+      "D": "Tử vong đột ngột thuộc nhóm kết thúc bệnh xấu nhất chứ không phải phục hồi."
+    }
+  },
+  {
+    "prompt": "Phản ứng \"tăng đông máu\" khi có tổn thương thành mạch hoạt động theo cơ chế điều hòa ngược dương tính (một yếu tố đông máu hoạt hóa lại thúc đẩy hoạt hóa ồ ạt các yếu tố tiếp theo). Ý nghĩa sinh học của cơ chế này là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đẩy nhanh quá trình tạo cục máu đông bịt kín vết rách mạch máu kịp thời để ngăn mất máu."
+      },
+      {
+        "key": "B",
+        "text": "Làm loãng máu toàn thân để huyết áp tụt nhanh."
+      },
+      {
+        "key": "C",
+        "text": "Đảm bảo mạch máu không bao giờ lành lại."
+      },
+      {
+        "key": "D",
+        "text": "Ngừng hoàn toàn mọi hoạt động của tiểu cầu."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Điều hòa ngược dương tính được cơ thể sử dụng có chọn lọc trong các tình huống cần hoàn tất nhanh một đích sinh học (đông máu, chuyển dạ, đỉnh điện thế hoạt động), sau đó được hãm lại bằng cơ chế chống đông tự nhiên.",
+    "optionExplanations": {
+      "B": "Đông máu nhằm cầm máu bảo vệ thể tích tuần hoàn chứ không làm loãng máu hay tụt huyết áp.",
+      "C": "Cục máu đông là bước đầu thiết yếu để biểu mô và thành mạch tái tạo lành vết thương.",
+      "D": "Tiểu cầu là yếu tố khởi phát và khuếch đại chính của dòng thác đông máu."
+    }
+  },
+  {
+    "prompt": "Trong sinh lý bệnh, vì sao việc duy trì hằng tính nội môi (homeostasis) KHÔNG có nghĩa là các chỉ số sinh lý bất biến tuyệt đối tại một con số cứng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vì nội môi luôn dao động động học quanh một giá trị chuẩn (điểm đặt) trong giới hạn sinh lý hẹp nhờ các cơ chế điều hòa liên tục."
+      },
+      {
+        "key": "B",
+        "text": "Vì cơ thể hoàn toàn không có khả năng điều chỉnh đường huyết hay pH."
+      },
+      {
+        "key": "C",
+        "text": "Vì mọi chỉ số như thân nhiệt được phép dao động tự do từ $20^\\circ\\text{C}$ đến $50^\\circ\\text{C}$."
+      },
+      {
+        "key": "D",
+        "text": "Vì hằng tính nội môi chỉ tồn tại ở giai đoạn phôi thai."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Hằng tính nội môi là trạng thái cân bằng động (dynamic equilibrium): đường huyết, huyết áp, pH và thân nhiệt luôn biến động nhẹ quanh điểm đặt và được hệ thần kinh – nội tiết kéo trở lại nhờ điều hòa ngược âm tính.",
+    "optionExplanations": {
+      "B": "Cơ thể liên tục điều hòa đường huyết (insulin/glucagon) và pH máu (hệ đệm, phổi, thận) suốt đời.",
+      "C": "Thân nhiệt người bình thường dao động rất hẹp quanh $36{,}5\\text{--}37{,}5^\\circ\\text{C}$; ra ngoài dải an toàn sẽ gây rối loạn nặng.",
+      "D": "Hằng tính nội môi cần thiết liên tục từ khi sinh ra đến suốt đời sống."
+    }
+  },
+  {
+    "prompt": "Trong giai đoạn mất bù của sốc mất máu nặng, giảm tưới máu mô gây toan lactic, toan lactic lại làm giãn cơ thắt tiền mao mạch và giảm sức co bóp cơ tim, dẫn đến càng tụt huyết áp. Hiện tượng này thuộc loại:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vòng xoắn bệnh lý mất bù dẫn đến suy đa tạng nếu không hồi sức dịch và vận mạch."
+      },
+      {
+        "key": "B",
+        "text": "Điều hòa ngược âm tính giúp huyết áp tự tăng về bình thường."
+      },
+      {
+        "key": "C",
+        "text": "Sự thích nghi tế bào có hồi phục hoàn toàn."
+      },
+      {
+        "key": "D",
+        "text": "Phản ứng bảo vệ có lợi cần khuyến khích kéo dài."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Khi mất máu vượt khả năng bù trừ, tổn thương thiếu oxy mô sinh acid lactic và các chất trung gian giãn mạch khiến huyết áp tụt sâu thêm — cơ chế dương tính bệnh lý đe dọa tử vong nhanh chóng.",
+    "optionExplanations": {
+      "B": "Điều hòa ngược âm tính phải làm giảm sai lệch ban đầu (tức nâng huyết áp lên), trái ngược tình huống này.",
+      "C": "Đây là tình trạng suy sụp huyết động cấp tính đe dọa tính mạng, không phải thích nghi bền vững.",
+      "D": "Toan hóa mô và giãn mạch mất kiểm soát cần điều trị cấp cứu ngay để phá vỡ vòng xoắn."
+    }
+  },
+  {
+    "prompt": "Cơ chế \"điều hòa trước\" (feedforward regulation) trong sinh lý học được minh họa rõ nhất qua ví dụ nào sau đây?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nghe tiếng chuông hoặc ngửi thấy mùi thức ăn ngon khiến dạ dày bắt đầu tăng tiết dịch vị ngay cả khi thức ăn chưa vào tới miệng."
+      },
+      {
+        "key": "B",
+        "text": "Đường huyết tăng sau ăn mới kích thích tiết insulin để hạ đường huyết."
+      },
+      {
+        "key": "C",
+        "text": "Máu bị mất nhiều làm thụ thể áp lực tăng nhịp tim bù trừ."
+      },
+      {
+        "key": "D",
+        "text": "Nồng độ $\\text{CO}_2$ máu tăng kích thích trung tâm hô hấp tăng thở."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Điều hòa trước (dự báo) khởi động đáp ứng chuẩn bị TRƯỚC KHI rối loạn nội môi thực sự xảy ra (như pha tâm linh của bài tiết tiêu hóa, hay tăng nhịp tim ngay khi vừa chuẩn bị chạy), giúp hạn chế biên độ dao động của nội môi.",
+    "optionExplanations": {
+      "B": "Insulin tiết ra sau khi đường huyết đã tăng là điều hòa ngược âm tính kinh điển.",
+      "C": "Nhịp tim tăng sau khi mất máu là phản xạ bù trừ ngược âm tính sau biến cố.",
+      "D": "Tăng thông khí do tăng $\\text{CO}_2$ máu là vòng phản xạ ngược âm tính."
+    }
+  },
+  {
+    "prompt": "Khi một bệnh nhân đái tháo đường được tiêm phòng vắc-xin cúm để tránh nhiễm trùng nặng kích hoạt cơn nhiễm toan ceton, biện pháp này tập trung cắt đứt yếu tố nào trong bệnh nguyên học?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Loại bỏ yếu tố kích khởi/điều kiện thuận lợi (nhiễm trùng) ở người có cơ địa nền nhạy cảm."
+      },
+      {
+        "key": "B",
+        "text": "Tạo thêm vòng xoắn bệnh lý cấp tính."
+      },
+      {
+        "key": "C",
+        "text": "Thay thế hoàn toàn cấu trúc gen mã hóa insulin."
+      },
+      {
+        "key": "D",
+        "text": "Gây tăng đường huyết nhân tạo kéo dài."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Bệnh nguyên học hướng dẫn hai mũi dự phòng: loại trừ nguyên nhân trực tiếp và kiểm soát các điều kiện thuận lợi. Chủng ngừa cúm ngăn nhiễm trùng bùng phát — tác nhân thúc đẩy stress chuyển hóa ở bệnh nhân đái tháo đường.",
+    "optionExplanations": {
+      "B": "Mục tiêu của dự phòng là ngăn ngừa chứ không tạo vòng xoắn bệnh lý.",
+      "C": "Vắc-xin cúm kích thích miễn dịch với virus cúm, hoàn toàn không chỉnh sửa gen insulin.",
+      "D": "Phòng nhiễm trùng giúp duy trì ổn định đường huyết thay vì gây tăng đường huyết."
+    }
+  }
+]

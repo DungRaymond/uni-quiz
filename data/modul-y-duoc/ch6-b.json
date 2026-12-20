@@ -1,0 +1,114 @@
+[
+  {
+    "prompt": "Kháng nguyên nội sinh (như protein virus trong tế bào nhiễm) được trình diện trên phân tử nào và cho loại tế bào T nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "MHC lớp I cho tế bào $\\text{T}_{\\text{CD8}^+}$."
+      },
+      {
+        "key": "B",
+        "text": "MHC lớp II cho tế bào $\\text{T}_{\\text{CD4}^+}$."
+      },
+      {
+        "key": "C",
+        "text": "MHC lớp I cho tế bào $\\text{T}_{\\text{CD4}^+}$."
+      },
+      {
+        "key": "D",
+        "text": "MHC lớp II cho tế bào $\\text{T}_{\\text{CD8}^+}$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Peptide từ protein nội bào được trình diện trên MHC lớp I có ở mọi tế bào có nhân và được tế bào $\\text{T}_{\\text{CD8}^+}$ độc tế bào nhận diện để tiêu diệt tế bào nhiễm. MHC lớp II trình diện kháng nguyên ngoại sinh cho $\\text{T}_{\\text{CD4}^+}$.",
+    "optionExplanations": {
+      "B": "MHC lớp II trình diện kháng nguyên ngoại sinh, không phải nội sinh.",
+      "C": "CD4 gắn với MHC lớp II chứ không gắn với MHC lớp I.",
+      "D": "CD8 gắn với MHC lớp I chứ không phải lớp II."
+    }
+  },
+  {
+    "prompt": "Phản ứng quá mẫn nào do kháng thể IgE gắn trên dưỡng bào gây giải phóng histamin?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quá mẫn típ I (quá mẫn tức thì)."
+      },
+      {
+        "key": "B",
+        "text": "Quá mẫn típ II (độc tế bào)."
+      },
+      {
+        "key": "C",
+        "text": "Quá mẫn típ III (phức hợp miễn dịch)."
+      },
+      {
+        "key": "D",
+        "text": "Quá mẫn típ IV (muộn qua tế bào T)."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Quá mẫn típ I xảy ra khi dị nguyên bắc cầu hai IgE gắn trên dưỡng bào và bạch cầu ái kiềm làm giải phóng histamin, dẫn đến mày đay, co thắt phế quản hoặc sốc phản vệ trong vài phút.",
+    "optionExplanations": {
+      "B": "Típ II do kháng thể IgG hoặc IgM gắn trực tiếp lên tế bào đích, như truyền nhầm nhóm máu.",
+      "C": "Típ III do lắng đọng phức hợp kháng nguyên–kháng thể, như bệnh huyết thanh.",
+      "D": "Típ IV do tế bào T, xuất hiện sau 24–72 giờ như phản ứng Mantoux."
+    }
+  },
+  {
+    "prompt": "Trong xử trí sốc phản vệ, tác dụng nào của adrenaline giúp nâng huyết áp nhanh và giảm phù thanh quản?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Co mạch ngoại vi qua thụ thể $\\alpha_1$."
+      },
+      {
+        "key": "B",
+        "text": "Giãn phế quản qua thụ thể $\\beta_2$."
+      },
+      {
+        "key": "C",
+        "text": "Ức chế tiết acetylcholine."
+      },
+      {
+        "key": "D",
+        "text": "Kháng thụ thể $\\text{H}_1$ của histamin."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Adrenaline kích thích $\\alpha_1$ gây co mạch, tăng huyết áp và giảm thoát dịch gây phù thanh quản. Tác dụng $\\beta_1$ tăng sức co bóp tim và tác dụng $\\beta_2$ giãn phế quản là các tác dụng có lợi khác nhưng không phải cơ chế nâng huyết áp chính.",
+    "optionExplanations": {
+      "B": "Giãn phế quản qua $\\beta_2$ làm giảm khò khè nhưng không làm nâng huyết áp.",
+      "C": "Adrenaline không ức chế acetylcholine; đây không phải cơ chế điều trị sốc phản vệ.",
+      "D": "Đối kháng $\\text{H}_1$ là cơ chế của thuốc kháng histamin chứ không phải adrenaline."
+    }
+  },
+  {
+    "prompt": "Ba con đường hoạt hóa bổ thể (cổ điển, lectin, thay thế) hội tụ ở bước nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hoạt hóa thành phần $\\text{C3}$ thành $\\text{C3a}$ và $\\text{C3b}$ nhờ $\\text{C3 convertase}$."
+      },
+      {
+        "key": "B",
+        "text": "Hình thành phức hợp tấn công màng ngay từ $\\text{C1q}$."
+      },
+      {
+        "key": "C",
+        "text": "Giải phóng trực tiếp $\\text{C5a}$ mà không qua $\\text{C3}$."
+      },
+      {
+        "key": "D",
+        "text": "Gắn $\\text{IgE}$ lên dưỡng bào."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Cả ba con đường tạo ra $\\text{C3 convertase}$ cắt $\\text{C3}$ thành $\\text{C3a}$ (phản vệ tố) và $\\text{C3b}$ (opsonin, tạo $\\text{C5 convertase}$). Từ đó dòng thác tiếp tục đến phức hợp tấn công màng $\\text{C5b-9}$.",
+    "optionExplanations": {
+      "B": "Phức hợp tấn công màng chỉ được tạo ở cuối dòng thác, sau khi $\\text{C3}$ đã được hoạt hóa.",
+      "C": "Việc tạo $\\text{C5a}$ cần $\\text{C5 convertase}$ được hình thành từ $\\text{C3b}$, không thể bỏ qua $\\text{C3}$.",
+      "D": "IgE gắn dưỡng bào là cơ chế quá mẫn típ I, không phải điểm hội tụ của bổ thể."
+    }
+  }
+]

@@ -1,0 +1,114 @@
+[
+  {
+    "prompt": "Trong cơ chế điều hòa chức năng của cơ thể, ví dụ nào sau đây là điều hòa ngược dương tính?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Trong chuyển dạ, oxytocin làm tử cung co bóp, co bóp lại kích thích tiết thêm oxytocin cho đến khi thai được sổ."
+      },
+      {
+        "key": "B",
+        "text": "Huyết áp tăng kích hoạt thụ thể áp lực ở xoang động mạch cảnh làm nhịp tim chậm lại."
+      },
+      {
+        "key": "C",
+        "text": "Đường huyết tăng kích thích tiết insulin làm đường huyết giảm trở về bình thường."
+      },
+      {
+        "key": "D",
+        "text": "Thân nhiệt tăng kích thích tiết mồ hôi và giãn mạch da làm thân nhiệt giảm."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Điều hòa ngược dương tính khuếch đại kích thích ban đầu cho đến khi đạt đỉnh, như vòng oxytocin trong chuyển dạ hay quá trình đông máu. Ba ví dụ còn lại đều đưa chỉ số về mức bình thường nên là điều hòa ngược âm tính.",
+    "optionExplanations": {
+      "B": "Phản xạ áp lực làm giảm nhịp tim khi huyết áp tăng đưa huyết áp về bình thường, đây là cơ chế âm tính.",
+      "C": "Insulin làm giảm đường huyết khi đường huyết tăng, tức là đảo ngược thay đổi ban đầu theo kiểu âm tính.",
+      "D": "Tiết mồ hôi và giãn mạch làm giảm thân nhiệt đã tăng nên cũng là điều hòa ngược âm tính."
+    }
+  },
+  {
+    "prompt": "Trong cung phản xạ, bộ phận nào tiếp nhận kích thích và biến đổi thành xung thần kinh?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Thụ thể cảm giác."
+      },
+      {
+        "key": "B",
+        "text": "Trung tâm tích hợp thần kinh."
+      },
+      {
+        "key": "C",
+        "text": "Đường truyền ra (ly tâm)."
+      },
+      {
+        "key": "D",
+        "text": "Cơ quan đáp ứng."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Cung phản xạ gồm thụ thể, đường truyền vào, trung tâm tích hợp, đường truyền ra và cơ quan đáp ứng. Thụ thể là bộ phận đầu tiên tiếp nhận kích thích và chuyển thành xung thần kinh để đưa về trung tâm.",
+    "optionExplanations": {
+      "B": "Trung tâm tích hợp phân tích thông tin đến rồi ra lệnh đáp ứng chứ không trực tiếp tiếp nhận kích thích từ môi trường.",
+      "C": "Đường truyền ra dẫn lệnh từ trung tâm đến cơ quan đáp ứng, đây là bước sau cùng của cung phản xạ.",
+      "D": "Cơ quan đáp ứng như cơ hoặc tuyến chỉ thực hiện phản ứng khi nhận lệnh từ đường truyền ra."
+    }
+  },
+  {
+    "prompt": "Vi khuẩn lao gây bệnh lao phổi ở một người suy dinh dưỡng nặng. Phân tích vai trò của hai yếu tố này trong bệnh nguyên học:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vi khuẩn lao là nguyên nhân, suy dinh dưỡng là điều kiện thuận lợi làm bệnh dễ phát sinh và nặng hơn."
+      },
+      {
+        "key": "B",
+        "text": "Suy dinh dưỡng là nguyên nhân, vi khuẩn lao là điều kiện thuận lợi."
+      },
+      {
+        "key": "C",
+        "text": "Cả hai đều là nguyên nhân, không có yếu tố điều kiện."
+      },
+      {
+        "key": "D",
+        "text": "Vi khuẩn lao là điều kiện, suy dinh dưỡng là hậu quả của bệnh."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Nguyên nhân là yếu tố bắt buộc có mặt, quyết định đặc hiệu của bệnh, ở đây là vi khuẩn lao. Suy dinh dưỡng làm giảm sức đề kháng nên chỉ là điều kiện thuận lợi làm bệnh dễ phát sinh và tiến triển nặng hơn.",
+    "optionExplanations": {
+      "B": "Không có vi khuẩn lao thì không thể mắc bệnh lao, nên suy dinh dưỡng không thể đóng vai trò nguyên nhân đặc hiệu.",
+      "C": "Điều kiện không gây bệnh đặc hiệu mà chỉ tạo thuận lợi, nên suy dinh dưỡng không thể là nguyên nhân.",
+      "D": "Suy dinh dưỡng có trước nhiễm lao trong tình huống này nên không phải hậu quả của bệnh lao."
+    }
+  },
+  {
+    "prompt": "Thời kỳ từ lúc tác nhân gây bệnh xâm nhập cơ thể đến khi xuất hiện triệu chứng đầu tiên của bệnh được gọi là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Thời kỳ ủ bệnh (tiềm tàng)."
+      },
+      {
+        "key": "B",
+        "text": "Thời kỳ khởi phát (tiền triệu)."
+      },
+      {
+        "key": "C",
+        "text": "Thời kỳ toàn phát."
+      },
+      {
+        "key": "D",
+        "text": "Thời kỳ lui bệnh và kết thúc."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Bốn thời kỳ của bệnh là ủ bệnh, khởi phát, toàn phát và kết thúc. Thời kỳ ủ bệnh (tiềm tàng) kéo dài từ lúc tác nhân xâm nhập đến khi có triệu chứng đầu tiên, người bệnh thường chưa có biểu hiện lâm sàng.",
+    "optionExplanations": {
+      "B": "Thời kỳ khởi phát bắt đầu khi đã có những triệu chứng đầu tiên, thường chưa điển hình.",
+      "C": "Thời kỳ toàn phát là lúc các triệu chứng điển hình biểu hiện đầy đủ và rõ nhất.",
+      "D": "Thời kỳ kết thúc ứng với giai đoạn bệnh thoái lui, khỏi hoặc để lại di chứng."
+    }
+  }
+]

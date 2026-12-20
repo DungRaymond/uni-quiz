@@ -1,0 +1,114 @@
+[
+  {
+    "prompt": "Việt Nam là nhà nước đơn nhất. Đặc điểm nào sau đây phù hợp nhất với hình thức cấu trúc đó?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Có một hệ thống pháp luật thống nhất, một Hiến pháp chung và các đơn vị hành chính lãnh thổ không có chủ quyền riêng."
+      },
+      {
+        "key": "B",
+        "text": "Mỗi đơn vị hành chính cấp tỉnh có Hiến pháp và hệ thống tòa án riêng."
+      },
+      {
+        "key": "C",
+        "text": "Nhà nước được hợp thành từ các bang có chủ quyền riêng và cùng tham gia liên minh."
+      },
+      {
+        "key": "D",
+        "text": "Các địa phương có quyền ly khai khi không đồng ý với chính sách chung."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Nhà nước đơn nhất có chủ quyền chung, một hệ thống cơ quan quyền lực và một hệ thống pháp luật thống nhất trong cả nước. Các đơn vị hành chính chỉ là bộ phận lãnh thổ, không có chủ quyền riêng như các bang trong nhà nước liên bang.",
+    "optionExplanations": {
+      "B": "Việc mỗi tỉnh có Hiến pháp riêng là đặc trưng của nhà nước liên bang, không phải nhà nước đơn nhất.",
+      "C": "Mô hình các bang có chủ quyền riêng cùng liên kết là đặc điểm của nhà nước liên bang.",
+      "D": "Quyền ly khai không tồn tại trong nhà nước đơn nhất vì chủ quyền thuộc về toàn quốc gia."
+    }
+  },
+  {
+    "prompt": "Dấu hiệu nào phân biệt rõ nhất hình thức chính thể cộng hòa với chính thể quân chủ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Người đứng đầu nhà nước hoặc cơ quan quyền lực tối cao được bầu ra trong một nhiệm kỳ nhất định."
+      },
+      {
+        "key": "B",
+        "text": "Người đứng đầu nhà nước nắm quyền suốt đời và truyền ngôi cho con cháu."
+      },
+      {
+        "key": "C",
+        "text": "Nhà nước không có cơ quan lập pháp."
+      },
+      {
+        "key": "D",
+        "text": "Quyền lực nhà nước hoàn toàn thuộc về một cá nhân."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Trong chính thể cộng hòa, quyền lực tối cao thuộc về cơ quan hoặc người đứng đầu do bầu cử mà có và chỉ giữ chức theo nhiệm kỳ. Chính thể quân chủ có người đứng đầu thường nắm quyền suốt đời và truyền ngôi theo thế tập.",
+    "optionExplanations": {
+      "B": "Nắm quyền suốt đời và truyền ngôi là dấu hiệu đặc trưng của quân chủ, không phải cộng hòa.",
+      "C": "Nhiều nhà nước cộng hòa vẫn có cơ quan lập pháp, nên đây không phải dấu hiệu phân biệt.",
+      "D": "Quyền lực hoàn toàn thuộc một cá nhân là đặc điểm của chính thể quân chủ chuyên chế."
+    }
+  },
+  {
+    "prompt": "Theo Hiến pháp năm 2013, nguyên tắc tổ chức quyền lực nhà nước Việt Nam là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quyền lực nhà nước là thống nhất, có sự phân công, phối hợp và kiểm soát giữa các cơ quan trong thực hiện quyền lập pháp, hành pháp, tư pháp."
+      },
+      {
+        "key": "B",
+        "text": "Quyền lực nhà nước được phân chia độc lập tuyệt đối giữa lập pháp, hành pháp và tư pháp."
+      },
+      {
+        "key": "C",
+        "text": "Quyền lực nhà nước tập trung hoàn toàn vào Chính phủ."
+      },
+      {
+        "key": "D",
+        "text": "Mỗi địa phương tự quyết định việc tổ chức quyền lực nhà nước."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Khoản 3 Điều 2 Hiến pháp năm 2013 xác định quyền lực nhà nước là thống nhất, có sự phân công, phối hợp và kiểm soát giữa các cơ quan nhà nước trong việc thực hiện các quyền lập pháp, hành pháp, tư pháp.",
+    "optionExplanations": {
+      "B": "Phân chia độc lập tuyệt đối là mô hình phân quyền cứng, không phải nguyên tắc thống nhất quyền lực của Việt Nam.",
+      "C": "Hiến pháp không tập trung toàn bộ quyền lực vào Chính phủ, vì Quốc hội và Tòa án cũng thực hiện quyền riêng.",
+      "D": "Tổ chức quyền lực nhà nước do Hiến pháp quy định thống nhất cho cả nước."
+    }
+  },
+  {
+    "prompt": "Theo Hiến pháp năm 2013, cơ quan nào thực hiện quyền lập hiến và lập pháp?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quốc hội."
+      },
+      {
+        "key": "B",
+        "text": "Chính phủ."
+      },
+      {
+        "key": "C",
+        "text": "Tòa án nhân dân tối cao."
+      },
+      {
+        "key": "D",
+        "text": "Chủ tịch nước."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Quốc hội là cơ quan đại biểu cao nhất của Nhân dân, cơ quan quyền lực nhà nước cao nhất, thực hiện quyền lập hiến, quyền lập pháp, quyết định các vấn đề quan trọng của đất nước và giám sát tối cao.",
+    "optionExplanations": {
+      "B": "Chính phủ là cơ quan hành chính nhà nước cao nhất, thực hiện quyền hành pháp.",
+      "C": "Tòa án nhân dân tối cao là cơ quan xét xử cao nhất, thực hiện quyền tư pháp.",
+      "D": "Chủ tịch nước là người đứng đầu Nhà nước, thay mặt nước về đối nội và đối ngoại nhưng không thực hiện quyền lập pháp."
+    }
+  }
+]

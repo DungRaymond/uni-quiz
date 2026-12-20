@@ -30,6 +30,16 @@ const SHARD_CHAPTERS = [
   { file: 'ch5-b.json', chapterId: 'vi-pham-trach-nhiem', expectedCount: 30 },
   { file: 'ch5-c.json', chapterId: 'vi-pham-trach-nhiem', expectedCount: 20 },
   { file: 'ch5-d.json', chapterId: 'vi-pham-trach-nhiem', expectedCount: 20 },
+  { file: 'ch1-e.json', chapterId: 'nha-nuoc', expectedCount: 4 },
+  { file: 'ch2-e.json', chapterId: 'phap-luat', expectedCount: 4 },
+  { file: 'ch3-e.json', chapterId: 'quy-pham-van-ban', expectedCount: 4 },
+  { file: 'ch4-e.json', chapterId: 'quan-he-phap-luat', expectedCount: 4 },
+  { file: 'ch5-e.json', chapterId: 'vi-pham-trach-nhiem', expectedCount: 4 },
+  { file: 'ch1-f.json', chapterId: 'nha-nuoc', expectedCount: 16 },
+  { file: 'ch2-f.json', chapterId: 'phap-luat', expectedCount: 16 },
+  { file: 'ch3-f.json', chapterId: 'quy-pham-van-ban', expectedCount: 16 },
+  { file: 'ch4-f.json', chapterId: 'quan-he-phap-luat', expectedCount: 16 },
+  { file: 'ch5-f.json', chapterId: 'vi-pham-trach-nhiem', expectedCount: 16 },
 ];
 
 export const ABBR_RE =
@@ -160,8 +170,8 @@ export async function buildPldcHardBank() {
     return fullRecord;
   });
 
-  if (bank.length !== 500) {
-    throw new Error(`Ngân hàng nâng cao phải có đúng 500 câu (hiện có ${bank.length}).`);
+  if (bank.length !== 600) {
+    throw new Error(`Ngân hàng nâng cao phải có đúng 600 câu (hiện có ${bank.length}).`);
   }
 
   return validateBank(bank);

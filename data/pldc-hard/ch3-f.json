@@ -1,0 +1,450 @@
+[
+  {
+    "prompt": "Xét câu luật: \"Công dân đủ tuổi theo luật định có nghĩa vụ tham gia nghĩa vụ quân sự.\" Nếu chia cấu trúc logic, bộ phận \"chế tài\" nằm ở đâu trong câu văn đó?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bị ẩn (không thể hiện trực tiếp trong cùng câu văn này mà được quy định ở điều khoản hoặc văn bản pháp luật khác)."
+      },
+      {
+        "key": "B",
+        "text": "Cụm từ \"công dân đủ tuổi theo luật định\"."
+      },
+      {
+        "key": "C",
+        "text": "Cụm từ \"có nghĩa vụ tham gia nghĩa vụ quân sự\"."
+      },
+      {
+        "key": "D",
+        "text": "Câu văn này hoàn toàn không có giả định lẫn quy định."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Một quy phạm pháp luật hoàn chỉnh theo logic gồm giả định, quy định và chế tài, nhưng khi thể hiện thành điều luật, phần chế tài rất thường nằm ở một điều khoản khác hoặc một văn bản xử phạt riêng.",
+    "optionExplanations": {
+      "B": "Cụm từ nêu chủ thể và điều kiện tuổi thuộc bộ phận giả định, không phải chế tài.",
+      "C": "Cụm từ nêu yêu cầu phải làm gì thuộc bộ phận quy định bắt buộc chứ không phải hình phạt chế tài.",
+      "D": "Câu văn vẫn hiện rõ cả giả định và quy định, chỉ ẩn đi phần chế tài xử lý khi vi phạm."
+    }
+  },
+  {
+    "prompt": "Điều 33 Bộ luật Dân sự quy định: \"Cá nhân có quyền sống, quyền được bảo đảm an toàn về tính mạng, sức khỏe, thân thể.\" Bộ phận \"có quyền sống...\" thuộc dạng quy định nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quy định cho phép (trao quyền)."
+      },
+      {
+        "key": "B",
+        "text": "Quy định bắt buộc phải hành động."
+      },
+      {
+        "key": "C",
+        "text": "Quy định nghiêm cấm (cấm đoán)."
+      },
+      {
+        "key": "D",
+        "text": "Chế tài hình sự nghiêm khắc."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Dựa vào tính chất mệnh lệnh, bộ phận quy định chia thành bắt buộc (\"phải\"), cấm đoán (\"không được/nghiêm cấm\") và cho phép/tùy nghi (\"có quyền\"). Câu này trao quyền nhân thân cho cá nhân.",
+    "optionExplanations": {
+      "B": "Quy định bắt buộc đòi hỏi chủ thể phải làm một nghĩa vụ nhất định không được từ chối.",
+      "C": "Quy định cấm đoán dùng các từ như \"cấm\", \"không được\" để ngăn chặn hành vi.",
+      "D": "Điều luật đang ghi nhận quyền nhân thân cơ bản chứ không nêu hình phạt tù hay phạt tiền."
+    }
+  },
+  {
+    "prompt": "Trong cấu trúc điều khoản: \"Nghiêm cấm mọi hành vi bạo lực gia đình\", vì sao sinh viên dễ nhầm từ \"nghiêm cấm\" là chế tài?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vì thấy giọng văn nghiêm khắc, nhưng thực chất đó mới là bộ phận quy định cấm đoán (chưa nêu biện pháp xử phạt cụ thể nào)."
+      },
+      {
+        "key": "B",
+        "text": "Vì từ \"nghiêm cấm\" luôn là tên gọi của một hình phạt chính trong Bộ luật Hình sự."
+      },
+      {
+        "key": "C",
+        "text": "Vì điều luật không hề chứa chủ thể hay đối tượng điều chỉnh nào."
+      },
+      {
+        "key": "D",
+        "text": "Vì mọi điều khoản bắt đầu bằng chữ \"nghiêm cấm\" đều là văn bản áp dụng cá biệt."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Ranh giới giữa quy định cấm đoán và chế tài là rất rõ: quy định cấm đoán nói \"không được làm gì\", còn chế tài mới nói \"nếu làm thì bị phạt gì\".",
+    "optionExplanations": {
+      "B": "Hình phạt hình sự là cảnh cáo, phạt tiền, tù có thời hạn... chứ không mang tên \"nghiêm cấm\".",
+      "C": "Giả định ẩn ở đây chính là mọi cá nhân, tổ chức trong xã hội khi tham gia quan hệ gia đình.",
+      "D": "Đây là quy tắc chung áp dụng lặp lại trên toàn quốc nên là quy phạm pháp luật, không phải cá biệt."
+    }
+  },
+  {
+    "prompt": "Một văn bản có tiêu đề \"Thông tư liên tịch giữa Chánh án Tòa án nhân dân tối cao và Viện trưởng Viện kiểm sát nhân dân tối cao\" có đặc điểm nào đáng lưu ý?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đây là văn bản quy phạm pháp luật do nhiều cơ quan trung ương có thẩm quyền cùng phối hợp ban hành theo luật định."
+      },
+      {
+        "key": "B",
+        "text": "Đây chỉ là thư trao đổi riêng tư không có giá trị pháp lý gì."
+      },
+      {
+        "key": "C",
+        "text": "Văn bản này có hiệu lực cao hơn cả Hiến pháp và bộ luật của Quốc hội."
+      },
+      {
+        "key": "D",
+        "text": "Văn bản này chỉ có giá trị áp dụng cho duy nhất một phiên tòa rồi tự hủy."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Thông tư liên tịch là một hình thức văn bản quy phạm pháp luật hợp pháp được Luật Ban hành văn bản quy phạm pháp luật quy định cho một số chủ thể phối hợp ban hành trong phạm vi nhiệm vụ liên quan.",
+    "optionExplanations": {
+      "B": "Thông tư liên tịch là văn bản quy phạm pháp luật chính thức, khác với công văn trao đổi hành chính.",
+      "C": "Văn bản dưới luật không bao giờ được có hiệu lực cao hơn Hiến pháp hay đạo luật của Quốc hội.",
+      "D": "Nó đặt ra hướng dẫn thống nhất áp dụng lâu dài cho mọi vụ việc liên quan chứ không riêng một phiên tòa."
+    }
+  },
+  {
+    "prompt": "Nếu Nghị định của Chính phủ có một điều khoản mâu thuẫn trực tiếp với quy định của một đạo luật do Quốc hội ban hành (đang có hiệu lực), cơ quan áp dụng pháp luật phải xử lý theo nguyên tắc nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Áp dụng quy định của đạo luật có hiệu lực pháp lý cao hơn."
+      },
+      {
+        "key": "B",
+        "text": "Áp dụng quy định của Nghị định vì Chính phủ ban hành chi tiết hơn."
+      },
+      {
+        "key": "C",
+        "text": "Gắp thăm ngẫu nhiên chọn một trong hai văn bản để áp dụng."
+      },
+      {
+        "key": "D",
+        "text": "Tự động hủy bỏ đạo luật của Quốc hội để nhường chỗ cho Nghị định."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Khi có xung đột giữa các văn bản quy phạm pháp luật khác cấp bậc hiệu lực pháp lý, bắt buộc áp dụng văn bản có hiệu lực pháp lý cao hơn (Luật cao hơn Nghị định).",
+    "optionExplanations": {
+      "B": "Mục đích quy định chi tiết không cho phép Nghị định trái với tinh thần hoặc nội dung của đạo luật gốc.",
+      "C": "Hoạt động áp dụng pháp luật tuân thủ nguyên tắc thứ bậc nghiêm ngặt chứ không mang tính ngẫu nhiên.",
+      "D": "Nghị định dưới luật không có thẩm quyền làm mất hiệu lực đạo luật của cơ quan quyền lực cao nhất."
+    }
+  },
+  {
+    "prompt": "Theo quy tắc chung về thứ tự ưu tiên văn bản trong trường hợp có quy định khác nhau giữa \"luật chung\" và \"luật chuyên ngành\" do cùng Quốc hội ban hành cùng hiệu lực, nhận định nào là hướng phân tích đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cần kiểm tra điều khoản áp dụng của cả hai luật và nguyên tắc văn bản ban hành sau cũng như phạm vi điều chỉnh chuyên biệt, không áp dụng máy móc một khẩu hiệu chung chung."
+      },
+      {
+        "key": "B",
+        "text": "Mọi luật có tên ngắn hơn luôn tự động thắng mọi luật có tên dài hơn."
+      },
+      {
+        "key": "C",
+        "text": "Mọi luật in trên giấy khổ lớn luôn có hiệu lực cao hơn luật khổ nhỏ."
+      },
+      {
+        "key": "D",
+        "text": "Nếu hai luật khác nhau thì công dân được quyền vi phạm cả hai."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Luật Ban hành văn bản quy phạm pháp luật đặt nguyên tắc văn bản ban hành sau ưu tiên hơn nếu cùng cơ quan ban hành; đồng thời nhiều đạo luật chuyên ngành có điều khoản riêng dẫn chiếu phạm vi áp dụng so với bộ luật chung (ví dụ giữa Bộ luật Dân sự và Luật Thương mại).",
+    "optionExplanations": {
+      "B": "Độ dài tên gọi văn bản hoàn toàn không phải tiêu chí xác định thứ bậc pháp lý.",
+      "C": "Hình thức trình bày khổ giấy không liên quan đến hiệu lực áp dụng pháp luật.",
+      "D": "Xung đột kỹ thuật giữa các quy định phải giải quyết theo quy tắc áp dụng pháp luật chứ không được phép vi phạm."
+    }
+  },
+  {
+    "prompt": "Một văn bản quy phạm pháp luật của trung ương được ký ban hành ngày 01/03 và ghi rõ có hiệu lực từ ngày 20/04 cùng năm (đủ từ 45 ngày trở lên theo khung thủ tục thông thường). Điều này phù hợp với quy tắc nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hiệu lực thời gian bắt đầu từ ngày ghi trong văn bản, miễn đáp ứng khoảng thời gian tối thiểu theo thủ tục luật định."
+      },
+      {
+        "key": "B",
+        "text": "Mọi văn bản ký ngày nào bắt buộc phải có hiệu lực ngay trong sáng hôm đó."
+      },
+      {
+        "key": "C",
+        "text": "Văn bản trung ương phải chờ tròn đúng mười năm mới được có hiệu lực."
+      },
+      {
+        "key": "D",
+        "text": "Không văn bản nào được phép ghi sẵn ngày có hiệu lực ngay trong nội dung."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Khoảng đệm tối thiểu (45 ngày theo khung Luật 2015 cho văn bản trung ương thủ tục thông thường) giúp cơ quan nhà nước và nhân dân có thời gian tiếp cận, chuẩn bị điều kiện thi hành.",
+    "optionExplanations": {
+      "B": "Thủ tục thông thường không áp dụng hiệu lực tức thì ngay ngày ký trừ một số thủ tục rút gọn thật sự cấp bách.",
+      "C": "Không có quy định nào buộc phải chờ mười năm để thi hành đạo luật mới.",
+      "D": "Pháp luật yêu cầu văn bản phải nêu rõ ngày có hiệu lực thi hành."
+    }
+  },
+  {
+    "prompt": "Vì sao một \"công văn trả lời thắc mắc nghiệp vụ\" của Bộ gửi riêng cho một doanh nghiệp KHÔNG thể được trích dẫn như văn bản quy phạm pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vì công văn là văn bản hành chính thông thường, không nằm trong hệ thống hình thức văn bản quy phạm pháp luật và không đặt ra quy tắc xử sự bắt buộc chung."
+      },
+      {
+        "key": "B",
+        "text": "Vì công văn không được phép đóng dấu đỏ của cơ quan ban hành."
+      },
+      {
+        "key": "C",
+        "text": "Vì mọi doanh nghiệp đều bị cấm gửi câu hỏi tới cơ quan nhà nước."
+      },
+      {
+        "key": "D",
+        "text": "Vì Bộ hoàn toàn không có thẩm quyền ban hành bất kỳ loại văn bản nào."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Sinh viên rất dễ nhầm công văn hướng dẫn với thông tư: theo Luật Ban hành văn bản quy phạm pháp luật, công văn không thuộc danh mục văn bản quy phạm pháp luật dù được đăng công khai.",
+    "optionExplanations": {
+      "B": "Công văn hành chính vẫn đóng dấu cơ quan bình thường nhưng không tạo nên nguồn quy phạm mới.",
+      "C": "Doanh nghiệp hoàn toàn có quyền gửi kiến nghị, hỏi hướng dẫn chính sách tới cơ quan quản lý.",
+      "D": "Bộ trưởng vẫn có thẩm quyền ban hành thông tư là văn bản quy phạm pháp luật theo đúng trình tự luật định."
+    }
+  },
+  {
+    "prompt": "Khi một đạo luật sửa đổi, bổ sung chỉ sửa 5 điều của một đạo luật gồm 100 điều đang thi hành, hiệu lực của 95 điều còn lại sẽ như thế nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tiếp tục giữ nguyên hiệu lực thi hành bình thường."
+      },
+      {
+        "key": "B",
+        "text": "Chấm dứt hiệu lực toàn bộ 95 điều kia ngay lập tức."
+      },
+      {
+        "key": "C",
+        "text": "Phải tạm dừng thi hành cả 95 điều trong năm năm chờ đánh giá."
+      },
+      {
+        "key": "D",
+        "text": "Chuyển thành tập quán dân gian không còn giá trị pháp lý."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Sửa đổi, bổ sung một số điều chỉ thay đổi các điều khoản được liệt kê cụ thể; phần còn lại không bị ảnh hưởng vẫn duy trì đầy đủ hiệu lực pháp lý.",
+    "optionExplanations": {
+      "B": "Chỉ văn bản thay thế toàn bộ mới làm hết hiệu lực đồng loạt toàn bộ đạo luật cũ.",
+      "C": "Không có quy định tạm ngưng năm năm đối với các điều khoản chưa bị sửa đổi.",
+      "D": "Các điều luật còn nguyên hiệu lực vẫn mang giá trị văn bản quy phạm pháp luật thành văn."
+    }
+  },
+  {
+    "prompt": "Biện pháp nào dưới đây thuộc phạm vi \"ngưng hiệu lực\" của một văn bản quy phạm pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tạm dừng thi hành văn bản trong một thời gian nhất định theo quyết định của cơ quan có thẩm quyền khi xuất hiện dấu hiệu cần xem xét xử lý."
+      },
+      {
+        "key": "B",
+        "text": "Hủy bỏ vĩnh viễn văn bản do hết hạn lịch sử."
+      },
+      {
+        "key": "C",
+        "text": "Áp dụng hồi tố để tăng mức phạt tiền cho người vi phạm năm ngoái."
+      },
+      {
+        "key": "D",
+        "text": "Quốc hội ban hành một đạo luật hoàn toàn mới thay thế luật cũ."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Cần phân biệt \"ngưng hiệu lực\" (tạm thời dừng thi hành, có thể tiếp tục có hiệu lực trở lại hoặc bị bãi bỏ sau đó) với \"hết hiệu lực / bãi bỏ\" (chấm dứt hẳn giá trị pháp lý).",
+    "optionExplanations": {
+      "B": "Hủy bỏ hoặc bãi bỏ vĩnh viễn là chấm dứt hiệu lực chứ không phải tạm ngưng.",
+      "C": "Tăng nặng trách nhiệm bằng hồi tố bị nghiêm cấm trong pháp luật Việt Nam.",
+      "D": "Thay thế bằng luật mới làm chấm dứt hiệu lực luật cũ chứ không chỉ tạm ngưng."
+    }
+  },
+  {
+    "prompt": "Một văn bản quy phạm pháp luật do Ủy ban nhân dân tỉnh A ban hành hợp pháp thì phạm vi \"hiệu lực về không gian\" thông thường là ở đâu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Trong phạm vi địa giới hành chính của tỉnh A."
+      },
+      {
+        "key": "B",
+        "text": "Trên toàn bộ lãnh thổ quốc gia Việt Nam kể cả các tỉnh khác."
+      },
+      {
+        "key": "C",
+        "text": "Trên toàn bộ lãnh thổ của tất cả các nước láng giềng."
+      },
+      {
+        "key": "D",
+        "text": "Chỉ trong khuôn viên phòng làm việc của Chủ tịch tỉnh."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Hiệu lực không gian của văn bản do chính quyền địa phương cấp nào ban hành thì tương ứng giới hạn trong phạm vi đơn vị hành chính của cấp đó.",
+    "optionExplanations": {
+      "B": "Văn bản của một tỉnh không thể tự tạo nghĩa vụ bắt buộc cho công dân đang cư trú tại tỉnh khác.",
+      "C": "Văn bản địa phương không có hiệu lực ngoài biên giới quốc gia.",
+      "D": "Văn bản quy phạm địa phương áp dụng cho toàn bộ cư dân, tổ chức trong tỉnh chứ không riêng trụ sở cơ quan."
+    }
+  },
+  {
+    "prompt": "Giữa hai văn bản \"Bộ luật\" và \"Luật\" do Quốc hội Việt Nam ban hành (ví dụ Bộ luật Dân sự và Luật Hôn nhân và gia đình), mối quan hệ về thứ bậc hiệu lực pháp lý là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cùng một bậc hiệu lực pháp lý do đều là đạo luật do Quốc hội thông qua."
+      },
+      {
+        "key": "B",
+        "text": "Bộ luật luôn có hiệu lực cao hơn cả Hiến pháp quốc gia."
+      },
+      {
+        "key": "C",
+        "text": "Luật chỉ ngang bậc với Thông tư của Bộ trưởng."
+      },
+      {
+        "key": "D",
+        "text": "Bộ luật thấp hơn Nghị định của Chính phủ vì nhiều chữ hơn."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Chữ \"Bộ luật\" chỉ thể hiện quy mô pháp điển hóa rộng và bao quát cả một lĩnh vực lớn, chứ không tạo ra một bậc hiến định cao hơn \"Luật\"; cả hai đều đứng ngay dưới Hiến pháp.",
+    "optionExplanations": {
+      "B": "Hiến pháp là văn bản duy nhất có hiệu lực pháp lý tối cao đứng trên mọi bộ luật và luật.",
+      "C": "Thông tư là văn bản dưới luật có thứ bậc thấp hơn rất nhiều so với Luật của Quốc hội.",
+      "D": "Nghị định là văn bản dưới luật nhằm quy định chi tiết luật và bộ luật, không thể cao hơn Bộ luật."
+    }
+  },
+  {
+    "prompt": "Khi một điều khoản ghi: \"Hợp đồng lao động hết hạn mà người lao động vẫn tiếp tục làm việc thì trong thời hạn 30 ngày hai bên phải ký kết hợp đồng mới.\" Bộ phận \"trong thời hạn 30 ngày hai bên phải ký kết hợp đồng mới\" là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quy định."
+      },
+      {
+        "key": "B",
+        "text": "Giả định."
+      },
+      {
+        "key": "C",
+        "text": "Chế tài."
+      },
+      {
+        "key": "D",
+        "text": "Lời nói đầu không mang tính bắt buộc."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Phần mô tả tình huống \"hợp đồng hết hạn nhưng vẫn tiếp tục làm việc\" là giả định; phần nêu nghĩa vụ phải làm (\"phải ký kết hợp đồng mới trong 30 ngày\") là bộ phận quy định bắt buộc.",
+    "optionExplanations": {
+      "B": "Giả định là vế đặt ra hoàn cảnh ban đầu trước khi nêu nghĩa vụ phải thực hiện.",
+      "C": "Chế tài phải nêu hậu quả pháp lý bất lợi nếu vi phạm chứ không phải yêu cầu hành động bình thường.",
+      "D": "Đây là quy phạm pháp luật bắt buộc thi hành chứ không phải lời tuyên ngôn mở đầu."
+    }
+  },
+  {
+    "prompt": "Quyết định bãi bỏ một văn bản quy phạm pháp luật trái pháp luật của Bộ trưởng thuộc thẩm quyền của chủ thể nào theo nguyên tắc kiểm tra văn bản?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Thủ tướng Chính phủ (hoặc cơ quan cấp trên có thẩm quyền theo luật định) đình chỉ việc thi hành hoặc bãi bỏ."
+      },
+      {
+        "key": "B",
+        "text": "Chủ tịch Ủy ban nhân dân một xã bất kỳ."
+      },
+      {
+        "key": "C",
+        "text": "Giám đốc một công ty tư nhân đang bị thanh tra."
+      },
+      {
+        "key": "D",
+        "text": "Một nhóm công dân tự tổ chức biểu quyết ngoài công viên."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Thủ tướng Chính phủ có quyền đình chỉ việc thi hành, bãi bỏ văn bản của Bộ trưởng trái Hiến pháp, luật và nghị quyết của Quốc hội, Chính phủ để bảo đảm tính thống nhất pháp chế.",
+    "optionExplanations": {
+      "B": "Chính quyền cấp xã không có thẩm quyền hủy bỏ văn bản quy phạm của thành viên Chính phủ.",
+      "C": "Doanh nghiệp tư nhân chỉ có quyền kiến nghị, khiếu nại chứ không có quyền bãi bỏ văn bản nhà nước.",
+      "D": "Quyết định hành chính bãi bỏ chỉ do cơ quan công quyền có thẩm quyền ban hành theo trình tự luật định."
+    }
+  },
+  {
+    "prompt": "Mục tiêu lớn nhất của yêu cầu \"phải đăng Công báo\" đối với văn bản quy phạm pháp luật do cơ quan trung ương ban hành là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bảo đảm tính công khai, minh bạch để mọi cơ quan, tổ chức, cá nhân tiếp cận văn bản chính thống trước khi có hiệu lực thi hành."
+      },
+      {
+        "key": "B",
+        "text": "Chỉ để lưu kho kín giữ bí mật tuyệt đối tránh cho người dân đọc."
+      },
+      {
+        "key": "C",
+        "text": "Thu lệ phí xuất bản bắt buộc từ từng hộ gia đình."
+      },
+      {
+        "key": "D",
+        "text": "Xóa bỏ mọi bản thảo gốc đã lưu tại Quốc hội."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Công báo là ấn phẩm pháp lý chính thức của Nhà nước; theo nguyên tắc chung của Luật Ban hành văn bản quy phạm pháp luật, văn bản không đăng Công báo đúng quy định sẽ ảnh hưởng tới khả năng phát sinh hiệu lực.",
+    "optionExplanations": {
+      "B": "Ngược lại, đăng Công báo nhằm phổ biến rộng rãi công khai chứ không giữ bí mật.",
+      "C": "Công báo điện tử được cung cấp miễn phí rộng rãi cho nhân dân tra cứu.",
+      "D": "Bản gốc văn bản vẫn được lưu trữ chặt chẽ theo chế độ văn thư lưu trữ nhà nước."
+    }
+  },
+  {
+    "prompt": "Khi phân tích điều luật: \"Người điều khiển xe đạp không được buông cả hai tay\", chủ thể nào nằm trong phần giả định và cách xử sự cấm nằm ở phần quy định?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Giả định là \"người điều khiển xe đạp\"; quy định là \"không được buông cả hai tay\"."
+      },
+      {
+        "key": "B",
+        "text": "Giả định là \"không được buông\"; quy định là \"xe đạp\"."
+      },
+      {
+        "key": "C",
+        "text": "Toàn bộ câu chỉ chứa chế tài phạt tiền."
+      },
+      {
+        "key": "D",
+        "text": "Câu văn hoàn toàn không có chủ thể lẫn hành vi."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Việc tách chuẩn xác giả định (\"ai, trong hoàn cảnh nào\") và quy định (\"được làm, phải làm hay cấm làm gì\") giúp nhận diện nhanh các quy phạm thiếu chế tài trực tiếp.",
+    "optionExplanations": {
+      "B": "Bị đảo lộn vai trò logic giữa chủ thể thực hiện hoàn cảnh và nội dung quy tắc cấm.",
+      "C": "Câu văn không hề nhắc tới số tiền phạt hay hình thức xử lý vi phạm nào.",
+      "D": "Chủ thể (người điều khiển xe đạp) và hành vi bị cấm (buông cả hai tay) đều hiện diện rất rõ."
+    }
+  }
+]

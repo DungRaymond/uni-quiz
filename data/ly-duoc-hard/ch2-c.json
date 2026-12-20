@@ -1,0 +1,282 @@
+[
+  {
+    "prompt": "Một dung dịch $\\text{NaCl } 0{,}15\\text{ M}$ (hệ số thực nghiệm $i = 1{,}85$) ở $37^\\circ\\text{C}$ ($310\\text{ K}$) có áp suất thẩm thấu ($R = 0{,}082\\text{ atm}\\cdot\\text{L/(mol}\\cdot\\text{K)}$) xấp xỉ:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$7{,}05\\text{ atm}$."
+      },
+      {
+        "key": "B",
+        "text": "$3{,}81\\text{ atm}$."
+      },
+      {
+        "key": "C",
+        "text": "$14{,}1\\text{ atm}$."
+      },
+      {
+        "key": "D",
+        "text": "$0{,}84\\text{ atm}$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Áp dụng phương trình van 't Hoff: $\\pi = iCRT = 1{,}85 \\times 0{,}15 \\times 0{,}082 \\times 310 = 7{,}05\\text{ atm}$, rất gần với áp suất thẩm thấu sinh lý của huyết tương người.",
+    "optionExplanations": {
+      "B": "$3{,}81\\text{ atm}$ là do quên nhân hệ số van 't Hoff $i = 1{,}85$ (coi muối như không điện ly).",
+      "C": "$14{,}1\\text{ atm}$ bị gấp đôi giá trị đúng do nhân thừa một hệ số $2$.",
+      "D": "$0{,}84\\text{ atm}$ là kết quả dùng nhầm nhiệt độ theo độ Celsius ($37$) thay vì Kelvin ($310$)."
+    }
+  },
+  {
+    "prompt": "Tại sao dùng hệ số van 't Hoff thực nghiệm $i \\approx 1{,}85$ thay vì giá trị lý tưởng $i = 2$ cho dung dịch $\\text{NaCl } 0{,}15\\text{ M}$ trong dược học?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vì ở nồng độ hữu hạn, tương tác tĩnh điện giữa các ion $\\text{Na}^+$ và $\\text{Cl}^-$ làm hình thành cặp ion tạm thời, giảm số hạt hiệu dụng thực tế."
+      },
+      {
+        "key": "B",
+        "text": "Vì một phần $\\text{NaCl}$ bay hơi khỏi dung dịch ở nhiệt độ thường."
+      },
+      {
+        "key": "C",
+        "text": "Vì phân tử $\\text{NaCl}$ chỉ phân ly được khi pH nhỏ hơn $2$."
+      },
+      {
+        "key": "D",
+        "text": "Vì nước tự tách thành ion $\\text{H}^+$ ngăn muối điện ly."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Trong dung dịch điện ly thực ở nồng độ sinh lý ($\\sim 0{,}15\\text{ M}$), các ion trái dấu vẫn hút nhau thành bầu khí quyển ion (thuyết Debye–Hückel), khiến hoạt độ và số hạt hiệu dụng nhỏ hơn lý tưởng ($1{,}85 < 2$).",
+    "optionExplanations": {
+      "B": "Muối ăn $\\text{NaCl}$ là hợp chất ion có điểm sôi rất cao nên hoàn toàn không bay hơi khỏi dung dịch.",
+      "C": "$\\text{NaCl}$ là muối của axit mạnh và bazơ mạnh nên phân ly mạnh ở mọi giá trị pH.",
+      "D": "Độ tự điện ly của nước cực nhỏ ($10^{-7}\\text{ M}$), không thể cản trở muối điện ly."
+    }
+  },
+  {
+    "prompt": "Trong mô hình dược động học một ngăn (tiêm tĩnh mạch nhanh bolus), sau đúng $5$ chu kỳ bán thải ($5 t_{1/2}$), phần trăm liều thuốc ban đầu đã được thải trừ khỏi cơ thể là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Khoảng $96{,}9\\%$ (còn lại chỉ $1/32 \\approx 3{,}1\\%$)."
+      },
+      {
+        "key": "B",
+        "text": "Khoảng $50\\%$ (chỉ mới giảm một nửa)."
+      },
+      {
+        "key": "C",
+        "text": "Đúng $100\\%$ (không còn một phân tử nào)."
+      },
+      {
+        "key": "D",
+        "text": "Khoảng $87{,}5\\%$ (còn lại $12{,}5\\%$)."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Sau $n$ chu kỳ bán thải, lượng thuốc còn lại bằng $(1/2)^n$. Với $n = 5$, còn $(1/2)^5 = 1/32 \\approx 3{,}1\\%$, nghĩa là khoảng $96{,}9\\%$ thuốc đã được thải trừ (quy tắc $5 t_{1/2}$ để đạt trạng thái ổn định khi truyền lặp lại).",
+    "optionExplanations": {
+      "B": "$50\\%$ chỉ là phần trăm thải trừ sau đúng $1$ chu kỳ bán thải đầu tiên.",
+      "C": "Hàm suy giảm mũ $e^{-kt}$ chỉ tiệm cận $0$ chứ không bao giờ đạt đúng $100\\%$ trong thời gian hữu hạn.",
+      "D": "$87{,}5\\%$ thải trừ (còn $12{,}5\\%$) là kết quả ứng với $3$ chu kỳ bán thải chứ không phải $5$."
+    }
+  },
+  {
+    "prompt": "Nếu hai thuốc A và B có cùng độ thanh thải $CL$ nhưng thể tích phân bố $V_d$ của thuốc A gấp $3$ lần thuốc B, thì thời gian bán thải $t_{1/2} = \\frac{0{,}693 \\cdot V_d}{CL}$ của thuốc A so với thuốc B là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dài gấp $3$ lần thuốc B."
+      },
+      {
+        "key": "B",
+        "text": "Ngắn hơn $3$ lần thuốc B."
+      },
+      {
+        "key": "C",
+        "text": "Bằng đúng thuốc B."
+      },
+      {
+        "key": "D",
+        "text": "Dài gấp $9$ lần thuốc B."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Vì $t_{1/2} = \\frac{\\ln 2 \\cdot V_d}{CL}$, khi $CL$ không đổi thì $t_{1/2}$ tỉ lệ thuận trực tiếp với $V_d$. Thuốc A phân bố rộng vào mô hơn $3$ lần nên cần thời gian dài gấp $3$ lần để cơ thể thanh thải một nửa.",
+    "optionExplanations": {
+      "B": "Tỉ lệ nghịch chỉ đúng khi thay đổi $CL$ ở mẫu số, không phải thay đổi $V_d$ ở tử số.",
+      "C": "Cùng độ thanh thải không đồng nghĩa cùng $t_{1/2}$ nếu thể tích phân bố khác nhau.",
+      "D": "Quan hệ giữa $t_{1/2}$ và $V_d$ là bậc nhất tuyến tính, không phải bậc hai."
+    }
+  },
+  {
+    "prompt": "Hệ số thẩm thấu Einstein–Stokes đối với phân tử hình cầu là $D = \\frac{k_B T}{6\\pi\\eta r}$. Nếu giữ nhiệt độ không đổi và đưa một dược chất vào dung môi có độ nhớt $\\eta$ cao gấp đôi, hệ số khuếch tán $D$ sẽ:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Giảm còn một nửa."
+      },
+      {
+        "key": "B",
+        "text": "Tăng gấp đôi."
+      },
+      {
+        "key": "C",
+        "text": "Không đổi."
+      },
+      {
+        "key": "D",
+        "text": "Giảm còn một phần tư."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Trong phương trình Stokes–Einstein, $D$ tỉ lệ nghịch bậc nhất với độ nhớt môi trường $\\eta$. Khi $\\eta$ tăng gấp đôi (mà $T$ và $r$ giữ nguyên), tốc độ khuếch tán nhiệt giảm còn $D/2$.",
+    "optionExplanations": {
+      "B": "Môi trường đặc nhớt hơn cản trở chuyển động Brown của phân tử nên không thể làm $D$ tăng.",
+      "C": "Hệ số khuếch tán phụ thuộc trực tiếp vào độ nhớt của dung môi chứ không phải hằng số.",
+      "D": "Hệ số $D$ phụ thuộc $1/\\eta$ bậc một chứ không phải $1/\\eta^2$."
+    }
+  },
+  {
+    "prompt": "Một thuốc có khối lượng mol rất lớn ($M = 60\\,000\\text{ Da}$) và tan mạnh trong nước sẽ gặp trở ngại chủ yếu khi hấp thu qua màng biểu mô ruột theo con đường nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Khuếch tán thụ động qua lớp kép phospholipid vì phân tử quá lớn và quá ưa nước (hệ số phân bố dầu/nước thấp)."
+      },
+      {
+        "key": "B",
+        "text": "Khuếch tán theo gradient nhiệt độ ngược chiều từ máu về ruột."
+      },
+      {
+        "key": "C",
+        "text": "Thẩm thấu qua kênh nước aquaporin (vốn chỉ cho phân tử nhỏ cỡ nước đi qua)."
+      },
+      {
+        "key": "D",
+        "text": "Tất cả các thuốc có $M > 100\\text{ Da}$ đều thấm tức thời qua lớp lipid."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Lớp kép phospholipid chỉ cho các phân tử nhỏ, trung hòa và đủ thân dầu (hệ số phân bố $P$ hợp lý) khuếch tán thụ động nhanh; các đại phân tử protein ưa nước như insulin gần như không thấm qua đường uống.",
+    "optionExplanations": {
+      "B": "Gradient nhiệt độ trong đường tiêu hóa không phải động lực đẩy đại phân tử xuyên màng ruột.",
+      "C": "Kênh aquaporin cực hẹp (cỡ vài Å) chỉ dẫn phân tử nước đơn lẻ, không lọt qua phân tử $60\\text{ kDa}$.",
+      "D": "Khối lượng mol càng lớn thì tốc độ khuếch tán thụ động càng chậm, không phải tức thời."
+    }
+  },
+  {
+    "prompt": "Khi truyền tĩnh mạch liên tục một thuốc với tốc độ $R_0 = 20\\text{ mg/h}$ cho bệnh nhân có độ thanh thải $CL = 4\\text{ L/h}$, nồng độ thuốc ở trạng thái ổn định $C_{ss} = R_0 / CL$ là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$5\\text{ mg/L}$."
+      },
+      {
+        "key": "B",
+        "text": "$80\\text{ mg/L}$."
+      },
+      {
+        "key": "C",
+        "text": "$0{,}2\\text{ mg/L}$."
+      },
+      {
+        "key": "D",
+        "text": "$20\\text{ mg/L}$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Ở trạng thái ổn định, tốc độ đưa thuốc vào bằng tốc độ thải trừ ($R_0 = CL \\cdot C_{ss}$). Suy ra $C_{ss} = R_0 / CL = 20 / 4 = 5\\text{ mg/L}$.",
+    "optionExplanations": {
+      "B": "$80\\text{ mg/L}$ là do nhân nhầm $R_0 \\times CL$ (sai thứ nguyên: $\\text{mg}\\cdot\\text{L/h}^2$).",
+      "C": "$0{,}2\\text{ mg/L}$ là do chia ngược $CL / R_0$ cho đơn vị $\\text{L/mg}$.",
+      "D": "$20\\text{ mg/L}$ là tốc độ truyền theo giờ, chưa chia cho độ thanh thải huyết tương."
+    }
+  },
+  {
+    "prompt": "Dung dịch truyền tĩnh mạch chứa glucose $5\\%$ đẳng trương ($\\sim 278\\text{ mOsm/L}$). Sau khi vào máu và glucose được tế bào chuyển hóa hết thành $\\text{CO}_2$ và $\\text{H}_2\\text{O}$, phần nước còn lại sẽ có hiệu ứng thẩm thấu giống dịch nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Giống nước tự do (nhược trương), phân bố đều vào cả khoang ngoại bào và nội bào."
+      },
+      {
+        "key": "B",
+        "text": "Giống dung dịch ưu trương mạnh kéo hết nước ra khỏi tế bào não."
+      },
+      {
+        "key": "C",
+        "text": "Giữ nguyên hoàn toàn $100\\%$ trong lòng mạch như albumin."
+      },
+      {
+        "key": "D",
+        "text": "Làm tăng độ thẩm thấu huyết tương lên gấp đôi."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Ban đầu glucose $5\\%$ đẳng trương an toàn cho hồng cầu ngay tại vị trí kim tiêm; nhưng khi glucose nhanh chóng đi vào tế bào và bị chuyển hóa, nước tự do còn lại làm loãng dịch ngoại bào rồi phân bố vào cả dịch nội bào.",
+    "optionExplanations": {
+      "B": "Dung dịch không có chất tan còn lại nên không thể tạo môi trường ưu trương kéo nước ra ngoài.",
+      "C": "Chỉ các dung dịch keo phân tử lớn (như albumin, dextran) mới giữ chủ yếu trong lòng mạch.",
+      "D": "Chuyển hóa hết glucose loại bỏ chất tạo áp suất thẩm thấu nên không thể làm tăng độ thẩm thấu."
+    }
+  },
+  {
+    "prompt": "Hiện tượng đồng vận chuyển tích cực thứ phát $\\text{Na}^+$-glucose (SGLT1) tại bờ bàn chải tế bào biểu mô ruột non hoạt động nhờ nguồn năng lượng trực tiếp từ đâu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Gradient nồng độ điện hóa của ion $\\text{Na}^+$ đi từ lòng ruột vào tế bào (được duy trì gián tiếp bởi bơm $\\text{Na}^+/\\text{K}^+$-ATPase ở màng đáy bên)."
+      },
+      {
+        "key": "B",
+        "text": "Thủy phân trực tiếp một phân tử ATP ngay trên protein SGLT1."
+      },
+      {
+        "key": "C",
+        "text": "Chênh lệch áp suất khí quyển giữa miệng và dạ dày."
+      },
+      {
+        "key": "D",
+        "text": "Sự chênh lệch nhiệt độ giữa thức ăn nóng và máu."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "SGLT1 không tự thủy phân ATP mà khai thác năng lượng của $\\text{Na}^+$ chảy xuôi gradient để kéo glucose đi ngược gradient vào tế bào. Nếu ức chế bơm $\\text{Na}^+/\\text{K}^+$-ATPase ở màng đáy, gradient $\\text{Na}^+$ sụp đổ làm SGLT1 ngừng theo.",
+    "optionExplanations": {
+      "B": "Thủy phân ATP trực tiếp tại chính chất mang là cơ chế vận chuyển tích cực nguyên phát chứ không phải thứ phát.",
+      "C": "Quá trình hấp thu glucose không phụ thuộc vào chênh áp khí quyển vùng thực quản.",
+      "D": "Nhiệt độ thức ăn nhanh chóng cân bằng ở ruột non nên không thể tạo lực vận chuyển đặc hiệu."
+    }
+  },
+  {
+    "prompt": "Tại sao dùng phương pháp cân bằng thẩm thấu với thuốc nhỏ mắt chứa tá dược đệm hoặc chất bảo quản luôn phải tính đóng góp thẩm thấu của TẤT CẢ các chất tan trong công thức?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vì áp suất thẩm thấu là tính chất tập hợp phụ thuộc tổng nồng độ hạt thực tế (osmolarity tổng $\\sum i_k C_k$) của mọi cấu tử tan."
+      },
+      {
+        "key": "B",
+        "text": "Vì chỉ riêng hoạt chất chính mới gây áp suất thẩm thấu, tá dược thì không."
+      },
+      {
+        "key": "C",
+        "text": "Vì tá dược luôn có hệ số van 't Hoff bằng $0$."
+      },
+      {
+        "key": "D",
+        "text": "Vì mắt chỉ nhạy cảm với độ pH mà không nhạy với áp suất thẩm thấu."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Độ thẩm thấu toàn phần là tổng đóng góp của từng chất điện ly lẫn không điện ly có trong dung dịch. Bỏ qua tá dược đệm có thể biến thuốc nhỏ mắt thành ưu trương gây xót và tổn thương giác mạc.",
+    "optionExplanations": {
+      "B": "Mọi phân tử hoặc ion tan được trong nước đều góp phần làm tăng áp suất thẩm thấu của dung dịch.",
+      "C": "Chất không điện ly có $i = 1$, không chất tan thực nào có hệ số $i = 0$.",
+      "D": "Thuốc nhỏ mắt cần chuẩn hóa đồng thời cả độ pH thích hợp lẫn độ đẳng trương gần $290\\text{ mOsm/L}$."
+    }
+  }
+]

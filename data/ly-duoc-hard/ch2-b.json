@@ -1,0 +1,142 @@
+[
+  {
+    "prompt": "Theo định luật Fick $J = -D\\,\\Delta C/\\Delta x$. Nếu chênh lệch nồng độ hai bên màng tăng gấp đôi và đồng thời bề dày màng cũng tăng gấp đôi, thông lượng khuếch tán sẽ:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Không đổi."
+      },
+      {
+        "key": "B",
+        "text": "Tăng gấp đôi."
+      },
+      {
+        "key": "C",
+        "text": "Tăng gấp bốn."
+      },
+      {
+        "key": "D",
+        "text": "Giảm một nửa."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Thông lượng tỉ lệ $\\Delta C/\\Delta x$. Tử số tăng 2 lần và mẫu số tăng 2 lần nên tỉ số không đổi, do đó thông lượng $J$ giữ nguyên giá trị.",
+    "optionExplanations": {
+      "B": "Tăng gấp đôi chỉ đúng khi bề dày màng không đổi.",
+      "C": "Tăng gấp bốn không phù hợp với tỉ số $2/2 = 1$.",
+      "D": "Giảm một nửa chỉ đúng khi bề dày tăng mà chênh lệch nồng độ giữ nguyên."
+    }
+  },
+  {
+    "prompt": "Dung dịch NaCl $0{,}15\\text{ M}$ (điện ly hoàn toàn) và dung dịch glucose $0{,}30\\text{ M}$ được ngăn cách bởi màng bán thấm chỉ cho nước đi qua. Hiện tượng nào xảy ra?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Không có dòng nước thực, vì hai dung dịch có cùng độ thẩm thấu."
+      },
+      {
+        "key": "B",
+        "text": "Nước đi từ dung dịch glucose sang dung dịch NaCl."
+      },
+      {
+        "key": "C",
+        "text": "Nước đi từ dung dịch NaCl sang dung dịch glucose."
+      },
+      {
+        "key": "D",
+        "text": "Muối đi qua màng sang phía glucose."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Độ thẩm thấu $= iC$: NaCl cho $2 \\times 0{,}15 = 0{,}30\\text{ osmol/L}$, glucose không điện ly cho $0{,}30\\text{ osmol/L}$. Hai bên bằng nhau nên áp suất thẩm thấu bằng nhau và không có dòng nước thực.",
+    "optionExplanations": {
+      "B": "Nước đi về phía có độ thẩm thấu cao hơn, mà ở đây hai bên bằng nhau.",
+      "C": "Chiều ngược lại cũng cần độ thẩm thấu của NaCl thấp hơn, không đúng với phép tính.",
+      "D": "Màng được giả thiết chỉ cho nước đi qua nên các chất tan không di chuyển."
+    }
+  },
+  {
+    "prompt": "Một thuốc có thời gian bán thải $4\\text{ h}$ (động học bậc 1). Sau $12\\text{ h}$ kể từ khi hấp thu xong, lượng thuốc còn lại trong cơ thể là bao nhiêu phần trăm?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$12{,}5\\%$."
+      },
+      {
+        "key": "B",
+        "text": "$25\\%$."
+      },
+      {
+        "key": "C",
+        "text": "$33{,}3\\%$."
+      },
+      {
+        "key": "D",
+        "text": "$6{,}25\\%$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "$12\\text{ h}$ tương ứng đúng $12/4 = 3$ chu kỳ bán thải liên tiếp. Vì thải trừ bậc $1$ giảm một nửa sau mỗi chu kỳ nên lượng thuốc còn lại là $(1/2)^3 = 1/8 = 12{,}5\\%$.",
+    "optionExplanations": {
+      "B": "25% là lượng còn lại sau 2 chu kỳ bán thải (8 giờ), chưa đủ 12 giờ.",
+      "C": "33,3% là kết quả của phép chia tuyến tính sai, trong khi suy giảm bậc 1 là hàm mũ.",
+      "D": "6,25% là lượng còn lại sau 4 chu kỳ bán thải (16 giờ), nhiều hơn 12 giờ."
+    }
+  },
+  {
+    "prompt": "Một thuốc có thể tích phân bố $V_d = 40\\text{ L}$ và hằng số thải trừ bậc 1 $k = 0{,}10\\text{ h}^{-1}$. Độ thanh thải $CL = k \\cdot V_d$ bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$4{,}0\\text{ L/h}$."
+      },
+      {
+        "key": "B",
+        "text": "$0{,}25\\text{ L/h}$."
+      },
+      {
+        "key": "C",
+        "text": "$400\\text{ L/h}$."
+      },
+      {
+        "key": "D",
+        "text": "$40\\text{ L/h}$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Độ thanh thải $CL = kV_d = 0{,}10\\,\\text{h}^{-1} \\times 40\\text{ L} = 4{,}0\\text{ L/h}$, tức mỗi giờ cơ thể làm sạch thuốc khỏi $4$ lít huyết tương.",
+    "optionExplanations": {
+      "B": "0,25 L/h là kết quả phép chia $V_d$ cho $1/k$ sai thứ tự, thực tế phải là phép nhân.",
+      "C": "400 L/h là do nhân nhầm với 100 khi đổi đơn vị.",
+      "D": "40 L/h là giá trị của $V_d$, không phải độ thanh thải."
+    }
+  },
+  {
+    "prompt": "Hồng cầu được đặt vào dung dịch NaCl $0{,}45\\%$ (nhược trương so với huyết tương). Hiện tượng nào xảy ra?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nước đi vào hồng cầu làm tế bào trương phồng và có thể vỡ."
+      },
+      {
+        "key": "B",
+        "text": "Nước đi ra khỏi hồng cầu làm tế bào teo nhỏ."
+      },
+      {
+        "key": "C",
+        "text": "Hồng cầu giữ nguyên thể tích."
+      },
+      {
+        "key": "D",
+        "text": "Muối đi vào hồng cầu làm tế bào co lại."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Dung dịch $0{,}45\\%$ loãng hơn dịch nội bào (tương đương $0{,}9\\%$) nên nước đi vào hồng cầu theo gradient thẩm thấu, tế bào trương phồng và có thể vỡ (tan huyết).",
+    "optionExplanations": {
+      "B": "Nước đi ra là hiện tượng ở môi trường ưu trương, không phải nhược trương.",
+      "C": "Giữ nguyên thể tích chỉ xảy ra trong môi trường đẳng trương như NaCl 0,9%.",
+      "D": "Co tế bào xảy ra khi mất nước, ngược với tình huống nhược trương."
+    }
+  }
+]

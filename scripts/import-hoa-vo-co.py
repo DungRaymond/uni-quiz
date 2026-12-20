@@ -21,15 +21,26 @@ for row in rows:
     question = {
         'id': f'hoa-vo-co-{number:03}',
         'sourceNumber': number,
+    }
+    if row.get('chapter_id', '').strip() and row.get('chapter_name', '').strip():
+        question['chapterId'] = row['chapter_id'].strip()
+        question['chapterName'] = row['chapter_name'].strip()
+    question.update({
         'prompt': row['question'].strip(),
         'options': [],
         'correctKey': None,
         'explanation': row['explanation'].strip(),
         'active': active,
         'exclusionReason': None if active else 'Tạm ẩn: đề không có phương án đúng.',
-    }
+    })
     if row['type'] == 'form':
-        question['inputFields'] = json.loads(row['input_fields'])
+        fields = json.loads(row['input_fields'])
+        if not isinstance(fields, list) or not fields:
+            sys.exit(f'Câu {number}: thiếu input_fields.')
+        for field in fields:
+            if field.get('type') not in ('integer', 'number'):
+                sys.exit(f'Câu {number}: kiểu field không hợp lệ.')
+        question['inputFields'] = fields
     elif row['type'] == 'single_choice':
         question['options'] = [
             {'key': key, 'text': row[f'option_{key.lower()}'].strip()}

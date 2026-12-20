@@ -1,0 +1,310 @@
+[
+  {
+    "prompt": "Phân bố nước toàn phần ở người trưởng thành khỏe mạnh ($\\sim 60\\%$ trọng lượng cơ thể) giữa khoang dịch nội bào (ICF) và dịch ngoại bào (ECF) theo tỉ lệ xấp xỉ là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Khoảng $2/3$ nằm trong dịch nội bào (ICF, $\\sim 40\\%$ trọng lượng cơ thể) và $1/3$ nằm trong dịch ngoại bào (ECF, $\\sim 20\\%$)."
+      },
+      {
+        "key": "B",
+        "text": "Khoảng $1/3$ ở nội bào và $2/3$ ở ngoại bào."
+      },
+      {
+        "key": "C",
+        "text": "Toàn bộ $90\\%$ nằm trong lòng mạch máu."
+      },
+      {
+        "key": "D",
+        "text": "Cả hai khoang nội bào và ngoại bào bằng nhau $50\\% - 50\\%$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Ở người $70\\text{ kg}$ có khoảng $42\\text{ L}$ nước: $\\sim 28\\text{ L}$ ($2/3$) là dịch nội bào, $\\sim 14\\text{ L}$ ($1/3$) là dịch ngoại bào (gồm $\\sim 11\\text{ L}$ dịch kẽ và chỉ $\\sim 3\\text{ L}$ huyết tương).",
+    "optionExplanations": {
+      "B": "Tỉ lệ $1/3$ nội bào và $2/3$ ngoại bào bị đảo ngược so với giải phẫu sinh lý người.",
+      "C": "Huyết tương thực tế chỉ chiếm khoảng $4\\text{--}5\\%$ trọng lượng cơ thể, nhỏ hơn rất nhiều so với dịch nội bào.",
+      "D": "Hai khoang không bằng nhau vì khối tế bào chứa phần lớn lượng nước cơ thể."
+    }
+  },
+  {
+    "prompt": "Cặp ion nào sau đây chiếm ưu thế nồng độ cao trong dịch NGOẠI bào (huyết tương và dịch kẽ) so với dịch nội bào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\text{Na}^+$, $\\text{Cl}^-$ và $\\text{HCO}_3^-$."
+      },
+      {
+        "key": "B",
+        "text": "$\\text{K}^+$, $\\text{Mg}^{2+}$ và ion photphat hữu cơ."
+      },
+      {
+        "key": "C",
+        "text": "$\\text{K}^+$ và protein mang điện âm."
+      },
+      {
+        "key": "D",
+        "text": "$\\text{Ca}^{2+}$ tự do nội bào luôn cao gấp $10\\,000$ lần ngoại bào."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Nhờ bơm $\\text{Na}^+/\\text{K}^+$-ATPase, $\\text{Na}^+$ ($\\sim 140\\text{ mM}$), $\\text{Cl}^-$ ($\\sim 105\\text{ mM}$) và $\\text{HCO}_3^-$ ($\\sim 24\\text{ mM}$) chiếm ưu thế ngoài tế bào; ngược lại $\\text{K}^+$ ($\\sim 140\\text{ mM}$), $\\text{Mg}^{2+}$, photphat và protein tập trung cao trong nội bào.",
+    "optionExplanations": {
+      "B": "$\\text{K}^+$, $\\text{Mg}^{2+}$ và photphat là thành phần điện giải chủ yếu bên TRONG tế bào.",
+      "C": "Protein và $\\text{K}^+$ đều có nồng độ cao vượt trội trong nội bào, không phải ngoại bào.",
+      "D": "Thực tế nồng độ $\\text{Ca}^{2+}$ ngoại bào cao hơn nội bào lúc nghỉ khoảng $10\\,000$ lần, không phải ngược lại."
+    }
+  },
+  {
+    "prompt": "Một bệnh nhân tiêu chảy cấp mất nhiều nước và điện giải đẳng trương dẫn tới giảm thể tích dịch ngoại bào (mất nước đẳng trương). Nồng độ $\\text{Na}^+$ huyết tương và thể tích tế bào thay đổi thế nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Áp suất thẩm thấu ngoại bào ít đổi nên hầu như không có sự dịch chuyển nước lớn qua màng tế bào."
+      },
+      {
+        "key": "B",
+        "text": "Tế bào não trương phồng cấp tính do nước ồ ạt chảy vào trong."
+      },
+      {
+        "key": "C",
+        "text": "Nồng độ $\\text{Na}^+$ máu tăng vọt lên $180\\text{ mEq/L}$."
+      },
+      {
+        "key": "D",
+        "text": "Áp suất keo huyết tương giảm về bằng $0$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Mất nước đẳng trương mất nước và muối theo tỉ lệ tương đương huyết tương nên độ thẩm thấu ECF giữ gần bình thường; hậu quả chính là giảm thể tích tuần hoàn gây hạ huyết áp, cô đặc máu chứ ít làm đổi thể tích tế bào.",
+    "optionExplanations": {
+      "B": "Tế bào trương phồng chỉ xảy ra trong mất nước nhược trương (hoặc ngộ độc nước) khi ECF loãng hơn ICF.",
+      "C": "$\\text{Na}^+$ tăng vọt đặc trưng cho mất nước ưu trương (mất nước nhiều hơn muối), không phải đẳng trương.",
+      "D": "Mất dịch đẳng trương gây cô đặc protein huyết tương (tăng nhẹ áp suất keo) chứ không làm giảm về $0$."
+    }
+  },
+  {
+    "prompt": "Ở bệnh nhân suy tim phải mạn tính gây phù hai chi dưới đối xứng, lực nào trong cân bằng Starling tại mao mạch bị rối loạn đầu tiên và trực tiếp nhất?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tăng áp lực thủy tĩnh mao mạch ($P_c$) do ứ trệ hồi lưu tĩnh mạch về tim phải."
+      },
+      {
+        "key": "B",
+        "text": "Giảm áp lực thủy tĩnh mao mạch xuống gần $0$."
+      },
+      {
+        "key": "C",
+        "text": "Tắc hoàn toàn mọi mạch bạch huyết do ký sinh trùng."
+      },
+      {
+        "key": "D",
+        "text": "Tăng mạnh áp lực keo huyết tương ($\\pi_c$)."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Suy tim phải làm ứ máu tĩnh mạch hệ thống, đẩy áp lực thủy tĩnh cuối mao mạch tăng cao hơn áp lực keo huyết tương giữ nước, khiến dịch lọc vượt khả năng thu hồi của bạch huyết và tích tụ ở mô kẽ vùng thấp.",
+    "optionExplanations": {
+      "B": "Nếu áp lực thủy tĩnh mao mạch giảm xuống $0$ thì dịch sẽ bị hút vào lòng mạch chứ không thoát ra gây phù.",
+      "C": "Tắc mạch bạch huyết do giun chỉ gây phù bạch huyết khu trú (thường không đối xứng, cứng), khác phù suy tim.",
+      "D": "Tăng áp lực keo huyết tương có tác dụng kéo nước vào lòng mạch để CHỐNG phù, không gây phù."
+    }
+  },
+  {
+    "prompt": "Trong cân bằng điện thế hoạt động, pha khử cực nhanh (đường lên dốc) xảy ra nhờ sự mở hàng loạt của loại kênh ion nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kênh $\\text{Na}^+$ phụ thuộc điện thế (đưa dòng ion $\\text{Na}^+$ ồ ạt từ ngoài vào trong tế bào)."
+      },
+      {
+        "key": "B",
+        "text": "Kênh $\\text{K}^+$ phụ thuộc điện thế (đưa $\\text{K}^+$ từ trong ra ngoài)."
+      },
+      {
+        "key": "C",
+        "text": "Kênh $\\text{Cl}^-$ gây tăng phân cực."
+      },
+      {
+        "key": "D",
+        "text": "Bơm $\\text{Na}^+/\\text{K}^+$-ATPase đẩy nhanh $\\text{Na}^+$ ra ngoài."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Khi kích thích đưa điện thế màng vượt ngưỡng (khoảng $-55\\text{ mV}$), kênh $\\text{Na}^+$ mở nhanh tạo dòng $\\text{Na}^+$ vào trong làm điện thế màng đảo cực từ âm sang dương khoảng $+30\\text{ mV}$.",
+    "optionExplanations": {
+      "B": "Kênh $\\text{K}^+$ mở chậm hơn gây dòng $\\text{K}^+$ đi ra ngoài tạo pha tái cực (đường xuống) chứ không phải khử cực.",
+      "C": "Dòng $\\text{Cl}^-$ đi vào tế bào làm bên trong âm hơn (ưu phân cực, ức chế) chứ không gây khử cực.",
+      "D": "Bơm $\\text{Na}^+/\\text{K}^+$-ATPase chỉ duy trì gradient ion nền dài hạn, không trực tiếp tạo đỉnh khử cực."
+    }
+  },
+  {
+    "prompt": "Nguyên lý \"tất cả hoặc không\" (all-or-none law) của điện thế hoạt động ở một sợi trục thần kinh có nghĩa là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nếu kích thích đạt hoặc vượt ngưỡng sẽ tạo điện thế hoạt động với biên độ cực đại không đổi; nếu dưới ngưỡng thì không phát sinh điện thế hoạt động."
+      },
+      {
+        "key": "B",
+        "text": "Kích thích càng mạnh gấp $10$ lần ngưỡng thì biên độ điện thế hoạt động tăng gấp $10$ lần."
+      },
+      {
+        "key": "C",
+        "text": "Điện thế hoạt động có thể tự mất đi khi đang chạy dọc sợi trục khỏe mạnh."
+      },
+      {
+        "key": "D",
+        "text": "Mọi kích thích dù yếu đến đâu cũng gây cùng một điện thế hoạt động."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Khi vượt ngưỡng, kênh $\\text{Na}^+$ tự khuếch đại đạt biên độ chuẩn xác định bởi $E_{Na}$. Cường độ kích thích mạnh hơn được hệ thần kinh mã hóa bằng TẦN SỐ phát xung cao hơn chứ không phải biên độ lớn hơn.",
+    "optionExplanations": {
+      "B": "Biên độ đỉnh điện thế hoạt động trên một sợi đơn lẻ không tăng tuyến tính theo cường độ kích thích.",
+      "C": "Điện thế hoạt động lan truyền không suy giảm dọc toàn bộ sợi trục khỏe mạnh.",
+      "D": "Kích thích dưới ngưỡng chỉ tạo biến đổi cục bộ nhỏ rồi tắt dần, không tạo xung lan truyền."
+    }
+  },
+  {
+    "prompt": "Bệnh nhân hạ natri máu nặng do ngộ độc nước (truyền quá nhiều dịch nhược trương không điện giải) có nguy cơ tử vong cấp tính vì:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phù tế bào não do áp suất thẩm thấu ngoại bào giảm mạnh khiến nước di chuyển ồ ạt vào trong tế bào thần kinh."
+      },
+      {
+        "key": "B",
+        "text": "Hồng cầu teo nhỏ thành hình cầu gai."
+      },
+      {
+        "key": "C",
+        "text": "Máu tăng độ thẩm thấu lên trên $500\\text{ mOsm/L}$."
+      },
+      {
+        "key": "D",
+        "text": "Xương sọ tự giãn nở làm tụt huyết áp."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Khi $\\text{Na}^+$ ngoại bào hạ thấp (mất nước nhược trương/thừa nước), nước thấm qua hàng rào máu não vào tế bào thần kinh làm phù não trong hộp sọ cứng không giãn nở được, gây tăng áp lực nội sọ và tụt kẹt thân não.",
+    "optionExplanations": {
+      "B": "Teo nhỏ tế bào xảy ra khi truyền dịch ưu trương, hoàn toàn ngược với hạ natri máu nhược trương.",
+      "C": "Hạ natri máu làm giảm áp suất thẩm thấu huyết tương dưới mức bình thường ($< 275\\text{ mOsm/L}$).",
+      "D": "Hộp sọ người trưởng thành cứng chắc không giãn nở được nên phù não cực kỳ nguy hiểm."
+    }
+  },
+  {
+    "prompt": "Tình trạng phù do bỏng nặng hoặc do phản ứng côn trùng đốt xảy ra chủ yếu qua cơ chế Starling nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tăng tính thấm thành mao mạch làm protein thoát ra mô kẽ, giảm áp lực keo huyết tương hiệu dụng và kéo nước theo ra ngoài."
+      },
+      {
+        "key": "B",
+        "text": "Giảm áp lực thủy tĩnh mao mạch xuống âm."
+      },
+      {
+        "key": "C",
+        "text": "Tăng áp lực thủy tĩnh mô kẽ đẩy nước vào mạch."
+      },
+      {
+        "key": "D",
+        "text": "Giảm nồng độ chất trung gian viêm tại chỗ."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Histamin, bradykinin và các yếu tố viêm làm co tế bào nội mô, mở rộng khe gian bào mao mạch cho albumin thoát ra khoang kẽ làm giảm hiệu số keo $(\\pi_c - \\pi_{if})$, gây phù nhanh kèm sưng nóng đỏ đau.",
+    "optionExplanations": {
+      "B": "Tăng lưu lượng máu do giãn mạch tại ổ viêm thực tế còn làm tăng nhẹ áp lực thủy tĩnh mao mạch.",
+      "C": "Đẩy nước vào lòng mạch sẽ làm xẹp phù chứ không gây phù.",
+      "D": "Nồng độ chất trung gian viêm tăng cao chính là thủ phạm gây tăng tính thấm thành mạch."
+    }
+  },
+  {
+    "prompt": "Trong điện thế hoạt động, pha \"ưu phân cực\" (tăng phân cực sau) xuất hiện thoáng qua ngay sau pha tái cực là do:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Các kênh $\\text{K}^+$ phụ thuộc điện thế đóng lại chậm hơn nên dòng $\\text{K}^+$ vẫn tiếp tục thoát ra ngoài, kéo điện thế màng tiến sát về $E_K$."
+      },
+      {
+        "key": "B",
+        "text": "Kênh $\\text{Na}^+$ vẫn mở toang cho $\\text{Na}^+$ tràn vào."
+      },
+      {
+        "key": "C",
+        "text": "Bơm $\\text{Na}^+/\\text{K}^+$-ATPase bị hỏng vĩnh viễn."
+      },
+      {
+        "key": "D",
+        "text": "Màng tế bào mất hoàn toàn lipid kép."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Do động học đóng chậm của kênh $\\text{K}^+$ muộn, độ thấm $\\text{K}^+$ tạm thời cao hơn cả lúc nghỉ khiến điện thế màng rơi xuống âm hơn điện thế nghỉ (khoảng $-80\\text{ đến }-90\\text{ mV}$) trước khi trở lại bình thường.",
+    "optionExplanations": {
+      "B": "Nếu kênh $\\text{Na}^+$ mở toang thì điện thế màng sẽ dương hóa (khử cực) chứ không âm hơn điện thế nghỉ.",
+      "C": "Bơm vẫn hoạt động bình thường để khôi phục phân bố ion lâu dài.",
+      "D": "Màng phospholipid hoàn toàn nguyên vẹn trong suốt điện thế hoạt động sinh lý."
+    }
+  },
+  {
+    "prompt": "Sự khác biệt chính giữa kênh rò (leak channel) và kênh ion phụ thuộc điện thế (voltage-gated channel) trên màng tế bào là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kênh rò mở tương đối ổn định giúp duy trì điện thế nghỉ; kênh phụ thuộc điện thế chỉ đóng/mở khi điện thế màng thay đổi vượt ngưỡng."
+      },
+      {
+        "key": "B",
+        "text": "Kênh rò bắt buộc tiêu tốn $10$ phân tử ATP cho mỗi ion đi qua."
+      },
+      {
+        "key": "C",
+        "text": "Kênh phụ thuộc điện thế chỉ cho nước nguyên chất đi qua."
+      },
+      {
+        "key": "D",
+        "text": "Kênh rò chỉ tồn tại trong tế bào thực vật."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Cả hai đều là kênh dẫn thụ động xuôi gradient điện hóa, nhưng kênh rò $\\text{K}^+$ luôn mở góp phần chính tạo điện thế nghỉ âm, còn kênh $\\text{Na}^+/\\text{K}^+$ phụ thuộc điện thế chịu trách nhiệm phát sinh điện thế hoạt động.",
+    "optionExplanations": {
+      "B": "Kênh ion là kênh khuếch tán thụ động không thủy phân ATP (chỉ bơm mới tiêu tốn ATP).",
+      "C": "Kênh nước là aquaporin; kênh phụ thuộc điện thế đặc hiệu cho ion như $\\text{Na}^+, \\text{K}^+, \\text{Ca}^{2+}$.",
+      "D": "Mọi tế bào động vật đều có các kênh rò $\\text{K}^+$ và $\\text{Na}^+$ trên màng."
+    }
+  },
+  {
+    "prompt": "Tại sao dùng dung dịch $\\text{NaCl } 0{,}9\\%$ tĩnh mạch có thể bù lại thể tích tuần hoàn hiệu quả hơn khi bệnh nhân bị mất dịch, trong khi dung dịch albumin $20\\%$ kéo thêm nước từ mô kẽ vào lòng mạch?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vì albumin là đại phân tử không dễ qua thành mao mạch nên làm tăng mạnh áp lực keo huyết tương trong lòng mạch."
+      },
+      {
+        "key": "B",
+        "text": "Vì $\\text{NaCl}$ không tan được trong dịch kẽ."
+      },
+      {
+        "key": "C",
+        "text": "Vì albumin bị hồng cầu thực bào toàn bộ ngay lập tức."
+      },
+      {
+        "key": "D",
+        "text": "Vì albumin làm đông máu toàn thân."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Điện giải $\\text{NaCl}$ khuếch tán tự do qua thành mao mạch nên phân bố ra toàn bộ ECF (khoảng $3/4$ ra mô kẽ, $1/4$ ở lại huyết tương); còn albumin $20\\%$ ưu keo nằm lại trong lòng mạch tạo lực kéo nước vào mạch máu.",
+    "optionExplanations": {
+      "B": "Các ion $\\text{Na}^+$ và $\\text{Cl}^-$ tan hoàn toàn và di chuyển nhanh qua khe thành mao mạch vào dịch kẽ.",
+      "C": "Albumin là protein huyết tương tự nhiên không bị hồng cầu thực bào.",
+      "D": "Albumin không kích hoạt dòng thác đông máu gây huyết khối."
+    }
+  }
+]

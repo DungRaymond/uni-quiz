@@ -1,0 +1,310 @@
+[
+  {
+    "prompt": "Trong tan máu NỘI mạch cấp tính (như truyền nhầm nhóm máu ABO), xét nghiệm sinh hóa nào biến đổi rất đặc trưng để phân biệt với tan máu ngoại mạch?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Giảm mạnh hoặc mất haptoglobin huyết thanh kèm hemoglobin tự do tăng cao trong máu và nước tiểu (hemoglobin niệu)."
+      },
+      {
+        "key": "B",
+        "text": "Tăng mạnh số lượng tiểu cầu lên trên $1\\,000\\text{ G/L}$."
+      },
+      {
+        "key": "C",
+        "text": "Haptoglobin huyết thanh tăng gấp $10$ lần bình thường."
+      },
+      {
+        "key": "D",
+        "text": "Hoàn toàn không có bilirubin hoặc hemoglobin nào xuất hiện."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Khi hồng cầu vỡ trực tiếp trong lòng mạch, hemoglobin tự do tràn ra huyết tương được haptoglobin gắn giữ để tránh độc thận; khi haptoglobin cạn kiệt, hemoglobin tự do lọc qua cầu thận ra nước tiểu (màu xá xị/đỏ sẫm).",
+    "optionExplanations": {
+      "B": "Số lượng tiểu cầu không tăng vọt đặc hiệu kiểu này trong cơn tan máu cấp (thậm chí giảm nếu có DIC).",
+      "C": "Haptoglobin bị tiêu thụ nhanh chóng để gắn hemoglobin tự do nên GIẢM mạnh chứ không tăng.",
+      "D": "Hemoglobin tự do trong huyết tương và nước tiểu là bằng chứng trực tiếp của tan máu nội mạch."
+    }
+  },
+  {
+    "prompt": "Bệnh nhân bị thiếu máu tan máu NGOẠI mạch mạn tính (hồng cầu bị đại thực bào bắt giữ phá hủy tại lách) thường có bộ ba biểu hiện điển hình nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Lách to, vàng da tăng bilirubin gián tiếp và tăng số lượng hồng cầu lưới."
+      },
+      {
+        "key": "B",
+        "text": "Lách teo nhỏ, giảm hồng cầu lưới về $0$ và tăng bilirubin trực tiếp đơn độc."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ xuất hiện tiểu ra hemoglobin tự do đen kịt không có lách to."
+      },
+      {
+        "key": "D",
+        "text": "Hồng cầu cực nhỏ nhược sắc kèm ferritin bằng $0$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Đại thực bào lách tăng hoạt động gây lách to, thoái hóa heme tạo nhiều bilirubin gián tiếp (chưa liên hợp ở gan) gây vàng da, và tủy xương tăng sinh bù trừ giải phóng nhiều hồng cầu lưới.",
+    "optionExplanations": {
+      "B": "Tủy xương khỏe mạnh tăng sinh hồng cầu lưới mạnh chứ không giảm về $0$; lách to chứ không teo.",
+      "C": "Hemoglobin niệu ồ ạt là dấu ấn của tan máu NỘI mạch chứ không phải ngoại mạch.",
+      "D": "Ferritin thấp với hồng cầu nhỏ là đặc điểm thiếu máu thiếu sắt, không phải tan máu mạn."
+    }
+  },
+  {
+    "prompt": "Trong xét nghiệm đánh giá thiếu máu, chỉ số \"hồng cầu lưới\" (reticulocyte count) tăng cao cho biết thông tin lâm sàng quan trọng nhất nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tủy xương đang đáp ứng tái tạo tích cực (thường gặp trong mất máu cấp hoặc tan máu) chứ không bị suy tủy."
+      },
+      {
+        "key": "B",
+        "text": "Bệnh nhân đang bị suy tủy nặng không tạo được tế bào máu."
+      },
+      {
+        "key": "C",
+        "text": "Bệnh nhân chắc chắn bị thiếu vitamin $\\text{B}_{12}$."
+      },
+      {
+        "key": "D",
+        "text": "Đời sống hồng cầu tăng lên gấp đôi bình thường."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Hồng cầu lưới là hồng cầu non mới rời tủy xương ra máu ngoại vi trong $1\\text{--}2$ ngày. Chỉ số này giúp phân loại nhanh thiếu máu có hồi phục/tái tạo (tủy tốt) với thiếu máu giảm sinh (thiếu nguyên liệu, suy tủy).",
+    "optionExplanations": {
+      "B": "Suy tủy xương hoặc bất sản tủy luôn có hồng cầu lưới GIẢM thấp.",
+      "C": "Thiếu vitamin $\\text{B}_{12}$ gây rối loạn tạo máu không hiệu quả khiến hồng cầu lưới thấp trước điều trị.",
+      "D": "Hồng cầu lưới tăng phản ánh tốc độ sản xuất bù của tủy, không phải hồng cầu sống lâu hơn."
+    }
+  },
+  {
+    "prompt": "Nghiệm pháp Coombs TRỰC TIẾP dương tính phát hiện trực tiếp yếu tố nào trong chẩn đoán thiếu máu tan máu tự miễn hoặc bất đồng nhóm máu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kháng thể (hoặc bổ thể) đã gắn sẵn trực tiếp lên bề mặt màng hồng cầu của bệnh nhân."
+      },
+      {
+        "key": "B",
+        "text": "Kháng thể tự do đang trôi nổi trong huyết thanh người cho."
+      },
+      {
+        "key": "C",
+        "text": "Hàm lượng sắt dự trữ trong gan."
+      },
+      {
+        "key": "D",
+        "text": "Tốc độ lắng máu trong ống thủy tinh."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Nghiệm pháp Coombs trực tiếp (DAT) dùng kháng globulin người trộn trực tiếp với hồng cầu đã rửa của bệnh nhân; nếu có ngưng kết chứng tỏ $\\text{IgG}$ hoặc $\\text{C3d}$ đã bám lên màng hồng cầu từ trong cơ thể.",
+    "optionExplanations": {
+      "B": "Phát hiện kháng thể tự do trôi nổi trong huyết thanh là mục đích của nghiệm pháp Coombs GIÁN TIẾP.",
+      "C": "Đo sắt dự trữ gan là xét nghiệm ferritin huyết thanh hoặc sinh thiết.",
+      "D": "Nghiệm pháp Coombs dựa trên miễn dịch ngưng kết, không đo tốc độ lắng hồng cầu."
+    }
+  },
+  {
+    "prompt": "Phát biểu nào sau đây ĐÚNG khi so sánh kháng thể hệ nhóm máu ABO và hệ Rh?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kháng thể hệ ABO là kháng thể tự nhiên chủ yếu lớp $\\text{IgM}$ (không qua nhau thai); kháng thể chống D (hệ Rh) là kháng thể miễn dịch chủ yếu lớp $\\text{IgG}$ (qua được nhau thai)."
+      },
+      {
+        "key": "B",
+        "text": "Kháng thể hệ ABO chủ yếu lớp $\\text{IgE}$ và gây hen phế quản."
+      },
+      {
+        "key": "C",
+        "text": "Người mang nhóm máu Rh âm luôn có sẵn kháng thể anti-D tự nhiên ngay từ khi sinh ra."
+      },
+      {
+        "key": "D",
+        "text": "Kháng thể lớp $\\text{IgM}$ dễ dàng đi qua hàng rào nhau thai gây tan máu sơ sinh."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Kháng thể anti-A, anti-B xuất hiện tự nhiên kích thước pentamer ($\\text{IgM}$) không lọt qua nhau thai; ngược lại anti-D chỉ tạo ra sau khi người Rh âm tiếp xúc hồng cầu Rh dương (chuyển máu hoặc thai kỳ) thuộc lớp $\\text{IgG}$ monomer qua nhau thai được.",
+    "optionExplanations": {
+      "B": "Hệ ABO không dùng kháng thể $\\text{IgE}$ gây quá mẫn tức thì dị ứng.",
+      "C": "Người Rh âm thông thường KHÔNG có sẵn anti-D cho tới khi bị mẫn cảm với kháng nguyên D.",
+      "D": "Pentamer $\\text{IgM}$ quá lớn không thể đi qua hàng rào nhau thai."
+    }
+  },
+  {
+    "prompt": "Theo nguyên tắc truyền khối hồng cầu (chỉ có hồng cầu lắng, ít huyết tương), người mang nhóm máu nào có thể truyền được cho cả bốn nhóm máu ABO (người cho phổ thông)?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nhóm máu O Rh âm (không có kháng nguyên A, B hay D trên màng hồng cầu)."
+      },
+      {
+        "key": "B",
+        "text": "Nhóm máu AB Rh dương."
+      },
+      {
+        "key": "C",
+        "text": "Nhóm máu A Rh dương."
+      },
+      {
+        "key": "D",
+        "text": "Nhóm máu B Rh âm."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Trên màng hồng cầu O Rh âm không có kháng nguyên A, B hay D nên không bị các kháng thể anti-A, anti-B hoặc anti-D trong huyết tương người nhận ngưng kết trong tình huống cấp cứu (vẫn ưu tiên truyền cùng nhóm khi có thể).",
+    "optionExplanations": {
+      "B": "Nhóm AB Rh dương mang cả ba kháng nguyên A, B, D nên chỉ là người NHẬN phổ thông, không phải người cho.",
+      "C": "Nhóm A Rh dương có kháng nguyên A và D sẽ bị ngưng kết bởi anti-A và anti-D.",
+      "D": "Nhóm B Rh âm có kháng nguyên B sẽ bị ngưng kết ở người có anti-B (nhóm O và A)."
+    }
+  },
+  {
+    "prompt": "Trong giai đoạn cầm máu ban đầu (nút tiểu cầu), yếu tố cầu nối giúp tiểu cầu bám dính vào sợi collagen bị lộ dưới lớp nội mô mạch máu tổn thương là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Yếu tố von Willebrand (vWF) gắn với thụ thể GPIb trên màng tiểu cầu."
+      },
+      {
+        "key": "B",
+        "text": "Insulin gắn với thụ thể GLUT4."
+      },
+      {
+        "key": "C",
+        "text": "Hemoglobin gắn với khí $\\text{CO}_2$."
+      },
+      {
+        "key": "D",
+        "text": "Kháng thể $\\text{IgE}$ gắn với dưỡng bào."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Khi nội mô rách lộ collagen, vWF bám vào collagen và tóm lấy tiểu cầu qua thụ thể GPIb (giai đoạn kết dính); sau đó tiểu cầu hoạt hóa tiết ADP, $\\text{TXA}_2$ và ngưng tập với nhau qua cầu nối fibrinogen–GPIIb/IIIa.",
+    "optionExplanations": {
+      "B": "Insulin và GLUT4 tham gia điều hòa đường huyết chứ không tham gia kết dính tiểu cầu.",
+      "C": "Hemoglobin có nhiệm vụ vận chuyển khí hô hấp trong hồng cầu.",
+      "D": "$\\text{IgE}$ và dưỡng bào liên quan đến quá mẫn típ I dị ứng."
+    }
+  },
+  {
+    "prompt": "Nhóm vitamin tan trong dầu nào cần thiết cho gan tổng hợp các yếu tố đông máu II, VII, IX và X có hoạt tính (cũng là đích tác dụng đối kháng của thuốc chống đông warfarin)?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vitamin K."
+      },
+      {
+        "key": "B",
+        "text": "Vitamin C."
+      },
+      {
+        "key": "C",
+        "text": "Vitamin $\\text{B}_{12}$."
+      },
+      {
+        "key": "D",
+        "text": "Vitamin D."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Vitamin K làm đồng yếu tố cho phản ứng carboxyl hóa gốc glutamat trên các yếu tố đông máu II, VII, IX, X (và protein C, S) giúp chúng gắn được $\\text{Ca}^{2+}$ trên màng phospholipid. Warfarin ức chế tái sinh vitamin K dạng hoạt động.",
+    "optionExplanations": {
+      "B": "Vitamin C tham gia tổng hợp collagen thành mạch (thiếu gây chảy máu chân răng scurvy), không tạo yếu tố II, VII, IX, X.",
+      "C": "Vitamin $\\text{B}_{12}$ cần cho tổng hợp DNA tạo hồng cầu.",
+      "D": "Vitamin D chủ yếu điều hòa hấp thu canxi và phosphat xương."
+    }
+  },
+  {
+    "prompt": "Chỉ số xét nghiệm đông máu nào được dùng phổ biến để theo dõi hiệu quả kháng đông của warfarin (đường ngoại sinh / yếu tố VII)?",
+    "options": [
+      {
+        "key": "A",
+        "text": "PT / INR (thời gian prothrombin / tỉ số bình thường hóa quốc tế)."
+      },
+      {
+        "key": "B",
+        "text": "Tốc độ máu lắng (VS)."
+      },
+      {
+        "key": "C",
+        "text": "Nồng độ creatinin huyết thanh."
+      },
+      {
+        "key": "D",
+        "text": "Định lượng bilirubin toàn phần."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Warfarin ức chế sớm yếu tố VII có chu kỳ bán hủy ngắn nhất trong con đường ngoại sinh, do đó phản ánh rõ rệt nhất qua thời gian prothrombin (PT) và chỉ số chuẩn hóa INR (thường giữ mục tiêu $2{,}0\\text{--}3{,}0$).",
+    "optionExplanations": {
+      "B": "Tốc độ máu lắng phản ánh tình trạng viêm hoặc tăng protein huyết tương không đặc hiệu.",
+      "C": "Creatinin đánh giá chức năng lọc cầu thận.",
+      "D": "Bilirubin đánh giá chức năng gan mật và mức độ tan máu."
+    }
+  },
+  {
+    "prompt": "Con đường đông máu nội sinh và con đường đông máu ngoại sinh hội tụ nhau để tạo thành con đường chung tại bước hoạt hóa yếu tố nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Yếu tố X hoạt hóa (Xa), sau đó chuyển prothrombin (II) thành thrombin (IIa)."
+      },
+      {
+        "key": "B",
+        "text": "Yếu tố XIII (ổn định sợi fibrin)."
+      },
+      {
+        "key": "C",
+        "text": "Yếu tố XII (tiếp xúc ban đầu)."
+      },
+      {
+        "key": "D",
+        "text": "Yếu tố VIII (đồng yếu tố nội sinh)."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Cả con đường nội sinh (phức hợp tenase nội sinh) lẫn con đường ngoại sinh (TF–VIIa) đều hội tụ tại sự hoạt hóa yếu tố X thành Xa. Xa cùng Va, $\\text{Ca}^{2+}$ và phospholipid chuyển prothrombin thành thrombin cắt fibrinogen thành fibrin.",
+    "optionExplanations": {
+      "B": "Yếu tố XIII chỉ hoạt động ở bước sau cùng để tạo liên kết chéo bền vững mạng lưới fibrin.",
+      "C": "Yếu tố XII mở đầu riêng cho con đường nội sinh khi tiếp xúc bề mặt âm.",
+      "D": "Yếu tố VIII thuộc riêng nhánh nội sinh (thiếu gây hemophilia A), không phải điểm hội tụ."
+    }
+  },
+  {
+    "prompt": "Độ nhớt của máu toàn phần phụ thuộc mạnh nhất vào yếu tố nào sau đây trong các chỉ số huyết học thông thường?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hematocrit (tỉ lệ thể tích hồng cầu trong máu)."
+      },
+      {
+        "key": "B",
+        "text": "Nồng độ glucose máu bình thường lúc đói."
+      },
+      {
+        "key": "C",
+        "text": "Số lượng tiểu cầu ở mức sinh lý."
+      },
+      {
+        "key": "D",
+        "text": "Nồng độ vitamin C huyết tương."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Tăng hematocrit (như trong đa hồng cầu nguyên phát hoặc mất nước nặng cô đặc máu) làm ma sát giữa các tế bào máu tăng mạnh theo hàm mũ, đẩy độ nhớt máu và sức cản ngoại vi tăng cao, dễ gây tắc mạch.",
+    "optionExplanations": {
+      "B": "Thay đổi nhẹ glucose lúc đói hầu như không ảnh hưởng đáng kể tới độ nhớt cơ học của máu.",
+      "C": "Tiểu cầu chiếm thể tích rất nhỏ so với khối hồng cầu nên ít tác động đến độ nhớt.",
+      "D": "Vitamin C hòa tan với nồng độ vi lượng không làm đổi độ nhớt máu."
+    }
+  }
+]

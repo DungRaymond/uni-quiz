@@ -1,0 +1,142 @@
+[
+  {
+    "prompt": "Phản ứng thuận có $\\Delta H = -50\\text{ kJ}$. Theo định luật Hess, nhiệt của phản ứng nghịch (cùng điều kiện) là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$+50\\text{ kJ}$."
+      },
+      {
+        "key": "B",
+        "text": "$-50\\text{ kJ}$."
+      },
+      {
+        "key": "C",
+        "text": "$0\\text{ kJ}$."
+      },
+      {
+        "key": "D",
+        "text": "$-25\\text{ kJ}$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "$\\Delta H$ là hàm trạng thái nên đảo chiều phản ứng chỉ đổi dấu $\\Delta H$ mà giữ nguyên độ lớn, do đó phản ứng nghịch có $\\Delta H = +50\\text{ kJ}$.",
+    "optionExplanations": {
+      "B": "Giữ nguyên dấu là sai vì đảo chiều phản ứng làm đảo dấu biến thiên enthalpy.",
+      "C": "Bằng 0 chỉ xảy ra khi trạng thái đầu và cuối trùng nhau.",
+      "D": "Chia đôi chỉ xảy ra khi giảm hệ số tỉ lượng đi một nửa, không phải khi đảo chiều."
+    }
+  },
+  {
+    "prompt": "Khí lý tưởng giãn nở đẳng nhiệt, nhận từ môi trường nhiệt lượng $200\\text{ J}$. Công mà khí sinh ra bằng bao nhiêu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$200\\text{ J}$."
+      },
+      {
+        "key": "B",
+        "text": "$0\\text{ J}$."
+      },
+      {
+        "key": "C",
+        "text": "$400\\text{ J}$."
+      },
+      {
+        "key": "D",
+        "text": "$100\\text{ J}$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Đẳng nhiệt với khí lý tưởng thì $\\Delta U = 0$. Theo nguyên lý I, $Q = -W$ nên toàn bộ nhiệt nhận vào $200\\text{ J}$ biến thành công do khí sinh ra.",
+    "optionExplanations": {
+      "B": "Công bằng 0 sẽ làm nội năng tăng đúng bằng nhiệt nhận vào, trái với $\\Delta U = 0$.",
+      "C": "400 J phản ánh việc cộng nhầm nhiệt và công vào cùng một phía.",
+      "D": "100 J không phù hợp vì một phần nhiệt không thể biến mất trong quá trình đẳng nhiệt."
+    }
+  },
+  {
+    "prompt": "Một quá trình có $\\Delta H = +10\\text{ kJ/mol}$ và $\\Delta S = +50\\text{ J/(mol·K)}$ ở $300\\text{ K}$. Giá trị $\\Delta G$ và tính tự phát là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\Delta G = -5\\text{ kJ/mol}$, tự phát."
+      },
+      {
+        "key": "B",
+        "text": "$\\Delta G = +5\\text{ kJ/mol}$, không tự phát."
+      },
+      {
+        "key": "C",
+        "text": "$\\Delta G = -14{,}9\\text{ kJ/mol}$, tự phát."
+      },
+      {
+        "key": "D",
+        "text": "$\\Delta G = +25\\text{ kJ/mol}$, không tự phát."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "$\\Delta G = \\Delta H - T\\Delta S = 10 - 300 \\times 0{,}050 = 10 - 15 = -5\\text{ kJ/mol}$. $\\Delta G < 0$ nên quá trình tự phát, nhờ yếu tố entropy bù đắp phần enthalpy dương.",
+    "optionExplanations": {
+      "B": "Dấu $+5$ xuất hiện khi trừ ngược thứ tự $T\\Delta S - \\Delta H$.",
+      "C": "−14,9 kJ/mol là do quên đổi $50\\text{ J}$ thành $0{,}050\\text{ kJ}$ khi tính.",
+      "D": "+25 kJ/mol là do cộng $\\Delta H$ với $T\\Delta S$ thay vì trừ."
+    }
+  },
+  {
+    "prompt": "Để sấy thăng hoa (đông khô) một chế phẩm nước, đá phải chuyển trực tiếp thành hơi. Điều kiện áp suất cần thiết là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Áp suất thấp hơn áp suất điểm ba của nước (khoảng $611\\text{ Pa}$)."
+      },
+      {
+        "key": "B",
+        "text": "Áp suất cao hơn áp suất điểm ba của nước."
+      },
+      {
+        "key": "C",
+        "text": "Đúng bằng $1\\text{ atm}$ và nhiệt độ $0\\,^\\circ\\text{C}$."
+      },
+      {
+        "key": "D",
+        "text": "Áp suất lớn hơn $1\\text{ atm}$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Trên giản đồ pha, đá chỉ thăng hoa trực tiếp khi áp suất nhỏ hơn áp suất điểm ba. Vì vậy buồng đông khô được hút chân không sâu, nhờ đó bảo toàn hoạt tính của thuốc nhạy nhiệt.",
+    "optionExplanations": {
+      "B": "Ở áp suất cao hơn điểm ba, đá nóng chảy thành lỏng trước khi hóa hơi.",
+      "C": "Ở $1\\text{ atm}$, đá tan thành nước lỏng chứ không thăng hoa.",
+      "D": "Áp suất lớn hơn $1\\text{ atm}$ càng làm đá khó thăng hoa hơn."
+    }
+  },
+  {
+    "prompt": "Tính nhiệt lượng cần để làm nóng $100\\text{ g}$ nước từ $20\\,^\\circ\\text{C}$ đến $30\\,^\\circ\\text{C}$ (nhiệt dung riêng $4{,}18\\text{ J/(g·K)}$):",
+    "options": [
+      {
+        "key": "A",
+        "text": "$4\\,180\\text{ J}$."
+      },
+      {
+        "key": "B",
+        "text": "$418\\text{ J}$."
+      },
+      {
+        "key": "C",
+        "text": "$41\\,800\\text{ J}$."
+      },
+      {
+        "key": "D",
+        "text": "$12\\,540\\text{ J}$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Áp dụng công thức nhiệt lượng thu vào $Q = mc\\Delta T = 100 \\times 4{,}18 \\times (30 - 20) = 4\\,180\\text{ J}$, tương đương khoảng $4{,}18\\text{ kJ}$ (nhiệt lượng tỉ lệ thuận với khối lượng và độ tăng nhiệt độ).",
+    "optionExplanations": {
+      "B": "418 J là do chia nhầm $\\Delta T$ cho 10.",
+      "C": "41 800 J là do nhân dư một thừa số 10.",
+      "D": "12 540 J ứng với độ tăng nhiệt độ $30\\text{ K}$ chứ không phải $10\\text{ K}$."
+    }
+  }
+]

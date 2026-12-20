@@ -1,5 +1,11 @@
 export type OptionKey = 'A' | 'B' | 'C' | 'D' | 'E';
-export type IntegerField = { key: string; label: string; type: 'integer'; answer: number };
+export type NumericField =
+  | { key: string; label: string; type: 'integer'; answer: number; unit?: string; tolerance?: undefined }
+  | { key: string; label: string; type: 'number'; answer: number; tolerance?: number; unit?: string };
+export type IntegerField = NumericField;
+export type PublicNumericField =
+  | { key: string; label: string; type: 'integer'; unit?: string }
+  | { key: string; label: string; type: 'number'; tolerance?: number; unit?: string };
 type QuestionBase = {
   id: string;
   sourceNumber: number;
@@ -17,7 +23,7 @@ export type ChoiceQuestion = QuestionBase & {
 export type FormQuestion = QuestionBase & {
   options: [];
   correctKey: null;
-  inputFields: IntegerField[];
+  inputFields: NumericField[];
   optionExplanations?: never;
 };
 export type Question = ChoiceQuestion | FormQuestion;
@@ -25,7 +31,7 @@ export type BankQuestion = (Question & { active: boolean; exclusionReason: strin
   | (Omit<ChoiceQuestion, 'correctKey'> & { active: false; exclusionReason: string; correctKey: null });
 export type PublicQuestion = Omit<QuestionBase, 'explanation'> & {
   options: ChoiceQuestion['options'];
-  inputFields?: Omit<IntegerField, 'answer'>[];
+  inputFields?: PublicNumericField[];
 };
 export type Attempt = { token: string; questions: Question[] };
 export type Result = {

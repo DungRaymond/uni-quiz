@@ -1,0 +1,114 @@
+[
+  {
+    "prompt": "Loại chất vận chuyển glucose nào phụ thuộc insulin và có nhiều ở cơ vân và mô mỡ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "GLUT4."
+      },
+      {
+        "key": "B",
+        "text": "GLUT1."
+      },
+      {
+        "key": "C",
+        "text": "GLUT2."
+      },
+      {
+        "key": "D",
+        "text": "GLUT3."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Insulin gắn thụ thể làm các túi chứa GLUT4 hòa vào màng tế bào cơ vân và mô mỡ, tăng hấp thu glucose. Thiếu insulin hoặc đề kháng insulin làm hấp thu này giảm và gây tăng đường huyết.",
+    "optionExplanations": {
+      "B": "GLUT1 có ở hồng cầu và hàng rào máu não, vận chuyển glucose không phụ thuộc insulin.",
+      "C": "GLUT2 có ở gan và tế bào beta tụy, vận chuyển glucose không phụ thuộc insulin.",
+      "D": "GLUT3 có ở nơ-ron thần kinh, không phụ thuộc insulin."
+    }
+  },
+  {
+    "prompt": "Cơ chế bệnh sinh chính của đái tháo đường típ 1 là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phá hủy tự miễn tế bào beta đảo tụy dẫn đến thiếu insulin tuyệt đối."
+      },
+      {
+        "key": "B",
+        "text": "Đề kháng insulin ở mô đích kèm tiết insulin tương đối giảm."
+      },
+      {
+        "key": "C",
+        "text": "Tăng tiết glucagon do u tế bào alpha."
+      },
+      {
+        "key": "D",
+        "text": "Tăng tiết cortisol do u thượng thận."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Đái tháo đường típ 1 xuất hiện khi hệ miễn dịch phá hủy tế bào beta đảo tụy làm cơ thể gần như không sản xuất insulin, bệnh nhân bắt buộc dùng insulin ngoại sinh. Típ 2 mới có đề kháng insulin là chủ yếu.",
+    "optionExplanations": {
+      "B": "Đề kháng insulin kèm tiết insulin giảm tương đối là cơ chế của đái tháo đường típ 2.",
+      "C": "U tế bào alpha tiết glucagon gây tăng đường huyết thứ phát chứ không phải cơ chế típ 1.",
+      "D": "Tăng cortisol gây đái tháo đường thứ phát (hội chứng Cushing), không phải típ 1."
+    }
+  },
+  {
+    "prompt": "Xét nghiệm $\\text{HbA1c}$ phản ánh nồng độ glucose máu trung bình trong khoảng thời gian nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Khoảng 2–3 tháng trước đó."
+      },
+      {
+        "key": "B",
+        "text": "Vài giờ trước khi lấy máu."
+      },
+      {
+        "key": "C",
+        "text": "Khoảng 1 ngày trước."
+      },
+      {
+        "key": "D",
+        "text": "Khoảng 1 năm trước."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Glucose gắn không enzym vào hemoglobin tỉ lệ với đường huyết, mà hồng cầu sống khoảng 120 ngày. Vì vậy $\\text{HbA1c}$ phản ánh đường huyết trung bình khoảng 2–3 tháng gần nhất.",
+    "optionExplanations": {
+      "B": "Vài giờ là phạm vi của đường huyết mao mạch lúc đói hoặc sau ăn, không phải $\\text{HbA1c}$.",
+      "C": "Một ngày quá ngắn so với vòng đời hồng cầu 120 ngày quyết định chỉ số này.",
+      "D": "Một năm vượt quá vòng đời hồng cầu nên $\\text{HbA1c}$ không phản ánh khoảng thời gian đó."
+    }
+  },
+  {
+    "prompt": "Nhiễm toan ceton trong đái tháo đường (DKA) xảy ra chủ yếu do:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Thiếu insulin làm tăng phân giải mỡ, gan tạo nhiều thể ceton (acid acetoacetic, beta-hydroxybutyric) gây toan chuyển hóa."
+      },
+      {
+        "key": "B",
+        "text": "Thừa insulin gây hạ đường huyết nặng."
+      },
+      {
+        "key": "C",
+        "text": "Giảm tạo thể ceton do tăng hấp thu glucose."
+      },
+      {
+        "key": "D",
+        "text": "Ứ đọng $\\text{CO}_2$ do suy hô hấp."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Thiếu insulin làm mô mỡ tăng phân giải lipid giải phóng acid béo, gan oxy hóa thành thể ceton là các acid tương đối mạnh. Hậu quả là toan chuyển hóa tăng khoảng trống anion kèm mất nước do lợi niệu thẩm thấu.",
+    "optionExplanations": {
+      "B": "Thừa insulin gây hạ đường huyết chứ không gây toan ceton.",
+      "C": "Khi thiếu insulin, glucose không vào được tế bào nên không thể làm giảm tạo ceton.",
+      "D": "Toan hô hấp do ứ $\\text{CO}_2$ khác với toan chuyển hóa do ceton."
+    }
+  }
+]

@@ -46,7 +46,7 @@ test('loads all pages using service credentials without caching', async (t) => {
   });
   const remote = await loadBank();
   assert.deepEqual(remote, bank);
-  assert.deepEqual(offsets, [0, 20, 40, 60, 71]);
+  assert.deepEqual(offsets, [0, 20, 40, 60, 80, 100, 120, 140]);
 });
 test('loads the separate PLDC chat bank by subject and id prefix', async (t) => {
   let requests = 0;

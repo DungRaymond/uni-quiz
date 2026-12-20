@@ -25,7 +25,14 @@ export type PldcChapterId =
   | 'viem-dieu-nhiet-sot'
   | 'chuyen-hoa'
   | 'mau-tao-mau'
-  | 'mien-dich';
+  | 'mien-dich'
+  | 'hvc-nguyen-tu'
+  | 'hvc-lien-ket'
+  | 'hvc-dai-cuong'
+  | 'hvc-nhiet-dong'
+  | 'hvc-dong-hoc-cb'
+  | 'hvc-dung-dich-dien-hoa'
+  | 'hvc-phuc-chat';
 
 export type SubjectInfo = {
   id: SubjectId;
@@ -48,6 +55,7 @@ export const SUBJECTS: SubjectInfo[];
 export const PLDC_CHAPTERS: PldcChapterInfo[];
 export const PLDC_HARD_CHAPTERS: PldcChapterInfo[];
 export const LY_DUOC_HARD_CHAPTERS: PldcChapterInfo[];
+export const HOA_VO_CO_CHAPTERS: PldcChapterInfo[];
 export const MODUL_Y_DUOC_CHAPTERS: PldcChapterInfo[];
 export function isValidSubject(id: unknown): id is SubjectId;
 export function getSubject(id: unknown): SubjectInfo | null;

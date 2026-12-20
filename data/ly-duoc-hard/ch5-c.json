@@ -1,0 +1,282 @@
+[
+  {
+    "prompt": "Trên màn hình điện tâm đồ chuẩn (tốc độ giấy $25\\text{ mm/s}$), nếu khoảng cách giữa hai đỉnh sóng R liên tiếp (khoảng RR) đo được đúng $15\\text{ mm}$ ($3$ ô lớn), nhịp tim của bệnh nhân là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$100$ lần/phút."
+      },
+      {
+        "key": "B",
+        "text": "$60$ lần/phút."
+      },
+      {
+        "key": "C",
+        "text": "$75$ lần/phút."
+      },
+      {
+        "key": "D",
+        "text": "$150$ lần/phút."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Mỗi ô lớn $5\\text{ mm}$ ứng với $5/25 = 0{,}2\\text{ s}$. Ba ô lớn ứng với chu kỳ tim $T = 0{,}6\\text{ s}$, suy ra nhịp tim $HR = 60 / 0{,}6 = 100$ lần/phút (hoặc $300 / 3 = 100$).",
+    "optionExplanations": {
+      "B": "$60$ lần/phút ứng với $5$ ô lớn ($T = 1{,}0\\text{ s}$).",
+      "C": "$75$ lần/phút ứng với $4$ ô lớn ($T = 0{,}8\\text{ s}$).",
+      "D": "$150$ lần/phút ứng với $2$ ô lớn ($T = 0{,}4\\text{ s}$)."
+    }
+  },
+  {
+    "prompt": "Trong định luật Einthoven của điện tâm đồ, nếu tại một thời điểm biên độ chuyển đạo I là $+0{,}4\\text{ mV}$ và chuyển đạo III là $+0{,}7\\text{ mV}$, biên độ chuyển đạo II phải bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$+1{,}1\\text{ mV}$."
+      },
+      {
+        "key": "B",
+        "text": "$+0{,}3\\text{ mV}$."
+      },
+      {
+        "key": "C",
+        "text": "$-1{,}1\\text{ mV}$."
+      },
+      {
+        "key": "D",
+        "text": "$+0{,}55\\text{ mV}$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo quy tắc Einthoven $D_{\\text{II}} = D_{\\text{I}} + D_{\\text{III}} = (+0{,}4) + (+0{,}7) = +1{,}1\\text{ mV}$.",
+    "optionExplanations": {
+      "B": "$+0{,}3\\text{ mV}$ là hiệu $D_{\\text{III}} - D_{\\text{I}}$, sai dấu công thức cộng.",
+      "C": "$-1{,}1\\text{ mV}$ bị đảo ngược dấu điện cực chuẩn.",
+      "D": "$+0{,}55\\text{ mV}$ là giá trị trung bình cộng, không đúng với tam giác Einthoven."
+    }
+  },
+  {
+    "prompt": "Tại sao độ dẫn điện của dung dịch điện giải trong cơ thể (như huyết tương, dịch kẽ) tăng lên khi nhiệt độ tăng nhẹ, khác với dây đồng kim loại?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vì ở nhiệt độ cao hơn, độ nhớt dung môi giảm giúp ion linh động hơn nên độ dẫn tăng; còn trong kim loại, va chạm electron với mạng tinh thể tăng làm điện trở tăng."
+      },
+      {
+        "key": "B",
+        "text": "Vì ở nhiệt độ cao số electron tự do trong kim loại biến mất."
+      },
+      {
+        "key": "C",
+        "text": "Vì nước sôi chuyển thành kim loại lỏng dẫn điện."
+      },
+      {
+        "key": "D",
+        "text": "Vì lực hút giữa ion và điện cực bằng không khi nóng."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Dẫn điện trong dung dịch do ion di chuyển qua môi trường nhớt nên $\\eta$ giảm làm độ dẫn điện $\\sigma$ tăng. Ngược lại trong kim loại, dao động nhiệt ion mạng tinh thể mạnh lên cản trở electron tự do nên điện trở suất tăng.",
+    "optionExplanations": {
+      "B": "Mật độ electron tự do trong đồng hầu như không thay đổi theo nhiệt độ.",
+      "C": "Nước chỉ chuyển sang pha hơi chứ không mang bản chất kim loại lỏng.",
+      "D": "Lực hút tĩnh điện của điện trường vẫn giữ nguyên bản chất khi nhiệt độ tăng."
+    }
+  },
+  {
+    "prompt": "Mạch mô sinh học có điện dung màng $C_m$ và điện trở màng $R_m$ cho hằng số thời gian $\\tau = R_m C_m$. Hằng số thời gian $\\tau$ càng lớn thì tốc độ đáp ứng thay đổi điện thế màng khi có dòng kích thích sẽ:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Càng chậm (mất nhiều thời gian hơn để đạt ngưỡng khử cực)."
+      },
+      {
+        "key": "B",
+        "text": "Càng nhanh tức thời."
+      },
+      {
+        "key": "C",
+        "text": "Không phụ thuộc vào $R_m$ và $C_m$."
+      },
+      {
+        "key": "D",
+        "text": "Tự dao động tần số $50\\text{ Hz}$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Giống mạch RC, điện thế màng tăng theo $V(t) = V_{\\max}(1 - e^{-t/\\tau})$. Giá trị $\\tau = R_m C_m$ lớn nghĩa là tụ điện màng nạp xả chậm hơn, cần thời gian dài hơn để biến thiên điện thế.",
+    "optionExplanations": {
+      "B": "Màng có $\\tau$ nhỏ mới đáp ứng nhanh; $\\tau$ lớn gây trễ quá độ đáng kể.",
+      "C": "Hằng số thời gian được định nghĩa trực tiếp bằng tích $R_m C_m$.",
+      "D": "Mạch RC thụ động chỉ nạp/xả theo hàm mũ chứ không tự tạo dao động xoay chiều $50\\text{ Hz}$."
+    }
+  },
+  {
+    "prompt": "Khi dùng máy sốc điện khử rung tim (defibrillator) cấp cứu rung tâm thất, mục đích vật lý của xung điện năng lượng cao ngắn đi qua ngực là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Khử cực đồng loạt phần lớn các tế bào cơ tim cùng một lúc để nút xoang lấy lại quyền phát nhịp đồng bộ."
+      },
+      {
+        "key": "B",
+        "text": "Làm tăng vĩnh viễn điện trở của tim lên vô cực."
+      },
+      {
+        "key": "C",
+        "text": "Tạo nhịp $10\\,000$ lần/phút trong $1$ giờ liên tục."
+      },
+      {
+        "key": "D",
+        "text": "Làm nóng chảy hoàn toàn lớp mỡ dưới da ngực."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Rung thất là trạng thái các sóng khử cực hỗn loạn không đồng bộ. Xung điện mạnh đưa toàn bộ cơ tim vào thời kỳ trơ đồng nhất cùng lúc, cắt đứt các vòng vào lại để nút xoang bình thường có thể tái lập nhịp tim.",
+    "optionExplanations": {
+      "B": "Sốc điện nhằm tác động lên màng tế bào cơ tim chứ không biến đổi điện trở mô.",
+      "C": "Chỉ cần một xung điện cực ngắn cỡ vài mili giây chứ không phát liên tục $1$ giờ.",
+      "D": "Gel điện cực được bôi cẩn thận chính là để tránh bỏng da chứ không đốt nóng mô mỡ."
+    }
+  },
+  {
+    "prompt": "Một nguồn từ trường xoay chiều mạnh biến thiên rất nhanh quanh vật cấy ghép kim loại dẫn điện trong phòng chụp MRI có thể sinh ra nguy cơ vật lý nào theo định luật cảm ứng điện từ Faraday?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sinh ra dòng điện xoáy (Foucault) gây nóng cục bộ và bỏng mô quanh vật kim loại, đồng thời gây lực kéo nếu là vật sắt từ."
+      },
+      {
+        "key": "B",
+        "text": "Làm phát sinh tia alpha phóng xạ từ kim loại đồng."
+      },
+      {
+        "key": "C",
+        "text": "Làm giảm từ trường Trái Đất về bằng không."
+      },
+      {
+        "key": "D",
+        "text": "Tự động chuyển đổi kim loại sắt thành nhôm."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Từ thông biến thiên mạnh qua mạch kín vật dẫn sinh suất điện động cảm ứng $\\mathcal{E} = -d\\Phi/dt$, tạo dòng điện xoáy tỏa nhiệt Joule gây bỏng; ngoài ra gradient từ trường kéo mạnh các vật sắt từ gây chấn thương.",
+    "optionExplanations": {
+      "B": "Từ trường phi ion hóa hoàn toàn không thể làm thay đổi hạt nhân hay gây phóng xạ.",
+      "C": "Từ trường máy MRI cục bộ không làm biến mất từ trường Trái Đất.",
+      "D": "Các hiện tượng điện từ cổ điển không thể thực hiện phản ứng biến đổi nguyên tố."
+    }
+  },
+  {
+    "prompt": "Điện thế nghỉ của màng nơ-ron điển hình ($-70\\text{ mV}$) gần với thế cân bằng Nernst của ion $\\text{K}^+$ ($-90\\text{ mV}$) hơn là ion $\\text{Na}^+$ ($+60\\text{ mV}$) chủ yếu vì:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ở trạng thái nghỉ, độ thấm của màng đối với $\\text{K}^+$ lớn hơn rất nhiều (vài chục lần) so với $\\text{Na}^+$."
+      },
+      {
+        "key": "B",
+        "text": "Nồng độ $\\text{Na}^+$ ở ngoài tế bào bằng $0$."
+      },
+      {
+        "key": "C",
+        "text": "Ion $\\text{Na}^+$ không mang điện tích dương."
+      },
+      {
+        "key": "D",
+        "text": "Kênh $\\text{K}^+$ bị khóa kín hoàn toàn khi tế bào nghỉ."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo phương trình Goldman–Hodgkin–Katz, điện thế màng là trung bình có trọng số theo độ thấm $P_i$. Do các kênh rò $\\text{K}^+$ mở rộng lúc nghỉ ($P_K \\gg P_{Na}$), điện thế nghỉ nằm sát về phía $E_K$.",
+    "optionExplanations": {
+      "B": "Nồng độ $\\text{Na}^+$ ngoại bào thực chất rất cao (khoảng $140\\text{ mM}$), lớn gấp hơn $10$ lần nội bào.",
+      "C": "Cation $\\text{Na}^+$ luôn mang điện tích $+1$.",
+      "D": "Kênh rò $\\text{K}^+$ mở thường xuyên lúc nghỉ mới là lý do chính kéo điện thế màng xuống gần $-70\\text{ mV}$."
+    }
+  },
+  {
+    "prompt": "Trên biểu đồ điện sinh học, khi đặt hai điện cực lên một sợi thần kinh bị kích thích đúng giữa thân sợi, hai pha ngược dấu của điện thế hoạt động hai pha xuất hiện vì:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sóng khử cực lần lượt đi qua dưới điện cực thứ nhất rồi đi qua dưới điện cực thứ hai nối vào hai đầu vào vi sai của máy đo."
+      },
+      {
+        "key": "B",
+        "text": "Dòng ion chạy ngược lại từ điện cực trở vào pin máy đo."
+      },
+      {
+        "key": "C",
+        "text": "Sợi thần kinh bị cắt đôi ngay khi kích thích."
+      },
+      {
+        "key": "D",
+        "text": "Máy đo bị nhiễu bởi dòng điện $50\\text{ Hz}$ đối xứng."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Khi vùng khử cực (mặt ngoài âm) qua điện cực 1 tạo độ lệch theo một chiều; khi vùng đó phục hồi và tới điện cực 2 thì cực tính giữa hai điện cực đảo ngược tạo đỉnh ngược chiều — đó là điện thế hoạt động hai pha.",
+    "optionExplanations": {
+      "B": "Máy ghi điện sinh học có trở kháng vào cực lớn để không bơm dòng trở lại mô.",
+      "C": "Sợi thần kinh hoàn toàn nguyên vẹn; chỉ khi hỏng một đầu mới thu được điện thế một pha.",
+      "D": "Nhiễu $50\\text{ Hz}$ là sóng hình sin đều đặn từ lưới điện, khác với đáp ứng kích thích hai pha."
+    }
+  },
+  {
+    "prompt": "Khi mắc hai điện trở mô $R_1 = 200\\,\\Omega$ và $R_2 = 200\\,\\Omega$ song song với nhau (như hai con đường dẫn song song của mô mềm), điện trở tương đương của đoạn mạch bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$100\\,\\Omega$."
+      },
+      {
+        "key": "B",
+        "text": "$400\\,\\Omega$."
+      },
+      {
+        "key": "C",
+        "text": "$200\\,\\Omega$."
+      },
+      {
+        "key": "D",
+        "text": "$50\\,\\Omega$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Công thức mạch song song: $\\frac{1}{R_{td}} = \\frac{1}{R_1} + \\frac{1}{R_2} = \\frac{1}{200} + \\frac{1}{200} = \\frac{1}{100} \\Rightarrow R_{td} = 100\\,\\Omega$. Mắc song song luôn giảm điện trở tổng.",
+    "optionExplanations": {
+      "B": "$400\\,\\Omega$ là công thức mắc nối tiếp ($R_1 + R_2$), không phải song song.",
+      "C": "Thêm một nhánh dẫn song song luôn làm dòng dễ đi qua hơn nên không thể giữ nguyên $200\\,\\Omega$.",
+      "D": "$50\\,\\Omega$ chỉ đúng khi mắc $4$ nhánh $200\\,\\Omega$ song song."
+    }
+  },
+  {
+    "prompt": "Vì sao độ dẫn điện của dung dịch $\\text{NaCl } 0{,}9\\%$ thấp hơn độ dẫn điện của dung dịch $\\text{HCl}$ cùng nồng độ mol ($0{,}154\\text{ M}$) ở $25^\\circ\\text{C}$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vì ion $\\text{H}^+$ trong nước có cơ chế truyền proton nhảy cóc (Grotthuss) nên độ linh động ion cao gấp nhiều lần $\\text{Na}^+$."
+      },
+      {
+        "key": "B",
+        "text": "Vì $\\text{NaCl}$ là chất không điện ly."
+      },
+      {
+        "key": "C",
+        "text": "Vì $\\text{HCl}$ tạo ra electron tự do giống dây đồng."
+      },
+      {
+        "key": "D",
+        "text": "Vì $\\text{Na}^+$ có khối lượng nhỏ hơn $\\text{H}^+$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Ngoài sự dịch chuyển vật lý có lớp vỏ hydrat cản trở, ion $\\text{H}^+$ ($\text{H}_3\\text{O}^+$) dẫn điện bằng cách chuyền liên kết hydro liên tiếp qua các phân tử nước (cơ chế Grotthuss), khiến độ dẫn mol cực hạn của $\\text{H}^+$ lớn vượt trội.",
+    "optionExplanations": {
+      "B": "$\text{NaCl}$ là chất điện ly mạnh hoàn toàn trong nước, không phải không điện ly.",
+      "C": "Dung dịch axit dẫn điện bằng ion chứ không giải phóng electron tự do như kim loại.",
+      "D": "Khối lượng của $\\text{Na}^+$ ($23$) lớn gấp $23$ lần $\\text{H}^+$ ($1$), không nhỏ hơn."
+    }
+  }
+]

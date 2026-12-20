@@ -1,0 +1,142 @@
+[
+  {
+    "prompt": "Cường độ âm tại một điểm tăng lên 100 lần. Mức cường độ âm $L = 10\\log(I/I_0)$ tăng thêm bao nhiêu dB?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$20\\text{ dB}$."
+      },
+      {
+        "key": "B",
+        "text": "$10\\text{ dB}$."
+      },
+      {
+        "key": "C",
+        "text": "$100\\text{ dB}$."
+      },
+      {
+        "key": "D",
+        "text": "$2\\text{ dB}$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Độ tăng $\\Delta L = 10\\log(100) = 10 \\times 2 = 20\\text{ dB}$. Thang dB là thang logarit nên nhân cường độ lên 100 lần chỉ cộng thêm 20 dB.",
+    "optionExplanations": {
+      "B": "10 dB ứng với việc cường độ tăng 10 lần, không phải 100 lần.",
+      "C": "100 dB là do nhầm lẫn nhân trực tiếp cường độ với hệ số 1 dB.",
+      "D": "2 dB là kết quả quên nhân với 10 trong định nghĩa mức cường độ âm."
+    }
+  },
+  {
+    "prompt": "Hai nguồn âm giống hệt nhau, mỗi nguồn riêng rẽ tạo mức cường độ âm $60\\text{ dB}$ tại một điểm. Khi cả hai cùng phát (không giao thoa), mức cường độ âm tại điểm đó xấp xỉ:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$63\\text{ dB}$."
+      },
+      {
+        "key": "B",
+        "text": "$120\\text{ dB}$."
+      },
+      {
+        "key": "C",
+        "text": "$60\\text{ dB}$."
+      },
+      {
+        "key": "D",
+        "text": "$90\\text{ dB}$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Cường độ cộng được nên tổng cường độ gấp đôi. $\\Delta L = 10\\log 2 \\approx 3\\text{ dB}$, vậy mức âm tổng khoảng $63\\text{ dB}$ chứ không phải $120\\text{ dB}$.",
+    "optionExplanations": {
+      "B": "120 dB là do cộng thẳng các mức dB, trong khi dB là thang logarit.",
+      "C": "Giữ nguyên 60 dB sai vì cường độ tổng đã tăng gấp đôi.",
+      "D": "90 dB tương ứng cường độ tăng $1\\,000$ lần, vượt xa mức tăng gấp đôi."
+    }
+  },
+  {
+    "prompt": "Khi siêu âm qua da, kỹ thuật viên bôi gel lên đầu dò chủ yếu vì:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Loại bỏ lớp không khí, giảm phản xạ do chênh lệch âm trở giữa đầu dò và da."
+      },
+      {
+        "key": "B",
+        "text": "Làm tăng tần số của sóng siêu âm."
+      },
+      {
+        "key": "C",
+        "text": "Làm sóng siêu âm đổi thành sóng điện từ."
+      },
+      {
+        "key": "D",
+        "text": "Làm da hấp thụ toàn bộ sóng để tránh nhiễu."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Âm trở $Z = \\rho v$ của không khí nhỏ hơn mô mềm hàng nghìn lần nên nếu có khe khí hầu hết sóng bị phản xạ. Gel có âm trở gần mô mềm, giúp sóng truyền vào cơ thể.",
+    "optionExplanations": {
+      "B": "Gel không làm thay đổi tần số, tần số do tinh thể áp điện của đầu dò quyết định.",
+      "C": "Siêu âm là sóng cơ học nên không thể chuyển thành sóng điện từ khi qua gel.",
+      "D": "Nếu da hấp thụ hết sóng thì sẽ không thu được echo để tạo hình."
+    }
+  },
+  {
+    "prompt": "Trong siêu âm Doppler, độ dịch tần số $\\Delta f = 2f_0 v\\cos\\theta/c$. Nếu góc giữa chùm siêu âm và hướng dòng máu tăng từ $0^\\circ$ lên $60^\\circ$ (các đại lượng khác giữ nguyên), $\\Delta f$ thay đổi thế nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Giảm còn một nửa."
+      },
+      {
+        "key": "B",
+        "text": "Tăng gấp đôi."
+      },
+      {
+        "key": "C",
+        "text": "Không đổi."
+      },
+      {
+        "key": "D",
+        "text": "Giảm còn $1/4$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "$\\Delta f \\propto \\cos\\theta$. Với $\\cos 0^\\circ = 1$ và $\\cos 60^\\circ = 0{,}5$ nên độ dịch tần giảm còn một nửa, vì vậy cần chỉnh góc nhỏ hơn $60^\\circ$ khi đo vận tốc máu.",
+    "optionExplanations": {
+      "B": "Tăng gấp đôi sẽ cần $\\cos\\theta$ tăng, nhưng $\\cos$ giảm khi góc tăng từ $0^\\circ$ đến $90^\\circ$.",
+      "C": "$\\Delta f$ phụ thuộc vào $\\cos\\theta$ nên đổi góc chắc chắn làm thay đổi giá trị.",
+      "D": "Giảm còn 1/4 sẽ cần $\\cos\\theta = 0{,}25$, ứng với góc khoảng $75{,}5^\\circ$ chứ không phải $60^\\circ$."
+    }
+  },
+  {
+    "prompt": "Siêu âm tần số $f = 2\\text{ MHz}$ truyền trong mô mềm với tốc độ $v = 1\\,500\\text{ m/s}$. Bước sóng $\\lambda = v/f$ bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$0{,}75\\text{ mm}$."
+      },
+      {
+        "key": "B",
+        "text": "$7{,}5\\text{ mm}$."
+      },
+      {
+        "key": "C",
+        "text": "$0{,}075\\text{ mm}$."
+      },
+      {
+        "key": "D",
+        "text": "$750\\text{ mm}$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "$\\lambda = v/f = 1\\,500/(2\\times10^6) = 7{,}5\\times10^{-4}\\text{ m} = 0{,}75\\text{ mm}$. Bước sóng nhỏ cho phép phân giải các cấu trúc cỡ milimet.",
+    "optionExplanations": {
+      "B": "7,5 mm tương ứng tần số $0{,}2\\text{ MHz}$, thấp hơn 10 lần.",
+      "C": "0,075 mm tương ứng tần số $20\\text{ MHz}$, cao hơn 10 lần.",
+      "D": "750 mm là do quên đổi MHz sang Hz một cách hợp lý."
+    }
+  }
+]

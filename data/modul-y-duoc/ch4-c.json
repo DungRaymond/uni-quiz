@@ -1,0 +1,310 @@
+[
+  {
+    "prompt": "Điều kiện chuẩn để đo chính xác chuyển hóa cơ bản (BMR) của một người là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nghỉ ngơi hoàn toàn (tỉnh táo), nhịn ăn sau $12\\text{--}14$ giờ, nhiệt độ phòng dễ chịu ($22\\text{--}25^\\circ\\text{C}$) và không căng thẳng tâm lý."
+      },
+      {
+        "key": "B",
+        "text": "Ngay sau khi chạy bộ cường độ cao $30$ phút và uống cà phê đặc."
+      },
+      {
+        "key": "C",
+        "text": "Ngay sau bữa ăn giàu đạm và chất béo dưới trời $40^\\circ\\text{C}$."
+      },
+      {
+        "key": "D",
+        "text": "Trong trạng thái sốt cao $40^\\circ\\text{C}$ do nhiễm khuẩn cấp."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Chuyển hóa cơ bản là năng lượng tối thiểu duy trì các chức năng sống thiết yếu (tuần hoàn, hô hấp, bơm ion, thân nhiệt). Để loại trừ năng lượng vận cơ, tác dụng nhiệt của thức ăn (SDA) và điều nhiệt, phải đo ở trạng thái nghỉ, đói và nhiệt trung tính.",
+    "optionExplanations": {
+      "B": "Vận cơ và caffeine kích thích giao cảm làm năng lượng tiêu hao tăng vọt vượt xa chuyển hóa cơ bản.",
+      "C": "Tác dụng động lực đặc hiệu của thức ăn (đặc biệt protein) làm tăng tiêu thụ năng lượng sau ăn.",
+      "D": "Sốt làm tăng chuyển hóa khoảng $13\\%$ cho mỗi $1^\\circ\\text{C}$, không phản ánh mức nền bình thường."
+    }
+  },
+  {
+    "prompt": "Bệnh nhân cường giáp (bệnh Basedow) có nồng độ hormon $\\text{T}_3, \\text{T}_4$ tăng cao thường biểu hiện đặc điểm chuyển hóa năng lượng nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tăng chuyển hóa cơ bản rõ rệt, người gầy sút dù ăn nhiều, sợ nóng và hay vã mồ hôi."
+      },
+      {
+        "key": "B",
+        "text": "Giảm mạnh chuyển hóa cơ bản, tăng cân nhanh và sợ lạnh."
+      },
+      {
+        "key": "C",
+        "text": "Hoàn toàn không thay đổi mức tiêu thụ oxy tế bào."
+      },
+      {
+        "key": "D",
+        "text": "Thân nhiệt nền luôn tụt xuống dưới $35^\\circ\\text{C}$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Hormon tuyến giáp $\\text{T}_3, \\text{T}_4$ kích thích tổng hợp bơm $\\text{Na}^+/\\text{K}^+$-ATPase và chuỗi hô hấp ty thể, làm tăng tiêu thụ oxy và sinh nhiệt; do đó bệnh nhân cường giáp tăng BMR, gầy nhanh và kém chịu nóng.",
+    "optionExplanations": {
+      "B": "Giảm chuyển hóa cơ bản, tăng cân và sợ lạnh là biểu hiện điển hình của SUY giáp, ngược với cường giáp.",
+      "C": "Hormon giáp là yếu tố nội tiết mạnh nhất điều chỉnh mức tiêu thụ oxy của đa số mô.",
+      "D": "Cường giáp làm tăng sinh nhiệt nên thân nhiệt thường ở mức cao nhẹ chứ không hạ thân nhiệt."
+    }
+  },
+  {
+    "prompt": "Tác dụng của insulin lên chuyển hóa ở ba mô đích chính (gan, cơ vân, mô mỡ) được mô tả đúng nhất là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Thúc đẩy đồng hóa và hạ đường huyết: tăng thu nhận glucose (GLUT4 ở cơ, mỡ), tăng tổng hợp glycogen, lipid và protein."
+      },
+      {
+        "key": "B",
+        "text": "Tăng phân giải glycogen, tăng tân tạo đường và tăng phân giải mỡ."
+      },
+      {
+        "key": "C",
+        "text": "Ức chế hoàn toàn sự tổng hợp protein ở cơ vân."
+      },
+      {
+        "key": "D",
+        "text": "Chỉ có tác dụng làm co mạch não mà không ảnh hưởng chuyển hóa."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Insulin là hormon đồng hóa duy nhất làm hạ đường huyết trực tiếp: mở đường cho glucose vào cơ/mỡ qua GLUT4, hoạt hóa glycogen synthase dự trữ đường, kích thích tạo lipid ở mô mỡ và ức chế phân giải mỡ.",
+    "optionExplanations": {
+      "B": "Tăng phân giải glycogen, tân tạo đường và phân giải mỡ là tác dụng của nhóm hormon đối kháng (glucagon, adrenaline, cortisol).",
+      "C": "Insulin kích thích hấp thu acid amin và tổng hợp protein cơ chứ không ức chế.",
+      "D": "Tác dụng chủ yếu của insulin là chuyển hóa năng lượng ở gan, cơ và mô mỡ."
+    }
+  },
+  {
+    "prompt": "Vì sao bệnh nhân đái tháo đường có triệu chứng \"tiểu nhiều\" (đa niệu) dẫn đến \"uống nhiều\" (đa ẩm)?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Khi đường huyết vượt ngưỡng tái hấp thu thận ($\\sim 180\\text{ mg/dL}$ hay $10\\text{ mmol/L}$), glucose thoát ra nước tiểu gây lợi niệu thẩm thấu kéo theo nước."
+      },
+      {
+        "key": "B",
+        "text": "Insulin dư thừa phá hủy hoàn toàn ống lượn gần của thận."
+      },
+      {
+        "key": "C",
+        "text": "Hormon ADH bị ức chế bởi hàm lượng protein trong máu."
+      },
+      {
+        "key": "D",
+        "text": "Cơ thể tự động không còn cảm giác khát khi thiếu nước."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Khả năng tái hấp thu glucose tối đa ở ống thận ($T_m$) có giới hạn. Khi glucose huyết vượt ngưỡng thận, lượng đường dư nằm lại trong dịch lọc giữ nước bằng áp suất thẩm thấu (lợi niệu thẩm thấu), gây mất nước kích thích trung tâm khát.",
+    "optionExplanations": {
+      "B": "Ở đái tháo đường, vấn đề là thiếu hoặc đề kháng insulin chứ không phải dư insulin phá hủy ống thận.",
+      "C": "Lợi niệu trong đái tháo đường không kiểm soát chủ yếu do áp suất thẩm thấu của glucose niệu, không do mất ADH nguyên phát.",
+      "D": "Mất nước làm tăng áp suất thẩm thấu máu, KÍCH THÍCH mạnh trung tâm khát chứ không làm mất cảm giác khát."
+    }
+  },
+  {
+    "prompt": "Mặc dù đường huyết ở bệnh nhân đái tháo đường típ 1 chưa điều trị tăng rất cao, bệnh nhân vẫn \"ăn nhiều\" nhưng lại \"gầy sút cân nhanh\" chủ yếu vì:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Thiếu insulin làm glucose không vào được tế bào cơ và mô mỡ (tế bào \"đói\" năng lượng giữa biển đường), buộc cơ thể phân giải mỡ và protein để tạo năng lượng."
+      },
+      {
+        "key": "B",
+        "text": "Toàn bộ lượng thức ăn ăn vào không thể hấp thu qua ruột non."
+      },
+      {
+        "key": "C",
+        "text": "Insulin dư thừa biến glucose thành nước tiểu ngay trong dạ dày."
+      },
+      {
+        "key": "D",
+        "text": "Cơ thể bị ngừng hoạt động của mọi enzym tiêu hóa."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Không có insulin, cơ vân và mô mỡ thiếu năng lượng dù glucose trong máu rất cao; vùng dưới đồi nhận tín hiệu đói gây ăn nhiều, đồng thời tăng dị hóa lipid và protein gây sụt cân nhanh và tạo thể ceton.",
+    "optionExplanations": {
+      "B": "Hấp thu glucose tại ruột non (qua SGLT1) vẫn hoạt động bình thường và không phụ thuộc insulin.",
+      "C": "Thức ăn không chuyển trực tiếp thành nước tiểu trong dạ dày.",
+      "D": "Các enzym tiêu hóa ngoại tiết của tụy và ruột vẫn hoạt động bình thường trong đái tháo đường típ 1."
+    }
+  },
+  {
+    "prompt": "Hôn mê tăng áp lực thẩm thấu (HHS) thường gặp ở bệnh nhân đái tháo đường típ 2 lớn tuổi khác với nhiễm toan ceton (DKA) ở điểm nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đường huyết và áp lực thẩm thấu máu tăng rất cao kèm mất nước nặng, nhưng ít hoặc không có nhiễm toan ceton do vẫn còn lượng insulin nội sinh tối thiểu ức chế phân giải mỡ."
+      },
+      {
+        "key": "B",
+        "text": "HHS luôn có pH máu dưới $6{,}8$ do nồng độ thể ceton cực cao."
+      },
+      {
+        "key": "C",
+        "text": "HHS chỉ xảy ra khi đường huyết dưới $3\\text{ mmol/L}$."
+      },
+      {
+        "key": "D",
+        "text": "HHS không cần bù dịch tĩnh mạch khi cấp cứu."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Ở típ 2, lượng insulin còn lại tuy không đủ kiểm soát đường huyết nhưng đủ để kìm hãm sự phân giải mỡ ồ ạt sinh thể ceton. Vì vậy bệnh nhân mất nước thẩm thấu cực nặng và tăng áp lực thẩm thấu máu cao mà ít toan ceton.",
+    "optionExplanations": {
+      "B": "Nhiễm toan ceton nặng là đặc trưng của DKA (thường gặp ở típ 1), không phải HHS.",
+      "C": "Cả HHS và DKA đều là biến chứng tăng đường huyết cấp tính (HHS thường $> 33\\text{ mmol/L}$).",
+      "D": "Bù dịch tĩnh mạch mạnh và kịp thời là trụ cột hàng đầu trong cấp cứu HHS."
+    }
+  },
+  {
+    "prompt": "Chức năng của nhóm hormon \"đối kháng insulin\" (glucagon, adrenaline, cortisol, GH) khi cơ thể nhịn đói kéo dài hoặc bị stress cấp tính là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Huy động năng lượng dự trữ (phân giải glycogen, tân tạo đường, phân giải mỡ) để duy trì đường huyết ổn định nuôi não."
+      },
+      {
+        "key": "B",
+        "text": "Hạ đường huyết xuống dưới $2\\text{ mmol/L}$ để bảo vệ gan."
+      },
+      {
+        "key": "C",
+        "text": "Tích trữ toàn bộ glucose thành glycogen không cho sử dụng."
+      },
+      {
+        "key": "D",
+        "text": "Chặn hoàn toàn sự giải phóng acid béo tự do từ mô mỡ."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Não bộ phụ thuộc chặt chẽ vào nguồn glucose liên tục từ máu. Khi đường huyết giảm lúc đói hoặc nhu cầu tăng khi stress, glucagon và các hormon đối kháng bảo đảm duy trì đường huyết bằng ly giải glycogen và tân tạo glucose.",
+    "optionExplanations": {
+      "B": "Hạ đường huyết nặng dưới $2\\text{ mmol/L}$ gây co giật, hôn mê và tử vong tế bào não.",
+      "C": "Tích trữ glycogen là nhiệm vụ của insulin khi dư đường sau bữa ăn, ngược với hormon đối kháng.",
+      "D": "Nhóm hormon đối kháng kích thích phân giải lipid cung cấp acid béo cho cơ và tim khi đói."
+    }
+  },
+  {
+    "prompt": "Theo tiêu chuẩn chẩn đoán đái tháo đường hiện hành (ADA/Bộ Y tế), ngưỡng glucose huyết tương lúc đói (nhịn ăn ít nhất $8$ giờ) từ mức nào trở lên gợi ý chẩn đoán xác định?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\ge 7{,}0\\text{ mmol/L}$ (tương đương $\\ge 126\\text{ mg/dL}$)."
+      },
+      {
+        "key": "B",
+        "text": "$\\ge 5{,}6\\text{ mmol/L}$ ($100\\text{ mg/dL}$)."
+      },
+      {
+        "key": "C",
+        "text": "$\\ge 4{,}0\\text{ mmol/L}$ ($72\\text{ mg/dL}$)."
+      },
+      {
+        "key": "D",
+        "text": "$\\ge 15{,}0\\text{ mmol/L}$ ($270\\text{ mg/dL}$)."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Tiêu chuẩn chẩn đoán đái tháo đường (lặp lại xét nghiệm nếu không có triệu chứng điển hình): đường huyết đói $\\ge 7{,}0\\text{ mmol/L}$ ($126\\text{ mg/dL}$), hoặc sau $2$ giờ nghiệm pháp dung nạp glucose $\\ge 11{,}1\\text{ mmol/L}$, hoặc $\\text{HbA1c} \\ge 6{,}5\\%$.",
+    "optionExplanations": {
+      "B": "Ngưỡng $5{,}6\\text{--}6{,}9\\text{ mmol/L}$ là rối loạn đường huyết đói (tiền đái tháo đường), chưa đủ chẩn đoán xác định.",
+      "C": "$4{,}0\\text{ mmol/L}$ là mức đường huyết đói hoàn toàn bình thường ở người khỏe mạnh.",
+      "D": "Mốc $15{,}0\\text{ mmol/L}$ đã cao vượt xa ngưỡng chẩn đoán $7{,}0\\text{ mmol/L}$."
+    }
+  },
+  {
+    "prompt": "Trong chuyển hóa tế bào, con đường đường phân yếm khí (glycolysis không có oxy) chỉ tạo ra lãi ròng bao nhiêu phân tử ATP cho mỗi phân tử glucose và sinh ra sản phẩm cuối nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Lãi ròng $2$ phân tử ATP và $2$ phân tử acid lactic (lactat)."
+      },
+      {
+        "key": "B",
+        "text": "Lãi ròng $38$ phân tử ATP và chỉ có nước."
+      },
+      {
+        "key": "C",
+        "text": "Lãi ròng $0$ ATP và giải phóng khí nitơ."
+      },
+      {
+        "key": "D",
+        "text": "Lãi ròng $100$ phân tử ATP và glucose mới."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Khi thiếu oxy (như co cơ tối đa hay sốc tuần hoàn), pyruvate bị khử thành lactat để tái tạo $\\text{NAD}^+$, duy trì đường phân với hiệu suất thấp chỉ $2$ ATP/glucose (so với $\\sim 30\\text{--}32$ ATP khi oxy hóa hiếu khí hoàn toàn).",
+    "optionExplanations": {
+      "B": "Sản lượng $\\sim 30\\text{--}38$ ATP chỉ đạt được qua hô hấp hiếu khí có oxy trong ty thể.",
+      "C": "Con đường đường phân vẫn tạo lãi ròng $2$ ATP cho tế bào duy trì sự sống ngắn hạn.",
+      "D": "Mức $100$ ATP vượt xa năng lượng hóa học giải phóng khi oxy hóa hoàn toàn $1\\text{ mol}$ glucose."
+    }
+  },
+  {
+    "prompt": "Vì sao nồng độ $\\text{HbA1c}$ có thể cho kết quả KHÔNG chính xác (giả thấp) ở bệnh nhân bị thiếu máu tan máu nặng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vì đời sống hồng cầu bị rút ngắn nhiều so với mức bình thường $120$ ngày nên thời gian hemoglobin tiếp xúc với glucose máu ít hơn."
+      },
+      {
+        "key": "B",
+        "text": "Vì glucose không còn hòa tan được trong huyết tương."
+      },
+      {
+        "key": "C",
+        "text": "Vì hồng cầu mới không chứa hemoglobin."
+      },
+      {
+        "key": "D",
+        "text": "Vì xét nghiệm $\\text{HbA1c}$ chỉ đo nồng độ cholesterol."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Mức glycat hóa hemoglobin tỉ lệ với cả nồng độ glucose lẫn thời gian tiếp xúc (tuổi thọ hồng cầu). Khi hồng cầu vỡ sớm, $\\text{HbA1c}$ giảm giả tạo dù đường huyết thực tế vẫn cao.",
+    "optionExplanations": {
+      "B": "Glucose vẫn tan hoàn toàn trong huyết tương ở người bị tan máu.",
+      "C": "Hồng cầu trưởng thành chứa đầy hemoglobin để vận chuyển oxy; chính thời gian sống ngắn làm giảm $\\text{HbA1c}$.",
+      "D": "$\\text{HbA1c}$ đo phần trăm hemoglobin bị gắn đường, hoàn toàn không liên quan cholesterol."
+    }
+  },
+  {
+    "prompt": "Biểu hiện tăng thông khí sâu và nhanh (kiểu thở Kussmaul) kèm hơi thở có mùi trái cây chín (aceton) ở bệnh nhân đái tháo đường gợi ý biến chứng cấp nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nhiễm toan ceton đái tháo đường (DKA)."
+      },
+      {
+        "key": "B",
+        "text": "Cơn hạ đường huyết do quá liều insulin."
+      },
+      {
+        "key": "C",
+        "text": "Cơn hen phế quản đơn thuần."
+      },
+      {
+        "key": "D",
+        "text": "Thiếu máu thiếu sắt mạn tính."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Cơ thể cố gắng thải bớt acid bay hơi ($\\text{CO}_2$) qua phổi để bù trừ tình trạng toan chuyển hóa do tích tụ thể ceton, tạo kiểu thở Kussmaul nhanh sâu, kèm aceton bay hơi qua phổi tạo mùi đặc trưng.",
+    "optionExplanations": {
+      "B": "Hạ đường huyết biểu hiện run tay, vã mồ hôi, đói cồn cào, lú lẫn chứ không gây thở Kussmaul mùi aceton.",
+      "C": "Hen phế quản gây khó thở khò khè thì thở ra do co thắt phế quản, không có mùi aceton.",
+      "D": "Thiếu máu thiếu sắt gây mệt mỏi, da xanh xao, không gây toan ceton."
+    }
+  }
+]

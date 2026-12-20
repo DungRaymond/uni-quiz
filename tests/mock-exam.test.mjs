@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { MOCK_EXAM_DURATIONS, finishTime, formatTime, remainingSeconds } from '../lib/quiz-time.mjs';
 import { gradeMockAttempt } from '../lib/mock-exam.mjs';
+import { formatFieldAnswer, matchFieldAnswer, normalizeNumericText, validInputFields } from '../lib/question-fields.mjs';
 
 test('supports 20-minute and 30-minute mock exam timers', () => {
   assert.deepEqual(MOCK_EXAM_DURATIONS, [20, 30]);
@@ -93,4 +94,38 @@ test('gradeMockAttempt grades choice and integer-form questions accurately', () 
   assert.equal(result.review[2].isSkipped, true);
   assert.equal(result.review[3].isCorrect, true);
   assert.equal(result.review[4].isSkipped, true);
+});
+
+test('supports decimal numeric fields with comma/dot separators, units, and tolerance', () => {
+  const fields = [
+    { key: 'ph', label: 'pH dung dịch', type: 'number', answer: 4.76, tolerance: 0.02 },
+    { key: 'dh', label: '$\\Delta H^\\circ$', type: 'number', answer: -285.8, tolerance: 0.2, unit: 'kJ/mol' },
+    { key: 'n', label: '$n$', type: 'integer', answer: 3 },
+  ];
+  assert.equal(validInputFields(fields), true);
+  assert.equal(normalizeNumericText(' −285,8 '), '-285,8');
+
+  assert.equal(matchFieldAnswer(fields[0], '4,76'), true);
+  assert.equal(matchFieldAnswer(fields[0], '4.74'), true);
+  assert.equal(matchFieldAnswer(fields[0], '4.79'), false);
+  assert.equal(matchFieldAnswer(fields[1], '-285,9'), true);
+  assert.equal(matchFieldAnswer(fields[1], '−285.7'), true);
+  assert.equal(matchFieldAnswer(fields[2], '3'), true);
+  assert.equal(matchFieldAnswer(fields[2], '3.0'), false);
+  assert.equal(formatFieldAnswer(fields[1]), '-285,8 kJ/mol');
+
+  const questions = [
+    {
+      id: 'hoa-dec-1',
+      sourceNumber: 999,
+      prompt: 'Tính pH và $\\Delta H^\\circ$',
+      options: [],
+      correctKey: null,
+      inputFields: fields,
+      explanation: 'Giải thích',
+    },
+  ];
+  assert.equal(gradeMockAttempt(questions, {}, { 'hoa-dec-1': { ph: '4,75', dh: '-285,9', n: '3' } }).correct, 1);
+  assert.equal(gradeMockAttempt(questions, {}, { 'hoa-dec-1': { ph: '4,75', dh: '-285,9', n: '4' } }).wrong, 1);
+  assert.equal(gradeMockAttempt(questions, {}, { 'hoa-dec-1': { ph: '', dh: '', n: '' } }).skipped, 1);
 });

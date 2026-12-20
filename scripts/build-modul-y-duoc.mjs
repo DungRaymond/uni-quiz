@@ -18,6 +18,18 @@ const SHARD_CHAPTERS = [
   { file: 'ch4.json', chapterId: 'chuyen-hoa', expectedCount: 50 },
   { file: 'ch5.json', chapterId: 'mau-tao-mau', expectedCount: 60 },
   { file: 'ch6.json', chapterId: 'mien-dich', expectedCount: 70 },
+  { file: 'ch1-b.json', chapterId: 'dai-cuong-benh-sinh', expectedCount: 4 },
+  { file: 'ch2-b.json', chapterId: 'dich-te-bao-dien-the', expectedCount: 4 },
+  { file: 'ch3-b.json', chapterId: 'viem-dieu-nhiet-sot', expectedCount: 4 },
+  { file: 'ch4-b.json', chapterId: 'chuyen-hoa', expectedCount: 4 },
+  { file: 'ch5-b.json', chapterId: 'mau-tao-mau', expectedCount: 4 },
+  { file: 'ch6-b.json', chapterId: 'mien-dich', expectedCount: 4 },
+  { file: 'ch1-c.json', chapterId: 'dai-cuong-benh-sinh', expectedCount: 16 },
+  { file: 'ch2-c.json', chapterId: 'dich-te-bao-dien-the', expectedCount: 11 },
+  { file: 'ch3-c.json', chapterId: 'viem-dieu-nhiet-sot', expectedCount: 11 },
+  { file: 'ch4-c.json', chapterId: 'chuyen-hoa', expectedCount: 11 },
+  { file: 'ch5-c.json', chapterId: 'mau-tao-mau', expectedCount: 11 },
+  { file: 'ch6-c.json', chapterId: 'mien-dich', expectedCount: 16 },
 ];
 
 const FILLER_RE =
@@ -184,8 +196,8 @@ export async function buildModulYDuocBank() {
     return fullRecord;
   });
 
-  if (bank.length !== 320) {
-    throw new Error(`Ngân hàng Module Y Dược phải có đúng 320 câu (hiện có ${bank.length}).`);
+  if (bank.length !== 420) {
+    throw new Error(`Ngân hàng Module Y Dược phải có đúng 420 câu (hiện có ${bank.length}).`);
   }
 
   return validateBank(bank);

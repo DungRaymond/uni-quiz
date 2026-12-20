@@ -1,6 +1,8 @@
 import Link from 'next/link';
 import { SUBJECT_GROUPS, type PldcChapterInfo, type SubjectId, type SubjectInfo } from '../lib/subjects.mjs';
 
+export type QuestionMode = 'all' | 'choice' | 'form';
+
 type Props = {
   subjects: SubjectInfo[];
   selectedSubject: SubjectId;
@@ -11,6 +13,9 @@ type Props = {
   selectedChapter?: string;
   onSelectChapter?: (chapterId: string) => void;
   chapterCounts?: Record<string, number>;
+  questionMode?: QuestionMode;
+  onSelectQuestionMode?: (mode: QuestionMode) => void;
+  modeCounts?: { all: number; choice: number; form: number };
   mockExam: boolean;
   onToggleMockExam: () => void;
   examDuration: 20 | 30;
@@ -31,6 +36,9 @@ export default function Home({
   selectedChapter = 'all',
   onSelectChapter,
   chapterCounts = {},
+  questionMode = 'all',
+  onSelectQuestionMode,
+  modeCounts,
   mockExam,
   onToggleMockExam,
   examDuration,
@@ -42,11 +50,15 @@ export default function Home({
 }: Props) {
   const totalBankSize = counts[selectedSubject] ?? 0;
   const hasChapters = chapters.length > 0;
-  const activePoolSize = hasChapters && selectedChapter !== 'all'
+  const hasFormFilter = Boolean(modeCounts && modeCounts.form > 0 && onSelectQuestionMode);
+  const chapterPoolSize = hasChapters && selectedChapter !== 'all'
     ? (chapterCounts[selectedChapter] ?? 0)
     : totalBankSize;
+  const activePoolSize = hasFormFilter && modeCounts
+    ? modeCounts[questionMode]
+    : chapterPoolSize;
   const drawSize = Math.min(40, activePoolSize);
-  const canStart = hasChapters ? activePoolSize > 0 : activePoolSize >= 40;
+  const canStart = (hasChapters || hasFormFilter) ? activePoolSize > 0 : activePoolSize >= 40;
 
   return <section className="home-simple" aria-labelledby="home-title">
     <h1 id="home-title">Chọn môn luyện tập</h1>
@@ -101,6 +113,27 @@ export default function Home({
             title={chapter.name}
           >
             {chapter.shortName} ({count})
+          </button>;
+        })}
+      </div>
+    )}
+    {hasFormFilter && modeCounts && onSelectQuestionMode && (
+      <div className="chapter-picker mode-picker" role="radiogroup" aria-label="Dạng câu hỏi">
+        {([
+          ['all', `Tất cả dạng câu (${modeCounts.all})`],
+          ['choice', `Trắc nghiệm A–D (${modeCounts.choice})`],
+          ['form', `Tự luận điền kết quả (${modeCounts.form})`],
+        ] as const).map(([modeKey, label]) => {
+          const active = questionMode === modeKey;
+          return <button
+            key={modeKey}
+            type="button"
+            role="radio"
+            aria-checked={active}
+            className={`chapter-pill${active ? ' active' : ''}`}
+            onClick={() => onSelectQuestionMode(modeKey)}
+          >
+            {label}
           </button>;
         })}
       </div>

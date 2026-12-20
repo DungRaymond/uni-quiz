@@ -1,0 +1,450 @@
+[
+  {
+    "prompt": "Một người bị tuyên bố \"hạn chế năng lực hành vi dân sự\" do nghiện ma túy phá tán tài sản gia đình thì giao dịch tài sản của họ (trừ nhu cầu sinh hoạt hằng ngày) chịu cơ chế nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phải có sự đồng ý của người đại diện theo pháp luật."
+      },
+      {
+        "key": "B",
+        "text": "Họ hoàn toàn mất năng lực pháp luật dân sự và không được thừa kế tài sản."
+      },
+      {
+        "key": "C",
+        "text": "Họ bị cấm vĩnh viễn mua cả một ổ bánh mì ăn sáng."
+      },
+      {
+        "key": "D",
+        "text": "Họ vẫn tự do ký bán căn nhà duy nhất của gia đình mà không ai được cản."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Điều 24 Bộ luật Dân sự năm 2015 quy định giao dịch liên quan đến tài sản của người bị hạn chế năng lực hành vi phải có sự đồng ý của người đại diện, trừ giao dịch phục vụ nhu cầu sinh hoạt hằng ngày.",
+    "optionExplanations": {
+      "B": "Hạn chế năng lực hành vi không làm mất năng lực pháp luật dân sự hay quyền thừa kế.",
+      "C": "Luật vẫn cho phép tự thực hiện giao dịch phục vụ nhu cầu sinh hoạt hằng ngày thiết yếu.",
+      "D": "Mục đích chính của quy định này là ngăn ngừa việc tự ý phá tán tài sản quan trọng của gia đình."
+    }
+  },
+  {
+    "prompt": "So sánh trường hợp \"chết tự nhiên do tuổi già\" và \"bị sát hại có chủ đích\" khi làm chấm dứt quan hệ hôn nhân và mở thừa kế: yếu tố nào thuộc sự biến, yếu tố nào là hành vi?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chết tự nhiên do tuổi già là sự biến tuyệt đối; hành vi sát hại là hành vi trái pháp luật (tuy nhiên hậu quả cái chết mở thừa kế vẫn là hệ quả pháp lý)."
+      },
+      {
+        "key": "B",
+        "text": "Cả hai đều là sự biến tuyệt đối giống hệt nhau về bản chất."
+      },
+      {
+        "key": "C",
+        "text": "Chết do tuổi già là hành vi cố ý của chính người đã khuất."
+      },
+      {
+        "key": "D",
+        "text": "Cả hai sự kiện đều không bao giờ làm phát sinh quan hệ pháp luật thừa kế."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Cần phân biệt kỹ nguồn gốc phát sinh sự kiện: tự nhiên ngoài ý chí con người là sự biến, còn tác động có ý thức của con người là hành vi pháp lý.",
+    "optionExplanations": {
+      "B": "Sát hại xuất phát trực tiếp từ hành vi chủ ý của hung thủ chứ không phải hiện tượng tự nhiên thuần túy.",
+      "C": "Lão hóa tự nhiên dẫn tới tử vong nằm ngoài ý muốn chủ quan của con người.",
+      "D": "Theo Bộ luật Dân sự, thời điểm người đó chết (dù tự nhiên hay bị hại) đều mở thừa kế tài sản."
+    }
+  },
+  {
+    "prompt": "Pháp nhân \"chi nhánh\" của một công ty cổ phần có được coi là một pháp nhân độc lập riêng biệt với công ty mẹ không?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Không, chi nhánh là đơn vị phụ thuộc của pháp nhân, không có tư cách pháp nhân độc lập và nhân danh công ty mẹ theo ủy quyền."
+      },
+      {
+        "key": "B",
+        "text": "Có, vì chi nhánh có tên bảng hiệu treo trước cửa khác với trụ sở chính."
+      },
+      {
+        "key": "C",
+        "text": "Có, nếu chi nhánh đặt trụ sở ở một tỉnh khác với công ty mẹ."
+      },
+      {
+        "key": "D",
+        "text": "Không, vì chi nhánh chỉ là một hợp đồng mua bán hàng hóa tạm thời."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Điều 84 Bộ luật Dân sự năm 2015 xác định chi nhánh và văn phòng đại diện là đơn vị phụ thuộc, không có tư cách pháp nhân độc lập; mọi nghĩa vụ phát sinh từ hoạt động chi nhánh thuộc trách nhiệm của pháp nhân công ty.",
+    "optionExplanations": {
+      "B": "Có biển hiệu riêng chỉ là nhận diện địa điểm giao dịch chứ không tạo tài sản độc lập của pháp nhân mới.",
+      "C": "Vị trí địa lý khác tỉnh không làm biến đơn vị phụ thuộc thành pháp nhân độc lập.",
+      "D": "Chi nhánh là cơ cấu tổ chức lâu dài đăng ký hợp pháp chứ không phải hợp đồng mua bán tạm thời."
+    }
+  },
+  {
+    "prompt": "Một người đã thành niên hoàn toàn minh mẫn nhưng do bị tai nạn chấn thương gặp khó khăn trong giao tiếp, nhận thức nên không tự làm chủ hoàn toàn hành vi (chưa đến mức mất năng lực). Bộ luật Dân sự xếp họ vào diện nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Người có khó khăn trong nhận thức, làm chủ hành vi."
+      },
+      {
+        "key": "B",
+        "text": "Người chưa thành niên dưới sáu tuổi."
+      },
+      {
+        "key": "C",
+        "text": "Người bị tước vĩnh viễn toàn bộ năng lực pháp luật."
+      },
+      {
+        "key": "D",
+        "text": "Người không phải là công dân hợp pháp."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Điều 23 Bộ luật Dân sự năm 2015 bổ sung chế định \"người có khó khăn trong nhận thức, làm chủ hành vi\" để Tòa án chỉ định người giám hộ phù hợp nhằm bảo vệ tối đa quyền lợi người yếu thế.",
+    "optionExplanations": {
+      "B": "Tuổi tác thực tế của người thành niên không bị thay đổi thành trẻ dưới sáu tuổi.",
+      "C": "Người này vẫn giữ nguyên đầy đủ năng lực pháp luật dân sự cơ bản.",
+      "D": "Tình trạng sức khỏe hoàn toàn không làm mất quốc tịch hay tư cách công dân."
+    }
+  },
+  {
+    "prompt": "Khi phân tích một quan hệ pháp luật vay tiền giữa anh K (cho vay) và anh L (đi vay), quyền yêu cầu trả nợ đúng hạn của anh K tương ứng với yếu tố nào của anh L?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nghĩa vụ pháp lý phải hoàn trả tiền gốc và lãi đúng thỏa thuận hợp pháp."
+      },
+      {
+        "key": "B",
+        "text": "Quyền tùy ý xóa bỏ hợp đồng không cần trả tiền."
+      },
+      {
+        "key": "C",
+        "text": "Khách thể tự do đi lại của anh L."
+      },
+      {
+        "key": "D",
+        "text": "Tư cách pháp nhân của ngân hàng nhà nước."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Trong quan hệ pháp luật song vụ, quyền chủ thể của bên này bao giờ cũng gắn kết đối xứng với nghĩa vụ pháp lý của bên kia.",
+    "optionExplanations": {
+      "B": "Bên vay không có quyền đơn phương hủy bỏ nghĩa vụ trả nợ đã cam kết hợp pháp.",
+      "C": "Quyền tự do đi lại không phải nghĩa vụ tài sản đối xứng trong giao dịch vay tiền.",
+      "D": "Giao dịch cá nhân giữa hai anh em không liên quan tư cách pháp nhân của ngân hàng nhà nước."
+    }
+  },
+  {
+    "prompt": "Trong các sự kiện pháp lý sau, trường hợp nào là \"sự biến tương đối\" chứ KHÔNG phải \"sự biến tuyệt đối\"?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Một người châm lửa đốt cỏ bất cẩn làm bùng phát đám cháy rừng lan rộng khi gió lớn thổi tới gây thiệt hại nhà dân."
+      },
+      {
+        "key": "B",
+        "text": "Mưa đá tự nhiên làm vỡ kính nhà kính trồng hoa của nông dân."
+      },
+      {
+        "key": "C",
+        "text": "Động đất dưới đáy biển tạo sóng thần tràn vào bờ."
+      },
+      {
+        "key": "D",
+        "text": "Người cao tuổi qua đời do suy tim tự nhiên tại nhà riêng."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Sự biến tương đối có điểm khởi đầu bắt nguồn từ một hành vi của con người, sau đó phát triển tiếp ngoài tầm kiểm soát ý chí của họ theo quy luật tự nhiên gây ra hệ quả pháp lý.",
+    "optionExplanations": {
+      "B": "Mưa đá tự nhiên hoàn toàn không bắt nguồn từ hành vi nào của con người nên là sự biến tuyệt đối.",
+      "C": "Động đất và sóng thần tự nhiên là ví dụ điển hình của sự biến tuyệt đối.",
+      "D": "Cái chết tự nhiên do tuổi già/bệnh lý nằm ngoài ý chí con người nên là sự biến tuyệt đối."
+    }
+  },
+  {
+    "prompt": "Một sinh viên năm nhất 18 tuổi đầy đủ nhận thức muốn lập di chúc hợp pháp để lại số tiền tiết kiệm riêng. Về năng lực chủ thể, điều này có được phép không?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Được phép hoàn toàn vì người từ đủ 18 tuổi có năng lực hành vi dân sự đầy đủ."
+      },
+      {
+        "key": "B",
+        "text": "Không, chỉ người từ đủ 60 tuổi mới có quyền lập di chúc."
+      },
+      {
+        "key": "C",
+        "text": "Không, chỉ người đã kết hôn mới có quyền lập di chúc."
+      },
+      {
+        "key": "D",
+        "text": "Phải đợi sau khi tốt nghiệp đại học mới có năng lực pháp luật."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Người thành niên từ đủ 18 tuổi không bị hạn chế hay mất năng lực hành vi đều có toàn quyền định đoạt tài sản hợp pháp của mình thông qua di chúc theo Bộ luật Dân sự.",
+    "optionExplanations": {
+      "B": "Pháp luật không giới hạn độ tuổi lập di chúc ở mốc 60 tuổi; thậm chí người từ đủ 15 đến dưới 18 tuổi vẫn lập được nếu có sự đồng ý của cha mẹ hoặc người giám hộ.",
+      "C": "Tình trạng hôn nhân không phải điều kiện để có quyền định đoạt tài sản riêng bằng di chúc.",
+      "D": "Năng lực pháp luật có từ lúc sinh ra, hoàn toàn không phụ thuộc bằng tốt nghiệp đại học."
+    }
+  },
+  {
+    "prompt": "Khái niệm \"chủ thể đặc biệt\" trong quan hệ pháp luật dùng để chỉ chủ thể nào sau đây?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nhà nước (trong một số quan hệ đặc thù như hiến pháp, hành chính, hình sự, sở hữu tài sản công hoặc phát hành công trái quốc gia)."
+      },
+      {
+        "key": "B",
+        "text": "Mọi người lao động phổ thông làm việc theo ca."
+      },
+      {
+        "key": "C",
+        "text": "Mọi công ty trách nhiệm hữu hạn một thành viên."
+      },
+      {
+        "key": "D",
+        "text": "Tất cả trẻ em dưới sáu tuổi đang học mẫu giáo."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Nhà nước là chủ thể đặc biệt vì có chủ quyền quốc gia, quyền lực công và chỉ tham gia với tư cách đặc thù trong các lĩnh vực quan hệ pháp luật tối cao hoặc đối ngoại.",
+    "optionExplanations": {
+      "B": "Người lao động là cá nhân bình thường tham gia quan hệ lao động.",
+      "C": "Công ty là pháp nhân thương mại thông thường tham gia quan hệ dân sự, kinh doanh.",
+      "D": "Trẻ em dưới sáu tuổi là cá nhân tham gia quan hệ thông qua người đại diện."
+    }
+  },
+  {
+    "prompt": "Nếu hai bên thỏa thuận ký hợp đồng mua bán ma túy trái phép thì giao dịch này có tạo thành một \"quan hệ pháp luật mua bán hợp pháp\" được Nhà nước bảo vệ không?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Không, hợp đồng vô hiệu do vi phạm điều cấm của pháp luật và không phát sinh quyền được Nhà nước cưỡng chế bảo vệ thực hiện giao dịch trái luật."
+      },
+      {
+        "key": "B",
+        "text": "Có, vì cả hai bên đều đã tự nguyện ký tên vào giấy tờ."
+      },
+      {
+        "key": "C",
+        "text": "Có, nếu giá trị giao dịch lớn hơn một tỷ đồng."
+      },
+      {
+        "key": "D",
+        "text": "Có, vì mọi thỏa thuận dân sự đều đứng trên quy định hình sự."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Quyền tự do thỏa thuận trong dân sự luôn bị giới hạn bởi điều cấm của luật và đạo đức xã hội; giao dịch ma túy vô hiệu ngay từ đầu và còn kéo theo trách nhiệm hình sự.",
+    "optionExplanations": {
+      "B": "Sự tự nguyện không hợp pháp hóa được hành vi bị pháp luật nghiêm cấm.",
+      "C": "Giá trị giao dịch càng lớn thì tính chất nguy hiểm hình sự càng nghiêm trọng.",
+      "D": "Không giao dịch tư nhân nào được phép trái với luật hình sự và điều cấm của luật."
+    }
+  },
+  {
+    "prompt": "Sự khác biệt giữa \"quyền sở hữu\" và \"quyền sử dụng\" trên khía cạnh quan hệ pháp luật được minh họa chính xác nhất ở ví dụ nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Người thuê nhà hợp pháp có quyền sử dụng căn nhà theo hợp đồng nhưng không phải chủ sở hữu nên không có quyền tự ý bán căn nhà đó."
+      },
+      {
+        "key": "B",
+        "text": "Người thuê nhà được quyền tự ý bán đứt căn nhà cho người thứ ba mà không cần hỏi chủ."
+      },
+      {
+        "key": "C",
+        "text": "Chủ nhà cho thuê rồi thì vĩnh viễn mất luôn quyền sở hữu tài sản."
+      },
+      {
+        "key": "D",
+        "text": "Người mượn xe máy không bao giờ được phép chạy xe ra đường."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Quyền sở hữu gồm đủ ba quyền năng: chiếm hữu, sử dụng và định đoạt; người thuê hợp pháp chỉ nhận chuyển giao tạm thời quyền chiếm hữu và sử dụng chứ không nhận quyền định đoạt bán tài sản.",
+    "optionExplanations": {
+      "B": "Bán tài sản thuộc quyền định đoạt của chủ sở hữu; người thuê tự bán sẽ vi phạm pháp luật.",
+      "C": "Hết hạn hợp đồng thuê, chủ sở hữu vẫn nhận lại toàn bộ quyền trực tiếp khai thác tài sản của mình.",
+      "D": "Mượn xe máy hợp pháp chính là để thực hiện quyền sử dụng tạm thời tài sản theo thỏa thuận."
+    }
+  },
+  {
+    "prompt": "Một tổ chức muốn có \"năng lực pháp luật hành chính\" với tư cách cơ quan quản lý nhà nước khác gì với một doanh nghiệp tư nhân?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Thẩm quyền của cơ quan nhà nước xuất phát từ chức năng quyền lực công do Hiến pháp và pháp luật trao; doanh nghiệp hoạt động theo đăng ký kinh doanh bình đẳng."
+      },
+      {
+        "key": "B",
+        "text": "Doanh nghiệp tư nhân có quyền tự ý lập tòa án riêng xử phạt đối thủ cạnh tranh."
+      },
+      {
+        "key": "C",
+        "text": "Cơ quan nhà nước không cần căn cứ vào bất kỳ quy định pháp luật nào."
+      },
+      {
+        "key": "D",
+        "text": "Hai chủ thể này hoàn toàn có thẩm quyền ban hành nghị định như nhau."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Cơ quan hành chính nhà nước tham gia quan hệ pháp luật với tư cách mang quyền lực công để quản lý xã hội, khác hẳn địa vị bình đẳng của các pháp nhân kinh doanh tư nhân.",
+    "optionExplanations": {
+      "B": "Quyền tài phán thuộc độc quyền hệ thống Tòa án nhà nước chứ không trao cho doanh nghiệp tư.",
+      "C": "Cơ quan nhà nước chỉ được làm những gì pháp luật cho phép theo nguyên tắc pháp quyền.",
+      "D": "Chỉ Chính phủ mới có thẩm quyền ban hành nghị định quy phạm pháp luật."
+    }
+  },
+  {
+    "prompt": "Điều gì xảy ra nếu một bên trong hợp đồng dân sự hợp pháp qua đời trước khi nghĩa vụ trả tiền vay hoàn tất (và tài sản người chết vẫn còn để lại)?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quan hệ nghĩa vụ tài sản không mặc nhiên biến mất mà người thừa kế có trách nhiệm thực hiện trong phạm vi di sản do người chết để lại."
+      },
+      {
+        "key": "B",
+        "text": "Mọi khoản nợ hợp pháp tự động xóa sạch hoàn toàn bất kể di sản lớn thế nào."
+      },
+      {
+        "key": "C",
+        "text": "Người cho vay được phép bắt giữ con cái người chết để trừ nợ suốt đời."
+      },
+      {
+        "key": "D",
+        "text": "Toàn bộ tài sản của người chết tự động sung công mà chủ nợ không được đòi."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Điều 615 Bộ luật Dân sự năm 2015 quy định người hưởng thừa kế phải thực hiện nghĩa vụ tài sản trong phạm vi di sản để lại (không phải lấy tài sản riêng vượt quá di sản để trả thay).",
+    "optionExplanations": {
+      "B": "Chủ nợ hợp pháp vẫn được ưu tiên thanh toán từ khối di sản trước khi chia phần còn lại cho người thừa kế.",
+      "C": "Pháp luật nghiêm cấm hành vi giam giữ người hoặc gán nợ thân thể.",
+      "D": "Di sản dùng để thanh toán nghĩa vụ hợp pháp và phân chia thừa kế theo quy định chứ không sung công tùy tiện."
+    }
+  },
+  {
+    "prompt": "Trong quan hệ pháp luật lao động giữa công ty may và công nhân, đâu là \"sự kiện pháp lý\" trực tiếp làm chấm dứt quan hệ lao động hợp pháp?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hợp đồng lao động hết hạn và hai bên thỏa thuận không tiếp tục gia hạn thêm."
+      },
+      {
+        "key": "B",
+        "text": "Công nhân đi ăn cơm trưa tại căn tin công ty."
+      },
+      {
+        "key": "C",
+        "text": "Mùa mưa bão kéo dài khiến đường phố ngập nhẹ."
+      },
+      {
+        "key": "D",
+        "text": "Công ty thay đổi màu sơn logo ngoài cổng bảo vệ."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Sự kiện làm phát sinh, thay đổi hay chấm dứt quan hệ pháp luật phải là sự kiện được luật gắn trực tiếp với hệ quả đó (như hết hạn hợp đồng, nghỉ việc hợp pháp hoặc sa thải đúng luật).",
+    "optionExplanations": {
+      "B": "Sinh hoạt ăn trưa thông thường không làm thay đổi hay chấm dứt tư cách người lao động.",
+      "C": "Ngập nhẹ giao thông không mặc nhiên chấm dứt hiệu lực hợp đồng lao động.",
+      "D": "Thay đổi màu sơn logo không tác động tới quyền và nghĩa vụ trong hợp đồng lao động."
+    }
+  },
+  {
+    "prompt": "Một cặp vợ chồng cùng làm thủ tục ly hôn tại Tòa án nhân dân. Quan hệ pháp luật hôn nhân chấm dứt chính thức vào thời điểm nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kể từ ngày bản án, quyết định ly hôn của Tòa án có hiệu lực pháp luật."
+      },
+      {
+        "key": "B",
+        "text": "Kể từ ngày hai người cãi nhau và dọn ra sống riêng."
+      },
+      {
+        "key": "C",
+        "text": "Kể từ ngày một người tự viết giấy ly hôn đặt trên bàn."
+      },
+      {
+        "key": "D",
+        "text": "Kể từ lúc một người nói lời chia tay qua điện thoại."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Ly hôn là sự kiện pháp lý đặc biệt đòi hỏi phán quyết công quyền của Tòa án; sống ly thân hay giấy viết tay riêng chưa làm chấm dứt quan hệ hôn nhân hợp pháp.",
+    "optionExplanations": {
+      "B": "Sống ly thân không làm chấm dứt quan hệ vợ chồng về mặt pháp lý tài sản và nhân thân.",
+      "C": "Giấy ly hôn viết tay không có giá trị pháp lý thay thế bản án, quyết định của Tòa án.",
+      "D": "Lời nói chia tay qua điện thoại chỉ mang ý nghĩa tình cảm, không tạo hệ quả pháp lý chấm dứt hôn nhân."
+    }
+  },
+  {
+    "prompt": "Khi một công ty nước ngoài đầu tư mở dự án sản xuất tại Việt Nam và thuê nhân sự Việt Nam, nhận định nào sau đây về \"chủ thể nước ngoài\" là đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chủ thể nước ngoài vẫn được tham gia quan hệ pháp luật tại Việt Nam khi đáp ứng đầy đủ điều kiện về năng lực chủ thể và tuân thủ pháp luật Việt Nam (cùng điều ước quốc tế liên quan)."
+      },
+      {
+        "key": "B",
+        "text": "Người và tổ chức nước ngoài bị cấm tuyệt đối tham gia mọi giao dịch dân sự tại Việt Nam."
+      },
+      {
+        "key": "C",
+        "text": "Chủ thể nước ngoài luôn được miễn hoàn toàn nghĩa vụ nộp thuế và tuân thủ luật lao động."
+      },
+      {
+        "key": "D",
+        "text": "Mọi công ty nước ngoài tự động trở thành cơ quan lập pháp địa phương tại Việt Nam."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Pháp luật Việt Nam bảo đảm quyền đầu tư, kinh doanh hợp pháp của cá nhân, tổ chức nước ngoài nhưng đặt trong khuôn khổ tôn trọng pháp luật nội địa và các cam kết quốc tế.",
+    "optionExplanations": {
+      "B": "Nhà nước Việt Nam khuyến khích thu hút đầu tư và giao lưu dân sự quốc tế hợp pháp.",
+      "C": "Mọi chủ thể hoạt động trên lãnh thổ Việt Nam đều phải tuân thủ pháp luật Việt Nam (trừ quyền miễn trừ ngoại giao theo luật).",
+      "D": "Tổ chức kinh doanh nước ngoài không bao giờ có thẩm quyền công quyền lập pháp."
+    }
+  },
+  {
+    "prompt": "Điểm cốt lõi khiến \"quan hệ pháp luật\" khác với \"quan hệ xã hội thông thường\" (ví dụ tình bạn thân thiết) là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quan hệ pháp luật được điều chỉnh bởi quy phạm pháp luật, làm phát sinh quyền và nghĩa vụ pháp lý được Nhà nước bảo đảm thực hiện bằng cưỡng chế."
+      },
+      {
+        "key": "B",
+        "text": "Quan hệ pháp luật chỉ tồn tại giữa những người không quen biết nhau."
+      },
+      {
+        "key": "C",
+        "text": "Quan hệ bạn bè không bao giờ xuất hiện giữa hai người trưởng thành."
+      },
+      {
+        "key": "D",
+        "text": "Quan hệ pháp luật chỉ xảy ra khi hai bên đang có tranh chấp tại tòa án."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Cần nhớ rằng quan hệ xã hội khi chịu sự tác động của quy phạm pháp luật mới mang hình thức pháp lý và được bảo vệ bằng quyền lực nhà nước.",
+    "optionExplanations": {
+      "B": "Hai người thân quen (vợ chồng, anh em, bạn bè) vẫn hoàn toàn có thể thiết lập nhiều quan hệ pháp luật với nhau.",
+      "C": "Tình bạn hoàn toàn phổ biến ở mọi lứa tuổi trong đời sống xã hội.",
+      "D": "Đa số quan hệ pháp luật diễn ra bình thường, êm đẹp mà không cần phát sinh tranh chấp ra Tòa."
+    }
+  }
+]

@@ -200,7 +200,7 @@
       { "key": "D", "text": "$0$." }
     ],
     "correctKey": "A",
-    "explanation": "Áp dụng định luật Malus: $I = I_0 \\cos^2(60^\\circ) = I_0 \\times (0{,}5)^2 = 0{,}25\\, I_0$.",
+    "explanation": "Áp dụng định luật Malus cho ánh sáng phân cực phẳng đi qua bản phân tích: $I = I_0 \\cos^2(60^\\circ) = I_0 \\times (0{,}5)^2 = 0{,}25\\, I_0$ (cường độ giảm còn $25\\%$, không phải $50\\%$ vì hàm cos được bình phương).",
     "optionExplanations": {
       "B": "Giá trị $0{,}50\\, I_0$ là bẫy quên bình phương hàm $\\cos\\theta$ trong định luật Malus.",
       "C": "Giá trị $0{,}75\\, I_0$ ứng với góc $30^\\circ$ ($\\cos^2 30^\\circ = 0{,}75$), không phải $60^\\circ$.",
@@ -360,7 +360,7 @@
       { "key": "D", "text": "$0{,}750$." }
     ],
     "correctKey": "A",
-    "explanation": "Đổi $T = 25\\% = 0{,}25$, ta có $A = -\\log_{10}(0{,}25) = \\log_{10}(4) \\approx 0{,}602$.",
+    "explanation": "Đổi độ truyền qua sang dạng thập phân $T = 25\\% = 0{,}25$, áp dụng định nghĩa độ hấp thụ quang $A = -\\log_{10} T = -\\log_{10}(0{,}25) = \\log_{10}(4) \\approx 0{,}602$ (chứng tỏ $T$ giảm theo bình phương tương ứng với $A$ tăng gấp đôi từ $0{,}301$).",
     "optionExplanations": {
       "B": "$0{,}250$ chỉ là giá trị độ truyền qua $T$, chưa lấy âm logarit cơ số $10$.",
       "C": "$4{,}000$ là tỷ số $I_0/I = 1/0{,}25$, quên lấy $\\log_{10}$.",

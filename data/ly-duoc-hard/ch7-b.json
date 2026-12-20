@@ -1,0 +1,142 @@
+[
+  {
+    "prompt": "$^{99m}\\text{Tc}$ có chu kỳ bán rã $6\\text{ h}$. Sau $24\\text{ h}$, hoạt độ còn lại so với ban đầu là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$1/16$ (khoảng $6{,}25\\%$)."
+      },
+      {
+        "key": "B",
+        "text": "$1/4$ (25%)."
+      },
+      {
+        "key": "C",
+        "text": "$1/8$ (12,5%)."
+      },
+      {
+        "key": "D",
+        "text": "$1/2$ (50%)."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Khoảng thời gian $24\\text{ h}$ bằng đúng $24/6 = 4$ chu kỳ bán rã vật lý liên tiếp. Theo quy luật hàm mũ $A = A_0(1/2)^{t/T}$, hoạt độ còn lại bằng $(1/2)^4 = 1/16 \\approx 6{,}25\\%$.",
+    "optionExplanations": {
+      "B": "1/4 là sau 2 chu kỳ bán rã, tức 12 giờ.",
+      "C": "1/8 là sau 3 chu kỳ bán rã, tức 18 giờ.",
+      "D": "1/2 chỉ là sau đúng 1 chu kỳ bán rã (6 giờ)."
+    }
+  },
+  {
+    "prompt": "Một dược chất phóng xạ có chu kỳ bán rã vật lý $6\\text{ h}$ và chu kỳ bán thải sinh học $6\\text{ h}$. Chu kỳ bán rã hiệu dụng $1/T_{eff} = 1/T_{vl} + 1/T_{sh}$ là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$3\\text{ h}$."
+      },
+      {
+        "key": "B",
+        "text": "$6\\text{ h}$."
+      },
+      {
+        "key": "C",
+        "text": "$12\\text{ h}$."
+      },
+      {
+        "key": "D",
+        "text": "$1{,}5\\text{ h}$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "$1/T_{eff} = 1/6 + 1/6 = 1/3$ nên $T_{eff} = 3\\text{ h}$. Hai cơ chế loại bỏ cộng gộp nên thời gian hiệu dụng ngắn hơn mỗi chu kỳ riêng.",
+    "optionExplanations": {
+      "B": "6 h chỉ đúng khi một trong hai cơ chế không có tác dụng.",
+      "C": "12 h là do cộng chu kỳ thay vì cộng hằng số tốc độ.",
+      "D": "1,5 h là do nhầm với tích chia $1/(6 \\times 4)$."
+    }
+  },
+  {
+    "prompt": "Tia $\\alpha$ có hệ số trọng số bức xạ $w_R = 20$. Một mô hấp thụ liều $0{,}10\\text{ Gy}$ tia $\\alpha$. Liều tương đương $H = w_R D$ là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$2{,}0\\text{ Sv}$."
+      },
+      {
+        "key": "B",
+        "text": "$0{,}10\\text{ Sv}$."
+      },
+      {
+        "key": "C",
+        "text": "$0{,}005\\text{ Sv}$."
+      },
+      {
+        "key": "D",
+        "text": "$20\\text{ Sv}$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "$H = w_R \\cdot D = 20 \\times 0{,}10 = 2{,}0\\text{ Sv}$. Tia $\\alpha$ gây tổn thương sinh học lớn hơn tia $\\gamma$ cùng liều hấp thụ khoảng 20 lần.",
+    "optionExplanations": {
+      "B": "0,10 Sv chỉ đúng với $w_R = 1$ (tia γ hoặc X).",
+      "C": "0,005 Sv là do chia $D$ cho $w_R$.",
+      "D": "20 Sv là do quên nhân với liều $0{,}10\\text{ Gy}$."
+    }
+  },
+  {
+    "prompt": "Một tấm chì làm giảm cường độ chùm tia gamma theo $I = I_0e^{-\\mu x}$. Nếu tấm chì dày đúng $3$ lần lớp bán hấp thụ (HVL), cường độ còn lại là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$12{,}5\\%$ cường độ ban đầu."
+      },
+      {
+        "key": "B",
+        "text": "$25\\%$ cường độ ban đầu."
+      },
+      {
+        "key": "C",
+        "text": "$33\\%$ cường độ ban đầu."
+      },
+      {
+        "key": "D",
+        "text": "$6{,}25\\%$ cường độ ban đầu."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Mỗi lớp bán hấp thụ (HVL) làm giảm cường độ chùm tia đi một nửa theo quy luật hàm mũ. Sau $3$ lớp HVL nối tiếp, cường độ còn lại bằng $(1/2)^3 = 1/8 = 12{,}5\\%$ cường độ ban đầu.",
+    "optionExplanations": {
+      "B": "25% chỉ ứng với độ dày bằng 2 lớp bán hấp thụ, mỏng hơn tấm chì đã cho.",
+      "C": "33% là kết quả tuyến tính sai, trong khi hấp thụ theo hàm mũ.",
+      "D": "6,25% ứng với độ dày bằng 4 lớp bán hấp thụ, dày hơn tấm chì đã cho."
+    }
+  },
+  {
+    "prompt": "Trong chụp PET, positron phát ra từ $^{18}\\text{F}$ gặp electron và hủy cặp. Tín hiệu được máy ghi nhận là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hai photon gamma $511\\text{ keV}$ bay ngược chiều nhau."
+      },
+      {
+        "key": "B",
+        "text": "Một photon $1{,}02\\text{ MeV}$ bay theo một hướng."
+      },
+      {
+        "key": "C",
+        "text": "Hai hạt neutron bay ngược chiều."
+      },
+      {
+        "key": "D",
+        "text": "Một hạt $\\alpha$ và một electron."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Khối lượng nghỉ electron và positron tương đương $511\\text{ keV}$ mỗi hạt. Hủy cặp tạo 2 photon gamma $511\\text{ keV}$ ngược chiều để bảo toàn động lượng, và máy PET xác định đường thẳng chứa nguồn.",
+    "optionExplanations": {
+      "B": "Một photon duy nhất không bảo toàn động lượng của hệ gần như đứng yên.",
+      "C": "Hủy cặp electron–positron không tạo neutron.",
+      "D": "Phản ứng hủy cặp chỉ tạo photon, không tạo hạt α."
+    }
+  }
+]

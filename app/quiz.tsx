@@ -2,7 +2,8 @@
 import { useCallback, useEffect, useRef, useState, type FormEvent } from 'react';
 import type { Attempt, OptionKey } from '../lib/types';
 import RichText from './rich-text';
-import Home from './home';
+import Home, { type QuestionMode } from './home';
+import { formatFieldAnswer, matchFieldAnswer } from '../lib/question-fields.mjs';
 import { readCache, readSeenIds, refreshCache, sampleUnseenQuestions, type CachedBank } from '../lib/question-cache.mjs';
 import { DEFAULT_SUBJECT, SUBJECTS, getSubject, getSubjectChapters, isValidChapterForSubject, isValidSubject, type SubjectId } from '../lib/subjects.mjs';
 import { finishTime, formatTime, remainingSeconds } from '../lib/quiz-time.mjs';
@@ -40,6 +41,7 @@ function countValidSeen(bank: CachedBank | undefined, storage: Storage, subject:
 export default function Quiz() {
   const [subject, setSubject] = useState<SubjectId>(DEFAULT_SUBJECT);
   const [chapter, setChapter] = useState<string>('all');
+  const [questionMode, setQuestionMode] = useState<QuestionMode>('all');
   const [banks, setBanks] = useState<Partial<Record<SubjectId, CachedBank>>>({});
   const [seenCounts, setSeenCounts] = useState<Partial<Record<SubjectId, number>>>({});
   const [errors, setErrors] = useState<Partial<Record<SubjectId, string>>>({});
@@ -100,6 +102,17 @@ export default function Quiz() {
   for (const item of activeBank?.questions ?? []) {
     if (item.chapterId) chapterCounts[item.chapterId] = (chapterCounts[item.chapterId] ?? 0) + 1;
   }
+  const hasAnyFormInSubject = Boolean(activeBank?.questions.some((item) => Boolean(item.inputFields?.length)));
+  const chapterPool = subjectChapters.length > 0 && chapter !== 'all'
+    ? (activeBank?.questions.filter((item) => item.chapterId === chapter) ?? [])
+    : (activeBank?.questions ?? []);
+  const modeCounts = hasAnyFormInSubject
+    ? {
+      all: chapterPool.length,
+      choice: chapterPool.filter((item) => !item.inputFields?.length).length,
+      form: chapterPool.filter((item) => Boolean(item.inputFields?.length)).length,
+    }
+    : undefined;
 
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
@@ -215,6 +228,7 @@ export default function Quiz() {
   function selectSubject(next: SubjectId) {
     setSubject(next);
     setActionError('');
+    setQuestionMode('all');
     const nextChapter = chapter !== 'all' && isValidChapterForSubject(next, chapter) ? chapter : 'all';
     if (nextChapter !== chapter) setChapter(nextChapter);
     const url = new URL(window.location.href);
@@ -241,10 +255,18 @@ export default function Quiz() {
       if (!activeBank) throw new Error(errorsRef.current[subject] || 'Ngân hàng câu hỏi đang tải. Hãy thử lại.');
       const storage = storageRef.current ?? createMemoryStorage();
       storageRef.current = storage;
-      const scopeKey = subjectChapters.length > 0 && chapter !== 'all' ? chapter : '';
-      const pool = scopeKey
-        ? activeBank.questions.filter((item) => item.chapterId === scopeKey)
+      const chapterScope = subjectChapters.length > 0 && chapter !== 'all' ? chapter : '';
+      const activeMode: QuestionMode = hasAnyFormInSubject ? questionMode : 'all';
+      const modeScope = activeMode !== 'all' ? `mode-${activeMode}` : '';
+      const scopeKey = [chapterScope, modeScope].filter(Boolean).join(':');
+      const byChapter = chapterScope
+        ? activeBank.questions.filter((item) => item.chapterId === chapterScope)
         : activeBank.questions;
+      const pool = activeMode === 'choice'
+        ? byChapter.filter((item) => !item.inputFields?.length)
+        : activeMode === 'form'
+          ? byChapter.filter((item) => Boolean(item.inputFields?.length))
+          : byChapter;
       const { questions, seenCount } = sampleUnseenQuestions({ questions: pool }, storage, subject, 40, scopeKey);
       if (!scopeKey) setSeenCounts((prev) => ({ ...prev, [subject]: seenCount }));
       const next: Attempt = { token: crypto.randomUUID(), questions };
@@ -307,8 +329,7 @@ export default function Quiz() {
     event.preventDefault();
     if (!question || !fields || busy || formLocked || isStrictRunning) return;
     const values = formValues[question.id] ?? {};
-    const correct = fields.every((field) => /^[+-]?\d+$/.test(values[field.key]?.trim() ?? '')
-      && Number(values[field.key]) === field.answer);
+    const correct = fields.every((field) => matchFieldAnswer(field, values[field.key] ?? ''));
     setFormResults((current) => ({
       ...current, [question.id]: { tries: (current[question.id]?.tries ?? 0) + 1, correct },
     }));
@@ -347,6 +368,9 @@ export default function Quiz() {
           selectedChapter={chapter}
           onSelectChapter={selectChapter}
           chapterCounts={chapterCounts}
+          questionMode={questionMode}
+          onSelectQuestionMode={setQuestionMode}
+          modeCounts={modeCounts}
           mockExam={mockExam}
           onToggleMockExam={() => setMockExam((prev) => !prev)}
           examDuration={examDuration}
@@ -382,32 +406,57 @@ export default function Quiz() {
           <section className="card question-card" ref={questionCardRef} aria-labelledby="question-title">
             <div className="question-meta">
               <span>CÂU {String(index + 1).padStart(2, '0')} / {String(attemptSize).padStart(2, '0')}</span>
-              <span>{question.chapterName ?? (fields ? 'Điền giá trị' : 'Một đáp án đúng')}</span>
+              <span>
+                {question.chapterName
+                  ? `${question.chapterName}${fields ? ' · Tự luận điền kết quả' : ''}`
+                  : (fields ? 'Tự luận trắc nghiệm · Điền kết quả' : 'Một đáp án đúng')}
+              </span>
             </div>
             <h2 id="question-title" ref={heading} tabIndex={-1}><RichText text={question.prompt} /></h2>
             {fields ? <form onSubmit={submitFields}>
               <fieldset className="options" disabled={busy || (!isStrictRunning && formLocked)}>
-                <legend className="sr-only">Điền các giá trị</legend>
-                <div className="integer-fields">
+                <legend className="sr-only">Điền kết quả số</legend>
+                <div className={`integer-fields${fields.length === 1 ? ' single-field' : fields.length === 2 ? ' two-fields' : ''}`}>
                   {fields.map((field) => <label key={field.key}>
-                    <span>{field.label}</span>
-                    <input type="number" step="1" required value={formValues[question.id]?.[field.key] ?? ''}
+                    <span className="field-label">
+                      <RichText text={field.label} />
+                      {field.unit ? <small className="field-unit"> ({field.unit})</small> : null}
+                    </span>
+                    <input
+                      type="text"
+                      inputMode={field.type === 'number' ? 'decimal' : 'numeric'}
+                      autoComplete="off"
+                      placeholder={field.type === 'number' ? 'Nhập kết quả số (VD: 4,76)' : 'Nhập số nguyên (VD: 2)'}
+                      required
+                      value={formValues[question.id]?.[field.key] ?? ''}
                       onChange={(event) => {
                         const value = event.target.value;
                         setFormValues((current) => ({
                           ...current, [question.id]: { ...current[question.id], [field.key]: value },
                         }));
-                      }} />
+                      }}
+                    />
                   </label>)}
                 </div>
-                {!isStrictRunning && <button type="submit" className="button secondary">Kiểm tra</button>}
+                <p className="muted small field-hint">
+                  {fields.some((f) => f.type === 'number')
+                    ? 'Điền kết quả số: chấp nhận cả dấu phẩy (4,76) lẫn dấu chấm (4.76), kèm dấu trừ nếu âm.'
+                    : 'Điền kết quả số nguyên (kèm dấu trừ nếu giá trị âm).'}
+                </p>
+                {!isStrictRunning && <button type="submit" className="button secondary">Kiểm tra kết quả</button>}
               </fieldset>
               {!isStrictRunning && formResult && <div className={`explanation ${formResult.correct ? 'explanation-correct' : 'explanation-wrong'}`} role="status">
-                <strong>{formResult.correct ? 'CHÍNH XÁC' : formLocked ? 'CHƯA ĐÚNG' : 'CHƯA ĐÚNG · CÒN 1 LẦN THỬ'}</strong>
-                {formLocked && <>
-                  <p>{fields.map((field) => `${field.label} = ${field.answer}`).join('; ')}</p>
+                <strong>{formResult.correct ? 'CHÍNH XÁC' : formLocked ? 'CHƯA ĐÚNG · ĐÁP ÁN CHUẨN' : 'CHƯA ĐÚNG · CÒN 1 LẦN THỬ'}</strong>
+                {formLocked ? <>
+                  <p><strong>Kết quả:</strong> {fields.map((field) => `${field.label} = ${formatFieldAnswer(field)}`).join(' ; ')}</p>
                   <p><RichText text={question.explanation} /></p>
-                </>}
+                </> : (
+                  <p>
+                    {fields.length > 1
+                      ? `Có ${fields.filter((f) => !matchFieldAnswer(f, formValues[question.id]?.[f.key] ?? '')).length}/${fields.length} ô chưa khớp. Hãy kiểm tra lại dấu, đơn vị và quy tắc làm tròn (còn 1 lần thử).`
+                      : 'Kết quả chưa khớp. Hãy kiểm tra lại phép tính, dấu âm/dương, đơn vị quy đổi và chữ số làm tròn theo yêu cầu đề (còn 1 lần thử).'}
+                  </p>
+                )}
               </div>}
             </form> : <fieldset className="options" disabled={busy || (!isStrictRunning && isLocked)}>
               <legend className="sr-only">Chọn một đáp án</legend>
@@ -602,10 +651,10 @@ export default function Quiz() {
                   <div className="review-options">
                     {q.inputFields.map((field) => {
                       const val = item.submittedFields?.[field.key] ?? '';
-                      const ok = /^[+-]?\d+$/.test(val) && Number(val) === field.answer;
+                      const ok = matchFieldAnswer(field, val);
                       return <div key={field.key} className={`review-option ${ok ? 'correct-option' : 'wrong-option'}`}>
-                        <b>{field.label}</b>
-                        <span>Bạn nhập: {val || 'Bỏ trống'} · Đáp án đúng: {field.answer}</span>
+                        <b><RichText text={field.label} /></b>
+                        <span>Bạn nhập: {val || 'Bỏ trống'} · Đáp án đúng: {formatFieldAnswer(field)}</span>
                       </div>;
                     })}
                   </div>

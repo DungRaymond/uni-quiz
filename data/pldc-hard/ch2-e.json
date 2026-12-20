@@ -1,0 +1,114 @@
+[
+  {
+    "prompt": "Điểm khác biệt cơ bản giữa quy phạm pháp luật và quy phạm đạo đức là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quy phạm pháp luật được Nhà nước bảo đảm thực hiện bằng sức mạnh cưỡng chế khi bị vi phạm."
+      },
+      {
+        "key": "B",
+        "text": "Quy phạm pháp luật chỉ do dư luận xã hội bảo vệ."
+      },
+      {
+        "key": "C",
+        "text": "Quy phạm đạo đức luôn có chế tài do cơ quan nhà nước áp dụng."
+      },
+      {
+        "key": "D",
+        "text": "Quy phạm pháp luật không có tính bắt buộc chung."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Pháp luật do Nhà nước ban hành hoặc thừa nhận và được bảo đảm thực hiện bằng cưỡng chế nhà nước khi bị vi phạm. Đạo đức được duy trì chủ yếu nhờ dư luận xã hội và lương tâm, không có cưỡng chế nhà nước.",
+    "optionExplanations": {
+      "B": "Bảo vệ bằng dư luận là đặc điểm của đạo đức, không phải của pháp luật.",
+      "C": "Chế tài do cơ quan nhà nước áp dụng là đặc điểm của pháp luật, không phải đạo đức.",
+      "D": "Pháp luật có tính bắt buộc chung đối với mọi chủ thể thuộc phạm vi điều chỉnh."
+    }
+  },
+  {
+    "prompt": "Việc Nhà nước thừa nhận một tập quán đã tồn tại trong xã hội và bảo đảm thực hiện nó bằng quyền lực nhà nước là biểu hiện của hình thức pháp luật nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tập quán pháp."
+      },
+      {
+        "key": "B",
+        "text": "Tiền lệ pháp."
+      },
+      {
+        "key": "C",
+        "text": "Văn bản quy phạm pháp luật."
+      },
+      {
+        "key": "D",
+        "text": "Điều ước quốc tế."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Tập quán pháp là hình thức Nhà nước thừa nhận những tập quán đã có sẵn trong xã hội, phù hợp với lợi ích của giai cấp cầm quyền và nâng chúng thành quy tắc có giá trị pháp lý.",
+    "optionExplanations": {
+      "B": "Tiền lệ pháp là việc thừa nhận các quyết định của cơ quan hành chính hoặc xét xử làm khuôn mẫu cho các vụ việc sau.",
+      "C": "Văn bản quy phạm pháp luật do cơ quan nhà nước có thẩm quyền ban hành theo trình tự luật định.",
+      "D": "Điều ước quốc tế là thỏa thuận được ký kết giữa các chủ thể của luật quốc tế."
+    }
+  },
+  {
+    "prompt": "Về án lệ trong hệ thống pháp luật Việt Nam, phát biểu nào sau đây đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Án lệ do Hội đồng Thẩm phán Tòa án nhân dân tối cao lựa chọn, công bố và được các Tòa án nghiên cứu, áp dụng trong xét xử."
+      },
+      {
+        "key": "B",
+        "text": "Mọi bản án của Tòa án nhân dân cấp huyện đều tự động trở thành án lệ."
+      },
+      {
+        "key": "C",
+        "text": "Án lệ do Quốc hội ban hành bằng nghị quyết."
+      },
+      {
+        "key": "D",
+        "text": "Án lệ chỉ có giá trị khi được Chính phủ phê duyệt."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Án lệ là những lập luận, phán quyết trong bản án đã có hiệu lực pháp luật được Hội đồng Thẩm phán Tòa án nhân dân tối cao lựa chọn, công bố theo quy trình và các Tòa án nghiên cứu, áp dụng khi xét xử các vụ việc tương tự.",
+    "optionExplanations": {
+      "B": "Chỉ bản án được Hội đồng Thẩm phán lựa chọn và công bố mới là án lệ, không phải mọi bản án cấp huyện.",
+      "C": "Án lệ không do Quốc hội ban hành mà do cơ quan tư pháp tối cao công bố.",
+      "D": "Việc công bố án lệ thuộc thẩm quyền của hệ thống Tòa án, không cần Chính phủ phê duyệt."
+    }
+  },
+  {
+    "prompt": "Việc pháp luật quy định các biện pháp xử lý người xâm hại các quan hệ xã hội được bảo vệ thể hiện chức năng nào của pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chức năng bảo vệ các quan hệ xã hội."
+      },
+      {
+        "key": "B",
+        "text": "Chức năng điều chỉnh các quan hệ xã hội."
+      },
+      {
+        "key": "C",
+        "text": "Chức năng giáo dục."
+      },
+      {
+        "key": "D",
+        "text": "Chức năng thông tin."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Chức năng bảo vệ thể hiện ở chỗ pháp luật bảo vệ các quan hệ xã hội đã được thiết lập, ngăn ngừa và xử lý hành vi xâm hại thông qua chế tài và cưỡng chế nhà nước.",
+    "optionExplanations": {
+      "B": "Chức năng điều chỉnh là xác lập khuôn mẫu xử sự, ghi nhận và củng cố các quan hệ xã hội mới.",
+      "C": "Chức năng giáo dục tác động đến ý thức pháp luật của công dân bằng cách khuyến khích và định hướng.",
+      "D": "Thông tin chỉ là phương tiện truyền tải, không phải chức năng cơ bản nêu trong đề."
+    }
+  }
+]

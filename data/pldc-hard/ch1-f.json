@@ -1,0 +1,450 @@
+[
+  {
+    "prompt": "Một nước cộng hòa trao quyền cho Tổng thống trực tiếp đứng đầu nhánh hành pháp, thành lập nội các không chịu trách nhiệm trước Nghị viện và do cử tri bầu độc lập theo nhiệm kỳ. Nếu Nghị viện không thể bỏ phiếu bất tín nhiệm nội các, đây là dạng chính thể nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cộng hòa tổng thống."
+      },
+      {
+        "key": "B",
+        "text": "Cộng hòa đại nghị."
+      },
+      {
+        "key": "C",
+        "text": "Cộng hòa lưỡng tính."
+      },
+      {
+        "key": "D",
+        "text": "Quân chủ lập hiến đại nghị."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Trong cộng hòa tổng thống (như Hoa Kỳ), Tổng thống vừa là nguyên thủ quốc gia vừa đứng đầu Chính phủ, do nhân dân bầu độc lập với Nghị viện nên Nghị viện không có quyền bỏ phiếu bất tín nhiệm để giải tán nội các.",
+    "optionExplanations": {
+      "B": "Trong cộng hòa đại nghị, Chính phủ thành lập từ phe đa số trong Nghị viện và phải chịu trách nhiệm trước Nghị viện.",
+      "C": "Cộng hòa lưỡng tính (bán tổng thống) vẫn duy trì chức danh Thủ tướng và nội các chịu trách nhiệm trước Nghị viện.",
+      "D": "Quân chủ lập hiến vẫn giữ ngôi vị nhà vua truyền ngôi làm nguyên thủ chứ không do cử tri bầu Tổng thống."
+    }
+  },
+  {
+    "prompt": "Khẳng định nào dưới đây là cái BẪY thường gặp khi phân biệt \"chính thể quân chủ tuyệt đối\" và \"chế độ chính trị phản dân chủ\"?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quân chủ tuyệt đối thuộc tiêu chí hình thức chính thể, còn phản dân chủ thuộc tiêu chí chế độ chính trị; không phải mọi chính thể cộng hòa đều tự động có chế độ dân chủ thực chất."
+      },
+      {
+        "key": "B",
+        "text": "Chính thể cộng hòa luôn luôn bảo đảm chế độ chính trị dân chủ hoàn hảo trong lịch sử."
+      },
+      {
+        "key": "C",
+        "text": "Hai thuật ngữ quân chủ tuyệt đối và chế độ phản dân chủ là hoàn toàn đồng nhất trong mọi giáo trình."
+      },
+      {
+        "key": "D",
+        "text": "Chế độ chính trị chỉ phản ánh việc nhà vua có đội mũ miện hay không."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Hình thức nhà nước gồm ba mặt độc lập tương đối: chính thể, cấu trúc lãnh thổ và chế độ chính trị. Trong thực tế lịch sử từng tồn tại nhiều nước cộng hòa nhưng áp dụng phương pháp cai trị độc tài, phát xít.",
+    "optionExplanations": {
+      "B": "Các chế độ phát xít hoặc độc tài quân sự vẫn có thể mang vỏ bọc hình thức cộng hòa nhưng thực chất phản dân chủ.",
+      "C": "Hai khái niệm thuộc hai mặt phân loại khác nhau dù trong thực tế chúng thường xuất hiện đồng thời.",
+      "D": "Chế độ chính trị phản ánh tổng thể phương pháp thực thi quyền lực nhà nước chứ không xét nghi lễ hoàng gia."
+    }
+  },
+  {
+    "prompt": "Trong bộ máy nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam, cơ quan nào thực hiện chức năng giám sát tối cao đối với việc tuân theo Hiến pháp, luật và nghị quyết của Quốc hội?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quốc hội."
+      },
+      {
+        "key": "B",
+        "text": "Chính phủ."
+      },
+      {
+        "key": "C",
+        "text": "Tòa án nhân dân tối cao."
+      },
+      {
+        "key": "D",
+        "text": "Bộ Tư pháp."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Điều 69 và Điều 70 Hiến pháp năm 2013 trao riêng cho Quốc hội quyền giám sát tối cao đối với hoạt động của Nhà nước, khác với quyền kiểm tra hành chính của Chính phủ hay kiểm sát tư pháp của Viện kiểm sát.",
+    "optionExplanations": {
+      "B": "Chính phủ chỉ tổ chức thi hành pháp luật và kiểm tra hành chính nội bộ cơ quan hành pháp trực thuộc.",
+      "C": "Tòa án nhân dân tối cao thực hiện quyền xét xử tư pháp, không thực hiện chức năng giám sát tối cao của Quốc hội.",
+      "D": "Bộ Tư pháp là cơ quan chuyên môn của Chính phủ giúp quản lý hành chính về công tác pháp luật."
+    }
+  },
+  {
+    "prompt": "Một sinh viên cho rằng: \"Vì Việt Nam có nhiều tỉnh, thành phố nên Việt Nam là nhà nước liên bang.\" Nhận định này sai ở điểm mấu chốt nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Việc chia đơn vị hành chính thành các tỉnh, thành phố nhằm thuận tiện quản lý nội bộ chứ không trao chủ quyền quốc gia riêng, Hiến pháp riêng hay pháp luật riêng cho từng tỉnh."
+      },
+      {
+        "key": "B",
+        "text": "Vì Việt Nam thực tế không có bất kỳ đơn vị hành chính địa phương nào dưới trung ương."
+      },
+      {
+        "key": "C",
+        "text": "Vì nhà nước liên bang bắt buộc chỉ được có tối đa hai bang thành viên."
+      },
+      {
+        "key": "D",
+        "text": "Vì Việt Nam chỉ tồn tại trên một hòn đảo duy nhất ngoài biển khơi."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Mọi nhà nước đơn nhất lớn đều phân chia lãnh thổ thành nhiều tỉnh, huyện, xã để quản trị hiệu quả; điểm phân biệt với nhà nước liên bang nằm ở việc đơn vị địa phương không có chủ quyền nhà nước riêng và chịu chung một Hiến pháp.",
+    "optionExplanations": {
+      "B": "Việt Nam vẫn tổ chức hệ thống chính quyền địa phương gồm các đơn vị hành chính dưới sự thống nhất của trung ương.",
+      "C": "Nhà nước liên bang có thể gồm rất nhiều bang thành viên (chẳng hạn năm mươi bang ở Hoa Kỳ).",
+      "D": "Đặc điểm địa lý đất liền hay hải đảo không quyết định bản chất cấu trúc đơn nhất hay liên bang."
+    }
+  },
+  {
+    "prompt": "Theo Hiến pháp năm 2013, khi phân tích vị trí pháp lý của Chủ tịch nước, phát biểu nào sau đây DỄ gây nhầm lẫn nhưng là SAI?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chủ tịch nước trực tiếp đứng đầu Chính phủ và điều hành mọi hoạt động thường nhật của các Bộ."
+      },
+      {
+        "key": "B",
+        "text": "Chủ tịch nước là người đứng đầu Nhà nước, thay mặt nước về đối nội và đối ngoại."
+      },
+      {
+        "key": "C",
+        "text": "Chủ tịch nước thống lĩnh lực lượng vũ trang nhân dân và giữ chức Chủ tịch Hội đồng quốc phòng và an ninh."
+      },
+      {
+        "key": "D",
+        "text": "Chủ tịch nước do Quốc hội bầu trong số các đại biểu Quốc hội."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Cần tránh nhầm lẫn mô hình nguyên thủ Việt Nam với cộng hòa tổng thống: ở Việt Nam, Thủ tướng Chính phủ mới là người đứng đầu Chính phủ; Chủ tịch nước đứng đầu Nhà nước nhưng không trực tiếp điều hành Chính phủ.",
+    "optionExplanations": {
+      "B": "Đây là quy định chính xác tại Điều 86 Hiến pháp năm 2013 về địa vị pháp lý của Chủ tịch nước.",
+      "C": "Đây là thẩm quyền hiến định đúng của Chủ tịch nước theo Điều 88 Hiến pháp năm 2013.",
+      "D": "Đây là quy trình bầu cử đúng được nêu tại Điều 87 Hiến pháp năm 2013."
+    }
+  },
+  {
+    "prompt": "Hội đồng nhân dân và Ủy ban nhân dân ở địa phương khác nhau cơ bản ở chức năng nào theo Hiến pháp năm 2013?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hội đồng nhân dân là cơ quan quyền lực nhà nước ở địa phương đại diện cho Nhân dân; Ủy ban nhân dân là cơ quan chấp hành của Hội đồng nhân dân và là cơ quan hành chính nhà nước ở địa phương."
+      },
+      {
+        "key": "B",
+        "text": "Hội đồng nhân dân chỉ làm nhiệm vụ xét xử hình sự; Ủy ban nhân dân chỉ thực hiện kiểm sát tư pháp."
+      },
+      {
+        "key": "C",
+        "text": "Ủy ban nhân dân do cử tri toàn quốc trực tiếp bầu ra và giám sát ngược lại Quốc hội."
+      },
+      {
+        "key": "D",
+        "text": "Hai cơ quan hoàn toàn không có mối liên hệ tổ chức nào với nhau."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Ở cấp địa phương có tổ chức chính quyền, Hội đồng nhân dân giữ vai trò cơ quan đại biểu quyền lực do dân địa phương bầu ra và bầu ra Ủy ban nhân dân để tổ chức chấp hành, quản lý hành chính.",
+    "optionExplanations": {
+      "B": "Chức năng xét xử thuộc hệ thống Tòa án nhân dân, còn công tố và kiểm sát thuộc Viện kiểm sát nhân dân.",
+      "C": "Ủy ban nhân dân do Hội đồng nhân dân cùng cấp bầu ra chứ không do cử tri toàn quốc bầu trực tiếp.",
+      "D": "Ủy ban nhân dân chịu trách nhiệm báo cáo công tác trước Hội đồng nhân dân cùng cấp và cơ quan hành chính cấp trên."
+    }
+  },
+  {
+    "prompt": "Khi học thuyết Mác–Lênin khẳng định \"Nhà nước có tính giai cấp nhưng đồng thời phải thực hiện tính xã hội\", ý nghĩa đúng của nhận định này là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dù luôn phục vụ lợi ích căn bản của giai cấp thống trị, Nhà nước bắt buộc phải giải quyết các công việc chung (thủy lợi, trật tự, y tế) để duy trì sự tồn tại của chính xã hội đó."
+      },
+      {
+        "key": "B",
+        "text": "Nhà nước chỉ bảo vệ giai cấp bị trị và bỏ mặc hoàn toàn lợi ích của giai cấp cầm quyền."
+      },
+      {
+        "key": "C",
+        "text": "Tính giai cấp và tính xã hội hoàn toàn triệt tiêu lẫn nhau khiến không Nhà nước nào có cả hai."
+      },
+      {
+        "key": "D",
+        "text": "Nhà nước chỉ mang tính giai cấp vào ngày thường và chỉ mang tính xã hội vào ngày lễ."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Nếu một giai cấp thống trị chỉ đàn áp mà để xã hội sụp đổ vì thiếu trật tự, kinh tế đình trệ hay dịch bệnh tràn lan thì chính nền thống trị của họ cũng không thể tồn tại bền vững.",
+    "optionExplanations": {
+      "B": "Trong học thuyết Mác–Lênin, bản chất giai cấp gắn với giai cấp thống trị nắm giữ tư liệu sản xuất chủ yếu.",
+      "C": "Hai tính chất này luôn cùng tồn tại biện chứng trong mọi kiểu nhà nước lịch sử với mức độ biểu hiện khác nhau.",
+      "D": "Bản chất nhà nước mang tính ổn định xuyên suốt thời kỳ tồn tại của nó chứ không thay đổi theo lịch ngày lễ."
+    }
+  },
+  {
+    "prompt": "Tình huống nào minh họa chính xác \"chủ quyền quốc gia về mặt đối ngoại\" của một Nhà nước?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quốc gia tự quyết định đường lối ngoại giao, ký kết điều ước quốc tế và bình đẳng độc lập với các quốc gia khác mà không chịu sự áp đặt của nước ngoài."
+      },
+      {
+        "key": "B",
+        "text": "Nhà nước cưỡng chế thu thuế thu nhập cá nhân của công dân đang sinh sống tại nội địa."
+      },
+      {
+        "key": "C",
+        "text": "Cơ quan hành chính ban hành quy định về an toàn giao thông trong nội đô thành phố."
+      },
+      {
+        "key": "D",
+        "text": "Chính quyền địa phương tổ chức tiêm chủng mở rộng cho trẻ em trên địa bàn."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Chủ quyền quốc gia có hai mặt: đối nội (quyền tối cao trong phạm vi lãnh thổ) và đối ngoại (quyền độc lập, tự chủ, bình đẳng trong quan hệ quốc tế, không phụ thuộc nước khác).",
+    "optionExplanations": {
+      "B": "Thu thuế trong nước là biểu hiện của quyền lực công và chủ quyền đối nội.",
+      "C": "Quy định giao thông nội đô là thực thi thẩm quyền quản lý đối nội trong lãnh thổ quốc gia.",
+      "D": "Tổ chức tiêm chủng mở rộng là chức năng xã hội đối nội nhằm bảo vệ sức khỏe dân cư."
+    }
+  },
+  {
+    "prompt": "Phát biểu nào sau đây thể hiện sự phân biệt CHÍNH XÁC giữa \"bộ máy nhà nước\" và \"hệ thống chính trị\" ở Việt Nam?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hệ thống chính trị rộng hơn, bao gồm Đảng Cộng sản Việt Nam, Nhà nước và các tổ chức chính trị – xã hội; còn bộ máy nhà nước chỉ gồm hệ thống các cơ quan nhà nước từ trung ương đến địa phương."
+      },
+      {
+        "key": "B",
+        "text": "Bộ máy nhà nước bao trùm cả các tổ chức xã hội nghề nghiệp và các doanh nghiệp tư nhân."
+      },
+      {
+        "key": "C",
+        "text": "Hai khái niệm có phạm vi hoàn toàn trùng khớp từng thành viên một."
+      },
+      {
+        "key": "D",
+        "text": "Đảng Cộng sản Việt Nam là một phòng ban hành chính trực thuộc Bộ Nội vụ."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Nhà nước giữ vị trí trung tâm trong hệ thống chính trị nhưng không đồng nhất với toàn bộ hệ thống chính trị; cần tránh xếp nhầm tổ chức chính trị hay Mặt trận Tổ quốc vào cơ quan hành chính nhà nước.",
+    "optionExplanations": {
+      "B": "Doanh nghiệp tư nhân và hội nghề nghiệp không phải cơ quan công quyền cấu thành bộ máy nhà nước.",
+      "C": "Hệ thống chính trị có phạm vi rộng hơn hẳn vì còn bao gồm Đảng lãnh đạo và Mặt trận Tổ quốc cùng các đoàn thể.",
+      "D": "Đảng Cộng sản Việt Nam là lực lượng lãnh đạo Nhà nước và xã hội, hoàn toàn không trực thuộc cơ quan hành chính nhà nước."
+    }
+  },
+  {
+    "prompt": "Trong lịch sử các kiểu nhà nước, nhận định nào sau đây là SAI khi so sánh Nhà nước chủ nô và Nhà nước phong kiến?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ở Nhà nước chủ nô, nô lệ luôn được hưởng đầy đủ quyền công dân và quyền bầu cử ngang hàng với chủ nô."
+      },
+      {
+        "key": "B",
+        "text": "Cả hai kiểu nhà nước đều là công cụ bảo vệ quyền lợi của giai cấp bóc lột thiểu số."
+      },
+      {
+        "key": "C",
+        "text": "Nhà nước chủ nô gắn với chế độ chiếm hữu trực tiếp cả thân thể nô lệ như tài sản."
+      },
+      {
+        "key": "D",
+        "text": "Nhà nước phong kiến gắn với chế độ sở hữu ruộng đất phong kiến và sự phụ thuộc đẳng cấp của nông nô."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Ngay cả tại các nền \"dân chủ chủ nô\" cổ đại như Athens, nô lệ vẫn không được coi là công dân mà bị xem là công cụ biết nói thuộc sở hữu của chủ nô.",
+    "optionExplanations": {
+      "B": "Nhận định này đúng vì cả chủ nô và phong kiến đều là kiểu nhà nước dựa trên chế độ tư hữu và bóc lột giai cấp.",
+      "C": "Nhận định này đúng về đặc điểm kinh tế – pháp lý cốt lõi của chế độ chiếm hữu nô lệ.",
+      "D": "Nhận định này đúng về nền tảng kinh tế địa tô và quan hệ đẳng cấp của nhà nước phong kiến."
+    }
+  },
+  {
+    "prompt": "Theo học thuyết Mác–Lênin, lần phân công lao động xã hội thứ ba (thương nghiệp ra đời) có tác động đặc biệt nào thúc đẩy sự ra đời của Nhà nước?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Làm xuất hiện tầng lớp thương nhân không trực tiếp sản xuất nhưng tích tụ nhanh chóng của cải, đẩy nhanh phân hóa giàu nghèo và sự tan rã của chế độ thị tộc."
+      },
+      {
+        "key": "B",
+        "text": "Xóa bỏ hoàn toàn chế độ tư hữu và đưa xã hội quay trở lại săn bắt hái lượm."
+      },
+      {
+        "key": "C",
+        "text": "Khiến mọi thành viên trong thị tộc đều có thu nhập bằng nhau tuyệt đối."
+      },
+      {
+        "key": "D",
+        "text": "Thành lập ngay lập tức Liên hợp quốc để điều phối thương mại toàn cầu."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Ba lần phân công lao động xã hội lớn (chăn nuôi tách trồng trọt, thủ công nghiệp tách nông nghiệp, thương nghiệp ra đời) làm năng suất tăng mạnh, tư hữu củng cố và mâu thuẫn giai cấp gay gắt tới mức thị tộc không thể quản lý nổi.",
+    "optionExplanations": {
+      "B": "Thương nghiệp thúc đẩy mạnh mẽ trao đổi hàng hóa và tích tụ tư hữu chứ không xóa bỏ tư hữu.",
+      "C": "Phân hóa tài sản diễn ra sâu sắc hơn chứ không tạo bình quân thu nhập.",
+      "D": "Liên hợp quốc chỉ được thành lập năm 1945, sau khi Nhà nước ra đời hàng nghìn năm."
+    }
+  },
+  {
+    "prompt": "Cơ chế \"phân công, phối hợp và kiểm soát\" quyền lực nhà nước tại Việt Nam đòi hỏi điều nào sau đây giữa Quốc hội, Chính phủ và Tòa án?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mỗi cơ quan có chức năng hiến định riêng nhưng không tách biệt đối lập tuyệt đối, phải phối hợp thực hiện mục tiêu chung và kiểm soát lẫn nhau để ngăn lạm quyền."
+      },
+      {
+        "key": "B",
+        "text": "Tòa án được quyền tự do ban hành luật thay cho Quốc hội bất cứ khi nào muốn."
+      },
+      {
+        "key": "C",
+        "text": "Chính phủ được quyền hủy bỏ bản án xét xử đã có hiệu lực của Tòa án nhân dân tối cao."
+      },
+      {
+        "key": "D",
+        "text": "Quốc hội không được phép giám sát bất kỳ hoạt động chi tiêu ngân sách nào của Chính phủ."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Từ khóa \"kiểm soát\" được bổ sung vào Hiến pháp năm 2013 nhằm bảo đảm quyền lực thống nhất không dẫn đến tùy tiện, lạm quyền hay đùn đẩy trách nhiệm giữa lập pháp, hành pháp và tư pháp.",
+    "optionExplanations": {
+      "B": "Quyền lập hiến và lập pháp thuộc độc quyền của Quốc hội theo Hiến pháp năm 2013.",
+      "C": "Nguyên tắc độc lập xét xử cấm cơ quan hành pháp can thiệp hoặc hủy bỏ bản án tư pháp.",
+      "D": "Phê chuẩn quyết toán và giám sát ngân sách nhà nước là thẩm quyền quan trọng của Quốc hội đối với Chính phủ."
+    }
+  },
+  {
+    "prompt": "Sự khác biệt căn bản giữa \"tổ chức xã hội cộng sản nguyên thủy\" (thị tộc) với \"Nhà nước\" khi quản lý dân cư là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Thị tộc tập hợp thành viên dựa trên quan hệ huyết thống; Nhà nước phân chia và quản lý dân cư theo các đơn vị hành chính – lãnh thổ không phân biệt huyết thống."
+      },
+      {
+        "key": "B",
+        "text": "Thị tộc bắt buộc thu thuế thu nhập hằng tháng; Nhà nước hoàn toàn không có ngân sách."
+      },
+      {
+        "key": "C",
+        "text": "Thị tộc chỉ tồn tại trên đất liền; Nhà nước chỉ tồn tại trên tàu thủy."
+      },
+      {
+        "key": "D",
+        "text": "Thị tộc có bộ máy cảnh sát và nhà tù chuyên nghiệp; Nhà nước chỉ dựa vào lời khuyên."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Sự xáo trộn dân cư do buôn bán và di cư khiến quan hệ huyết thống không còn khả thi để quản lý xã hội, buộc Nhà nước phải ra đời và phân chia cư dân theo ranh giới lãnh thổ.",
+    "optionExplanations": {
+      "B": "Thuế là đặc trưng tài chính chỉ xuất hiện cùng Nhà nước để duy trì bộ máy công quyền.",
+      "C": "Cả thị tộc và Nhà nước đều gắn với khu vực cư trú trên đất liền chứ không giới hạn trên phương tiện di chuyển.",
+      "D": "Cảnh sát, quân đội và nhà tù là công cụ cưỡng chế đặc biệt chỉ xuất hiện từ khi có Nhà nước."
+    }
+  },
+  {
+    "prompt": "Một bạn cho rằng: \"Pháp luật chỉ xuất hiện để phục vụ bộ máy nhà nước nên Nhà nước không cần chịu sự ràng buộc của pháp luật.\" Nhận định này trái với nguyên tắc nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nguyên tắc Nhà nước pháp quyền."
+      },
+      {
+        "key": "B",
+        "text": "Nguyên tắc quân chủ chuyên chế."
+      },
+      {
+        "key": "C",
+        "text": "Nguyên tắc truyền ngôi theo huyết thống."
+      },
+      {
+        "key": "D",
+        "text": "Nguyên tắc tập quán bộ lạc nguyên thủy."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Trong Nhà nước pháp quyền xã hội chủ nghĩa Việt Nam, Hiến pháp và pháp luật giữ vị trí tối thượng; mọi cơ quan nhà nước và cán bộ công chức đều phải tổ chức, hoạt động trong khuôn khổ Hiến pháp và pháp luật.",
+    "optionExplanations": {
+      "B": "Quân chủ chuyên chế đặt ý chí nhà vua lên trên luật lệ, trái ngược nguyên tắc pháp quyền hiện đại.",
+      "C": "Truyền ngôi theo huyết thống là quy tắc kế vị phong kiến, không liên quan việc ràng buộc quyền lực bằng pháp luật.",
+      "D": "Tập quán nguyên thủy tồn tại khi chưa có Nhà nước lẫn pháp luật thành văn."
+    }
+  },
+  {
+    "prompt": "Chính phủ Việt Nam phải chịu trách nhiệm và báo cáo công tác trước hai chủ thể hiến định nào sau đây?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quốc hội và Chủ tịch nước (trong đó báo cáo công tác trước Quốc hội, Ủy ban Thường vụ Quốc hội và Chủ tịch nước)."
+      },
+      {
+        "key": "B",
+        "text": "Tòa án nhân dân cấp huyện và Hiệp hội doanh nghiệp."
+      },
+      {
+        "key": "C",
+        "text": "Viện kiểm sát nhân dân tối cao và Liên đoàn lao động."
+      },
+      {
+        "key": "D",
+        "text": "Chỉ duy nhất cộng đồng dân cư tại thủ đô Hà Nội."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Điều 94 Hiến pháp năm 2013 quy định Chính phủ chịu trách nhiệm trước Quốc hội và báo cáo công tác trước Quốc hội, Ủy ban Thường vụ Quốc hội, Chủ tịch nước.",
+    "optionExplanations": {
+      "B": "Chính phủ là cơ quan hành pháp cao nhất, không chịu trách nhiệm báo cáo trước tòa án cấp huyện hay hiệp hội.",
+      "C": "Viện kiểm sát không phải cơ quan cấp trên quản lý hay nhận báo cáo công tác của Chính phủ.",
+      "D": "Chính phủ phục vụ và chịu sự giám sát đại diện của Nhân dân cả nước thông qua Quốc hội chứ không riêng thủ đô."
+    }
+  },
+  {
+    "prompt": "Chức năng nào dưới đây KHÔNG thuộc thẩm quyền đặc thù của Viện kiểm sát nhân dân theo Điều 107 Hiến pháp năm 2013?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Trực tiếp tuyên bản án kết tội và quyết định mức hình phạt tù đối với bị cáo."
+      },
+      {
+        "key": "B",
+        "text": "Thực hành quyền công tố trong tố tụng hình sự."
+      },
+      {
+        "key": "C",
+        "text": "Kiểm sát hoạt động tư pháp trong các giai đoạn tố tụng."
+      },
+      {
+        "key": "D",
+        "text": "Góp phần bảo đảm pháp luật được chấp hành nghiêm chỉnh và thống nhất."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Cần phân biệt rạch ròi vai trò buộc tội/kiểm sát của Viện kiểm sát nhân dân với quyền xét xử/tuyên án duy nhất của Tòa án nhân dân.",
+    "optionExplanations": {
+      "B": "Thực hành quyền công tố là một trong hai chức năng hiến định trụ cột của Viện kiểm sát nhân dân.",
+      "C": "Kiểm sát hoạt động tư pháp giúp phát hiện và yêu cầu khắc phục vi phạm pháp luật trong điều tra, xét xử, thi hành án.",
+      "D": "Đây là mục tiêu bảo vệ pháp chế và quyền con người được nêu rõ tại khoản 3 Điều 107 Hiến pháp."
+    }
+  }
+]

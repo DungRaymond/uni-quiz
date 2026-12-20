@@ -37,11 +37,11 @@ try {
   const bankResponse = await fetch(base + '/api/quiz/bank');
   assert.equal(bankResponse.status, 200);
   const bankPayload = await bankResponse.json();
-  assert.equal(bankPayload.questions.length, 71);
-  assert.equal(bankPayload.answerKeys.length, 71);
+  assert.equal(bankPayload.questions.length, 140);
+  assert.equal(bankPayload.answerKeys.length, 140);
   assert.ok(bankPayload.answerKeys.every((item) => item.correctKey && item.explanation));
   const cachedBank = validateCache({ ...bankPayload, questions: bankPayload.questions.map((question) => ({ ...question, ...bankPayload.answerKeys.find((item) => item.id === question.id) })) });
-  assert.equal(cachedBank.questions.length, 71);
+  assert.equal(cachedBank.questions.length, 140);
   assert.equal(cachedBank.excluded, 0);
   assert.ok(cachedBank.questions.every((q) => q.correctKey && q.explanation));
   const cachedQuestions = sampleCachedQuestions(cachedBank);
@@ -59,8 +59,8 @@ try {
   const hardResponse = await fetch(base + '/api/quiz/bank?subject=pldc-hard');
   assert.equal(hardResponse.status, 200);
   const hardPayload = await hardResponse.json();
-  assert.equal(hardPayload.questions.length, 500);
-  assert.equal(hardPayload.answerKeys.length, 500);
+  assert.equal(hardPayload.questions.length, 600);
+  assert.equal(hardPayload.answerKeys.length, 600);
   const cachedHard = validateCache({ ...hardPayload, questions: hardPayload.questions.map((question) => ({ ...question, ...hardPayload.answerKeys.find((item) => item.id === question.id) })) });
   assert.equal(sampleCachedQuestions(cachedHard).length, 40);
   assert.ok(!html.includes(hardPayload.questions[0].prompt), 'SSR must not expose PLDC hard questions.');
@@ -68,8 +68,8 @@ try {
   const ldHardResponse = await fetch(base + '/api/quiz/bank?subject=ly-duoc-hard');
   assert.equal(ldHardResponse.status, 200);
   const ldHardPayload = await ldHardResponse.json();
-  assert.equal(ldHardPayload.questions.length, 210);
-  assert.equal(ldHardPayload.answerKeys.length, 210);
+  assert.equal(ldHardPayload.questions.length, 315);
+  assert.equal(ldHardPayload.answerKeys.length, 315);
   assert.ok(ldHardPayload.questions.every((q) => q.chapterId && q.chapterName));
   const cachedLdHard = validateCache({ ...ldHardPayload, questions: ldHardPayload.questions.map((question) => ({ ...question, ...ldHardPayload.answerKeys.find((item) => item.id === question.id) })) });
   assert.equal(sampleCachedQuestions(cachedLdHard).length, 40);
@@ -78,8 +78,8 @@ try {
   const yduocResponse = await fetch(base + '/api/quiz/bank?subject=modul-y-duoc');
   assert.equal(yduocResponse.status, 200);
   const yduocPayload = await yduocResponse.json();
-  assert.equal(yduocPayload.questions.length, 320);
-  assert.equal(yduocPayload.answerKeys.length, 320);
+  assert.equal(yduocPayload.questions.length, 420);
+  assert.equal(yduocPayload.answerKeys.length, 420);
   assert.ok(yduocPayload.questions.every((q) => q.chapterId && q.chapterName));
   const publicYDuocForms = yduocPayload.questions.filter((q) => q.inputFields);
   assert.equal(publicYDuocForms.length, 0);

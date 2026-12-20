@@ -1,0 +1,450 @@
+[
+  {
+    "prompt": "Một quy tắc xử sự có tính chất bắt buộc rất cao trong nội bộ một tập đoàn lớn, có chế tài phạt tiền lương nội bộ do Tổng giám đốc ban hành. Quy tắc đó có phải là \"pháp luật\" không?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Không, vì nó chỉ mang tính nội bộ tổ chức và không do Nhà nước ban hành hoặc thừa nhận với tính bắt buộc chung."
+      },
+      {
+        "key": "B",
+        "text": "Có, vì hễ có hình phạt bằng tiền thì mặc nhiên trở thành luật quốc gia."
+      },
+      {
+        "key": "C",
+        "text": "Có, nếu tập đoàn đó có trên một nghìn nhân viên làm việc."
+      },
+      {
+        "key": "D",
+        "text": "Không, chỉ vì văn bản đó được soạn thảo trên máy tính văn phòng."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Dù nội quy doanh nghiệp có chế tài kỷ luật nội bộ nhưng phạm vi chỉ ràng buộc người lao động của riêng doanh nghiệp đó và không có quyền lực cưỡng chế công cộng như pháp luật nhà nước.",
+    "optionExplanations": {
+      "B": "Chế tài phạt tiền nội bộ khác về bản chất với chế tài nhà nước mang tính quyền lực công.",
+      "C": "Số lượng nhân viên đông không biến một công ty tư nhân thành chủ thể có quyền lập pháp.",
+      "D": "Soạn thảo bằng máy tính không ảnh hưởng tới giá trị pháp lý; vấn đề cốt lõi nằm ở chủ thể ban hành và thuộc tính bắt buộc chung."
+    }
+  },
+  {
+    "prompt": "Khi nói \"pháp luật vừa là sản phẩm của ý chí giai cấp thống trị vừa phải phản ánh nhu cầu khách quan của xã hội\", câu nào cảnh báo đúng sai lầm cần tránh?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Không được coi ý chí giai cấp là hoàn toàn tùy tiện tách rời quy luật kinh tế – xã hội khách quan."
+      },
+      {
+        "key": "B",
+        "text": "Giai cấp thống trị muốn đặt ra quy tắc gì bất chấp thực tế cũng luôn thi hành hoàn hảo."
+      },
+      {
+        "key": "C",
+        "text": "Nhu cầu khách quan của xã hội tự biến thành điều luật mà không cần qua bộ máy nhà nước."
+      },
+      {
+        "key": "D",
+        "text": "Pháp luật chỉ tồn tại trong sách vở triết học chứ không điều chỉnh đời sống thực tế."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Ý chí chủ quan của nhà lập pháp bị giới hạn bởi trình độ phát triển kinh tế, văn hóa và đạo đức; nếu luật đi ngược quy luật khách quan thì sẽ không đi vào cuộc sống hoặc sớm bị đào thải.",
+    "optionExplanations": {
+      "B": "Luật xa rời thực tiễn sẽ vấp phải sự phản kháng xã hội và nhanh chóng mất tính khả thi.",
+      "C": "Điều kiện khách quan phải được thể chế hóa thông qua hoạt động lập pháp của Nhà nước mới thành pháp luật.",
+      "D": "Pháp luật là công cụ quản lý thực tiễn hàng ngày của mọi quốc gia hiện đại."
+    }
+  },
+  {
+    "prompt": "Ở một quốc gia theo truyền thống pháp luật Anh – Mỹ (Common Law), khi Tòa án cấp dưới giải quyết vụ việc tương tự với bản án trước đó của Tòa án cấp trên, thẩm phán phải dựa vào hình thức pháp luật nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tiền lệ pháp (án lệ)."
+      },
+      {
+        "key": "B",
+        "text": "Tập quán truyền miệng chưa từng được Tòa án xem xét."
+      },
+      {
+        "key": "C",
+        "text": "Điều ước thương mại của một doanh nghiệp nước ngoài."
+      },
+      {
+        "key": "D",
+        "text": "Quy chế câu lạc bộ thể thao địa phương."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Đặc trưng nổi bật của dòng họ Common Law là nguyên tắc tuân theo án lệ (stare decisis), trong đó lập luận pháp lý cốt lõi từ phán quyết cấp trên ràng buộc vụ việc tương tự về sau.",
+    "optionExplanations": {
+      "B": "Tập quán chưa được Tòa án thừa nhận không có hiệu lực ràng buộc của án lệ.",
+      "C": "Hợp đồng hay điều ước riêng của doanh nghiệp không tạo chuẩn mực xét xử cho toàn hệ thống tòa án.",
+      "D": "Quy chế câu lạc bộ không thuộc hệ thống nguồn pháp luật quốc gia."
+    }
+  },
+  {
+    "prompt": "Phát biểu nào sau đây phân tích CHÍNH XÁC nhất sự khác nhau giữa \"áp dụng pháp luật tương tự\" và \"áp dụng tập quán pháp\"?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Áp dụng tập quán pháp viện dẫn quy tắc ứng xử sẵn có trong đời sống được Nhà nước thừa nhận; tương tự pháp luật vận dụng quy phạm điều chỉnh vụ việc gần giống trong luật thành văn."
+      },
+      {
+        "key": "B",
+        "text": "Hai phương thức này hoàn toàn giống hệt nhau về nguồn gốc quy tắc."
+      },
+      {
+        "key": "C",
+        "text": "Áp dụng tương tự pháp luật cho phép thẩm phán tùy tiện bịa ra hình phạt hình sự mới."
+      },
+      {
+        "key": "D",
+        "text": "Áp dụng tập quán pháp luôn bắt buộc ưu tiên hơn cả quy định rõ ràng của luật thành văn."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Khi xảy ra khoảng trống pháp lý trong lĩnh vực dân sự, thứ tự ưu tiên theo Bộ luật Dân sự năm 2015 là: thỏa thuận hợp pháp -> luật -> tập quán -> tương tự pháp luật -> nguyên tắc cơ bản, án lệ và lẽ công bằng.",
+    "optionExplanations": {
+      "B": "Nguồn gốc khác hẳn nhau: một bên lấy từ phong tục cộng đồng, một bên suy chiếu từ điều luật tương tự sẵn có.",
+      "C": "Luật hình sự nghiêm cấm áp dụng tương tự để buộc tội hoặc đặt ra hình phạt mới.",
+      "D": "Tập quán chỉ áp dụng khi luật không có quy định và các bên cũng không có thỏa thuận."
+    }
+  },
+  {
+    "prompt": "Vì sao trong đời sống xã hội, có những hành vi bị lên án gay gắt về mặt đạo đức (ví dụ nói dối bạn thân để tránh đi chơi) nhưng KHÔNG bị xử lý bằng pháp luật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vì phạm vi điều chỉnh của đạo đức rộng hơn pháp luật; pháp luật chỉ can thiệp vào những hành vi xâm hại đến lợi ích mà Nhà nước thấy cần thiết phải bảo vệ bằng cưỡng chế."
+      },
+      {
+        "key": "B",
+        "text": "Vì pháp luật luôn khuyến khích công dân nói dối trong mọi tình huống."
+      },
+      {
+        "key": "C",
+        "text": "Vì người nói dối tự động bị coi là người mất năng lực hành vi dân sự."
+      },
+      {
+        "key": "D",
+        "text": "Vì các quy tắc đạo đức chỉ có giá trị trong trường học chứ không có ngoài xã hội."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Không phải mọi vi phạm đạo đức đều là vi phạm pháp luật; lạm dụng pháp luật cho những chuyện đời tư nhỏ nhặt sẽ xâm phạm quyền tự do cá nhân và làm quá tải bộ máy cưỡng chế.",
+    "optionExplanations": {
+      "B": "Nói dối trong một số bối cảnh nhất định như khai báo gian dối tại tòa hoặc lừa đảo chiếm đoạt tài sản vẫn bị xử lý nghiêm.",
+      "C": "Nói dối thông thường hoàn toàn không liên quan tới năng lực hành vi dân sự.",
+      "D": "Chuẩn mực đạo đức điều chỉnh rộng rãi mọi lĩnh vực quan hệ người với người trong toàn xã hội."
+    }
+  },
+  {
+    "prompt": "Khi một quy tắc tôn giáo mâu thuẫn trực tiếp với quy định cấm của pháp luật nhà nước (ví dụ hành vi xâm hại tính mạng người khác nhân danh tín ngưỡng), nguyên tắc nào được áp dụng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pháp luật nhà nước có hiệu lực bắt buộc tối cao và mọi công dân đều phải tuân thủ pháp luật, không được viện dẫn tín ngưỡng để vi phạm."
+      },
+      {
+        "key": "B",
+        "text": "Quy tắc tôn giáo luôn đứng trên Hiến pháp trong mọi trường hợp."
+      },
+      {
+        "key": "C",
+        "text": "Tín đồ tôn giáo được miễn hoàn toàn trách nhiệm hình sự khi xâm hại người khác."
+      },
+      {
+        "key": "D",
+        "text": "Cơ quan nhà nước phải tự động sửa luật cho phù hợp từng tín điều cực đoan."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Nhà nước tôn trọng quyền tự do tín ngưỡng, tôn giáo nhưng việc thực hành tín ngưỡng phải nằm trong khuôn khổ pháp luật và không xâm phạm quyền sống, quyền lợi hợp pháp của người khác.",
+    "optionExplanations": {
+      "B": "Hiến pháp và pháp luật giữ vị trí tối thượng thống nhất trên toàn lãnh thổ đối với mọi công dân.",
+      "C": "Không có quyền miễn trừ trách nhiệm hình sự nào cho hành vi bạo lực nhân danh tôn giáo.",
+      "D": "Nhà nước chỉ bảo vệ giá trị văn hóa lành mạnh chứ không hợp thức hóa hành vi gây hại."
+    }
+  },
+  {
+    "prompt": "Điểm yếu lớn nhất khiến hình thức \"tiền lệ pháp\" (án lệ) dễ gây khó khăn hơn so với văn bản quy phạm pháp luật đối với người dân bình thường là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Án lệ nằm rải rác trong khối lượng lớn bản án dài và phức tạp nên khó tra cứu hệ thống hóa, đòi hỏi kỹ năng phân tích pháp lý cao."
+      },
+      {
+        "key": "B",
+        "text": "Án lệ bị cấm lưu trữ bằng chữ viết nên không ai có thể đọc lại."
+      },
+      {
+        "key": "C",
+        "text": "Án lệ luôn hết hiệu lực chỉ sau đúng bảy ngày kể từ khi tuyên án."
+      },
+      {
+        "key": "D",
+        "text": "Án lệ không thể áp dụng cho bất kỳ tranh chấp tài sản nào."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Văn bản quy phạm pháp luật được pháp điển hóa theo chương, điều ngắn gọn nên dễ tiếp cận; còn án lệ gắn với bối cảnh tình tiết cụ thể nên cần sàng lọc kỹ yếu tố tương đồng khi áp dụng.",
+    "optionExplanations": {
+      "B": "Thực tế án lệ được công bố thành tuyển tập điện tử và sách in chính thức.",
+      "C": "Án lệ không có hạn dùng bảy ngày; nó có giá trị cho tới khi bị thay thế, bãi bỏ hoặc luật mới quy định khác.",
+      "D": "Phần lớn án lệ ở Việt Nam và thế giới giải quyết rất nhiều tranh chấp dân sự, kinh doanh và tài sản."
+    }
+  },
+  {
+    "prompt": "Trong lý luận về bản chất pháp luật, biểu hiện nào dưới đây phản ánh rõ nét nhất \"tính xã hội\" của pháp luật Việt Nam hiện nay?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pháp luật quy định chuẩn mực an toàn giao thông, bảo vệ môi trường, phòng chống dịch bệnh và hỗ trợ người yếu thế vì lợi ích chung của cộng đồng."
+      },
+      {
+        "key": "B",
+        "text": "Pháp luật chỉ bảo vệ đặc quyền riêng cho một dòng họ quý tộc duy nhất."
+      },
+      {
+        "key": "C",
+        "text": "Pháp luật cho phép doanh nghiệp tự do xả thải độc hại ra sông không cần xử lý."
+      },
+      {
+        "key": "D",
+        "text": "Pháp luật cấm hoàn toàn công dân tiếp cận giáo dục và dịch vụ y tế cơ bản."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Tính xã hội thể hiện vai trò phục vụ lợi ích cộng đồng rộng rãi, duy trì sự an toàn và thúc đẩy phát triển bền vững của toàn xã hội.",
+    "optionExplanations": {
+      "B": "Đặc quyền quý tộc là dấu hiệu đặc trưng của pháp luật phong kiến đẳng cấp.",
+      "C": "Xả thải độc hại xâm hại trực tiếp đến môi trường chung nên bị pháp luật nghiêm cấm và xử lý.",
+      "D": "Hiến pháp Việt Nam bảo đảm quyền học tập và chăm sóc sức khỏe cho mọi công dân."
+    }
+  },
+  {
+    "prompt": "Một sinh viên phát biểu: \"Pháp luật xã hội chủ nghĩa và pháp luật tư sản đều do giai cấp thống trị ban hành nên chúng không khác nhau về bản chất.\" Điểm sai của lập luận là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bỏ qua sự khác biệt căn bản về giai cấp thống trị đại diện: pháp luật xã hội chủ nghĩa thể hiện ý chí của đại đa số nhân dân lao động, còn pháp luật tư sản phản ánh ý chí của giai cấp tư sản thiểu số."
+      },
+      {
+        "key": "B",
+        "text": "Vì pháp luật tư sản hoàn toàn không có tính giai cấp."
+      },
+      {
+        "key": "C",
+        "text": "Vì pháp luật xã hội chủ nghĩa không tồn tại bất kỳ quy tắc bắt buộc nào."
+      },
+      {
+        "key": "D",
+        "text": "Vì hai kiểu pháp luật này không cùng sử dụng chữ viết để ban hành luật."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Mặc dù có thể kế thừa một số kỹ thuật lập pháp chung của nhân loại, các kiểu pháp luật khác nhau có cơ sở kinh tế và giai cấp nắm quyền hoàn toàn khác nhau.",
+    "optionExplanations": {
+      "B": "Theo học thuyết Mác–Lênin, mọi kiểu pháp luật đều mang tính giai cấp, kể cả pháp luật tư sản.",
+      "C": "Pháp luật xã hội chủ nghĩa vẫn mang đầy đủ thuộc tính bắt buộc chung và tính cưỡng chế nhà nước.",
+      "D": "Kỹ thuật văn bản thành văn là hình thức chung chứ không tạo nên sự khác biệt về bản chất giai cấp."
+    }
+  },
+  {
+    "prompt": "Khi xét đến \"nguồn pháp luật\" tại Việt Nam theo nghĩa hình thức, yếu tố nào dưới đây KHÔNG được coi là nguồn pháp luật chính thức?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bình luận cá nhân trên mạng xã hội của một người có nhiều lượt theo dõi."
+      },
+      {
+        "key": "B",
+        "text": "Văn bản quy phạm pháp luật do cơ quan có thẩm quyền ban hành."
+      },
+      {
+        "key": "C",
+        "text": "Tập quán được Nhà nước thừa nhận áp dụng theo điều kiện luật định."
+      },
+      {
+        "key": "D",
+        "text": "Án lệ đã được Hội đồng Thẩm phán lựa chọn và Chánh án công bố."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Nguồn pháp luật phải bảo đảm tính chính danh từ Nhà nước (văn bản quy phạm pháp luật, điều ước quốc tế được phê chuẩn, tập quán được thừa nhận, án lệ được công bố), không bao gồm quan điểm tự phát cá nhân.",
+    "optionExplanations": {
+      "B": "Văn bản quy phạm pháp luật là nguồn chủ yếu và quan trọng nhất của pháp luật Việt Nam.",
+      "C": "Tập quán pháp là nguồn bổ trợ hợp pháp khi đáp ứng đầy đủ điều kiện tại Bộ luật Dân sự.",
+      "D": "Án lệ đã công bố được các Tòa án nghiên cứu, áp dụng khi xét xử vụ việc có tình huống tương tự."
+    }
+  },
+  {
+    "prompt": "Một học giả nói rằng: \"Pháp luật chỉ có ý nghĩa khi có hành vi vi phạm xảy ra.\" Nhận định này bỏ quên khía cạnh quan trọng nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chức năng điều chỉnh và chức năng giáo dục hướng dẫn xử sự hợp pháp hằng ngày ngay cả khi không ai vi phạm."
+      },
+      {
+        "key": "B",
+        "text": "Chức năng in ấn văn bản để bán thu lợi nhuận."
+      },
+      {
+        "key": "C",
+        "text": "Chức năng thay thế hoàn toàn hệ thống giao thông vận tải."
+      },
+      {
+        "key": "D",
+        "text": "Chức năng bắt buộc mọi công dân phải phạm lỗi ít nhất một lần."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Đại đa số công dân tuân thủ pháp luật tự giác hằng ngày (ký hợp đồng, đi đúng làn đường, nộp thuế) nhờ khuôn mẫu điều chỉnh và tác động giáo dục của pháp luật chứ không đợi đến lúc bị cưỡng chế.",
+    "optionExplanations": {
+      "B": "Ban hành pháp luật là nhiệm vụ công phi lợi nhuận chứ không phải kinh doanh in ấn.",
+      "C": "Pháp luật điều chỉnh hành vi người tham gia giao thông chứ không thay thế cơ sở hạ tầng.",
+      "D": "Mục tiêu cốt lõi của pháp luật là phòng ngừa vi phạm chứ không khuyến khích phạm lỗi."
+    }
+  },
+  {
+    "prompt": "So với pháp luật chủ nô và pháp luật phong kiến, điểm tiến bộ nổi bật về hình thức pháp lý của pháp luật tư sản là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ghi nhận rộng rãi nguyên tắc bình đẳng hình thức trước pháp luật và phát triển mạnh kỹ thuật lập pháp hiến pháp, pháp điển hóa."
+      },
+      {
+        "key": "B",
+        "text": "Xóa bỏ hoàn toàn sự chênh lệch giàu nghèo trong xã hội tư bản."
+      },
+      {
+        "key": "C",
+        "text": "Cấm hoàn toàn quyền sở hữu tư nhân đối với mọi loại tài sản."
+      },
+      {
+        "key": "D",
+        "text": "Quay trở về sử dụng độc quyền tập quán truyền miệng bộ lạc."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Cách mạng tư sản đã thay thế trật tự đặc quyền đẳng cấp cha truyền con nối bằng Hiến pháp, các đạo luật thành văn minh bạch và nguyên tắc mọi công dân đều bình đẳng về mặt pháp lý trước Tòa án.",
+    "optionExplanations": {
+      "B": "Bất bình đẳng kinh tế thực tế vẫn tồn tại sâu sắc dù về mặt hình thức luật ghi nhận bình đẳng.",
+      "C": "Trái lại, pháp luật tư sản bảo vệ đặc biệt chặt chẽ chế độ sở hữu tư nhân về tư liệu sản xuất.",
+      "D": "Pháp luật tư sản thúc đẩy mạnh mẽ lập hiến và pháp điển hóa thay vì dựa vào tập quán bộ lạc."
+    }
+  },
+  {
+    "prompt": "Điều gì chứng minh rằng \"tính cưỡng chế\" của pháp luật vẫn tồn tại ngay cả đối với một điều luật trao quyền (ví dụ quyền sở hữu nhà hợp pháp)?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mọi chủ thể khác đều bị buộc tôn trọng quyền đó và nếu xâm phạm sẽ phải đối mặt với biện pháp cưỡng chế của Nhà nước."
+      },
+      {
+        "key": "B",
+        "text": "Người sở hữu nhà bắt buộc phải tự đập bỏ ngôi nhà của mình mỗi năm."
+      },
+      {
+        "key": "C",
+        "text": "Người sở hữu nhà không bao giờ được phép bán hoặc cho thuê tài sản."
+      },
+      {
+        "key": "D",
+        "text": "Nhà nước sẽ tịch thu ngay lập tức tài sản của bất kỳ ai sống yên ổn."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Tính cưỡng chế không đòi hỏi lúc nào cũng phải áp dụng hình phạt; nó là sức mạnh dự phòng bảo đảm quyền hợp pháp của chủ sở hữu không bị kẻ khác tự tiện xâm phạm.",
+    "optionExplanations": {
+      "B": "Quyền sở hữu bảo vệ tài sản hợp pháp của chủ sở hữu chứ không buộc phá hủy tài sản.",
+      "C": "Quyền định đoạt (bán, tặng cho, cho thuê) là một trong ba quyền năng cơ bản của chủ sở hữu.",
+      "D": "Pháp luật bảo vệ chặt chẽ tài sản hợp pháp và chỉ thu hồi trong trường hợp luật định có bồi thường."
+    }
+  },
+  {
+    "prompt": "Khái niệm \"chủ nghĩa lập hiến\" và việc xác lập vai trò tối cao của Hiến pháp hướng tới mục tiêu cốt lõi nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Giới hạn quyền lực nhà nước trong khuôn khổ pháp lý và bảo vệ các quyền cơ bản của con người, công dân."
+      },
+      {
+        "key": "B",
+        "text": "Trao cho cơ quan hành pháp quyền tùy tiện sửa mọi đạo luật bằng thông báo nội bộ."
+      },
+      {
+        "key": "C",
+        "text": "Loại bỏ hoàn toàn quyền tiếp cận thông tin pháp luật của công dân."
+      },
+      {
+        "key": "D",
+        "text": "Bắt buộc người dân tuân phục vô điều kiện mọi mệnh lệnh trái luật của quan chức."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Hiến pháp vừa trao thẩm quyền để bộ máy nhà nước hoạt động hiệu quả, vừa đặt ra ranh giới kiểm soát ngăn sự lạm quyền xâm hại quyền tự do, dân chủ của công dân.",
+    "optionExplanations": {
+      "B": "Cơ quan hành pháp tuyệt đối không được dùng văn bản dưới luật để trái hoặc sửa đổi đạo luật gốc.",
+      "C": "Công khai minh bạch Hiến pháp là nền tảng của xã hội pháp quyền dân chủ.",
+      "D": "Công dân có quyền khiếu nại, tố cáo các quyết định hoặc hành vi trái pháp luật của cán bộ công quyền."
+    }
+  },
+  {
+    "prompt": "Khi phân tích thuộc tính \"tính quy phạm phổ biến\" của pháp luật, trường hợp nào sau đây bị XẾP SAI nếu gọi là quy phạm phổ biến?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quyết định cá biệt của Chủ tịch Ủy ban nhân dân tỉnh thưởng tiền cho anh A vì nhặt được của rơi."
+      },
+      {
+        "key": "B",
+        "text": "Quy định mọi người đi xe mô tô phải đội mũ bảo hiểm đạt chuẩn."
+      },
+      {
+        "key": "C",
+        "text": "Quy định thời hiệu khởi kiện tranh chấp hợp đồng dân sự."
+      },
+      {
+        "key": "D",
+        "text": "Quy định mức thuế suất thu nhập doanh nghiệp theo luật thuế."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Quyết định khen thưởng cá nhân chỉ áp dụng đúng một lần cho đúng một người xác định nên là văn bản áp dụng cá biệt, thiếu tính quy phạm phổ biến lặp đi lặp lại.",
+    "optionExplanations": {
+      "B": "Quy định đội mũ bảo hiểm áp dụng lặp đi lặp lại cho mọi người tham gia giao thông bằng xe mô tô.",
+      "C": "Thời hiệu khởi kiện áp dụng thống nhất cho mọi tranh chấp hợp đồng thuộc phạm vi điều chỉnh.",
+      "D": "Mức thuế suất luật định ràng buộc chung tất cả các doanh nghiệp đáp ứng điều kiện pháp lý."
+    }
+  },
+  {
+    "prompt": "Trong mối quan hệ giữa \"ý thức pháp luật\" và \"hành vi thực hiện pháp luật\", nhận định nào sau đây là phù hợp thực tế nhất?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ý thức pháp luật đúng đắn là cơ sở quan trọng thúc đẩy tuân thủ tự giác, nhưng thực tế vẫn có người hiểu rõ luật vẫn cố tình vi phạm vì động cơ vụ lợi."
+      },
+      {
+        "key": "B",
+        "text": "Chỉ cần thuộc lòng mọi điều luật thì tự động không bao giờ xảy ra tội phạm."
+      },
+      {
+        "key": "C",
+        "text": "Người hoàn toàn không biết gì về pháp luật thì không bao giờ phạm lỗi."
+      },
+      {
+        "key": "D",
+        "text": "Ý thức pháp luật chỉ bao gồm sự sợ hãi hình phạt mà không có yếu tố tri thức hay thái độ."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Ý thức pháp luật gồm cả tri thức (hiểu biết) lẫn tâm lý, thái độ tôn trọng; vì vậy hiểu luật là điều kiện cần nhưng chưa đủ nếu thiếu ý thức chấp hành nghiêm minh và cơ chế giám sát.",
+    "optionExplanations": {
+      "B": "Thực tế nhiều vụ án tham nhũng hoặc lừa đảo do chính những người am hiểu sâu sắc quy định pháp luật thực hiện.",
+      "C": "Nguyên tắc chung là không được lấy sự thiếu hiểu biết pháp luật để mặc nhiên miễn trừ mọi trách nhiệm.",
+      "D": "Ý thức pháp luật là tổng thể tri thức, niềm tin, tình cảm và thái độ đánh giá về pháp luật chứ không riêng nỗi sợ."
+    }
+  }
+]

@@ -1951,31 +1951,31 @@
     "sourceNumber": 60,
     "chapterId": "dich-te-bao-dien-the",
     "chapterName": "Chương 2: Dịch cơ thể, Muối nước, Tế bào & Điện thế",
-    "prompt": "Điện thế nghỉ của tế bào là:",
+    "prompt": "Trong sinh lý học màng tế bào, khái niệm \"điện thế nghỉ của tế bào\" được định nghĩa chính xác là:",
     "options": [
       {
         "key": "A",
-        "text": "Hiệu điện thế qua màng lúc tế bào nghỉ, mặt trong âm hơn mặt ngoài."
+        "text": "Hiệu điện thế qua màng lúc tế bào nghỉ, mặt trong dương hơn mặt ngoài."
       },
       {
         "key": "B",
-        "text": "Hiệu điện thế chỉ xuất hiện trong pha tái cực của sợi thần kinh."
-      },
-      {
-        "key": "C",
         "text": "Biến đổi nhanh, thoáng qua của điện thế màng khi có kích thích đạt ngưỡng."
       },
       {
+        "key": "C",
+        "text": "Hiệu điện thế qua màng lúc tế bào nghỉ, mặt trong âm hơn mặt ngoài."
+      },
+      {
         "key": "D",
-        "text": "Hiệu điện thế qua màng lúc tế bào nghỉ, mặt trong dương hơn mặt ngoài."
+        "text": "Hiệu điện thế chỉ xuất hiện trong pha tái cực của sợi thần kinh."
       }
     ],
-    "correctKey": "A",
+    "correctKey": "C",
     "explanation": "Điện thế nghỉ là hiệu điện thế ổn định qua màng tế bào ở trạng thái nghỉ, trong đó mặt trong màng mang điện âm hơn so với mặt ngoài.",
     "optionExplanations": {
-      "B": "Điện thế nghỉ duy trì liên tục khi tế bào nghỉ, không chỉ xuất hiện trong pha tái cực.",
-      "C": "Biến đổi nhanh, thoáng qua khi kích thích đạt ngưỡng là định nghĩa của điện thế hoạt động.",
-      "D": "Ở trạng thái nghỉ, mặt trong màng âm hơn mặt ngoài (khoảng $-90\\text{ mV}$ ở ví dụ giáo trình), không phải dương hơn."
+      "A": "Ở trạng thái nghỉ, mặt trong màng âm hơn mặt ngoài (khoảng $-90\\text{ mV}$ ở ví dụ giáo trình), không phải dương hơn.",
+      "B": "Biến đổi nhanh, thoáng qua khi kích thích đạt ngưỡng là định nghĩa của điện thế hoạt động.",
+      "D": "Điện thế nghỉ duy trì liên tục khi tế bào nghỉ, không chỉ xuất hiện trong pha tái cực."
     },
     "active": true
   },
@@ -2083,31 +2083,31 @@
     "sourceNumber": 64,
     "chapterId": "dich-te-bao-dien-the",
     "chapterName": "Chương 2: Dịch cơ thể, Muối nước, Tế bào & Điện thế",
-    "prompt": "Điện thế hoạt động là:",
+    "prompt": "Trong sinh lý học mô hưng phấn, khái niệm \"điện thế hoạt động\" được định nghĩa chính xác là:",
     "options": [
       {
         "key": "A",
-        "text": "Đáp ứng xảy ra ngay cả khi cường độ kích thích thấp hơn ngưỡng."
-      },
-      {
-        "key": "B",
         "text": "Hiệu điện thế cố định của màng tế bào khi không có bất kỳ kích thích nào."
       },
       {
+        "key": "B",
+        "text": "Biến đổi nhanh, thoáng qua của điện thế màng khi kích thích đạt ngưỡng."
+      },
+      {
         "key": "C",
-        "text": "Sự khuếch tán chậm của nước qua lớp lipid kép trong môi trường đẳng trương."
+        "text": "Đáp ứng xảy ra ngay cả khi cường độ kích thích thấp hơn ngưỡng."
       },
       {
         "key": "D",
-        "text": "Biến đổi nhanh, thoáng qua của điện thế màng khi kích thích đạt ngưỡng."
+        "text": "Sự khuếch tán chậm của nước qua lớp lipid kép trong môi trường đẳng trương."
       }
     ],
-    "correctKey": "D",
+    "correctKey": "B",
     "explanation": "Điện thế hoạt động là sự biến đổi nhanh và thoáng qua của điện thế màng tế bào hưng phấn khi nhận được kích thích có cường độ đạt ngưỡng.",
     "optionExplanations": {
-      "A": "Kích thích dưới ngưỡng không phát sinh được điện thế hoạt động lan truyền.",
-      "B": "Hiệu điện thế khi không có kích thích là điện thế nghỉ.",
-      "C": "Di chuyển nước thụ động là thẩm thấu, không phải tín hiệu điện thế hoạt động."
+      "A": "Hiệu điện thế khi không có kích thích là điện thế nghỉ.",
+      "C": "Kích thích dưới ngưỡng không phát sinh được điện thế hoạt động lan truyền.",
+      "D": "Di chuyển nước thụ động là thẩm thấu, không phải tín hiệu điện thế hoạt động."
     },
     "active": true
   },
@@ -10556,6 +10556,3306 @@
       "A": "Adrenalin tác động lên đủ $3$ cơ chế (co mạch, giãn phế quản, hỗ trợ tim), không chỉ $2$.",
       "B": "Sau khi tái tiếp xúc chỉ chia $2$ pha (sớm và muộn), không phải $3$ pha.",
       "D": "Lần đầu chỉ mới mẫn cảm tạo IgE gắn dưỡng bào; cần có $2$ lần tiếp xúc mới kích hoạt phóng hạt."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-321",
+    "sourceNumber": 321,
+    "chapterId": "dai-cuong-benh-sinh",
+    "chapterName": "Chương 1: Đại cương cơ thể người & Bệnh sinh",
+    "prompt": "Trong cơ chế điều hòa chức năng của cơ thể, ví dụ nào sau đây là điều hòa ngược dương tính?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Trong chuyển dạ, oxytocin làm tử cung co bóp, co bóp lại kích thích tiết thêm oxytocin cho đến khi thai được sổ."
+      },
+      {
+        "key": "B",
+        "text": "Đường huyết tăng kích thích tiết insulin làm đường huyết giảm trở về bình thường."
+      },
+      {
+        "key": "C",
+        "text": "Huyết áp tăng kích hoạt thụ thể áp lực ở xoang động mạch cảnh làm nhịp tim chậm lại."
+      },
+      {
+        "key": "D",
+        "text": "Thân nhiệt tăng kích thích tiết mồ hôi và giãn mạch da làm thân nhiệt giảm."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Điều hòa ngược dương tính khuếch đại kích thích ban đầu cho đến khi đạt đỉnh, như vòng oxytocin trong chuyển dạ hay quá trình đông máu. Ba ví dụ còn lại đều đưa chỉ số về mức bình thường nên là điều hòa ngược âm tính.",
+    "optionExplanations": {
+      "B": "Insulin làm giảm đường huyết khi đường huyết tăng, tức là đảo ngược thay đổi ban đầu theo kiểu âm tính.",
+      "C": "Phản xạ áp lực làm giảm nhịp tim khi huyết áp tăng đưa huyết áp về bình thường, đây là cơ chế âm tính.",
+      "D": "Tiết mồ hôi và giãn mạch làm giảm thân nhiệt đã tăng nên cũng là điều hòa ngược âm tính."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-322",
+    "sourceNumber": 322,
+    "chapterId": "dai-cuong-benh-sinh",
+    "chapterName": "Chương 1: Đại cương cơ thể người & Bệnh sinh",
+    "prompt": "Trong cung phản xạ, bộ phận nào tiếp nhận kích thích và biến đổi thành xung thần kinh?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Thụ thể cảm giác."
+      },
+      {
+        "key": "B",
+        "text": "Đường truyền ra (ly tâm)."
+      },
+      {
+        "key": "C",
+        "text": "Cơ quan đáp ứng."
+      },
+      {
+        "key": "D",
+        "text": "Trung tâm tích hợp thần kinh."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Cung phản xạ gồm thụ thể, đường truyền vào, trung tâm tích hợp, đường truyền ra và cơ quan đáp ứng. Thụ thể là bộ phận đầu tiên tiếp nhận kích thích và chuyển thành xung thần kinh để đưa về trung tâm.",
+    "optionExplanations": {
+      "B": "Đường truyền ra dẫn lệnh từ trung tâm đến cơ quan đáp ứng, đây là bước sau cùng của cung phản xạ.",
+      "C": "Cơ quan đáp ứng như cơ hoặc tuyến chỉ thực hiện phản ứng khi nhận lệnh từ đường truyền ra.",
+      "D": "Trung tâm tích hợp phân tích thông tin đến rồi ra lệnh đáp ứng chứ không trực tiếp tiếp nhận kích thích từ môi trường."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-323",
+    "sourceNumber": 323,
+    "chapterId": "dai-cuong-benh-sinh",
+    "chapterName": "Chương 1: Đại cương cơ thể người & Bệnh sinh",
+    "prompt": "Vi khuẩn lao gây bệnh lao phổi ở một người suy dinh dưỡng nặng. Phân tích vai trò của hai yếu tố này trong bệnh nguyên học:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vi khuẩn lao là nguyên nhân, suy dinh dưỡng là điều kiện thuận lợi làm bệnh dễ phát sinh và nặng hơn."
+      },
+      {
+        "key": "B",
+        "text": "Cả hai đều là nguyên nhân, không có yếu tố điều kiện."
+      },
+      {
+        "key": "C",
+        "text": "Suy dinh dưỡng là nguyên nhân, vi khuẩn lao là điều kiện thuận lợi."
+      },
+      {
+        "key": "D",
+        "text": "Vi khuẩn lao là điều kiện, suy dinh dưỡng là hậu quả của bệnh."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Nguyên nhân là yếu tố bắt buộc có mặt, quyết định đặc hiệu của bệnh, ở đây là vi khuẩn lao. Suy dinh dưỡng làm giảm sức đề kháng nên chỉ là điều kiện thuận lợi làm bệnh dễ phát sinh và tiến triển nặng hơn.",
+    "optionExplanations": {
+      "B": "Điều kiện không gây bệnh đặc hiệu mà chỉ tạo thuận lợi, nên suy dinh dưỡng không thể là nguyên nhân.",
+      "C": "Không có vi khuẩn lao thì không thể mắc bệnh lao, nên suy dinh dưỡng không thể đóng vai trò nguyên nhân đặc hiệu.",
+      "D": "Suy dinh dưỡng có trước nhiễm lao trong tình huống này nên không phải hậu quả của bệnh lao."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-324",
+    "sourceNumber": 324,
+    "chapterId": "dai-cuong-benh-sinh",
+    "chapterName": "Chương 1: Đại cương cơ thể người & Bệnh sinh",
+    "prompt": "Thời kỳ từ lúc tác nhân gây bệnh xâm nhập cơ thể đến khi xuất hiện triệu chứng đầu tiên của bệnh được gọi là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Thời kỳ toàn phát."
+      },
+      {
+        "key": "B",
+        "text": "Thời kỳ lui bệnh và kết thúc."
+      },
+      {
+        "key": "C",
+        "text": "Thời kỳ ủ bệnh (tiềm tàng)."
+      },
+      {
+        "key": "D",
+        "text": "Thời kỳ khởi phát (tiền triệu)."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Bốn thời kỳ của bệnh là ủ bệnh, khởi phát, toàn phát và kết thúc. Thời kỳ ủ bệnh (tiềm tàng) kéo dài từ lúc tác nhân xâm nhập đến khi có triệu chứng đầu tiên, người bệnh thường chưa có biểu hiện lâm sàng.",
+    "optionExplanations": {
+      "A": "Thời kỳ toàn phát là lúc các triệu chứng điển hình biểu hiện đầy đủ và rõ nhất.",
+      "B": "Thời kỳ kết thúc ứng với giai đoạn bệnh thoái lui, khỏi hoặc để lại di chứng.",
+      "D": "Thời kỳ khởi phát bắt đầu khi đã có những triệu chứng đầu tiên, thường chưa điển hình."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-325",
+    "sourceNumber": 325,
+    "chapterId": "dich-te-bao-dien-the",
+    "chapterName": "Chương 2: Dịch cơ thể, Muối nước, Tế bào & Điện thế",
+    "prompt": "Cơ chế chính gây phù ở bệnh nhân hội chứng thận hư là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tăng áp lực thủy tĩnh mao mạch do suy tim."
+      },
+      {
+        "key": "B",
+        "text": "Tăng tính thấm thành mạch do phản ứng viêm cấp."
+      },
+      {
+        "key": "C",
+        "text": "Giảm áp lực keo huyết tương do mất albumin qua nước tiểu, làm nước thoát khỏi mao mạch ra khoảng kẽ."
+      },
+      {
+        "key": "D",
+        "text": "Tắc nghẽn mạch bạch huyết dẫn lưu dịch kẽ."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Hội chứng thận hư mất nhiều protein, chủ yếu albumin, qua nước tiểu làm giảm áp lực keo huyết tương. Theo cân bằng Starling, lực giữ nước trong lòng mạch giảm nên dịch thoát ra khoảng kẽ gây phù.",
+    "optionExplanations": {
+      "A": "Tăng áp lực thủy tĩnh do suy tim là cơ chế phù ở bệnh nhân suy tim phải, không phải cơ chế chính của hội chứng thận hư.",
+      "B": "Tăng tính thấm do viêm gây phù tại ổ viêm khu trú, không phải phù toàn thân do mất albumin.",
+      "D": "Tắc mạch bạch huyết gây phù bạch huyết như trong bệnh giun chỉ, không đặc trưng cho hội chứng thận hư."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-326",
+    "sourceNumber": 326,
+    "chapterId": "dich-te-bao-dien-the",
+    "chapterName": "Chương 2: Dịch cơ thể, Muối nước, Tế bào & Điện thế",
+    "prompt": "Mỗi chu kỳ hoạt động của bơm $\\text{Na}^+/\\text{K}^+$-ATPase vận chuyển các ion như thế nào qua màng tế bào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bơm 2 ion $\\text{Na}^+$ ra ngoài và 3 ion $\\text{K}^+$ vào trong, tiêu tốn ATP."
+      },
+      {
+        "key": "B",
+        "text": "Bơm 3 ion $\\text{Na}^+$ ra ngoài và 2 ion $\\text{K}^+$ vào trong, tiêu tốn ATP."
+      },
+      {
+        "key": "C",
+        "text": "Bơm 3 ion $\\text{Na}^+$ vào trong và 2 ion $\\text{K}^+$ ra ngoài, không tiêu tốn ATP."
+      },
+      {
+        "key": "D",
+        "text": "Bơm 1 ion $\\text{Na}^+$ ra ngoài và 1 ion $\\text{K}^+$ vào trong theo gradient nồng độ."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Bơm $\\text{Na}^+/\\text{K}^+$-ATPase là vận chuyển tích cực nguyên phát, mỗi chu kỳ thủy phân 1 ATP để đưa 3 $\\text{Na}^+$ ra và 2 $\\text{K}^+$ vào. Tỉ lệ này tạo ra điện tích dương dư ngoài bào, góp phần duy trì điện thế nghỉ.",
+    "optionExplanations": {
+      "A": "Tỉ lệ 2 ra và 3 vào bị đảo ngược so với thực tế nên không tạo được chênh lệch điện thế phù hợp.",
+      "C": "Chiều bơm bị đảo ngược; $\\text{Na}^+$ luôn được bơm ra ngoài và vận chuyển tích cực cần năng lượng ATP.",
+      "D": "Tỉ lệ 1:1 không đúng với cơ chế của bơm, vận chuyển ngược gradient bắt buộc tiêu tốn năng lượng."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-327",
+    "sourceNumber": 327,
+    "chapterId": "dich-te-bao-dien-the",
+    "chapterName": "Chương 2: Dịch cơ thể, Muối nước, Tế bào & Điện thế",
+    "prompt": "Trong thời kỳ trơ tuyệt đối của điện thế hoạt động, tế bào thần kinh không thể phát sinh điện thế hoạt động thứ hai dù kích thích rất mạnh vì:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Các kênh $\\text{K}^+$ đã đóng hoàn toàn."
+      },
+      {
+        "key": "B",
+        "text": "Bơm $\\text{Na}^+/\\text{K}^+$-ATPase đã ngừng hoạt động."
+      },
+      {
+        "key": "C",
+        "text": "Các kênh $\\text{Na}^+$ phụ thuộc điện thế đang ở trạng thái bất hoạt."
+      },
+      {
+        "key": "D",
+        "text": "Nồng độ $\\text{Na}^+$ nội bào đã bằng ngoại bào."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Sau khi kênh $\\text{Na}^+$ mở ở pha khử cực, cổng bất hoạt đóng lại và chỉ mở lại khi màng tái cực. Trong thời gian đó kênh không thể mở thêm nên không có điện thế hoạt động mới, đó chính là thời kỳ trơ tuyệt đối.",
+    "optionExplanations": {
+      "A": "Kênh $\\text{K}^+$ mở trong pha tái cực nên không thể là nguyên nhân khiến không có điện thế mới.",
+      "B": "Bơm vẫn hoạt động liên tục sau điện thế hoạt động nên không phải lý do của thời kỳ trơ.",
+      "D": "Một điện thế hoạt động chỉ làm dịch chuyển rất ít ion nên chênh lệch nồng độ $\\text{Na}^+$ vẫn được duy trì."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-328",
+    "sourceNumber": 328,
+    "chapterId": "dich-te-bao-dien-the",
+    "chapterName": "Chương 2: Dịch cơ thể, Muối nước, Tế bào & Điện thế",
+    "prompt": "Vì sao sợi thần kinh có bao myelin dẫn truyền xung nhanh hơn sợi không có myelin cùng đường kính?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bao myelin tạo thêm năng lượng cho dòng ion."
+      },
+      {
+        "key": "B",
+        "text": "Xung chỉ khử cực tại các eo Ranvier và lan truyền theo kiểu nhảy cóc."
+      },
+      {
+        "key": "C",
+        "text": "Bao myelin làm tăng số lượng kênh $\\text{K}^+$ dọc sợi."
+      },
+      {
+        "key": "D",
+        "text": "Bao myelin làm giảm điện thế nghỉ của sợi."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Bao myelin là chất cách điện nên điện thế hoạt động chỉ xuất hiện ở các eo Ranvier và dòng điện cục bộ truyền nhảy từ eo này sang eo kế tiếp. Dẫn truyền nhảy cóc nhanh hơn và tiết kiệm năng lượng hơn.",
+    "optionExplanations": {
+      "A": "Bao myelin là lớp cách điện, không sinh ra năng lượng cho dòng ion.",
+      "C": "Kênh ion tập trung chủ yếu ở eo Ranvier chứ không phân bố dọc cả sợi có myelin.",
+      "D": "Bao myelin không thay đổi điện thế nghỉ, tác dụng chính là cách điện và dẫn truyền nhảy cóc."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-329",
+    "sourceNumber": 329,
+    "chapterId": "viem-dieu-nhiet-sot",
+    "chapterName": "Chương 3: Viêm, Điều nhiệt & Sốt",
+    "prompt": "Dịch rỉ viêm khác dịch thấm ở đặc điểm nào sau đây?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dịch rỉ viêm chỉ gặp khi tăng áp lực thủy tĩnh do suy tim."
+      },
+      {
+        "key": "B",
+        "text": "Dịch rỉ viêm giàu protein (trên 30 g/L), nhiều bạch cầu và phản ứng Rivalta dương tính."
+      },
+      {
+        "key": "C",
+        "text": "Dịch rỉ viêm trong suốt và có tỉ trọng thấp hơn 1,010."
+      },
+      {
+        "key": "D",
+        "text": "Dịch rỉ viêm nghèo protein, ít tế bào và phản ứng Rivalta âm tính."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Ở ổ viêm, thành mạch tăng tính thấm nên protein và bạch cầu thoát ra, tạo dịch rỉ viêm giàu protein, nhiều tế bào và Rivalta dương tính. Dịch thấm sinh ra do thay đổi áp lực nên nghèo protein, Rivalta âm tính.",
+    "optionExplanations": {
+      "A": "Tăng áp lực thủy tĩnh do suy tim gây dịch thấm, không phải dịch rỉ viêm.",
+      "C": "Tỉ trọng dưới 1,010 và trong suốt là đặc điểm của dịch thấm, trong khi dịch rỉ viêm có tỉ trọng cao hơn.",
+      "D": "Đặc điểm nghèo protein và Rivalta âm tính là của dịch thấm, ngược với dịch rỉ viêm."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-330",
+    "sourceNumber": 330,
+    "chapterId": "viem-dieu-nhiet-sot",
+    "chapterName": "Chương 3: Viêm, Điều nhiệt & Sốt",
+    "prompt": "Vì sao corticosteroid có tác dụng kháng viêm phổ rộng hơn so với thuốc kháng viêm không steroid (NSAID)?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Corticosteroid ức chế cyclooxygenase mạnh hơn NSAID."
+      },
+      {
+        "key": "B",
+        "text": "Corticosteroid ức chế phospholipase $\\text{A}_2$ nên giảm tạo cả prostaglandin lẫn leukotriene, còn NSAID chỉ ức chế cyclooxygenase."
+      },
+      {
+        "key": "C",
+        "text": "Corticosteroid chỉ ức chế lipoxygenase, còn NSAID ức chế phospholipase $\\text{A}_2$."
+      },
+      {
+        "key": "D",
+        "text": "Corticosteroid kích thích tiết histamin để giảm viêm."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Phospholipase $\\text{A}_2$ giải phóng acid arachidonic từ màng. Corticosteroid ức chế enzym này nên chặn cả con đường cyclooxygenase (prostaglandin, thromboxane) và lipoxygenase (leukotriene), trong khi NSAID chỉ ức chế cyclooxygenase.",
+    "optionExplanations": {
+      "A": "Mức ức chế cyclooxygenase không phải điểm khác biệt chính vì NSAID đã tác động trực tiếp lên enzym này.",
+      "C": "Vai trò của hai nhóm thuốc bị đảo ngược; NSAID không tác động lên phospholipase $\\text{A}_2$.",
+      "D": "Kích thích tiết histamin làm tăng phản ứng viêm chứ không phải giảm viêm."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-331",
+    "sourceNumber": 331,
+    "chapterId": "viem-dieu-nhiet-sot",
+    "chapterName": "Chương 3: Viêm, Điều nhiệt & Sốt",
+    "prompt": "Cơ chế khởi phát sốt do nhiễm khuẩn là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Giảm tiết mồ hôi do tổn thương tuyến mồ hôi."
+      },
+      {
+        "key": "B",
+        "text": "Chất gây sốt nội sinh ($\\text{IL-1}$, $\\text{IL-6}$, $\\text{TNF-}\\alpha$) kích thích tăng tổng hợp $\\text{PGE}_2$ ở vùng dưới đồi, nâng điểm đặt nhiệt lên cao hơn."
+      },
+      {
+        "key": "C",
+        "text": "Tăng sinh nhiệt quá mức vượt khả năng thải nhiệt trong khi điểm đặt nhiệt không đổi."
+      },
+      {
+        "key": "D",
+        "text": "Vi khuẩn trực tiếp làm hỏng trung tâm điều nhiệt vùng dưới đồi."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Chất gây sốt ngoại sinh kích thích đại thực bào tiết các cytokine như $\\text{IL-1}$, $\\text{IL-6}$, $\\text{TNF-}\\alpha$. Các chất này làm tăng $\\text{PGE}_2$ ở vùng dưới đồi, nâng điểm đặt nhiệt nên cơ thể co mạch, run để tăng thân nhiệt tới mức mới.",
+    "optionExplanations": {
+      "A": "Giảm tiết mồ hôi chỉ là hệ quả trong giai đoạn sốt tăng, không phải cơ chế khởi phát.",
+      "C": "Đây là cơ chế của tăng thân nhiệt thụ động như say nóng, không phải sốt.",
+      "D": "Trong sốt, trung tâm điều nhiệt vẫn nguyên vẹn nhưng điểm đặt nhiệt được nâng cao."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-332",
+    "sourceNumber": 332,
+    "chapterId": "viem-dieu-nhiet-sot",
+    "chapterName": "Chương 3: Viêm, Điều nhiệt & Sốt",
+    "prompt": "Bệnh nhân say nóng (tăng thân nhiệt do môi trường) dùng paracetamol nhưng thân nhiệt không giảm. Giải thích hợp lý nhất là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Paracetamol làm tăng sinh nhiệt ở mô mỡ."
+      },
+      {
+        "key": "B",
+        "text": "Say nóng là một dạng sốt do virus."
+      },
+      {
+        "key": "C",
+        "text": "Say nóng không do nâng điểm đặt nhiệt qua $\\text{PGE}_2$, nên thuốc hạ sốt không có đích tác dụng."
+      },
+      {
+        "key": "D",
+        "text": "Paracetamol chỉ có tác dụng ở người trên 60 tuổi."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Paracetamol ức chế tổng hợp $\\text{PGE}_2$ ở vùng dưới đồi nên chỉ hạ sốt khi điểm đặt nhiệt bị nâng cao. Ở say nóng, điểm đặt nhiệt không đổi mà cơ thể không thải đủ nhiệt, nên cần làm mát vật lý.",
+    "optionExplanations": {
+      "A": "Paracetamol không làm tăng sinh nhiệt ở mô mỡ, mà tác động chủ yếu lên $\\text{PGE}_2$ trung ương.",
+      "B": "Say nóng là rối loạn thải nhiệt do môi trường chứ không phải nhiễm virus.",
+      "D": "Tác dụng hạ sốt của paracetamol không phụ thuộc nhóm tuổi theo cách này."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-333",
+    "sourceNumber": 333,
+    "chapterId": "chuyen-hoa",
+    "chapterName": "Chương 4: Chuyển hóa năng lượng & Đái tháo đường",
+    "prompt": "Loại chất vận chuyển glucose nào phụ thuộc insulin và có nhiều ở cơ vân và mô mỡ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "GLUT4."
+      },
+      {
+        "key": "B",
+        "text": "GLUT2."
+      },
+      {
+        "key": "C",
+        "text": "GLUT1."
+      },
+      {
+        "key": "D",
+        "text": "GLUT3."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Insulin gắn thụ thể làm các túi chứa GLUT4 hòa vào màng tế bào cơ vân và mô mỡ, tăng hấp thu glucose. Thiếu insulin hoặc đề kháng insulin làm hấp thu này giảm và gây tăng đường huyết.",
+    "optionExplanations": {
+      "B": "GLUT2 có ở gan và tế bào beta tụy, vận chuyển glucose không phụ thuộc insulin.",
+      "C": "GLUT1 có ở hồng cầu và hàng rào máu não, vận chuyển glucose không phụ thuộc insulin.",
+      "D": "GLUT3 có ở nơ-ron thần kinh, không phụ thuộc insulin."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-334",
+    "sourceNumber": 334,
+    "chapterId": "chuyen-hoa",
+    "chapterName": "Chương 4: Chuyển hóa năng lượng & Đái tháo đường",
+    "prompt": "Cơ chế bệnh sinh chính của đái tháo đường típ 1 là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phá hủy tự miễn tế bào beta đảo tụy dẫn đến thiếu insulin tuyệt đối."
+      },
+      {
+        "key": "B",
+        "text": "Tăng tiết glucagon do u tế bào alpha."
+      },
+      {
+        "key": "C",
+        "text": "Đề kháng insulin ở mô đích kèm tiết insulin tương đối giảm."
+      },
+      {
+        "key": "D",
+        "text": "Tăng tiết cortisol do u thượng thận."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Đái tháo đường típ 1 xuất hiện khi hệ miễn dịch phá hủy tế bào beta đảo tụy làm cơ thể gần như không sản xuất insulin, bệnh nhân bắt buộc dùng insulin ngoại sinh. Típ 2 mới có đề kháng insulin là chủ yếu.",
+    "optionExplanations": {
+      "B": "U tế bào alpha tiết glucagon gây tăng đường huyết thứ phát chứ không phải cơ chế típ 1.",
+      "C": "Đề kháng insulin kèm tiết insulin giảm tương đối là cơ chế của đái tháo đường típ 2.",
+      "D": "Tăng cortisol gây đái tháo đường thứ phát (hội chứng Cushing), không phải típ 1."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-335",
+    "sourceNumber": 335,
+    "chapterId": "chuyen-hoa",
+    "chapterName": "Chương 4: Chuyển hóa năng lượng & Đái tháo đường",
+    "prompt": "Xét nghiệm $\\text{HbA1c}$ phản ánh nồng độ glucose máu trung bình trong khoảng thời gian nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Khoảng 1 năm trước."
+      },
+      {
+        "key": "B",
+        "text": "Vài giờ trước khi lấy máu."
+      },
+      {
+        "key": "C",
+        "text": "Khoảng 1 ngày trước."
+      },
+      {
+        "key": "D",
+        "text": "Khoảng 2–3 tháng trước đó."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Glucose gắn không enzym vào hemoglobin tỉ lệ với đường huyết, mà hồng cầu sống khoảng 120 ngày. Vì vậy $\\text{HbA1c}$ phản ánh đường huyết trung bình khoảng 2–3 tháng gần nhất.",
+    "optionExplanations": {
+      "A": "Một năm vượt quá vòng đời hồng cầu nên $\\text{HbA1c}$ không phản ánh khoảng thời gian đó.",
+      "B": "Vài giờ là phạm vi của đường huyết mao mạch lúc đói hoặc sau ăn, không phải $\\text{HbA1c}$.",
+      "C": "Một ngày quá ngắn so với vòng đời hồng cầu 120 ngày quyết định chỉ số này."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-336",
+    "sourceNumber": 336,
+    "chapterId": "chuyen-hoa",
+    "chapterName": "Chương 4: Chuyển hóa năng lượng & Đái tháo đường",
+    "prompt": "Nhiễm toan ceton trong đái tháo đường (DKA) xảy ra chủ yếu do:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Thiếu insulin làm tăng phân giải mỡ, gan tạo nhiều thể ceton (acid acetoacetic, beta-hydroxybutyric) gây toan chuyển hóa."
+      },
+      {
+        "key": "B",
+        "text": "Ứ đọng $\\text{CO}_2$ do suy hô hấp."
+      },
+      {
+        "key": "C",
+        "text": "Thừa insulin gây hạ đường huyết nặng."
+      },
+      {
+        "key": "D",
+        "text": "Giảm tạo thể ceton do tăng hấp thu glucose."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Thiếu insulin làm mô mỡ tăng phân giải lipid giải phóng acid béo, gan oxy hóa thành thể ceton là các acid tương đối mạnh. Hậu quả là toan chuyển hóa tăng khoảng trống anion kèm mất nước do lợi niệu thẩm thấu.",
+    "optionExplanations": {
+      "B": "Toan hô hấp do ứ $\\text{CO}_2$ khác với toan chuyển hóa do ceton.",
+      "C": "Thừa insulin gây hạ đường huyết chứ không gây toan ceton.",
+      "D": "Khi thiếu insulin, glucose không vào được tế bào nên không thể làm giảm tạo ceton."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-337",
+    "sourceNumber": 337,
+    "chapterId": "mau-tao-mau",
+    "chapterName": "Chương 5: Máu, Nhóm máu & Rối loạn tạo máu",
+    "prompt": "Erythropoietin được sản xuất chủ yếu ở cơ quan nào và có tác dụng gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Thận, kích thích tủy xương tăng sinh hồng cầu khi thiếu oxy mô."
+      },
+      {
+        "key": "B",
+        "text": "Gan, kích thích sản xuất tiểu cầu."
+      },
+      {
+        "key": "C",
+        "text": "Tủy xương, ức chế tạo hồng cầu."
+      },
+      {
+        "key": "D",
+        "text": "Lách, kích thích tăng sinh bạch cầu hạt."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Các tế bào cạnh ống thận tiết erythropoietin khi phát hiện thiếu oxy mô. Hormon này gắn thụ thể trên tiền hồng cầu trong tủy xương, kích thích tăng sinh và biệt hóa hồng cầu nên bệnh thận mạn thường gây thiếu máu.",
+    "optionExplanations": {
+      "B": "Gan tiết thrombopoietin điều hòa tiểu cầu chứ không phải erythropoietin chính.",
+      "C": "Tủy xương là cơ quan đích của hormon, hormon kích thích chứ không ức chế tạo hồng cầu.",
+      "D": "Lách không phải nguồn erythropoietin và không điều hòa bạch cầu hạt theo cơ chế này."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-338",
+    "sourceNumber": 338,
+    "chapterId": "mau-tao-mau",
+    "chapterName": "Chương 5: Máu, Nhóm máu & Rối loạn tạo máu",
+    "prompt": "Thiếu máu hồng cầu to nguyên hồng cầu khổng lồ thường do thiếu yếu tố nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vitamin $\\text{B}_{12}$ hoặc acid folic (kể cả thiếu yếu tố nội dạ dày)."
+      },
+      {
+        "key": "B",
+        "text": "Sắt trong chế độ ăn."
+      },
+      {
+        "key": "C",
+        "text": "Vitamin $\\text{K}$."
+      },
+      {
+        "key": "D",
+        "text": "Erythropoietin do bệnh gan mạn."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Vitamin $\\text{B}_{12}$ và acid folic cần cho tổng hợp DNA; thiếu chúng làm tế bào tạo hồng cầu phân chia chậm nhưng nhân và bào tương trưởng thành không đồng bộ, tạo hồng cầu to. Thiếu yếu tố nội gây thiếu hấp thu $\\text{B}_{12}$ (thiếu máu ác tính).",
+    "optionExplanations": {
+      "B": "Thiếu sắt gây thiếu máu hồng cầu nhỏ nhược sắc, không phải hồng cầu to.",
+      "C": "Vitamin $\\text{K}$ liên quan đến yếu tố đông máu, không gây thiếu máu hồng cầu to.",
+      "D": "Thiếu erythropoietin gây thiếu máu bình sắc bình cầu do giảm sản xuất, không gây hồng cầu to."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-339",
+    "sourceNumber": 339,
+    "chapterId": "mau-tao-mau",
+    "chapterName": "Chương 5: Máu, Nhóm máu & Rối loạn tạo máu",
+    "prompt": "Một bệnh nhân thiếu máu có hồng cầu nhỏ, nhược sắc, ferritin huyết thanh giảm. Chẩn đoán nghĩ đến nhiều nhất là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Thiếu máu tan máu tự miễn."
+      },
+      {
+        "key": "B",
+        "text": "Thiếu máu thiếu sắt."
+      },
+      {
+        "key": "C",
+        "text": "Thiếu máu bất sản tủy."
+      },
+      {
+        "key": "D",
+        "text": "Thiếu máu ác tính do thiếu yếu tố nội."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Ferritin phản ánh dự trữ sắt nên giảm gợi ý thiếu sắt. Thiếu sắt làm giảm tổng hợp hemoglobin nên hồng cầu nhỏ, nhược sắc (MCV và MCH giảm) là đặc điểm điển hình.",
+    "optionExplanations": {
+      "A": "Thiếu máu tan máu tự miễn thường có hồng cầu lưới tăng và ferritin không giảm.",
+      "C": "Thiếu máu bất sản tủy thường là bình sắc bình cầu kèm giảm cả ba dòng tế bào máu.",
+      "D": "Thiếu máu ác tính cho hồng cầu to chứ không phải nhỏ."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-340",
+    "sourceNumber": 340,
+    "chapterId": "mau-tao-mau",
+    "chapterName": "Chương 5: Máu, Nhóm máu & Rối loạn tạo máu",
+    "prompt": "Một phụ nữ nhóm máu Rh âm sinh con Rh dương. Biện pháp dự phòng bệnh tan máu ở thai kỳ sau là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tiêm globulin miễn dịch anti-D cho người mẹ trong vòng 72 giờ sau sinh."
+      },
+      {
+        "key": "B",
+        "text": "Truyền máu Rh dương cho người mẹ."
+      },
+      {
+        "key": "C",
+        "text": "Không cần can thiệp vì kháng thể anti-D là IgM không qua nhau thai."
+      },
+      {
+        "key": "D",
+        "text": "Cho người mẹ dùng corticoid kéo dài."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Máu thai Rh dương có thể vào tuần hoàn mẹ khi sinh và kích thích tạo kháng thể anti-D loại IgG, có thể qua nhau thai gây tan máu ở thai sau. Tiêm anti-D ngay sau sinh sẽ trung hòa hồng cầu thai trước khi mẹ nhạy cảm.",
+    "optionExplanations": {
+      "B": "Truyền máu Rh dương sẽ gây nhạy cảm làm tạo kháng thể.",
+      "C": "Kháng thể anti-D miễn dịch thuộc lớp IgG nên có qua nhau thai.",
+      "D": "Corticoid không ngăn được sự nhạy cảm Rh."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-341",
+    "sourceNumber": 341,
+    "chapterId": "mien-dich",
+    "chapterName": "Chương 6: Miễn dịch, Bổ thể, Quá mẫn & Suy giảm miễn dịch",
+    "prompt": "Kháng nguyên nội sinh (như protein virus trong tế bào nhiễm) được trình diện trên phân tử nào và cho loại tế bào T nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "MHC lớp I cho tế bào $\\text{T}_{\\text{CD8}^+}$."
+      },
+      {
+        "key": "B",
+        "text": "MHC lớp I cho tế bào $\\text{T}_{\\text{CD4}^+}$."
+      },
+      {
+        "key": "C",
+        "text": "MHC lớp II cho tế bào $\\text{T}_{\\text{CD8}^+}$."
+      },
+      {
+        "key": "D",
+        "text": "MHC lớp II cho tế bào $\\text{T}_{\\text{CD4}^+}$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Peptide từ protein nội bào được trình diện trên MHC lớp I có ở mọi tế bào có nhân và được tế bào $\\text{T}_{\\text{CD8}^+}$ độc tế bào nhận diện để tiêu diệt tế bào nhiễm. MHC lớp II trình diện kháng nguyên ngoại sinh cho $\\text{T}_{\\text{CD4}^+}$.",
+    "optionExplanations": {
+      "B": "CD4 gắn với MHC lớp II chứ không gắn với MHC lớp I.",
+      "C": "CD8 gắn với MHC lớp I chứ không phải lớp II.",
+      "D": "MHC lớp II trình diện kháng nguyên ngoại sinh, không phải nội sinh."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-342",
+    "sourceNumber": 342,
+    "chapterId": "mien-dich",
+    "chapterName": "Chương 6: Miễn dịch, Bổ thể, Quá mẫn & Suy giảm miễn dịch",
+    "prompt": "Phản ứng quá mẫn nào do kháng thể IgE gắn trên dưỡng bào gây giải phóng histamin?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quá mẫn típ II (độc tế bào)."
+      },
+      {
+        "key": "B",
+        "text": "Quá mẫn típ III (phức hợp miễn dịch)."
+      },
+      {
+        "key": "C",
+        "text": "Quá mẫn típ IV (muộn qua tế bào T)."
+      },
+      {
+        "key": "D",
+        "text": "Quá mẫn típ I (quá mẫn tức thì)."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Quá mẫn típ I xảy ra khi dị nguyên bắc cầu hai IgE gắn trên dưỡng bào và bạch cầu ái kiềm làm giải phóng histamin, dẫn đến mày đay, co thắt phế quản hoặc sốc phản vệ trong vài phút.",
+    "optionExplanations": {
+      "A": "Típ II do kháng thể IgG hoặc IgM gắn trực tiếp lên tế bào đích, như truyền nhầm nhóm máu.",
+      "B": "Típ III do lắng đọng phức hợp kháng nguyên–kháng thể, như bệnh huyết thanh.",
+      "C": "Típ IV do tế bào T, xuất hiện sau 24–72 giờ như phản ứng Mantoux."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-343",
+    "sourceNumber": 343,
+    "chapterId": "mien-dich",
+    "chapterName": "Chương 6: Miễn dịch, Bổ thể, Quá mẫn & Suy giảm miễn dịch",
+    "prompt": "Trong xử trí sốc phản vệ, tác dụng nào của adrenaline giúp nâng huyết áp nhanh và giảm phù thanh quản?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Co mạch ngoại vi qua thụ thể $\\alpha_1$."
+      },
+      {
+        "key": "B",
+        "text": "Ức chế tiết acetylcholine."
+      },
+      {
+        "key": "C",
+        "text": "Giãn phế quản qua thụ thể $\\beta_2$."
+      },
+      {
+        "key": "D",
+        "text": "Kháng thụ thể $\\text{H}_1$ của histamin."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Adrenaline kích thích $\\alpha_1$ gây co mạch, tăng huyết áp và giảm thoát dịch gây phù thanh quản. Tác dụng $\\beta_1$ tăng sức co bóp tim và tác dụng $\\beta_2$ giãn phế quản là các tác dụng có lợi khác nhưng không phải cơ chế nâng huyết áp chính.",
+    "optionExplanations": {
+      "B": "Adrenaline không ức chế acetylcholine; đây không phải cơ chế điều trị sốc phản vệ.",
+      "C": "Giãn phế quản qua $\\beta_2$ làm giảm khò khè nhưng không làm nâng huyết áp.",
+      "D": "Đối kháng $\\text{H}_1$ là cơ chế của thuốc kháng histamin chứ không phải adrenaline."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-344",
+    "sourceNumber": 344,
+    "chapterId": "mien-dich",
+    "chapterName": "Chương 6: Miễn dịch, Bổ thể, Quá mẫn & Suy giảm miễn dịch",
+    "prompt": "Ba con đường hoạt hóa bổ thể (cổ điển, lectin, thay thế) hội tụ ở bước nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Gắn $\\text{IgE}$ lên dưỡng bào."
+      },
+      {
+        "key": "B",
+        "text": "Hoạt hóa thành phần $\\text{C3}$ thành $\\text{C3a}$ và $\\text{C3b}$ nhờ $\\text{C3 convertase}$."
+      },
+      {
+        "key": "C",
+        "text": "Hình thành phức hợp tấn công màng ngay từ $\\text{C1q}$."
+      },
+      {
+        "key": "D",
+        "text": "Giải phóng trực tiếp $\\text{C5a}$ mà không qua $\\text{C3}$."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Cả ba con đường tạo ra $\\text{C3 convertase}$ cắt $\\text{C3}$ thành $\\text{C3a}$ (phản vệ tố) và $\\text{C3b}$ (opsonin, tạo $\\text{C5 convertase}$). Từ đó dòng thác tiếp tục đến phức hợp tấn công màng $\\text{C5b-9}$.",
+    "optionExplanations": {
+      "A": "IgE gắn dưỡng bào là cơ chế quá mẫn típ I, không phải điểm hội tụ của bổ thể.",
+      "C": "Phức hợp tấn công màng chỉ được tạo ở cuối dòng thác, sau khi $\\text{C3}$ đã được hoạt hóa.",
+      "D": "Việc tạo $\\text{C5a}$ cần $\\text{C5 convertase}$ được hình thành từ $\\text{C3b}$, không thể bỏ qua $\\text{C3}$."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-345",
+    "sourceNumber": 345,
+    "chapterId": "dai-cuong-benh-sinh",
+    "chapterName": "Chương 1: Đại cương cơ thể người & Bệnh sinh",
+    "prompt": "Trong vòng xoắn bệnh lý của suy tim tiến triển, yếu tố nào sau đây tạo nên cơ chế tự khuếch đại làm bệnh ngày càng nặng hơn nếu không can thiệp thuốc?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ức chế hoàn toàn tiết aldosterone tại vỏ thượng thận."
+      },
+      {
+        "key": "B",
+        "text": "Cung lượng tim giảm kích hoạt hệ thần kinh giao cảm và hệ renin–angiotensin–aldosterone (RAAS), gây co mạch và giữ muối nước làm tăng gánh nặng cho tim."
+      },
+      {
+        "key": "C",
+        "text": "Giảm sức cản ngoại vi làm tim ngừng tiêu thụ oxy."
+      },
+      {
+        "key": "D",
+        "text": "Tăng co bóp tim tự động đưa thể tích tuần hoàn về mức bình thường vĩnh viễn."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Phản ứng bù trừ cấp thời (co mạch, giữ muối nước) giúp duy trì huyết áp tưới máu não và tim, nhưng về lâu dài lại làm tăng tiền gánh và hậu gánh, khiến cơ tim suy yếu thêm — tạo nên vòng xoắn bệnh lý kinh điển trong suy tim.",
+    "optionExplanations": {
+      "A": "Hệ RAAS bị kích hoạt làm TĂNG tiết aldosterone chứ không phải ức chế hoàn toàn.",
+      "C": "Nếu giảm sức cản ngoại vi đến mức tim ngừng tiêu thụ oxy thì cơ tim không còn năng lượng co bóp.",
+      "D": "Cơ chế bù trừ không giữ cung lượng tim ổn định vĩnh viễn mà lâu dần làm cơ tim tái cấu trúc và suy nặng hơn."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-346",
+    "sourceNumber": 346,
+    "chapterId": "dai-cuong-benh-sinh",
+    "chapterName": "Chương 1: Đại cương cơ thể người & Bệnh sinh",
+    "prompt": "Trong bốn thời kỳ phát triển của một bệnh truyền nhiễm điển hình, thời kỳ nào các triệu chứng đặc hiệu của bệnh biểu hiện đầy đủ, rõ rệt nhất và thường dễ chẩn đoán xác định nhất?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Thời kỳ khởi phát (tiền triệu)."
+      },
+      {
+        "key": "B",
+        "text": "Thời kỳ ủ bệnh (tiềm tàng)."
+      },
+      {
+        "key": "C",
+        "text": "Thời kỳ kết thúc (lui bệnh)."
+      },
+      {
+        "key": "D",
+        "text": "Thời kỳ toàn phát."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Thời kỳ toàn phát là giai đoạn các rối loạn chức năng và tổn thương cơ quan đã phát triển đầy đủ nhất, bộc lộ các triệu chứng lâm sàng điển hình cho phép chẩn đoán chính xác và điều trị đặc hiệu.",
+    "optionExplanations": {
+      "A": "Thời kỳ khởi phát chỉ xuất hiện các triệu chứng mơ hồ, không đặc hiệu như mệt mỏi, sốt nhẹ.",
+      "B": "Trong thời kỳ ủ bệnh, người bệnh chưa có biểu hiện lâm sàng điển hình do tác nhân đang nhân lên.",
+      "C": "Thời kỳ kết thúc là lúc triệu chứng thoái lui dần, hồi phục hoặc để lại di chứng."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-347",
+    "sourceNumber": 347,
+    "chapterId": "dai-cuong-benh-sinh",
+    "chapterName": "Chương 1: Đại cương cơ thể người & Bệnh sinh",
+    "prompt": "Vì sao trong bệnh lý học, tình trạng chết lâm sàng (ngừng thở, ngừng tim) vẫn có thể cứu sống được nếu cấp cứu hồi sức kịp thời, khác với chết sinh vật?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vì phổi vẫn tự trao đổi oxy bình thường khi đã ngừng thở."
+      },
+      {
+        "key": "B",
+        "text": "Vì chết sinh vật hoàn toàn có thể đảo ngược sau $24$ giờ ngừng tim."
+      },
+      {
+        "key": "C",
+        "text": "Vì tim vẫn đập bình thường ở tần số $120$ lần/phút trong chết lâm sàng."
+      },
+      {
+        "key": "D",
+        "text": "Vì trong giai đoạn chết lâm sàng ngắn đầu tiên, các tế bào (đặc biệt là tế bào vỏ não) chưa bị tổn thương không hồi phục hoàn toàn."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Ở nhiệt độ thường, tế bào vỏ não chịu thiếu oxy hoàn toàn được khoảng $4\\text{--}6$ phút. Trong thời gian ngắn của chết lâm sàng, hồi sức tim phổi kịp thời có thể khôi phục tuần hoàn trước khi xảy ra hoại tử não không hồi phục (chết sinh vật).",
+    "optionExplanations": {
+      "A": "Ngừng thở đồng nghĩa thông khí phế nang bằng $0$, không còn trao đổi khí tự nhiên.",
+      "B": "Chết sinh vật là tổn thương hủy hoại không hồi phục toàn bộ cơ thể, không thể đảo ngược.",
+      "C": "Chết lâm sàng được định nghĩa chính là trạng thái ngừng hoạt động của hệ tuần hoàn và hô hấp."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-348",
+    "sourceNumber": 348,
+    "chapterId": "dai-cuong-benh-sinh",
+    "chapterName": "Chương 1: Đại cương cơ thể người & Bệnh sinh",
+    "prompt": "Khi phân tích mối quan hệ nhân – quả trong bệnh sinh, một bệnh nhân tăng huyết áp kéo dài dẫn tới suy tim, suy tim lại gây ứ máu thận làm nặng thêm tăng huyết áp. Quy luật bệnh sinh được minh họa là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quy luật miễn dịch đặc hiệu thụ động."
+      },
+      {
+        "key": "B",
+        "text": "Quy luật bù trừ hoàn hảo không bao giờ mất bù."
+      },
+      {
+        "key": "C",
+        "text": "Quy luật đồng nhất nguyên nhân cho mọi bệnh."
+      },
+      {
+        "key": "D",
+        "text": "Vòng xoắn bệnh lý (hậu quả quay lại làm tăng cường nguyên nhân)."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Trong bệnh sinh, hậu quả của khâu trước trở thành nguyên nhân của khâu sau, và khi quay ngược lại làm nặng thêm chính khâu đầu tiên thì tạo thành vòng xoắn bệnh lý; điều trị hiệu quả cần cắt đứt một hoặc nhiều mắt xích trọng yếu.",
+    "optionExplanations": {
+      "A": "Quan hệ tim – thận ở đây là tương tác huyết động và nội tiết chứ không phải miễn dịch thụ động.",
+      "B": "Sự khuếch đại qua lại giữa suy tim và tăng huyết áp dẫn tới mất bù nhanh hơn chứ không hoàn hảo.",
+      "C": "Cùng một nguyên nhân có thể gây biểu hiện khác nhau ở từng cá thể tùy cơ địa và điều kiện."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-349",
+    "sourceNumber": 349,
+    "chapterId": "dai-cuong-benh-sinh",
+    "chapterName": "Chương 1: Đại cương cơ thể người & Bệnh sinh",
+    "prompt": "Phát biểu nào sau đây phân biệt ĐÚNG nhất giữa \"bệnh nguyên học\" (etiology) và \"bệnh sinh học\" (pathogenesis)?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hai khái niệm hoàn toàn đồng nghĩa, không có khác biệt."
+      },
+      {
+        "key": "B",
+        "text": "Bệnh nguyên chỉ học về thuốc điều trị; bệnh sinh chỉ học về vi khuẩn học."
+      },
+      {
+        "key": "C",
+        "text": "Bệnh nguyên nghiên cứu triệu chứng lúc khỏi bệnh; bệnh sinh nghiên cứu di truyền học quần thể."
+      },
+      {
+        "key": "D",
+        "text": "Bệnh nguyên nghiên cứu nguyên nhân và điều kiện gây bệnh; bệnh sinh nghiên cứu quy luật và cơ chế phát sinh, phát triển, kết thúc của bệnh."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Bệnh nguyên trả lời câu hỏi \"do đâu mà có bệnh?\" (nhân tố gây bệnh và điều kiện thuận lợi), còn bệnh sinh trả lời \"bệnh diễn biến như thế nào trong cơ thể từ đầu đến cuối?\" (chuỗi cơ chế rối loạn).",
+    "optionExplanations": {
+      "A": "Đây là hai khái niệm gắn bó mật thiết nhưng có phạm vi câu hỏi hoàn toàn khác nhau.",
+      "B": "Bệnh nguyên và bệnh sinh đều thuộc sinh lý bệnh, không giới hạn ở dược lý học hay vi sinh đơn thuần.",
+      "C": "Phân tích triệu chứng hồi phục chỉ là một phần nhỏ của kết thúc bệnh, không định nghĩa toàn bộ bệnh nguyên."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-350",
+    "sourceNumber": 350,
+    "chapterId": "dai-cuong-benh-sinh",
+    "chapterName": "Chương 1: Đại cương cơ thể người & Bệnh sinh",
+    "prompt": "Một người có tiền sử hút thuốc lá nhiều năm bị viêm phế quản mạn tính, dẫn đến biến đổi biểu mô trụ giả tầng có lông chuyển thành biểu mô lát tầng. Sự thích nghi tế bào này gọi là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hoại tử đông (coagulative necrosis)."
+      },
+      {
+        "key": "B",
+        "text": "Phì đại cơ vân (hypertrophy)."
+      },
+      {
+        "key": "C",
+        "text": "Dị sản (metaplasia)."
+      },
+      {
+        "key": "D",
+        "text": "Chết theo chương trình (apoptosis)."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Dị sản là sự thay thế có hồi phục một loại tế bào trưởng thành này bằng một loại tế bào trưởng thành khác chịu đựng kích thích mạn tính tốt hơn (như biểu mô lát tầng chịu khói thuốc), nhưng làm mất chức năng lông chuyển bảo vệ.",
+    "optionExplanations": {
+      "A": "Hoại tử là sự chết tế bào không kiểm soát kèm phản ứng viêm mạnh, không phải biến đổi thích nghi kiểu mô.",
+      "B": "Phì đại là sự tăng kích thước của cùng một loại tế bào sẵn có (như cơ tim tăng gánh).",
+      "D": "Apoptosis là chết tế bào có lập trình sinh lý/bệnh lý sạch sẽ, không biến đổi loại biểu mô."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-351",
+    "sourceNumber": 351,
+    "chapterId": "dai-cuong-benh-sinh",
+    "chapterName": "Chương 1: Đại cương cơ thể người & Bệnh sinh",
+    "prompt": "Cơ chế thích nghi sinh lý khi tăng huyết áp mạn tính khiến thành tâm thất trái dày lên do mỗi tế bào cơ tim tăng tổng hợp sợi actin – myosin là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tăng sản (hyperplasia)."
+      },
+      {
+        "key": "B",
+        "text": "Phì đại (hypertrophy)."
+      },
+      {
+        "key": "C",
+        "text": "Teo đét (atrophy)."
+      },
+      {
+        "key": "D",
+        "text": "Dị sản (metaplasia)."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Tế bào cơ tim trưởng thành hầu như không còn khả năng phân chia (không tăng số lượng tế bào). Khi quá tải áp lực kéo dài, chúng đáp ứng bằng cách tăng kích thước từng tế bào (phì đại) thông qua tăng sinh bào quan và protein co bóp.",
+    "optionExplanations": {
+      "A": "Tăng sản là tăng SỐ LƯỢNG tế bào qua nguyên phân, chỉ gặp ở mô còn khả năng phân chia như gan, nội mạc tử cung.",
+      "C": "Teo đét là giảm kích thước và chức năng tế bào do thiếu dinh dưỡng, bất động hoặc thiếu máu mạn.",
+      "D": "Dị sản là biến đổi từ loại biểu mô này sang loại biểu mô khác, không phải dày thành cơ tim."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-352",
+    "sourceNumber": 352,
+    "chapterId": "dai-cuong-benh-sinh",
+    "chapterName": "Chương 1: Đại cương cơ thể người & Bệnh sinh",
+    "prompt": "Yếu tố nào dưới đây đóng vai trò là trung tâm tích hợp trong cung phản xạ điều hòa hằng tính huyết áp ngắn hạn (phản xạ áp lực)?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cơ trơn thành tiểu động mạch ngoại vi."
+      },
+      {
+        "key": "B",
+        "text": "Thụ thể áp lực tại xoang động mạch cảnh và quai động mạch chủ."
+      },
+      {
+        "key": "C",
+        "text": "Lớp biểu bì da cẳng tay."
+      },
+      {
+        "key": "D",
+        "text": "Trung tâm vận mạch và tim mạch ở hành não."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Thụ thể áp lực ở xoang cảnh và quai động mạch chủ phát hiện thay đổi huyết áp rồi truyền xung hướng tâm về trung tâm tích hợp ở hành não; hành não điều chỉnh hoạt động giao cảm và phó giao cảm tới tim và mạch máu.",
+    "optionExplanations": {
+      "A": "Cơ trơn thành tiểu động mạch là cơ quan đáp ứng thực hiện co hay giãn mạch theo lệnh thần kinh.",
+      "B": "Thụ thể áp lực đóng vai trò cảm biến (bộ phận nhận kích thích), không phải trung tâm tích hợp xử lý.",
+      "C": "Biểu bì da không trực tiếp tham gia vòng phản xạ áp lực trung tâm."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-353",
+    "sourceNumber": 353,
+    "chapterId": "dai-cuong-benh-sinh",
+    "chapterName": "Chương 1: Đại cương cơ thể người & Bệnh sinh",
+    "prompt": "Đặc điểm nào sau đây giúp phân biệt chết tế bào theo chương trình (apoptosis) với hoại tử (necrosis)?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Apoptosis luôn gây vỡ màng ồ ạt, giải phóng enzym tiêu thể làm viêm lan rộng."
+      },
+      {
+        "key": "B",
+        "text": "Hoại tử là quá trình sinh lý bình thường giúp định hình ngón tay ở phôi thai."
+      },
+      {
+        "key": "C",
+        "text": "Apoptosis diễn ra chủ động, tốn ATP, màng tế bào giữ nguyên tạo thể thực bào và không gây phản ứng viêm xung quanh."
+      },
+      {
+        "key": "D",
+        "text": "Apoptosis chỉ xảy ra khi tế bào bị bỏng nhiệt $100^\\circ\\text{C}$."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Apoptosis là cơ chế tự hủy có kiểm soát (hoạt hóa caspase), không làm thoát chất nội bào ra gian bào nên không kích hoạt phản ứng viêm; ngược lại hoại tử luôn là quá trình bệnh lý gây vỡ màng và viêm mô lân cận.",
+    "optionExplanations": {
+      "A": "Vỡ màng giải phóng enzym tiêu thể gây viêm là đặc điểm điển hình của hoại tử chứ không phải apoptosis.",
+      "B": "Tách kẽ ngón tay phôi thai là ví dụ kinh điển của apoptosis sinh lý, không phải hoại tử.",
+      "D": "Bỏng nhiệt $100^\\circ\\text{C}$ làm đông vón protein đột ngột gây hoại tử đông, không phải apoptosis."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-354",
+    "sourceNumber": 354,
+    "chapterId": "dai-cuong-benh-sinh",
+    "chapterName": "Chương 1: Đại cương cơ thể người & Bệnh sinh",
+    "prompt": "Trong các nhóm nhân tố bệnh nguyên dưới đây, tình huống nào thuộc nhóm nguyên nhân cơ học?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chấn thương sọ não do va đập mạnh gây tụ máu ngoài màng cứng."
+      },
+      {
+        "key": "B",
+        "text": "Nhiễm virus viêm gan B qua đường máu."
+      },
+      {
+        "key": "C",
+        "text": "Bỏng lạnh khi tiếp xúc lâu với nitơ lỏng."
+      },
+      {
+        "key": "D",
+        "text": "Ngộ độc cấp tính paracetamol do uống quá liều."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Va đập, nén ép, cắt xé, sóng xung kích là các tác nhân bệnh nguyên vật lý – cơ học truyền năng lượng cơ học trực tiếp gây rách mô, gãy xương hoặc xuất huyết.",
+    "optionExplanations": {
+      "B": "Virus viêm gan B là tác nhân bệnh nguyên sinh học.",
+      "C": "Bỏng lạnh do nitơ lỏng là tác nhân vật lý – nhiệt độ, không phải cơ học.",
+      "D": "Quá liều paracetamol gây độc gan là tác nhân bệnh nguyên hóa học."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-355",
+    "sourceNumber": 355,
+    "chapterId": "dai-cuong-benh-sinh",
+    "chapterName": "Chương 1: Đại cương cơ thể người & Bệnh sinh",
+    "prompt": "Phát biểu nào phản ánh đúng khái niệm \"phục hồi bệnh lý\" (pathological recovery) sau giai đoạn toàn phát của bệnh?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Người bệnh tử vong đột ngột trước khi có biểu hiện triệu chứng."
+      },
+      {
+        "key": "B",
+        "text": "Cơ thể trở về hoàn toàn bình thường $100\\%$ cả giải phẫu lẫn chức năng."
+      },
+      {
+        "key": "C",
+        "text": "Bệnh tự phát sinh lại hoàn toàn mới mà không cần tác nhân."
+      },
+      {
+        "key": "D",
+        "text": "Quá trình bệnh kết thúc nhưng vẫn để lại di chứng hoặc khiếm khuyết nhất định về cấu trúc hoặc chức năng cơ quan."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Khác với khỏi bệnh hoàn toàn (hồi phục hoàn toàn), hồi phục không hoàn toàn (bệnh lý) xảy ra khi cơ thể duy trì sống nhờ bù trừ nhưng còn lại di chứng như sẹo hẹp van tim, liệt nửa người sau đột quỵ hoặc xơ phổi.",
+    "optionExplanations": {
+      "A": "Tử vong đột ngột thuộc nhóm kết thúc bệnh xấu nhất chứ không phải phục hồi.",
+      "B": "Trở về $100\\%$ bình thường là định nghĩa của khỏi bệnh hoàn toàn (phục hồi sinh lý).",
+      "C": "Tái phát bệnh là sự quay trở lại của triệu chứng cũ, không phải khái niệm phục hồi bệnh lý."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-356",
+    "sourceNumber": 356,
+    "chapterId": "dai-cuong-benh-sinh",
+    "chapterName": "Chương 1: Đại cương cơ thể người & Bệnh sinh",
+    "prompt": "Phản ứng \"tăng đông máu\" khi có tổn thương thành mạch hoạt động theo cơ chế điều hòa ngược dương tính (một yếu tố đông máu hoạt hóa lại thúc đẩy hoạt hóa ồ ạt các yếu tố tiếp theo). Ý nghĩa sinh học của cơ chế này là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đẩy nhanh quá trình tạo cục máu đông bịt kín vết rách mạch máu kịp thời để ngăn mất máu."
+      },
+      {
+        "key": "B",
+        "text": "Làm loãng máu toàn thân để huyết áp tụt nhanh."
+      },
+      {
+        "key": "C",
+        "text": "Ngừng hoàn toàn mọi hoạt động của tiểu cầu."
+      },
+      {
+        "key": "D",
+        "text": "Đảm bảo mạch máu không bao giờ lành lại."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Điều hòa ngược dương tính được cơ thể sử dụng có chọn lọc trong các tình huống cần hoàn tất nhanh một đích sinh học (đông máu, chuyển dạ, đỉnh điện thế hoạt động), sau đó được hãm lại bằng cơ chế chống đông tự nhiên.",
+    "optionExplanations": {
+      "B": "Đông máu nhằm cầm máu bảo vệ thể tích tuần hoàn chứ không làm loãng máu hay tụt huyết áp.",
+      "C": "Tiểu cầu là yếu tố khởi phát và khuếch đại chính của dòng thác đông máu.",
+      "D": "Cục máu đông là bước đầu thiết yếu để biểu mô và thành mạch tái tạo lành vết thương."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-357",
+    "sourceNumber": 357,
+    "chapterId": "dai-cuong-benh-sinh",
+    "chapterName": "Chương 1: Đại cương cơ thể người & Bệnh sinh",
+    "prompt": "Trong sinh lý bệnh, vì sao việc duy trì hằng tính nội môi (homeostasis) KHÔNG có nghĩa là các chỉ số sinh lý bất biến tuyệt đối tại một con số cứng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vì nội môi luôn dao động động học quanh một giá trị chuẩn (điểm đặt) trong giới hạn sinh lý hẹp nhờ các cơ chế điều hòa liên tục."
+      },
+      {
+        "key": "B",
+        "text": "Vì cơ thể hoàn toàn không có khả năng điều chỉnh đường huyết hay pH."
+      },
+      {
+        "key": "C",
+        "text": "Vì hằng tính nội môi chỉ tồn tại ở giai đoạn phôi thai."
+      },
+      {
+        "key": "D",
+        "text": "Vì mọi chỉ số như thân nhiệt được phép dao động tự do từ $20^\\circ\\text{C}$ đến $50^\\circ\\text{C}$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Hằng tính nội môi là trạng thái cân bằng động (dynamic equilibrium): đường huyết, huyết áp, pH và thân nhiệt luôn biến động nhẹ quanh điểm đặt và được hệ thần kinh – nội tiết kéo trở lại nhờ điều hòa ngược âm tính.",
+    "optionExplanations": {
+      "B": "Cơ thể liên tục điều hòa đường huyết (insulin/glucagon) và pH máu (hệ đệm, phổi, thận) suốt đời.",
+      "C": "Hằng tính nội môi cần thiết liên tục từ khi sinh ra đến suốt đời sống.",
+      "D": "Thân nhiệt người bình thường dao động rất hẹp quanh $36{,}5\\text{--}37{,}5^\\circ\\text{C}$; ra ngoài dải an toàn sẽ gây rối loạn nặng."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-358",
+    "sourceNumber": 358,
+    "chapterId": "dai-cuong-benh-sinh",
+    "chapterName": "Chương 1: Đại cương cơ thể người & Bệnh sinh",
+    "prompt": "Trong giai đoạn mất bù của sốc mất máu nặng, giảm tưới máu mô gây toan lactic, toan lactic lại làm giãn cơ thắt tiền mao mạch và giảm sức co bóp cơ tim, dẫn đến càng tụt huyết áp. Hiện tượng này thuộc loại:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sự thích nghi tế bào có hồi phục hoàn toàn."
+      },
+      {
+        "key": "B",
+        "text": "Vòng xoắn bệnh lý mất bù dẫn đến suy đa tạng nếu không hồi sức dịch và vận mạch."
+      },
+      {
+        "key": "C",
+        "text": "Điều hòa ngược âm tính giúp huyết áp tự tăng về bình thường."
+      },
+      {
+        "key": "D",
+        "text": "Phản ứng bảo vệ có lợi cần khuyến khích kéo dài."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Khi mất máu vượt khả năng bù trừ, tổn thương thiếu oxy mô sinh acid lactic và các chất trung gian giãn mạch khiến huyết áp tụt sâu thêm — cơ chế dương tính bệnh lý đe dọa tử vong nhanh chóng.",
+    "optionExplanations": {
+      "A": "Đây là tình trạng suy sụp huyết động cấp tính đe dọa tính mạng, không phải thích nghi bền vững.",
+      "C": "Điều hòa ngược âm tính phải làm giảm sai lệch ban đầu (tức nâng huyết áp lên), trái ngược tình huống này.",
+      "D": "Toan hóa mô và giãn mạch mất kiểm soát cần điều trị cấp cứu ngay để phá vỡ vòng xoắn."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-359",
+    "sourceNumber": 359,
+    "chapterId": "dai-cuong-benh-sinh",
+    "chapterName": "Chương 1: Đại cương cơ thể người & Bệnh sinh",
+    "prompt": "Cơ chế \"điều hòa trước\" (feedforward regulation) trong sinh lý học được minh họa rõ nhất qua ví dụ nào sau đây?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Máu bị mất nhiều làm thụ thể áp lực tăng nhịp tim bù trừ."
+      },
+      {
+        "key": "B",
+        "text": "Đường huyết tăng sau ăn mới kích thích tiết insulin để hạ đường huyết."
+      },
+      {
+        "key": "C",
+        "text": "Nghe tiếng chuông hoặc ngửi thấy mùi thức ăn ngon khiến dạ dày bắt đầu tăng tiết dịch vị ngay cả khi thức ăn chưa vào tới miệng."
+      },
+      {
+        "key": "D",
+        "text": "Nồng độ $\\text{CO}_2$ máu tăng kích thích trung tâm hô hấp tăng thở."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Điều hòa trước (dự báo) khởi động đáp ứng chuẩn bị TRƯỚC KHI rối loạn nội môi thực sự xảy ra (như pha tâm linh của bài tiết tiêu hóa, hay tăng nhịp tim ngay khi vừa chuẩn bị chạy), giúp hạn chế biên độ dao động của nội môi.",
+    "optionExplanations": {
+      "A": "Nhịp tim tăng sau khi mất máu là phản xạ bù trừ ngược âm tính sau biến cố.",
+      "B": "Insulin tiết ra sau khi đường huyết đã tăng là điều hòa ngược âm tính kinh điển.",
+      "D": "Tăng thông khí do tăng $\\text{CO}_2$ máu là vòng phản xạ ngược âm tính."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-360",
+    "sourceNumber": 360,
+    "chapterId": "dai-cuong-benh-sinh",
+    "chapterName": "Chương 1: Đại cương cơ thể người & Bệnh sinh",
+    "prompt": "Khi một bệnh nhân đái tháo đường được tiêm phòng vắc-xin cúm để tránh nhiễm trùng nặng kích hoạt cơn nhiễm toan ceton, biện pháp này tập trung cắt đứt yếu tố nào trong bệnh nguyên học?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Loại bỏ yếu tố kích khởi/điều kiện thuận lợi (nhiễm trùng) ở người có cơ địa nền nhạy cảm."
+      },
+      {
+        "key": "B",
+        "text": "Tạo thêm vòng xoắn bệnh lý cấp tính."
+      },
+      {
+        "key": "C",
+        "text": "Thay thế hoàn toàn cấu trúc gen mã hóa insulin."
+      },
+      {
+        "key": "D",
+        "text": "Gây tăng đường huyết nhân tạo kéo dài."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Bệnh nguyên học hướng dẫn hai mũi dự phòng: loại trừ nguyên nhân trực tiếp và kiểm soát các điều kiện thuận lợi. Chủng ngừa cúm ngăn nhiễm trùng bùng phát — tác nhân thúc đẩy stress chuyển hóa ở bệnh nhân đái tháo đường.",
+    "optionExplanations": {
+      "B": "Mục tiêu của dự phòng là ngăn ngừa chứ không tạo vòng xoắn bệnh lý.",
+      "C": "Vắc-xin cúm kích thích miễn dịch với virus cúm, hoàn toàn không chỉnh sửa gen insulin.",
+      "D": "Phòng nhiễm trùng giúp duy trì ổn định đường huyết thay vì gây tăng đường huyết."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-361",
+    "sourceNumber": 361,
+    "chapterId": "dich-te-bao-dien-the",
+    "chapterName": "Chương 2: Dịch cơ thể, Muối nước, Tế bào & Điện thế",
+    "prompt": "Phân bố nước toàn phần ở người trưởng thành khỏe mạnh ($\\sim 60\\%$ trọng lượng cơ thể) giữa khoang dịch nội bào (ICF) và dịch ngoại bào (ECF) theo tỉ lệ xấp xỉ là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cả hai khoang nội bào và ngoại bào bằng nhau $50\\% - 50\\%$."
+      },
+      {
+        "key": "B",
+        "text": "Khoảng $1/3$ ở nội bào và $2/3$ ở ngoại bào."
+      },
+      {
+        "key": "C",
+        "text": "Toàn bộ $90\\%$ nằm trong lòng mạch máu."
+      },
+      {
+        "key": "D",
+        "text": "Khoảng $2/3$ nằm trong dịch nội bào (ICF, $\\sim 40\\%$ trọng lượng cơ thể) và $1/3$ nằm trong dịch ngoại bào (ECF, $\\sim 20\\%$)."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Ở người $70\\text{ kg}$ có khoảng $42\\text{ L}$ nước: $\\sim 28\\text{ L}$ ($2/3$) là dịch nội bào, $\\sim 14\\text{ L}$ ($1/3$) là dịch ngoại bào (gồm $\\sim 11\\text{ L}$ dịch kẽ và chỉ $\\sim 3\\text{ L}$ huyết tương).",
+    "optionExplanations": {
+      "A": "Hai khoang không bằng nhau vì khối tế bào chứa phần lớn lượng nước cơ thể.",
+      "B": "Tỉ lệ $1/3$ nội bào và $2/3$ ngoại bào bị đảo ngược so với giải phẫu sinh lý người.",
+      "C": "Huyết tương thực tế chỉ chiếm khoảng $4\\text{--}5\\%$ trọng lượng cơ thể, nhỏ hơn rất nhiều so với dịch nội bào."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-362",
+    "sourceNumber": 362,
+    "chapterId": "dich-te-bao-dien-the",
+    "chapterName": "Chương 2: Dịch cơ thể, Muối nước, Tế bào & Điện thế",
+    "prompt": "Cặp ion nào sau đây chiếm ưu thế nồng độ cao trong dịch NGOẠI bào (huyết tương và dịch kẽ) so với dịch nội bào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\text{K}^+$ và protein mang điện âm."
+      },
+      {
+        "key": "B",
+        "text": "$\\text{Ca}^{2+}$ tự do nội bào luôn cao gấp $10\\,000$ lần ngoại bào."
+      },
+      {
+        "key": "C",
+        "text": "$\\text{Na}^+$, $\\text{Cl}^-$ và $\\text{HCO}_3^-$."
+      },
+      {
+        "key": "D",
+        "text": "$\\text{K}^+$, $\\text{Mg}^{2+}$ và ion photphat hữu cơ."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Nhờ bơm $\\text{Na}^+/\\text{K}^+$-ATPase, $\\text{Na}^+$ ($\\sim 140\\text{ mM}$), $\\text{Cl}^-$ ($\\sim 105\\text{ mM}$) và $\\text{HCO}_3^-$ ($\\sim 24\\text{ mM}$) chiếm ưu thế ngoài tế bào; ngược lại $\\text{K}^+$ ($\\sim 140\\text{ mM}$), $\\text{Mg}^{2+}$, photphat và protein tập trung cao trong nội bào.",
+    "optionExplanations": {
+      "A": "Protein và $\\text{K}^+$ đều có nồng độ cao vượt trội trong nội bào, không phải ngoại bào.",
+      "B": "Thực tế nồng độ $\\text{Ca}^{2+}$ ngoại bào cao hơn nội bào lúc nghỉ khoảng $10\\,000$ lần, không phải ngược lại.",
+      "D": "$\\text{K}^+$, $\\text{Mg}^{2+}$ và photphat là thành phần điện giải chủ yếu bên TRONG tế bào."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-363",
+    "sourceNumber": 363,
+    "chapterId": "dich-te-bao-dien-the",
+    "chapterName": "Chương 2: Dịch cơ thể, Muối nước, Tế bào & Điện thế",
+    "prompt": "Một bệnh nhân tiêu chảy cấp mất nhiều nước và điện giải đẳng trương dẫn tới giảm thể tích dịch ngoại bào (mất nước đẳng trương). Nồng độ $\\text{Na}^+$ huyết tương và thể tích tế bào thay đổi thế nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Áp suất thẩm thấu ngoại bào ít đổi nên hầu như không có sự dịch chuyển nước lớn qua màng tế bào."
+      },
+      {
+        "key": "B",
+        "text": "Nồng độ $\\text{Na}^+$ máu tăng vọt lên $180\\text{ mEq/L}$."
+      },
+      {
+        "key": "C",
+        "text": "Tế bào não trương phồng cấp tính do nước ồ ạt chảy vào trong."
+      },
+      {
+        "key": "D",
+        "text": "Áp suất keo huyết tương giảm về bằng $0$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Mất nước đẳng trương mất nước và muối theo tỉ lệ tương đương huyết tương nên độ thẩm thấu ECF giữ gần bình thường; hậu quả chính là giảm thể tích tuần hoàn gây hạ huyết áp, cô đặc máu chứ ít làm đổi thể tích tế bào.",
+    "optionExplanations": {
+      "B": "$\\text{Na}^+$ tăng vọt đặc trưng cho mất nước ưu trương (mất nước nhiều hơn muối), không phải đẳng trương.",
+      "C": "Tế bào trương phồng chỉ xảy ra trong mất nước nhược trương (hoặc ngộ độc nước) khi ECF loãng hơn ICF.",
+      "D": "Mất dịch đẳng trương gây cô đặc protein huyết tương (tăng nhẹ áp suất keo) chứ không làm giảm về $0$."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-364",
+    "sourceNumber": 364,
+    "chapterId": "dich-te-bao-dien-the",
+    "chapterName": "Chương 2: Dịch cơ thể, Muối nước, Tế bào & Điện thế",
+    "prompt": "Ở bệnh nhân suy tim phải mạn tính gây phù hai chi dưới đối xứng, lực nào trong cân bằng Starling tại mao mạch bị rối loạn đầu tiên và trực tiếp nhất?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tăng áp lực thủy tĩnh mao mạch ($P_c$) do ứ trệ hồi lưu tĩnh mạch về tim phải."
+      },
+      {
+        "key": "B",
+        "text": "Tắc hoàn toàn mọi mạch bạch huyết do ký sinh trùng."
+      },
+      {
+        "key": "C",
+        "text": "Giảm áp lực thủy tĩnh mao mạch xuống gần $0$."
+      },
+      {
+        "key": "D",
+        "text": "Tăng mạnh áp lực keo huyết tương ($\\pi_c$)."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Suy tim phải làm ứ máu tĩnh mạch hệ thống, đẩy áp lực thủy tĩnh cuối mao mạch tăng cao hơn áp lực keo huyết tương giữ nước, khiến dịch lọc vượt khả năng thu hồi của bạch huyết và tích tụ ở mô kẽ vùng thấp.",
+    "optionExplanations": {
+      "B": "Tắc mạch bạch huyết do giun chỉ gây phù bạch huyết khu trú (thường không đối xứng, cứng), khác phù suy tim.",
+      "C": "Nếu áp lực thủy tĩnh mao mạch giảm xuống $0$ thì dịch sẽ bị hút vào lòng mạch chứ không thoát ra gây phù.",
+      "D": "Tăng áp lực keo huyết tương có tác dụng kéo nước vào lòng mạch để CHỐNG phù, không gây phù."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-365",
+    "sourceNumber": 365,
+    "chapterId": "dich-te-bao-dien-the",
+    "chapterName": "Chương 2: Dịch cơ thể, Muối nước, Tế bào & Điện thế",
+    "prompt": "Trong cân bằng điện thế hoạt động, pha khử cực nhanh (đường lên dốc) xảy ra nhờ sự mở hàng loạt của loại kênh ion nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kênh $\\text{Na}^+$ phụ thuộc điện thế (đưa dòng ion $\\text{Na}^+$ ồ ạt từ ngoài vào trong tế bào)."
+      },
+      {
+        "key": "B",
+        "text": "Kênh $\\text{Cl}^-$ gây tăng phân cực."
+      },
+      {
+        "key": "C",
+        "text": "Bơm $\\text{Na}^+/\\text{K}^+$-ATPase đẩy nhanh $\\text{Na}^+$ ra ngoài."
+      },
+      {
+        "key": "D",
+        "text": "Kênh $\\text{K}^+$ phụ thuộc điện thế (đưa $\\text{K}^+$ từ trong ra ngoài)."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Khi kích thích đưa điện thế màng vượt ngưỡng (khoảng $-55\\text{ mV}$), kênh $\\text{Na}^+$ mở nhanh tạo dòng $\\text{Na}^+$ vào trong làm điện thế màng đảo cực từ âm sang dương khoảng $+30\\text{ mV}$.",
+    "optionExplanations": {
+      "B": "Dòng $\\text{Cl}^-$ đi vào tế bào làm bên trong âm hơn (ưu phân cực, ức chế) chứ không gây khử cực.",
+      "C": "Bơm $\\text{Na}^+/\\text{K}^+$-ATPase chỉ duy trì gradient ion nền dài hạn, không trực tiếp tạo đỉnh khử cực.",
+      "D": "Kênh $\\text{K}^+$ mở chậm hơn gây dòng $\\text{K}^+$ đi ra ngoài tạo pha tái cực (đường xuống) chứ không phải khử cực."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-366",
+    "sourceNumber": 366,
+    "chapterId": "dich-te-bao-dien-the",
+    "chapterName": "Chương 2: Dịch cơ thể, Muối nước, Tế bào & Điện thế",
+    "prompt": "Nguyên lý \"tất cả hoặc không\" (all-or-none law) của điện thế hoạt động ở một sợi trục thần kinh có nghĩa là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kích thích càng mạnh gấp $10$ lần ngưỡng thì biên độ điện thế hoạt động tăng gấp $10$ lần."
+      },
+      {
+        "key": "B",
+        "text": "Nếu kích thích đạt hoặc vượt ngưỡng sẽ tạo điện thế hoạt động với biên độ cực đại không đổi; nếu dưới ngưỡng thì không phát sinh điện thế hoạt động."
+      },
+      {
+        "key": "C",
+        "text": "Điện thế hoạt động có thể tự mất đi khi đang chạy dọc sợi trục khỏe mạnh."
+      },
+      {
+        "key": "D",
+        "text": "Mọi kích thích dù yếu đến đâu cũng gây cùng một điện thế hoạt động."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Khi vượt ngưỡng, kênh $\\text{Na}^+$ tự khuếch đại đạt biên độ chuẩn xác định bởi $E_{Na}$. Cường độ kích thích mạnh hơn được hệ thần kinh mã hóa bằng TẦN SỐ phát xung cao hơn chứ không phải biên độ lớn hơn.",
+    "optionExplanations": {
+      "A": "Biên độ đỉnh điện thế hoạt động trên một sợi đơn lẻ không tăng tuyến tính theo cường độ kích thích.",
+      "C": "Điện thế hoạt động lan truyền không suy giảm dọc toàn bộ sợi trục khỏe mạnh.",
+      "D": "Kích thích dưới ngưỡng chỉ tạo biến đổi cục bộ nhỏ rồi tắt dần, không tạo xung lan truyền."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-367",
+    "sourceNumber": 367,
+    "chapterId": "dich-te-bao-dien-the",
+    "chapterName": "Chương 2: Dịch cơ thể, Muối nước, Tế bào & Điện thế",
+    "prompt": "Bệnh nhân hạ natri máu nặng do ngộ độc nước (truyền quá nhiều dịch nhược trương không điện giải) có nguy cơ tử vong cấp tính vì:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phù tế bào não do áp suất thẩm thấu ngoại bào giảm mạnh khiến nước di chuyển ồ ạt vào trong tế bào thần kinh."
+      },
+      {
+        "key": "B",
+        "text": "Máu tăng độ thẩm thấu lên trên $500\\text{ mOsm/L}$."
+      },
+      {
+        "key": "C",
+        "text": "Hồng cầu teo nhỏ thành hình cầu gai."
+      },
+      {
+        "key": "D",
+        "text": "Xương sọ tự giãn nở làm tụt huyết áp."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Khi $\\text{Na}^+$ ngoại bào hạ thấp (mất nước nhược trương/thừa nước), nước thấm qua hàng rào máu não vào tế bào thần kinh làm phù não trong hộp sọ cứng không giãn nở được, gây tăng áp lực nội sọ và tụt kẹt thân não.",
+    "optionExplanations": {
+      "B": "Hạ natri máu làm giảm áp suất thẩm thấu huyết tương dưới mức bình thường ($< 275\\text{ mOsm/L}$).",
+      "C": "Teo nhỏ tế bào xảy ra khi truyền dịch ưu trương, hoàn toàn ngược với hạ natri máu nhược trương.",
+      "D": "Hộp sọ người trưởng thành cứng chắc không giãn nở được nên phù não cực kỳ nguy hiểm."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-368",
+    "sourceNumber": 368,
+    "chapterId": "dich-te-bao-dien-the",
+    "chapterName": "Chương 2: Dịch cơ thể, Muối nước, Tế bào & Điện thế",
+    "prompt": "Tình trạng phù do bỏng nặng hoặc do phản ứng côn trùng đốt xảy ra chủ yếu qua cơ chế Starling nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Giảm nồng độ chất trung gian viêm tại chỗ."
+      },
+      {
+        "key": "B",
+        "text": "Tăng tính thấm thành mao mạch làm protein thoát ra mô kẽ, giảm áp lực keo huyết tương hiệu dụng và kéo nước theo ra ngoài."
+      },
+      {
+        "key": "C",
+        "text": "Giảm áp lực thủy tĩnh mao mạch xuống âm."
+      },
+      {
+        "key": "D",
+        "text": "Tăng áp lực thủy tĩnh mô kẽ đẩy nước vào mạch."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Histamin, bradykinin và các yếu tố viêm làm co tế bào nội mô, mở rộng khe gian bào mao mạch cho albumin thoát ra khoang kẽ làm giảm hiệu số keo $(\\pi_c - \\pi_{if})$, gây phù nhanh kèm sưng nóng đỏ đau.",
+    "optionExplanations": {
+      "A": "Nồng độ chất trung gian viêm tăng cao chính là thủ phạm gây tăng tính thấm thành mạch.",
+      "C": "Tăng lưu lượng máu do giãn mạch tại ổ viêm thực tế còn làm tăng nhẹ áp lực thủy tĩnh mao mạch.",
+      "D": "Đẩy nước vào lòng mạch sẽ làm xẹp phù chứ không gây phù."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-369",
+    "sourceNumber": 369,
+    "chapterId": "dich-te-bao-dien-the",
+    "chapterName": "Chương 2: Dịch cơ thể, Muối nước, Tế bào & Điện thế",
+    "prompt": "Trong điện thế hoạt động, pha \"ưu phân cực\" (tăng phân cực sau) xuất hiện thoáng qua ngay sau pha tái cực là do:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kênh $\\text{Na}^+$ vẫn mở toang cho $\\text{Na}^+$ tràn vào."
+      },
+      {
+        "key": "B",
+        "text": "Màng tế bào mất hoàn toàn lipid kép."
+      },
+      {
+        "key": "C",
+        "text": "Các kênh $\\text{K}^+$ phụ thuộc điện thế đóng lại chậm hơn nên dòng $\\text{K}^+$ vẫn tiếp tục thoát ra ngoài, kéo điện thế màng tiến sát về $E_K$."
+      },
+      {
+        "key": "D",
+        "text": "Bơm $\\text{Na}^+/\\text{K}^+$-ATPase bị hỏng vĩnh viễn."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Do động học đóng chậm của kênh $\\text{K}^+$ muộn, độ thấm $\\text{K}^+$ tạm thời cao hơn cả lúc nghỉ khiến điện thế màng rơi xuống âm hơn điện thế nghỉ (khoảng $-80\\text{ đến }-90\\text{ mV}$) trước khi trở lại bình thường.",
+    "optionExplanations": {
+      "A": "Nếu kênh $\\text{Na}^+$ mở toang thì điện thế màng sẽ dương hóa (khử cực) chứ không âm hơn điện thế nghỉ.",
+      "B": "Màng phospholipid hoàn toàn nguyên vẹn trong suốt điện thế hoạt động sinh lý.",
+      "D": "Bơm vẫn hoạt động bình thường để khôi phục phân bố ion lâu dài."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-370",
+    "sourceNumber": 370,
+    "chapterId": "dich-te-bao-dien-the",
+    "chapterName": "Chương 2: Dịch cơ thể, Muối nước, Tế bào & Điện thế",
+    "prompt": "Sự khác biệt chính giữa kênh rò (leak channel) và kênh ion phụ thuộc điện thế (voltage-gated channel) trên màng tế bào là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kênh rò chỉ tồn tại trong tế bào thực vật."
+      },
+      {
+        "key": "B",
+        "text": "Kênh phụ thuộc điện thế chỉ cho nước nguyên chất đi qua."
+      },
+      {
+        "key": "C",
+        "text": "Kênh rò bắt buộc tiêu tốn $10$ phân tử ATP cho mỗi ion đi qua."
+      },
+      {
+        "key": "D",
+        "text": "Kênh rò mở tương đối ổn định giúp duy trì điện thế nghỉ; kênh phụ thuộc điện thế chỉ đóng/mở khi điện thế màng thay đổi vượt ngưỡng."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Cả hai đều là kênh dẫn thụ động xuôi gradient điện hóa, nhưng kênh rò $\\text{K}^+$ luôn mở góp phần chính tạo điện thế nghỉ âm, còn kênh $\\text{Na}^+/\\text{K}^+$ phụ thuộc điện thế chịu trách nhiệm phát sinh điện thế hoạt động.",
+    "optionExplanations": {
+      "A": "Mọi tế bào động vật đều có các kênh rò $\\text{K}^+$ và $\\text{Na}^+$ trên màng.",
+      "B": "Kênh nước là aquaporin; kênh phụ thuộc điện thế đặc hiệu cho ion như $\\text{Na}^+, \\text{K}^+, \\text{Ca}^{2+}$.",
+      "C": "Kênh ion là kênh khuếch tán thụ động không thủy phân ATP (chỉ bơm mới tiêu tốn ATP)."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-371",
+    "sourceNumber": 371,
+    "chapterId": "dich-te-bao-dien-the",
+    "chapterName": "Chương 2: Dịch cơ thể, Muối nước, Tế bào & Điện thế",
+    "prompt": "Tại sao dùng dung dịch $\\text{NaCl } 0{,}9\\%$ tĩnh mạch có thể bù lại thể tích tuần hoàn hiệu quả hơn khi bệnh nhân bị mất dịch, trong khi dung dịch albumin $20\\%$ kéo thêm nước từ mô kẽ vào lòng mạch?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vì albumin là đại phân tử không dễ qua thành mao mạch nên làm tăng mạnh áp lực keo huyết tương trong lòng mạch."
+      },
+      {
+        "key": "B",
+        "text": "Vì $\\text{NaCl}$ không tan được trong dịch kẽ."
+      },
+      {
+        "key": "C",
+        "text": "Vì albumin làm đông máu toàn thân."
+      },
+      {
+        "key": "D",
+        "text": "Vì albumin bị hồng cầu thực bào toàn bộ ngay lập tức."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Điện giải $\\text{NaCl}$ khuếch tán tự do qua thành mao mạch nên phân bố ra toàn bộ ECF (khoảng $3/4$ ra mô kẽ, $1/4$ ở lại huyết tương); còn albumin $20\\%$ ưu keo nằm lại trong lòng mạch tạo lực kéo nước vào mạch máu.",
+    "optionExplanations": {
+      "B": "Các ion $\\text{Na}^+$ và $\\text{Cl}^-$ tan hoàn toàn và di chuyển nhanh qua khe thành mao mạch vào dịch kẽ.",
+      "C": "Albumin không kích hoạt dòng thác đông máu gây huyết khối.",
+      "D": "Albumin là protein huyết tương tự nhiên không bị hồng cầu thực bào."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-372",
+    "sourceNumber": 372,
+    "chapterId": "viem-dieu-nhiet-sot",
+    "chapterName": "Chương 3: Viêm, Điều nhiệt & Sốt",
+    "prompt": "Thứ tự bốn giai đoạn rối loạn vận mạch kinh điển tại ổ viêm cấp tính diễn ra theo trình tự nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Co mạch kéo dài suốt cả tuần mà không giãn mạch."
+      },
+      {
+        "key": "B",
+        "text": "Xung huyết tĩnh mạch $\\to$ co mạch $\\to$ ứ máu $\\to$ xung huyết động mạch."
+      },
+      {
+        "key": "C",
+        "text": "Ứ máu $\\to$ xung huyết tĩnh mạch $\\to$ xung huyết động mạch $\\to$ co mạch."
+      },
+      {
+        "key": "D",
+        "text": "Co mạch chớp nhoáng $\\to$ xung huyết động mạch $\\to$ xung huyết tĩnh mạch $\\to$ ứ máu."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Sau kích thích gây viêm xảy ra phản xạ co tiểu động mạch rất ngắn, tiếp đó chất trung gian (histamin, NO, $\\text{PGE}_2$) gây giãn mạch tăng lưu lượng (xung huyết động mạch: nóng, đỏ), rồi chậm dòng tăng tính thấm (xung huyết tĩnh mạch) và cuối cùng là ứ máu.",
+    "optionExplanations": {
+      "A": "Co mạch chỉ kéo dài vài giây đến vài phút chứ không duy trì cả tuần trong viêm cấp.",
+      "B": "Co mạch luôn là phản ứng tức thì đầu tiên chứ không xảy ra sau xung huyết tĩnh mạch.",
+      "C": "Thứ tự bị đảo ngược hoàn toàn so với diễn tiến huyết động sinh lý bệnh tại ổ viêm."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-373",
+    "sourceNumber": 373,
+    "chapterId": "viem-dieu-nhiet-sot",
+    "chapterName": "Chương 3: Viêm, Điều nhiệt & Sốt",
+    "prompt": "Trong ổ viêm cấp, cơ chế chính tạo nên triệu chứng ĐAU đặc trưng là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chèn ép cơ học do phù nề mô kẽ kết hợp với tác động trực tiếp của các hóa chất trung gian như bradykinin và $\\text{PGE}_2$ lên tận cùng thần kinh cảm giác."
+      },
+      {
+        "key": "B",
+        "text": "Máu chảy quá nhanh làm đóng băng các sợi thần kinh."
+      },
+      {
+        "key": "C",
+        "text": "Sự tăng tổng hợp collagen ngay trong $5$ phút đầu."
+      },
+      {
+        "key": "D",
+        "text": "Thiếu hoàn toàn ion $\\text{K}^+$ trong dịch rỉ viêm."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Các chất trung gian hóa học (đặc biệt bradykinin, histamin và prostaglandin $\\text{E}_2$ làm tăng nhạy cảm thụ thể đau) cùng áp lực dịch phù chèn ép lên đầu dây thần kinh tự do tạo cảm giác đau tại ổ viêm.",
+    "optionExplanations": {
+      "B": "Xung huyết động mạch làm tăng nhiệt độ ổ viêm (nóng) chứ không đóng băng thần kinh.",
+      "C": "Tăng sinh collagen thuộc giai đoạn hàn gắn, sửa chữa muộn sau vài ngày đến vài tuần.",
+      "D": "Tế bào tổn thương tại ổ viêm giải phóng nhiều $\\text{K}^+$ và $\\text{H}^+$ kích thích đau chứ không thiếu."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-374",
+    "sourceNumber": 374,
+    "chapterId": "viem-dieu-nhiet-sot",
+    "chapterName": "Chương 3: Viêm, Điều nhiệt & Sốt",
+    "prompt": "Quá trình \"bạch cầu xuyên mạch\" rời lòng mạch vào ổ viêm diễn ra theo chuỗi bước nào đúng thứ tự?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hóa ứng động $\\to$ xuyên mạch $\\to$ thực bào $\\to$ bám dính."
+      },
+      {
+        "key": "B",
+        "text": "Bạch cầu tự khuếch tán qua màng tế bào nội mô mà không cần phân tử kết dính."
+      },
+      {
+        "key": "C",
+        "text": "Lăn sát thành mạch (selectin) $\\to$ bám dính chặt (integrin) $\\to$ xuyên qua khe nội mô $\\to$ hóa ứng động tiến tới ổ viêm."
+      },
+      {
+        "key": "D",
+        "text": "Vỡ hồng cầu $\\to$ hình thành nút tiểu cầu $\\to$ ngừng tuần hoàn."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Khi dòng máu chậm ở giai đoạn xung huyết tĩnh mạch, bạch cầu trung tính được các phân tử selectin hãm lăn chậm, sau đó integrin gắn chặt vào ICAM/VCAM trên nội mô để xuyên qua khe gian bào theo gradient hóa ứng động (C5a, IL-8, LTB4).",
+    "optionExplanations": {
+      "A": "Bạch cầu phải bám dính vào nội mô rồi mới xuyên mạch và di chuyển hóa ứng động trong mô.",
+      "B": "Nếu thiếu phân tử kết dính (như trong hội chứng suy giảm kết dính bạch cầu LAD), bạch cầu không thể xuyên mạch dù ổ viêm đầy vi khuẩn.",
+      "D": "Nút tiểu cầu là cơ chế cầm máu ban đầu chứ không phải quá trình bạch cầu xuyên mạch."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-375",
+    "sourceNumber": 375,
+    "chapterId": "viem-dieu-nhiet-sot",
+    "chapterName": "Chương 3: Viêm, Điều nhiệt & Sốt",
+    "prompt": "Opsonin hóa giúp tăng hiệu quả thực bào vi khuẩn của đại thực bào và bạch cầu trung tính nhờ cơ chế nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Biến vi khuẩn thành tế bào cơ trơn của cơ thể."
+      },
+      {
+        "key": "B",
+        "text": "Hòa tan tức thời màng lipid vi khuẩn mà không cần tế bào thực bào tiếp xúc."
+      },
+      {
+        "key": "C",
+        "text": "Các phân tử như kháng thể $\\text{IgG}$ và mảnh bổ thể $\\text{C3b}$ phủ lên bề mặt vi khuẩn để gắn vào thụ thể chuyên biệt trên tế bào thực bào."
+      },
+      {
+        "key": "D",
+        "text": "Ngăn không cho bạch cầu nhận diện vi khuẩn."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Opsonin đóng vai trò cầu nối phân tử (đặc biệt $\\text{Fc}$ của $\\text{IgG}$ và $\\text{C3b}$) làm giảm lực đẩy tĩnh điện và giúp chân giả tế bào thực bào bám giữ, nuốt gọn cả những vi khuẩn có vỏ polysaccharide trơn.",
+    "optionExplanations": {
+      "A": "Cơ chế miễn dịch chỉ đánh dấu để tiêu diệt chứ không biến đổi loại tế bào vi khuẩn.",
+      "B": "Đục thủng trực tiếp màng vi khuẩn không cần thực bào là vai trò của phức hợp tấn công màng C5b-9, không phải opsonin hóa.",
+      "D": "Opsonin hóa làm TĂNG khả năng nhận diện chứ không che giấu vi khuẩn."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-376",
+    "sourceNumber": 376,
+    "chapterId": "viem-dieu-nhiet-sot",
+    "chapterName": "Chương 3: Viêm, Điều nhiệt & Sốt",
+    "prompt": "Trong giai đoạn \"sốt tăng\" (nhiệt độ cơ thể đang tăng dần từ $37^\\circ\\text{C}$ lên điểm đặt nhiệt mới $39^\\circ\\text{C}$), bệnh nhân có biểu hiện lâm sàng điển hình nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nhịp tim chậm lại và huyết áp tụt về $0$."
+      },
+      {
+        "key": "B",
+        "text": "Rét run, nổi da gà, da tái lạnh và giảm tiết mồ hôi (tăng sinh nhiệt và giảm thải nhiệt)."
+      },
+      {
+        "key": "C",
+        "text": "Thân nhiệt lập tức hạ xuống $35^\\circ\\text{C}$."
+      },
+      {
+        "key": "D",
+        "text": "Vã mồ hôi dầm dề, da đỏ bừng và nóng ran để thải nhiệt tối đa."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Khi điểm đặt nhiệt bị $\\text{PGE}_2$ nâng lên $39^\\circ\\text{C}$, thân nhiệt thực $37^\\circ\\text{C}$ bị vùng dưới đồi nhận định là \"đang lạnh\", do đó cơ thể co mạch da (tái lạnh, giảm thải nhiệt) và run cơ (tăng sinh nhiệt) để kéo nhiệt độ lên.",
+    "optionExplanations": {
+      "A": "Sốt tăng làm tăng hoạt động giao cảm gây tăng nhịp tim và tăng chuyển hóa chứ không chậm tim.",
+      "C": "Thân nhiệt đang tăng hướng tới $39^\\circ\\text{C}$ chứ không hạ xuống hạ thân nhiệt.",
+      "D": "Vã mồ hôi, da đỏ bừng nóng ran là biểu hiện điển hình của giai đoạn sốt lui khi điểm đặt nhiệt hạ xuống."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-377",
+    "sourceNumber": 377,
+    "chapterId": "viem-dieu-nhiet-sot",
+    "chapterName": "Chương 3: Viêm, Điều nhiệt & Sốt",
+    "prompt": "Trong giai đoạn \"sốt lui\" (sau khi dùng paracetamol hoặc khi nhiễm khuẩn thoái lui làm điểm đặt nhiệt trở về $37^\\circ\\text{C}$), biểu hiện lâm sàng nổi bật giúp hạ thân nhiệt là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Rét run dữ dội và co mạch da toàn thân."
+      },
+      {
+        "key": "B",
+        "text": "Giãn mạch ngoại vi (da đỏ ấm) và vã mồ hôi nhiều (tăng cường thải nhiệt)."
+      },
+      {
+        "key": "C",
+        "text": "Tăng chuyển hóa cơ bản lên gấp $5$ lần."
+      },
+      {
+        "key": "D",
+        "text": "Ngừng hoàn toàn sự bay hơi mồ hôi."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Khi nồng độ $\\text{PGE}_2$ giảm, điểm đặt nhiệt rơi về $37^\\circ\\text{C}$ trong khi thân nhiệt đang ở $39^\\circ\\text{C}$, nên cơ thể phản ứng như đang quá nóng: giãn mạch da tỏa nhiệt và tiết nhiều mồ hôi để bốc hơi hạ nhiệt.",
+    "optionExplanations": {
+      "A": "Rét run và co mạch là đặc điểm của giai đoạn sốt tăng (cần giữ nhiệt), ngược với sốt lui.",
+      "C": "Chuyển hóa cơ bản giảm dần trở về bình thường khi cơn sốt lui chứ không tăng vọt.",
+      "D": "Ngừng tiết mồ hôi làm cản trở thải nhiệt, dễ dẫn tới tăng thân nhiệt nguy hiểm."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-378",
+    "sourceNumber": 378,
+    "chapterId": "viem-dieu-nhiet-sot",
+    "chapterName": "Chương 3: Viêm, Điều nhiệt & Sốt",
+    "prompt": "Theo quy luật tăng chuyển hóa năng lượng khi sốt, khi thân nhiệt tăng thêm $1^\\circ\\text{C}$ (trong khoảng sốt thường gặp), tốc độ chuyển hóa cơ bản của cơ thể tăng xấp xỉ:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Khoảng $0{,}1\\%$."
+      },
+      {
+        "key": "B",
+        "text": "Giảm đi $13\\%$."
+      },
+      {
+        "key": "C",
+        "text": "Khoảng $10\\text{--}13\\%$."
+      },
+      {
+        "key": "D",
+        "text": "Khoảng $100\\%$ (tăng gấp đôi)."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Quy luật van 't Hoff sinh học cho thấy mỗi độ Celsius tăng thêm làm tốc độ phản ứng chuyển hóa cơ bản tăng khoảng $10\\text{--}13\\%$, kéo theo tăng nhu cầu oxy, tăng nhịp tim (khoảng $8\\text{--}10$ nhịp/phút mỗi $1^\\circ\\text{C}$) và tăng mất nước.",
+    "optionExplanations": {
+      "A": "Mức tăng $0{,}1\\%$ là không đáng kể, trái ngược với gánh nặng chuyển hóa lớn ở người sốt cao.",
+      "B": "Sốt kích thích phản ứng enzym tăng tốc chứ không làm giảm chuyển hóa cơ bản.",
+      "D": "Nếu tăng $100\\%$ mỗi độ thì sốt $40^\\circ\\text{C}$ sẽ tăng gấp $8$ lần, không đúng với sinh lý người."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-379",
+    "sourceNumber": 379,
+    "chapterId": "viem-dieu-nhiet-sot",
+    "chapterName": "Chương 3: Viêm, Điều nhiệt & Sốt",
+    "prompt": "Hoạt động \"diệt khuẩn phụ thuộc oxy\" (bùng nổ hô hấp) bên trong thực bào sử dụng enzym chính nào để tạo các gốc oxy hoạt tính (ROS) như $\\text{O}_2^{\\bullet -}$ và $\\text{H}_2\\text{O}_2$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pepsin dạ dày."
+      },
+      {
+        "key": "B",
+        "text": "NADPH oxidase (kèm myeloperoxidase tạo $\\text{HOCl}$ mạnh)."
+      },
+      {
+        "key": "C",
+        "text": "Amylase nước bọt."
+      },
+      {
+        "key": "D",
+        "text": "Acetylcholinesterase ở synap thần kinh."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Sau khi nuốt vi khuẩn vào phagosome, phức hợp NADPH oxidase trên màng tiêu thụ oxy tạo anion superoxide $\\text{O}_2^{\\bullet -}$, sau đó SOD chuyển thành $\\text{H}_2\\text{O}_2$ và myeloperoxidase (MPO) tạo axit hypoclorơ ($\\text{HOCl}$) diệt khuẩn cực mạnh.",
+    "optionExplanations": {
+      "A": "Pepsin là enzym tiêu hóa protein hoạt động ở pH axit dạ dày.",
+      "C": "Amylase là enzym thủy phân tinh bột trong ống tiêu hóa, không tham gia bùng nổ oxy hóa.",
+      "D": "Acetylcholinesterase phân giải chất dẫn truyền thần kinh acetylcholine tại synap."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-380",
+    "sourceNumber": 380,
+    "chapterId": "viem-dieu-nhiet-sot",
+    "chapterName": "Chương 3: Viêm, Điều nhiệt & Sốt",
+    "prompt": "Khi điều trị viêm bằng thuốc NSAID (như ibuprofen, aspirin), tác dụng phụ thường gặp gây loét niêm mạc dạ dày có nguồn gốc sinh lý bệnh trực tiếp từ việc:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Làm tăng tổng hợp $\\text{PGE}_2$ trong ổ loét dạ dày."
+      },
+      {
+        "key": "B",
+        "text": "Kích thích niêm mạc dạ dày tiết gấp đôi lượng chất nhầy bảo vệ."
+      },
+      {
+        "key": "C",
+        "text": "Ức chế enzym COX-1 làm giảm tổng hợp các prostaglandin bảo vệ niêm mạc dạ dày (giảm tiết chất nhầy và $\\text{HCO}_3^-$)."
+      },
+      {
+        "key": "D",
+        "text": "Ức chế trực tiếp bơm sản xuất insulin ở tuyến tụy."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Enzym COX-1 tạo prostaglandin sinh lý duy trì lớp nhầy, bicarbonat và lưu lượng máu niêm mạc dạ dày. Ức chế không chọn lọc COX-1 làm suy yếu hàng rào bảo vệ khiến axit $\\text{HCl}$ tự ăn mòn niêm mạc.",
+    "optionExplanations": {
+      "A": "NSAID làm giảm tổng hợp prostaglandin toàn thân chứ không làm tăng $\\text{PGE}_2$.",
+      "B": "Giảm chứ không phải tăng tiết chất nhầy mới là nguyên nhân gây tổn thương niêm mạc.",
+      "D": "NSAID không gây loét dạ dày qua cơ chế ức chế insulin tụy."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-381",
+    "sourceNumber": 381,
+    "chapterId": "viem-dieu-nhiet-sot",
+    "chapterName": "Chương 3: Viêm, Điều nhiệt & Sốt",
+    "prompt": "Chất trung gian nào có nguồn gốc từ màng phospholipid tế bào qua con đường enzym lipoxygenase (LOX) và đóng vai trò quan trọng trong co thắt phế quản, hóa ứng động bạch cầu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Leukotriene (như $\\text{LTB}_4$, $\\text{LTC}_4$, $\\text{LTD}_4$)."
+      },
+      {
+        "key": "B",
+        "text": "Prostaglandin $\\text{E}_2$ ($\\text{PGE}_2$)."
+      },
+      {
+        "key": "C",
+        "text": "Histamin từ hạt dưỡng bào."
+      },
+      {
+        "key": "D",
+        "text": "Hormon aldosterone từ vỏ thượng thận."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Acid arachidonic chuyển hóa theo hai nhánh chính: nhánh COX tạo prostaglandin và thromboxane; nhánh LOX tạo leukotriene ($\\text{LTB}_4$ gây hóa ứng động mạnh, cysteinyl-leukotriene gây co thắt phế quản dữ dội trong hen).",
+    "optionExplanations": {
+      "B": "$\\text{PGE}_2$ được sinh ra qua con đường cyclooxygenase (COX), không phải lipoxygenase (LOX).",
+      "C": "Histamin là amin sinh học được dự trữ sẵn trong hạt dưỡng bào, không bắt nguồn từ acid arachidonic.",
+      "D": "Aldosterone là hormon steroid điều hòa muối nước tại thận, không thuộc con đường LOX."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-382",
+    "sourceNumber": 382,
+    "chapterId": "viem-dieu-nhiet-sot",
+    "chapterName": "Chương 3: Viêm, Điều nhiệt & Sốt",
+    "prompt": "Sự khác biệt cơ bản giữa phản ứng viêm cấp tính và viêm mạn tính về mặt thành phần tế bào thâm nhiễm chủ yếu là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Viêm cấp chỉ có hồng cầu; viêm mạn chỉ có tiểu cầu."
+      },
+      {
+        "key": "B",
+        "text": "Viêm cấp hoàn toàn không có rối loạn vận mạch."
+      },
+      {
+        "key": "C",
+        "text": "Viêm mạn chỉ kéo dài dưới $2$ giờ rồi tự khỏi."
+      },
+      {
+        "key": "D",
+        "text": "Viêm cấp chủ yếu có bạch cầu trung tính (đa nhân); viêm mạn chủ yếu có đại thực bào, tế bào lympho và tương bào kèm xơ hóa."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Viêm cấp khởi phát nhanh (phút–giờ), giàu dịch phù và bạch cầu hạt trung tính; khi tác nhân tồn tại dai dẳng chuyển thành viêm mạn (tuần–tháng) với thâm nhiễm tế bào đơn nhân (đại thực bào, lympho), phá hủy mô và tăng sinh xơ sẹo.",
+    "optionExplanations": {
+      "A": "Bạch cầu chứ không phải hồng cầu hay tiểu cầu là tế bào miễn dịch đặc trưng của phản ứng viêm.",
+      "B": "Rối loạn vận mạch (xung huyết, phù nề) nổi bật nhất trong giai đoạn viêm cấp tính.",
+      "C": "Viêm mạn kéo dài hàng tuần, hàng tháng đến hàng năm chứ không phải dưới $2$ giờ."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-383",
+    "sourceNumber": 383,
+    "chapterId": "chuyen-hoa",
+    "chapterName": "Chương 4: Chuyển hóa năng lượng & Đái tháo đường",
+    "prompt": "Điều kiện chuẩn để đo chính xác chuyển hóa cơ bản (BMR) của một người là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ngay sau bữa ăn giàu đạm và chất béo dưới trời $40^\\circ\\text{C}$."
+      },
+      {
+        "key": "B",
+        "text": "Trong trạng thái sốt cao $40^\\circ\\text{C}$ do nhiễm khuẩn cấp."
+      },
+      {
+        "key": "C",
+        "text": "Nghỉ ngơi hoàn toàn (tỉnh táo), nhịn ăn sau $12\\text{--}14$ giờ, nhiệt độ phòng dễ chịu ($22\\text{--}25^\\circ\\text{C}$) và không căng thẳng tâm lý."
+      },
+      {
+        "key": "D",
+        "text": "Ngay sau khi chạy bộ cường độ cao $30$ phút và uống cà phê đặc."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Chuyển hóa cơ bản là năng lượng tối thiểu duy trì các chức năng sống thiết yếu (tuần hoàn, hô hấp, bơm ion, thân nhiệt). Để loại trừ năng lượng vận cơ, tác dụng nhiệt của thức ăn (SDA) và điều nhiệt, phải đo ở trạng thái nghỉ, đói và nhiệt trung tính.",
+    "optionExplanations": {
+      "A": "Tác dụng động lực đặc hiệu của thức ăn (đặc biệt protein) làm tăng tiêu thụ năng lượng sau ăn.",
+      "B": "Sốt làm tăng chuyển hóa khoảng $13\\%$ cho mỗi $1^\\circ\\text{C}$, không phản ánh mức nền bình thường.",
+      "D": "Vận cơ và caffeine kích thích giao cảm làm năng lượng tiêu hao tăng vọt vượt xa chuyển hóa cơ bản."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-384",
+    "sourceNumber": 384,
+    "chapterId": "chuyen-hoa",
+    "chapterName": "Chương 4: Chuyển hóa năng lượng & Đái tháo đường",
+    "prompt": "Bệnh nhân cường giáp (bệnh Basedow) có nồng độ hormon $\\text{T}_3, \\text{T}_4$ tăng cao thường biểu hiện đặc điểm chuyển hóa năng lượng nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Giảm mạnh chuyển hóa cơ bản, tăng cân nhanh và sợ lạnh."
+      },
+      {
+        "key": "B",
+        "text": "Tăng chuyển hóa cơ bản rõ rệt, người gầy sút dù ăn nhiều, sợ nóng và hay vã mồ hôi."
+      },
+      {
+        "key": "C",
+        "text": "Hoàn toàn không thay đổi mức tiêu thụ oxy tế bào."
+      },
+      {
+        "key": "D",
+        "text": "Thân nhiệt nền luôn tụt xuống dưới $35^\\circ\\text{C}$."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Hormon tuyến giáp $\\text{T}_3, \\text{T}_4$ kích thích tổng hợp bơm $\\text{Na}^+/\\text{K}^+$-ATPase và chuỗi hô hấp ty thể, làm tăng tiêu thụ oxy và sinh nhiệt; do đó bệnh nhân cường giáp tăng BMR, gầy nhanh và kém chịu nóng.",
+    "optionExplanations": {
+      "A": "Giảm chuyển hóa cơ bản, tăng cân và sợ lạnh là biểu hiện điển hình của SUY giáp, ngược với cường giáp.",
+      "C": "Hormon giáp là yếu tố nội tiết mạnh nhất điều chỉnh mức tiêu thụ oxy của đa số mô.",
+      "D": "Cường giáp làm tăng sinh nhiệt nên thân nhiệt thường ở mức cao nhẹ chứ không hạ thân nhiệt."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-385",
+    "sourceNumber": 385,
+    "chapterId": "chuyen-hoa",
+    "chapterName": "Chương 4: Chuyển hóa năng lượng & Đái tháo đường",
+    "prompt": "Tác dụng của insulin lên chuyển hóa ở ba mô đích chính (gan, cơ vân, mô mỡ) được mô tả đúng nhất là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ có tác dụng làm co mạch não mà không ảnh hưởng chuyển hóa."
+      },
+      {
+        "key": "B",
+        "text": "Ức chế hoàn toàn sự tổng hợp protein ở cơ vân."
+      },
+      {
+        "key": "C",
+        "text": "Thúc đẩy đồng hóa và hạ đường huyết: tăng thu nhận glucose (GLUT4 ở cơ, mỡ), tăng tổng hợp glycogen, lipid và protein."
+      },
+      {
+        "key": "D",
+        "text": "Tăng phân giải glycogen, tăng tân tạo đường và tăng phân giải mỡ."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Insulin là hormon đồng hóa duy nhất làm hạ đường huyết trực tiếp: mở đường cho glucose vào cơ/mỡ qua GLUT4, hoạt hóa glycogen synthase dự trữ đường, kích thích tạo lipid ở mô mỡ và ức chế phân giải mỡ.",
+    "optionExplanations": {
+      "A": "Tác dụng chủ yếu của insulin là chuyển hóa năng lượng ở gan, cơ và mô mỡ.",
+      "B": "Insulin kích thích hấp thu acid amin và tổng hợp protein cơ chứ không ức chế.",
+      "D": "Tăng phân giải glycogen, tân tạo đường và phân giải mỡ là tác dụng của nhóm hormon đối kháng (glucagon, adrenaline, cortisol)."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-386",
+    "sourceNumber": 386,
+    "chapterId": "chuyen-hoa",
+    "chapterName": "Chương 4: Chuyển hóa năng lượng & Đái tháo đường",
+    "prompt": "Vì sao bệnh nhân đái tháo đường có triệu chứng \"tiểu nhiều\" (đa niệu) dẫn đến \"uống nhiều\" (đa ẩm)?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cơ thể tự động không còn cảm giác khát khi thiếu nước."
+      },
+      {
+        "key": "B",
+        "text": "Khi đường huyết vượt ngưỡng tái hấp thu thận ($\\sim 180\\text{ mg/dL}$ hay $10\\text{ mmol/L}$), glucose thoát ra nước tiểu gây lợi niệu thẩm thấu kéo theo nước."
+      },
+      {
+        "key": "C",
+        "text": "Insulin dư thừa phá hủy hoàn toàn ống lượn gần của thận."
+      },
+      {
+        "key": "D",
+        "text": "Hormon ADH bị ức chế bởi hàm lượng protein trong máu."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Khả năng tái hấp thu glucose tối đa ở ống thận ($T_m$) có giới hạn. Khi glucose huyết vượt ngưỡng thận, lượng đường dư nằm lại trong dịch lọc giữ nước bằng áp suất thẩm thấu (lợi niệu thẩm thấu), gây mất nước kích thích trung tâm khát.",
+    "optionExplanations": {
+      "A": "Mất nước làm tăng áp suất thẩm thấu máu, KÍCH THÍCH mạnh trung tâm khát chứ không làm mất cảm giác khát.",
+      "C": "Ở đái tháo đường, vấn đề là thiếu hoặc đề kháng insulin chứ không phải dư insulin phá hủy ống thận.",
+      "D": "Lợi niệu trong đái tháo đường không kiểm soát chủ yếu do áp suất thẩm thấu của glucose niệu, không do mất ADH nguyên phát."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-387",
+    "sourceNumber": 387,
+    "chapterId": "chuyen-hoa",
+    "chapterName": "Chương 4: Chuyển hóa năng lượng & Đái tháo đường",
+    "prompt": "Mặc dù đường huyết ở bệnh nhân đái tháo đường típ 1 chưa điều trị tăng rất cao, bệnh nhân vẫn \"ăn nhiều\" nhưng lại \"gầy sút cân nhanh\" chủ yếu vì:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Toàn bộ lượng thức ăn ăn vào không thể hấp thu qua ruột non."
+      },
+      {
+        "key": "B",
+        "text": "Insulin dư thừa biến glucose thành nước tiểu ngay trong dạ dày."
+      },
+      {
+        "key": "C",
+        "text": "Cơ thể bị ngừng hoạt động của mọi enzym tiêu hóa."
+      },
+      {
+        "key": "D",
+        "text": "Thiếu insulin làm glucose không vào được tế bào cơ và mô mỡ (tế bào \"đói\" năng lượng giữa biển đường), buộc cơ thể phân giải mỡ và protein để tạo năng lượng."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Không có insulin, cơ vân và mô mỡ thiếu năng lượng dù glucose trong máu rất cao; vùng dưới đồi nhận tín hiệu đói gây ăn nhiều, đồng thời tăng dị hóa lipid và protein gây sụt cân nhanh và tạo thể ceton.",
+    "optionExplanations": {
+      "A": "Hấp thu glucose tại ruột non (qua SGLT1) vẫn hoạt động bình thường và không phụ thuộc insulin.",
+      "B": "Thức ăn không chuyển trực tiếp thành nước tiểu trong dạ dày.",
+      "C": "Các enzym tiêu hóa ngoại tiết của tụy và ruột vẫn hoạt động bình thường trong đái tháo đường típ 1."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-388",
+    "sourceNumber": 388,
+    "chapterId": "chuyen-hoa",
+    "chapterName": "Chương 4: Chuyển hóa năng lượng & Đái tháo đường",
+    "prompt": "Hôn mê tăng áp lực thẩm thấu (HHS) thường gặp ở bệnh nhân đái tháo đường típ 2 lớn tuổi khác với nhiễm toan ceton (DKA) ở điểm nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "HHS luôn có pH máu dưới $6{,}8$ do nồng độ thể ceton cực cao."
+      },
+      {
+        "key": "B",
+        "text": "HHS không cần bù dịch tĩnh mạch khi cấp cứu."
+      },
+      {
+        "key": "C",
+        "text": "HHS chỉ xảy ra khi đường huyết dưới $3\\text{ mmol/L}$."
+      },
+      {
+        "key": "D",
+        "text": "Đường huyết và áp lực thẩm thấu máu tăng rất cao kèm mất nước nặng, nhưng ít hoặc không có nhiễm toan ceton do vẫn còn lượng insulin nội sinh tối thiểu ức chế phân giải mỡ."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Ở típ 2, lượng insulin còn lại tuy không đủ kiểm soát đường huyết nhưng đủ để kìm hãm sự phân giải mỡ ồ ạt sinh thể ceton. Vì vậy bệnh nhân mất nước thẩm thấu cực nặng và tăng áp lực thẩm thấu máu cao mà ít toan ceton.",
+    "optionExplanations": {
+      "A": "Nhiễm toan ceton nặng là đặc trưng của DKA (thường gặp ở típ 1), không phải HHS.",
+      "B": "Bù dịch tĩnh mạch mạnh và kịp thời là trụ cột hàng đầu trong cấp cứu HHS.",
+      "C": "Cả HHS và DKA đều là biến chứng tăng đường huyết cấp tính (HHS thường $> 33\\text{ mmol/L}$)."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-389",
+    "sourceNumber": 389,
+    "chapterId": "chuyen-hoa",
+    "chapterName": "Chương 4: Chuyển hóa năng lượng & Đái tháo đường",
+    "prompt": "Chức năng của nhóm hormon \"đối kháng insulin\" (glucagon, adrenaline, cortisol, GH) khi cơ thể nhịn đói kéo dài hoặc bị stress cấp tính là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hạ đường huyết xuống dưới $2\\text{ mmol/L}$ để bảo vệ gan."
+      },
+      {
+        "key": "B",
+        "text": "Chặn hoàn toàn sự giải phóng acid béo tự do từ mô mỡ."
+      },
+      {
+        "key": "C",
+        "text": "Tích trữ toàn bộ glucose thành glycogen không cho sử dụng."
+      },
+      {
+        "key": "D",
+        "text": "Huy động năng lượng dự trữ (phân giải glycogen, tân tạo đường, phân giải mỡ) để duy trì đường huyết ổn định nuôi não."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Não bộ phụ thuộc chặt chẽ vào nguồn glucose liên tục từ máu. Khi đường huyết giảm lúc đói hoặc nhu cầu tăng khi stress, glucagon và các hormon đối kháng bảo đảm duy trì đường huyết bằng ly giải glycogen và tân tạo glucose.",
+    "optionExplanations": {
+      "A": "Hạ đường huyết nặng dưới $2\\text{ mmol/L}$ gây co giật, hôn mê và tử vong tế bào não.",
+      "B": "Nhóm hormon đối kháng kích thích phân giải lipid cung cấp acid béo cho cơ và tim khi đói.",
+      "C": "Tích trữ glycogen là nhiệm vụ của insulin khi dư đường sau bữa ăn, ngược với hormon đối kháng."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-390",
+    "sourceNumber": 390,
+    "chapterId": "chuyen-hoa",
+    "chapterName": "Chương 4: Chuyển hóa năng lượng & Đái tháo đường",
+    "prompt": "Theo tiêu chuẩn chẩn đoán đái tháo đường hiện hành (ADA/Bộ Y tế), ngưỡng glucose huyết tương lúc đói (nhịn ăn ít nhất $8$ giờ) từ mức nào trở lên gợi ý chẩn đoán xác định?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\ge 15{,}0\\text{ mmol/L}$ ($270\\text{ mg/dL}$)."
+      },
+      {
+        "key": "B",
+        "text": "$\\ge 7{,}0\\text{ mmol/L}$ (tương đương $\\ge 126\\text{ mg/dL}$)."
+      },
+      {
+        "key": "C",
+        "text": "$\\ge 5{,}6\\text{ mmol/L}$ ($100\\text{ mg/dL}$)."
+      },
+      {
+        "key": "D",
+        "text": "$\\ge 4{,}0\\text{ mmol/L}$ ($72\\text{ mg/dL}$)."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Tiêu chuẩn chẩn đoán đái tháo đường (lặp lại xét nghiệm nếu không có triệu chứng điển hình): đường huyết đói $\\ge 7{,}0\\text{ mmol/L}$ ($126\\text{ mg/dL}$), hoặc sau $2$ giờ nghiệm pháp dung nạp glucose $\\ge 11{,}1\\text{ mmol/L}$, hoặc $\\text{HbA1c} \\ge 6{,}5\\%$.",
+    "optionExplanations": {
+      "A": "Mốc $15{,}0\\text{ mmol/L}$ đã cao vượt xa ngưỡng chẩn đoán $7{,}0\\text{ mmol/L}$.",
+      "C": "Ngưỡng $5{,}6\\text{--}6{,}9\\text{ mmol/L}$ là rối loạn đường huyết đói (tiền đái tháo đường), chưa đủ chẩn đoán xác định.",
+      "D": "$4{,}0\\text{ mmol/L}$ là mức đường huyết đói hoàn toàn bình thường ở người khỏe mạnh."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-391",
+    "sourceNumber": 391,
+    "chapterId": "chuyen-hoa",
+    "chapterName": "Chương 4: Chuyển hóa năng lượng & Đái tháo đường",
+    "prompt": "Trong chuyển hóa tế bào, con đường đường phân yếm khí (glycolysis không có oxy) chỉ tạo ra lãi ròng bao nhiêu phân tử ATP cho mỗi phân tử glucose và sinh ra sản phẩm cuối nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Lãi ròng $2$ phân tử ATP và $2$ phân tử acid lactic (lactat)."
+      },
+      {
+        "key": "B",
+        "text": "Lãi ròng $38$ phân tử ATP và chỉ có nước."
+      },
+      {
+        "key": "C",
+        "text": "Lãi ròng $0$ ATP và giải phóng khí nitơ."
+      },
+      {
+        "key": "D",
+        "text": "Lãi ròng $100$ phân tử ATP và glucose mới."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Khi thiếu oxy (như co cơ tối đa hay sốc tuần hoàn), pyruvate bị khử thành lactat để tái tạo $\\text{NAD}^+$, duy trì đường phân với hiệu suất thấp chỉ $2$ ATP/glucose (so với $\\sim 30\\text{--}32$ ATP khi oxy hóa hiếu khí hoàn toàn).",
+    "optionExplanations": {
+      "B": "Sản lượng $\\sim 30\\text{--}38$ ATP chỉ đạt được qua hô hấp hiếu khí có oxy trong ty thể.",
+      "C": "Con đường đường phân vẫn tạo lãi ròng $2$ ATP cho tế bào duy trì sự sống ngắn hạn.",
+      "D": "Mức $100$ ATP vượt xa năng lượng hóa học giải phóng khi oxy hóa hoàn toàn $1\\text{ mol}$ glucose."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-392",
+    "sourceNumber": 392,
+    "chapterId": "chuyen-hoa",
+    "chapterName": "Chương 4: Chuyển hóa năng lượng & Đái tháo đường",
+    "prompt": "Vì sao nồng độ $\\text{HbA1c}$ có thể cho kết quả KHÔNG chính xác (giả thấp) ở bệnh nhân bị thiếu máu tan máu nặng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vì xét nghiệm $\\text{HbA1c}$ chỉ đo nồng độ cholesterol."
+      },
+      {
+        "key": "B",
+        "text": "Vì đời sống hồng cầu bị rút ngắn nhiều so với mức bình thường $120$ ngày nên thời gian hemoglobin tiếp xúc với glucose máu ít hơn."
+      },
+      {
+        "key": "C",
+        "text": "Vì glucose không còn hòa tan được trong huyết tương."
+      },
+      {
+        "key": "D",
+        "text": "Vì hồng cầu mới không chứa hemoglobin."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Mức glycat hóa hemoglobin tỉ lệ với cả nồng độ glucose lẫn thời gian tiếp xúc (tuổi thọ hồng cầu). Khi hồng cầu vỡ sớm, $\\text{HbA1c}$ giảm giả tạo dù đường huyết thực tế vẫn cao.",
+    "optionExplanations": {
+      "A": "$\\text{HbA1c}$ đo phần trăm hemoglobin bị gắn đường, hoàn toàn không liên quan cholesterol.",
+      "C": "Glucose vẫn tan hoàn toàn trong huyết tương ở người bị tan máu.",
+      "D": "Hồng cầu trưởng thành chứa đầy hemoglobin để vận chuyển oxy; chính thời gian sống ngắn làm giảm $\\text{HbA1c}$."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-393",
+    "sourceNumber": 393,
+    "chapterId": "chuyen-hoa",
+    "chapterName": "Chương 4: Chuyển hóa năng lượng & Đái tháo đường",
+    "prompt": "Biểu hiện tăng thông khí sâu và nhanh (kiểu thở Kussmaul) kèm hơi thở có mùi trái cây chín (aceton) ở bệnh nhân đái tháo đường gợi ý biến chứng cấp nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cơn hen phế quản đơn thuần."
+      },
+      {
+        "key": "B",
+        "text": "Nhiễm toan ceton đái tháo đường (DKA)."
+      },
+      {
+        "key": "C",
+        "text": "Cơn hạ đường huyết do quá liều insulin."
+      },
+      {
+        "key": "D",
+        "text": "Thiếu máu thiếu sắt mạn tính."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Cơ thể cố gắng thải bớt acid bay hơi ($\\text{CO}_2$) qua phổi để bù trừ tình trạng toan chuyển hóa do tích tụ thể ceton, tạo kiểu thở Kussmaul nhanh sâu, kèm aceton bay hơi qua phổi tạo mùi đặc trưng.",
+    "optionExplanations": {
+      "A": "Hen phế quản gây khó thở khò khè thì thở ra do co thắt phế quản, không có mùi aceton.",
+      "C": "Hạ đường huyết biểu hiện run tay, vã mồ hôi, đói cồn cào, lú lẫn chứ không gây thở Kussmaul mùi aceton.",
+      "D": "Thiếu máu thiếu sắt gây mệt mỏi, da xanh xao, không gây toan ceton."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-394",
+    "sourceNumber": 394,
+    "chapterId": "mau-tao-mau",
+    "chapterName": "Chương 5: Máu, Nhóm máu & Rối loạn tạo máu",
+    "prompt": "Trong tan máu NỘI mạch cấp tính (như truyền nhầm nhóm máu ABO), xét nghiệm sinh hóa nào biến đổi rất đặc trưng để phân biệt với tan máu ngoại mạch?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hoàn toàn không có bilirubin hoặc hemoglobin nào xuất hiện."
+      },
+      {
+        "key": "B",
+        "text": "Tăng mạnh số lượng tiểu cầu lên trên $1\\,000\\text{ G/L}$."
+      },
+      {
+        "key": "C",
+        "text": "Haptoglobin huyết thanh tăng gấp $10$ lần bình thường."
+      },
+      {
+        "key": "D",
+        "text": "Giảm mạnh hoặc mất haptoglobin huyết thanh kèm hemoglobin tự do tăng cao trong máu và nước tiểu (hemoglobin niệu)."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Khi hồng cầu vỡ trực tiếp trong lòng mạch, hemoglobin tự do tràn ra huyết tương được haptoglobin gắn giữ để tránh độc thận; khi haptoglobin cạn kiệt, hemoglobin tự do lọc qua cầu thận ra nước tiểu (màu xá xị/đỏ sẫm).",
+    "optionExplanations": {
+      "A": "Hemoglobin tự do trong huyết tương và nước tiểu là bằng chứng trực tiếp của tan máu nội mạch.",
+      "B": "Số lượng tiểu cầu không tăng vọt đặc hiệu kiểu này trong cơn tan máu cấp (thậm chí giảm nếu có DIC).",
+      "C": "Haptoglobin bị tiêu thụ nhanh chóng để gắn hemoglobin tự do nên GIẢM mạnh chứ không tăng."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-395",
+    "sourceNumber": 395,
+    "chapterId": "mau-tao-mau",
+    "chapterName": "Chương 5: Máu, Nhóm máu & Rối loạn tạo máu",
+    "prompt": "Bệnh nhân bị thiếu máu tan máu NGOẠI mạch mạn tính (hồng cầu bị đại thực bào bắt giữ phá hủy tại lách) thường có bộ ba biểu hiện điển hình nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hồng cầu cực nhỏ nhược sắc kèm ferritin bằng $0$."
+      },
+      {
+        "key": "B",
+        "text": "Chỉ xuất hiện tiểu ra hemoglobin tự do đen kịt không có lách to."
+      },
+      {
+        "key": "C",
+        "text": "Lách teo nhỏ, giảm hồng cầu lưới về $0$ và tăng bilirubin trực tiếp đơn độc."
+      },
+      {
+        "key": "D",
+        "text": "Lách to, vàng da tăng bilirubin gián tiếp và tăng số lượng hồng cầu lưới."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Đại thực bào lách tăng hoạt động gây lách to, thoái hóa heme tạo nhiều bilirubin gián tiếp (chưa liên hợp ở gan) gây vàng da, và tủy xương tăng sinh bù trừ giải phóng nhiều hồng cầu lưới.",
+    "optionExplanations": {
+      "A": "Ferritin thấp với hồng cầu nhỏ là đặc điểm thiếu máu thiếu sắt, không phải tan máu mạn.",
+      "B": "Hemoglobin niệu ồ ạt là dấu ấn của tan máu NỘI mạch chứ không phải ngoại mạch.",
+      "C": "Tủy xương khỏe mạnh tăng sinh hồng cầu lưới mạnh chứ không giảm về $0$; lách to chứ không teo."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-396",
+    "sourceNumber": 396,
+    "chapterId": "mau-tao-mau",
+    "chapterName": "Chương 5: Máu, Nhóm máu & Rối loạn tạo máu",
+    "prompt": "Trong xét nghiệm đánh giá thiếu máu, chỉ số \"hồng cầu lưới\" (reticulocyte count) tăng cao cho biết thông tin lâm sàng quan trọng nhất nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đời sống hồng cầu tăng lên gấp đôi bình thường."
+      },
+      {
+        "key": "B",
+        "text": "Tủy xương đang đáp ứng tái tạo tích cực (thường gặp trong mất máu cấp hoặc tan máu) chứ không bị suy tủy."
+      },
+      {
+        "key": "C",
+        "text": "Bệnh nhân đang bị suy tủy nặng không tạo được tế bào máu."
+      },
+      {
+        "key": "D",
+        "text": "Bệnh nhân chắc chắn bị thiếu vitamin $\\text{B}_{12}$."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Hồng cầu lưới là hồng cầu non mới rời tủy xương ra máu ngoại vi trong $1\\text{--}2$ ngày. Chỉ số này giúp phân loại nhanh thiếu máu có hồi phục/tái tạo (tủy tốt) với thiếu máu giảm sinh (thiếu nguyên liệu, suy tủy).",
+    "optionExplanations": {
+      "A": "Hồng cầu lưới tăng phản ánh tốc độ sản xuất bù của tủy, không phải hồng cầu sống lâu hơn.",
+      "C": "Suy tủy xương hoặc bất sản tủy luôn có hồng cầu lưới GIẢM thấp.",
+      "D": "Thiếu vitamin $\\text{B}_{12}$ gây rối loạn tạo máu không hiệu quả khiến hồng cầu lưới thấp trước điều trị."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-397",
+    "sourceNumber": 397,
+    "chapterId": "mau-tao-mau",
+    "chapterName": "Chương 5: Máu, Nhóm máu & Rối loạn tạo máu",
+    "prompt": "Nghiệm pháp Coombs TRỰC TIẾP dương tính phát hiện trực tiếp yếu tố nào trong chẩn đoán thiếu máu tan máu tự miễn hoặc bất đồng nhóm máu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kháng thể (hoặc bổ thể) đã gắn sẵn trực tiếp lên bề mặt màng hồng cầu của bệnh nhân."
+      },
+      {
+        "key": "B",
+        "text": "Tốc độ lắng máu trong ống thủy tinh."
+      },
+      {
+        "key": "C",
+        "text": "Kháng thể tự do đang trôi nổi trong huyết thanh người cho."
+      },
+      {
+        "key": "D",
+        "text": "Hàm lượng sắt dự trữ trong gan."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Nghiệm pháp Coombs trực tiếp (DAT) dùng kháng globulin người trộn trực tiếp với hồng cầu đã rửa của bệnh nhân; nếu có ngưng kết chứng tỏ $\\text{IgG}$ hoặc $\\text{C3d}$ đã bám lên màng hồng cầu từ trong cơ thể.",
+    "optionExplanations": {
+      "B": "Nghiệm pháp Coombs dựa trên miễn dịch ngưng kết, không đo tốc độ lắng hồng cầu.",
+      "C": "Phát hiện kháng thể tự do trôi nổi trong huyết thanh là mục đích của nghiệm pháp Coombs GIÁN TIẾP.",
+      "D": "Đo sắt dự trữ gan là xét nghiệm ferritin huyết thanh hoặc sinh thiết."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-398",
+    "sourceNumber": 398,
+    "chapterId": "mau-tao-mau",
+    "chapterName": "Chương 5: Máu, Nhóm máu & Rối loạn tạo máu",
+    "prompt": "Phát biểu nào sau đây ĐÚNG khi so sánh kháng thể hệ nhóm máu ABO và hệ Rh?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kháng thể hệ ABO chủ yếu lớp $\\text{IgE}$ và gây hen phế quản."
+      },
+      {
+        "key": "B",
+        "text": "Người mang nhóm máu Rh âm luôn có sẵn kháng thể anti-D tự nhiên ngay từ khi sinh ra."
+      },
+      {
+        "key": "C",
+        "text": "Kháng thể hệ ABO là kháng thể tự nhiên chủ yếu lớp $\\text{IgM}$ (không qua nhau thai); kháng thể chống D (hệ Rh) là kháng thể miễn dịch chủ yếu lớp $\\text{IgG}$ (qua được nhau thai)."
+      },
+      {
+        "key": "D",
+        "text": "Kháng thể lớp $\\text{IgM}$ dễ dàng đi qua hàng rào nhau thai gây tan máu sơ sinh."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Kháng thể anti-A, anti-B xuất hiện tự nhiên kích thước pentamer ($\\text{IgM}$) không lọt qua nhau thai; ngược lại anti-D chỉ tạo ra sau khi người Rh âm tiếp xúc hồng cầu Rh dương (chuyển máu hoặc thai kỳ) thuộc lớp $\\text{IgG}$ monomer qua nhau thai được.",
+    "optionExplanations": {
+      "A": "Hệ ABO không dùng kháng thể $\\text{IgE}$ gây quá mẫn tức thì dị ứng.",
+      "B": "Người Rh âm thông thường KHÔNG có sẵn anti-D cho tới khi bị mẫn cảm với kháng nguyên D.",
+      "D": "Pentamer $\\text{IgM}$ quá lớn không thể đi qua hàng rào nhau thai."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-399",
+    "sourceNumber": 399,
+    "chapterId": "mau-tao-mau",
+    "chapterName": "Chương 5: Máu, Nhóm máu & Rối loạn tạo máu",
+    "prompt": "Theo nguyên tắc truyền khối hồng cầu (chỉ có hồng cầu lắng, ít huyết tương), người mang nhóm máu nào có thể truyền được cho cả bốn nhóm máu ABO (người cho phổ thông)?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nhóm máu B Rh âm."
+      },
+      {
+        "key": "B",
+        "text": "Nhóm máu AB Rh dương."
+      },
+      {
+        "key": "C",
+        "text": "Nhóm máu O Rh âm (không có kháng nguyên A, B hay D trên màng hồng cầu)."
+      },
+      {
+        "key": "D",
+        "text": "Nhóm máu A Rh dương."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Trên màng hồng cầu O Rh âm không có kháng nguyên A, B hay D nên không bị các kháng thể anti-A, anti-B hoặc anti-D trong huyết tương người nhận ngưng kết trong tình huống cấp cứu (vẫn ưu tiên truyền cùng nhóm khi có thể).",
+    "optionExplanations": {
+      "A": "Nhóm B Rh âm có kháng nguyên B sẽ bị ngưng kết ở người có anti-B (nhóm O và A).",
+      "B": "Nhóm AB Rh dương mang cả ba kháng nguyên A, B, D nên chỉ là người NHẬN phổ thông, không phải người cho.",
+      "D": "Nhóm A Rh dương có kháng nguyên A và D sẽ bị ngưng kết bởi anti-A và anti-D."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-400",
+    "sourceNumber": 400,
+    "chapterId": "mau-tao-mau",
+    "chapterName": "Chương 5: Máu, Nhóm máu & Rối loạn tạo máu",
+    "prompt": "Trong giai đoạn cầm máu ban đầu (nút tiểu cầu), yếu tố cầu nối giúp tiểu cầu bám dính vào sợi collagen bị lộ dưới lớp nội mô mạch máu tổn thương là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kháng thể $\\text{IgE}$ gắn với dưỡng bào."
+      },
+      {
+        "key": "B",
+        "text": "Insulin gắn với thụ thể GLUT4."
+      },
+      {
+        "key": "C",
+        "text": "Hemoglobin gắn với khí $\\text{CO}_2$."
+      },
+      {
+        "key": "D",
+        "text": "Yếu tố von Willebrand (vWF) gắn với thụ thể GPIb trên màng tiểu cầu."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Khi nội mô rách lộ collagen, vWF bám vào collagen và tóm lấy tiểu cầu qua thụ thể GPIb (giai đoạn kết dính); sau đó tiểu cầu hoạt hóa tiết ADP, $\\text{TXA}_2$ và ngưng tập với nhau qua cầu nối fibrinogen–GPIIb/IIIa.",
+    "optionExplanations": {
+      "A": "$\\text{IgE}$ và dưỡng bào liên quan đến quá mẫn típ I dị ứng.",
+      "B": "Insulin và GLUT4 tham gia điều hòa đường huyết chứ không tham gia kết dính tiểu cầu.",
+      "C": "Hemoglobin có nhiệm vụ vận chuyển khí hô hấp trong hồng cầu."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-401",
+    "sourceNumber": 401,
+    "chapterId": "mau-tao-mau",
+    "chapterName": "Chương 5: Máu, Nhóm máu & Rối loạn tạo máu",
+    "prompt": "Nhóm vitamin tan trong dầu nào cần thiết cho gan tổng hợp các yếu tố đông máu II, VII, IX và X có hoạt tính (cũng là đích tác dụng đối kháng của thuốc chống đông warfarin)?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vitamin C."
+      },
+      {
+        "key": "B",
+        "text": "Vitamin $\\text{B}_{12}$."
+      },
+      {
+        "key": "C",
+        "text": "Vitamin D."
+      },
+      {
+        "key": "D",
+        "text": "Vitamin K."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Vitamin K làm đồng yếu tố cho phản ứng carboxyl hóa gốc glutamat trên các yếu tố đông máu II, VII, IX, X (và protein C, S) giúp chúng gắn được $\\text{Ca}^{2+}$ trên màng phospholipid. Warfarin ức chế tái sinh vitamin K dạng hoạt động.",
+    "optionExplanations": {
+      "A": "Vitamin C tham gia tổng hợp collagen thành mạch (thiếu gây chảy máu chân răng scurvy), không tạo yếu tố II, VII, IX, X.",
+      "B": "Vitamin $\\text{B}_{12}$ cần cho tổng hợp DNA tạo hồng cầu.",
+      "C": "Vitamin D chủ yếu điều hòa hấp thu canxi và phosphat xương."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-402",
+    "sourceNumber": 402,
+    "chapterId": "mau-tao-mau",
+    "chapterName": "Chương 5: Máu, Nhóm máu & Rối loạn tạo máu",
+    "prompt": "Chỉ số xét nghiệm đông máu nào được dùng phổ biến để theo dõi hiệu quả kháng đông của warfarin (đường ngoại sinh / yếu tố VII)?",
+    "options": [
+      {
+        "key": "A",
+        "text": "PT / INR (thời gian prothrombin / tỉ số bình thường hóa quốc tế)."
+      },
+      {
+        "key": "B",
+        "text": "Định lượng bilirubin toàn phần."
+      },
+      {
+        "key": "C",
+        "text": "Nồng độ creatinin huyết thanh."
+      },
+      {
+        "key": "D",
+        "text": "Tốc độ máu lắng (VS)."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Warfarin ức chế sớm yếu tố VII có chu kỳ bán hủy ngắn nhất trong con đường ngoại sinh, do đó phản ánh rõ rệt nhất qua thời gian prothrombin (PT) và chỉ số chuẩn hóa INR (thường giữ mục tiêu $2{,}0\\text{--}3{,}0$).",
+    "optionExplanations": {
+      "B": "Bilirubin đánh giá chức năng gan mật và mức độ tan máu.",
+      "C": "Creatinin đánh giá chức năng lọc cầu thận.",
+      "D": "Tốc độ máu lắng phản ánh tình trạng viêm hoặc tăng protein huyết tương không đặc hiệu."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-403",
+    "sourceNumber": 403,
+    "chapterId": "mau-tao-mau",
+    "chapterName": "Chương 5: Máu, Nhóm máu & Rối loạn tạo máu",
+    "prompt": "Con đường đông máu nội sinh và con đường đông máu ngoại sinh hội tụ nhau để tạo thành con đường chung tại bước hoạt hóa yếu tố nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Yếu tố VIII (đồng yếu tố nội sinh)."
+      },
+      {
+        "key": "B",
+        "text": "Yếu tố XII (tiếp xúc ban đầu)."
+      },
+      {
+        "key": "C",
+        "text": "Yếu tố X hoạt hóa (Xa), sau đó chuyển prothrombin (II) thành thrombin (IIa)."
+      },
+      {
+        "key": "D",
+        "text": "Yếu tố XIII (ổn định sợi fibrin)."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Cả con đường nội sinh (phức hợp tenase nội sinh) lẫn con đường ngoại sinh (TF–VIIa) đều hội tụ tại sự hoạt hóa yếu tố X thành Xa. Xa cùng Va, $\\text{Ca}^{2+}$ và phospholipid chuyển prothrombin thành thrombin cắt fibrinogen thành fibrin.",
+    "optionExplanations": {
+      "A": "Yếu tố VIII thuộc riêng nhánh nội sinh (thiếu gây hemophilia A), không phải điểm hội tụ.",
+      "B": "Yếu tố XII mở đầu riêng cho con đường nội sinh khi tiếp xúc bề mặt âm.",
+      "D": "Yếu tố XIII chỉ hoạt động ở bước sau cùng để tạo liên kết chéo bền vững mạng lưới fibrin."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-404",
+    "sourceNumber": 404,
+    "chapterId": "mau-tao-mau",
+    "chapterName": "Chương 5: Máu, Nhóm máu & Rối loạn tạo máu",
+    "prompt": "Độ nhớt của máu toàn phần phụ thuộc mạnh nhất vào yếu tố nào sau đây trong các chỉ số huyết học thông thường?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Số lượng tiểu cầu ở mức sinh lý."
+      },
+      {
+        "key": "B",
+        "text": "Nồng độ glucose máu bình thường lúc đói."
+      },
+      {
+        "key": "C",
+        "text": "Hematocrit (tỉ lệ thể tích hồng cầu trong máu)."
+      },
+      {
+        "key": "D",
+        "text": "Nồng độ vitamin C huyết tương."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Tăng hematocrit (như trong đa hồng cầu nguyên phát hoặc mất nước nặng cô đặc máu) làm ma sát giữa các tế bào máu tăng mạnh theo hàm mũ, đẩy độ nhớt máu và sức cản ngoại vi tăng cao, dễ gây tắc mạch.",
+    "optionExplanations": {
+      "A": "Tiểu cầu chiếm thể tích rất nhỏ so với khối hồng cầu nên ít tác động đến độ nhớt.",
+      "B": "Thay đổi nhẹ glucose lúc đói hầu như không ảnh hưởng đáng kể tới độ nhớt cơ học của máu.",
+      "D": "Vitamin C hòa tan với nồng độ vi lượng không làm đổi độ nhớt máu."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-405",
+    "sourceNumber": 405,
+    "chapterId": "mien-dich",
+    "chapterName": "Chương 6: Miễn dịch, Bổ thể, Quá mẫn & Suy giảm miễn dịch",
+    "prompt": "So sánh cơ bản giữa miễn dịch bẩm sinh (không đặc hiệu) và miễn dịch thích nghi (đặc hiệu) về tốc độ đáp ứng và trí nhớ miễn dịch:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Miễn dịch bẩm sinh đáp ứng tức thì (phút–giờ) nhưng không có trí nhớ đặc hiệu; miễn dịch thích nghi cần vài ngày nhưng đặc hiệu cao và tạo trí nhớ lâu dài."
+      },
+      {
+        "key": "B",
+        "text": "Miễn dịch thích nghi không có tính đặc hiệu kháng nguyên."
+      },
+      {
+        "key": "C",
+        "text": "Miễn dịch bẩm sinh cần $2$ tuần mới hoạt động và nhớ suốt đời."
+      },
+      {
+        "key": "D",
+        "text": "Cả hai hệ thống hoàn toàn không tương tác với nhau."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Miễn dịch bẩm sinh dùng thụ thể mã hóa sẵn (TLR) nhận diện cấu trúc chung (PAMP) phản ứng nhanh như hàng rào tuyến đầu; miễn dịch thích nghi huy động tế bào B, T tái tổ hợp thụ thể đặc hiệu và sinh tế bào nhớ cho đáp ứng thứ phát nhanh mạnh.",
+    "optionExplanations": {
+      "B": "Tính đặc hiệu cao nhận diện từng epitop riêng là bản chất định nghĩa của miễn dịch thích nghi.",
+      "C": "Thời gian trễ $1\\text{--}2$ tuần và trí nhớ miễn dịch dài hạn là đặc trưng của đáp ứng miễn dịch thích nghi tiên phát.",
+      "D": "Hai hệ thống phối hợp chặt chẽ (ví dụ tế bào tua trình diện kháng nguyên kích hoạt tế bào T)."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-406",
+    "sourceNumber": 406,
+    "chapterId": "mien-dich",
+    "chapterName": "Chương 6: Miễn dịch, Bổ thể, Quá mẫn & Suy giảm miễn dịch",
+    "prompt": "Sự khác biệt nổi bật giữa đáp ứng kháng thể tiên phát (lần đầu gặp kháng nguyên) và thứ phát (lần gặp lại nhờ tế bào nhớ) là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đáp ứng thứ phát chậm hơn vì tế bào nhớ đã chết hết."
+      },
+      {
+        "key": "B",
+        "text": "Cả hai lần tiếp xúc chỉ tạo duy nhất kháng thể $\\text{IgD}$."
+      },
+      {
+        "key": "C",
+        "text": "Đáp ứng tiên phát chủ yếu tiết $\\text{IgG}$ cao hơn thứ phát $100$ lần."
+      },
+      {
+        "key": "D",
+        "text": "Đáp ứng tiên phát chậm hơn và ưu thế $\\text{IgM}$; đáp ứng thứ phát diễn ra nhanh, nồng độ cao hơn nhiều và ưu thế $\\text{IgG}$ ái lực cao."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Khi tiêm nhắc lại vắc-xin hoặc tái nhiễm, các tế bào B nhớ đã trải qua chuyển lớp kháng thể và trưởng thành ái lực nên phản ứng chỉ sau vài ngày, tiết lượng lớn $\\text{IgG}$ bảo vệ bền vững — đó là cơ sở khoa học của tiêm chủng nhắc lại.",
+    "optionExplanations": {
+      "A": "Tế bào nhớ giúp đáp ứng thứ phát nhanh và mạnh vượt trội chứ không chậm hơn.",
+      "B": "$\\text{IgD}$ chủ yếu làm thụ thể màng trên tế bào B chưa trưởng thành, không phải kháng thể bảo vệ chính trong huyết thanh.",
+      "C": "Trong đáp ứng tiên phát, $\\text{IgM}$ xuất hiện đầu tiên còn $\\text{IgG}$ chỉ tăng dần về sau ở nồng độ thấp hơn nhiều so với thứ phát."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-407",
+    "sourceNumber": 407,
+    "chapterId": "mien-dich",
+    "chapterName": "Chương 6: Miễn dịch, Bổ thể, Quá mẫn & Suy giảm miễn dịch",
+    "prompt": "Trong giải phẫu hệ miễn dịch, cơ quan nào sau đây thuộc nhóm \"cơ quan lympho TRUNG ƯƠNG\" (nơi tế bào lympho sinh ra và trưởng thành huấn luyện chọn lọc)?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phổi và cơ vân."
+      },
+      {
+        "key": "B",
+        "text": "Hạch bạch huyết và lách."
+      },
+      {
+        "key": "C",
+        "text": "Tủy xương và tuyến ức."
+      },
+      {
+        "key": "D",
+        "text": "Mảng Peyer ruột non và amidan."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Tủy xương là nơi tạo mọi tế bào máu và huấn luyện tế bào lympho B trưởng thành; tuyến ức (thymus) là nơi tế bào tiền T đến biệt hóa, chọn lọc dương/âm để dung nạp bản thân và nhận diện MHC.",
+    "optionExplanations": {
+      "A": "Phổi và cơ vân không phải cơ quan lympho trung ương.",
+      "B": "Hạch bạch huyết và lách là cơ quan lympho NGOẠI VI, nơi diễn ra phản ứng miễn dịch với kháng nguyên.",
+      "D": "Amidan và mảng Peyer thuộc mô lympho gắn niêm mạc (MALT), cũng là cơ quan lympho ngoại vi."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-408",
+    "sourceNumber": 408,
+    "chapterId": "mien-dich",
+    "chapterName": "Chương 6: Miễn dịch, Bổ thể, Quá mẫn & Suy giảm miễn dịch",
+    "prompt": "Tế bào diệt tự nhiên (NK cell) thuộc miễn dịch bẩm sinh có khả năng nhận diện và tiêu diệt tế bào nhiễm virus hoặc tế bào ung thư theo cơ chế \"mất bản thân\" (missing-self) nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tế bào NK tiết kháng thể $\\text{IgE}$ giống tương bào."
+      },
+      {
+        "key": "B",
+        "text": "Tế bào NK phát hiện tế bào đích bị mất hoặc giảm biểu hiện phân tử MHC lớp I trên bề mặt nên không nhận được tín hiệu ức chế."
+      },
+      {
+        "key": "C",
+        "text": "Tế bào NK chỉ hoạt động khi được tiêm kháng sinh."
+      },
+      {
+        "key": "D",
+        "text": "Tế bào NK chỉ diệt các tế bào có thật nhiều MHC lớp I bình thường."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Một số virus và khối u né tránh tế bào $\\text{T}_{\\text{CD8}^+}$ bằng cách giấu phân tử MHC lớp I; tế bào NK có thụ thể ức chế đọc MHC lớp I, khi tín hiệu ức chế mất đi thì tín hiệu hoạt hóa thắng thế giải phóng perforin/granzyme diệt đích.",
+    "optionExplanations": {
+      "A": "Tiết kháng thể là chức năng duy nhất của tương bào (biệt hóa từ lympho B), không phải tế bào NK.",
+      "C": "Tế bào NK là tuyến phòng thủ bẩm sinh tự nhiên hoạt động độc lập với kháng sinh.",
+      "D": "Biểu hiện đầy đủ MHC lớp I bình thường gửi tín hiệu ức chế bảo vệ tế bào lành khỏi bị tế bào NK tiêu diệt."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-409",
+    "sourceNumber": 409,
+    "chapterId": "mien-dich",
+    "chapterName": "Chương 6: Miễn dịch, Bổ thể, Quá mẫn & Suy giảm miễn dịch",
+    "prompt": "Trong cấu trúc phân tử kháng thể (immunoglobulin), vùng nào chịu trách nhiệm gắn kết đặc hiệu với kháng nguyên (epitop) và vùng nào gắn thụ thể $\\text{Fc}$ trên dưỡng bào/đại thực bào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vùng Fc gắn đặc hiệu kháng nguyên; vùng Fab gắn dưỡng bào."
+      },
+      {
+        "key": "B",
+        "text": "Toàn bộ phân tử kháng thể gắn ngẫu nhiên mọi phân tử lipid không phân biệt."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ chuỗi nhẹ không có vùng biến đổi mới gắn bổ thể $\\text{C1q}$."
+      },
+      {
+        "key": "D",
+        "text": "Vùng Fab (vùng biến đổi đầu tận amin) gắn kháng nguyên; vùng Fc (vùng hằng định đầu tận carboxyl) gắn thụ thể tế bào miễn dịch và bổ thể."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Chữ Y của kháng thể gồm hai nhánh Fab mang vùng biến đổi (V) đặc hiệu cao cho kháng nguyên, và thân Fc mang các miền hằng định quyết định lớp kháng thể ($\\text{IgG, M, A, D, E}$) cùng chức năng hiệu ứng sinh học.",
+    "optionExplanations": {
+      "A": "Chức năng của hai vùng bị đảo ngược hoàn toàn: Fc là phần thực hiện chức năng hiệu ứng, không gắn kháng nguyên.",
+      "B": "Vùng gắn kháng nguyên có tính đặc hiệu rất cao nhờ tái tổ hợp gen V(D)J.",
+      "C": "C1q gắn vào vùng hằng định Fc (của IgG hoặc IgM), không gắn chuỗi nhẹ."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-410",
+    "sourceNumber": 410,
+    "chapterId": "mien-dich",
+    "chapterName": "Chương 6: Miễn dịch, Bổ thể, Quá mẫn & Suy giảm miễn dịch",
+    "prompt": "Lớp kháng thể nào chiếm ưu thế ở dịch tiết niêm mạc (nước mắt, nước bọt, sữa non, dịch đường hô hấp và tiêu hóa) dưới dạng dimer giúp ngăn vi khuẩn bám dính niêm mạc?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\text{IgE}$."
+      },
+      {
+        "key": "B",
+        "text": "$\\text{IgM}$."
+      },
+      {
+        "key": "C",
+        "text": "$\\text{IgD}$."
+      },
+      {
+        "key": "D",
+        "text": "$\\text{IgA}$ (dạng $\\text{IgA}$ tiết — sIgA)."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Tại các mô lympho dưới niêm mạc, tương bào tiết $\\text{IgA}$ dimer nối nhau bởi chuỗi J rồi được tế bào biểu mô gắn thêm mảnh tiết giúp chống enzym tiêu hóa, tạo lá chắn miễn dịch bảo vệ bề mặt niêm mạc và trẻ bú mẹ.",
+    "optionExplanations": {
+      "A": "$\\text{IgE}$ có nồng độ huyết thanh rất thấp, gắn lên dưỡng bào và tham gia chống ký sinh trùng hoặc dị ứng.",
+      "B": "$\\text{IgM}$ dạng pentamer lưu hành chủ yếu trong lòng mạch ở giai đoạn đáp ứng tiên phát.",
+      "C": "$\\text{IgD}$ nằm chủ yếu trên bề mặt tế bào B trưởng thành chưa gặp kháng nguyên."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-411",
+    "sourceNumber": 411,
+    "chapterId": "mien-dich",
+    "chapterName": "Chương 6: Miễn dịch, Bổ thể, Quá mẫn & Suy giảm miễn dịch",
+    "prompt": "Quá trình chuyển hóa tín hiệu trong HIV/AIDS dẫn đến suy giảm miễn dịch nặng là do virus HIV xâm nhập và phá hủy chủ yếu loại tế bào nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tế bào lympho $\\text{T}_{\\text{CD4}^+}$ (T hỗ trợ), thông qua thụ thể CD4 và đồng thụ thể CCR5 hoặc CXCR4."
+      },
+      {
+        "key": "B",
+        "text": "Tế bào sừng ở lớp thượng bì ngoài da."
+      },
+      {
+        "key": "C",
+        "text": "Tế bào hồng cầu trưởng thành không nhân."
+      },
+      {
+        "key": "D",
+        "text": "Tiểu cầu tuần hoàn."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Glycoprotein gp120 trên vỏ HIV gắn đặc hiệu vào phân tử CD4 và đồng thụ thể chemokine (CCR5/CXCR4) trên tế bào $\\text{T}_{\\text{CD4}^+}$ (cùng đại thực bào). Mất $\\text{T}_{\\text{CD4}^+}$ làm sụp đổ cả miễn dịch dịch thể lẫn miễn dịch tế bào, mở đường cho nhiễm trùng cơ hội.",
+    "optionExplanations": {
+      "B": "Tế bào sừng da không biểu hiện thụ thể CD4 nên không phải đích của HIV.",
+      "C": "Hồng cầu không có phân tử CD4 hay nhân tế bào để HIV nhân lên.",
+      "D": "Tiểu cầu không phải tế bào đích chính mà HIV tấn công để gây hội chứng AIDS."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-412",
+    "sourceNumber": 412,
+    "chapterId": "mien-dich",
+    "chapterName": "Chương 6: Miễn dịch, Bổ thể, Quá mẫn & Suy giảm miễn dịch",
+    "prompt": "Trong 4 típ quá mẫn theo phân loại Gell và Coombs, phản ứng truyền nhầm nhóm máu ABO và bệnh thiếu máu tan máu tự miễn thuộc típ nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quá mẫn típ IV (muộn qua trung gian tế bào T)."
+      },
+      {
+        "key": "B",
+        "text": "Quá mẫn típ I (tức thì qua $\\text{IgE}$)."
+      },
+      {
+        "key": "C",
+        "text": "Quá mẫn típ III (lắng đọng phức hợp miễn dịch)."
+      },
+      {
+        "key": "D",
+        "text": "Quá mẫn típ II (quá mẫn độc tế bào qua trung gian kháng thể $\\text{IgG}$ hoặc $\\text{IgM}$)."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Ở quá mẫn típ II, kháng thể $\\text{IgG/IgM}$ gắn trực tiếp vào kháng nguyên cố định trên màng tế bào đích (như hồng cầu), hoạt hóa bổ thể hoặc tế bào NK/đại thực bào gây ly giải tế bào đó.",
+    "optionExplanations": {
+      "A": "Típ IV không do kháng thể mà do tế bào T nhạy cảm, khởi phát chậm $24\\text{--}72$ giờ.",
+      "B": "Típ I do $\\text{IgE}$ gắn dưỡng bào gây phóng thích histamin như sốc phản vệ, mề đay, hen dị ứng.",
+      "C": "Típ III do phức hợp kháng nguyên – kháng thể hòa tan lắng đọng tại thành mạch hoặc cầu thận (như viêm cầu thận sau nhiễm liên cầu, bệnh huyết thanh)."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-413",
+    "sourceNumber": 413,
+    "chapterId": "mien-dich",
+    "chapterName": "Chương 6: Miễn dịch, Bổ thể, Quá mẫn & Suy giảm miễn dịch",
+    "prompt": "Bệnh huyết thanh (serum sickness), phản ứng Arthus và viêm cầu thận cấp sau nhiễm liên cầu khuẩn nhóm A là các ví dụ kinh điển của phản ứng quá mẫn típ nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quá mẫn típ I."
+      },
+      {
+        "key": "B",
+        "text": "Quá mẫn típ IV."
+      },
+      {
+        "key": "C",
+        "text": "Quá mẫn típ III (qua trung gian phức hợp miễn dịch lưu hành lắng đọng tại mô)."
+      },
+      {
+        "key": "D",
+        "text": "Quá mẫn típ II."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Khi kháng nguyên hòa tan kết hợp kháng thể $\\text{IgG/IgM}$ tạo phức hợp miễn dịch kích thước vừa khó bị thực bào dọn sạch, chúng lắng đọng ở màng đáy cầu thận, thành mạch, khớp rồi hoạt hóa bổ thể (C3a, C5a) lôi kéo bạch cầu trung tính gây viêm hoại tử.",
+    "optionExplanations": {
+      "A": "Típ I là phản ứng dị ứng tức thì qua $\\text{IgE}$ – dưỡng bào, không do lắng đọng phức hợp.",
+      "B": "Típ IV qua trung gian tế bào T (như viêm da tiếp xúc, phản ứng Mantoux).",
+      "D": "Típ II nhắm vào kháng nguyên gắn cố định sẵn trên màng tế bào đích chứ không phải phức hợp hòa tan."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-414",
+    "sourceNumber": 414,
+    "chapterId": "mien-dich",
+    "chapterName": "Chương 6: Miễn dịch, Bổ thể, Quá mẫn & Suy giảm miễn dịch",
+    "prompt": "Phản ứng Mantoux (thử nghiệm tuberculin trên da đọc kết quả sau $48\\text{--}72$ giờ) và viêm da tiếp xúc do dị ứng kim loại niken là ví dụ chuẩn của típ quá mẫn nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quá mẫn típ II."
+      },
+      {
+        "key": "B",
+        "text": "Quá mẫn típ IV (quá mẫn muộn qua trung gian tế bào lympho T, không cần kháng thể)."
+      },
+      {
+        "key": "C",
+        "text": "Quá mẫn típ I."
+      },
+      {
+        "key": "D",
+        "text": "Quá mẫn típ III."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Quá mẫn típ IV được điều phối bởi tế bào $\\text{T}_{\\text{CD4}^+}$ (Th1 tiết IFN-$\\gamma$ hoạt hóa đại thực bào) hoặc $\\text{T}_{\\text{CD8}^+}$, cần $24\\text{--}72$ giờ để huy động tế bào đến vị trí tiếp xúc tạo cục cứng đỏ trên da.",
+    "optionExplanations": {
+      "A": "Típ II qua trung gian $\\text{IgG/IgM}$ trực tiếp trên bề mặt tế bào đích.",
+      "C": "Típ I khởi phát rất nhanh trong vòng vài phút đến $1$ giờ qua $\\text{IgE}$, khác hẳn mốc $48\\text{--}72$ giờ.",
+      "D": "Típ III do phức hợp kháng nguyên – kháng thể lắng đọng kích hoạt bổ thể."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-415",
+    "sourceNumber": 415,
+    "chapterId": "mien-dich",
+    "chapterName": "Chương 6: Miễn dịch, Bổ thể, Quá mẫn & Suy giảm miễn dịch",
+    "prompt": "Trong xử trí cấp cứu sốc phản vệ, tại sao phải ưu tiên dùng ADRENALINE tiêm bắp ngay lập tức thay vì chỉ tiêm thuốc kháng histamin đơn thuần?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vì adrenaline tác động đồng thời lên $\\alpha_1$ (co mạch nâng huyết áp, giảm phù nề thanh quản), $\\beta_1$ (tăng co bóp tim) và $\\beta_2$ (giãn phế quản, ức chế dưỡng bào giải phóng tiếp histamin); kháng histamin tác dụng chậm và không cứu được tụt huyết áp hay co thắt phế quản nặng."
+      },
+      {
+        "key": "B",
+        "text": "Vì thuốc kháng histamin gây co thắt phế quản nặng thêm."
+      },
+      {
+        "key": "C",
+        "text": "Vì adrenaline chỉ có tác dụng qua đường uống sau $6$ giờ."
+      },
+      {
+        "key": "D",
+        "text": "Vì sốc phản vệ không hề liên quan đến sự phóng thích histamin."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Sốc phản vệ đe dọa tử vong trong vài phút do tụt huyết áp và nghẹt thở thanh quản – phế quản. Adrenaline là thuốc đầu tay duy nhất đảo ngược toàn diện sinh lý bệnh phản vệ; kháng histamin và corticoid chỉ đóng vai trò hỗ trợ sau đó.",
+    "optionExplanations": {
+      "B": "Kháng histamin $\\text{H}_1$ giảm ngứa, mề đay chứ không gây co thắt phế quản, nhưng không đủ sức chặn sốc.",
+      "C": "Adrenaline cấp cứu dùng đường tiêm bắp (đùi giữa ngoài) cho tác dụng nhanh trong vài phút, không dùng đường uống.",
+      "D": "Histamin, tryptase và leukotriene từ dưỡng bào chính là các hóa chất gây bệnh sinh phản vệ."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-416",
+    "sourceNumber": 416,
+    "chapterId": "mien-dich",
+    "chapterName": "Chương 6: Miễn dịch, Bổ thể, Quá mẫn & Suy giảm miễn dịch",
+    "prompt": "Chức năng nổi bật của tế bào T điều hòa ($\\text{T}_{\\text{reg}}$, biểu hiện $\\text{CD4}^+\\text{CD25}^+\\text{FoxP3}^+$) trong hệ miễn dịch là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ức chế đáp ứng miễn dịch quá mức và duy trì dung nạp ngoại vi để ngăn ngừa bệnh tự miễn."
+      },
+      {
+        "key": "B",
+        "text": "Tiết kháng thể $\\text{IgM}$ trực tiếp diệt vi khuẩn."
+      },
+      {
+        "key": "C",
+        "text": "Kích hoạt sốc phản vệ bằng cách gắn $\\text{IgE}$."
+      },
+      {
+        "key": "D",
+        "text": "Phá hủy mọi tế bào lành trong tuyến ức."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Bằng cách tiết cytokine ức chế (IL-10, TGF-$\\beta$) và tương tác trực tiếp qua CTLA-4, $\\text{T}_{\\text{reg}}$ kìm hãm các tế bào T phản ứng với kháng nguyên bản thân hoặc phản ứng viêm quá đà sau khi đã diệt xong mầm bệnh.",
+    "optionExplanations": {
+      "B": "Tiết kháng thể $\\text{IgM}$ là chức năng của tương bào (dòng lympho B), không phải tế bào T.",
+      "C": "Tế bào $\\text{T}_{\\text{reg}}$ giúp kiềm chế dị ứng chứ không gây sốc phản vệ qua $\\text{IgE}$.",
+      "D": "Ngược lại, $\\text{T}_{\\text{reg}}$ bảo vệ mô lành khỏi bị tấn công tự miễn chứ không phá hủy chúng."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-417",
+    "sourceNumber": 417,
+    "chapterId": "mien-dich",
+    "chapterName": "Chương 6: Miễn dịch, Bổ thể, Quá mẫn & Suy giảm miễn dịch",
+    "prompt": "Mỗi phân tử bổ thể trong hệ thống bổ thể đóng vai trò riêng biệt. Cặp mảnh bổ thể nào được gọi là \"phản vệ tố\" (anaphylatoxin) có khả năng kích thích dưỡng bào phóng thích histamin và hóa ứng động bạch cầu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\text{C8}$ và $\\text{C9}$ dạng tự do."
+      },
+      {
+        "key": "B",
+        "text": "$\\text{C4b}$ và $\\text{C2a}$."
+      },
+      {
+        "key": "C",
+        "text": "$\\text{C3a}$ và $\\text{C5a}$ (mạnh nhất là $\\text{C5a}$)."
+      },
+      {
+        "key": "D",
+        "text": "$\\text{C1q}$ và $\\text{C1r}$."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Khi dòng thác bổ thể phân cắt $\\text{C3}$ và $\\text{C5}$, các mảnh nhỏ $\\text{C3a}$ và $\\text{C5a}$ gắn thụ thể trên dưỡng bào và bạch cầu, gây giãn mạch, tăng tính thấm, co cơ trơn và thu hút bạch cầu trung tính mạnh mẽ tới ổ viêm.",
+    "optionExplanations": {
+      "A": "$\\text{C8}$ và $\\text{C9}$ kết hợp $\\text{C5b-7}$ tạo phức hợp tấn công màng (MAC) đục lỗ vi khuẩn.",
+      "B": "$\\text{C4b2a}$ là phức hợp enzym $\\text{C3 convertase}$ của con đường cổ điển và lectin, không phải phản vệ tố.",
+      "D": "$\\text{C1q, C1r}$ là tiểu đơn vị nhận diện phức hợp kháng nguyên – kháng thể khởi phát con đường cổ điển."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-418",
+    "sourceNumber": 418,
+    "chapterId": "mien-dich",
+    "chapterName": "Chương 6: Miễn dịch, Bổ thể, Quá mẫn & Suy giảm miễn dịch",
+    "prompt": "Ba con đường hoạt hóa bổ thể khác nhau ở khâu nhận diện ban đầu: con đường CỔ ĐIỂN được kích hoạt bởi yếu tố nào sau đây?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phức hợp kháng nguyên – kháng thể ($\\text{IgM}$ hoặc $\\text{IgG}$) gắn tiểu đơn vị $\\text{C1q}$."
+      },
+      {
+        "key": "B",
+        "text": "Lectin gắn mannose (MBL) gắn trực tiếp lên đường mannose trên màng vi khuẩn."
+      },
+      {
+        "key": "C",
+        "text": "Sự tự thủy phân ngẫu nhiên của $\\text{C3}$ trên bề mặt vi khuẩn (không cần kháng thể)."
+      },
+      {
+        "key": "D",
+        "text": "Thụ thể TLR4 gắn trên nhân tế bào."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Con đường cổ điển thuộc cầu nối giữa miễn dịch thích nghi và bổ thể: $\\text{C1q}$ chỉ được hoạt hóa khi gắn ít nhất hai vùng Fc gần nhau (trên $1$ pentamer $\\text{IgM}$ hoặc từ $2$ phân tử $\\text{IgG}$ trở lên).",
+    "optionExplanations": {
+      "B": "MBL nhận diện đường mannose là cơ chế khởi phát của con đường LECTIN.",
+      "C": "Hoạt hóa tự phát $\\text{C3b}$ không cần kháng thể là cơ chế của con đường THAY THẾ (cạnh).",
+      "D": "TLR4 là thụ thể nhận diện PAMP trên màng đại thực bào, không trực tiếp kích hoạt C1q."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-419",
+    "sourceNumber": 419,
+    "chapterId": "mien-dich",
+    "chapterName": "Chương 6: Miễn dịch, Bổ thể, Quá mẫn & Suy giảm miễn dịch",
+    "prompt": "Quá trình trình diện kháng nguyên NGOẠI SINH (như vi khuẩn bị đại thực bào hoặc tế bào tua thực bào) diễn ra trên loại phân tử MHC nào và hoạt hóa tế bào T nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "MHC lớp I, trình diện cho tế bào $\\text{T}_{\\text{CD8}^+}$."
+      },
+      {
+        "key": "B",
+        "text": "Không cần bất kỳ phân tử MHC nào."
+      },
+      {
+        "key": "C",
+        "text": "MHC lớp II, trình diện cho tế bào $\\text{T}_{\\text{CD4}^+}$ (T hỗ trợ)."
+      },
+      {
+        "key": "D",
+        "text": "MHC lớp I, trình diện cho tế bào hồng cầu."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Kháng nguyên ngoại sinh sau khi bị phân cắt trong phagolysosome được gắn lên MHC lớp II (chỉ có trên tế bào trình diện chuyên nghiệp APC: tế bào tua, đại thực bào, tế bào B) rồi trình diện cho tế bào $\\text{T}_{\\text{CD4}^+}$.",
+    "optionExplanations": {
+      "A": "MHC lớp I trình diện kháng nguyên NỘI SINH (như protein virus, protein khối u) cho $\\text{T}_{\\text{CD8}^+}$.",
+      "B": "Tế bào T chỉ nhận diện peptide kháng nguyên khi được gắn trong rãnh phân tử MHC (hạn chế MHC).",
+      "D": "Hồng cầu không có nhân và không tham gia trình diện kháng nguyên cho tế bào T."
+    },
+    "active": true
+  },
+  {
+    "id": "ydcs1-420",
+    "sourceNumber": 420,
+    "chapterId": "mien-dich",
+    "chapterName": "Chương 6: Miễn dịch, Bổ thể, Quá mẫn & Suy giảm miễn dịch",
+    "prompt": "Trong cơ chế phân cực tế bào T hỗ trợ sau khi nhận tín hiệu từ tế bào tua, nhóm tế bào $\\text{Th2}$ chủ yếu tiết các cytokine như $\\text{IL-4, IL-5, IL-13}$ để phục vụ chức năng chính nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Thúc đẩy tế bào B chuyển lớp tạo $\\text{IgE}$, hoạt hóa bạch cầu ái toan chống giun sán và đóng vai trò trung tâm trong bệnh lý dị ứng/hen phế quản."
+      },
+      {
+        "key": "B",
+        "text": "Hoạt hóa đại thực bào diệt vi khuẩn nội bào (như vi khuẩn lao)."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ làm tăng sinh tế bào cơ xương."
+      },
+      {
+        "key": "D",
+        "text": "Ức chế hoàn toàn sự tạo kháng thể của tế bào B."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Tế bào Th1 (IFN-$\\gamma$) bảo vệ chống mầm bệnh nội bào; tế bào Th2 ($\\text{IL-4}$ đẩy chuyển lớp IgE, $\\text{IL-5}$ tuyển bạch cầu ái toan) chống ký sinh trùng ngoại bào lớn và khi mất cân bằng sẽ gây hen dị ứng, viêm mũi dị ứng.",
+    "optionExplanations": {
+      "B": "Hoạt hóa đại thực bào diệt vi khuẩn nội bào (như lao) là chức năng đặc trưng của tế bào $\\text{Th1}$ (qua IFN-$\\gamma$).",
+      "C": "Cytokine của Th2 điều phối đáp ứng miễn dịch và viêm dị ứng chứ không gây phì đại cơ xương.",
+      "D": "Ngược lại, Th2 kích thích rất mạnh tế bào B sản xuất kháng thể (đặc biệt IgE và IgG4)."
     },
     "active": true
   }

@@ -1,0 +1,114 @@
+[
+  {
+    "prompt": "Erythropoietin được sản xuất chủ yếu ở cơ quan nào và có tác dụng gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Thận, kích thích tủy xương tăng sinh hồng cầu khi thiếu oxy mô."
+      },
+      {
+        "key": "B",
+        "text": "Gan, kích thích sản xuất tiểu cầu."
+      },
+      {
+        "key": "C",
+        "text": "Lách, kích thích tăng sinh bạch cầu hạt."
+      },
+      {
+        "key": "D",
+        "text": "Tủy xương, ức chế tạo hồng cầu."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Các tế bào cạnh ống thận tiết erythropoietin khi phát hiện thiếu oxy mô. Hormon này gắn thụ thể trên tiền hồng cầu trong tủy xương, kích thích tăng sinh và biệt hóa hồng cầu nên bệnh thận mạn thường gây thiếu máu.",
+    "optionExplanations": {
+      "B": "Gan tiết thrombopoietin điều hòa tiểu cầu chứ không phải erythropoietin chính.",
+      "C": "Lách không phải nguồn erythropoietin và không điều hòa bạch cầu hạt theo cơ chế này.",
+      "D": "Tủy xương là cơ quan đích của hormon, hormon kích thích chứ không ức chế tạo hồng cầu."
+    }
+  },
+  {
+    "prompt": "Thiếu máu hồng cầu to nguyên hồng cầu khổng lồ thường do thiếu yếu tố nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vitamin $\\text{B}_{12}$ hoặc acid folic (kể cả thiếu yếu tố nội dạ dày)."
+      },
+      {
+        "key": "B",
+        "text": "Sắt trong chế độ ăn."
+      },
+      {
+        "key": "C",
+        "text": "Vitamin $\\text{K}$."
+      },
+      {
+        "key": "D",
+        "text": "Erythropoietin do bệnh gan mạn."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Vitamin $\\text{B}_{12}$ và acid folic cần cho tổng hợp DNA; thiếu chúng làm tế bào tạo hồng cầu phân chia chậm nhưng nhân và bào tương trưởng thành không đồng bộ, tạo hồng cầu to. Thiếu yếu tố nội gây thiếu hấp thu $\\text{B}_{12}$ (thiếu máu ác tính).",
+    "optionExplanations": {
+      "B": "Thiếu sắt gây thiếu máu hồng cầu nhỏ nhược sắc, không phải hồng cầu to.",
+      "C": "Vitamin $\\text{K}$ liên quan đến yếu tố đông máu, không gây thiếu máu hồng cầu to.",
+      "D": "Thiếu erythropoietin gây thiếu máu bình sắc bình cầu do giảm sản xuất, không gây hồng cầu to."
+    }
+  },
+  {
+    "prompt": "Một bệnh nhân thiếu máu có hồng cầu nhỏ, nhược sắc, ferritin huyết thanh giảm. Chẩn đoán nghĩ đến nhiều nhất là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Thiếu máu thiếu sắt."
+      },
+      {
+        "key": "B",
+        "text": "Thiếu máu ác tính do thiếu yếu tố nội."
+      },
+      {
+        "key": "C",
+        "text": "Thiếu máu tan máu tự miễn."
+      },
+      {
+        "key": "D",
+        "text": "Thiếu máu bất sản tủy."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Ferritin phản ánh dự trữ sắt nên giảm gợi ý thiếu sắt. Thiếu sắt làm giảm tổng hợp hemoglobin nên hồng cầu nhỏ, nhược sắc (MCV và MCH giảm) là đặc điểm điển hình.",
+    "optionExplanations": {
+      "B": "Thiếu máu ác tính cho hồng cầu to chứ không phải nhỏ.",
+      "C": "Thiếu máu tan máu tự miễn thường có hồng cầu lưới tăng và ferritin không giảm.",
+      "D": "Thiếu máu bất sản tủy thường là bình sắc bình cầu kèm giảm cả ba dòng tế bào máu."
+    }
+  },
+  {
+    "prompt": "Một phụ nữ nhóm máu Rh âm sinh con Rh dương. Biện pháp dự phòng bệnh tan máu ở thai kỳ sau là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tiêm globulin miễn dịch anti-D cho người mẹ trong vòng 72 giờ sau sinh."
+      },
+      {
+        "key": "B",
+        "text": "Truyền máu Rh dương cho người mẹ."
+      },
+      {
+        "key": "C",
+        "text": "Cho người mẹ dùng corticoid kéo dài."
+      },
+      {
+        "key": "D",
+        "text": "Không cần can thiệp vì kháng thể anti-D là IgM không qua nhau thai."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Máu thai Rh dương có thể vào tuần hoàn mẹ khi sinh và kích thích tạo kháng thể anti-D loại IgG, có thể qua nhau thai gây tan máu ở thai sau. Tiêm anti-D ngay sau sinh sẽ trung hòa hồng cầu thai trước khi mẹ nhạy cảm.",
+    "optionExplanations": {
+      "B": "Truyền máu Rh dương sẽ gây nhạy cảm làm tạo kháng thể.",
+      "C": "Corticoid không ngăn được sự nhạy cảm Rh.",
+      "D": "Kháng thể anti-D miễn dịch thuộc lớp IgG nên có qua nhau thai."
+    }
+  }
+]

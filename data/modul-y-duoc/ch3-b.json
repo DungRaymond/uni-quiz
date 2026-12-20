@@ -1,0 +1,114 @@
+[
+  {
+    "prompt": "Dịch rỉ viêm khác dịch thấm ở đặc điểm nào sau đây?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dịch rỉ viêm giàu protein (trên 30 g/L), nhiều bạch cầu và phản ứng Rivalta dương tính."
+      },
+      {
+        "key": "B",
+        "text": "Dịch rỉ viêm nghèo protein, ít tế bào và phản ứng Rivalta âm tính."
+      },
+      {
+        "key": "C",
+        "text": "Dịch rỉ viêm chỉ gặp khi tăng áp lực thủy tĩnh do suy tim."
+      },
+      {
+        "key": "D",
+        "text": "Dịch rỉ viêm trong suốt và có tỉ trọng thấp hơn 1,010."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Ở ổ viêm, thành mạch tăng tính thấm nên protein và bạch cầu thoát ra, tạo dịch rỉ viêm giàu protein, nhiều tế bào và Rivalta dương tính. Dịch thấm sinh ra do thay đổi áp lực nên nghèo protein, Rivalta âm tính.",
+    "optionExplanations": {
+      "B": "Đặc điểm nghèo protein và Rivalta âm tính là của dịch thấm, ngược với dịch rỉ viêm.",
+      "C": "Tăng áp lực thủy tĩnh do suy tim gây dịch thấm, không phải dịch rỉ viêm.",
+      "D": "Tỉ trọng dưới 1,010 và trong suốt là đặc điểm của dịch thấm, trong khi dịch rỉ viêm có tỉ trọng cao hơn."
+    }
+  },
+  {
+    "prompt": "Vì sao corticosteroid có tác dụng kháng viêm phổ rộng hơn so với thuốc kháng viêm không steroid (NSAID)?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Corticosteroid ức chế phospholipase $\\text{A}_2$ nên giảm tạo cả prostaglandin lẫn leukotriene, còn NSAID chỉ ức chế cyclooxygenase."
+      },
+      {
+        "key": "B",
+        "text": "Corticosteroid ức chế cyclooxygenase mạnh hơn NSAID."
+      },
+      {
+        "key": "C",
+        "text": "Corticosteroid chỉ ức chế lipoxygenase, còn NSAID ức chế phospholipase $\\text{A}_2$."
+      },
+      {
+        "key": "D",
+        "text": "Corticosteroid kích thích tiết histamin để giảm viêm."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Phospholipase $\\text{A}_2$ giải phóng acid arachidonic từ màng. Corticosteroid ức chế enzym này nên chặn cả con đường cyclooxygenase (prostaglandin, thromboxane) và lipoxygenase (leukotriene), trong khi NSAID chỉ ức chế cyclooxygenase.",
+    "optionExplanations": {
+      "B": "Mức ức chế cyclooxygenase không phải điểm khác biệt chính vì NSAID đã tác động trực tiếp lên enzym này.",
+      "C": "Vai trò của hai nhóm thuốc bị đảo ngược; NSAID không tác động lên phospholipase $\\text{A}_2$.",
+      "D": "Kích thích tiết histamin làm tăng phản ứng viêm chứ không phải giảm viêm."
+    }
+  },
+  {
+    "prompt": "Cơ chế khởi phát sốt do nhiễm khuẩn là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chất gây sốt nội sinh ($\\text{IL-1}$, $\\text{IL-6}$, $\\text{TNF-}\\alpha$) kích thích tăng tổng hợp $\\text{PGE}_2$ ở vùng dưới đồi, nâng điểm đặt nhiệt lên cao hơn."
+      },
+      {
+        "key": "B",
+        "text": "Vi khuẩn trực tiếp làm hỏng trung tâm điều nhiệt vùng dưới đồi."
+      },
+      {
+        "key": "C",
+        "text": "Tăng sinh nhiệt quá mức vượt khả năng thải nhiệt trong khi điểm đặt nhiệt không đổi."
+      },
+      {
+        "key": "D",
+        "text": "Giảm tiết mồ hôi do tổn thương tuyến mồ hôi."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Chất gây sốt ngoại sinh kích thích đại thực bào tiết các cytokine như $\\text{IL-1}$, $\\text{IL-6}$, $\\text{TNF-}\\alpha$. Các chất này làm tăng $\\text{PGE}_2$ ở vùng dưới đồi, nâng điểm đặt nhiệt nên cơ thể co mạch, run để tăng thân nhiệt tới mức mới.",
+    "optionExplanations": {
+      "B": "Trong sốt, trung tâm điều nhiệt vẫn nguyên vẹn nhưng điểm đặt nhiệt được nâng cao.",
+      "C": "Đây là cơ chế của tăng thân nhiệt thụ động như say nóng, không phải sốt.",
+      "D": "Giảm tiết mồ hôi chỉ là hệ quả trong giai đoạn sốt tăng, không phải cơ chế khởi phát."
+    }
+  },
+  {
+    "prompt": "Bệnh nhân say nóng (tăng thân nhiệt do môi trường) dùng paracetamol nhưng thân nhiệt không giảm. Giải thích hợp lý nhất là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Say nóng không do nâng điểm đặt nhiệt qua $\\text{PGE}_2$, nên thuốc hạ sốt không có đích tác dụng."
+      },
+      {
+        "key": "B",
+        "text": "Paracetamol chỉ có tác dụng ở người trên 60 tuổi."
+      },
+      {
+        "key": "C",
+        "text": "Paracetamol làm tăng sinh nhiệt ở mô mỡ."
+      },
+      {
+        "key": "D",
+        "text": "Say nóng là một dạng sốt do virus."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Paracetamol ức chế tổng hợp $\\text{PGE}_2$ ở vùng dưới đồi nên chỉ hạ sốt khi điểm đặt nhiệt bị nâng cao. Ở say nóng, điểm đặt nhiệt không đổi mà cơ thể không thải đủ nhiệt, nên cần làm mát vật lý.",
+    "optionExplanations": {
+      "B": "Tác dụng hạ sốt của paracetamol không phụ thuộc nhóm tuổi theo cách này.",
+      "C": "Paracetamol không làm tăng sinh nhiệt ở mô mỡ, mà tác động chủ yếu lên $\\text{PGE}_2$ trung ương.",
+      "D": "Say nóng là rối loạn thải nhiệt do môi trường chứ không phải nhiễm virus."
+    }
+  }
+]

@@ -1,0 +1,114 @@
+[
+  {
+    "prompt": "Một người không mong muốn hậu quả nguy hại cho xã hội xảy ra nhưng có ý thức để mặc cho hậu quả đó xảy ra. Hình thức lỗi này là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cố ý gián tiếp."
+      },
+      {
+        "key": "B",
+        "text": "Cố ý trực tiếp."
+      },
+      {
+        "key": "C",
+        "text": "Vô ý vì quá tự tin."
+      },
+      {
+        "key": "D",
+        "text": "Vô ý do cẩu thả."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Lỗi cố ý gián tiếp là trường hợp chủ thể nhận thức rõ hành vi có thể gây hậu quả nguy hại, không mong muốn nhưng có ý thức để mặc hậu quả xảy ra.",
+    "optionExplanations": {
+      "B": "Cố ý trực tiếp là chủ thể mong muốn hậu quả xảy ra.",
+      "C": "Vô ý vì quá tự tin là tin rằng hậu quả không xảy ra hoặc có thể ngăn chặn được.",
+      "D": "Vô ý do cẩu thả là không thấy trước hậu quả dù phải thấy trước và có thể thấy trước."
+    }
+  },
+  {
+    "prompt": "Người lái xe quá mệt mỏi, không nhận ra có người qua đường, dù trong hoàn cảnh đó họ có nghĩa vụ và có khả năng nhận ra, và đã gây tai nạn. Hình thức lỗi là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vô ý do cẩu thả."
+      },
+      {
+        "key": "B",
+        "text": "Cố ý gián tiếp."
+      },
+      {
+        "key": "C",
+        "text": "Vô ý vì quá tự tin."
+      },
+      {
+        "key": "D",
+        "text": "Không có lỗi vì là sự kiện bất ngờ."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Vô ý do cẩu thả là không thấy trước hành vi của mình có thể gây hậu quả nguy hại, mặc dù buộc phải thấy trước và có thể thấy trước. Người lái xe có nghĩa vụ quan sát và có khả năng nhận ra người qua đường.",
+    "optionExplanations": {
+      "B": "Cố ý gián tiếp đòi hỏi chủ thể nhận thức được khả năng hậu quả và để mặc nó xảy ra.",
+      "C": "Vô ý vì quá tự tin là có thấy trước hậu quả nhưng tin hậu quả không xảy ra.",
+      "D": "Sự kiện bất ngờ là trường hợp chủ thể không buộc và không thể thấy trước, không đúng với tình huống này."
+    }
+  },
+  {
+    "prompt": "Theo Bộ luật Hình sự năm 2015, hành vi chống trả cần thiết của người đang bị tấn công trái pháp luật để bảo vệ lợi ích chính đáng của mình được xem là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phòng vệ chính đáng, không phải là tội phạm."
+      },
+      {
+        "key": "B",
+        "text": "Tội phạm vì đã gây thiệt hại cho người khác."
+      },
+      {
+        "key": "C",
+        "text": "Vi phạm nhưng được giảm nhẹ hình phạt."
+      },
+      {
+        "key": "D",
+        "text": "Hành vi phạm tội với tình tiết tăng nặng."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Phòng vệ chính đáng là hành vi của người vì bảo vệ lợi ích chính đáng của mình hoặc người khác mà chống trả lại một cách cần thiết người đang có hành vi xâm phạm các lợi ích đó, theo Điều 22 Bộ luật Hình sự năm 2015, nên không phải là tội phạm.",
+    "optionExplanations": {
+      "B": "Pháp luật loại trừ trách nhiệm hình sự khi chống trả trong giới hạn cần thiết.",
+      "C": "Phòng vệ chính đáng không chỉ được giảm nhẹ mà không phải là tội phạm nếu không vượt quá giới hạn.",
+      "D": "Đây không phải tình tiết tăng nặng mà là tình tiết loại trừ tính chất tội phạm của hành vi."
+    }
+  },
+  {
+    "prompt": "Người từ đủ 14 tuổi đến dưới 16 tuổi chịu trách nhiệm hình sự về loại tội phạm nào theo Bộ luật Hình sự năm 2015?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tội phạm rất nghiêm trọng do cố ý hoặc tội phạm đặc biệt nghiêm trọng."
+      },
+      {
+        "key": "B",
+        "text": "Mọi loại tội phạm."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ tội phạm ít nghiêm trọng."
+      },
+      {
+        "key": "D",
+        "text": "Không chịu trách nhiệm hình sự về tội nào."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Điều 12 Bộ luật Hình sự năm 2015 quy định người từ đủ 14 tuổi đến dưới 16 tuổi chỉ chịu trách nhiệm hình sự về tội phạm rất nghiêm trọng do cố ý hoặc tội phạm đặc biệt nghiêm trọng; người từ đủ 16 tuổi trở lên chịu trách nhiệm về mọi tội phạm.",
+    "optionExplanations": {
+      "B": "Chịu trách nhiệm về mọi loại tội phạm là quy định đối với người từ đủ 16 tuổi trở lên.",
+      "C": "Tội phạm ít nghiêm trọng không thuộc phạm vi trách nhiệm hình sự của nhóm tuổi này.",
+      "D": "Nhóm tuổi này vẫn chịu trách nhiệm hình sự trong phạm vi luật định."
+    }
+  }
+]

@@ -1,0 +1,114 @@
+[
+  {
+    "prompt": "Bạn H 16 tuổi dùng tiền tiêu vặt do cha mẹ cho để mua sách tham khảo phục vụ việc học. Theo Bộ luật Dân sự năm 2015, giao dịch này:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hợp pháp, vì người từ đủ 15 tuổi đến chưa đủ 18 tuổi tự xác lập giao dịch phục vụ nhu cầu sinh hoạt, học tập phù hợp với lứa tuổi."
+      },
+      {
+        "key": "B",
+        "text": "Vô hiệu, vì mọi giao dịch của người chưa thành niên đều phải có người đại diện."
+      },
+      {
+        "key": "C",
+        "text": "Vô hiệu, vì chỉ người từ đủ 18 tuổi mới được mua hàng."
+      },
+      {
+        "key": "D",
+        "text": "Chỉ hợp pháp khi có xác nhận của Ủy ban nhân dân cấp xã."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Người chưa thành niên có năng lực hành vi dân sự một phần. Theo Điều 21 Bộ luật Dân sự năm 2015, họ có thể tự xác lập giao dịch phục vụ nhu cầu sinh hoạt hằng ngày phù hợp với lứa tuổi mà không cần người đại diện, như mua sách vở bằng tiền tiêu vặt.",
+    "optionExplanations": {
+      "B": "Không phải mọi giao dịch của người chưa thành niên đều cần người đại diện, ngoại lệ là giao dịch phục vụ sinh hoạt hằng ngày.",
+      "C": "Pháp luật dân sự không cấm người chưa thành niên mua đồ phục vụ sinh hoạt, học tập.",
+      "D": "Giao dịch nhỏ phục vụ sinh hoạt không cần xác nhận của cơ quan nhà nước."
+    }
+  },
+  {
+    "prompt": "Giao dịch dân sự của người dưới sáu tuổi được xác lập, thực hiện như thế nào theo Bộ luật Dân sự năm 2015?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Do người đại diện theo pháp luật xác lập, thực hiện."
+      },
+      {
+        "key": "B",
+        "text": "Do chính người đó tự xác lập, thực hiện."
+      },
+      {
+        "key": "C",
+        "text": "Do người đó tự xác lập nếu cha mẹ đồng ý bằng miệng."
+      },
+      {
+        "key": "D",
+        "text": "Do Ủy ban nhân dân cấp xã xác lập thay."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Người dưới sáu tuổi không có năng lực hành vi dân sự nên mọi giao dịch dân sự phải do người đại diện theo pháp luật, thường là cha mẹ, xác lập và thực hiện thay.",
+    "optionExplanations": {
+      "B": "Người dưới sáu tuổi không thể tự mình xác lập giao dịch dân sự.",
+      "C": "Sự đồng ý bằng miệng của cha mẹ không thay thế được việc người đại diện trực tiếp xác lập giao dịch.",
+      "D": "Ủy ban nhân dân cấp xã không đại diện thay cho người dưới sáu tuổi khi vẫn còn cha mẹ."
+    }
+  },
+  {
+    "prompt": "Cái chết tự nhiên của người để lại tài sản làm phát sinh quan hệ thừa kế thuộc loại sự kiện pháp lý nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sự biến pháp lý."
+      },
+      {
+        "key": "B",
+        "text": "Hành vi pháp lý hợp pháp."
+      },
+      {
+        "key": "C",
+        "text": "Hành vi pháp lý bất hợp pháp."
+      },
+      {
+        "key": "D",
+        "text": "Quyết định hành chính."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Sự biến pháp lý là sự kiện xảy ra không phụ thuộc ý chí con người nhưng làm phát sinh, thay đổi hoặc chấm dứt quan hệ pháp luật. Cái chết tự nhiên làm mở thừa kế là ví dụ điển hình.",
+    "optionExplanations": {
+      "B": "Hành vi hợp pháp gắn với ý chí của chủ thể, trong khi cái chết tự nhiên không phụ thuộc ý chí.",
+      "C": "Hành vi bất hợp pháp là hành vi trái luật, không phải cái chết tự nhiên.",
+      "D": "Quyết định hành chính do cơ quan nhà nước ban hành, không liên quan đến sự kiện tự nhiên này."
+    }
+  },
+  {
+    "prompt": "Năng lực pháp luật dân sự của pháp nhân phát sinh vào thời điểm nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Từ thời điểm pháp nhân được thành lập và chấm dứt khi pháp nhân chấm dứt tồn tại."
+      },
+      {
+        "key": "B",
+        "text": "Từ khi người đại diện đủ 18 tuổi."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ khi pháp nhân có lợi nhuận."
+      },
+      {
+        "key": "D",
+        "text": "Khi người sáng lập quyết định hoạt động."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo Bộ luật Dân sự năm 2015, năng lực pháp luật dân sự của pháp nhân phát sinh từ thời điểm pháp nhân được thành lập và chấm dứt từ thời điểm chấm dứt tồn tại, không phụ thuộc tuổi hay lợi nhuận.",
+    "optionExplanations": {
+      "B": "Độ tuổi của người đại diện không quyết định thời điểm phát sinh năng lực pháp luật của pháp nhân.",
+      "C": "Lợi nhuận không phải điều kiện phát sinh năng lực pháp luật của pháp nhân.",
+      "D": "Quyết định hoạt động của người sáng lập không thay thế thủ tục thành lập theo luật."
+    }
+  }
+]

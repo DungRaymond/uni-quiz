@@ -1,0 +1,310 @@
+[
+  {
+    "prompt": "Thứ tự bốn giai đoạn rối loạn vận mạch kinh điển tại ổ viêm cấp tính diễn ra theo trình tự nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Co mạch chớp nhoáng $\\to$ xung huyết động mạch $\\to$ xung huyết tĩnh mạch $\\to$ ứ máu."
+      },
+      {
+        "key": "B",
+        "text": "Ứ máu $\\to$ xung huyết tĩnh mạch $\\to$ xung huyết động mạch $\\to$ co mạch."
+      },
+      {
+        "key": "C",
+        "text": "Xung huyết tĩnh mạch $\\to$ co mạch $\\to$ ứ máu $\\to$ xung huyết động mạch."
+      },
+      {
+        "key": "D",
+        "text": "Co mạch kéo dài suốt cả tuần mà không giãn mạch."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Sau kích thích gây viêm xảy ra phản xạ co tiểu động mạch rất ngắn, tiếp đó chất trung gian (histamin, NO, $\\text{PGE}_2$) gây giãn mạch tăng lưu lượng (xung huyết động mạch: nóng, đỏ), rồi chậm dòng tăng tính thấm (xung huyết tĩnh mạch) và cuối cùng là ứ máu.",
+    "optionExplanations": {
+      "B": "Thứ tự bị đảo ngược hoàn toàn so với diễn tiến huyết động sinh lý bệnh tại ổ viêm.",
+      "C": "Co mạch luôn là phản ứng tức thì đầu tiên chứ không xảy ra sau xung huyết tĩnh mạch.",
+      "D": "Co mạch chỉ kéo dài vài giây đến vài phút chứ không duy trì cả tuần trong viêm cấp."
+    }
+  },
+  {
+    "prompt": "Trong ổ viêm cấp, cơ chế chính tạo nên triệu chứng ĐAU đặc trưng là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chèn ép cơ học do phù nề mô kẽ kết hợp với tác động trực tiếp của các hóa chất trung gian như bradykinin và $\\text{PGE}_2$ lên tận cùng thần kinh cảm giác."
+      },
+      {
+        "key": "B",
+        "text": "Máu chảy quá nhanh làm đóng băng các sợi thần kinh."
+      },
+      {
+        "key": "C",
+        "text": "Thiếu hoàn toàn ion $\\text{K}^+$ trong dịch rỉ viêm."
+      },
+      {
+        "key": "D",
+        "text": "Sự tăng tổng hợp collagen ngay trong $5$ phút đầu."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Các chất trung gian hóa học (đặc biệt bradykinin, histamin và prostaglandin $\\text{E}_2$ làm tăng nhạy cảm thụ thể đau) cùng áp lực dịch phù chèn ép lên đầu dây thần kinh tự do tạo cảm giác đau tại ổ viêm.",
+    "optionExplanations": {
+      "B": "Xung huyết động mạch làm tăng nhiệt độ ổ viêm (nóng) chứ không đóng băng thần kinh.",
+      "C": "Tế bào tổn thương tại ổ viêm giải phóng nhiều $\\text{K}^+$ và $\\text{H}^+$ kích thích đau chứ không thiếu.",
+      "D": "Tăng sinh collagen thuộc giai đoạn hàn gắn, sửa chữa muộn sau vài ngày đến vài tuần."
+    }
+  },
+  {
+    "prompt": "Quá trình \"bạch cầu xuyên mạch\" rời lòng mạch vào ổ viêm diễn ra theo chuỗi bước nào đúng thứ tự?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Lăn sát thành mạch (selectin) $\\to$ bám dính chặt (integrin) $\\to$ xuyên qua khe nội mô $\\to$ hóa ứng động tiến tới ổ viêm."
+      },
+      {
+        "key": "B",
+        "text": "Hóa ứng động $\\to$ xuyên mạch $\\to$ thực bào $\\to$ bám dính."
+      },
+      {
+        "key": "C",
+        "text": "Vỡ hồng cầu $\\to$ hình thành nút tiểu cầu $\\to$ ngừng tuần hoàn."
+      },
+      {
+        "key": "D",
+        "text": "Bạch cầu tự khuếch tán qua màng tế bào nội mô mà không cần phân tử kết dính."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Khi dòng máu chậm ở giai đoạn xung huyết tĩnh mạch, bạch cầu trung tính được các phân tử selectin hãm lăn chậm, sau đó integrin gắn chặt vào ICAM/VCAM trên nội mô để xuyên qua khe gian bào theo gradient hóa ứng động (C5a, IL-8, LTB4).",
+    "optionExplanations": {
+      "B": "Bạch cầu phải bám dính vào nội mô rồi mới xuyên mạch và di chuyển hóa ứng động trong mô.",
+      "C": "Nút tiểu cầu là cơ chế cầm máu ban đầu chứ không phải quá trình bạch cầu xuyên mạch.",
+      "D": "Nếu thiếu phân tử kết dính (như trong hội chứng suy giảm kết dính bạch cầu LAD), bạch cầu không thể xuyên mạch dù ổ viêm đầy vi khuẩn."
+    }
+  },
+  {
+    "prompt": "Opsonin hóa giúp tăng hiệu quả thực bào vi khuẩn của đại thực bào và bạch cầu trung tính nhờ cơ chế nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Các phân tử như kháng thể $\\text{IgG}$ và mảnh bổ thể $\\text{C3b}$ phủ lên bề mặt vi khuẩn để gắn vào thụ thể chuyên biệt trên tế bào thực bào."
+      },
+      {
+        "key": "B",
+        "text": "Hòa tan tức thời màng lipid vi khuẩn mà không cần tế bào thực bào tiếp xúc."
+      },
+      {
+        "key": "C",
+        "text": "Ngăn không cho bạch cầu nhận diện vi khuẩn."
+      },
+      {
+        "key": "D",
+        "text": "Biến vi khuẩn thành tế bào cơ trơn của cơ thể."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Opsonin đóng vai trò cầu nối phân tử (đặc biệt $\\text{Fc}$ của $\\text{IgG}$ và $\\text{C3b}$) làm giảm lực đẩy tĩnh điện và giúp chân giả tế bào thực bào bám giữ, nuốt gọn cả những vi khuẩn có vỏ polysaccharide trơn.",
+    "optionExplanations": {
+      "B": "Đục thủng trực tiếp màng vi khuẩn không cần thực bào là vai trò của phức hợp tấn công màng C5b-9, không phải opsonin hóa.",
+      "C": "Opsonin hóa làm TĂNG khả năng nhận diện chứ không che giấu vi khuẩn.",
+      "D": "Cơ chế miễn dịch chỉ đánh dấu để tiêu diệt chứ không biến đổi loại tế bào vi khuẩn."
+    }
+  },
+  {
+    "prompt": "Trong giai đoạn \"sốt tăng\" (nhiệt độ cơ thể đang tăng dần từ $37^\\circ\\text{C}$ lên điểm đặt nhiệt mới $39^\\circ\\text{C}$), bệnh nhân có biểu hiện lâm sàng điển hình nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Rét run, nổi da gà, da tái lạnh và giảm tiết mồ hôi (tăng sinh nhiệt và giảm thải nhiệt)."
+      },
+      {
+        "key": "B",
+        "text": "Vã mồ hôi dầm dề, da đỏ bừng và nóng ran để thải nhiệt tối đa."
+      },
+      {
+        "key": "C",
+        "text": "Nhịp tim chậm lại và huyết áp tụt về $0$."
+      },
+      {
+        "key": "D",
+        "text": "Thân nhiệt lập tức hạ xuống $35^\\circ\\text{C}$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Khi điểm đặt nhiệt bị $\\text{PGE}_2$ nâng lên $39^\\circ\\text{C}$, thân nhiệt thực $37^\\circ\\text{C}$ bị vùng dưới đồi nhận định là \"đang lạnh\", do đó cơ thể co mạch da (tái lạnh, giảm thải nhiệt) và run cơ (tăng sinh nhiệt) để kéo nhiệt độ lên.",
+    "optionExplanations": {
+      "B": "Vã mồ hôi, da đỏ bừng nóng ran là biểu hiện điển hình của giai đoạn sốt lui khi điểm đặt nhiệt hạ xuống.",
+      "C": "Sốt tăng làm tăng hoạt động giao cảm gây tăng nhịp tim và tăng chuyển hóa chứ không chậm tim.",
+      "D": "Thân nhiệt đang tăng hướng tới $39^\\circ\\text{C}$ chứ không hạ xuống hạ thân nhiệt."
+    }
+  },
+  {
+    "prompt": "Trong giai đoạn \"sốt lui\" (sau khi dùng paracetamol hoặc khi nhiễm khuẩn thoái lui làm điểm đặt nhiệt trở về $37^\\circ\\text{C}$), biểu hiện lâm sàng nổi bật giúp hạ thân nhiệt là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Giãn mạch ngoại vi (da đỏ ấm) và vã mồ hôi nhiều (tăng cường thải nhiệt)."
+      },
+      {
+        "key": "B",
+        "text": "Rét run dữ dội và co mạch da toàn thân."
+      },
+      {
+        "key": "C",
+        "text": "Ngừng hoàn toàn sự bay hơi mồ hôi."
+      },
+      {
+        "key": "D",
+        "text": "Tăng chuyển hóa cơ bản lên gấp $5$ lần."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Khi nồng độ $\\text{PGE}_2$ giảm, điểm đặt nhiệt rơi về $37^\\circ\\text{C}$ trong khi thân nhiệt đang ở $39^\\circ\\text{C}$, nên cơ thể phản ứng như đang quá nóng: giãn mạch da tỏa nhiệt và tiết nhiều mồ hôi để bốc hơi hạ nhiệt.",
+    "optionExplanations": {
+      "B": "Rét run và co mạch là đặc điểm của giai đoạn sốt tăng (cần giữ nhiệt), ngược với sốt lui.",
+      "C": "Ngừng tiết mồ hôi làm cản trở thải nhiệt, dễ dẫn tới tăng thân nhiệt nguy hiểm.",
+      "D": "Chuyển hóa cơ bản giảm dần trở về bình thường khi cơn sốt lui chứ không tăng vọt."
+    }
+  },
+  {
+    "prompt": "Theo quy luật tăng chuyển hóa năng lượng khi sốt, khi thân nhiệt tăng thêm $1^\\circ\\text{C}$ (trong khoảng sốt thường gặp), tốc độ chuyển hóa cơ bản của cơ thể tăng xấp xỉ:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Khoảng $10\\text{--}13\\%$."
+      },
+      {
+        "key": "B",
+        "text": "Khoảng $0{,}1\\%$."
+      },
+      {
+        "key": "C",
+        "text": "Khoảng $100\\%$ (tăng gấp đôi)."
+      },
+      {
+        "key": "D",
+        "text": "Giảm đi $13\\%$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Quy luật van 't Hoff sinh học cho thấy mỗi độ Celsius tăng thêm làm tốc độ phản ứng chuyển hóa cơ bản tăng khoảng $10\\text{--}13\\%$, kéo theo tăng nhu cầu oxy, tăng nhịp tim (khoảng $8\\text{--}10$ nhịp/phút mỗi $1^\\circ\\text{C}$) và tăng mất nước.",
+    "optionExplanations": {
+      "B": "Mức tăng $0{,}1\\%$ là không đáng kể, trái ngược với gánh nặng chuyển hóa lớn ở người sốt cao.",
+      "C": "Nếu tăng $100\\%$ mỗi độ thì sốt $40^\\circ\\text{C}$ sẽ tăng gấp $8$ lần, không đúng với sinh lý người.",
+      "D": "Sốt kích thích phản ứng enzym tăng tốc chứ không làm giảm chuyển hóa cơ bản."
+    }
+  },
+  {
+    "prompt": "Hoạt động \"diệt khuẩn phụ thuộc oxy\" (bùng nổ hô hấp) bên trong thực bào sử dụng enzym chính nào để tạo các gốc oxy hoạt tính (ROS) như $\\text{O}_2^{\\bullet -}$ và $\\text{H}_2\\text{O}_2$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "NADPH oxidase (kèm myeloperoxidase tạo $\\text{HOCl}$ mạnh)."
+      },
+      {
+        "key": "B",
+        "text": "Amylase nước bọt."
+      },
+      {
+        "key": "C",
+        "text": "Pepsin dạ dày."
+      },
+      {
+        "key": "D",
+        "text": "Acetylcholinesterase ở synap thần kinh."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Sau khi nuốt vi khuẩn vào phagosome, phức hợp NADPH oxidase trên màng tiêu thụ oxy tạo anion superoxide $\\text{O}_2^{\\bullet -}$, sau đó SOD chuyển thành $\\text{H}_2\\text{O}_2$ và myeloperoxidase (MPO) tạo axit hypoclorơ ($\\text{HOCl}$) diệt khuẩn cực mạnh.",
+    "optionExplanations": {
+      "B": "Amylase là enzym thủy phân tinh bột trong ống tiêu hóa, không tham gia bùng nổ oxy hóa.",
+      "C": "Pepsin là enzym tiêu hóa protein hoạt động ở pH axit dạ dày.",
+      "D": "Acetylcholinesterase phân giải chất dẫn truyền thần kinh acetylcholine tại synap."
+    }
+  },
+  {
+    "prompt": "Khi điều trị viêm bằng thuốc NSAID (như ibuprofen, aspirin), tác dụng phụ thường gặp gây loét niêm mạc dạ dày có nguồn gốc sinh lý bệnh trực tiếp từ việc:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ức chế enzym COX-1 làm giảm tổng hợp các prostaglandin bảo vệ niêm mạc dạ dày (giảm tiết chất nhầy và $\\text{HCO}_3^-$)."
+      },
+      {
+        "key": "B",
+        "text": "Ức chế trực tiếp bơm sản xuất insulin ở tuyến tụy."
+      },
+      {
+        "key": "C",
+        "text": "Kích thích niêm mạc dạ dày tiết gấp đôi lượng chất nhầy bảo vệ."
+      },
+      {
+        "key": "D",
+        "text": "Làm tăng tổng hợp $\\text{PGE}_2$ trong ổ loét dạ dày."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Enzym COX-1 tạo prostaglandin sinh lý duy trì lớp nhầy, bicarbonat và lưu lượng máu niêm mạc dạ dày. Ức chế không chọn lọc COX-1 làm suy yếu hàng rào bảo vệ khiến axit $\\text{HCl}$ tự ăn mòn niêm mạc.",
+    "optionExplanations": {
+      "B": "NSAID không gây loét dạ dày qua cơ chế ức chế insulin tụy.",
+      "C": "Giảm chứ không phải tăng tiết chất nhầy mới là nguyên nhân gây tổn thương niêm mạc.",
+      "D": "NSAID làm giảm tổng hợp prostaglandin toàn thân chứ không làm tăng $\\text{PGE}_2$."
+    }
+  },
+  {
+    "prompt": "Chất trung gian nào có nguồn gốc từ màng phospholipid tế bào qua con đường enzym lipoxygenase (LOX) và đóng vai trò quan trọng trong co thắt phế quản, hóa ứng động bạch cầu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Leukotriene (như $\\text{LTB}_4$, $\\text{LTC}_4$, $\\text{LTD}_4$)."
+      },
+      {
+        "key": "B",
+        "text": "Prostaglandin $\\text{E}_2$ ($\\text{PGE}_2$)."
+      },
+      {
+        "key": "C",
+        "text": "Histamin từ hạt dưỡng bào."
+      },
+      {
+        "key": "D",
+        "text": "Hormon aldosterone từ vỏ thượng thận."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Acid arachidonic chuyển hóa theo hai nhánh chính: nhánh COX tạo prostaglandin và thromboxane; nhánh LOX tạo leukotriene ($\\text{LTB}_4$ gây hóa ứng động mạnh, cysteinyl-leukotriene gây co thắt phế quản dữ dội trong hen).",
+    "optionExplanations": {
+      "B": "$\\text{PGE}_2$ được sinh ra qua con đường cyclooxygenase (COX), không phải lipoxygenase (LOX).",
+      "C": "Histamin là amin sinh học được dự trữ sẵn trong hạt dưỡng bào, không bắt nguồn từ acid arachidonic.",
+      "D": "Aldosterone là hormon steroid điều hòa muối nước tại thận, không thuộc con đường LOX."
+    }
+  },
+  {
+    "prompt": "Sự khác biệt cơ bản giữa phản ứng viêm cấp tính và viêm mạn tính về mặt thành phần tế bào thâm nhiễm chủ yếu là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Viêm cấp chủ yếu có bạch cầu trung tính (đa nhân); viêm mạn chủ yếu có đại thực bào, tế bào lympho và tương bào kèm xơ hóa."
+      },
+      {
+        "key": "B",
+        "text": "Viêm cấp chỉ có hồng cầu; viêm mạn chỉ có tiểu cầu."
+      },
+      {
+        "key": "C",
+        "text": "Viêm cấp hoàn toàn không có rối loạn vận mạch."
+      },
+      {
+        "key": "D",
+        "text": "Viêm mạn chỉ kéo dài dưới $2$ giờ rồi tự khỏi."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Viêm cấp khởi phát nhanh (phút–giờ), giàu dịch phù và bạch cầu hạt trung tính; khi tác nhân tồn tại dai dẳng chuyển thành viêm mạn (tuần–tháng) với thâm nhiễm tế bào đơn nhân (đại thực bào, lympho), phá hủy mô và tăng sinh xơ sẹo.",
+    "optionExplanations": {
+      "B": "Bạch cầu chứ không phải hồng cầu hay tiểu cầu là tế bào miễn dịch đặc trưng của phản ứng viêm.",
+      "C": "Rối loạn vận mạch (xung huyết, phù nề) nổi bật nhất trong giai đoạn viêm cấp tính.",
+      "D": "Viêm mạn kéo dài hàng tuần, hàng tháng đến hàng năm chứ không phải dưới $2$ giờ."
+    }
+  }
+]

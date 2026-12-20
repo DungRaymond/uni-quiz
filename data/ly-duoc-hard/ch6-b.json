@@ -1,0 +1,142 @@
+[
+  {
+    "prompt": "Một dung dịch thuốc có độ hấp thụ $A = 0{,}30$ ở bước sóng đo. Độ truyền qua $T$ xấp xỉ:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$50\\%$."
+      },
+      {
+        "key": "B",
+        "text": "$30\\%$."
+      },
+      {
+        "key": "C",
+        "text": "$70\\%$."
+      },
+      {
+        "key": "D",
+        "text": "$5\\%$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "$A = -\\log T$ nên $T = 10^{-0{,}30} \\approx 0{,}50$, tức $50\\%$. Đây là mức hấp thụ vừa phải, nằm trong khoảng tuyến tính của định luật Beer–Lambert.",
+    "optionExplanations": {
+      "B": "30% là cách đọc nhầm số $A$ thành phần trăm truyền qua.",
+      "C": "70% là giá trị $1 - A$, không phải $10^{-A}$.",
+      "D": "5% ứng với $A \\approx 1{,}3$, hấp thụ mạnh hơn nhiều."
+    }
+  },
+  {
+    "prompt": "Một dung dịch có độ truyền qua $T = 50\\%$ ở cuvet $1\\text{ cm}$. Nếu nồng độ chất hấp thụ tăng gấp đôi (cùng cuvet) thì độ truyền qua mới là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$25\\%$."
+      },
+      {
+        "key": "B",
+        "text": "$100\\%$."
+      },
+      {
+        "key": "C",
+        "text": "$0\\%$."
+      },
+      {
+        "key": "D",
+        "text": "$75\\%$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "$A \\propto c$ nên $A$ tăng gấp đôi. Vì $T = 10^{-A}$ nên $T$ mới bằng bình phương $T$ cũ: $0{,}5^2 = 0{,}25$, tức $25\\%$.",
+    "optionExplanations": {
+      "B": "100% có nghĩa là không hấp thụ chút nào, mâu thuẫn với việc nồng độ tăng.",
+      "C": "0% đòi hỏi $A$ lớn vô cùng, không đúng khi chỉ tăng gấp đôi.",
+      "D": "75% là cách tính $T$ tăng tuyến tính, nhưng độ truyền qua giảm theo hàm mũ."
+    }
+  },
+  {
+    "prompt": "Dung dịch saccarose ($[\\alpha] = +66{,}5^\\circ\\text{·mL·g}^{-1}\\text{·dm}^{-1}$) nồng độ $0{,}10\\text{ g/mL}$ đặt trong ống phân cực kế dài $2\\text{ dm}$. Góc quay cực là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$+13{,}3^\\circ$."
+      },
+      {
+        "key": "B",
+        "text": "$+133^\\circ$."
+      },
+      {
+        "key": "C",
+        "text": "$+1{,}33^\\circ$."
+      },
+      {
+        "key": "D",
+        "text": "$-13{,}3^\\circ$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "$\\alpha = [\\alpha]\\,l\\,c = 66{,}5 \\times 2 \\times 0{,}10 = +13{,}3^\\circ$. Dấu dương cho biết chất làm quay mặt phẳng phân cực sang phải.",
+    "optionExplanations": {
+      "B": "133° là do nhầm nồng độ $1{,}0\\text{ g/mL}$.",
+      "C": "1,33° là do nhầm nồng độ $0{,}01\\text{ g/mL}$.",
+      "D": "Dấu âm ứng với chất quay trái, trong khi saccarose có $[\\alpha]$ dương."
+    }
+  },
+  {
+    "prompt": "Sợi quang nội soi có lõi chiết suất $n_1 = 1{,}5$ bọc ngoài chiết suất $n_2 = 1{,}0$. Góc tới giới hạn phản xạ toàn phần ($\\sin i_{gh} = n_2/n_1$) xấp xỉ:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$41{,}8^\\circ$."
+      },
+      {
+        "key": "B",
+        "text": "$33{,}7^\\circ$."
+      },
+      {
+        "key": "C",
+        "text": "$48{,}2^\\circ$."
+      },
+      {
+        "key": "D",
+        "text": "$66{,}7^\\circ$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "$\\sin i_{gh} = 1/1{,}5 = 0{,}667$ nên $i_{gh} \\approx 41{,}8^\\circ$. Tia tới có góc lớn hơn giá trị này sẽ phản xạ toàn phần trong lõi sợi.",
+    "optionExplanations": {
+      "B": "33,7° ứng với $\\sin = 0{,}555$, không khớp $0{,}667$.",
+      "C": "48,2° là góc phụ của giá trị đúng, ứng với $\\cos i = 0{,}667$.",
+      "D": "66,7 là giá trị số của $n_2/n_1 \\times 100$, không phải góc."
+    }
+  },
+  {
+    "prompt": "Tia sáng truyền từ không khí ($n_1 = 1{,}00$) vào thủy tinh ($n_2 = 1{,}50$) với góc tới $30^\\circ$. Góc khúc xạ xấp xỉ:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$19{,}5^\\circ$."
+      },
+      {
+        "key": "B",
+        "text": "$30^\\circ$."
+      },
+      {
+        "key": "C",
+        "text": "$48{,}6^\\circ$."
+      },
+      {
+        "key": "D",
+        "text": "$45^\\circ$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Định luật Snell $n_1\\sin\\theta_1 = n_2\\sin\\theta_2$ cho $\\sin\\theta_2 = 0{,}5/1{,}5 = 0{,}333$ nên $\\theta_2 \\approx 19{,}5^\\circ$. Tia lệch lại gần pháp tuyến khi vào môi trường chiết quang hơn.",
+    "optionExplanations": {
+      "B": "Góc khúc xạ không bằng góc tới vì chiết suất hai môi trường khác nhau.",
+      "C": "48,6° ứng với trường hợp ánh sáng đi từ thủy tinh ra không khí, góc khúc xạ lớn hơn góc tới.",
+      "D": "45° không thỏa phương trình Snell với các chiết suất này."
+    }
+  }
+]

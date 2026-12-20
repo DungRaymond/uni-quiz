@@ -1,0 +1,450 @@
+[
+  {
+    "prompt": "Một người cố tình đặt thuốc độc vào ly nước nhằm giết anh M. Tuy nhiên, anh M vô tình làm đổ ly nước nên không chết. Hành vi đặt thuốc độc có phải là vi phạm pháp luật hình sự không?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Có, đây là hành vi phạm tội chưa đạt về mặt hậu quả do yếu tố khách quan ngoài ý muốn, vẫn cấu thành tội phạm."
+      },
+      {
+        "key": "B",
+        "text": "Không, vì chỉ khi nạn nhân chết thật mới được coi là có lỗi."
+      },
+      {
+        "key": "C",
+        "text": "Không, vì ly nước đổ xuống nền nhà chỉ là sự biến tuyệt đối."
+      },
+      {
+        "key": "D",
+        "text": "Chỉ bị nhắc nhở hành chính nhẹ vì chưa mất tiền."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Trong pháp luật hình sự, với những hành vi nguy hiểm đặc biệt như giết người, việc chủ thể đã thực hiện hành vi với lỗi cố ý trực tiếp nhưng hậu quả chưa xảy ra ngoài ý muốn vẫn bị truy cứu trách nhiệm hình sự (phạm tội chưa đạt).",
+    "optionExplanations": {
+      "B": "Lỗi cố ý trực tiếp tồn tại ngay từ khi người đó mong muốn nạn nhân chết và bỏ thuốc độc.",
+      "C": "Ly nước bị đổ chỉ là nguyên nhân khách quan ngăn cản hậu quả, không xóa bỏ hành vi phạm pháp trước đó.",
+      "D": "Âm mưu đầu độc người khác xâm hại nghiêm trọng quyền sống nên không thể coi là lỗi hành chính nhẹ."
+    }
+  },
+  {
+    "prompt": "Anh T lái xe máy đúng tốc độ, đúng làn đường trong đêm mưa tối thì bất ngờ một người say rượu nhảy từ bụi cây ra ngay trước mũi xe khiến anh không thể kịp phanh và gây tai nạn. Anh T có bị coi là có lỗi không?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Không có lỗi, vì đây là sự kiện bất ngờ mà anh T không thể thấy trước và không buộc phải thấy trước."
+      },
+      {
+        "key": "B",
+        "text": "Có lỗi cố ý trực tiếp vì đã điều khiển xe ra ngoài đường."
+      },
+      {
+        "key": "C",
+        "text": "Có lỗi vô ý do quá tự tin vì không chạy ở vận tốc không kilômét trên giờ."
+      },
+      {
+        "key": "D",
+        "text": "Có lỗi hành chính mặc định bất kể hoàn cảnh khách quan thế nào."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Điều 20 Bộ luật Hình sự định nghĩa sự kiện bất ngờ là tình huống người thực hiện hành vi gây hậu quả nguy hại không thể thấy trước hoặc không buộc phải thấy trước hậu quả đó, nên được loại trừ trách nhiệm hình sự.",
+    "optionExplanations": {
+      "B": "Lái xe hợp pháp không thể bị coi là lỗi cố ý gây tai nạn cho người đột ngột lao ra.",
+      "C": "Người tham gia giao thông không bị bắt buộc chạy với tốc độ bằng không khi đi đúng luật.",
+      "D": "Pháp luật xử lý dựa trên lỗi thực tế chứ không quy kết mặc định trái chứng cứ khách quan."
+    }
+  },
+  {
+    "prompt": "Cần tránh bẫy gì khi đánh giá \"hành vi trái pháp luật\" của một người đang mắc bệnh tâm thần hoàn toàn mất khả năng nhận thức?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hành vi đó vẫn là hành vi trái pháp luật về mặt khách quan, nhưng không phải là vi phạm pháp luật do chủ thể thiếu năng lực trách nhiệm pháp lý và thiếu yếu tố lỗi."
+      },
+      {
+        "key": "B",
+        "text": "Mọi hành vi của người bệnh tâm thần đều hoàn toàn hợp pháp và đáng khuyến khích."
+      },
+      {
+        "key": "C",
+        "text": "Người bệnh tâm thần phải đi tù nghiêm khắc gấp đôi người khỏe mạnh."
+      },
+      {
+        "key": "D",
+        "text": "Bất kỳ ai làm hỏng đồ của người khác dù mất ý thức cũng đều là tội phạm."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Bốn dấu hiệu của vi phạm pháp luật phải hội tụ đủ cùng lúc; thiếu yếu tố năng lực chịu trách nhiệm pháp lý hoặc lỗi thì không được kết luận là vi phạm pháp luật dù thiệt hại khách quan vẫn có thể cần biện pháp y tế bắt buộc.",
+    "optionExplanations": {
+      "B": "Xã hội không khuyến khích hành vi gây nguy hiểm mà áp dụng biện pháp chữa bệnh bắt buộc để bảo vệ cộng đồng.",
+      "C": "Pháp luật nhân đạo không áp dụng hình phạt tù đối với người mất hoàn toàn khả năng nhận thức khi gây hại.",
+      "D": "Không thể buộc tội người không có lỗi và không có khả năng điều khiển hành vi."
+    }
+  },
+  {
+    "prompt": "Trong câu chuyện phân biệt \"động cơ\" và \"mục đích\" của vi phạm pháp luật, ví dụ nào sau đây ghép cặp CHÍNH XÁC?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bị túng quẫn nợ nần (động cơ), anh X trộm xe máy nhằm bán lấy tiền trả nợ (mục đích)."
+      },
+      {
+        "key": "B",
+        "text": "Mục đích luôn là quá khứ đã qua; động cơ luôn là tài sản chưa tạo ra."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ người vi phạm hành chính mới có động cơ; tội phạm không bao giờ có động cơ."
+      },
+      {
+        "key": "D",
+        "text": "Động cơ và mục đích bắt buộc phải xuất hiện giống nhau ở mọi vụ án."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Động cơ là sức thúc đẩy tâm lý bên trong dẫn tới hành vi (ví dụ ghen tuông, túng thiếu, thù tức), còn mục đích là kết quả cụ thể cuối cùng mà người vi phạm hướng tới đạt được.",
+    "optionExplanations": {
+      "B": "Ngược lại, động cơ thường là nguyên nhân thúc đẩy xuất phát trước, còn mục đích là kết quả hướng tới ở tương lai.",
+      "C": "Các vụ án hình sự thường được điều tra kỹ cả động cơ lẫn mục đích để lượng hình công bằng.",
+      "D": "Hai yếu tố có thể rất khác nhau, ví dụ cùng mục đích chiếm đoạt tiền nhưng động cơ người thì do nghiện ngập, người do cờ bạc."
+    }
+  },
+  {
+    "prompt": "Một người cố ý không trả tiền vay đúng hạn dù có dư khả năng thanh toán và bị bên cho vay khởi kiện dân sự. Trách nhiệm pháp lý phát sinh trực tiếp là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Trách nhiệm dân sự (buộc thực hiện nghĩa vụ trả nợ gốc và lãi/bồi thường theo hợp đồng và luật định)."
+      },
+      {
+        "key": "B",
+        "text": "Trách nhiệm hình sự với hình phạt tù chung thân ngay lập tức."
+      },
+      {
+        "key": "C",
+        "text": "Trách nhiệm kỷ luật của cơ quan hành chính nhà nước."
+      },
+      {
+        "key": "D",
+        "text": "Tước quyền công dân suốt đời đối với người đi vay."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Tranh chấp vi phạm hợp đồng vay dân sự thuần túy (không có hành vi gian dối hay bỏ trốn nhằm chiếm đoạt) được giải quyết bằng trách nhiệm dân sự chứ không hình sự hóa.",
+    "optionExplanations": {
+      "B": "Không hình sự hóa các quan hệ dân sự vay mượn thông thường khi không cấu thành tội lừa đảo hoặc lạm dụng tín nhiệm.",
+      "C": "Trách nhiệm kỷ luật chỉ phát sinh trong quan hệ công vụ nội bộ cơ quan hoặc kỷ luật lao động.",
+      "D": "Tước quyền công dân chỉ là hình phạt bổ sung hình sự cho một số tội nghiêm trọng."
+    }
+  },
+  {
+    "prompt": "So với \"trách nhiệm hành chính\", đặc điểm nổi bật nhất của \"trách nhiệm hình sự\" là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Là loại trách nhiệm pháp lý nghiêm khắc nhất, chỉ do Tòa án áp dụng bằng bản án đối với hành vi cấu thành tội phạm và để lại án tích theo luật định."
+      },
+      {
+        "key": "B",
+        "text": "Do Chủ tịch Ủy ban nhân dân xã trực tiếp áp dụng bằng biên bản nhắc nhở."
+      },
+      {
+        "key": "C",
+        "text": "Không đòi hỏi phải chứng minh hành vi vi phạm bằng chứng cứ khách quan."
+      },
+      {
+        "key": "D",
+        "text": "Áp dụng cho cả những lỗi sơ suất nhỏ nhặt nhất như quên đội mũ bảo hiểm."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Hậu quả pháp lý nặng nề nhất của trách nhiệm hình sự (phạt tù, cải tạo, tước tự do, án tích) đòi hỏi thủ tục tố tụng chặt chẽ và phán quyết độc lập từ Tòa án.",
+    "optionExplanations": {
+      "B": "Ủy ban nhân dân cấp xã chỉ có thẩm quyền xử phạt một số vi phạm hành chính nhỏ theo luật định.",
+      "C": "Trách nhiệm hình sự tuân thủ nguyên tắc suy đoán vô tội và đòi hỏi bằng chứng rõ ràng vượt qua nghi ngờ hợp lý.",
+      "D": "Quên đội mũ bảo hiểm chỉ là vi phạm hành chính giao thông, không phải tội phạm hình sự."
+    }
+  },
+  {
+    "prompt": "Hành vi nào sau đây là ví dụ điển hình cho \"lỗi vô ý vì quá tự tin\" trong đời sống?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tài xế thấy trời mưa đường trơn vẫn cố phóng nhanh vượt ẩu vì tin chắc tay lái giỏi sẽ kịp xử lý, rốt cuộc trượt bánh gây tai nạn."
+      },
+      {
+        "key": "B",
+        "text": "Kẻ gian rình lúc chủ nhà đi ngủ để cạy cửa trộm xe."
+      },
+      {
+        "key": "C",
+        "text": "Một người không chú ý nhìn đồng hồ nên đi làm trễ mười lăm phút."
+      },
+      {
+        "key": "D",
+        "text": "Một bác sĩ cẩn thận làm đúng toàn bộ phác đồ điều trị nhưng bệnh nhân qua đời do bệnh hiểm nghèo giai đoạn cuối."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Dấu hiệu nhận diện quá tự tin gồm hai mảnh ghép: (1) đã thấy trước nguy hiểm có thể xảy ra, và (2) chủ quan tin vào kinh nghiệm hoặc hoàn cảnh rằng hậu quả sẽ tránh được nhưng thực tế lại xảy ra.",
+    "optionExplanations": {
+      "B": "Rình trộm xe máy là lỗi cố ý trực tiếp nhằm chiếm đoạt tài sản.",
+      "C": "Không chú ý nên không nhận ra khả năng hậu quả thuộc nhóm vô ý do cẩu thả chứ không phải quá tự tin.",
+      "D": "Làm đúng toàn bộ quy trình chuyên môn nhưng bệnh nhân mất do bệnh nặng là rủi ro không có lỗi."
+    }
+  },
+  {
+    "prompt": "Khi cơ quan nhà nước có thẩm quyền giải quyết một vụ vi phạm hành chính theo nguyên tắc \"một hành vi vi phạm hành chính chỉ bị xử phạt một lần\", điều đó có nghĩa gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Không được phạt tiền hai lần cho cùng đúng một hành vi vi phạm đó; tuy nhiên người vi phạm vẫn có thể đồng thời phải thực hiện biện pháp khắc phục hậu quả nếu luật quy định."
+      },
+      {
+        "key": "B",
+        "text": "Mỗi công dân trong đời chỉ được phép bị xử phạt hành chính đúng một lần rồi về sau miễn hết."
+      },
+      {
+        "key": "C",
+        "text": "Một người vừa vượt đèn đỏ vừa không đội mũ bảo hiểm thì chỉ được xử một lỗi còn lỗi kia miễn."
+      },
+      {
+        "key": "D",
+        "text": "Người vi phạm hành chính không bao giờ phải khôi phục lại hiện trạng bị hư hại."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Nguyên tắc tránh phạt chồng phạt nhằm bảo đảm công bằng; còn nếu thực hiện nhiều hành vi vi phạm độc lập khác nhau thì vẫn xử phạt riêng từng hành vi.",
+    "optionExplanations": {
+      "B": "Lần vi phạm mới độc lập sau đó vẫn bị xử phạt bình thường (thậm chí có thể tính tình tiết tái phạm).",
+      "C": "Vượt đèn đỏ và không đội mũ bảo hiểm là hai hành vi vi phạm riêng biệt nên vẫn xử phạt từng hành vi.",
+      "D": "Biện pháp khắc phục hậu quả được phép áp dụng kèm theo hình thức xử phạt để sửa chữa thiệt hại."
+    }
+  },
+  {
+    "prompt": "Điểm khác biệt về \"tư cách người bị xử lý\" giữa trách nhiệm kỷ luật và trách nhiệm hành chính là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Trách nhiệm kỷ luật gắn với mối quan hệ lệ thuộc nội bộ (cơ quan – cán bộ, doanh nghiệp – nhân viên); trách nhiệm hành chính áp dụng cho bất kỳ chủ thể nào vi phạm trật tự quản lý công cộng."
+      },
+      {
+        "key": "B",
+        "text": "Trách nhiệm kỷ luật luôn nặng hơn phạt tù hình sự."
+      },
+      {
+        "key": "C",
+        "text": "Trách nhiệm hành chính chỉ áp dụng cho công chức trong giờ hành chính."
+      },
+      {
+        "key": "D",
+        "text": "Người lao động tư nhân hoàn toàn không bao giờ chịu kỷ luật lao động."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Trong quan hệ kỷ luật, thủ trưởng đơn vị hoặc người sử dụng lao động xử lý theo nội quy nội bộ; trong hành chính, cơ quan công quyền có thẩm quyền xử phạt chung theo luật nhà nước.",
+    "optionExplanations": {
+      "B": "Kỷ luật nội bộ tối đa là sa thải hoặc buộc thôi việc chứ không thể giam giữ tù tội.",
+      "C": "Bất kỳ cá nhân, tổ chức nào vi phạm giao thông, môi trường hay trật tự công đều có thể bị xử phạt hành chính.",
+      "D": "Bộ luật Lao động quy định đầy đủ hình thức kỷ luật lao động đối với nhân viên khu vực tư nhân."
+    }
+  },
+  {
+    "prompt": "Trong cấu thành vi phạm pháp luật, yếu tố \"hậu quả thiệt hại thực tế đã xảy ra\" có bắt buộc ở MỌI loại vi phạm pháp luật hay không?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Không, một số vi phạm có cấu thành hình thức (ví dụ lái xe khi say rượu vượt ngưỡng hoặc đi vào đường cấm) vẫn bị xử lý dù chưa xảy ra tai nạn thực tế."
+      },
+      {
+        "key": "B",
+        "text": "Có, nếu chưa có ai chết hoặc mất tiền thì tuyệt đối không được xử phạt vượt đèn đỏ."
+      },
+      {
+        "key": "C",
+        "text": "Không, vì luật pháp Việt Nam không bao giờ quan tâm đến hậu quả thiệt hại."
+      },
+      {
+        "key": "D",
+        "text": "Có, mọi vi phạm hành chính đều phải chờ xảy ra tai nạn nghiêm trọng mới lập biên bản."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Phân biệt cấu thành vật chất (bắt buộc có hậu quả thiệt hại) và cấu thành hình thức (chỉ cần thực hiện hành vi nguy hiểm trái luật là đủ cấu thành nhằm phòng ngừa kịp thời).",
+    "optionExplanations": {
+      "B": "Vượt đèn đỏ hoặc say xỉn lái xe đã tạo nguy cơ trực tiếp cực lớn cho an toàn chung nên phải xử phạt ngay.",
+      "C": "Hậu quả thiệt hại vẫn là tình tiết then chốt để xác định mức độ trách nhiệm và bồi thường ở nhiều vụ việc.",
+      "D": "Mục tiêu chính của kiểm soát giao thông là ngăn chặn tai nạn trước khi nó kịp xảy ra."
+    }
+  },
+  {
+    "prompt": "Trường hợp nào sau đây thuộc phạm vi \"miễn hoặc loại trừ trách nhiệm pháp lý\" hợp pháp?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hành vi gây thiệt hại trong giới hạn phòng vệ chính đáng để tự bảo vệ tính mạng trước kẻ đang cầm dao tấn công."
+      },
+      {
+        "key": "B",
+        "text": "Một người trộm tài sản của hàng xóm rồi nói mình đang buồn chuyện gia đình."
+      },
+      {
+        "key": "C",
+        "text": "Một tài xế phóng nhanh vượt đèn đỏ vì sợ trễ giờ hẹn xem phim."
+      },
+      {
+        "key": "D",
+        "text": "Một nhân viên làm giả hóa đơn thanh toán để lấy tiền mua quà cá nhân."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Nguyên tắc xử lý nghiêm minh không bỏ lọt vi phạm nhưng vẫn bảo đảm tính hợp lý qua các trường hợp loại trừ như sự kiện bất ngờ, bất khả kháng, phòng vệ chính đáng, tình thế cấp thiết.",
+    "optionExplanations": {
+      "B": "Hoàn cảnh tâm lý buồn bã không phải lý do miễn trừ trách nhiệm khi xâm hại tài sản người khác.",
+      "C": "Lý do trễ giờ giải trí cá nhân càng làm rõ lỗi cố ý vi phạm quy tắc giao thông.",
+      "D": "Làm giả chứng từ nhằm trục lợi là hành vi gian dối bị xử lý nghiêm minh theo pháp luật."
+    }
+  },
+  {
+    "prompt": "Vì sao trong xét xử hình sự luôn phải đặt nguyên tắc \"cá thể hóa trách nhiệm pháp lý\"?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vì mức độ lỗi, tính chất nguy hiểm, vai trò đồng phạm và nhân thân từng người là khác nhau nên chế tài phải tương xứng riêng cho từng cá nhân."
+      },
+      {
+        "key": "B",
+        "text": "Vì pháp luật bắt buộc phải xử phạt mọi người giống hệt nhau bất kể ai chủ mưu hay bị ép buộc."
+      },
+      {
+        "key": "C",
+        "text": "Vì cho phép cha mẹ chịu án tù thay cho con đã thành niên."
+      },
+      {
+        "key": "D",
+        "text": "Vì người phạm tội giàu có được phép trả tiền thay để xóa bỏ mọi án tù nghiêm trọng."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Cá thể hóa giúp bản án vừa bảo đảm công bằng đúng người đúng tội, vừa phát huy tối đa hiệu quả giáo dục cải tạo đối với từng chủ thể cụ thể.",
+    "optionExplanations": {
+      "B": "Đánh đồng chủ mưu cầm đầu với người giúp sức thứ yếu sẽ vi phạm nghiêm trọng nguyên tắc công bằng.",
+      "C": "Trách nhiệm hình sự gắn chặt với cá nhân người phạm tội, không chấp nhận hình thức đi tù thay.",
+      "D": "Nguyên tắc bình đẳng trước pháp luật nghiêm cấm mua chuộc hay dùng tiền né tránh công lý."
+    }
+  },
+  {
+    "prompt": "Chủ thể thực hiện hành vi \"phát tán thông tin sai sự thật xúc phạm uy tín cá nhân trên mạng xã hội\" có thể đối mặt với những loại trách nhiệm pháp lý nào tùy mức độ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Trách nhiệm hành chính, trách nhiệm dân sự bồi thường thiệt hại uy tín và thậm chí trách nhiệm hình sự nếu cấu thành tội vu khống hoặc làm nhục người khác."
+      },
+      {
+        "key": "B",
+        "text": "Hoàn toàn không chịu bất kỳ trách nhiệm nào vì mạng xã hội là thế giới ảo."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ bị nhắc nhở bởi người điều hành trang cá nhân mà pháp luật không được can thiệp."
+      },
+      {
+        "key": "D",
+        "text": "Mặc định bị áp dụng ngay hình phạt tử hình dù mới bình luận một câu."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Không gian mạng vẫn nằm trong phạm vi điều chỉnh của pháp luật; tùy hậu quả và mức độ nghiêm trọng, người vi phạm phải chịu chế tài từ hành chính, dân sự tới hình sự.",
+    "optionExplanations": {
+      "B": "Quy định pháp luật về an ninh mạng, dân sự và hình sự đều áp dụng đầy đủ cho hành vi trên môi trường số.",
+      "C": "Cơ quan nhà nước có thẩm quyền xử lý nghiêm các hành vi bôi nhọ xâm phạm nhân phẩm trên mạng.",
+      "D": "Hình phạt tử hình chỉ dành cho một số tội đặc biệt nghiêm trọng chứ không áp dụng cho vi phạm thông thường."
+    }
+  },
+  {
+    "prompt": "Phân tích câu nói: \"Lỗi càng nặng thì chế tài bồi thường dân sự càng cao.\" Câu nói này có chính xác hoàn toàn về mặt bản chất dân sự không?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Không chính xác hoàn toàn, vì bồi thường thiệt hại dân sự trước hết căn cứ vào mức độ THIỆT HẠI THỰC TẾ đã xảy ra để khôi phục lại tình trạng cho bên bị hại."
+      },
+      {
+        "key": "B",
+        "text": "Hoàn toàn chính xác vì dân sự luôn phạt tiền gấp mười lần giá trị thiệt hại để trừng trị."
+      },
+      {
+        "key": "C",
+        "text": "Sai vì người gây thiệt hại do vô ý không bao giờ phải bồi thường bất kỳ đồng nào."
+      },
+      {
+        "key": "D",
+        "text": "Sai vì pháp luật dân sự chỉ cho phép bồi thường bằng lời xin lỗi chứ không bằng tiền."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Khác với hình phạt hình sự vốn nặng tính trừng trị theo lỗi, bồi thường dân sự chủ yếu mang tính bù đắp tương xứng thiệt hại thực tế (kể cả lỗi vô ý vẫn phải bồi thường toàn bộ trừ trường hợp luật định giảm mức).",
+    "optionExplanations": {
+      "B": "Mục tiêu chính của bồi thường dân sự là khắc phục thiệt hại chứ không phải trừng phạt gấp mười lần.",
+      "C": "Theo nguyên tắc dân sự, gây thiệt hại do lỗi vô ý vẫn phát sinh nghĩa vụ bồi thường.",
+      "D": "Bồi thường dân sự gồm cả chi phí vật chất bằng tiền lẫn tổn thất tinh thần hợp lý trong nhiều trường hợp."
+    }
+  },
+  {
+    "prompt": "Khi cơ quan nhà nước đánh giá \"dấu hiệu trái pháp luật\" của một hành vi, hành vi \"không làm\" điều mà pháp luật bắt buộc phải làm có được coi là hành vi trái pháp luật không?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Có, đó là hành vi trái pháp luật dưới dạng không hành động (ví dụ bỏ mặc không cứu người đang nguy hiểm đến tính mạng dù có điều kiện cứu giúp)."
+      },
+      {
+        "key": "B",
+        "text": "Không, chỉ hành vi dùng chân tay tác động trực tiếp mới bị coi là vi phạm."
+      },
+      {
+        "key": "C",
+        "text": "Không, vì sự im lặng hoặc đứng nhìn luôn luôn được pháp luật bảo vệ."
+      },
+      {
+        "key": "D",
+        "text": "Chỉ bị coi là trái pháp luật nếu người đó lên tiếng tự thú trên báo."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Hành vi pháp lý (bao gồm cả vi phạm pháp luật) tồn tại dưới hai dạng song song: hành động tích cực làm điều luật cấm và không hành động trước nghĩa vụ luật bắt buộc.",
+    "optionExplanations": {
+      "B": "Nhiều tội phạm và vi phạm hành chính nghiêm trọng xuất phát từ việc trốn tránh không thực hiện nghĩa vụ.",
+      "C": "Pháp luật không dung túng sự thờ ơ bỏ mặc khi có nghĩa vụ và điều kiện bảo vệ tính mạng người khác.",
+      "D": "Tính trái pháp luật dựa trên quy định khách quan chứ không phụ thuộc việc có tự thú trên báo hay không."
+    }
+  },
+  {
+    "prompt": "Một người đã chấp hành xong toàn bộ quyết định xử phạt vi phạm hành chính hoặc bản án hình sự thì việc \"giáo dục và phòng ngừa\" trong trách nhiệm pháp lý thể hiện điều gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Không chỉ trừng phạt quá khứ mà còn hướng tới cải tạo người vi phạm trở lại đời sống lương thiện và cảnh báo chung cho toàn xã hội tránh lặp lại."
+      },
+      {
+        "key": "B",
+        "text": "Tước bỏ vĩnh viễn mọi cơ hội làm việc và học tập chính đáng của người đó suốt phần đời còn lại."
+      },
+      {
+        "key": "C",
+        "text": "Cho phép mọi công dân khác tự do hành hung người đã từng phạm lỗi."
+      },
+      {
+        "key": "D",
+        "text": "Khẳng định pháp luật không còn tác dụng gì sau khi phiên tòa kết thúc."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Mục đích nhân đạo và phòng ngừa chung là chuẩn mực hiện đại của trách nhiệm pháp lý: hết thời hạn theo luật định, người vi phạm được xóa án tích và tái hòa nhập cộng đồng bình đẳng.",
+    "optionExplanations": {
+      "B": "Pháp luật khuyến khích tái hòa nhập cộng đồng chứ không kỳ thị loại bỏ vĩnh viễn.",
+      "C": "Hành hung người đã chấp hành xong án vẫn là hành vi vi phạm pháp luật bị xử lý bình thường.",
+      "D": "Hiệu ứng răn đe và giáo dục tiếp tục phát huy lâu dài trong xã hội sau mỗi phán quyết nghiêm minh."
+    }
+  }
+]

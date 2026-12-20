@@ -1,0 +1,282 @@
+[
+  {
+    "prompt": "Một đầu dò siêu âm phát xung và nhận echo phản xạ từ mô gan sau thời gian $t = 100\\,\\mu\\text{s}$. Biết vận tốc siêu âm trong mô mềm là $v = 1\\,540\\text{ m/s}$, độ sâu mặt phản xạ là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$7{,}7\\text{ cm}$."
+      },
+      {
+        "key": "B",
+        "text": "$15{,}4\\text{ cm}$."
+      },
+      {
+        "key": "C",
+        "text": "$3{,}85\\text{ cm}$."
+      },
+      {
+        "key": "D",
+        "text": "$77\\text{ cm}$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Sóng đi và về tổng cộng $2d = v \\cdot t$, nên độ sâu $d = \\frac{1\\,540 \\times 100\\times 10^{-6}}{2} = 0{,}077\\text{ m} = 7{,}7\\text{ cm}$.",
+    "optionExplanations": {
+      "B": "$15{,}4\\text{ cm}$ là tổng quãng đường cả đi lẫn về, quên chia đôi để tìm độ sâu mô.",
+      "C": "$3{,}85\\text{ cm}$ bị chia nhầm cho $4$ thay vì chia đôi.",
+      "D": "$77\\text{ cm}$ là do đổi sai một bậc $10$ từ mét sang xentimét hoặc $\\mu\\text{s}$."
+    }
+  },
+  {
+    "prompt": "So với một âm có mức cường độ $50\\text{ dB}$, một âm khác có mức cường độ $80\\text{ dB}$ có cường độ âm $I$ (W/m²) lớn hơn bao nhiêu lần?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$1\\,000$ lần ($10^3$)."
+      },
+      {
+        "key": "B",
+        "text": "$30$ lần."
+      },
+      {
+        "key": "C",
+        "text": "$1{,}6$ lần."
+      },
+      {
+        "key": "D",
+        "text": "$100$ lần."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Hiệu mức âm $\\Delta L = 80 - 50 = 30\\text{ dB}$. Vì $\\Delta L = 10\\log_{10}(I_2/I_1) = 30 \\Rightarrow \\log_{10}(I_2/I_1) = 3 \\Rightarrow I_2/I_1 = 10^3 = 1\\,000$ lần.",
+    "optionExplanations": {
+      "B": "$30$ lần nhầm lấy hiệu dB trực tiếp làm tỉ số cường độ, bỏ qua tính chất logarit.",
+      "C": "$1{,}6$ lần là phép chia sai $80/50$.",
+      "D": "$100$ lần chỉ ứng với mức chênh $\\Delta L = 20\\text{ dB}$, không phải $30\\text{ dB}$."
+    }
+  },
+  {
+    "prompt": "Nếu khoảng cách tới một nguồn âm điểm đẳng hướng trong không gian tự do tăng lên gấp $2$ lần, cường độ âm giảm đi $4$ lần ($I \\propto 1/r^2$). Mức cường độ âm $L$ sẽ giảm đi xấp xỉ:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$6\\text{ dB}$."
+      },
+      {
+        "key": "B",
+        "text": "$2\\text{ dB}$."
+      },
+      {
+        "key": "C",
+        "text": "$4\\text{ dB}$."
+      },
+      {
+        "key": "D",
+        "text": "$12\\text{ dB}$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Khi cường độ giảm $4$ lần, $\\Delta L = 10\\log_{10}(1/4) = -20\\log_{10}(2) \\approx -20 \\times 0{,}301 \\approx -6\\text{ dB}$. Quy tắc nhanh: nhân đôi khoảng cách giảm khoảng $6\\text{ dB}$.",
+    "optionExplanations": {
+      "B": "$2\\text{ dB}$ không khớp công thức logarit $10\\log 4 \\approx 6\\text{ dB}$.",
+      "C": "$4\\text{ dB}$ nhầm trực tiếp tỉ số cường độ $4$ thành số decibel giảm.",
+      "D": "$12\\text{ dB}$ ứng với việc tăng khoảng cách lên gấp $4$ lần (cường độ giảm $16$ lần)."
+    }
+  },
+  {
+    "prompt": "Khi sóng siêu âm đi vuông góc qua ranh giới giữa hai mô có âm trở $Z_1 = 1{,}5\\times 10^6\\text{ Rayl}$ và $Z_2 = 1{,}5\\times 10^6\\text{ Rayl}$ (như hai lớp mô mềm đồng âm trở), tỉ lệ năng lượng bị phản xạ là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$0\\%$ (toàn bộ sóng truyền qua vì $Z_2 - Z_1 = 0$)."
+      },
+      {
+        "key": "B",
+        "text": "$100\\%$ (sóng dội lại hoàn toàn)."
+      },
+      {
+        "key": "C",
+        "text": "$50\\%$ (phản xạ và truyền qua bằng nhau)."
+      },
+      {
+        "key": "D",
+        "text": "$25\\%$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Hệ số phản xạ cường độ $R = \\left(\\frac{Z_2 - Z_1}{Z_2 + Z_1}\\right)^2$. Khi $Z_1 = Z_2$ thì tử số bằng $0$ nên $R = 0$; đây là lý do một khối u đồng âm trở với mô gan bình thường rất khó phân biệt trên siêu âm B-mode.",
+    "optionExplanations": {
+      "B": "Phản xạ $100\\%$ chỉ xảy ra khi chênh lệch âm trở rất lớn (như ranh giới khí–mô mềm).",
+      "C": "Hệ số $50\\%$ đòi hỏi tỉ số $Z_2/Z_1 \\approx 5{,}8$, không xảy ra khi hai mô bằng âm trở.",
+      "D": "Hai mô bằng âm trở không tạo mặt phân cách phản xạ nên không thể phản xạ $25\\%$."
+    }
+  },
+  {
+    "prompt": "Một kỹ thuật viên đo Doppler mạch cảnh phát hiện tia siêu âm chiếu gần như vuông góc với dòng máu ($\\theta \\approx 90^\\circ$). Tín hiệu độ dịch tần $\\Delta f$ thu được sẽ:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tiến về $0$, gây sai số lớn hoặc mất tín hiệu vận tốc dòng chảy."
+      },
+      {
+        "key": "B",
+        "text": "Đạt giá trị cực đại vì $\\sin 90^\\circ = 1$."
+      },
+      {
+        "key": "C",
+        "text": "Tăng gấp đôi so với chiếu song song ($\\theta = 0^\\circ$)."
+      },
+      {
+        "key": "D",
+        "text": "Đổi sang tần số âm thanh nghe được bằng tai không cần máy."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Công thức Doppler dùng $\\cos\\theta$ ($\\Delta f = \\frac{2f_0 v\\cos\\theta}{c}$), chứ không phải $\\sin\\theta$. Tại $\\theta = 90^\\circ$, $\\cos 90^\\circ = 0$ nên không ghi nhận được thành phần vận tốc dòng máu dọc mạch.",
+    "optionExplanations": {
+      "B": "Lỗi kinh điển là nhầm hàm $\\cos\\theta$ thành $\\sin\\theta$; ở góc $90^\\circ$ thì $\\cos\\theta = 0$.",
+      "C": "Độ dịch tần cực đại thu được khi đầu dò hướng song song dòng máu ($\\theta = 0^\\circ$), không phải $90^\\circ$.",
+      "D": "Máy Doppler chỉ xử lý độ dịch tần khi có thành phần vận tốc dọc trục tia siêu âm."
+    }
+  },
+  {
+    "prompt": "Giới hạn độ phân giải dọc (dọc theo tia siêu âm) phụ thuộc trực tiếp vào độ dài xung siêu âm (bằng một nửa độ dài xung). Cách nào giúp cải thiện độ phân giải dọc?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tăng tần số đầu dò siêu âm để giảm bước sóng và rút ngắn độ dài xung."
+      },
+      {
+        "key": "B",
+        "text": "Giảm tần số đầu dò xuống thấp nhất có thể."
+      },
+      {
+        "key": "C",
+        "text": "Tăng gấp đôi thời gian phát xung để xung thật dài."
+      },
+      {
+        "key": "D",
+        "text": "Tăng độ dày lớp gel tiếp xúc lên $10\\text{ cm}$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Độ phân giải dọc bằng khoảng nửa độ dài không gian của xung ($SPL/2 = n\\lambda/2$). Tần số cao làm bước sóng $\\lambda = v/f$ ngắn lại, giúp tách biệt hai mặt phản xạ nằm sát nhau dọc theo trục chùm tia.",
+    "optionExplanations": {
+      "B": "Giảm tần số làm bước sóng dài ra, khiến độ phân giải dọc kém đi (dù xuyên sâu hơn).",
+      "C": "Xung dài làm hai echo gần nhau bị chồng lấp thành một tín hiệu duy nhất.",
+      "D": "Lớp gel quá dày chỉ làm tăng hấp thụ và nhiễu suy giảm mà không thu ngắn bước sóng."
+    }
+  },
+  {
+    "prompt": "Khi sóng siêu âm truyền từ mô mềm ($v_1 = 1\\,540\\text{ m/s}$) sang xương ($v_2 = 3\\,080\\text{ m/s}$) ở tần số không đổi $f = 2\\text{ MHz}$, bước sóng $\\lambda$ của sóng sẽ:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tăng gấp đôi vì $\\lambda = v/f$ và tần số không đổi khi qua ranh giới hai môi trường."
+      },
+      {
+        "key": "B",
+        "text": "Giảm còn một nửa."
+      },
+      {
+        "key": "C",
+        "text": "Không đổi vì phụ thuộc duy nhất vào đầu dò."
+      },
+      {
+        "key": "D",
+        "text": "Tăng gấp bốn."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Khi sóng truyền qua hai môi trường, tần số $f$ được bảo toàn theo nguồn phát; tốc độ tăng gấp đôi từ $1\\,540$ lên $3\\,080\\text{ m/s}$ làm bước sóng $\\lambda = v/f$ tăng gấp đôi.",
+    "optionExplanations": {
+      "B": "Giảm còn một nửa xảy ra khi sóng đi vào môi trường truyền chậm hơn chứ không phải xương.",
+      "C": "Tần số không đổi nhưng tốc độ đổi làm bước sóng bắt buộc phải thay đổi.",
+      "D": "Bước sóng tỉ lệ bậc nhất với tốc độ chứ không phải bình phương."
+    }
+  },
+  {
+    "prompt": "Nhờ đặc điểm âm trở rất lớn của xương ($Z \\approx 7{,}8\\times 10^6\\text{ Rayl}$) và sự hấp thụ cao, phía sau một viên sỏi mật hoặc xương dày trên ảnh siêu âm B-mode thường xuất hiện hiện tượng giả ảnh nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bóng lưng (acoustic shadowing) — vùng tối màu đen phía sau vật cản do hầu hết sóng bị phản xạ và hấp thụ."
+      },
+      {
+        "key": "B",
+        "text": "Tăng âm phía sau (acoustic enhancement) — vùng sáng rực phía sau xương."
+      },
+      {
+        "key": "C",
+        "text": "Ảnh gương hoàn toàn giống mô phổi chứa khí."
+      },
+      {
+        "key": "D",
+        "text": "Hình ảnh màu đỏ rực không liên quan Doppler."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Sỏi hoặc xương phản xạ và hấp thụ gần hết năng lượng sóng tới, khiến rất ít siêu âm truyền tới mô phía sau; máy hiển thị vùng thiếu echo đó thành dải tối gọi là bóng cản âm (bóng lưng) giúp chẩn đoán sỏi.",
+    "optionExplanations": {
+      "B": "Tăng âm phía sau đặc trưng cho các cấu trúc chứa dịch trong suốt (như nang, bàng quang) hấp thụ âm rất ít.",
+      "C": "Ảnh gương thường thấy gần cơ hoành do mặt cong phản xạ mạnh, không đặc trưng cho bóng sau sỏi.",
+      "D": "Chế độ B-mode là thang xám cường độ echo, không tạo màu đỏ."
+    }
+  },
+  {
+    "prompt": "Ứng dụng siêu âm năng lượng cao hội tụ (HIFU) trong điều trị u xơ hoặc tiêu hủy khối u khu trú khai thác chủ yếu cơ chế vật lý nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tập trung nhiều chùm siêu âm vào một tiêu điểm nhỏ làm nhiệt độ tại ổ u tăng nhanh trên $60^\\circ\\text{C}$ gây hoại tử đông, trong khi mô xung quanh ít nóng."
+      },
+      {
+        "key": "B",
+        "text": "Ion hóa trực tiếp nhân nguyên tử như tia gamma."
+      },
+      {
+        "key": "C",
+        "text": "Làm lạnh mô u xuống dưới $-196^\\circ\\text{C}$."
+      },
+      {
+        "key": "D",
+        "text": "Chuyển đổi tế bào u thành khí oxy tinh khiết."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Giống kính lúp hội tụ ánh sáng mặt trời, đầu dò HIFU hội tụ sóng cơ năng lượng cao tại đúng thể tích vài mm³ trong khối u gây sinh nhiệt hủy mô chọn lọc không cần rạch da, hoàn toàn không dùng bức xạ ion hóa.",
+    "optionExplanations": {
+      "B": "Siêu âm là sóng cơ năng lượng thấp cỡ micro-eV, không có khả năng ion hóa nguyên tử hay bẻ gãy DNA kiểu tia gamma.",
+      "C": "Kỹ thuật làm lạnh hủy mô là áp lạnh (cryoablation), hoàn toàn ngược với tác dụng sinh nhiệt của HIFU.",
+      "D": "Hoại tử đông do nhiệt làm biến tính protein khối u chứ không khí hóa tế bào thành oxy."
+    }
+  },
+  {
+    "prompt": "Hệ số hấp thụ siêu âm trong mô mềm tỉ lệ gần đúng với tần số $f$ ($\\mu \\approx 0{,}5\\text{ dB/(cm}\\cdot\\text{MHz)}$). Suy giảm cường độ khi đi qua $10\\text{ cm}$ mô (khứ hồi $20\\text{ cm}$) ở tần số $5\\text{ MHz}$ xấp xỉ:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$50\\text{ dB}$ ($0{,}5 \\times 5 \\times 20$)."
+      },
+      {
+        "key": "B",
+        "text": "$5\\text{ dB}$."
+      },
+      {
+        "key": "C",
+        "text": "$25\\text{ dB}$."
+      },
+      {
+        "key": "D",
+        "text": "$100\\text{ dB}$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Tổng quãng đường đi và về là $2 \\times 10 = 20\\text{ cm}$. Mức suy giảm bằng $0{,}5\\text{ dB/(cm}\\cdot\\text{MHz)} \\times 5\\text{ MHz} \\times 20\\text{ cm} = 50\\text{ dB}$, lý giải vì sao khảo sát bụng sâu phải dùng tần số thấp hơn.",
+    "optionExplanations": {
+      "B": "$5\\text{ dB}$ chỉ là suy giảm của $1\\text{ MHz}$ trên $10\\text{ cm}$ một chiều.",
+      "C": "$25\\text{ dB}$ chỉ tính đường đi một chiều ($10\\text{ cm}$), quên đường phản xạ trở về đầu dò.",
+      "D": "$100\\text{ dB}$ là kết quả nhân dư thừa số $2$."
+    }
+  }
+]
