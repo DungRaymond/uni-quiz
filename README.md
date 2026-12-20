@@ -1,86 +1,71 @@
-# Uni · Luyện tập Lý – Dược
+# Uni · Hệ thống luyện tập & thi thử Đại học
 
-Next.js App Router + TypeScript + React. CSS thuần, KaTeX hiển thị công thức.
-**Supabase là nguồn dữ liệu:** không bundle ngân hàng hoặc dùng fallback Markdown trong runtime.
-Trình duyệt lưu câu hỏi, đáp án và lời giải trong localStorage để tự học trực tiếp trên thiết bị.
-Tạo đề ngẫu nhiên, chọn đáp án và xem lời giải đều thực hiện ngay trên thiết bị; không cần tài khoản, secret, chấm/lưu bài trên server hay giới hạn giờ.
-Chưa có service worker: cache dữ liệu không đồng nghĩa mở được toàn bộ webapp khi offline.
+Next.js `16.4.6` (App Router) + React `19.3.1` + TypeScript `5.9`. CSS thuần, KaTeX hiển thị công thức toán/hóa nội tuyến.
+
+## 6 bộ môn hiện có (2.422 câu khả dụng)
+
+- **Khối Y – Dược:**
+  - **Lý – Dược** (`ly-duoc`): **140 câu** trắc nghiệm A–D (nguồn Supabase `id=like.ly-duoc-*`).
+  - **Lý – Dược · Nâng cao & Đánh đố** (`ly-duoc-hard`): **315 câu** (7 chương × 45 câu, JSON tĩnh).
+  - **Hóa vô cơ – Dược** (`hoa-vo-co`): **628 câu nguồn / 627 câu khả dụng** (loại trừ câu `#20`), gồm **462 câu trắc nghiệm A–D** + **165 câu tự luận điền kết quả** (số nguyên & số thập phân), chia **7 chương** (JSON tĩnh).
+  - **Module Y Dược (YDCS1 – P1)** (`modul-y-duoc`): **420 câu** (6 chương, JSON tĩnh).
+- **Khối Đại cương:**
+  - **Pháp luật đại cương** (`pldc`): **320 câu** (6 chương, nguồn Supabase `data->>subject=eq.pldc&id=like.pldc-chat-*`), kèm sơ đồ tư duy OOP tại `/pldc/mindmap`.
+  - **Pháp luật đại cương · Nâng cao & Đánh đố** (`pldc-hard`): **600 câu** (5 chương × 120 câu, JSON tĩnh).
 
 ## Chạy local
 
-Yêu cầu Node.js 22.9+ (khuyến nghị Node.js 24 LTS).
+Yêu cầu Node.js `22.9+` (khuyến nghị Node.js `24 LTS`) và Python 3 (nếu cần chạy script kiểm tra/import Hóa vô cơ).
 
 ```powershell
 Set-Location 'F:\uni\webapp'
 npm.cmd ci
-# Điền .env.local theo .env.example, chạy migration và sync bên dưới trước.
+# Điền .env.local theo .env.example trước khi kiểm tra Supabase.
 npm.cmd run check:supabase
 npm.cmd run dev
 ```
 
-Mở http://localhost:3000. Nguồn gốc: `F:\uni\lý-dược\ngan_hang_cau_hoi_ly_duoc.md`.
-71 câu được import và active. Theo yêu cầu, câu 23 và 62 cũng được dùng; nội dung/đáp án không thay đổi.
-`supabase/migrations/003_activate_questions.sql` chỉ bật active cho hai câu này, không sửa trường khác.
-Đáp án câu 55 được giữ theo đánh dấu giáo trình trong Markdown, không tự hiệu chỉnh chuyên môn.
-Ảnh gốc là ảnh chụp đề, không đưa lên client vì có thể lộ lựa chọn; nội dung và công thức đã được chép đầy đủ.
+Mở `http://localhost:3000` (và `http://localhost:3000/pldc/mindmap` cho sơ đồ tư duy Pháp luật đại cương).
 
-## Luồng luyện tập
+## Tính năng học & thi thử
 
-- Mỗi lượt lấy 40 câu khác nhau từ cache bằng Fisher–Yates và Web Crypto, không gọi Supabase khi tạo đề.
-- Các lượt độc lập; có thể gặp lại câu đã làm.
-- Chuyển câu và đổi đáp án tùy ý; đáp án đúng và lời giải hiện ngay sau khi chọn.
-- Không giới hạn thời gian, không có bước nộp bài hoặc chấm/lưu kết quả tập trung.
-- Tạo đề mới không giới hạn; các lượt có thể gặp lại câu đã làm.
-- Cache câu hỏi gồm cả đáp án/lời giải, chỉ lưu trên thiết bị cá nhân; xóa dữ liệu trình duyệt sẽ xóa cache.
+- **Rút đề thông minh theo tiến độ (`localStorage`):** Mỗi lượt rút tối đa **40 câu** chưa làm trong ngân hàng đã chọn (`sampleUnseenQuestions`), tách riêng theo môn, theo chương và theo dạng câu (ở môn Hóa vô cơ: *Tất cả / Trắc nghiệm A–D / Tự luận điền kết quả*).
+- **Tự luận điền kết quả (`hoa-vo-co`):** Hỗ trợ nhập số nguyên và số thập phân với dấu `,` hoặc `.` (ví dụ `4,76` hoặc `4.76`), hiển thị đơn vị và đối chiếu theo dung sai chuẩn xác.
+- **Chế độ luyện tập tức thì:** Chấm và hiện giải thích đúng + giải thích lý do sai cho từng phương án ngay sau khi chọn/nhập.
+- **Chế độ thi thử:** Đếm ngược **20 phút** hoặc **30 phút**, chấm điểm tự động thang 10 và xem lại chi tiết bài làm.
+- **Cache thiết bị:** `GET /api/quiz/bank?subject=<id>` trả dữ liệu kèm `ETag` (`Cache-Control: no-store`). Khi ngoại tuyến hoặc lỗi mạng, app giữ nguyên cache đã tải trước đó.
 
-## Kiểm tra và sinh dữ liệu
+## Kiểm tra và build dữ liệu
 
 ```powershell
-npm.cmd run check:questions
+npm.cmd run typecheck
 npm.cmd test
 npm.cmd run build
-npm.cmd run typecheck
 npm.cmd run test:smoke
 ```
 
-`npm run import:questions` chỉ sinh `supabase/seed.sql` để migration thủ công, không sinh JSON runtime.
-Script báo lỗi nếu thiếu nội dung, giải thích, đáp án, lựa chọn hoặc trùng ID.
-`npm run sync:supabase` đọc Markdown và upsert toàn bộ qua RPC trong một transaction, sau đó đối chiếu từng trường.
-Seed và RPC không nhân đôi hoặc xóa câu ngoài nguồn. Không đánh số lại câu đã import.
-Build không đọc Markdown và không cần source ngoài `webapp`. Test parser và sync vẫn cần thư mục `lý-dược`.
-Smoke test dùng mock HTTP trong process test riêng, không đưa mock hoặc ngân hàng vào app production.
+Kiểm tra / tái tạo từng ngân hàng câu hỏi:
+
+```powershell
+npm.cmd run check:questions       # Lý – Dược (140 câu -> supabase/seed.sql)
+npm.cmd run check:ly-duoc-hard    # Lý – Dược nâng cao (315 câu)
+npm.cmd run check:modul-y-duoc    # Module Y Dược (420 câu)
+npm.cmd run check:pldc-hard       # PLDC nâng cao (600 câu)
+python scripts/import-hoa-vo-co.py --check   # Hóa vô cơ (627/628 câu khả dụng)
+```
+
+Bộ test hiện có **41 unit test** (`tests/*.test.mjs`) và **production smoke test** (`tests/smoke.mjs`, chạy với mock Supabase riêng `tests/supabase-mock.mjs` và kiểm tra toàn bộ công thức KaTeX lẫn rò rỉ client bundle).
 
 ## Supabase
 
-1. Chạy `F:\uni\webapp\supabase\migrations\001_quiz_schema.sql` trong Supabase SQL Editor.
-2. Chạy `F:\uni\webapp\supabase\migrations\002_import_question_bank.sql` để tạo RPC import chỉ dành cho service role.
-3. Điền `.env.local`: `NEXT_PUBLIC_SUPABASE_URL` (hoặc `SUPABASE_URL`), `SUPABASE_SERVICE_ROLE_KEY`.
-4. Chạy `npm run sync:supabase`, rồi `npm run check:supabase` để đối chiếu dữ liệu và chặn truy cập ẩn danh.
-5. Khởi động lại Next.js. Không có ngân hàng giả; dữ liệu thiết bị là cache từ Supabase.
-
-Migration tạo bảng/RPC cần Supabase SQL Editor hoặc Management API; service role REST key không có quyền chạy DDL.
-Có thể chạy `supabase/seed.sql` thay cho RPC nếu muốn import thủ công. Không cần Uploadcare cho app này.
-
-Bảng `questions` lưu nội dung và lựa chọn; `question_answer_keys` lưu đáp án và lời giải.
-Bảng `quiz_attempts` lưu snapshot câu hỏi, đáp án đã chọn, kết quả và thời gian nộp.
-RLS bật; `anon` và `authenticated` không có quyền truy cập bảng trực tiếp.
-Chỉ Next.js server dùng service role qua REST API. Không cần dependency Supabase SDK.
-Không đặt khóa bí mật trong biến `NEXT_PUBLIC_*`, mã client hoặc Git.
-Khi tải ngầm lỗi, app giữ cache đã tải trước. Nếu chưa có cache thì báo lỗi. Không thông báo nộp thành công nếu lưu thất bại.
-Kiểm tra hiện tại: REST kết nối được, ba bảng có sẵn nhưng rỗng; RPC import chưa có. Chưa hoàn tất migration/sync thật.
+- Migration nằm tại `supabase/migrations/` (`001_quiz_schema.sql`..`004_pldc_chapters_and_archive.sql`).
+- Hai bảng `public.questions` và `public.question_answer_keys` bật RLS, chặn hoàn toàn `anon` và `authenticated`; chỉ Next.js server dùng `SUPABASE_SERVICE_ROLE_KEY`.
+- `npm.cmd run sync:supabase` upsert bộ `ly-duoc` (140 câu) qua RPC `import_question_bank` và đối chiếu từng trường.
+- `supabase/seed-pldc-chat.sql` chứa seed SQL cho 320 câu `pldc-chat`.
+- Trạng thái live hiện tại (`rjlcdoysrroxgyzqufno.supabase.co`): đã đồng bộ đủ **460 câu** (`140 ly-duoc` + `320 pldc-chat`), xác minh qua `npm.cmd run check:supabase`.
 
 ## Deploy Vercel
 
-1. Đưa toàn bộ `F:\uni` vào Git repository; không commit `.env.local` hoặc `node_modules`.
-2. Import repo trên Vercel, Framework Preset: Next.js, Root Directory: `webapp`.
-3. Không cần bật **Include source files outside of the Root Directory in the Build Step**; runtime chỉ đọc Supabase.
-4. Build Command: `npm run build`; Install Command: `npm ci`; Node.js: 24.x.
-5. Thêm `NEXT_PUBLIC_SUPABASE_URL` và `SUPABASE_SERVICE_ROLE_KEY` vào Environment Variables.
-6. Deploy. Không cần `vercel.json` hoặc static export; API routes cần Node.js runtime.
-
-Chỉ deploy khi đã migrate/import ngân hàng và xác minh quyền truy cập. `.env.local` không tự được gửi lên Vercel.
-Font Google có fallback hệ thống nếu mạng chặn. KaTeX và font toán được bundle trong app.
-
-## API nội bộ
-
-- `GET /api/quiz/bank`: trả danh sách câu hỏi và đáp án/lời giải tách riêng cho ứng dụng tự học; response luôn mới và không cache ở CDN.
+- Repository Git: `https://github.com/DungRaymond/uni-quiz.git` (root repo là `webapp`).
+- Framework Preset: **Next.js**, Install Command: `npm ci`, Build Command: `npm run build`, Node.js: `24.x`.
+- Cấu hình Environment Variables trên Vercel: `NEXT_PUBLIC_SUPABASE_URL` (hoặc `SUPABASE_URL`) và `SUPABASE_SERVICE_ROLE_KEY`. Không commit `.env.local` hoặc `node_modules`.
