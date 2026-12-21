@@ -30,14 +30,6 @@ interface ViewBoxState {
 
 const FULL_VIEWBOX: ViewBoxState = { x: 0, y: 0, w: CANVAS.width, h: CANVAS.height };
 
-const MINDMAP_TO_PLDC_CHAPTER: Record<string, string> = {
-  'nha-nuoc': 'chuong-1',
-  'phap-luat': 'chuong-2',
-  'quy-pham-van-ban': 'chuong-3',
-  'quan-he-phap-luat': 'chuong-4',
-  'vi-pham-trach-nhiem': 'chuong-5',
-};
-
 const EDGE_KIND_LABELS: Record<MindmapEdgeKind, string> = {
   composition: 'Hợp thành (◆)',
   aggregation: 'Tập hợp (◇)',
@@ -64,6 +56,7 @@ const CORE_LOOP_IDS = [
   'PhapLuat',
   'QuyPhamPhapLuat',
   'QuanHePhapLuat',
+  'HeThongNganhLuat',
   'ViPhamPhapLuat',
   'TrachNhiemPhapLy',
 ];
@@ -527,7 +520,7 @@ export default function PldcMindmapClient() {
             <p className="muted mindmap-subtitle">
               Mỗi chương là một miền bao đóng (<code>Công khai</code> giao diện ngoài biên,{' '}
               <code>Nội bộ</code> chi tiết đóng gói bên trong), kết nối thành vòng nhân quả
-              khép kín 5 miền theo đúng ngân hàng Phenikaa.
+              khép kín 6 miền đầy đủ Chương 1 đến Chương 6.
             </p>
           </div>
           <div className="closure-summary-card">
@@ -571,7 +564,7 @@ export default function PldcMindmapClient() {
                 setViewBox(FULL_VIEWBOX);
               }}
             >
-              Vòng khép kín cốt lõi (6)
+              Vòng khép kín cốt lõi ({CORE_LOOP_IDS.length})
             </button>
             <button
               type="button"
@@ -757,7 +750,7 @@ export default function PldcMindmapClient() {
               className="mindmap-svg"
               viewBox={`${viewBox.x} ${viewBox.y} ${viewBox.w} ${viewBox.h}`}
               role="img"
-              aria-label="Sơ đồ tư duy hướng đối tượng môn Pháp luật đại cương gồm 5 miền bao đóng và 21 lớp khái niệm"
+              aria-label={`Sơ đồ tư duy hướng đối tượng môn Pháp luật đại cương gồm ${closureReport.stats.moduleCount} miền bao đóng và ${closureReport.stats.nodeCount} lớp khái niệm`}
               onPointerDown={handlePointerDown}
               onPointerMove={handlePointerMove}
               onPointerUp={handlePointerUp}
@@ -934,7 +927,7 @@ export default function PldcMindmapClient() {
                 );
               })}
 
-              {/* LAYER 3: 21 OOP CLASS CARDS */}
+              {/* LAYER 3: OOP CLASS CARDS */}
               {MINDMAP_NODES.map((node) => {
                 const mod = moduleMap.get(node.moduleId);
                 const color = mod?.color ?? '#174b37';
@@ -1334,7 +1327,7 @@ export default function PldcMindmapClient() {
                   <div className="inspector-footer">
                     <Link
                       className="button primary full"
-                      href={`/?subject=pldc&chapter=${MINDMAP_TO_PLDC_CHAPTER[selectedModule.quizChapterId] ?? 'all'}`}
+                      href={`/?subject=pldc&chapter=${selectedModule.quizChapterId}`}
                     >
                       Luyện trắc nghiệm chương này →
                     </Link>
@@ -1343,7 +1336,7 @@ export default function PldcMindmapClient() {
               </>
             ) : (
               <div className="inspector-head">
-                <h2>Vòng nhân quả khép kín 5 miền</h2>
+                <h2>Vòng nhân quả khép kín 6 miền</h2>
                 <p className="inspector-summary">
                   Chọn một lớp trên sơ đồ để xem thuộc tính, phương thức, quy tắc bất biến và các liên kết đóng kín của lớp đó.
                 </p>

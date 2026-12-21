@@ -9,21 +9,23 @@ import {
   getNodeClosure,
   validateMindmapClosure,
 } from '../lib/pldc-mindmap.mjs';
-import { PLDC_HARD_CHAPTERS } from '../lib/subjects.mjs';
+import { PLDC_CHAPTERS } from '../lib/subjects.mjs';
 
 test('PLDC OOP mind map satisfies strict structural, geometric, and encapsulation closure', () => {
   const report = validateMindmapClosure();
   assert.equal(report.ok, true, `Closure errors: ${report.errors.join('; ')}`);
   assert.deepEqual(report.errors, []);
-  assert.equal(report.stats.moduleCount, 5);
-  assert.equal(report.stats.nodeCount, 21);
+  assert.equal(report.stats.moduleCount, 6);
+  assert.equal(report.stats.nodeCount, 27);
+  assert.equal(report.stats.edgeCount, 35);
   assert.equal(report.stats.boundaryLeaks, 0);
-  assert.equal(report.stats.coreLoopModules, 5);
+  assert.equal(report.stats.coreLoopModules, 6);
 
-  const chapterIds = new Set(PLDC_HARD_CHAPTERS.map((c) => c.id));
+  const chapterIds = new Set(PLDC_CHAPTERS.map((c) => c.id));
   for (const mod of MINDMAP_MODULES) {
     assert.ok(chapterIds.has(mod.quizChapterId), `Invalid quizChapterId on ${mod.id}`);
   }
+  assert.equal(new Set(MINDMAP_MODULES.map((m) => m.quizChapterId)).size, PLDC_CHAPTERS.length);
 });
 
 test('getNodeClosure returns incoming, outgoing, and internal peers for inspected classes', () => {
@@ -37,6 +39,15 @@ test('getNodeClosure returns incoming, outgoing, and internal peers for inspecte
   const viPham = getNodeClosure('ViPhamPhapLuat');
   assert.ok(viPham);
   assert.ok(viPham.outgoing.some((edge) => edge.to === 'TrachNhiemPhapLy'));
+
+  const nganhLuat = getNodeClosure('HeThongNganhLuat');
+  assert.ok(nganhLuat);
+  assert.equal(nganhLuat.module?.id, 'module-nganh-luat');
+  assert.ok(nganhLuat.incoming.some((edge) => edge.from === 'QuanHePhapLuat'));
+  assert.ok(nganhLuat.outgoing.some((edge) => edge.to === 'ViPhamPhapLuat'));
+  assert.ok(nganhLuat.outgoing.some((edge) => edge.to === 'TrachNhiemPhapLy'));
+  assert.equal(nganhLuat.internalPeers.length, 5);
+
   assert.equal(getNodeClosure('NonExistent'), null);
 });
 

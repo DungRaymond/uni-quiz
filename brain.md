@@ -15,7 +15,7 @@
   - **Khối Đại cương:**
     - `pldc` (**Pháp luật đại cương**): **350 câu** (6 chương: `52 / 52 / 52 / 52 / 52 / 90`, nguồn Supabase `data->>subject=eq.pldc&id=like.pldc-chat-*`, seed tại `supabase/seed-pldc-chat.sql` + `supabase/seed-pldc-chat-coverage.sql`), 100% có giải thích phương án sai và 0 từ viết tắt pháp lý.
     - `pldc-hard` (**Pháp luật đại cương · Nâng cao & Đánh đố**): **600 câu** (5 chương × 120 câu, lưu trữ tại `data/pldc-hard-bank.json`) — **đang tạm ngưng** khỏi UI và API theo kế hoạch.
-  - **Route bổ trợ:** `/pldc/mindmap` hiển thị sơ đồ tư duy SVG tương tác theo phương pháp OOP và bao đóng (5 miền, 21 lớp, 27 quan hệ, 0 từ viết tắt).
+  - **Route bổ trợ:** `/pldc/mindmap` hiển thị sơ đồ tư duy SVG tương tác theo phương pháp OOP và bao đóng (6 miền, 27 lớp, 35 quan hệ, 0 từ viết tắt).
 - **Nhật ký chi tiết từng đợt thay đổi:** Xem tại `F:\uni\webapp\work_log.md`.
 - **Checkpoint explanation `pldc` (2026-12-22):** `pldc-chat-162` đã được viết lại theo rubric `why/when/where/which` và push ở commit `5cd280f`. Audit heuristic đủ 350 câu xác định 240 ứng viên cần rà soát sâu hơn (85 câu thiếu tín hiệu nhân quả rõ ràng); chưa thực hiện bulk rewrite, sync hoặc commit mới sau checkpoint này.
 

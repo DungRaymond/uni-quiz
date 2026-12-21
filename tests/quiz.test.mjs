@@ -303,6 +303,34 @@ test('curated PLDC chat seed and coverage (350 questions) pass strict quality, e
   }
   assert.equal(sql.includes('Luật Ban hành văn bản quy phạm pháp luật năm 2015'), false);
   assert.equal(sql.includes('Luật Giao thông đường bộ 2008'), false);
+  assert.match(byId.get('pldc-chat-018').prompt, /kết án/);
+  assert.match(byId.get('pldc-chat-054').explanation, /Chủ tịch Quốc hội/);
+  assert.match(byId.get('pldc-chat-072').optionExplanations.C, /phong kiến/);
+  assert.match(byId.get('pldc-chat-078').explanation, /Thủ tướng Chính phủ/);
+  assert.equal(byId.get('pldc-chat-078').explanation.includes('Tổng Kiểm toán nhà nước'), false);
+  assert.match(byId.get('pldc-chat-080').explanation, /Chủ tịch nước/);
+  assert.equal(byId.get('pldc-chat-081').explanation.includes('Tổng Kiểm toán nhà nước'), false);
+  assert.match(byId.get('pldc-chat-084').prompt, /luật gốc hết hiệu lực/);
+  assert.match(byId.get('pldc-chat-115').optionExplanations.B, /đối ngoại/);
+  assert.match(byId.get('pldc-chat-116').optionExplanations.A, /đối nội/);
+  assert.match(byId.get('pldc-chat-126').optionExplanations.B, /21 tuổi/);
+  assert.match(byId.get('pldc-chat-141').optionExplanations.A, /cưỡng chế/);
+  assert.match(byId.get('pldc-chat-144').optionExplanations.A, /ngoại lệ/);
+  assert.match(byId.get('pldc-chat-145').explanation, /quy phạm pháp luật/);
+  assert.match(byId.get('pldc-chat-151').explanation, /cá biệt hóa/i);
+  assert.match(byId.get('pldc-chat-154').optionExplanations.A, /đồng phục/);
+  assert.match(byId.get('pldc-chat-158').optionExplanations.A, /Giả định/);
+  assert.match(byId.get('pldc-chat-160').explanation, /cá biệt/);
+  assert.match(byId.get('pldc-chat-163').optionExplanations.A, /Hội đồng nhân dân/);
+  assert.match(byId.get('pldc-chat-164').explanation, /không gian/);
+  assert.match(byId.get('pldc-chat-190').optionExplanations.A, /16 tuổi/);
+  assert.match(byId.get('pldc-chat-208').optionExplanations.B, /chủ thể/);
+  assert.match(byId.get('pldc-chat-209').optionExplanations.A, /Khách thể/);
+  assert.match(byId.get('pldc-chat-210').optionExplanations.C, /cố ý gián tiếp/);
+  assert.match(byId.get('pldc-chat-211').optionExplanations.C, /cố ý trực tiếp/);
+  assert.match(byId.get('pldc-chat-215').optionExplanations.A, /dân sự/);
+  assert.match(byId.get('pldc-chat-250').optionExplanations.A, /Điều 71/);
+  assert.match(byId.get('pldc-chat-283').optionExplanations.D, /quyển vở/);
 });
 
 test('PLDC coverage additions cover chapters 4-6 and corruption prevention with balanced keys', () => {
