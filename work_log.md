@@ -11,6 +11,7 @@
   - Regenerated `supabase/seed-pldc-chat-coverage.sql` and synced all **350 `pldc-chat` rows** to live Supabase.
 - **Full line-by-line semantic & factual audit of all 1,852 active questions across all 5 active banks (`pldc` 350, `hoa-vo-co` 627, `ly-duoc-hard` 315, `modul-y-duoc` 420, `ly-duoc` 140) completed.**
 - **Phase 1 `pldc` explanation/factual overhaul completed:** applied the prepared legal/factual corrections and explanation upgrades to `supabase/seed-pldc-chat.sql`; all 320 curated rows passed the strict validator, legacy `kind` metadata was preserved, and the combined 350-row bank was upserted and read back from live Supabase without mismatches.
+- **Follow-up PLĐC semantic/legal audit completed:** corrected the wrong key and option text at `227`, malformed khách thể question `290`, typo at `230`, eight mismatched explanations (`014, 081, 082, 088, 091, 141, 144, 154`), and narrowed `268`/`303` to legally precise formulations. Updated obsolete VBQPPL references to the 2025 law and removed the outdated 2008 road-law citation.
 
 ### Paused — Resume Checklist (No Re-Audit Needed)
 - **Phase 2 — `hoa-vo-co` (`F:\uni\hoa-vo-co-duoc-quiz.csv` -> `python scripts/import-hoa-vo-co.py`):**
@@ -62,6 +63,11 @@ Tổng quy mô đang hoạt động: **1.852 câu khả dụng** trên 5 môn (1
 - Chạy patch Phase 1 cho `supabase/seed-pldc-chat.sql`: sửa các điểm pháp lý/thực tế, loại meta-text, làm giàu giải thích nền và chuẩn hóa `optionExplanations`; **145 câu được xử lý, 320/320 câu curated vượt qua validator**.
 - Bảo toàn trường metadata `kind` của 215 câu cũ; đồng bộ và đối chiếu thành công toàn bộ **350 câu `pldc-chat`** trên Supabase.
 - Xác minh: `npm test` **42/42**, `npm run typecheck`, `npm run build`, `npm run check:supabase` đều PASS; RLS vẫn chặn truy cập ẩn danh.
+
+### 2026-12-22 — Sửa lỗi semantic và rủi ro pháp lý `pldc`
+- Audit phát hiện và sửa sai `correctKey` ở `227`, phương án hỏng ở `290`, lỗi chủ thể ở `230`, cùng các giải thích lệch nội dung tại `014, 081, 082, 088, 091, 141, 144, 154`.
+- Cập nhật các câu về Luật Ban hành văn bản quy phạm pháp luật sang Luật năm 2025; bỏ viện dẫn Luật Giao thông đường bộ 2008 và loại các số điều cũ có nguy cơ gây hiểu sai.
+- Thêm regression guardrails vào `tests/quiz.test.mjs`; kiểm tra sâu **350/350 câu**, sync Supabase và đối chiếu không phụ thuộc thứ tự key JSONB: **0 mismatch**.
 
 ### 2026-12-21 — Kiểm toán chất lượng `pldc` (350 câu) & tạm ngưng `pldc-hard`
 - **Tạm ngưng `pldc-hard` khỏi UI & API (`lib/subjects.mjs`, `lib/subjects.d.mts`, `lib/bank.ts`, `app/quiz.tsx`, `app/home.tsx`, `app/pldc/mindmap/mindmap-client.tsx`):**

@@ -293,6 +293,16 @@ test('curated PLDC chat seed and coverage (350 questions) pass strict quality, e
   assert.equal(byId.get('pldc-chat-234').correctKey, 'B');
   assert.equal(byId.get('pldc-chat-015').correctKey, 'B');
   assert.equal(byId.get('pldc-chat-021').correctKey, 'A');
+  assert.equal(byId.get('pldc-chat-227').correctKey, 'A');
+  assert.match(byId.get('pldc-chat-227').options.find((option) => option.key === 'A').text, /hình sự/);
+  assert.match(byId.get('pldc-chat-230').options.find((option) => option.key === 'A').text, /mục đích của Q/);
+  assert.equal(byId.get('pldc-chat-290').correctKey, 'B');
+  assert.match(byId.get('pldc-chat-290').options.find((option) => option.key === 'B').text, /Quyền sử dụng đất/);
+  for (const id of ['014', '081', '082', '088', '091', '141', '144', '154']) {
+    assert.ok(byId.get(`pldc-chat-${id}`).explanation.length >= 115, `Missing repaired explanation for ${id}`);
+  }
+  assert.equal(sql.includes('Luật Ban hành văn bản quy phạm pháp luật năm 2015'), false);
+  assert.equal(sql.includes('Luật Giao thông đường bộ 2008'), false);
 });
 
 test('PLDC coverage additions cover chapters 4-6 and corruption prevention with balanced keys', () => {
