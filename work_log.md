@@ -1,6 +1,6 @@
 # Work Log — Uni Quiz Webapp
 
-> Nhật ký trạng thái hiện tại và lịch sử các cột mốc chính của dự án tại `F:\uni\webapp` (cập nhật: 2026-12-21).
+> Nhật ký trạng thái hiện tại và lịch sử các cột mốc chính của dự án tại `F:\uni\webapp` (cập nhật: 2026-12-22).
 
 ## 0. Cross-Bank Accuracy Audit & Pause Checkpoint (2026-12-21)
 
@@ -10,11 +10,9 @@
   - Fixed wrong `correctKey` + swapped `optionExplanations` on `pldc-chat-162` (`B -> A`) and `pldc-chat-166` (`C -> A`), simplified prompt & fixed misaligned `optionExplanations` on `pldc-chat-234`, polished `015, 021, 023, 030, 127, 148, 178, 180, 193, 243, 307, 316`, stripped temporal caveats (`008, 012`) & meta-text, replaced strawman distractors, and overhauled `321..350` (incl. `339, 343, 344, 347`).
   - Regenerated `supabase/seed-pldc-chat-coverage.sql` and synced all **350 `pldc-chat` rows** to live Supabase.
 - **Full line-by-line semantic & factual audit of all 1,852 active questions across all 5 active banks (`pldc` 350, `hoa-vo-co` 627, `ly-duoc-hard` 315, `modul-y-duoc` 420, `ly-duoc` 140) completed.**
+- **Phase 1 `pldc` explanation/factual overhaul completed:** applied the prepared legal/factual corrections and explanation upgrades to `supabase/seed-pldc-chat.sql`; all 320 curated rows passed the strict validator, legacy `kind` metadata was preserved, and the combined 350-row bank was upserted and read back from live Supabase without mismatches.
 
 ### Paused — Resume Checklist (No Re-Audit Needed)
-- **Phase 1 — `pldc` (`supabase/seed-pldc-chat.sql`):**
-  - Ready-to-run patch script saved at `C:\Users\yvesn\.gemini\antigravity\brain\d1180ada-73ad-41ee-bc4a-32824fe0a337\scratch\patch_pldc_all.mjs` covering legal/factual fixes (`010, 047, 078, 083, 084, 087, 090, 119, 157, 163, 171, 176, 178, 194, 227, 230, 241, 243, 283, 290, 306, 311, 312, 313, 316`), meta-note cleanup (`018, 035, 058, 070, 080, 087, 088, 149`), and tautological/thin explanation upgrades.
-  - On resume: run `node C:\Users\yvesn\.gemini\antigravity\brain\d1180ada-73ad-41ee-bc4a-32824fe0a337\scratch\patch_pldc_all.mjs` then `node --env-file=.env.local C:\Users\yvesn\.gemini\antigravity\brain\d1180ada-73ad-41ee-bc4a-32824fe0a337\scratch\sync_pldc_chat.mjs`.
 - **Phase 2 — `hoa-vo-co` (`F:\uni\hoa-vo-co-duoc-quiz.csv` -> `python scripts/import-hoa-vo-co.py`):**
   - `0` wrong `correctKey`s or `form` numeric answers across all 627 active questions.
   - Fix 19 chem/math/LaTeX/typo bugs (`054, 078, 171, 181, 208, 213, 215, 221, 227, 263` replace `NH3` with `PH3`, `279, 309, 337, 361, 387, 459, 475` broken `$49{,}7\%$`, `519, 565`, typos `056, 057-059, 123, 177, 537`), replace 99 boilerplate OEs in `188..220`, fix misaligned OEs (`173, 174, 175, 179, 180, 182, 184`) and option-letter refs (`004, 008, 018, 028, 056`), enrich thin/tautological explanations (`022, 027, 056, 073, 076, 078, 086, 091, 097, 099, 100, 115, 116, 119, 139, 142, 169, 170, 171, 175, 177, 229, 508, 509, 512`) & terse OEs (`<45` chars + generic `333..400`).
@@ -60,6 +58,11 @@ Tổng quy mô đang hoạt động: **1.852 câu khả dụng** trên 5 môn (1
 
 ## 3. Nhật ký công việc gần nhất
 
+### 2026-12-22 — Hoàn tất Phase 1 nâng cấp giải thích `pldc`
+- Chạy patch Phase 1 cho `supabase/seed-pldc-chat.sql`: sửa các điểm pháp lý/thực tế, loại meta-text, làm giàu giải thích nền và chuẩn hóa `optionExplanations`; **145 câu được xử lý, 320/320 câu curated vượt qua validator**.
+- Bảo toàn trường metadata `kind` của 215 câu cũ; đồng bộ và đối chiếu thành công toàn bộ **350 câu `pldc-chat`** trên Supabase.
+- Xác minh: `npm test` **42/42**, `npm run typecheck`, `npm run build`, `npm run check:supabase` đều PASS; RLS vẫn chặn truy cập ẩn danh.
+
 ### 2026-12-21 — Kiểm toán chất lượng `pldc` (350 câu) & tạm ngưng `pldc-hard`
 - **Tạm ngưng `pldc-hard` khỏi UI & API (`lib/subjects.mjs`, `lib/subjects.d.mts`, `lib/bank.ts`, `app/quiz.tsx`, `app/home.tsx`, `app/pldc/mindmap/mindmap-client.tsx`):**
   - Gỡ `pldc-hard` khỏi `SUBJECTS` và `SubjectId`, bỏ bundle tĩnh `pldc-hard-bank.json` trên server (`GET /api/quiz/bank?subject=pldc-hard` trả HTTP `400`), chuyển liên kết `/pldc/mindmap` sang `/?subject=pldc` kèm ánh xạ 5 chương OOP về `chuong-1..chuong-5`. Dữ liệu `data/pldc-hard*` và `scripts/build-pldc-hard.mjs` được giữ nguyên để mở lại khi cần.
@@ -90,6 +93,6 @@ Tổng quy mô đang hoạt động: **1.852 câu khả dụng** trên 5 môn (1
 - `node scripts/build-modul-y-duoc.mjs --check`: **420** câu / 6 chương (PASS).
 - `node scripts/build-pldc-hard.mjs --check`: **600** câu / 5 chương (PASS).
 - `npm.cmd run typecheck`: PASS (`tsc --noEmit`).
-- `npm.cmd test`: **41/41 tests** PASS.
+- `npm.cmd test`: **42/42 tests** PASS.
 - `npm.cmd run build` & `npm.cmd run test:smoke`: PASS.
 - `npm.cmd run check:supabase`: **490/490** hàng đồng bộ (`140 ly-duoc` + `350 pldc-chat`), `anon` bị chặn trên cả 3 bảng (`questions`, `question_answer_keys`, `quiz_attempts`).
