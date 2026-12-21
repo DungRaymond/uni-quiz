@@ -13,6 +13,13 @@ Next.js `16.4.6` (App Router) + React `19.3.1` + TypeScript `5.9`. CSS thuần, 
   - **Pháp luật đại cương** (`pldc`): **350 câu** (6 chương, nguồn Supabase `data->>subject=eq.pldc&id=like.pldc-chat-*`), kèm sơ đồ tư duy OOP tại `/pldc/mindmap`.
 - **Tạm ngưng:** **Pháp luật đại cương · Nâng cao & Đánh đố** (`pldc-hard`, 600 câu) tạm gỡ khỏi giao diện và API theo kế hoạch (vẫn lưu giữ dữ liệu tại `data/pldc-hard*`).
 
+## Trạng thái rà soát giải thích `pldc`
+
+- Ngân hàng `pldc` hiện có đủ **350/350 câu** và đã đồng bộ với Supabase.
+- Câu `pldc-chat-162` đã được nâng cấp giải thích theo hướng nêu rõ **why/when/where/which**: lý do đáp án đúng, thời điểm văn bản mới có hiệu lực, phạm vi chỉ bãi bỏ Điều 8 và lý do các phương án còn lại sai.
+- Audit heuristic toàn bộ 350 câu đã xác định **240 ứng viên** cần đọc/rà soát sâu hơn; **85 câu** chưa có tín hiệu nhân quả rõ ràng theo heuristic. Đây là danh sách sàng lọc, không phải kết luận tự động rằng các câu đều sai.
+- Việc chuẩn hóa explanation hàng loạt chưa thực hiện; cần rà soát thủ công theo chủ đề, bảo toàn đáp án đúng và căn cứ pháp lý hiện hành trước khi sync tiếp.
+
 ## Chạy local
 
 Yêu cầu Node.js `22.9+` (khuyến nghị Node.js `24 LTS`) và Python 3 (nếu cần chạy script kiểm tra/import Hóa vô cơ).

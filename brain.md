@@ -17,6 +17,7 @@
     - `pldc-hard` (**Pháp luật đại cương · Nâng cao & Đánh đố**): **600 câu** (5 chương × 120 câu, lưu trữ tại `data/pldc-hard-bank.json`) — **đang tạm ngưng** khỏi UI và API theo kế hoạch.
   - **Route bổ trợ:** `/pldc/mindmap` hiển thị sơ đồ tư duy SVG tương tác theo phương pháp OOP và bao đóng (5 miền, 21 lớp, 27 quan hệ, 0 từ viết tắt).
 - **Nhật ký chi tiết từng đợt thay đổi:** Xem tại `F:\uni\webapp\work_log.md`.
+- **Checkpoint explanation `pldc` (2026-12-22):** `pldc-chat-162` đã được viết lại theo rubric `why/when/where/which` và push ở commit `5cd280f`. Audit heuristic đủ 350 câu xác định 240 ứng viên cần rà soát sâu hơn (85 câu thiếu tín hiệu nhân quả rõ ràng); chưa thực hiện bulk rewrite, sync hoặc commit mới sau checkpoint này.
 
 ## 2. Yêu cầu & Nguyên tắc
 
@@ -26,6 +27,7 @@
 | 2 | Mọi câu hỏi trắc nghiệm có giải thích đúng và `optionExplanations` cho từng phương án sai (không làm lộ đáp án đúng) | Cao | Đạt trên cả 4 bộ JSON tĩnh + `pldc` |
 | 3 | Không từ viết tắt pháp lý trong `pldc`, `pldc-hard` và `/pldc/mindmap` (`ABBR_RE` & `chatAbbrRe`) | Cao | Đang áp dụng chặt trong build & test |
 | 4 | Công thức toán/hóa chỉ dùng `$...$` nội tuyến hợp lệ với KaTeX; không dùng `$$`, thẻ HTML, backtick hay `\xrightleftharpoons` | Cao | Đang áp dụng chặt trong build & audit |
+| 5 | Explanation `pldc` phải nêu lý do đáp án đúng và bổ sung thời điểm, phạm vi/địa điểm, điều kiện hoặc đối tượng khi câu hỏi yêu cầu | Cao | Đang chuẩn hóa; 240 ứng viên cần rà soát thủ công |
 
 ## 3. Kiến trúc & Quyết định (ADR)
 

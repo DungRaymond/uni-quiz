@@ -69,6 +69,13 @@ Tổng quy mô đang hoạt động: **1.852 câu khả dụng** trên 5 môn (1
 - Cập nhật các câu về Luật Ban hành văn bản quy phạm pháp luật sang Luật năm 2025; bỏ viện dẫn Luật Giao thông đường bộ 2008 và loại các số điều cũ có nguy cơ gây hiểu sai.
 - Thêm regression guardrails vào `tests/quiz.test.mjs`; kiểm tra sâu **350/350 câu**, sync Supabase và đối chiếu không phụ thuộc thứ tự key JSONB: **0 mismatch**.
 
+### 2026-12-22 — Checkpoint chuẩn hóa giải thích theo `why/when/where/which`
+- Theo yêu cầu mới, mục tiêu tiếp theo là rà soát **toàn bộ 350 câu `pldc-chat`**, không chỉ sửa các lỗi đáp án/pháp lý: mỗi giải thích cần nêu vì sao đáp án đúng và bổ sung thời điểm, phạm vi/địa điểm, điều kiện hoặc đối tượng áp dụng khi câu hỏi có yêu cầu tương ứng.
+- Đã nâng cấp riêng `pldc-chat-162`: giải thích nguyên tắc bãi bỏ một phần, thời điểm từ khi văn bản mới có hiệu lực, phạm vi chỉ ở Điều 8 và lý do các phương án `B/C/D` sai. Bản sửa đã được sync, kiểm tra và push trong commit `5cd280f`.
+- Đã chạy audit heuristic trên cả **350/350 câu** (`320` câu seed + `30` câu coverage): xác định **240 ứng viên** cần đọc/rà soát sâu hơn. Trong đó có **85 câu** chưa chứa tín hiệu nhân quả rõ ràng theo heuristic; đây là danh sách sàng lọc, chưa phải kết luận mọi câu đều sai.
+- **Chưa thực hiện bulk rewrite** các explanation còn lại, chưa sync/commit thêm sau `5cd280f`. Không được coi kết quả heuristic là căn cứ tự động thay đổi nội dung pháp lý; cần rà soát theo từng nhóm chủ đề và bảo toàn đáp án đúng, phạm vi áp dụng, mốc thời gian và căn cứ luật hiện hành.
+- Bước tiếp theo: phân loại 240 ứng viên theo `why/when/where/which`, viết lại explanation có căn cứ và phản biện distractor phù hợp, thêm regression tests cho rubric mới, chạy lại toàn bộ test/typecheck/build, sync và read-back đủ 350 câu rồi mới commit/push.
+
 ### 2026-12-21 — Kiểm toán chất lượng `pldc` (350 câu) & tạm ngưng `pldc-hard`
 - **Tạm ngưng `pldc-hard` khỏi UI & API (`lib/subjects.mjs`, `lib/subjects.d.mts`, `lib/bank.ts`, `app/quiz.tsx`, `app/home.tsx`, `app/pldc/mindmap/mindmap-client.tsx`):**
   - Gỡ `pldc-hard` khỏi `SUBJECTS` và `SubjectId`, bỏ bundle tĩnh `pldc-hard-bank.json` trên server (`GET /api/quiz/bank?subject=pldc-hard` trả HTTP `400`), chuyển liên kết `/pldc/mindmap` sang `/?subject=pldc` kèm ánh xạ 5 chương OOP về `chuong-1..chuong-5`. Dữ liệu `data/pldc-hard*` và `scripts/build-pldc-hard.mjs` được giữ nguyên để mở lại khi cần.
