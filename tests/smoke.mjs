@@ -102,6 +102,22 @@ try {
   assert.ok(mindmapHtml.includes('Nhà nước'));
   assert.ok(mindmapHtml.includes('Toàn màn hình'));
 
+  for (const [subId, marker] of [
+    ['ly-duoc', 'Dòng chảy chất lưu'],
+    ['ly-duoc-hard', 'Dòng chảy chất lưu'],
+    ['hoa-vo-co', 'Nguyên tử &amp; Orbital'],
+    ['modul-y-duoc', 'Quá trình bệnh sinh'],
+  ]) {
+    const res = await fetch(base + `/mindmap/${subId}`);
+    assert.equal(res.status, 200, `Expected 200 for /mindmap/${subId}`);
+    const body = await res.text();
+    assert.ok(body.includes('<svg'), `Expected SVG for /mindmap/${subId}`);
+    assert.ok(body.includes(marker), `Expected ${marker} on /mindmap/${subId}`);
+  }
+  const pldcRedirect = await fetch(base + '/mindmap/pldc', { redirect: 'manual' });
+  assert.ok([307, 308].includes(pldcRedirect.status), `Expected redirect for /mindmap/pldc, got ${pldcRedirect.status}`);
+  assert.equal((await fetch(base + '/mindmap/invalid')).status, 404);
+
   assert.ok(!html.includes(bank[0].explanation), 'SSR must not expose cached bank contents.');
   assert.equal((await fetch(base + '/api/quiz', { method: 'POST' })).status, 404);
   assert.equal((await fetch(base + '/api/quiz/submit', { method: 'POST', body: '{}' })).status, 404);

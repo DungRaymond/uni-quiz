@@ -32,7 +32,7 @@ npm.cmd run check:supabase
 npm.cmd run dev
 ```
 
-Mở `http://localhost:3000` (và `http://localhost:3000/pldc/mindmap` cho sơ đồ tư duy Pháp luật đại cương).
+Mở `http://localhost:3000` (và `/pldc/mindmap` hoặc `/mindmap/<subject>` cho sơ đồ tư duy hướng đối tượng của từng môn đang hoạt động).
 
 ## Tính năng học & thi thử
 

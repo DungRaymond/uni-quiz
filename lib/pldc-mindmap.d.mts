@@ -92,10 +92,13 @@ export interface NodeClosure {
   internalPeers: MindmapNode[];
 }
 
+import type { MindmapSpec } from './mindmap-engine.mjs';
+
 export const CANVAS: { width: number; height: number };
 export const MINDMAP_MODULES: MindmapModule[];
 export const MINDMAP_NODES: MindmapNode[];
 export const MINDMAP_EDGES: MindmapEdge[];
+export const PLDC_MINDMAP_SPEC: MindmapSpec;
 export function validateMindmapClosure(): MindmapClosureReport;
 export function getNodeClosure(nodeId: string): NodeClosure | null;
 

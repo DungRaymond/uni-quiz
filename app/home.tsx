@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { getMindmapHref } from '../lib/mindmaps.mjs';
 import { SUBJECT_GROUPS, type PldcChapterInfo, type SubjectId, type SubjectInfo } from '../lib/subjects.mjs';
 
 export type QuestionMode = 'all' | 'choice' | 'form';
@@ -199,8 +200,8 @@ export default function Home({
             : 'Bắt đầu luyện'}{' '}
         <span aria-hidden="true">→</span>
       </button>
-      {selectedSubject === 'pldc' && (
-        <Link className="button secondary" href="/pldc/mindmap">
+      {getMindmapHref(selectedSubject) && (
+        <Link className="button secondary" href={getMindmapHref(selectedSubject)!}>
           Sơ đồ tư duy hướng đối tượng
         </Link>
       )}
