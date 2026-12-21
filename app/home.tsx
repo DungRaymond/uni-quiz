@@ -199,7 +199,7 @@ export default function Home({
             : 'Bắt đầu luyện'}{' '}
         <span aria-hidden="true">→</span>
       </button>
-      {selectedSubject === 'pldc-hard' && (
+      {selectedSubject === 'pldc' && (
         <Link className="button secondary" href="/pldc/mindmap">
           Sơ đồ tư duy hướng đối tượng
         </Link>

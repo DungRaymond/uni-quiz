@@ -1,4 +1,4 @@
-export type SubjectId = 'ly-duoc' | 'ly-duoc-hard' | 'hoa-vo-co' | 'pldc' | 'pldc-hard' | 'modul-y-duoc';
+export type SubjectId = 'ly-duoc' | 'ly-duoc-hard' | 'hoa-vo-co' | 'pldc' | 'modul-y-duoc';
 export type SubjectGroupId = 'y-duoc' | 'dai-cuong';
 export type SubjectGroupInfo = { id: SubjectGroupId; name: string };
 export type PldcChapterId =

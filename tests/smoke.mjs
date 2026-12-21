@@ -57,13 +57,7 @@ try {
   assert.ok(pldcPayload.questions.every((question) => question.chapterName));
 
   const hardResponse = await fetch(base + '/api/quiz/bank?subject=pldc-hard');
-  assert.equal(hardResponse.status, 200);
-  const hardPayload = await hardResponse.json();
-  assert.equal(hardPayload.questions.length, 600);
-  assert.equal(hardPayload.answerKeys.length, 600);
-  const cachedHard = validateCache({ ...hardPayload, questions: hardPayload.questions.map((question) => ({ ...question, ...hardPayload.answerKeys.find((item) => item.id === question.id) })) });
-  assert.equal(sampleCachedQuestions(cachedHard).length, 40);
-  assert.ok(!html.includes(hardPayload.questions[0].prompt), 'SSR must not expose PLDC hard questions.');
+  assert.equal(hardResponse.status, 400);
 
   const ldHardResponse = await fetch(base + '/api/quiz/bank?subject=ly-duoc-hard');
   assert.equal(ldHardResponse.status, 200);
@@ -117,7 +111,6 @@ try {
   for (const name of files.filter((name) => name.endsWith('.js'))) {
     const code = await readFile(path.join(staticDir, name), 'utf8');
     assert.ok(!code.includes(bank[0].explanation), `Answer bank leaked into client bundle: ${name}`);
-    assert.ok(!code.includes(hardPayload.questions[0].prompt), `PLDC hard bank leaked into client bundle: ${name}`);
     assert.ok(!code.includes(ldHardPayload.questions[0].prompt), `Ly Duoc hard bank leaked into client bundle: ${name}`);
     assert.ok(!code.includes(yduocPayload.questions[0].prompt), `Modul Y Duoc bank leaked into client bundle: ${name}`);
   }

@@ -30,6 +30,14 @@ interface ViewBoxState {
 
 const FULL_VIEWBOX: ViewBoxState = { x: 0, y: 0, w: CANVAS.width, h: CANVAS.height };
 
+const MINDMAP_TO_PLDC_CHAPTER: Record<string, string> = {
+  'nha-nuoc': 'chuong-1',
+  'phap-luat': 'chuong-2',
+  'quy-pham-van-ban': 'chuong-3',
+  'quan-he-phap-luat': 'chuong-4',
+  'vi-pham-trach-nhiem': 'chuong-5',
+};
+
 const EDGE_KIND_LABELS: Record<MindmapEdgeKind, string> = {
   composition: 'Hợp thành (◆)',
   aggregation: 'Tập hợp (◇)',
@@ -494,7 +502,7 @@ export default function PldcMindmapClient() {
   return (
     <>
       <header className="container header">
-        <Link className="brand" href="/?subject=pldc-hard">
+        <Link className="brand" href="/?subject=pldc">
           <div className="brand-mark" aria-hidden="true">U<span>.</span></div>
           <div className="brand-name">Uni<span>Pháp luật đại cương · Sơ đồ tư duy</span></div>
         </Link>
@@ -505,7 +513,7 @@ export default function PldcMindmapClient() {
               ? `Bao đóng hợp lệ · ${closureReport.stats.boundaryLeaks} rò rỉ biên`
               : 'Kiểm tra bao đóng'}
           </span>
-          <Link className="button secondary" href="/?subject=pldc-hard">
+          <Link className="button secondary" href="/?subject=pldc">
             Luyện trắc nghiệm →
           </Link>
         </div>
@@ -1326,7 +1334,7 @@ export default function PldcMindmapClient() {
                   <div className="inspector-footer">
                     <Link
                       className="button primary full"
-                      href={`/?subject=pldc-hard&chapter=${selectedModule.quizChapterId}`}
+                      href={`/?subject=pldc&chapter=${MINDMAP_TO_PLDC_CHAPTER[selectedModule.quizChapterId] ?? 'all'}`}
                     >
                       Luyện trắc nghiệm chương này →
                     </Link>

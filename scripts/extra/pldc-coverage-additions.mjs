@@ -36,275 +36,398 @@ function add(number, chapterId, prompt, options, correctIndex, explanation, wron
   });
 }
 
-add(321, 'chuong-4', 'Khẳng định nào mô tả đầy đủ nhất về quan hệ pháp luật?', [
-  'Là quan hệ xã hội được quy phạm pháp luật điều chỉnh, trong đó các bên có quyền và nghĩa vụ pháp lý được Nhà nước bảo đảm thực hiện.',
-  'Là mọi quan hệ giữa hai cá nhân trong đời sống gia đình.',
-  'Là quan hệ chỉ phát sinh khi có tranh chấp được Tòa án thụ lý.',
-  'Là quan hệ đạo đức được cộng đồng thừa nhận.',
+// === Chương 4: 5 câu (321..325) ===
+add(321, 'chuong-4', 'Khẳng định nào mô tả đầy đủ nhất về khái niệm quan hệ pháp luật?', [
+  'Là quan hệ xã hội được quy phạm pháp luật điều chỉnh, trong đó quyền và nghĩa vụ của các bên được Nhà nước bảo đảm thực hiện.',
+  'Là mọi quan hệ giao tiếp giữa hai cá nhân trong đời sống gia đình và cộng đồng dân cư hằng ngày.',
+  'Là quan hệ chỉ hình thành khi một bên nộp đơn khởi kiện và được Tòa án có thẩm quyền thụ lý.',
+  'Là quan hệ được duy trì bằng chuẩn mực đạo đức và phong tục truyền thống của địa phương.',
 ], 0,
-  'Quan hệ pháp luật là quan hệ xã hội được quy phạm pháp luật điều chỉnh; các bên tham gia có quyền và nghĩa vụ pháp lý cụ thể, được Nhà nước bảo đảm thực hiện.',
-  ['Quan hệ pháp luật không chỉ giới hạn trong quan hệ gia đình mà bao gồm nhiều lĩnh vực xã hội.', 'Quan hệ pháp luật có thể phát sinh bình thường mà không cần có tranh chấp hoặc vụ án.', 'Quan hệ đạo đức không đương nhiên là quan hệ pháp luật nếu chưa được quy phạm pháp luật điều chỉnh.']);
+  'Quan hệ pháp luật hình thành khi quy phạm pháp luật điều chỉnh một quan hệ xã hội cụ thể gắn với sự kiện pháp lý, qua đó làm phát sinh quyền chủ thể và nghĩa vụ pháp lý được Nhà nước bảo đảm thi hành.',
+  [
+    'Nhiều quan hệ giao tiếp gia đình hoặc bạn bè chỉ chịu sự điều chỉnh của tình cảm, đạo đức khi không có quy phạm pháp luật tác động.',
+    'Phần lớn quan hệ pháp luật như mua bán, kết hôn hay lao động phát sinh bình thường từ hợp đồng hoặc đăng ký hợp pháp mà không cần tranh chấp ra Tòa án.',
+    'Quan hệ đạo đức hoặc phong tục chưa được Nhà nước thừa nhận thành quy phạm pháp luật thì không tạo ra quyền và nghĩa vụ pháp lý bắt buộc.',
+  ]);
 
 add(322, 'chuong-4', 'Đặc điểm nào sau đây KHÔNG phải là đặc điểm cơ bản của quan hệ pháp luật?', [
-  'Có tính ý chí.',
-  'Có tính cụ thể, xác định.',
-  'Nội dung thể hiện thành quyền và nghĩa vụ pháp lý.',
-  'Luôn phát sinh từ một bản án đã có hiệu lực pháp luật.',
+  'Có tính ý chí của Nhà nước và các chủ thể tham gia.',
+  'Các bên chủ thể và quyền, nghĩa vụ pháp lý được xác định cụ thể.',
+  'Nội dung quan hệ thể hiện thành quyền chủ thể và nghĩa vụ pháp lý tương ứng.',
+  'Luôn chỉ phát sinh sau khi có một bản án đã có hiệu lực pháp luật của Tòa án.',
 ], 3,
-  'Quan hệ pháp luật có tính ý chí, tính cụ thể và nội dung là quyền, nghĩa vụ pháp lý; nó không nhất thiết phải phát sinh từ bản án.',
-  ['Tính ý chí là một đặc điểm của quan hệ pháp luật.', 'Các bên và nội dung quan hệ pháp luật được xác định cụ thể.', 'Quyền chủ thể và nghĩa vụ pháp lý là nội dung của quan hệ pháp luật.']);
+  'Quan hệ pháp luật mang tính ý chí, tính cụ thể và có nội dung là quyền, nghĩa vụ pháp lý; phần lớn quan hệ pháp luật phát sinh từ hợp đồng, hành vi hành chính hoặc sự biến chứ không đòi hỏi phải có bản án.',
+  [
+    'Tính ý chí thể hiện ở ý chí của Nhà nước thông qua quy phạm pháp luật và ý chí tự nguyện của các bên khi tham gia giao dịch.',
+    'Mỗi quan hệ pháp luật đều gắn với những cá nhân, tổ chức cụ thể cùng phạm vi quyền và nghĩa vụ xác định.',
+    'Quyền chủ thể và nghĩa vụ pháp lý là hai mặt thống nhất tạo nên nội dung của quan hệ pháp luật.',
+  ]);
 
-add(323, 'chuong-4', 'Khách thể của quan hệ pháp luật được hiểu là gì?', [
-  'Lợi ích vật chất hoặc phi vật chất mà các chủ thể hướng tới.',
-  'Cơ quan nhà nước luôn tham gia thủ tục.',
-  'Chỉ là người ký hợp đồng.',
-  'Chỉ là văn bản ghi nhận giao dịch.',
-], 0,
-  'Khách thể là lợi ích vật chất hoặc phi vật chất, hoặc đối tượng mà các chủ thể mong muốn đạt được khi tham gia quan hệ pháp luật.',
-  ['Cơ quan nhà nước có thể không phải là chủ thể của quan hệ được xét.', 'Người ký hợp đồng thường là chủ thể, không phải khách thể.', 'Văn bản có thể là phương tiện ghi nhận nhưng không đồng nhất với khách thể.']);
-
-add(324, 'chuong-4', 'Một sự kiện thực tế được công nhận là sự kiện pháp lý khi nào?', [
-  'Khi được nhiều người biết đến.',
-  'Khi gây ra thiệt hại vật chất.',
-  'Khi được đăng trên mạng xã hội.',
-  'Khi phù hợp với điều kiện được quy phạm pháp luật dự liệu và làm phát sinh, thay đổi hoặc chấm dứt quan hệ pháp luật.',
-], 3,
-  'Sự kiện pháp lý phải thuộc điều kiện mà quy phạm pháp luật dự liệu và có khả năng làm phát sinh, thay đổi hoặc chấm dứt quan hệ pháp luật cụ thể.',
-  ['Mức độ được biết đến không quyết định một sự kiện có phải sự kiện pháp lý hay không.', 'Có sự kiện pháp lý không gây thiệt hại nhưng vẫn làm phát sinh quyền, nghĩa vụ.', 'Việc đăng tải trên mạng không tạo ra tư cách pháp lý cho mọi sự kiện.']);
-
-add(325, 'chuong-4', 'Cá nhân nào sau đây có thể là chủ thể của quan hệ pháp luật theo phạm vi pháp luật cho phép?', [
-  'Chỉ công dân Việt Nam.',
-  'Chỉ người nước ngoài đang cư trú hợp pháp.',
-  'Công dân Việt Nam, người nước ngoài hoặc người không quốc tịch tùy quan hệ pháp luật.',
-  'Chỉ người đã đủ 18 tuổi.',
-], 2,
-  'Cá nhân có thể là công dân Việt Nam, người nước ngoài hoặc người không quốc tịch; quyền tham gia cụ thể phụ thuộc quy định của từng quan hệ pháp luật.',
-  ['Công dân Việt Nam không phải nhóm cá nhân duy nhất có thể tham gia quan hệ pháp luật.', 'Người nước ngoài không phải nhóm duy nhất và quyền của họ phụ thuộc quy định pháp luật.', 'Người chưa đủ 18 tuổi vẫn có năng lực pháp luật và có thể tham gia quan hệ pháp luật trong phạm vi phù hợp.']);
-
-add(326, 'chuong-5', 'Vi phạm pháp luật được hiểu đúng nhất là hành vi nào?', [
-  'Mọi hành vi bị dư luận không thích.',
-  'Mọi hành vi gây thiệt hại dù không có lỗi.',
-  'Hành vi trái đạo đức nhưng không trái quy định pháp luật.',
-  'Hành vi trái pháp luật, có lỗi, do chủ thể có năng lực trách nhiệm pháp lý thực hiện và xâm hại quan hệ được pháp luật bảo vệ.',
-], 3,
-  'Vi phạm pháp luật phải hội đủ các dấu hiệu: là hành vi xác định, trái pháp luật, có lỗi, do chủ thể có năng lực trách nhiệm pháp lý thực hiện và xâm hại quan hệ xã hội được pháp luật bảo vệ.',
-  ['Đánh giá đạo đức hoặc dư luận không đủ để kết luận có vi phạm pháp luật.', 'Lỗi là dấu hiệu bắt buộc; thiệt hại không phải lúc nào cũng là điều kiện duy nhất.', 'Hành vi trái đạo đức nhưng không trái pháp luật chưa phải là vi phạm pháp luật.']);
-
-add(327, 'chuong-5', 'Thời gian, địa điểm, công cụ và phương tiện thực hiện hành vi thuộc yếu tố nào của cấu thành vi phạm pháp luật?', [
-  'Khách thể.',
-  'Mặt khách quan.',
-  'Mặt chủ quan.',
-  'Chủ thể.',
+add(323, 'chuong-4', 'Trong cấu trúc quan hệ pháp luật, "khách thể của quan hệ pháp luật" dùng để chỉ yếu tố nào?', [
+  'Các cơ quan nhà nước thực hiện thủ tục đăng ký hoặc cấp phép.',
+  'Lợi ích vật chất, tinh thần hoặc đối tượng mà các chủ thể hướng tới khi tham gia quan hệ.',
+  'Các cá nhân, tổ chức trực tiếp ký kết và thực hiện hợp đồng.',
+  'Văn bản hợp đồng hoặc giấy chứng nhận ghi nhận sự kiện pháp lý.',
 ], 1,
-  'Thời gian, địa điểm, công cụ, phương tiện và các biểu hiện bên ngoài khác thuộc mặt khách quan của vi phạm pháp luật.',
-  ['Khách thể là quan hệ xã hội được pháp luật bảo vệ bị xâm hại.', 'Mặt chủ quan phản ánh lỗi, động cơ và mục đích của chủ thể.', 'Chủ thể là cá nhân hoặc tổ chức có năng lực trách nhiệm pháp lý.']);
+  'Khách thể là cái mà các chủ thể mong muốn đạt được nhằm thỏa mãn nhu cầu khi xác lập quan hệ pháp luật (như quyền sở hữu tài sản, dịch vụ vận chuyển, giá trị danh dự hoặc trật tự quản lý).',
+  [
+    'Cơ quan cấp phép là chủ thể mang quyền lực công tham gia quan hệ hành chính chứ không phải khách thể.',
+    'Cá nhân hoặc tổ chức ký kết hợp đồng giữ vai trò là chủ thể tham gia quan hệ pháp luật.',
+    'Hợp đồng hay giấy chứng nhận là hình thức ghi nhận giao dịch hoặc sự kiện pháp lý, không phải lợi ích khách thể hướng tới.',
+  ]);
 
-add(328, 'chuong-5', 'Dấu hiệu quan hệ nhân quả trong mặt khách quan đòi hỏi điều gì?', [
-  'Chỉ cần hậu quả xảy ra sau hành vi bất kỳ.',
-  'Chỉ cần nhiều người cho rằng chủ thể có lỗi.',
-  'Hậu quả là kết quả do hành vi trái pháp luật gây ra và giữa hành vi với hậu quả có mối liên hệ phù hợp.',
-  'Chỉ cần chủ thể có động cơ xấu.',
+add(324, 'chuong-4', 'Căn cứ vào hậu quả pháp lý mà sự kiện pháp lý gây ra đối với một quan hệ pháp luật cụ thể, sự kiện pháp lý được chia thành những loại nào?', [
+  'Sự kiện làm phát sinh, sự kiện làm thay đổi và sự kiện làm chấm dứt quan hệ pháp luật.',
+  'Sự kiện hợp pháp, sự kiện bất hợp pháp và sự kiện không có lỗi.',
+  'Sự kiện xảy ra ở trung ương, sự kiện xảy ra ở địa phương và sự kiện ở nước ngoài.',
+  'Sự kiện thuộc luật công, sự kiện thuộc luật tư và sự kiện thuộc luật tố tụng.',
+], 0,
+  'Theo phân loại dựa trên hậu quả pháp lý, sự kiện pháp lý gồm ba nhóm: làm phát sinh quan hệ (như ký hợp đồng lao động), làm thay đổi quan hệ (ký phụ lục điều chỉnh lương) và làm chấm dứt quan hệ (hết hạn hợp đồng hoặc cá nhân chết).',
+  [
+    'Hợp pháp hay bất hợp pháp là cách phân loại riêng đối với hành vi pháp lý, không phải phân loại theo hậu quả đối với quan hệ pháp luật.',
+    'Địa bàn trung ương hay địa phương không phải tiêu chí học thuật dùng để phân loại sự kiện pháp lý.',
+    'Luật công hay luật tư là cách phân chia các ngành luật trong hệ thống pháp luật chứ không phải phân loại sự kiện pháp lý.',
+  ]);
+
+add(325, 'chuong-4', 'Nhóm cá nhân nào sau đây có thể trở thành chủ thể của quan hệ pháp luật tại Việt Nam trong phạm vi pháp luật quy định?', [
+  'Chỉ những người mang quốc tịch Việt Nam và đã đủ 18 tuổi.',
+  'Chỉ công dân Việt Nam đang cư trú thường xuyên tại trong nước.',
+  'Công dân Việt Nam, người nước ngoài và người không quốc tịch tùy thuộc từng quan hệ pháp luật.',
+  'Chỉ người nước ngoài có giấy phép đầu tư kinh doanh dài hạn.',
 ], 2,
-  'Quan hệ nhân quả yêu cầu chứng minh hậu quả là kết quả của hành vi trái pháp luật, không chỉ đơn giản là hậu quả xảy ra sau hành vi.',
-  ['Trình tự thời gian một mình không chứng minh quan hệ nhân quả.', 'Dư luận không thay thế việc xác định quan hệ nhân quả bằng chứng cứ.', 'Động cơ thuộc mặt chủ quan và không tự chứng minh hậu quả do hành vi gây ra.']);
+  'Theo lý luận chung và pháp luật Việt Nam, cá nhân là chủ thể quan hệ pháp luật gồm công dân Việt Nam, người nước ngoài và người không quốc tịch; phạm vi quyền và nghĩa vụ cụ thể (như quyền bầu cử hay giao dịch dân sự) tùy thuộc quy định từng ngành luật.',
+  [
+    'Người chưa đủ 18 tuổi vẫn có năng lực pháp luật từ khi sinh ra và có thể tham gia nhiều quan hệ pháp luật thông qua đại diện hoặc trong phạm vi lứa tuổi.',
+    'Công dân Việt Nam ở nước ngoài cũng như người nước ngoài tại Việt Nam vẫn tham gia nhiều quan hệ pháp luật theo luật định.',
+    'Công dân Việt Nam là nhóm chủ thể đông đảo và chủ yếu nhất trong hầu hết các quan hệ pháp luật tại Việt Nam.',
+  ]);
 
-add(329, 'chuong-5', 'Đặc điểm nào phù hợp với trách nhiệm pháp lý?', [
-  'Là hậu quả bất lợi do pháp luật quy định, được áp dụng theo căn cứ và trình tự luật định đối với chủ thể vi phạm.',
-  'Là mọi sự không hài lòng của người bị hại.',
-  'Chỉ phát sinh khi có thiệt hại về tiền.',
-  'Do cá nhân tùy ý đặt ra ngoài quy định pháp luật.',
-], 0,
-  'Trách nhiệm pháp lý là hậu quả bất lợi được pháp luật quy định, do chủ thể có thẩm quyền áp dụng theo căn cứ và trình tự luật định.',
-  ['Cảm xúc của người bị hại không tự nó tạo thành trách nhiệm pháp lý.', 'Một số trách nhiệm không đòi hỏi thiệt hại tiền cụ thể, như một số hình thức kỷ luật.', 'Trách nhiệm pháp lý phải dựa trên quy định và thẩm quyền pháp luật.']);
+// === Chương 5: 5 câu (326..330) ===
+add(326, 'chuong-5', 'Một hành vi chỉ được xác định là vi phạm pháp luật khi hội tụ đầy đủ các dấu hiệu nào?', [
+  'Là hành vi bị dư luận xã hội phê phán gay gắt nhưng chưa có quy phạm pháp luật điều chỉnh.',
+  'Là hành vi gây thiệt hại tài sản trên thực tế bất kể người thực hiện có lỗi hay không.',
+  'Là hành vi trái với chuẩn mực đạo đức truyền thống nhưng phù hợp quy định pháp luật hiện hành.',
+  'Là hành vi xác định của con người, trái pháp luật, có lỗi, do chủ thể có năng lực trách nhiệm pháp lý thực hiện.',
+], 3,
+  'Vi phạm pháp luật phải thỏa mãn đồng thời bốn dấu hiệu pháp lý bắt buộc: hành vi xác định của con người, tính trái pháp luật, tính có lỗi và năng lực trách nhiệm pháp lý của chủ thể thực hiện.',
+  [
+    'Hành vi bị dư luận phê phán nhưng chưa bị pháp luật cấm hoặc điều chỉnh không phải là vi phạm pháp luật.',
+    'Thiếu yếu tố lỗi (như sự kiện bất ngờ, bất khả kháng hoặc người mất khả năng nhận thức) thì không kết luận là vi phạm pháp luật.',
+    'Chuẩn mực đạo đức và pháp luật có phạm vi khác nhau; hành vi không trái quy phạm pháp luật không bị coi là vi phạm pháp luật.',
+  ]);
 
-add(330, 'chuong-5', 'Cơ quan nào có thẩm quyền duy nhất ban hành bản án kết tội và quyết định hình phạt trong vụ án hình sự?', [
-  'Cơ quan điều tra.',
-  'Tòa án.',
-  'Viện kiểm sát.',
-  'Ủy ban nhân dân.',
+add(327, 'chuong-5', 'Thời gian, địa điểm, công cụ và phương tiện thực hiện hành vi trái pháp luật thuộc yếu tố nào trong cấu thành vi phạm pháp luật?', [
+  'Khách thể của vi phạm pháp luật.',
+  'Mặt khách quan của vi phạm pháp luật.',
+  'Mặt chủ quan của vi phạm pháp luật.',
+  'Chủ thể của vi phạm pháp luật.',
 ], 1,
-  'Cơ quan điều tra điều tra vụ án, Viện kiểm sát thực hành quyền công tố và truy tố; chỉ Tòa án có thẩm quyền xét xử, ban hành bản án kết tội và quyết định hình phạt.',
-  ['Cơ quan điều tra không có quyền tuyên bản án hoặc quyết định hình phạt.', 'Viện kiểm sát buộc tội và truy tố nhưng không thay Tòa án tuyên án.', 'Ủy ban nhân dân là cơ quan hành chính, không xét xử vụ án hình sự.']);
+  'Mặt khách quan bao gồm toàn bộ những biểu hiện bên ngoài của vi phạm pháp luật: hành vi trái pháp luật, hậu quả thiệt hại, quan hệ nhân quả cùng thời gian, địa điểm, công cụ và phương tiện thực hiện.',
+  [
+    'Khách thể là quan hệ xã hội được pháp luật bảo vệ bị hành vi vi phạm xâm hại, không phải công cụ hay địa điểm.',
+    'Mặt chủ quan chỉ phản ánh trạng thái tâm lý bên trong gồm lỗi, động cơ và mục đích của người vi phạm.',
+    'Chủ thể là cá nhân hoặc tổ chức có năng lực trách nhiệm pháp lý đã thực hiện hành vi.',
+  ]);
 
-add(331, 'chuong-6', 'Đặc điểm nào sau đây thuộc về hệ thống pháp luật?', [
-  'Tính khách quan, tính thống nhất và đồng bộ, tính ổn định tương đối.',
-  'Chỉ tồn tại trong các bản án cá biệt.',
-  'Không liên quan đến sự phát triển kinh tế – xã hội.',
-  'Luôn bất biến, không thể được sửa đổi.',
+add(328, 'chuong-5', 'Điểm khác biệt mấu chốt để phân biệt "lỗi vô ý do cẩu thả" với "sự kiện bất ngờ" theo Bộ luật Hình sự là gì?', [
+  'Người vô ý do cẩu thả tuy không thấy trước hậu quả nhưng pháp luật buộc phải thấy trước và có thể thấy trước; người gặp sự kiện bất ngờ không thể thấy trước và không buộc phải thấy trước.',
+  'Người vô ý do cẩu thả luôn mong muốn hậu quả xảy ra; người gặp sự kiện bất ngờ chỉ để mặc hậu quả.',
+  'Sự kiện bất ngờ chỉ áp dụng cho tổ chức kinh doanh; lỗi vô ý do cẩu thả chỉ áp dụng cho công chức.',
+  'Lỗi vô ý do cẩu thả không bao giờ gây ra thiệt hại; sự kiện bất ngờ luôn làm phát sinh trách nhiệm hình sự.',
 ], 0,
-  'Hệ thống pháp luật có tính khách quan, thống nhất và đồng bộ, đồng thời có tính ổn định tương đối phù hợp với sự phát triển kinh tế – xã hội.',
-  ['Bản án cá biệt không phải toàn bộ hệ thống pháp luật.', 'Hệ thống pháp luật tồn tại và phát triển trong mối liên hệ với đời sống kinh tế – xã hội.', 'Pháp luật có thể được sửa đổi khi điều kiện xã hội thay đổi.']);
+  'Theo Điều 11 và Điều 20 Bộ luật Hình sự năm 2015, cả hai trường hợp chủ thể đều không thấy trước khả năng gây hậu quả nguy hại, nhưng lỗi vô ý do cẩu thả vẫn bị truy cứu vì đáng lẽ phải thấy và có thể thấy, còn sự kiện bất ngờ thì được loại trừ lỗi.',
+  [
+    'Thái độ mong muốn hậu quả là cố ý trực tiếp, còn để mặc hậu quả là cố ý gián tiếp — không phải đặc điểm của vô ý cẩu thả hay sự kiện bất ngờ.',
+    'Cả hai khái niệm đều áp dụng để đánh giá lỗi của cá nhân trong đời sống xã hội chứ không phân chia theo tổ chức hay công chức.',
+    'Ngược lại, cả hai đều có hậu quả nguy hại xảy ra trên thực tế, nhưng chỉ người có lỗi vô ý do cẩu thả mới phải chịu trách nhiệm pháp lý.',
+  ]);
 
-add(332, 'chuong-6', 'Thứ tự cấu trúc từ nhỏ đến lớn của hệ thống pháp luật Việt Nam được mô tả đúng là:', [
+add(329, 'chuong-5', 'Đặc điểm nào sau đây phản ánh đúng bản chất của trách nhiệm pháp lý?', [
+  'Là cảm xúc bức xúc của người bị thiệt hại trước khi cơ quan chức năng vào cuộc.',
+  'Chỉ phát sinh khi thiệt hại quy đổi được thành một khoản tiền cụ thể.',
+  'Là hậu quả bất lợi do pháp luật quy định, được chủ thể có thẩm quyền áp dụng theo căn cứ và trình tự luật định.',
+  'Do từng tập thể dân cư tự thỏa thuận đặt ra chế tài ngoài quy định của pháp luật.',
+], 2,
+  'Trách nhiệm pháp lý luôn gắn với cơ sở là vi phạm pháp luật, mang tính cưỡng chế nhà nước hoặc chế tài được pháp luật thừa nhận và chỉ do chủ thể có thẩm quyền áp dụng theo đúng trình tự, thủ tục luật định.',
+  [
+    'Cảm xúc chủ quan của người bị hại không phải là biện pháp chế tài hay trách nhiệm pháp lý chính thức.',
+    'Nhiều vi phạm hành chính hoặc kỷ luật vẫn bị xử lý trách nhiệm pháp lý dù chưa gây ra thiệt hại vật chất bằng tiền.',
+    'Các hình thức trách nhiệm pháp lý phải do pháp luật quy định rõ ràng chứ không thể tự ý đặt ra ngoài khuôn khổ luật định.',
+  ]);
+
+add(330, 'chuong-5', 'Khi so sánh trách nhiệm kỷ luật với trách nhiệm hành chính, điểm khác biệt cơ bản về thẩm quyền áp dụng là gì?', [
+  'Trách nhiệm kỷ luật chỉ do Tòa án tuyên bằng bản án; trách nhiệm hành chính chỉ do doanh nghiệp áp dụng.',
+  'Trách nhiệm kỷ luật do người đứng đầu cơ quan, đơn vị hoặc người sử dụng lao động áp dụng trong quan hệ nội bộ; trách nhiệm hành chính do cơ quan, người có thẩm quyền quản lý nhà nước áp dụng.',
+  'Trách nhiệm kỷ luật chỉ áp dụng cho tội phạm hình sự; trách nhiệm hành chính chỉ áp dụng cho hợp đồng dân sự.',
+  'Cả hai loại trách nhiệm đều chỉ có duy nhất một hình thức xử lý là phạt tiền nộp ngân sách.',
+], 1,
+  'Trách nhiệm kỷ luật phát sinh trên cơ sở vi phạm nội quy, quy chế công vụ hoặc lao động trong tổ chức nên thuộc thẩm quyền thủ trưởng đơn vị hoặc người sử dụng lao động; trách nhiệm hành chính bảo vệ trật tự quản lý công cộng do cơ quan nhà nước có thẩm quyền xử phạt.',
+  [
+    'Tòa án là cơ quan xét xử các vụ án hình sự, dân sự, hành chính; kỷ luật nội bộ thuộc thẩm quyền thủ trưởng cơ quan hoặc người sử dụng lao động.',
+    'Tội phạm thuộc trách nhiệm hình sự và vi phạm hợp đồng thuộc trách nhiệm dân sự, không trùng với kỷ luật hay xử phạt hành chính.',
+    'Kỷ luật gồm khiển trách, cảnh cáo, hạ bậc lương, buộc thôi việc hoặc sa thải chứ không phạt tiền nộp ngân sách nhà nước.',
+  ]);
+
+// === Chương 6: 20 câu (331..350, gồm 6 câu phòng chống tham nhũng 345..350) ===
+add(331, 'chuong-6', 'Những đặc điểm cơ bản nào đặc trưng cho hệ thống pháp luật trong lý luận nhà nước và pháp luật?', [
+  'Tính khách quan, tính thống nhất, tính đồng bộ và tính ổn định tương đối.',
+  'Chỉ tồn tại rải rác trong các bản án cá biệt của Tòa án địa phương.',
+  'Hoàn toàn tách rời khỏi điều kiện phát triển kinh tế – xã hội của quốc gia.',
+  'Mang tính bất biến tuyệt đối, không bao giờ được sửa đổi hoặc bổ sung.',
+], 0,
+  'Hệ thống pháp luật phản ánh cấu trúc khách quan của các quan hệ xã hội, đòi hỏi sự thống nhất nội tại giữa các ngành luật, sự đồng bộ trong điều chỉnh và tính ổn định tương đối để tạo an toàn pháp lý.',
+  [
+    'Bản án cá biệt chỉ giải quyết vụ việc cụ thể chứ không cấu thành toàn bộ hệ thống quy phạm pháp luật quốc gia.',
+    'Pháp luật luôn chịu sự quy định của cơ sở kinh tế – xã hội và phục vụ định hướng phát triển đất nước.',
+    'Pháp luật luôn được sửa đổi, bổ sung và hoàn thiện để theo kịp những biến đổi của đời sống xã hội.',
+  ]);
+
+add(332, 'chuong-6', 'Thứ tự cấu trúc từ cấp độ nhỏ nhất đến lớn nhất của hệ thống pháp luật Việt Nam là gì?', [
   'Ngành luật – quy phạm pháp luật – chế định pháp luật – hệ thống pháp luật.',
-  'Quy phạm pháp luật – chế định pháp luật – ngành luật – hệ thống pháp luật.',
   'Hệ thống pháp luật – ngành luật – chế định pháp luật – quy phạm pháp luật.',
+  'Quy phạm pháp luật – chế định pháp luật – ngành luật – hệ thống pháp luật.',
   'Chế định pháp luật – quy phạm pháp luật – hệ thống pháp luật – ngành luật.',
-], 1,
-  'Quy phạm pháp luật là đơn vị nhỏ; các quy phạm liên kết thành chế định, các chế định hợp thành ngành luật và các ngành luật tạo thành hệ thống pháp luật.',
-  ['Phương án này đảo thứ tự giữa ngành luật và các bộ phận cấu thành nhỏ hơn.', 'Phương án đi từ lớn đến nhỏ, không đúng yêu cầu từ nhỏ đến lớn.', 'Chế định được hình thành từ các quy phạm, không đứng trước quy phạm.']);
-
-add(333, 'chuong-6', 'Đối tượng điều chỉnh của Luật Hành chính là gì?', [
-  'Quan hệ xã hội phát sinh chủ yếu trong hoạt động quản lý hành chính nhà nước.',
-  'Chỉ quan hệ thừa kế tài sản.',
-  'Chỉ quan hệ giữa người phạm tội và người bị hại.',
-  'Chỉ quan hệ giữa các thương nhân bình đẳng.',
-], 0,
-  'Luật Hành chính điều chỉnh các quan hệ xã hội phát sinh trong hoạt động quản lý hành chính nhà nước và một số quan hệ quản lý cụ thể do pháp luật quy định.',
-  ['Thừa kế thuộc Luật Dân sự.', 'Quan hệ hình sự phát sinh chủ yếu giữa Nhà nước và người phạm tội.', 'Quan hệ thương mại bình đẳng thuộc lĩnh vực dân sự, thương mại.']);
-
-add(334, 'chuong-6', 'Phương pháp điều chỉnh đặc trưng của Luật Hành chính là gì?', [
-  'Bình đẳng tuyệt đối và tự do thỏa thuận như hợp đồng dân sự.',
-  'Mệnh lệnh – phục tùng trong quan hệ quản lý hành chính.',
-  'Chỉ dùng hòa giải tự nguyện.',
-  'Chỉ dùng phong tục tập quán.',
-], 1,
-  'Luật Hành chính chủ yếu sử dụng phương pháp mệnh lệnh – phục tùng do một bên thực hiện quyền quản lý nhà nước.',
-  ['Bình đẳng, tự do thỏa thuận là phương pháp điển hình của Luật Dân sự.', 'Hòa giải có thể được sử dụng trong một số vụ việc nhưng không phải phương pháp đặc trưng duy nhất.', 'Phong tục không phải phương pháp điều chỉnh chủ yếu của Luật Hành chính.']);
-
-add(335, 'chuong-6', 'Phát biểu nào phân biệt đúng cán bộ, công chức và viên chức?', [
-  'Cán bộ giữ chức vụ theo nhiệm kỳ; công chức được tuyển dụng, bổ nhiệm trong cơ quan nhà nước; viên chức làm việc theo hợp đồng tại đơn vị sự nghiệp công lập.',
-  'Cả ba nhóm đều do cử tri trực tiếp bầu.',
-  'Viên chức luôn hưởng lương trực tiếp từ ngân sách nhà nước như cán bộ.',
-  'Công chức chỉ làm việc cho doanh nghiệp tư nhân.',
-], 0,
-  'Cán bộ giữ chức vụ theo nhiệm kỳ; công chức được tuyển dụng, bổ nhiệm trong cơ quan, tổ chức thuộc hệ thống chính trị; viên chức làm việc theo hợp đồng tại đơn vị sự nghiệp công lập.',
-  ['Cán bộ có thể được bầu, phê chuẩn hoặc bổ nhiệm; công chức và viên chức không phải đều do cử tri bầu.', 'Viên chức hưởng lương từ quỹ lương của đơn vị sự nghiệp công lập theo quy định.', 'Công chức làm việc trong cơ quan, tổ chức thuộc khu vực công theo luật định, không phải chỉ ở doanh nghiệp tư nhân.']);
-
-add(336, 'chuong-6', 'Dấu hiệu nào là dấu hiệu của tội phạm theo Bộ luật Hình sự?', [
-  'Chỉ cần bị dư luận lên án.',
-  'Nguy hiểm cho xã hội, được quy định trong Bộ luật Hình sự, có lỗi và phải chịu xử lý hình sự theo luật.',
-  'Chỉ cần gây thiệt hại vật chất dù pháp luật không quy định.',
-  'Chỉ cần người bị hại yêu cầu.',
-], 1,
-  'Tội phạm phải là hành vi nguy hiểm cho xã hội, được Bộ luật Hình sự quy định, do chủ thể có lỗi thực hiện và phải bị xử lý hình sự theo luật.',
-  ['Dư luận không thay thế dấu hiệu pháp lý của tội phạm.', 'Thiệt hại vật chất một mình không đủ nếu hành vi không được Bộ luật Hình sự quy định.', 'Yêu cầu của người bị hại không phải điều kiện duy nhất để xác định mọi tội phạm.']);
-
-add(337, 'chuong-6', 'Người từ đủ 16 tuổi trở lên chịu trách nhiệm hình sự như thế nào theo quy định chung?', [
-  'Chỉ về vi phạm hành chính.',
-  'Chỉ về tội phạm ít nghiêm trọng.',
-  'Về mọi tội phạm, trừ trường hợp Bộ luật Hình sự có quy định khác.',
-  'Không chịu trách nhiệm nếu chưa đủ 18 tuổi.',
 ], 2,
-  'Theo quy định chung, người từ đủ 16 tuổi trở lên phải chịu trách nhiệm hình sự về mọi tội phạm, trừ trường hợp Bộ luật Hình sự quy định khác.',
-  ['Trách nhiệm hình sự không bị giới hạn thành trách nhiệm hành chính ở nhóm tuổi này.', 'Người từ đủ 16 tuổi không chỉ chịu trách nhiệm về tội ít nghiêm trọng.', 'Người dưới 18 tuổi vẫn có thể chịu trách nhiệm hình sự theo quy định riêng.']);
+  'Quy phạm pháp luật là tế bào cơ bản nhất; tập hợp các quy phạm điều chỉnh nhóm quan hệ cùng loại tạo thành chế định pháp luật; các chế định hợp thành ngành luật và toàn bộ các ngành luật tạo thành hệ thống pháp luật.',
+  [
+    'Ngành luật là đơn vị lớn hơn gồm nhiều chế định và nhiều quy phạm pháp luật hợp thành, không thể đứng ở vị trí nhỏ nhất.',
+    'Thứ tự này đi theo chiều từ lớn đến nhỏ, ngược với yêu cầu sắp xếp từ nhỏ nhất đến lớn nhất.',
+    'Chế định pháp luật được cấu tạo từ nhiều quy phạm pháp luật nên không thể nhỏ hơn quy phạm pháp luật.',
+  ]);
 
-add(338, 'chuong-6', 'Các giai đoạn thực hiện tội phạm thường được phân biệt như thế nào?', [
+add(333, 'chuong-6', 'Đối tượng điều chỉnh chủ yếu của ngành Luật Hành chính Việt Nam là nhóm quan hệ xã hội nào?', [
+  'Các quan hệ tài sản và nhân thân giữa các thương nhân kinh doanh bình đẳng.',
+  'Các quan hệ xã hội phát sinh trong hoạt động chấp hành, điều hành và quản lý hành chính nhà nước.',
+  'Các quan hệ về chia di sản thừa kế theo di chúc và theo pháp luật.',
+  'Các quan hệ giữa Nhà nước và người thực hiện hành vi phạm tội hình sự.',
+], 1,
+  'Luật Hành chính tập trung điều chỉnh các quan hệ quản lý công phát sinh trong hoạt động của hệ thống cơ quan hành chính nhà nước từ trung ương đến địa phương và hoạt động tổ chức thực thi pháp luật.',
+  [
+    'Quan hệ kinh doanh bình đẳng giữa các thương nhân thuộc phạm vi điều chỉnh của Luật Thương mại và Luật Dân sự.',
+    'Quan hệ thừa kế tài sản thuộc chế định dân sự do Bộ luật Dân sự điều chỉnh.',
+    'Quan hệ giữa Nhà nước và người phạm tội thuộc đối tượng điều chỉnh của ngành Luật Hình sự.',
+  ]);
+
+add(334, 'chuong-6', 'Phương pháp điều chỉnh đặc trưng của ngành Luật Hành chính là gì?', [
+  'Bình đẳng về địa vị pháp lý và tự do thỏa thuận giữa các bên.',
+  'Hòa giải tự nguyện kết hợp trọng tài thương mại độc lập.',
+  'Mệnh lệnh đơn phương – phục tùng gắn với quyền lực công trong quản lý nhà nước.',
+  'Áp dụng thuần túy tập quán truyền thống tại từng cộng đồng dân cư.',
+], 2,
+  'Trong quan hệ quản lý hành chính, cơ quan nhà nước nhân danh quyền lực công ban hành quyết định hành chính có hiệu lực bắt buộc thi hành đối với đối tượng chịu sự quản lý, thể hiện phương pháp mệnh lệnh – phục tùng.',
+  [
+    'Bình đẳng và tự do thỏa thuận là phương pháp điều chỉnh đặc trưng của Luật Dân sự và Luật Thương mại.',
+    'Trọng tài thương mại giải quyết tranh chấp kinh doanh theo thỏa thuận bình đẳng chứ không phải phương pháp điều chỉnh hành chính.',
+    'Luật Hành chính điều chỉnh bằng văn bản quy phạm pháp luật thành văn rõ ràng, không dựa vào tập quán truyền thống.',
+  ]);
+
+add(335, 'chuong-6', 'Điểm khác biệt cơ bản giữa cán bộ, công chức và viên chức theo pháp luật Việt Nam hiện hành là gì?', [
+  'Cả ba nhóm đều được hình thành thông qua hình thức cử tri bỏ phiếu bầu trực tiếp theo nhiệm kỳ.',
+  'Viên chức hưởng lương hoàn toàn từ nguồn đóng góp tự nguyện của khách hàng mà không qua đơn vị sự nghiệp.',
+  'Công chức chỉ làm việc tại các doanh nghiệp tư nhân và công ty cổ phần ngoài nhà nước.',
+  'Cán bộ giữ chức vụ theo nhiệm kỳ qua bầu cử, phê chuẩn, bổ nhiệm; công chức làm việc thường xuyên trong cơ quan nhà nước; viên chức làm việc theo hợp đồng tại đơn vị sự nghiệp công lập.',
+], 3,
+  'Pháp luật phân định rõ: cán bộ gắn với chức vụ bầu cử hoặc phê chuẩn theo nhiệm kỳ trong hệ thống chính trị; công chức được tuyển dụng vào biên chế cơ quan nhà nước, tổ chức chính trị; còn viên chức làm việc theo hợp đồng làm việc tại đơn vị sự nghiệp công lập (trường học, bệnh viện công).',
+  [
+    'Chỉ cán bộ ở một số chức danh dân cử mới hình thành qua bầu cử; công chức và viên chức được hình thành qua tuyển dụng thi tuyển hoặc xét tuyển.',
+    'Viên chức làm việc trong đơn vị sự nghiệp công lập và hưởng lương từ quỹ lương của đơn vị sự nghiệp công lập theo quy định.',
+    'Nhân sự làm việc tại doanh nghiệp tư nhân thuộc đối tượng điều chỉnh của Bộ luật Lao động chứ không phải công chức nhà nước.',
+  ]);
+
+add(336, 'chuong-6', 'Theo Điều 8 Bộ luật Hình sự năm 2015, dấu hiệu nào sau đây bắt buộc phải có để một hành vi bị coi là tội phạm?', [
+  'Hành vi bị dư luận cộng đồng chỉ trích gay gắt trên các diễn đàn công cộng.',
+  'Hành vi nguy hiểm cho xã hội, được quy định trong Bộ luật Hình sự, có lỗi và do chủ thể có năng lực trách nhiệm hình sự thực hiện.',
+  'Hành vi gây thiệt hại tài sản từ một trăm nghìn đồng trở lên dù không có quy định trong Bộ luật Hình sự.',
+  'Hành vi chỉ cần có đơn yêu cầu xử lý của người bị thiệt hại gửi tới cơ quan công an.',
+], 1,
+  'Theo nguyên tắc pháp chế hình sự, chỉ người nào phạm một tội đã được Bộ luật Hình sự quy định mới phải chịu trách nhiệm hình sự; hành vi phải có tính nguy hiểm đáng kể cho xã hội và có lỗi.',
+  [
+    'Sự lên án của dư luận xã hội không thể thay thế căn cứ pháp lý được quy định rõ trong Bộ luật Hình sự.',
+    'Nếu Bộ luật Hình sự không quy định hành vi đó là tội phạm thì dù có thiệt hại cũng chỉ xem xét trách nhiệm dân sự hoặc hành chính tương ứng.',
+    'Đơn yêu cầu của người bị hại chỉ là điều kiện khởi tố với một số tội danh đặc thù, không phải định nghĩa dấu hiệu chung của tội phạm.',
+  ]);
+
+add(337, 'chuong-6', 'Theo khoản 2 Điều 12 Bộ luật Hình sự năm 2015 (sửa đổi, bổ sung năm 2017), người từ đủ 14 tuổi đến dưới 16 tuổi phải chịu trách nhiệm hình sự trong trường hợp nào?', [
+  'Chịu trách nhiệm hình sự về mọi tội phạm không phân biệt mức độ nghiêm trọng.',
+  'Không phải chịu trách nhiệm hình sự về bất kỳ hành vi nào cho tới khi đủ 18 tuổi.',
+  'Chỉ phải chịu trách nhiệm hình sự về tội phạm rất nghiêm trọng hoặc tội phạm đặc biệt nghiêm trọng thuộc danh mục điều luật quy định.',
+  'Chỉ phải chịu trách nhiệm hình sự nếu có sự đồng ý bằng văn bản của cha mẹ hoặc người giám hộ.',
+], 2,
+  'Khoản 2 Điều 12 Bộ luật Hình sự năm 2015 (sửa đổi năm 2017) quy định người từ đủ 14 tuổi đến dưới 16 tuổi chỉ phải chịu trách nhiệm hình sự về tội phạm rất nghiêm trọng, tội phạm đặc biệt nghiêm trọng quy định tại một số điều luật liệt kê cụ thể (như giết người, hiếp dâm, cướp tài sản, mua bán trái phép chất ma túy...).',
+  [
+    'Quy định chịu trách nhiệm hình sự về mọi tội phạm chỉ bắt đầu áp dụng từ mốc đủ 16 tuổi trở lên.',
+    'Pháp luật vẫn truy cứu trách nhiệm hình sự đối với người từ đủ 14 tuổi khi thực hiện một số tội danh đặc thù rất nghiêm trọng hoặc đặc biệt nghiêm trọng.',
+    'Trách nhiệm hình sự do luật định và cơ quan tiến hành tố tụng xác định, không phụ thuộc sự đồng ý của gia đình người phạm tội.',
+  ]);
+
+add(338, 'chuong-6', 'Trong khoa học Luật Hình sự, các giai đoạn thực hiện tội phạm cố ý được phân chia theo trình tự nào?', [
   'Chuẩn bị phạm tội, phạm tội chưa đạt và tội phạm hoàn thành.',
-  'Khởi kiện, hòa giải và thi hành án dân sự.',
-  'Điều tra, xử phạt hành chính và cấp giấy phép.',
-  'Đàm phán, ký kết và thanh lý hợp đồng.',
+  'Thụ lý đơn khởi kiện, hòa giải tại tòa và thi hành án dân sự.',
+  'Lập biên bản kiểm tra, ra quyết định xử phạt hành chính và cưỡng chế thi hành.',
+  'Đề nghị giao kết hợp đồng, chấp nhận đề nghị và thanh lý hợp đồng.',
 ], 0,
-  'Lý luận hình sự phân biệt giai đoạn chuẩn bị phạm tội, phạm tội chưa đạt và tội phạm hoàn thành; hậu quả pháp lý của từng giai đoạn do Bộ luật Hình sự quy định.',
-  ['Đây là các bước có thể gặp trong tố tụng dân sự, không phải các giai đoạn thực hiện tội phạm.', 'Đây là các hoạt động thuộc lĩnh vực hành chính hoặc tố tụng, không phải phân loại giai đoạn phạm tội.', 'Đây là quá trình của hợp đồng dân sự, không phải quá trình thực hiện tội phạm.']);
+  'Điều 14 và Điều 15 Bộ luật Hình sự phân biệt giai đoạn chuẩn bị phạm tội (tìm kiếm, sửa soạn công cụ, phương tiện), phạm tội chưa đạt (đã thực hiện hành vi nhưng chưa hoàn thành do nguyên nhân ngoài ý muốn) và tội phạm hoàn thành.',
+  [
+    'Thụ lý, hòa giải và thi hành án là trình tự giải quyết vụ việc trong tố tụng dân sự, không phải giai đoạn phạm tội.',
+    'Lập biên bản và xử phạt thuộc trình tự xử lý vi phạm hành chính.',
+    'Đề nghị giao kết và thanh lý hợp đồng là các bước của giao dịch dân sự và thương mại.',
+  ]);
 
-add(339, 'chuong-6', 'Hình phạt nào là hình phạt chính chỉ áp dụng đối với cá nhân phạm tội đặc biệt nghiêm trọng?', [
-  'Tử hình.',
-  'Cảnh cáo hành chính.',
-  'Tạm giữ tang vật.',
-  'Buộc khôi phục tình trạng ban đầu.',
-], 0,
-  'Tử hình là hình phạt đặc biệt nghiêm khắc, chỉ áp dụng đối với cá nhân trong những trường hợp đặc biệt nghiêm trọng theo Bộ luật Hình sự.',
-  ['Cảnh cáo hành chính thuộc xử lý vi phạm hành chính, không phải hình phạt hình sự.', 'Tạm giữ tang vật là biện pháp bảo đảm xử lý hành chính.', 'Khôi phục tình trạng ban đầu là biện pháp khắc phục hậu quả hành chính.']);
-
-add(340, 'chuong-6', 'Theo Bộ luật Dân sự, tài sản bao gồm những loại nào?', [
-  'Chỉ có nhà đất.',
-  'Vật, tiền, giấy tờ có giá và quyền tài sản.',
-  'Chỉ có tiền mặt.',
-  'Chỉ có quyền sử dụng đất.',
+add(339, 'chuong-6', 'Theo Điều 27 Bộ luật Hình sự năm 2015, thời hiệu truy cứu trách nhiệm hình sự đối với tội phạm ít nghiêm trọng và tội phạm nghiêm trọng lần lượt là bao nhiêu năm?', [
+  '02 năm đối với tội phạm ít nghiêm trọng và 03 năm đối với tội phạm nghiêm trọng.',
+  '05 năm đối với tội phạm ít nghiêm trọng và 10 năm đối với tội phạm nghiêm trọng.',
+  '15 năm đối với tội phạm ít nghiêm trọng và 20 năm đối với tội phạm nghiêm trọng.',
+  'Không áp dụng thời hiệu đối với cả tội phạm ít nghiêm trọng và tội phạm nghiêm trọng.',
 ], 1,
-  'Tài sản gồm vật, tiền, giấy tờ có giá và quyền tài sản; ngoài ra còn có thể phân loại thành động sản, bất động sản, tài sản hiện có và tài sản hình thành trong tương lai.',
-  ['Nhà đất chỉ là một nhóm tài sản, không bao quát toàn bộ khái niệm.', 'Tiền chỉ là một trong các loại tài sản.', 'Quyền sử dụng đất chỉ là một dạng quyền tài sản, không phải toàn bộ tài sản.']);
+  'Điều 27 Bộ luật Hình sự năm 2015 quy định bốn mốc thời hiệu truy cứu trách nhiệm hình sự tính từ ngày tội phạm được thực hiện: 5 năm (ít nghiêm trọng), 10 năm (nghiêm trọng), 15 năm (rất nghiêm trọng) và 20 năm (đặc biệt nghiêm trọng).',
+  [
+    'Mốc 01 năm là thời hiệu xử phạt vi phạm hành chính thông thường, còn mốc 02 năm áp dụng cho một số lĩnh vực đặc thù như thuế, đất đai, môi trường theo khoản 1 Điều 6 Luật Xử lý vi phạm hành chính, không phải thời hiệu truy cứu trách nhiệm hình sự.',
+    'Mốc 15 năm áp dụng cho tội phạm rất nghiêm trọng và 20 năm áp dụng cho tội phạm đặc biệt nghiêm trọng.',
+    'Pháp luật chỉ không áp dụng thời hiệu truy cứu đối với một số tội phạm đặc thù như xâm phạm an ninh quốc gia hoặc phá hoại hòa bình.',
+  ]);
 
-add(341, 'chuong-6', 'Quyền sở hữu gồm những quyền năng cơ bản nào?', [
-  'Chiếm hữu, sử dụng và định đoạt.',
-  'Khiếu nại, tố cáo và khởi tố.',
-  'Điều tra, truy tố và xét xử.',
-  'Bầu cử, ứng cử và biểu quyết.',
+add(340, 'chuong-6', 'Theo Điều 105 Bộ luật Dân sự năm 2015, khái niệm "tài sản" bao gồm những thành phần nào?', [
+  'Chỉ bao gồm bất động sản là đất đai và công trình gắn liền với đất.',
+  'Chỉ bao gồm tiền mặt do Ngân hàng Nhà nước phát hành và vàng miếng.',
+  'Chỉ bao gồm quyền sử dụng đất và cổ phần tại công ty cổ phần.',
+  'Bao gồm vật, tiền, giấy tờ có giá và quyền tài sản.',
+], 3,
+  'Điều 105 Bộ luật Dân sự năm 2015 định nghĩa tài sản gồm bốn nhóm: vật, tiền, giấy tờ có giá (như cổ phiếu, trái phiếu, séc) và quyền tài sản (quyền trị giá được bằng tiền như quyền sử dụng đất, quyền sở hữu trí tuệ, quyền đòi nợ).',
+  [
+    'Bất động sản chỉ là một cách phân loại vật và quyền tài sản gắn với đất đai, chưa bao quát tiền và giấy tờ có giá.',
+    'Tiền mặt chỉ là một trong bốn nhóm cấu thành khái niệm tài sản theo Bộ luật Dân sự.',
+    'Quyền sử dụng đất và cổ phần chỉ là các ví dụ cụ thể thuộc nhóm quyền tài sản và giấy tờ có giá.',
+  ]);
+
+add(341, 'chuong-6', 'Nội dung của quyền sở hữu theo Bộ luật Dân sự năm 2015 bao gồm ba quyền năng cơ bản nào?', [
+  'Quyền chiếm hữu, quyền sử dụng và quyền định đoạt.',
+  'Quyền khiếu nại, quyền tố cáo và quyền khởi kiện.',
+  'Quyền điều tra, quyền truy tố và quyền xét xử.',
+  'Quyền bầu cử, quyền ứng cử và quyền biểu quyết.',
 ], 0,
-  'Quyền sở hữu gồm quyền chiếm hữu, quyền sử dụng và quyền định đoạt tài sản theo quy định pháp luật.',
-  ['Khiếu nại, tố cáo và khởi tố là các quyền hoặc hoạt động tố tụng, không phải ba quyền năng sở hữu.', 'Điều tra, truy tố, xét xử thuộc lĩnh vực tố tụng hình sự.', 'Bầu cử, ứng cử và biểu quyết là quyền chính trị.']);
+  'Điều 158 Bộ luật Dân sự năm 2015 quy định quyền sở hữu bao gồm quyền chiếm hữu (nắm giữ, chi phối tài sản), quyền sử dụng (khai thác công dụng, hưởng hoa lợi, lợi tức) và quyền định đoạt (chuyển giao quyền sở hữu, từ bỏ, tiêu dùng hoặc tiêu hủy tài sản).',
+  [
+    'Khiếu nại, tố cáo và khởi kiện là các quyền bảo vệ quyền lợi hợp pháp của công dân trước cơ quan có thẩm quyền.',
+    'Điều tra, truy tố và xét xử là các giai đoạn và chức năng trong tố tụng hình sự.',
+    'Bầu cử, ứng cử và biểu quyết thuộc nhóm quyền chính trị của công dân theo Hiến pháp.',
+  ]);
 
-add(342, 'chuong-6', 'Điều kiện cơ bản để hợp đồng dân sự có hiệu lực gồm nội dung nào?', [
-  'Chủ thể có năng lực phù hợp, tự nguyện, mục đích và nội dung hợp pháp; hình thức đúng khi luật yêu cầu.',
-  'Chỉ cần một bên muốn ký.',
- 'Mọi hợp đồng đều phải được công chứng.',
-  'Chỉ cần có lời hứa miệng dù pháp luật bắt buộc văn bản.',
+add(342, 'chuong-6', 'Theo Điều 117 Bộ luật Dân sự năm 2015, giao dịch dân sự có hiệu lực khi có đủ các điều kiện nào sau đây?', [
+  'Chỉ cần một bên lập giấy cam kết đơn phương bất kể bên kia có đồng ý hay không.',
+  'Chủ thể có năng lực phù hợp, hoàn toàn tự nguyện, mục đích và nội dung không vi phạm điều cấm của luật, không trái đạo đức xã hội, và hình thức đúng khi luật quy định.',
+  'Mọi giao dịch mua bán bất kỳ giá trị nào đều bắt buộc phải công chứng tại phòng công chứng.',
+  'Hai bên chỉ cần trao đổi qua điện thoại ngay cả khi luật chuyên ngành bắt buộc lập thành văn bản có công chứng.',
+], 1,
+  'Điều 117 Bộ luật Dân sự năm 2015 quy định ba điều kiện chung về chủ thể, ý chí tự nguyện và nội dung/mục đích hợp pháp; hình thức chỉ là điều kiện có hiệu lực trong trường hợp luật có quy định (như chuyển nhượng quyền sử dụng đất).',
+  [
+    'Hợp đồng dân sự là sự thỏa thuận thống nhất ý chí giữa các bên chứ không thể hình thành chỉ từ ý chí đơn phương ép buộc.',
+    'Pháp luật tôn trọng sự đơn giản trong giao dịch thông thường; công chứng chỉ bắt buộc với một số giao dịch đặc thù như nhà đất.',
+    'Khi luật quy định hình thức là điều kiện có hiệu lực (văn bản, công chứng) mà các bên vi phạm thì giao dịch có thể bị tuyên bố vô hiệu.',
+  ]);
+
+add(343, 'chuong-6', 'Theo Bộ luật Dân sự năm 2015, trách nhiệm bồi thường thiệt hại ngoài hợp đồng thông thường phát sinh khi có những yếu tố nào?', [
+  'Chỉ cần hai bên có quan hệ họ hàng hoặc cùng làm việc trong một cơ quan.',
+  'Hành vi xâm phạm trái pháp luật, thiệt hại thực tế xảy ra và mối quan hệ nhân quả giữa hành vi với thiệt hại.',
+  'Chỉ cần bên bị thiệt hại đăng bài yêu cầu bồi thường công khai trên các phương tiện truyền thông.',
+  'Chỉ áp dụng khi giữa người gây thiệt hại và người bị thiệt hại đã ký sẵn hợp đồng mua bán hàng hóa.',
+], 1,
+  'Khoản 1 Điều 584 Bộ luật Dân sự năm 2015 quy định ba căn cứ phát sinh trách nhiệm bồi thường thiệt hại ngoài hợp đồng gồm hành vi xâm phạm, thiệt hại thực tế và mối quan hệ nhân quả; lỗi không còn là điều kiện bắt buộc bên bị thiệt hại phải chứng minh mà chỉ xét khi miễn trách nhiệm theo khoản 2 Điều 584 (bất khả kháng hoặc hoàn toàn do lỗi bên bị thiệt hại).',
+  [
+    'Quan hệ họ hàng hay đồng nghiệp không phải căn cứ pháp lý làm phát sinh nghĩa vụ bồi thường thiệt hại ngoài hợp đồng.',
+    'Nghĩa vụ bồi thường chỉ được xác lập dựa trên chứng cứ khách quan và quy định pháp luật chứ không dựa vào phát ngôn trên truyền thông.',
+    'Khi đã có hợp đồng và vi phạm chính nghĩa vụ hợp đồng thì giải quyết theo trách nhiệm vi phạm hợp đồng thay vì ngoài hợp đồng.',
+  ]);
+
+add(344, 'chuong-6', 'Theo Điều 652 Bộ luật Dân sự năm 2015, "thừa kế thế vị" xảy ra trong trường hợp nào sau đây?', [
+  'Khi con của người để lại di sản chết trước hoặc cùng một thời điểm với người để lại di sản, thì cháu được hưởng phần di sản mà cha hoặc mẹ của cháu được hưởng nếu còn sống.',
+  'Khi người lập di chúc còn sống nhưng tự ý nhờ bạn thân nhận thay tài sản hộ con cái.',
+  'Khi người thừa kế theo di chúc từ chối nhận di sản thì toàn bộ tài sản tự động chuyển sang cho hàng xóm.',
+  'Khi vợ hoặc chồng còn sống được hưởng gấp đôi phần di sản của các con trong mọi trường hợp.',
 ], 0,
-  'Hợp đồng cần đáp ứng điều kiện về năng lực chủ thể, sự tự nguyện, mục đích và nội dung không vi phạm điều cấm, cùng hình thức khi pháp luật yêu cầu.',
-  ['Hợp đồng là sự thỏa thuận của các bên, không chỉ phụ thuộc ý chí một bên.', 'Không phải mọi hợp đồng đều bắt buộc công chứng.', 'Nếu luật yêu cầu văn bản hoặc hình thức đặc biệt thì lời hứa miệng không đủ.']);
+  'Điều 652 Bộ luật Dân sự năm 2015 quy định chế định thừa kế thế vị theo đường thẳng xuống: nếu con chết trước hoặc cùng thời điểm với người để lại di sản thì cháu hưởng thay suất của cha/mẹ; nếu cháu cũng chết trước hoặc cùng thời điểm thì chắt hưởng thay suất của cháu.',
+  [
+    'Thừa kế thế vị chỉ phát sinh theo huyết thống trực hệ (cháu thế vị cha hoặc mẹ, chắt thế vị cha hoặc mẹ của chắt tức suất của cháu) khi mở thừa kế theo pháp luật, không nhờ bạn thân nhận thay.',
+    'Khi người thừa kế từ chối nhận di sản hợp pháp, phần di sản đó được chia theo pháp luật chứ không phát sinh thừa kế thế vị và càng không chuyển cho hàng xóm.',
+    'Những người thừa kế cùng hàng theo pháp luật (kể cả vợ, chồng và các con) được hưởng phần di sản bằng nhau chứ không nhân đôi.',
+  ]);
 
-add(343, 'chuong-6', 'Trách nhiệm bồi thường thiệt hại ngoài hợp đồng thường cần những căn cứ nào?', [
-  'Chỉ cần có quan hệ thân thích.',
-  'Hành vi trái pháp luật, thiệt hại, lỗi và quan hệ nhân quả, trừ trường hợp luật quy định khác.',
-  'Chỉ cần người bị hại yêu cầu trên mạng xã hội.',
-  'Chỉ cần có hợp đồng mua bán giữa hai bên.',
-], 1,
-  'Bồi thường ngoài hợp đồng thường dựa trên hành vi trái pháp luật, thiệt hại thực tế, lỗi và mối quan hệ nhân quả giữa hành vi với thiệt hại, trừ ngoại lệ luật định.',
-  ['Quan hệ thân thích không phải căn cứ chung làm phát sinh trách nhiệm bồi thường.', 'Yêu cầu phải dựa trên căn cứ pháp lý và chứng cứ, không chỉ là bài đăng trên mạng.', 'Có hợp đồng thì trách nhiệm thường được xem xét theo vi phạm hợp đồng, không phải ngoài hợp đồng.']);
-
-add(344, 'chuong-6', 'Thừa kế theo pháp luật được áp dụng trong trường hợp nào?', [
-  'Luôn áp dụng trước mọi di chúc hợp pháp.',
-  'Khi không có di chúc, di chúc không hợp pháp hoặc thuộc trường hợp pháp luật quy định phải chia theo pháp luật.',
-  'Chỉ khi người chết không có tài sản.',
-  'Chỉ khi tất cả người thân đồng ý bằng miệng.',
-], 1,
-  'Thừa kế theo pháp luật được áp dụng khi không có di chúc, di chúc không hợp pháp hoặc trong các trường hợp khác do Bộ luật Dân sự quy định.',
-  ['Di chúc hợp pháp thường là căn cứ ưu tiên để chia thừa kế theo di chúc.', 'Không có tài sản thì không đặt ra việc chia di sản, nhưng đó không phải điều kiện áp dụng thừa kế theo pháp luật.', 'Sự đồng ý bằng miệng của người thân không thay thế điều kiện pháp luật.']);
-
-add(345, 'chuong-6', 'Theo Luật Phòng, chống tham nhũng, tham nhũng được hiểu là gì?', [
+add(345, 'chuong-6', 'Theo Luật Phòng, chống tham nhũng năm 2018, dấu hiệu bản chất nào xác định một hành vi là "tham nhũng"?', [
+  'Mọi tranh chấp hợp đồng kinh tế có giá trị lớn giữa hai doanh nghiệp tư nhân.',
   'Hành vi của người có chức vụ, quyền hạn đã lợi dụng chức vụ, quyền hạn đó vì vụ lợi.',
-  'Mọi tranh chấp hợp đồng giữa hai doanh nghiệp.',
-  'Mọi hành vi vi phạm nội quy của sinh viên.',
-  'Mọi sai sót vô ý trong đời sống cá nhân.',
-], 0,
-  'Tham nhũng là hành vi của người có chức vụ, quyền hạn đã lợi dụng chức vụ, quyền hạn đó vì vụ lợi.',
-  ['Tranh chấp hợp đồng là quan hệ dân sự hoặc thương mại, không đương nhiên là tham nhũng.', 'Vi phạm nội quy sinh viên không có dấu hiệu lợi dụng chức vụ, quyền hạn vì vụ lợi.', 'Sai sót vô ý của cá nhân không đương nhiên là hành vi tham nhũng.']);
+  'Mọi sai sót hành chính do thiếu cẩn trọng trong công tác lưu trữ hồ sơ công vụ.',
+  'Mọi hành vi trộm cắp tài sản cá nhân xảy ra ngoài trụ sở cơ quan nhà nước.',
+], 1,
+  'Theo khoản 1 Điều 3 Luật Phòng, chống tham nhũng năm 2018, tham nhũng đòi hỏi đủ ba yếu tố gắn kết: chủ thể là người có chức vụ, quyền hạn; hành vi lợi dụng chính chức vụ, quyền hạn được giao; và mục đích vụ lợi cho bản thân hoặc người khác.',
+  [
+    'Tranh chấp kinh tế giữa các doanh nghiệp tư nhân bình đẳng là quan hệ dân sự – thương mại, không gắn với quyền hạn công vụ.',
+    'Sai sót vô ý trong lưu trữ hồ sơ không có yếu tố cố ý lợi dụng chức vụ và không có động cơ vụ lợi.',
+    'Trộm cắp tài sản thông thường không phải là việc lợi dụng chức vụ, quyền hạn được giao nên thuộc nhóm tội xâm phạm sở hữu thông thường.',
+  ]);
 
-add(346, 'chuong-6', 'Hành vi nào sau đây là một hành vi tham nhũng điển hình?', [
-  'Nhận hối lộ để giải quyết công việc thuộc thẩm quyền.',
-  'Tự nguyện nộp thuế đúng hạn.',
-  'Thực hiện đúng quy trình đấu thầu công khai.',
-  'Từ chối nhận lợi ích không hợp pháp.',
-], 0,
-  'Nhận hối lộ là hành vi tham nhũng khi người có chức vụ, quyền hạn nhận lợi ích để làm hoặc không làm một việc vì vụ lợi.',
-  ['Nộp thuế đúng hạn là hành vi chấp hành nghĩa vụ pháp luật.', 'Đấu thầu công khai, đúng quy trình là biện pháp tăng minh bạch và phòng ngừa tham nhũng.', 'Từ chối lợi ích không hợp pháp phù hợp với yêu cầu liêm chính, không phải hành vi tham nhũng.']);
+add(346, 'chuong-6', 'Trong các hành vi sau đây, hành vi nào thuộc nhóm hành vi tham nhũng theo Luật Phòng, chống tham nhũng năm 2018?', [
+  'Công chức thực hiện đúng trình tự tiếp nhận hồ sơ và trả kết quả đúng hẹn cho công dân.',
+  'Doanh nghiệp nộp đầy đủ nghĩa vụ thuế và công khai báo cáo tài chính theo luật định.',
+  'Người có chức vụ, quyền hạn nhận tiền hối lộ để giải quyết công việc thuộc thẩm quyền trái quy định.',
+  'Hội đồng đấu thầu tổ chức mở thầu công khai, minh bạch theo đúng quy trình pháp luật.',
+], 2,
+  'Điều 2 Luật Phòng, chống tham nhũng năm 2018 liệt kê cụ thể 12 hành vi tham nhũng trong khu vực nhà nước (như tham ô tài sản, nhận hối lộ, lạm dụng chức vụ quyền hạn chiếm đoạt tài sản...) và một số hành vi trong khu vực ngoài nhà nước.',
+  [
+    'Tiếp nhận và giải quyết hồ sơ đúng quy định, đúng hẹn là hành vi thi hành công vụ chuẩn mực.',
+    'Kê khai, nộp thuế đầy đủ và minh bạch tài chính là nghĩa vụ tuân thủ pháp luật của doanh nghiệp.',
+    'Đấu thầu công khai, đúng quy trình là giải pháp phòng ngừa tham nhũng chứ không phải hành vi tham nhũng.',
+  ]);
 
-add(347, 'chuong-6', 'Xung đột lợi ích trong phòng, chống tham nhũng là tình huống nào?', [
-  'Lợi ích của người có chức vụ, quyền hạn hoặc người thân có thể tác động không đúng đến việc thực hiện nhiệm vụ, công vụ.',
-  'Hai bên ký hợp đồng dân sự hoàn toàn tự nguyện và minh bạch.',
-  'Cơ quan công khai ngân sách theo quy định.',
-  'Công chức nghỉ phép đúng chế độ.',
-], 0,
-  'Xung đột lợi ích là tình huống trong đó lợi ích của người có chức vụ, quyền hạn hoặc người thân có thể tác động không đúng đến việc thực hiện nhiệm vụ, công vụ.',
-  ['Hợp đồng dân sự minh bạch không đương nhiên là xung đột lợi ích.', 'Công khai ngân sách là biện pháp minh bạch, không phải xung đột lợi ích.', 'Nghỉ phép đúng chế độ không tạo ra xung đột lợi ích.']);
+add(347, 'chuong-6', 'Theo Luật Phòng, chống tham nhũng năm 2018, tình huống nào được xác định là "xung đột lợi ích"?', [
+  'Hai doanh nghiệp tư nhân cạnh tranh giành khách hàng trong cùng một lĩnh vực kinh doanh.',
+  'Tình huống trong đó lợi ích của người có chức vụ, quyền hạn hoặc của người thân thích của họ tác động hoặc sẽ tác động không đúng đến việc thực hiện nhiệm vụ, công vụ.',
+  'Trường hợp người có chức vụ, quyền hạn đã trực tiếp chiếm đoạt xong tiền ngân sách nhà nước.',
+  'Tình huống một công chức làm việc thêm giờ vào cuối tuần theo quyết định điều động hợp pháp của cơ quan.',
+], 1,
+  'Khoản 8 Điều 3 Luật Phòng, chống tham nhũng năm 2018 định nghĩa xung đột lợi ích là tình huống mà lợi ích cá nhân hoặc của người thân thích (như ký quyết định đấu thầu cho công ty do vợ/con làm chủ) có nguy cơ làm sai lệch tính khách quan khi thực thi công vụ; kiểm soát xung đột lợi ích giúp ngăn ngừa tham nhũng từ sớm trước khi vi phạm xảy ra.',
+  [
+    'Cạnh tranh giữa các doanh nghiệp tư nhân là quan hệ thị trường do Luật Cạnh tranh điều chỉnh, không phải xung đột lợi ích công vụ.',
+    'Chiếm đoạt xong tiền ngân sách nhà nước là hành vi tham ô tài sản đã hoàn thành chứ không chỉ dừng ở tình huống xung đột lợi ích.',
+    'Làm thêm giờ theo phân công công vụ hợp pháp không tạo ra mâu thuẫn giữa lợi ích cá nhân và nghĩa vụ công vụ.',
+  ]);
 
-add(348, 'chuong-6', 'Biện pháp nào góp phần phòng ngừa tham nhũng trong cơ quan, tổ chức?', [
-  'Công khai, minh bạch hoạt động; kiểm soát xung đột lợi ích; thực hiện quy tắc ứng xử và chuyển đổi vị trí công tác khi luật yêu cầu.',
-  'Che giấu thông tin về ngân sách.',
-  'Cho phép người có chức vụ tự quyết định mọi việc không kiểm tra.',
-  'Cấm người dân giám sát hoạt động công vụ.',
-], 0,
-  'Công khai, minh bạch, quy tắc ứng xử, kiểm soát xung đột lợi ích và chuyển đổi vị trí công tác trong trường hợp luật định là các biện pháp phòng ngừa tham nhũng.',
-  ['Che giấu thông tin làm giảm minh bạch và tăng nguy cơ tham nhũng.', 'Thiếu kiểm soát quyền lực làm tăng nguy cơ lạm dụng chức vụ.', 'Giám sát xã hội là một cơ chế góp phần phòng ngừa tham nhũng.']);
+add(348, 'chuong-6', 'Nhóm biện pháp nào sau đây thuộc hệ thống các biện pháp PHÒNG NGỪA tham nhũng theo Luật Phòng, chống tham nhũng năm 2018?', [
+  'Che giấu thông tin ngân sách và hạn chế tối đa việc công khai thủ tục hành chính.',
+  'Giao toàn quyền quyết định đơn phương cho người đứng đầu mà không cần thanh tra, kiểm tra.',
+  'Công khai, minh bạch hoạt động; thực hiện quy tắc ứng xử; kiểm soát xung đột lợi ích và chuyển đổi vị trí công tác.',
+  'Chỉ xử lý kỷ luật nội bộ kín đáo khi vi phạm xảy ra mà không cần cơ chế giám sát xã hội.',
+], 2,
+  'Chương II Luật Phòng, chống tham nhũng năm 2018 quy định các nhóm giải pháp phòng ngừa trọng tâm gồm: công khai minh bạch tổ chức và hoạt động, xây dựng định mức tiêu chuẩn, thực hiện quy tắc ứng xử, chuyển đổi vị trí công tác, cải cách hành chính và kiểm soát tài sản, thu nhập.',
+  [
+    'Che giấu thông tin làm suy giảm tính minh bạch và tạo kẽ hở dễ phát sinh tiêu cực, tham nhũng.',
+    'Thiếu cơ chế thanh tra, kiểm tra và kiểm soát quyền lực sẽ làm gia tăng nguy cơ lạm quyền.',
+    'Xử lý kín đáo và thiếu giám sát xã hội đi ngược nguyên tắc công khai, minh bạch và phát huy vai trò giám sát của nhân dân.',
+  ]);
 
-add(349, 'chuong-6', 'Mục đích của việc kê khai tài sản, thu nhập của người có nghĩa vụ kê khai là gì?', [
-  'Góp phần minh bạch và kiểm soát biến động tài sản, thu nhập để phòng ngừa tham nhũng.',
-  'Tự động tước quyền sở hữu toàn bộ tài sản.',
-  'Thay thế hoàn toàn hoạt động điều tra tội phạm.',
-  'Cho phép người kê khai không cần giải trình nguồn tài sản bất thường.',
-], 0,
-  'Kê khai tài sản, thu nhập nhằm minh bạch và hỗ trợ kiểm soát biến động tài sản, thu nhập, qua đó phòng ngừa và phát hiện tham nhũng theo luật định.',
-  ['Kê khai không đồng nghĩa với tự động tước quyền sở hữu tài sản hợp pháp.', 'Kê khai là biện pháp phòng ngừa, không thay thế toàn bộ điều tra.', 'Biến động bất thường vẫn có thể phải được giải trình, xác minh theo quy định.']);
+add(349, 'chuong-6', 'Mục đích chính của việc kê khai tài sản, thu nhập đối với người có nghĩa vụ kê khai theo Luật Phòng, chống tham nhũng là gì?', [
+  'Tự động sung công và tước quyền sở hữu toàn bộ tài sản hợp pháp của người kê khai.',
+  'Thay thế hoàn toàn hoạt động điều tra, truy tố và xét xử của các cơ quan tố tụng hình sự.',
+  'Miễn trừ nghĩa vụ giải trình nguồn gốc tài sản tăng thêm cho cán bộ, công chức.',
+  'Bảo đảm tính minh bạch và kiểm soát biến động tài sản, thu nhập nhằm phòng ngừa, phát hiện tham nhũng.',
+], 3,
+  'Điều 30 đến Điều 53 Luật Phòng, chống tham nhũng năm 2018 thiết lập cơ chế kê khai và kiểm soát tài sản, thu nhập nhằm theo dõi biến động tài sản hợp pháp, phát hiện sớm dấu hiệu bất thường và yêu cầu giải trình nguồn gốc khi cần thiết.',
+  [
+    'Kê khai tài sản không làm mất quyền sở hữu hợp pháp đối với tài sản có nguồn gốc chính đáng của cán bộ, công chức.',
+    'Kê khai là biện pháp phòng ngừa, phát hiện ban đầu; khi có dấu hiệu tội phạm vẫn phải điều tra, truy tố và xét xử theo tố tụng hình sự.',
+    'Ngược lại, khi có biến động tài sản tăng thêm từ 300 triệu đồng trở lên hoặc có dấu hiệu bất thường, người kê khai bắt buộc phải giải trình nguồn gốc.',
+  ]);
 
-add(350, 'chuong-6', 'Người tố cáo hành vi tham nhũng được pháp luật bảo vệ như thế nào?', [
-  'Được bảo vệ bí mật thông tin, tính mạng, sức khỏe, tài sản, danh dự và quyền, lợi ích hợp pháp khi đáp ứng điều kiện luật định.',
-  'Đương nhiên được miễn mọi trách nhiệm dù tố cáo sai cố ý.',
-  'Không được giữ bí mật danh tính.',
-  'Chỉ được bảo vệ nếu người bị tố cáo đồng ý.',
-], 0,
-  'Pháp luật có cơ chế bảo vệ người tố cáo, người phản ánh, báo cáo về hành vi tham nhũng, trong đó có bảo vệ bí mật thông tin và an toàn, quyền lợi hợp pháp theo điều kiện luật định.',
-  ['Tố cáo sai sự thật cố ý vẫn có thể bị xử lý; bảo vệ không đồng nghĩa miễn mọi trách nhiệm.', 'Bảo vệ bí mật thông tin là một nội dung quan trọng của cơ chế bảo vệ.', 'Việc bảo vệ do pháp luật và cơ quan có thẩm quyền quyết định, không phụ thuộc sự đồng ý của người bị tố cáo.']);
+add(350, 'chuong-6', 'Theo Luật Phòng, chống tham nhũng và pháp luật về tố cáo, người tố cáo hành vi tham nhũng được bảo vệ như thế nào?', [
+  'Đương nhiên được miễn mọi trách nhiệm pháp lý ngay cả khi cố ý bịa đặt, vu khống sai sự thật.',
+  'Chỉ được áp dụng biện pháp bảo vệ nếu người bị tố cáo ký văn bản đồng ý.',
+  'Được giữ bí mật thông tin cá nhân và bảo vệ tính mạng, sức khỏe, tài sản, danh dự, vị trí công tác theo luật định.',
+  'Phải công khai họ tên và địa chỉ cư trú lên cổng thông tin trước khi cơ quan chức năng xác minh.',
+], 2,
+  'Điều 67 Luật Phòng, chống tham nhũng năm 2018 và Luật Tố cáo quy định bảo vệ toàn diện người tố cáo trung thực (giữ bí mật danh tính, bảo vệ tính mạng, sức khỏe, tài sản, uy tín và vị trí việc làm) để khuyến khích người dân đấu tranh chống tham nhũng.',
+  [
+    'Pháp luật chỉ bảo vệ người tố cáo trung thực; người cố ý tố cáo sai sự thật để vu khống vẫn bị xử lý kỷ luật, hành chính hoặc hình sự.',
+    'Quyết định áp dụng biện pháp bảo vệ thuộc thẩm quyền cơ quan công quyền có trách nhiệm chứ không bao giờ phụ thuộc ý chí của người bị tố cáo.',
+    'Việc công khai danh tính người tố cáo khi chưa được phép đi ngược nguyên tắc giữ bí mật thông tin và có thể gây nguy hiểm cho họ.',
+  ]);
 
 const quote = (value) => `'${JSON.stringify(value).replaceAll("'", "''")}'::jsonb`;
 function sqlFor(question) {

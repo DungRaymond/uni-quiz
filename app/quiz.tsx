@@ -95,7 +95,6 @@ export default function Quiz() {
     'ly-duoc-hard': banks['ly-duoc-hard']?.questions.length ?? 0,
     'hoa-vo-co': banks['hoa-vo-co']?.questions.length ?? 0,
     pldc: banks.pldc?.questions.length ?? 0,
-    'pldc-hard': banks['pldc-hard']?.questions.length ?? 0,
     'modul-y-duoc': banks['modul-y-duoc']?.questions.length ?? 0,
   };
   const chapterCounts: Record<string, number> = {};

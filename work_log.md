@@ -1,6 +1,30 @@
 # Work Log — Uni Quiz Webapp
 
-> Nhật ký trạng thái hiện tại và lịch sử các cột mốc chính của dự án tại `F:\uni\webapp` (cập nhật: 2026-12-20).
+> Nhật ký trạng thái hiện tại và lịch sử các cột mốc chính của dự án tại `F:\uni\webapp` (cập nhật: 2026-12-21).
+
+## 0. Cross-Bank Accuracy Audit & Pause Checkpoint (2026-12-21)
+
+### Completed & Deployed / Committed in This Pass
+- **Temporary takedown of `pldc-hard` from live UI & API:** Removed `pldc-hard` from `SUBJECTS` / `SUBJECT_IDS` / `loadBank` / `app/home.tsx` / `app/quiz.tsx`, and moved the OOP mind map entry to `pldc` (`app/pldc/mindmap/mindmap-client.tsx`). `GET /api/quiz/bank?subject=pldc-hard` returns `400`; static `data/pldc-hard-bank.json`, `data/pldc-hard/*`, `scripts/build-pldc-hard.mjs`, and `PLDC_HARD_CHAPTERS` remain preserved in-repo.
+- **PLDC (`pldc-chat-001..350`) critical fixes & live Supabase sync:**
+  - Fixed wrong `correctKey` + swapped `optionExplanations` on `pldc-chat-162` (`B -> A`) and `pldc-chat-166` (`C -> A`), simplified prompt & fixed misaligned `optionExplanations` on `pldc-chat-234`, polished `015, 021, 023, 030, 127, 148, 178, 180, 193, 243, 307, 316`, stripped temporal caveats (`008, 012`) & meta-text, replaced strawman distractors, and overhauled `321..350` (incl. `339, 343, 344, 347`).
+  - Regenerated `supabase/seed-pldc-chat-coverage.sql` and synced all **350 `pldc-chat` rows** to live Supabase.
+- **Full line-by-line semantic & factual audit of all 1,852 active questions across all 5 active banks (`pldc` 350, `hoa-vo-co` 627, `ly-duoc-hard` 315, `modul-y-duoc` 420, `ly-duoc` 140) completed.**
+
+### Paused — Resume Checklist (No Re-Audit Needed)
+- **Phase 1 — `pldc` (`supabase/seed-pldc-chat.sql`):**
+  - Ready-to-run patch script saved at `C:\Users\yvesn\.gemini\antigravity\brain\d1180ada-73ad-41ee-bc4a-32824fe0a337\scratch\patch_pldc_all.mjs` covering legal/factual fixes (`010, 047, 078, 083, 084, 087, 090, 119, 157, 163, 171, 176, 178, 194, 227, 230, 241, 243, 283, 290, 306, 311, 312, 313, 316`), meta-note cleanup (`018, 035, 058, 070, 080, 087, 088, 149`), and tautological/thin explanation upgrades.
+  - On resume: run `node C:\Users\yvesn\.gemini\antigravity\brain\d1180ada-73ad-41ee-bc4a-32824fe0a337\scratch\patch_pldc_all.mjs` then `node --env-file=.env.local C:\Users\yvesn\.gemini\antigravity\brain\d1180ada-73ad-41ee-bc4a-32824fe0a337\scratch\sync_pldc_chat.mjs`.
+- **Phase 2 — `hoa-vo-co` (`F:\uni\hoa-vo-co-duoc-quiz.csv` -> `python scripts/import-hoa-vo-co.py`):**
+  - `0` wrong `correctKey`s or `form` numeric answers across all 627 active questions.
+  - Fix 19 chem/math/LaTeX/typo bugs (`054, 078, 171, 181, 208, 213, 215, 221, 227, 263` replace `NH3` with `PH3`, `279, 309, 337, 361, 387, 459, 475` broken `$49{,}7\%$`, `519, 565`, typos `056, 057-059, 123, 177, 537`), replace 99 boilerplate OEs in `188..220`, fix misaligned OEs (`173, 174, 175, 179, 180, 182, 184`) and option-letter refs (`004, 008, 018, 028, 056`), enrich thin/tautological explanations (`022, 027, 056, 073, 076, 078, 086, 091, 097, 099, 100, 115, 116, 119, 139, 142, 169, 170, 171, 175, 177, 229, 508, 509, 512`) & terse OEs (`<45` chars + generic `333..400`).
+- **Phase 3 — `ly-duoc-hard` (`data/ly-duoc-hard/*.json` -> `npm run build:ly-duoc-hard`) & `ly-duoc` (`F:\uni\lý-dược\ngan_hang_cau_hoi_ly_duoc.md`):**
+  - `0` wrong `correctKey`s in `ly-duoc-hard` and `ly-duoc #72..#140`.
+  - Fix 7 `ly-duoc-hard` bugs (`310` `20 mCi`, `295` literal `\t`, `223, 219, 233, 242, 250`), 6 physics imprecisions (`260, 293, 300, 306, 047, 042`), 26 terse OEs, and `ly-duoc #95` wording nit (legacy `#23` & `#55` untouched per verbatim rule pending user decision).
+- **Phase 4 — `modul-y-duoc` (`data/modul-y-duoc/*.json` -> `npm run build:modul-y-duoc`):**
+  - `0` wrong `correctKey`s.
+  - Fix 3 stem bugs (`138, 212, 173`) + `338.D` nuance, remove 11 leaked page/slide meta-refs (`043, 062, 080, 088, 090, 165-167, 181, 182, 188`), fix 5 misaligned/duplicated OEs (`275.D, 234.B&D, 258.D, 161.C, 180.D`), upgrade 28 weak/generic OEs (incl. `"Số nhận định đúng nhiều hơn 1"`) & ~50 tautological base-shard explanations (`ch1..ch6.json`, worst: `313`).
+- **Phase 5–6:** Add regression guardrails in `tests/quiz.test.mjs` and run full verification (`import-hoa-vo-co.py --check`, `check:questions`, `check:ly-duoc-hard`, `check:modul-y-duoc`, `typecheck`, `test`, `build`, `test:smoke`, `check:supabase`).
 
 ## 1. Tổng quan kiến trúc hiện tại
 
@@ -14,9 +38,9 @@
   - Tự luận điền kết quả (`FormQuestion`): Hỗ trợ số nguyên (`type: 'integer'`) và số thập phân (`type: 'number'`), nhập được dấu `,` hoặc `.` cùng dấu trừ Unicode, hỗ trợ đơn vị (`unit`) và dung sai (`tolerance`), kiểm chứng bằng `validInputFields` / `matchFieldAnswer` / `formatFieldAnswer` (`lib/question-fields.mjs`).
   - Chế độ thi thử (`mockExam`): Đồng hồ đếm ngược **20 phút** hoặc **30 phút**, chấm điểm tự động theo thang 10 và xem lại từng câu (`lib/mock-exam.mjs`, `lib/quiz-time.mjs`).
 
-## 2. Hiện trạng 6 bộ ngân hàng câu hỏi
+## 2. Hiện trạng các bộ ngân hàng câu hỏi
 
-Tổng quy mô hiện tại: **2.422 câu khả dụng** (2.423 câu nguồn, trong đó `hoa-vo-co` giữ nguyên câu `#20` ở trạng thái loại trừ `active: false`).
+Tổng quy mô đang hoạt động: **1.852 câu khả dụng** trên 5 môn (1.853 câu nguồn, giữ nguyên câu `#20` ở `hoa-vo-co` trạng thái `active: false`). Bộ `pldc-hard` (600 câu) đang tạm gỡ khỏi UI/API và lưu trữ nguyên trạng trong repo.
 
 ### Khối Y – Dược (`group: 'y-duoc'`)
 
@@ -31,10 +55,21 @@ Tổng quy mô hiện tại: **2.422 câu khả dụng** (2.423 câu nguồn, tr
 
 | ID | Tên môn | Nguồn runtime | Tổng nguồn | Khả dụng | Cơ cấu / Chương |
 | :--- | :--- | :--- | :---: | :---: | :--- |
-| `pldc` | Pháp luật đại cương | Supabase (`data->>subject=eq.pldc&id=like.pldc-chat-*`) | 320 | **320** | 6 chương (`52 / 52 / 52 / 52 / 52 / 60`), 100% có `optionExplanations`, 0 từ viết tắt (`supabase/seed-pldc-chat.sql`) |
-| `pldc-hard` | Pháp luật đại cương · Nâng cao & Đánh đố | Static JSON (`data/pldc-hard-bank.json`) | 600 | **600** | 5 chương × 120 câu trắc nghiệm bẫy/tình huống, 0 từ viết tắt (`data/pldc-hard/ch1..ch5*.json`) |
+| `pldc` | Pháp luật đại cương | Supabase (`data->>subject=eq.pldc&id=like.pldc-chat-*`) | 350 | **350** | 6 chương (`52 / 52 / 52 / 52 / 52 / 90` — gồm `001..320` + 30 câu coverage `321..350`), 100% có `optionExplanations`, 0 từ viết tắt |
+| `pldc-hard` *(tạm gỡ)* | Pháp luật đại cương · Nâng cao & Đánh đố | Lưu trữ tĩnh (`data/pldc-hard-bank.json`, chưa phục vụ runtime) | 600 | — | Tạm ngưng khỏi UI & API theo kế hoạch; giữ nguyên 5 chương × 120 câu |
 
-## 3. Nhật ký công việc gần nhất (2026-12-20)
+## 3. Nhật ký công việc gần nhất
+
+### 2026-12-21 — Kiểm toán chất lượng `pldc` (350 câu) & tạm ngưng `pldc-hard`
+- **Tạm ngưng `pldc-hard` khỏi UI & API (`lib/subjects.mjs`, `lib/subjects.d.mts`, `lib/bank.ts`, `app/quiz.tsx`, `app/home.tsx`, `app/pldc/mindmap/mindmap-client.tsx`):**
+  - Gỡ `pldc-hard` khỏi `SUBJECTS` và `SubjectId`, bỏ bundle tĩnh `pldc-hard-bank.json` trên server (`GET /api/quiz/bank?subject=pldc-hard` trả HTTP `400`), chuyển liên kết `/pldc/mindmap` sang `/?subject=pldc` kèm ánh xạ 5 chương OOP về `chuong-1..chuong-5`. Dữ liệu `data/pldc-hard*` và `scripts/build-pldc-hard.mjs` được giữ nguyên để mở lại khi cần.
+- **Sửa lỗi & làm sạch ngân hàng `pldc` (`supabase/seed-pldc-chat.sql`, `scripts/extra/pldc-coverage-additions.mjs`, `supabase/seed-pldc-chat-coverage.sql`):**
+  - Sửa sai đáp án + đảo ngược `optionExplanations` ở `pldc-chat-162` (`B -> A`) và `pldc-chat-166` (`C -> A`); sửa lệch key `optionExplanations` và rút gọn đề `pldc-chat-234` (Điều 644 BLDS 2015).
+  - Tinh chỉnh `pldc-chat-015`, `021`, `023`, `030`, `127`, `148`, `178`, `180`, `193`, `243`, `307`, `316`; bỏ toàn bộ cụm mốc thời gian lỗi thời (`008`, `012`), lời dẫn meta (`072..096`, `163`, `199`, `231`), và thay thế các phương án nhiễu quá ngô nghê (`168`, `171`, `176`, `188`, `261`, `284`, `303`, `309`).
+  - Nâng cấp toàn bộ 30 câu coverage `pldc-chat-321..350`: cân bằng lại phân bố đáp án (`A:7, B:8, C:8, D:7`), thay 6 câu gần trùng (`324, 328, 330, 337, 339, 344`), sửa `347` (*Xung đột lợi ích*) và các câu còn phương án nhiễu yếu / giải thích chép lại đáp án.
+  - Đồng bộ lại toàn bộ **350 câu `pldc-chat`** lên live Supabase (tổng **490 hàng** = 140 `ly-duoc` + 350 `pldc-chat`).
+
+### 2026-12-20 — Mở rộng toàn bộ ngân hàng & điền kết quả Hóa vô cơ (`3019fa0`)
 
 - **Commit `3019fa0` (`origin/main`):**
   - Mở rộng bộ máy câu điền kết quả (`lib/question-fields.mjs`, `lib/types.ts`, `lib/quiz-core.mjs`, `lib/mock-exam.mjs`, `app/home.tsx`, `app/quiz.tsx`, `app/globals.css`) để hỗ trợ số thập phân, dấu `,`/`.`, đơn vị và dung sai; thêm 7 chương và bộ lọc dạng câu cho `hoa-vo-co`.
@@ -57,4 +92,4 @@ Tổng quy mô hiện tại: **2.422 câu khả dụng** (2.423 câu nguồn, tr
 - `npm.cmd run typecheck`: PASS (`tsc --noEmit`).
 - `npm.cmd test`: **41/41 tests** PASS.
 - `npm.cmd run build` & `npm.cmd run test:smoke`: PASS.
-- `npm.cmd run check:supabase`: **460/460** hàng đồng bộ, `anon` bị chặn trên cả 3 bảng (`questions`, `question_answer_keys`, `quiz_attempts`).
+- `npm.cmd run check:supabase`: **490/490** hàng đồng bộ (`140 ly-duoc` + `350 pldc-chat`), `anon` bị chặn trên cả 3 bảng (`questions`, `question_answer_keys`, `quiz_attempts`).

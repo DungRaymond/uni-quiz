@@ -223,7 +223,7 @@ test('Modul Y Duoc bank JSON has 420 valid 4-option MCQs across 6 chapters, bala
   assert.equal(sampleQuestions(yduocJson).length, 40);
 });
 
-test('curated PLDC chat seed has 320 valid questions with zero legal abbreviations', async () => {
+test('curated PLDC chat seed and coverage (350 questions) pass strict quality, explanation, and abbreviation invariants', async () => {
   const sql = await readFile(new URL('../supabase/seed-pldc-chat.sql', import.meta.url), 'utf8');
   const qRe = /^insert into public\.questions \(id, data, active, exclusion_reason\) values \('(pldc-chat-\d+)', '(.*)'::jsonb, (true|false), (null|'[^']*')\) on conflict/gm;
   const aRe = /^insert into public\.question_answer_keys \(question_id, correct_key, explanation\) values \('(pldc-chat-\d+)', '([A-D])', '(.*)'\) on conflict/gm;
@@ -233,22 +233,69 @@ test('curated PLDC chat seed has 320 valid questions with zero legal abbreviatio
   assert.equal(aMatches.length, 320);
 
   const chatAbbrRe = /(?<![\p{L}\p{N}/])(?:VBQPPL|VPPL|QHPL|TNPL|QPPL|HĐND|UBND|BLHS|BLDS|TANDTC|TAND|VKSND|CHXHCN|XHCN|VPHC|SHTT|ĐBQH|ĐCSVN|QHXH|TNHS|HĐTP|TNHH|TM)(?![\p{L}\p{N}-])|(?<![\p{L}\p{N}/])NĐ(?=\s+\d+\/)/u;
+  const metaRe = /khóa của đề|đề đã sửa|khung lịch sử|bài giảng cũ|khung giáo trình|theo cách đặt của đề|theo giả định đề bài|dữ kiện đề bài|trước ngày 01\/07\/2025|trước khi sắp xếp các bộ năm 2025|(?:đáp án|phương án)\s+[A-D]\b/i;
+  const spoilerRe = /đáp án đúng là|phương án đúng là|chọn đáp án [A-E]/i;
+  const normPrompt = (s) => String(s ?? '').toLowerCase().replace(/[\p{P}\p{S}\s]+/gu, ' ').trim();
 
+  const byId = new Map();
   for (const m of qMatches) {
     const [, id, rawJson] = m;
-    const obj = JSON.parse(rawJson.replaceAll("''", "'"));
-    for (const text of [obj.prompt, ...obj.options.map((o) => o.text)]) {
-      assert.equal(chatAbbrRe.test(text), false, `Abbreviation found in ${id}: ${text}`);
-    }
+    byId.set(id, { id, ...JSON.parse(rawJson.replaceAll("''", "'")) });
   }
   for (const m of aMatches) {
-    const [, id, , rawExp] = m;
-    const exp = rawExp.replaceAll("''", "'");
-    assert.equal(chatAbbrRe.test(exp), false, `Abbreviation found in ${id} explanation: ${exp}`);
+    const [, id, correctKey, rawExp] = m;
+    const rec = byId.get(id);
+    assert.ok(rec, `Missing question row for ${id}`);
+    rec.correctKey = correctKey;
+    rec.explanation = rawExp.replaceAll("''", "'");
   }
+
+  for (const q of pldcCoverageAdditions) {
+    assert.equal(byId.has(q.id), false, `Duplicate coverage ID ${q.id}`);
+    byId.set(q.id, q);
+  }
+  assert.equal(byId.size, 350);
+
+  const seenPrompts = new Map();
+  const keyCounts = { A: 0, B: 0, C: 0, D: 0 };
+  for (const [id, q] of byId.entries()) {
+    keyCounts[q.correctKey]++;
+    const np = normPrompt(q.prompt);
+    assert.equal(seenPrompts.has(np), false, `Duplicate PLDC prompt between ${id} and ${seenPrompts.get(np)}: ${q.prompt}`);
+    seenPrompts.set(np, id);
+
+    assert.equal(q.options.length, 4, `${id} must have 4 options`);
+    assert.ok(q.explanation && q.explanation.length >= 115, `${id} explanation too short (${q.explanation?.length})`);
+    assert.ok(q.optionExplanations, `${id} missing optionExplanations`);
+    assert.equal(q.correctKey in q.optionExplanations, false, `${id} optionExplanations contains correctKey ${q.correctKey}`);
+
+    const wrongTexts = [];
+    for (const opt of q.options) {
+      if (opt.key !== q.correctKey) {
+        const wrongExp = q.optionExplanations[opt.key];
+        assert.ok(wrongExp && wrongExp.length >= 25, `Missing wrong explanation for ${id}.${opt.key}`);
+        assert.equal(spoilerRe.test(wrongExp), false, `Spoiler in ${id}.${opt.key}: ${wrongExp}`);
+        wrongTexts.push(wrongExp);
+      }
+    }
+
+    for (const text of [q.prompt, ...q.options.map((o) => o.text), q.explanation, ...wrongTexts]) {
+      assert.equal(chatAbbrRe.test(text), false, `chatAbbrRe found in ${id}: ${text}`);
+      assert.equal(ABBR_RE.test(text), false, `ABBR_RE found in ${id}: ${text}`);
+      assert.equal(metaRe.test(text), false, `Meta phrase found in ${id}: ${text}`);
+    }
+  }
+
+  assert.ok(Object.values(keyCounts).every((n) => n >= 65 && n <= 115), `Unbalanced overall PLDC keys: ${JSON.stringify(keyCounts)}`);
+
+  assert.equal(byId.get('pldc-chat-162').correctKey, 'A');
+  assert.equal(byId.get('pldc-chat-166').correctKey, 'A');
+  assert.equal(byId.get('pldc-chat-234').correctKey, 'B');
+  assert.equal(byId.get('pldc-chat-015').correctKey, 'B');
+  assert.equal(byId.get('pldc-chat-021').correctKey, 'A');
 });
 
-test('PLDC coverage additions cover chapters 4-6 and corruption prevention', () => {
+test('PLDC coverage additions cover chapters 4-6 and corruption prevention with balanced keys', () => {
   assert.equal(pldcCoverageAdditions.length, 30);
   assert.deepEqual(
     Object.fromEntries(['chuong-4', 'chuong-5', 'chuong-6'].map((chapterId) => [
@@ -259,4 +306,7 @@ test('PLDC coverage additions cover chapters 4-6 and corruption prevention', () 
   );
   assert.equal(pldcCoverageAdditions.filter((question) => question.chapterId === 'chuong-6' && question.sourceNumber >= 345).length, 6);
   assert.ok(validateBank(pldcCoverageAdditions).every((question) => question.options.length === 4 && question.explanation));
+  const covKeys = { A: 0, B: 0, C: 0, D: 0 };
+  for (const q of pldcCoverageAdditions) covKeys[q.correctKey]++;
+  assert.ok(Object.values(covKeys).every((n) => n >= 5 && n <= 10), `Unbalanced coverage keys: ${JSON.stringify(covKeys)}`);
 });

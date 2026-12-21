@@ -2,7 +2,7 @@
 
 Next.js `16.4.6` (App Router) + React `19.3.1` + TypeScript `5.9`. CSS thuần, KaTeX hiển thị công thức toán/hóa nội tuyến.
 
-## 6 bộ môn hiện có (2.422 câu khả dụng)
+## 5 bộ môn đang hoạt động (1.852 câu khả dụng)
 
 - **Khối Y – Dược:**
   - **Lý – Dược** (`ly-duoc`): **140 câu** trắc nghiệm A–D (nguồn Supabase `id=like.ly-duoc-*`).
@@ -11,7 +11,7 @@ Next.js `16.4.6` (App Router) + React `19.3.1` + TypeScript `5.9`. CSS thuần, 
   - **Module Y Dược (YDCS1 – P1)** (`modul-y-duoc`): **420 câu** (6 chương, JSON tĩnh).
 - **Khối Đại cương:**
   - **Pháp luật đại cương** (`pldc`): **350 câu** (6 chương, nguồn Supabase `data->>subject=eq.pldc&id=like.pldc-chat-*`), kèm sơ đồ tư duy OOP tại `/pldc/mindmap`.
-  - **Pháp luật đại cương · Nâng cao & Đánh đố** (`pldc-hard`): **600 câu** (5 chương × 120 câu, JSON tĩnh).
+- **Tạm ngưng:** **Pháp luật đại cương · Nâng cao & Đánh đố** (`pldc-hard`, 600 câu) tạm gỡ khỏi giao diện và API theo kế hoạch (vẫn lưu giữ dữ liệu tại `data/pldc-hard*`).
 
 ## Chạy local
 
