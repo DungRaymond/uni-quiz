@@ -248,7 +248,7 @@
       { "key": "D", "text": "Chuyển động xoáy hỗn loạn theo mọi hướng." }
     ],
     "correctKey": "A",
-    "explanation": "Do lực bám dính với thành ống và ma sát nhớt giữa các lớp, lớp sát thành ống đứng yên ($v = 0$) và vận tốc tăng dần theo hình parabol tới cực đại tại trục ống.",
+    "explanation": "Do lực bám dính với thành ống và ma sát nhớt giữa các lớp, phân bố vận tốc trong dòng chảy tầng tuân theo định luật parabol Poiseuille $v(r) = \\frac{\\Delta p}{4\\eta l}(R^2 - r^2)$ (chú ý mẫu số là $4\\eta l$ và không có thừa số $R^2$ ở tử số): sát thành ống ($r = R$) lớp chất lỏng đứng yên ($v = 0$) và tăng dần tới cực đại tại trục ống ($r = 0$, $v_{\\max} = \\frac{\\Delta p\\,R^2}{4\\eta l}$).",
     "optionExplanations": {
       "B": "Vận tốc đồng đều trên toàn tiết diện chỉ là giả thiết lý tưởng của chất lưu không có độ nhớt.",
       "C": "Thành ống cố định cản trở chuyển động của lớp chất lỏng tiếp xúc trực tiếp với nó nên vận tốc ở thành không thể lớn nhất.",
