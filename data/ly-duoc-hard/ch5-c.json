@@ -196,7 +196,7 @@
     }
   },
   {
-    "prompt": "Trên biểu đồ điện sinh học, khi đặt hai điện cực lên một sợi thần kinh bị kích thích đúng giữa thân sợi, hai pha ngược dấu của điện thế hoạt động hai pha xuất hiện vì:",
+    "prompt": "Trên biểu đồ điện sinh học, khi đặt hai điện cực lên một sợi thần kinh bị kích thích tại một đầu sợi (phía ngoài hai điện cực), hai pha ngược dấu của điện thế hoạt động hai pha xuất hiện vì:",
     "options": [
       {
         "key": "A",
@@ -272,9 +272,9 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Ngoài sự dịch chuyển vật lý có lớp vỏ hydrat cản trở, ion $\\text{H}^+$ ($\text{H}_3\\text{O}^+$) dẫn điện bằng cách chuyền liên kết hydro liên tiếp qua các phân tử nước (cơ chế Grotthuss), khiến độ dẫn mol cực hạn của $\\text{H}^+$ lớn vượt trội.",
+    "explanation": "Ngoài sự dịch chuyển vật lý có lớp vỏ hydrat cản trở, ion $\\text{H}^+$ ($\\text{H}_3\\text{O}^+$) dẫn điện bằng cách chuyền liên kết hydro liên tiếp qua các phân tử nước (cơ chế Grotthuss), khiến độ dẫn mol cực hạn của $\\text{H}^+$ lớn vượt trội.",
     "optionExplanations": {
-      "B": "$\text{NaCl}$ là chất điện ly mạnh hoàn toàn trong nước, không phải không điện ly.",
+      "B": "$\\text{NaCl}$ là chất điện ly mạnh hoàn toàn trong nước, không phải không điện ly.",
       "C": "Dung dịch axit dẫn điện bằng ion chứ không giải phóng electron tự do như kim loại.",
       "D": "Khối lượng của $\\text{Na}^+$ ($23$) lớn gấp $23$ lần $\\text{H}^+$ ($1$), không nhỏ hơn."
     }

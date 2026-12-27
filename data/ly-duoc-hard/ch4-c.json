@@ -51,7 +51,7 @@
     "explanation": "Hiệu mức âm $\\Delta L = 80 - 50 = 30\\text{ dB}$. Vì $\\Delta L = 10\\log_{10}(I_2/I_1) = 30 \\Rightarrow \\log_{10}(I_2/I_1) = 3 \\Rightarrow I_2/I_1 = 10^3 = 1\\,000$ lần.",
     "optionExplanations": {
       "B": "$30$ lần nhầm lấy hiệu dB trực tiếp làm tỉ số cường độ, bỏ qua tính chất logarit.",
-      "C": "$1{,}6$ lần là phép chia sai $80/50$.",
+      "C": "$1{,}6$ lần là phép chia tuyến tính sai $80/50$, bỏ qua bản chất thang logarit của đơn vị decibel.",
       "D": "$100$ lần chỉ ứng với mức chênh $\\Delta L = 20\\text{ dB}$, không phải $30\\text{ dB}$."
     }
   },

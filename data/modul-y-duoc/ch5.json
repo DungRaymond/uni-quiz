@@ -48,7 +48,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Phần lớn $\\text{CO}_2$ lưu hành trong huyết tương dưới dạng ion bicarbonat ($\\text{HCO}_3^-$), trong khi phần lớn $\\text{O}_2$ được hemoglobin trong hồng cầu gắn và chuyên chở.",
+    "explanation": "Khoảng $70\\%$ $\\text{CO}_2$ từ mô khuếch tán vào hồng cầu, được enzym carbonic anhydrase chuyển thành $\\text{H}_2\\text{CO}_3$ rồi phân ly thành $\\text{HCO}_3^-$ khuếch tán ra lưu hành trong huyết tương (vừa chở $\\text{CO}_2$ vừa đệm pH); còn $\\approx 98\\%$ $\\text{O}_2$ máu được gắn thuận nghịch vào nhân hem của hemoglobin trong hồng cầu.",
     "optionExplanations": {
       "B": "Lượng $\\text{O}_2$ hòa tan trong huyết tương rất nhỏ; vai trò chuyên chở chính là của hemoglobin trong hồng cầu.",
       "C": "Tiểu cầu có chức năng cầm máu, không chuyên chở $\\text{O}_2$ hay $\\text{CO}_2$.",
@@ -60,19 +60,19 @@
     "options": [
       {
         "key": "A",
-        "text": "Kháng thể và bổ thể giúp nhận diện, loại bỏ tác nhân gây bệnh; fibrinogen và các yếu tố đông máu giúp tạo lưới fibrin cầm máu."
+        "text": "Kháng thể và bổ thể loại bỏ tác nhân gây bệnh; fibrinogen và yếu tố đông máu tạo lưới fibrin."
       },
       {
         "key": "B",
-        "text": "Chỉ nhờ hemoglobin và ion $\\text{K}^+$ hòa tan."
+        "text": "Chỉ nhờ hemoglobin hòa tan tự do và ion $\\text{K}^+$ nồng độ cao trong huyết tương."
       },
       {
         "key": "C",
-        "text": "Chỉ nhờ bicarbonat và các acid béo tự do."
+        "text": "Chỉ nhờ hệ đệm bicarbonat và các acid béo tự do gắn trên albumin huyết tương."
       },
       {
         "key": "D",
-        "text": "Nhờ hồng cầu trưởng thành và tiểu cầu nhân khổng lồ."
+        "text": "Nhờ hồng cầu trưởng thành trực tiếp thực bào vi khuẩn và tiểu cầu tiết kháng thể IgG."
       }
     ],
     "correctKey": "A",
@@ -88,26 +88,26 @@
     "options": [
       {
         "key": "A",
-        "text": "Bicarbonat và protein huyết tương đệm pH; điện giải tạo áp suất thẩm thấu; albumin tạo phần lớn áp suất keo giữ nước trong lòng mạch."
+        "text": "Bicarbonat, protein đệm pH; điện giải tạo áp suất thẩm thấu; albumin tạo áp suất keo giữ nước."
       },
       {
         "key": "B",
-        "text": "Fibrinogen tự đông đặc liên tục để chặn nước thoát ra khỏi mao mạch."
+        "text": "Hồng cầu tạo áp suất keo lòng mạch; ion $\\text{Na}^+$ chỉ tham gia đệm trực tiếp acid mạnh."
       },
       {
         "key": "C",
-        "text": "Kháng thể IgM trực tiếp bơm $\\text{H}^+$ ra khỏi lòng mạch."
+        "text": "Kháng thể $\\text{IgM}$ trực tiếp bơm $\\text{H}^+$ qua thành mao mạch để giữ pH máu ổn định."
       },
       {
         "key": "D",
-        "text": "Hemoglobin tự do trong huyết tương điều chỉnh áp suất thủy tĩnh."
+        "text": "Triglycerid huyết tương giữ nước trong lòng mạch; fibrinogen tạo áp suất thẩm thấu chính."
       }
     ],
     "correctKey": "A",
-    "explanation": "Huyết tương dùng bicarbonat và protein để đệm pH, dùng chất hòa tan (chủ yếu điện giải) tạo áp suất thẩm thấu và dùng albumin tạo phần lớn áp suất keo giữ nước trong lòng mạch.",
+    "explanation": "Huyết tương duy trì hằng tính nội môi qua ba cơ chế phối hợp: hệ đệm bicarbonat ($\\text{HCO}_3^-/\\text{H}_2\\text{CO}_3$) và protein huyết tương trung hòa biến động pH; các chất điện giải (chủ yếu $\\text{Na}^+, \\text{Cl}^-$) tạo phần lớn áp suất thẩm thấu; và albumin (chiếm $\\sim 80\\%$ áp suất keo) giữ nước lại trong lòng mạch.",
     "optionExplanations": {
       "B": "Fibrinogen chỉ chuyển thành lưới fibrin khi đông máu cầm máu, không đông đặc liên tục.",
-      "C": "IgM không phải bơm ion điều hòa pH.",
+      "C": "Kháng thể IgM làm nhiệm vụ miễn dịch đặc hiệu (ngưng kết, hoạt hóa bổ thể), không phải bơm ion $\\text{H}^+$ điều hòa pH máu.",
       "D": "Hemoglobin nằm trong hồng cầu; nếu giải phóng tự do vào huyết tương là dấu hiệu tan máu bệnh lý."
     }
   },
@@ -135,7 +135,7 @@
     "explanation": "Ở người trưởng thành khỏe mạnh, thể tích máu toàn phần chiếm khoảng $6\\text{--}8\\%$ trọng lượng cơ thể (ví dụ khoảng $4{,}2\\text{--}5{,}6\\text{ L}$ ở người $70\\text{ kg}$), lưu thông để vận chuyển chất, bảo vệ và giữ hằng tính nội môi.",
     "optionExplanations": {
       "B": "$15\\%$ là tỷ lệ dịch kẽ và $20\\%$ là tổng dịch ngoại bào, không phải lượng máu.",
-      "C": "$40\\%$ là tỷ lệ của dịch nội bào trong cơ thể.",
+      "C": "$40\\%$ trọng lượng cơ thể là tỷ lệ của toàn bộ dịch nội bào trong cơ thể, không phải thể tích máu toàn phần ($6\\text{--}8\\%$).",
       "D": "$1\\text{--}2\\%$ là quá thấp so với thể tích máu sinh lý bình thường."
     }
   },
@@ -172,11 +172,11 @@
     "options": [
       {
         "key": "A",
-        "text": "Tủy xương đỏ là nơi tạo máu chính; tiền thân lympho T từ tủy xương đến trưởng thành ở tuyến ức; tiểu cầu là mảnh bào tương tách từ mẫu tiểu cầu."
+        "text": "Tủy xương đỏ tạo máu chính; tiền thân lympho T đến tuyến ức trưởng thành; tiểu cầu từ mẫu tiểu cầu."
       },
       {
         "key": "B",
-        "text": "Gan là nơi tạo hồng cầu chính suốt đời; lympho T trưởng thành tại túi noãn hoàng."
+        "text": "Lách là nơi tạo hồng cầu chủ yếu suốt đời trưởng thành; tuyến ức sinh trực tiếp toàn bộ tiểu cầu."
       },
       {
         "key": "C",
@@ -188,7 +188,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Sau sinh, tủy xương đỏ tạo hồng cầu và đa số bạch cầu; tiền thân lympho T xuất phát từ tủy xương rồi trưởng thành ở tuyến ức; tiểu cầu là mảnh bào tương tách từ mẫu tiểu cầu.",
+    "explanation": "Sau sinh, tủy xương đỏ ở xương dẹt và đầu xương dài là cơ quan tạo máu chính sinh hồng cầu, bạch cầu hạt, mono, lympho B và mẫu tiểu cầu (tách bào tương thành tiểu cầu); riêng tế bào tiền thân lympho T di cư từ tủy xương sang tuyến ức để biệt hóa và chọn lọc thành thục.",
     "optionExplanations": {
       "B": "Sau sinh tủy xương đỏ đảm nhiệm tạo máu chính thay cho gan, lách; túi noãn hoàng chỉ có ở phôi sớm.",
       "C": "Tiểu cầu không phải tế bào có nhân hoàn chỉnh mà là mảnh bào tương tách từ mẫu tiểu cầu.",
@@ -200,19 +200,19 @@
     "options": [
       {
         "key": "A",
-        "text": "Chủ yếu vận chuyển $\\text{O}_2$ từ phổi đến mô; ngoài ra vận chuyển $\\text{CO}_2$ từ mô về phổi và đệm pH máu."
+        "text": "Chủ yếu vận chuyển $\\text{O}_2$ từ phổi đến mô; đồng thời chở $\\text{CO}_2$ và đệm pH máu."
       },
       {
         "key": "B",
-        "text": "Chủ yếu tiết kháng thể IgG; ngoài ra thực bào vi khuẩn."
+        "text": "Chủ yếu tiết kháng thể IgG vào huyết tương và trực tiếp thực bào vi khuẩn xâm nhập."
       },
       {
         "key": "C",
-        "text": "Chủ yếu tạo lưới fibrin cầm máu; ngoài ra sản xuất EPO."
+        "text": "Chủ yếu tạo mạng lưới fibrin cầm máu và bài tiết erythropoietin khi mô thiếu oxy."
       },
       {
         "key": "D",
-        "text": "Chủ yếu tổng hợp albumin; ngoài ra dự trữ triglycerid."
+        "text": "Chủ yếu tổng hợp albumin huyết tương tại tuần hoàn và dự trữ triglycerid năng lượng."
       }
     ],
     "correctKey": "A",
@@ -272,7 +272,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Khi mô thiếu $\\text{O}_2$, thận tăng tiết erythropoietin (EPO) kích thích tủy xương tăng sản xuất hồng cầu; khi mô nhận đủ $\\text{O}_2$, thận giảm tiết EPO theo điều hòa ngược âm tính.",
+    "explanation": "Khi mô thiếu $\\text{O}_2$ (lên núi cao, mất máu, suy hô hấp), tế bào quanh ống thận tăng tổng hợp và bài tiết erythropoietin (EPO) vào máu, kích thích tiền thân dòng hồng cầu ở tủy xương tăng sinh và biệt hóa. Khi lượng hồng cầu tăng lên đủ cung cấp $\\text{O}_2$, thận giảm tiết EPO theo cơ chế điều hòa ngược âm tính.",
     "optionExplanations": {
       "B": "Thận là cơ quan tiết EPO chủ yếu, còn tủy xương là cơ quan tạo hồng cầu; ngoài ra khi đủ $\\text{O}_2$ thì thận phải giảm tiết EPO.",
       "C": "Thiếu $\\text{O}_2$ kích thích tăng tạo hồng cầu chứ không làm lách phá hủy hồng cầu.",
@@ -292,7 +292,7 @@
       },
       {
         "key": "C",
-        "text": "Suy thận mạn làm tủy xương chuyển hết sang sản xuất tiểu cầu."
+        "text": "Suy thận mạn làm tủy xương tăng sinh quá mức hồng cầu gây đa hồng cầu nguyên phát."
       },
       {
         "key": "D",
@@ -303,7 +303,7 @@
     "explanation": "Trong suy thận mạn, nhu mô thận bị tổn thương nên không sản xuất đủ hormon erythropoietin (EPO) so với nhu cầu; thiếu tín hiệu EPO khiến tủy xương giảm tạo hồng cầu và dẫn tới thiếu máu mạn.",
     "optionExplanations": {
       "B": "Suy thận mạn gây thiếu hụt EPO chứ không gây tăng tiết EPO.",
-      "C": "Cơ chế thiếu máu trong suy thận mạn là thiếu hormon kích thích sinh hồng cầu (EPO), không phải tủy chuyển hết sang tạo tiểu cầu.",
+      "C": "Thiếu EPO trong suy thận mạn làm tủy xương giảm tạo hồng cầu dẫn đến thiếu máu mạn tính, trái ngược với đa hồng cầu.",
       "D": "Kháng thể IgG do tương bào sản xuất, không phải do thận sản xuất."
     }
   },
@@ -312,7 +312,7 @@
     "options": [
       {
         "key": "A",
-        "text": "Nồng độ Hb thấp hơn ngưỡng theo tuổi, giới và tình trạng thai kỳ, làm giảm khả năng vận chuyển $\\text{O}_2$ của máu."
+        "text": "Nồng độ Hb thấp hơn ngưỡng theo tuổi, giới, thai kỳ, làm giảm khả năng chở $\\text{O}_2$."
       },
       {
         "key": "B",
@@ -328,7 +328,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Thiếu máu được định nghĩa là nồng độ hemoglobin (Hb) thấp hơn ngưỡng quy định theo tuổi, giới và tình trạng thai kỳ, dẫn đến giảm khả năng vận chuyển $\\text{O}_2$ của máu.",
+    "explanation": "Thiếu máu được định nghĩa là tình trạng nồng độ hemoglobin (Hb) trong máu giảm xuống dưới ngưỡng tham chiếu theo tuổi, giới và tình trạng mang thai, dẫn tới giảm khả năng vận chuyển $\\text{O}_2$ từ phổi tới các mô và kích hoạt bù trừ tim mạch, hô hấp.",
     "optionExplanations": {
       "B": "Giảm bạch cầu trung tính là giảm dòng bạch cầu, gây tăng nguy cơ nhiễm trùng chứ không phải định nghĩa thiếu máu.",
       "C": "Giảm áp suất keo gây phù liên quan đến albumin, không phải định nghĩa thiếu máu.",
@@ -336,7 +336,7 @@
     }
   },
   {
-    "prompt": "Theo bảng WHO 2024 trong đề cương, ngưỡng Hb (g/L) chẩn đoán thiếu máu ở nam $15\\text{--}65$ tuổi và nữ $15\\text{--}65$ tuổi không mang thai lần lượt là:",
+    "prompt": "Theo bảng phân loại WHO 2024, ngưỡng nồng độ Hb (g/L) chẩn đoán thiếu máu ở nam $15\\text{--}65$ tuổi và nữ $15\\text{--}65$ tuổi không mang thai lần lượt là:",
     "options": [
       {
         "key": "A",
@@ -359,7 +359,7 @@
     "explanation": "Theo bảng WHO 2024, ngưỡng thiếu máu ở nam $15\\text{--}65$ tuổi là $\\text{Hb} < 130\\text{ g/L}$ và ở nữ $15\\text{--}65$ tuổi không mang thai là $\\text{Hb} < 120\\text{ g/L}$ (thấp hơn ở nữ do khác biệt sinh lý khối hồng cầu theo giới tính).",
     "optionExplanations": {
       "B": "$< 120\\text{ g/L}$ là ngưỡng của nữ không mang thai (hoặc trẻ $12\\text{--}14$ tuổi), còn $< 105\\text{ g/L}$ là ngưỡng của trẻ $6\\text{--}23$ tháng hoặc thai kỳ quý II.",
-      "C": "$< 140\\text{ g/L}$ là mốc giáo trình Y Hà Nội ghi riêng cho trẻ sơ sinh.",
+      "C": "Ngưỡng $\\text{Hb} < 140\\text{ g/L}$ được áp dụng riêng cho trẻ sơ sinh đủ tháng (do Hb bào thai ban đầu cao), không dùng cho người trưởng thành.",
       "D": "$< 115\\text{ g/L}$ áp dụng cho trẻ $5\\text{--}11$ tuổi và $< 110\\text{ g/L}$ cho trẻ $24\\text{--}59$ tháng hoặc thai kỳ quý I, III."
     }
   },
@@ -412,19 +412,19 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Bé $18$ tháng tuổi thuộc nhóm $6\\text{--}23$ tháng, có ngưỡng thiếu máu theo WHO 2024 là $\\text{Hb} < 105\\text{ g/L}$. Giá trị $102\\text{ g/L}$ thấp hơn ngưỡng nên là thiếu máu.",
+    "explanation": "Theo bảng WHO 2024, trẻ $6\\text{--}23$ tháng tuổi có ngưỡng chẩn đoán thiếu máu là $\\text{Hb} < 105\\text{ g/L}$ (thấp hơn người lớn do đặc điểm sinh lý tạo máu và tăng trưởng thể tích tuần hoàn nhanh ở nhũ nhi). Bé $18$ tháng tuổi có $\\text{Hb} = 102\\text{ g/L} < 105\\text{ g/L}$ nên được xác định là thiếu máu.",
     "optionExplanations": {
       "B": "Không có ngưỡng $< 95\\text{ g/L}$ trong bảng WHO 2024.",
       "C": "Ngưỡng cho trẻ $6\\text{--}23$ tháng là $< 105\\text{ g/L}$, không phải $< 100\\text{ g/L}$.",
-      "D": "Mốc $< 140\\text{ g/L}$ của giáo trình Y Hà Nội chỉ ghi riêng cho trẻ sơ sinh."
+      "D": "Ngưỡng $\\text{Hb} < 140\\text{ g/L}$ là mốc sinh lý lâm sàng riêng cho trẻ sơ sinh ngay sau đẻ, không áp dụng cho trẻ $18$ tháng tuổi."
     }
   },
   {
-    "prompt": "Riêng đối với trẻ sơ sinh, giáo trình Sinh lý học Y Hà Nội ghi nhận mốc Hb chẩn đoán thiếu máu là:",
+    "prompt": "Riêng đối với trẻ sơ sinh đủ tháng (có nồng độ hemoglobin bào thai ban đầu rất cao), ngưỡng Hb chẩn đoán thiếu máu lâm sàng thường ghi nhận là:",
     "options": [
       {
         "key": "A",
-        "text": "$\\text{Hb} < 140\\text{ g/L}$ (khi áp dụng cần đối chiếu theo tuổi thai và tuổi sau sinh)."
+        "text": "$\\text{Hb} < 140\\text{ g/L}$."
       },
       {
         "key": "B",
@@ -440,7 +440,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Riêng trẻ sơ sinh có nồng độ Hb sinh lý ban đầu cao hơn trẻ lớn và người trưởng thành, nên giáo trình Y Hà Nội ghi nhận mốc chẩn đoán thiếu máu là $\\text{Hb} < 140\\text{ g/L}$ (khi áp dụng cần đối chiếu thêm tuổi thai và tuổi sau sinh).",
+    "explanation": "Trẻ sơ sinh có nồng độ Hb sinh lý ban đầu rất cao (ưu thế HbF thích nghi môi trường ít $\\text{O}_2$ trong tử cung), vì vậy ngưỡng chẩn đoán thiếu máu lâm sàng đối với trẻ sơ sinh là $\\text{Hb} < 140\\text{ g/L}$ (khi đánh giá thực tế cần đối chiếu thêm theo tuổi thai và số ngày sau sinh).",
     "optionExplanations": {
       "B": "$< 105\\text{ g/L}$ là mốc WHO 2024 cho trẻ $6\\text{--}23$ tháng tuổi và thai kỳ quý II.",
       "C": "$< 110\\text{ g/L}$ là mốc WHO 2024 cho trẻ $24\\text{--}59$ tháng tuổi và thai kỳ quý I, III.",
@@ -468,7 +468,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Thiếu máu làm giảm nồng độ Hb, khiến mô nhận ít $\\text{O}_2$ hơn, gây mệt, da niêm nhợt, hụt hơi và tim phải đập nhanh để bù trừ.",
+    "explanation": "Giảm nồng độ Hb làm giảm lượng $\\text{O}_2$ giao tới mô (thiếu oxy mô), khiến người bệnh mệt mỏi, chóng mặt, niêm mạc nhợt, khó thở khi gắng sức và kích hoạt phản xạ giao cảm làm tim đập nhanh, tăng cung lượng tim bù trừ.",
     "optionExplanations": {
       "B": "Tăng áp suất keo huyết tương không phải nguyên nhân gây thiếu oxy mô và da niêm nhợt trong thiếu máu.",
       "C": "Giảm tiểu cầu gây chảy máu chứ không gây tăng đông và không trực tiếp gây mệt, da niêm nhợt nếu không mất máu.",
@@ -480,11 +480,11 @@
     "options": [
       {
         "key": "A",
-        "text": "Giảm bạch cầu làm tăng nguy cơ nhiễm trùng; giảm tiểu cầu làm cầm máu kém, dễ bầm tím, xuất huyết dưới da hoặc chảy máu niêm mạc."
+        "text": "Giảm bạch cầu dễ nhiễm trùng; giảm tiểu cầu gây cầm máu kém, dễ bầm tím, xuất huyết."
       },
       {
         "key": "B",
-        "text": "Giảm bạch cầu gây chảy máu niêm mạc; giảm tiểu cầu gây da niêm nhợt."
+        "text": "Giảm bạch cầu gây đa hồng cầu thứ phát; giảm tiểu cầu gây tăng đường huyết đói kéo dài."
       },
       {
         "key": "C",
@@ -552,7 +552,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Người nhóm máu A (kiểu gen AA hoặc AO) có kháng nguyên A trên hồng cầu và có kháng thể tự nhiên anti-B trong huyết tương.",
+    "explanation": "Theo quy luật Landsteiner của hệ nhóm máu ABO, người nhóm máu A (kiểu gen AA hoặc AO) mang kháng nguyên A trên màng hồng cầu và hình thành tự nhiên kháng thể anti-B (chủ yếu IgM) trong huyết tương chống lại kháng nguyên ngoại lai không có trên hồng cầu mình, giúp định hướng an toàn truyền máu.",
     "optionExplanations": {
       "B": "Kháng nguyên B và kháng thể anti-A thuộc về người nhóm máu B.",
       "C": "Có cả A và B trên hồng cầu, không có anti-A và anti-B là đặc điểm của nhóm máu AB.",
@@ -580,15 +580,15 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Người nhóm máu AB (kiểu gen AB) biểu hiện cả hai kháng nguyên A và B trên màng hồng cầu và không có kháng thể anti-A hay anti-B trong huyết tương.",
+    "explanation": "Người nhóm máu AB (kiểu gen đồng trội AB) biểu hiện đồng thời cả kháng nguyên A và B trên màng hồng cầu nên không sản sinh kháng thể anti-A hay anti-B trong huyết tương. Nhờ không có kháng thể chống A/B sẵn có, người nhóm AB có thể nhận khối hồng cầu từ các nhóm ABO phù hợp Rh trong cấp cứu.",
     "optionExplanations": {
-      "B": "Đây là đặc điểm của nhóm máu O.",
+      "B": "Không có kháng nguyên A, B trên hồng cầu và có cả anti-A lẫn anti-B trong huyết tương là đặc điểm của nhóm máu O, trái ngược hoàn toàn với nhóm AB.",
       "C": "Nếu cùng tồn tại kháng nguyên A và kháng thể anti-A sẽ gây ngưng kết hồng cầu tự thân.",
       "D": "Sự hiện diện đồng thời cả kháng nguyên và kháng thể tương ứng sẽ gây tan máu."
     }
   },
   {
-    "prompt": "Một cặp vợ chồng đều có nhóm máu A (kiểu gen dị hợp tử AO) và nhóm máu B (kiểu gen dị hợp tử BO). Con của họ có thể mang nhóm máu nào?",
+    "prompt": "Một cặp vợ chồng trong đó một người có nhóm máu A (kiểu gen dị hợp tử AO) và người kia có nhóm máu B (kiểu gen dị hợp tử BO). Theo quy luật di truyền hệ ABO, con của họ có thể mang nhóm máu nào?",
     "options": [
       {
         "key": "A",
@@ -608,7 +608,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Phép lai $\\text{AO} \\times \\text{BO}$ tạo ra bốn tổ hợp kiểu gen là $\\text{AB}$ (nhóm AB), $\\text{AO}$ (nhóm A), $\\text{BO}$ (nhóm B) và $\\text{OO}$ (nhóm O).",
+    "explanation": "Phép lai $\\text{AO} \\times \\text{BO}$ phân ly độc lập tạo ra bốn tổ hợp kiểu gen với xác suất ngang nhau ($25\\%$ mỗi loại): $\\text{AB}$ (nhóm AB), $\\text{AO}$ (nhóm A), $\\text{BO}$ (nhóm B) và $\\text{OO}$ (nhóm O).",
     "optionExplanations": {
       "B": "Chỉ sinh ra nhóm AB khi bố mẹ là đồng hợp tử $\\text{AA} \\times \\text{BB}$.",
       "C": "Vì cả bố và mẹ đều mang alen lặn O nên hoàn toàn có thể sinh con $\\text{OO}$ (nhóm O).",
@@ -664,7 +664,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Theo thống kê tần suất phân bố hệ nhóm máu ABO tại Việt Nam được nêu trong đề cương, nhóm máu O có tỷ lệ cao nhất trong dân số, còn nhóm máu AB có tỷ lệ thấp nhất.",
+    "explanation": "Theo phân bố dịch tễ hệ nhóm máu ABO trong quần thể người Việt Nam, nhóm máu O chiếm tỷ lệ cao nhất (khoảng $42\\text{--}45\\%$), tiếp theo là nhóm B và nhóm A, còn nhóm máu AB chiếm tỷ lệ thấp nhất (chỉ khoảng $4\\text{--}6\\%$).",
     "optionExplanations": {
       "B": "Phương án này đảo ngược hoàn toàn thực tế phân bố nhóm máu ở Việt Nam.",
       "C": "Nhóm AB là nhóm hiếm nhất ở Việt Nam nên không thể cùng nhóm A chiếm trên $90\\%$.",
@@ -695,7 +695,7 @@
     "explanation": "Hệ nhóm máu Rh phân loại dựa vào kháng nguyên D trên màng hồng cầu: người có kháng nguyên D là $\\text{Rh}^+$ (thường do có ít nhất một bản sao gen RHD hoạt động), còn người thiếu kháng nguyên D là $\\text{Rh}^-$.",
     "optionExplanations": {
       "B": "Kháng nguyên A thuộc hệ nhóm máu ABO, không phải hệ Rh.",
-      "C": "Kháng nguyên B thuộc hệ nhóm máu ABO.",
+      "C": "Kháng nguyên B thuộc hệ nhóm máu ABO, hoàn toàn độc lập với kháng nguyên D (và các kháng nguyên C, c, E, e) của hệ Rh.",
       "D": "C5b–C9 là phức hợp tấn công màng của hệ thống bổ thể, không phải kháng nguyên hồng cầu hệ Rh."
     }
   },
@@ -732,23 +732,23 @@
     "options": [
       {
         "key": "A",
-        "text": "Anti-D chủ yếu là IgG và được người $\\text{Rh}^-$ tạo ra sau khi tiếp xúc hồng cầu $\\text{Rh}^+$ qua truyền máu hoặc thai kỳ, không có sẵn tự nhiên."
+        "text": "Anti-D chủ yếu là IgG, hình thành sau khi người $\\text{Rh}^-$ tiếp xúc với hồng cầu $\\text{Rh}^+$."
       },
       {
         "key": "B",
-        "text": "Anti-D luôn có sẵn tự nhiên ngay sau sinh ở tất cả người $\\text{Rh}^-$ và chủ yếu là IgM."
+        "text": "Anti-D là kháng thể tự nhiên lớp IgM có sẵn từ sơ sinh ở mọi người $\\text{Rh}^-$."
       },
       {
         "key": "C",
-        "text": "Anti-D chủ yếu là IgE gây hen dị ứng."
+        "text": "Anti-D chỉ xuất hiện ở người $\\text{Rh}^+$ và không bao giờ đi qua được hàng rào nhau thai."
       },
       {
         "key": "D",
-        "text": "Anti-D chỉ được tạo ra ở người $\\text{Rh}^+$ khi tiếp xúc hồng cầu nhóm O."
+        "text": "Anti-D chỉ được tạo ra khi thiếu vitamin $\\text{B}_{12}$ hoặc thiếu sắt kéo dài ở người lớn."
       }
     ],
     "correctKey": "A",
-    "explanation": "Kháng thể anti-D chủ yếu thuộc lớp IgG và không hình thành tự nhiên; người $\\text{Rh}^-$ chỉ tạo anti-D sau khi tiếp xúc với hồng cầu $\\text{Rh}^+$ qua truyền máu hoặc mang thai.",
+    "explanation": "Khác với kháng thể tự nhiên hệ ABO (chủ yếu IgM), kháng thể anti-D là kháng thể miễn dịch chủ yếu thuộc lớp IgG; người $\\text{Rh}^-$ chỉ sinh anti-D sau khi mẫn cảm với hồng cầu $\\text{Rh}^+$ (qua truyền máu hoặc thai kỳ). Vì là IgG, anti-D có thể qua nhau thai ở lần mang thai sau gây bệnh tan máu sơ sinh.",
     "optionExplanations": {
       "B": "Có sẵn tự nhiên sau sinh và chủ yếu là IgM là đặc điểm của anti-A và anti-B, không phải anti-D.",
       "C": "IgE liên quan đến quá mẫn typ I, không phải lớp kháng thể chính của anti-D.",
@@ -760,11 +760,11 @@
     "options": [
       {
         "key": "A",
-        "text": "Sau khi cơ thể người mẹ $\\text{Rh}^-$ tiếp xúc với hồng cầu $\\text{Rh}^+$ của thai nhi trong thai kỳ hoặc lúc sinh."
+        "text": "Kháng thể anti-D (IgG) của mẹ qua nhau thai gắn hồng cầu thai $\\text{Rh}^+$ gây tan máu."
       },
       {
         "key": "B",
-        "text": "Người mẹ đã có sẵn anti-D bẩm sinh từ lúc mới chào đời."
+        "text": "Kháng thể IgM từ sữa mẹ truyền trực tiếp qua đường tiêu hóa gây ngưng kết hồng cầu."
       },
       {
         "key": "C",
@@ -788,11 +788,11 @@
     "options": [
       {
         "key": "A",
-        "text": "Kháng thể anti-A trong huyết tương người nhận nhóm O gắn lên hồng cầu nhóm A người cho, hoạt hóa bổ thể gây tan máu."
+        "text": "Anti-A trong huyết tương người nhận nhóm O gắn hồng cầu nhóm A người cho, hoạt hóa bổ thể."
       },
       {
         "key": "B",
-        "text": "Người nhận nhóm O không có anti-A nên hồng cầu nhóm A sống đủ $120$ ngày."
+        "text": "Hồng cầu nhóm A của người cho tự tiết ra erythropoietin gây phá hủy tủy xương người nhận."
       },
       {
         "key": "C",
@@ -872,7 +872,7 @@
     "options": [
       {
         "key": "A",
-        "text": "Được xếp vào thiếu máu vì nam $15\\text{--}65$ tuổi có ngưỡng thiếu máu là $\\text{Hb} < 130\\text{ g/L}$."
+        "text": "Được xếp vào thiếu máu vì ngưỡng ở nam $15\\text{--}65$ tuổi là $\\text{Hb} < 130\\text{ g/L}$."
       },
       {
         "key": "B",
@@ -888,7 +888,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Theo WHO 2024, ngưỡng thiếu máu ở nam $15\\text{--}65$ tuổi là $\\text{Hb} < 130\\text{ g/L}$. Vì $126\\text{ g/L} < 130\\text{ g/L}$ nên bệnh nhân này bị thiếu máu.",
+    "explanation": "Theo bảng WHO 2024, ngưỡng chẩn đoán thiếu máu ở nam giới $15\\text{--}65$ tuổi là $\\text{Hb} < 130\\text{ g/L}$ (cao hơn nữ giới do androgen kích thích sản xuất erythropoietin và khối cơ lớn hơn). Vì $\\text{Hb} = 126\\text{ g/L} < 130\\text{ g/L}$ nên người bệnh này đã ở mức thiếu máu.",
     "optionExplanations": {
       "B": "Mốc $< 120\\text{ g/L}$ là của nữ không mang thai $15\\text{--}65$ tuổi hoặc trẻ $12\\text{--}14$ tuổi, không phải của nam trưởng thành.",
       "C": "Mốc $< 115\\text{ g/L}$ áp dụng cho trẻ $5\\text{--}11$ tuổi.",
@@ -916,11 +916,11 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Theo bảng WHO 2024, ngưỡng thiếu máu theo quý thai kỳ là quý I $< 110$, quý II $< 105$ và quý III $< 110\\text{ g/L}$. Ở quý II, $\\text{Hb} = 108\\text{ g/L}$ chưa thấp hơn $105\\text{ g/L}$.",
+    "explanation": "Theo bảng WHO 2024, ngưỡng thiếu máu thai kỳ là quý I $< 110\\text{ g/L}$, quý II $< 105\\text{ g/L}$ và quý III $< 110\\text{ g/L}$ (giảm thấp hơn ở quý II do thể tích huyết tương tăng nhanh hơn khối hồng cầu gây pha loãng máu sinh lý). Do đó ở quý II, $\\text{Hb} = 108\\text{ g/L}$ vẫn đạt ngưỡng bình thường.",
     "optionExplanations": {
       "B": "Không dùng ngưỡng $120\\text{ g/L}$ của nữ không mang thai để đánh giá phụ nữ đang mang thai quý II.",
       "C": "Ngưỡng $< 110\\text{ g/L}$ áp dụng cho quý I và quý III, còn quý II là $< 105\\text{ g/L}$.",
-      "D": "Mốc $< 140\\text{ g/L}$ là của trẻ sơ sinh theo giáo trình Y Hà Nội."
+      "D": "Ngưỡng $\\text{Hb} < 140\\text{ g/L}$ áp dụng cho trẻ sơ sinh ngay sau sinh, không dùng cho phụ nữ mang thai quý II."
     }
   },
   {
@@ -974,9 +974,9 @@
     "correctKey": "A",
     "explanation": "Phát biểu này SAI vì sau sinh, tiền thân lympho T xuất phát từ tủy xương rồi di chuyển đến tuyến ức để trưởng thành (chứ không phải từ tuyến ức vào tủy xương). Hồng cầu và đa số bạch cầu tạo tại tủy xương đỏ, còn tiểu cầu là mảnh bào tương của mẫu tiểu cầu.",
     "optionExplanations": {
-      "B": "Đây là thông tin đúng về nơi tạo hồng cầu và đa số bạch cầu sau sinh.",
-      "C": "Đây là mô tả chính xác nguồn gốc của tiểu cầu từ mẫu tiểu cầu.",
-      "D": "Đây là trình tự đúng của tạo máu thời kỳ bào thai: túi noãn hoàng $\\rightarrow$ gan và lách $\\rightarrow$ tủy xương."
+      "B": "Sau sinh, tủy xương đỏ là nơi sản sinh hồng cầu và hầu hết các dòng bạch cầu trong suốt đời trưởng thành.",
+      "C": "Tiểu cầu không có nhân mà là các mảnh bào tương tách ra từ mẫu tiểu cầu khổng lồ trong tủy xương.",
+      "D": "Trong thời kỳ phôi thai, tạo máu chuyển dịch tuần tự từ túi noãn hoàng sang gan, lách rồi mới định cư ở tủy xương."
     }
   },
   {
@@ -1000,7 +1000,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Với tỷ lệ $6\\text{--}8\\%$ trọng lượng cơ thể, người nặng $50\\text{ kg}$ có khối lượng máu khoảng $50 \\times 6\\% = 3{,}0\\text{ kg}$ đến $50 \\times 8\\% = 4{,}0\\text{ kg}$.",
+    "explanation": "Ở người trưởng thành khỏe mạnh, tổng khối lượng máu chiếm khoảng $6\\text{--}8\\%$ trọng lượng cơ thể (tương đương $70\\text{--}75\\text{ mL/kg}$). Với người nặng $50\\text{ kg}$, lượng máu dao động từ $50 \\times 6\\% = 3{,}0\\text{ kg}$ đến $50 \\times 8\\% = 4{,}0\\text{ kg}$ (khoảng $3\\text{--}4\\text{ L}$).",
     "optionExplanations": {
       "B": "$7{,}5\\text{--}10{,}0\\text{ kg}$ ứng với $15\\text{--}20\\%$ trọng lượng cơ thể (khoang dịch kẽ hoặc dịch ngoại bào).",
       "C": "$15{,}0\\text{--}20{,}0\\text{ kg}$ ứng với $30\\text{--}40\\%$ trọng lượng cơ thể (dịch nội bào).",
@@ -1056,7 +1056,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Ngưỡng thiếu máu theo WHO 2024: trẻ $6\\text{--}23$ tháng ($< 105\\text{ g/L}$) $\\rightarrow$ $108$ là không thiếu máu; thai kỳ quý I ($< 110\\text{ g/L}$) $\\rightarrow$ $108$ là thiếu máu; thai kỳ quý II ($< 105\\text{ g/L}$) $\\rightarrow$ $108$ là không thiếu máu.",
+    "explanation": "Đối chiếu trực tiếp bảng WHO 2024 cho cùng giá trị $\\text{Hb} = 108\\text{ g/L}$: trẻ $6\\text{--}23$ tháng có ngưỡng $< 105\\text{ g/L}$ nên không thiếu máu; phụ nữ mang thai quý I có ngưỡng $< 110\\text{ g/L}$ nên là thiếu máu; thai kỳ quý II có ngưỡng $< 105\\text{ g/L}$ (do pha loãng máu sinh lý mạnh) nên không thiếu máu.",
     "optionExplanations": {
       "B": "Trẻ $15$ tháng tuổi và thai phụ quý II đều có ngưỡng $< 105\\text{ g/L}$ nên $108\\text{ g/L}$ chưa bị thiếu máu.",
       "C": "Thai phụ quý I có ngưỡng $< 110\\text{ g/L}$ nên $108\\text{ g/L}$ là thiếu máu.",
@@ -1064,11 +1064,11 @@
     }
   },
   {
-    "prompt": "Một trẻ sơ sinh đủ tháng có $\\text{Hb} = 135\\text{ g/L}$ và một trẻ $13$ tuổi có $\\text{Hb} = 122\\text{ g/L}$. Theo mốc giáo trình Y Hà Nội cho trẻ sơ sinh ($< 140\\text{ g/L}$) và bảng WHO 2024 cho trẻ $12\\text{--}14$ tuổi ($< 120\\text{ g/L}$), nhận định đúng là:",
+    "prompt": "Một trẻ sơ sinh đủ tháng có $\\text{Hb} = 135\\text{ g/L}$ và một trẻ $13$ tuổi có $\\text{Hb} = 122\\text{ g/L}$. Đối chiếu ngưỡng thiếu máu sơ sinh ($< 140\\text{ g/L}$) và ngưỡng WHO 2024 cho trẻ $12\\text{--}14$ tuổi ($< 120\\text{ g/L}$), nhận định đúng là:",
     "options": [
       {
         "key": "A",
-        "text": "Trẻ sơ sinh dưới ngưỡng ($< 140\\text{ g/L}$); trẻ $13$ tuổi đạt ngưỡng bình thường ($\\ge 120\\text{ g/L}$)."
+        "text": "Trẻ sơ sinh dưới ngưỡng ($< 140\\text{ g/L}$); trẻ $13$ tuổi đạt bình thường ($\\ge 120\\text{ g/L}$)."
       },
       {
         "key": "B",
@@ -1084,10 +1084,10 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Giáo trình Y Hà Nội ghi mốc thiếu máu riêng ở trẻ sơ sinh là $\\text{Hb} < 140\\text{ g/L}$ (nên $135\\text{ g/L}$ là dưới ngưỡng); còn nhóm $12\\text{--}14$ tuổi theo WHO 2024 là $< 120\\text{ g/L}$ (nên $122\\text{ g/L}$ là bình thường).",
+    "explanation": "Trẻ sơ sinh có dự trữ Hb bào thai cao nên ngưỡng đánh giá thiếu máu sơ sinh là $\\text{Hb} < 140\\text{ g/L}$ (do đó $135\\text{ g/L}$ là dưới ngưỡng); còn nhóm trẻ $12\\text{--}14$ tuổi theo WHO 2024 có ngưỡng $< 120\\text{ g/L}$ (nên $122\\text{ g/L}$ là bình thường).",
     "optionExplanations": {
       "B": "Không áp dụng ngưỡng $120\\text{ g/L}$ cho trẻ sơ sinh.",
-      "C": "Phương án này đảo ngược kết quả của hai trẻ.",
+      "C": "Phương án này đảo ngược kết luận ở cả hai đối tượng: sơ sinh $135\\text{ g/L} < 140\\text{ g/L}$ là dưới ngưỡng, còn trẻ $13$ tuổi $122\\text{ g/L} \\ge 120\\text{ g/L}$ là bình thường.",
       "D": "Không áp dụng mốc $140\\text{ g/L}$ của trẻ sơ sinh cho trẻ $13$ tuổi."
     }
   },
@@ -1096,7 +1096,7 @@
     "options": [
       {
         "key": "A",
-        "text": "$0\\%$ (không thể sinh con nhóm O)."
+        "text": "$0\\%$."
       },
       {
         "key": "B",
@@ -1112,11 +1112,11 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Phép lai $\\text{AB} \\times \\text{AB}$ chỉ tạo ra các kiểu gen $\\text{AA}$ (nhóm A), $\\text{AB}$ (nhóm AB) và $\\text{BB}$ (nhóm B). Do không có alen lặn O nào từ bố mẹ nên xác suất sinh con nhóm O ($\text{OO}$) là $0\\%$.",
+    "explanation": "Các alen $I^A$ và $I^B$ đồng trội so với alen lặn $i$ ($O$). Phép lai $\\text{AB} \\times \\text{AB}$ chỉ tạo ra các kiểu gen $\\text{AA}$ (nhóm A), $\\text{AB}$ (nhóm AB) và $\\text{BB}$ (nhóm B); do cả bố lẫn mẹ đều không mang alen lặn $O$ nên xác suất sinh con nhóm O ($\\text{OO}$) là $0\\%$.",
     "optionExplanations": {
       "B": "Xác suất $25\\%$ sinh con nhóm O chỉ xảy ra khi bố mẹ có alen O (như $\\text{AO} \\times \\text{BO}$ hoặc $\\text{AO} \\times \\text{AO}$).",
       "C": "Xác suất $50\\%$ là tỷ lệ sinh con nhóm AB trong phép lai $\\text{AB} \\times \\text{AB}$, không phải nhóm O.",
-      "D": "Cả bố và mẹ nhóm AB đều không mang alen O."
+      "D": "Không thể có xác suất $75\\%$ sinh con nhóm O vì cả bố và mẹ nhóm máu AB đều không mang alen lặn O nào trong kiểu gen."
     }
   },
   {
@@ -1152,23 +1152,23 @@
     "options": [
       {
         "key": "A",
-        "text": "Chở $\\text{CO}_2$ và đệm pH – Tạo áp suất keo giữ nước – Tạo lưới fibrin cầm máu – Nhận diện, loại bỏ tác nhân gây bệnh."
+        "text": "Chở $\\text{CO}_2$, đệm pH – Giữ nước lòng mạch – Cầm máu – Bảo vệ cơ thể."
       },
       {
         "key": "B",
-        "text": "Tạo lưới fibrin – Chở $\\text{O}_2$ chính – Tạo áp suất keo – Đệm pH."
+        "text": "Cầm máu – Chở $\\text{O}_2$ – Tạo áp suất thẩm thấu – Dự trữ glycogen."
       },
       {
         "key": "C",
-        "text": "Nhận diện tác nhân – Tạo lưới fibrin – Chở $\\text{CO}_2$ – Tạo áp suất keo."
+        "text": "Bảo vệ cơ thể – Tạo áp suất keo – Đệm pH máu – Tổng hợp hemoglobin."
       },
       {
         "key": "D",
-        "text": "Tạo áp suất keo – Đệm pH – Nhận diện tác nhân – Tạo lưới fibrin."
+        "text": "Giữ nước lòng mạch – Cầm máu – Chở $\\text{CO}_2$ – Vận chuyển oxy chính."
       }
     ],
     "correctKey": "A",
-    "explanation": "Huyết tương dùng $\\text{HCO}_3^-$ để chở phần lớn $\\text{CO}_2$ và đệm pH; dùng albumin tạo phần lớn áp suất keo giữ nước; dùng fibrinogen tạo lưới fibrin cầm máu; dùng kháng thể và bổ thể bảo vệ chống tác nhân gây bệnh.",
+    "explanation": "Huyết tương đảm nhiệm bốn nhóm chức năng huyết học gắn với từng thành phần: $\\text{HCO}_3^-$ vận chuyển phần lớn $\\text{CO}_2$ và đệm pH; albumin tạo $\\sim 80\\%$ áp suất keo giữ nước lòng mạch; fibrinogen tạo lưới fibrin cầm máu; và kháng thể cùng bổ thể bảo vệ chống tác nhân gây bệnh.",
     "optionExplanations": {
       "B": "Bicarbonat không tạo lưới fibrin và albumin không phải chất chở $\\text{O}_2$ chính.",
       "C": "Phương án này đảo lộn thứ tự vai trò của bốn thành phần.",
@@ -1224,11 +1224,11 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Phát biểu (1), (3) và (4) đúng theo đề cương. Phát biểu (2) sai vì ngoài chức năng chính vận chuyển $\\text{O}_2$ từ phổi đến mô, hồng cầu còn tham gia vận chuyển $\\text{CO}_2$ từ mô về phổi và đệm pH máu nhờ hệ đệm hemoglobin.",
+    "explanation": "Phát biểu (1), (3) và (4) đều đúng với sinh lý hồng cầu và vai trò của thận trong tiết erythropoietin (EPO). Phát biểu (2) sai vì ngoài vận chuyển $\\text{O}_2$, hồng cầu còn chuyển phần lớn $\\text{CO}_2$ thành $\\text{HCO}_3^-$ qua enzym carbonic anhydrase và đệm pH máu bằng hệ đệm hemoglobin.",
     "optionExplanations": {
-      "B": "Phát biểu (2) sai vì hồng cầu có tham gia chở $\\text{CO}_2$ và đệm pH máu.",
-      "C": "Phát biểu (2) sai và bỏ sót (1), (3).",
-      "D": "Phát biểu (2) sai vì hồng cầu có tham gia chở $\\text{CO}_2$ và đệm pH máu."
+      "B": "Phát biểu (2) sai vì hồng cầu có enzym carbonic anhydrase và hemoglobin tham gia tích cực vào vận chuyển $\\text{CO}_2$ và đệm pH máu.",
+      "C": "Phát biểu (2) sai về vai trò $\\text{CO}_2$/pH của hồng cầu, đồng thời phương án này bỏ sót hai phát biểu đúng là (1) và (3).",
+      "D": "Phát biểu (2) sai vì hồng cầu tham gia chở $\\text{CO}_2$ và đệm pH, đồng thời chọn (1) và (2) đã bỏ sót hai phát biểu đúng là (3) và (4)."
     }
   },
   {
@@ -1255,8 +1255,8 @@
     "explanation": "Có $3$ phát biểu đúng: (1) tần suất ABO ở Việt Nam O cao nhất, AB thấp nhất; (2) anti-A/anti-B tự nhiên chủ yếu IgM (nhóm O có thể có IgG); (4) anti-D chủ yếu IgG. Phát biểu (3) sai vì người $\\text{Rh}^-$ không có sẵn anti-D tự nhiên mà chỉ tạo anti-D sau khi tiếp xúc hồng cầu $\\text{Rh}^+$.",
     "optionExplanations": {
       "B": "Phát biểu (3) sai vì anti-D là kháng thể miễn dịch, không hình thành tự nhiên ngay sau sinh.",
-      "C": "Cả ba phát biểu (1), (2) và (4) đều đúng.",
-      "D": "Có nhiều hơn $1$ phát biểu đúng."
+      "C": "Không chỉ có $2$ mà cả $3$ phát biểu (1), (2) và (4) đều đúng về tần suất nhóm máu ở Việt Nam, lớp kháng thể ABO và Rh; chỉ (3) sai.",
+      "D": "Có tới $3$ phát biểu đúng là (1), (2) và (4); chỉ phát biểu (3) sai vì người $\\text{Rh}^-$ không có sẵn kháng thể anti-D tự nhiên từ lúc mới sinh."
     }
   },
   {
@@ -1264,7 +1264,7 @@
     "options": [
       {
         "key": "A",
-        "text": "Vì huyết tương người nhóm AB không có anti-A và anti-B; còn huyết tương người nhóm O có cả anti-A và anti-B."
+        "text": "Huyết tương người nhóm AB không có anti-A, anti-B; huyết tương người nhóm O có cả hai."
       },
       {
         "key": "B",
@@ -1283,7 +1283,7 @@
     "explanation": "Khi truyền khối hồng cầu, cần tránh kháng thể của người nhận tấn công kháng nguyên trên hồng cầu người cho. Người AB không có anti-A, anti-B; người O có cả anti-A, anti-B nên sẽ ngưng kết hồng cầu mang A hoặc B.",
     "optionExplanations": {
       "B": "Hồng cầu nhóm AB mang cả hai kháng nguyên A và B, không phải không có kháng nguyên.",
-      "C": "Huyết tương người nhóm O có cả anti-A và anti-B.",
+      "C": "Người nhóm máu O luôn có sẵn cả hai kháng thể tự nhiên anti-A và anti-B trong huyết tương nên dễ gây tan máu hồng cầu A/B/AB.",
       "D": "Kháng nguyên D thuộc hệ Rh (độc lập với hệ ABO), không phải đặc trưng riêng của nhóm O."
     }
   },
@@ -1292,11 +1292,11 @@
     "options": [
       {
         "key": "A",
-        "text": "Âm tính (chưa có anti-D) vì người $\\text{Rh}^-$ chỉ tạo anti-D sau khi tiếp xúc hồng cầu $\\text{Rh}^+$."
+        "text": "Âm tính vì người $\\text{Rh}^-$ chỉ tạo anti-D sau khi tiếp xúc hồng cầu $\\text{Rh}^+$."
       },
       {
         "key": "B",
-        "text": "Dương tính mạnh với anti-D lớp IgM tự nhiên."
+        "text": "Dương tính mạnh với anti-D lớp IgM có sẵn tự nhiên từ sơ sinh."
       },
       {
         "key": "C",
@@ -1312,7 +1312,7 @@
     "optionExplanations": {
       "B": "Anti-D không hình thành tự nhiên như IgM anti-A/anti-B.",
       "C": "Nhóm máu O không làm xuất hiện kháng thể anti-D tự nhiên.",
-      "D": "Hệ Rh độc lập với kháng nguyên A của hệ ABO."
+      "D": "Hệ nhóm máu Rh (kháng nguyên D) di truyền và xét nghiệm độc lập hoàn toàn với kháng nguyên A hoặc B của hệ ABO."
     }
   },
   {
@@ -1338,9 +1338,9 @@
     "correctKey": "A",
     "explanation": "Phát biểu này SAI vì phần lớn $\\text{O}_2$ được hemoglobin trong hồng cầu chuyên chở (chỉ một phần rất nhỏ hòa tan trong huyết tương). Ngược lại, phần lớn $\\text{CO}_2$ lưu hành trong huyết tương dưới dạng ion bicarbonat ($\\text{HCO}_3^-$), đồng thời bicarbonat và protein huyết tương tham gia đệm pH.",
     "optionExplanations": {
-      "B": "Đây là thông tin đúng về dạng lưu hành chính của $\\text{CO}_2$ trong huyết tương.",
-      "C": "Đây là thông tin đúng về vai trò của hemoglobin.",
-      "D": "Đây là thông tin đúng về hệ đệm của huyết tương."
+      "B": "Khi trẻ sơ sinh mang $\\text{Rh}^+$ có nguy cơ kích thích mẹ $\\text{Rh}^-$ tạo anti-D (IgG) sau lần sinh đầu, gây tan máu ở thai $\\text{Rh}^+$ lần sau.",
+      "C": "Người nhóm máu O có cả anti-A và anti-B trong huyết tương nên truyền huyết tương toàn phần nhóm O có thể làm tan máu người nhận nhóm A/B/AB.",
+      "D": "Ở người không có gen RHD hoạt động ($\\text{Rh}^-$), phản ứng tìm kháng thể anti-D sẽ âm tính nếu họ chưa từng tiếp xúc với hồng cầu $\\text{Rh}^+$."
     }
   },
   {
@@ -1360,7 +1360,7 @@
       },
       {
         "key": "D",
-        "text": "Gan chuyển toàn bộ hemoglobin thành fibrinogen."
+        "text": "Gan tăng tổng hợp ferritin và chuyển hóa toàn bộ hemoglobin thành acid uric."
       }
     ],
     "correctKey": "A",
@@ -1368,7 +1368,7 @@
     "optionExplanations": {
       "B": "Tăng tiết EPO khi mô đã đủ $\\text{O}_2$ sẽ tạo vòng dương tính gây đa hồng cầu bất thường.",
       "C": "Điều hòa sinh hồng cầu qua EPO không phá hủy mẫu tiểu cầu.",
-      "D": "Gan không chuyển hemoglobin thành fibrinogen."
+      "D": "Khi mô đã đủ $\\text{O}_2$, thận giảm tiết EPO để hãm sản xuất hồng cầu; gan không chuyển hóa hemoglobin thành acid uric."
     }
   },
   {
@@ -1388,15 +1388,15 @@
       },
       {
         "key": "D",
-        "text": "Vì EPO biến đổi bạch cầu trung tính thành hồng cầu."
+        "text": "Vì EPO thúc đẩy bạch cầu trung tính ở máu ngoại vi chuyển dạng thành hồng cầu."
       }
     ],
     "correctKey": "A",
-    "explanation": "Suy thận mạn gây thiếu máu do thận tiết EPO không đủ so với nhu cầu; bổ sung EPO giúp kích thích tủy xương tăng sinh hồng cầu trở lại.",
+    "explanation": "Thận là nguồn sản xuất chủ yếu (~90%) erythropoietin (EPO) của cơ thể. Khi suy thận mạn, nhu mô thận tổn thương làm lượng EPO tiết ra không đủ kích thích dòng hồng cầu ở tủy xương, gây thiếu máu; bổ sung EPO tái tổ hợp giúp khôi phục tạo hồng cầu.",
     "optionExplanations": {
       "B": "EPO là hormon kích thích tạo máu, không phải protein vận chuyển $\\text{O}_2$.",
       "C": "EPO tăng tạo hồng cầu mới từ tủy xương chứ không kéo dài đời sống hồng cầu lên $500$ ngày.",
-      "D": "Bạch cầu trung tính không biến đổi thành hồng cầu."
+      "D": "EPO tác động đặc hiệu lên tế bào tiền thân dòng hồng cầu tại tủy xương chứ không biến đổi bạch cầu trung tính trưởng thành thành hồng cầu."
     }
   },
   {
@@ -1420,7 +1420,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Trong chức năng bảo vệ cơ thể của huyết tương, fibrinogen và các yếu tố đông máu giúp tạo lưới fibrin để cầm máu khi thành mạch bị tổn thương.",
+    "explanation": "Trong cơ chế cầm máu sinh lý của huyết tương, fibrinogen hòa tan được thrombin cắt chuyển thành các sợi fibrin không hòa tan, đan thành mạng lưới giữ chặt nút tiểu cầu và hồng cầu để bịt kín chỗ rách thành mạch, ngăn mất máu và mở đường cho sửa chữa mô.",
     "optionExplanations": {
       "B": "Áp suất keo chủ yếu do albumin đảm nhiệm, mà albumin của người này vẫn bình thường.",
       "C": "Chuyên chở $\\text{O}_2$ chủ yếu do hemoglobin trong hồng cầu.",
@@ -1448,11 +1448,11 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Theo đề cương, chỉ cần có ít nhất một bản sao gen RHD hoạt động thì thường biểu hiện kháng nguyên D trên hồng cầu, tức là $\\text{Rh}^+$.",
+    "explanation": "Về mặt di truyền hệ Rh, gen RHD trội so với alen mất chức năng (d); do đó chỉ cần mang ít nhất một bản sao gen RHD hoạt động từ bố hoặc mẹ thì màng hồng cầu đã biểu hiện kháng nguyên D, tức mang nhóm máu $\\text{Rh}^+$.",
     "optionExplanations": {
       "B": "Chỉ khi không có bản sao gen RHD hoạt động nào mới thiếu kháng nguyên D ($\\text{Rh}^-$).",
       "C": "Người $\\text{Rh}^+$ mang kháng nguyên D nên không tạo kháng thể anti-D tự nhiên.",
-      "D": "Biểu hiện gen RHD độc lập với hệ nhóm máu ABO."
+      "D": "Sự biểu hiện kháng nguyên D do gen RHD trên nhiễm sắc thể số 1 quy định, độc lập hoàn toàn với nhóm máu ABO trên nhiễm sắc thể số 9."
     }
   },
   {
@@ -1506,9 +1506,9 @@
     "correctKey": "A",
     "explanation": "Theo bảng WHO 2024, ngưỡng thiếu máu ở nữ $15\\text{--}65$ tuổi không mang thai là $\\text{Hb} < 120\\text{ g/L}$, không phải $< 130\\text{ g/L}$ ($< 130\\text{ g/L}$ là ngưỡng của nam $15\\text{--}65$ tuổi). Các mốc trẻ $24\\text{--}59$ tháng ($< 110\\text{ g/L}$) và trẻ $5\\text{--}11$ tuổi ($< 115\\text{ g/L}$) đều chính xác.",
     "optionExplanations": {
-      "B": "Mốc $< 110\\text{ g/L}$ cho trẻ $24\\text{--}59$ tháng tuổi là chính xác.",
-      "C": "Mốc $< 115\\text{ g/L}$ cho trẻ $5\\text{--}11$ tuổi là chính xác.",
-      "D": "Mốc $< 130\\text{ g/L}$ cho nam $15\\text{--}65$ tuổi là chính xác."
+      "B": "Theo WHO 2024, trẻ $24\\text{--}59$ tháng tuổi có ngưỡng thiếu máu là $\\text{Hb} < 110\\text{ g/L}$ nên phát biểu này đúng và không phải đáp án cần tìm.",
+      "C": "Theo WHO 2024, phụ nữ $15\\text{--}65$ tuổi không mang thai có ngưỡng thiếu máu là $\\text{Hb} < 120\\text{ g/L}$ nên nhận định này hoàn toàn chính xác.",
+      "D": "Theo WHO 2024, nam giới $15\\text{--}65$ tuổi có ngưỡng thiếu máu là $\\text{Hb} < 130\\text{ g/L}$ nên đây là nhận định đúng với bảng chuẩn."
     }
   },
   {
@@ -1568,11 +1568,11 @@
     }
   },
   {
-    "prompt": "Phát biểu nào sau đây về kháng thể hệ ABO ở người nhóm máu O là ĐÚNG theo đề cương?",
+    "prompt": "Phát biểu nào sau đây về đặc điểm kháng thể hệ ABO ở người nhóm máu O là ĐÚNG?",
     "options": [
       {
         "key": "A",
-        "text": "Huyết tương có cả anti-A và anti-B, chủ yếu thuộc lớp IgM nhưng ở nhóm O có thể có cả thành phần IgG."
+        "text": "Có cả anti-A và anti-B, chủ yếu lớp IgM nhưng ở nhóm O có thể mang thêm IgG."
       },
       {
         "key": "B",
@@ -1596,7 +1596,7 @@
     }
   },
   {
-    "prompt": "Theo bảng WHO 2024 trong đề cương, ngưỡng Hb chẩn đoán thiếu máu (tính theo $\\text{g/L}$) của nam $15\\text{--}65$ tuổi, nữ $15\\text{--}65$ tuổi không mang thai và phụ nữ mang thai quý II lần lượt là:",
+    "prompt": "Theo bảng phân loại WHO 2024, ngưỡng Hb chẩn đoán thiếu máu (tính theo $\\text{g/L}$) của nam $15\\text{--}65$ tuổi, nữ $15\\text{--}65$ tuổi không mang thai và phụ nữ mang thai quý II lần lượt là:",
     "options": [
       {
         "key": "A",
@@ -1616,15 +1616,15 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Theo bảng WHO 2024: thiếu máu khi $\\text{Hb} < 130\\text{ g/L}$ ở nam $15\\text{--}65$ tuổi, $< 120\\text{ g/L}$ ở nữ $15\\text{--}65$ tuổi không mang thai và $< 105\\text{ g/L}$ ở thai kỳ quý II (do pha loãng máu sinh lý mạnh nhất vào quý II).",
+    "explanation": "Theo bảng WHO 2024: thiếu máu khi $\\text{Hb} < 130\\text{ g/L}$ ở nam $15\\text{--}65$ tuổi, $< 120\\text{ g/L}$ ở nữ $15\\text{--}65$ tuổi không mang thai và $< 105\\text{ g/L}$ ở thai kỳ quý II (giảm thấp hơn do pha loãng máu sinh lý đạt đỉnh ở giữa thai kỳ).",
     "optionExplanations": {
       "B": "Mốc $< 110\\text{ g/L}$ áp dụng cho thai kỳ quý I và quý III, còn quý II giảm xuống $< 105\\text{ g/L}$.",
       "C": "Ngưỡng WHO 2024 của nam $15\\text{--}65$ tuổi là $< 130\\text{ g/L}$, không phải $< 135\\text{ g/L}$.",
-      "D": "Mốc $< 140\\text{ g/L}$ là của trẻ sơ sinh theo giáo trình Y Hà Nội, không phải của nam trưởng thành."
+      "D": "Mốc $\\text{Hb} < 140\\text{ g/L}$ là ngưỡng sinh lý lâm sàng của trẻ sơ sinh ngay sau đẻ, không phải ngưỡng của nam giới trưởng thành ($< 130\\text{ g/L}$)."
     }
   },
   {
-    "prompt": "Ngưỡng Hb chẩn đoán thiếu máu của trẻ sơ sinh (giáo trình Y Hà Nội), trẻ $6\\text{--}23$ tháng tuổi và trẻ $5\\text{--}11$ tuổi (theo WHO 2024) lần lượt là:",
+    "prompt": "Ngưỡng Hb chẩn đoán thiếu máu của trẻ sơ sinh đủ tháng, trẻ $6\\text{--}23$ tháng tuổi và trẻ $5\\text{--}11$ tuổi (theo WHO 2024) lần lượt là:",
     "options": [
       {
         "key": "A",
@@ -1644,7 +1644,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Giáo trình Y Hà Nội ghi mốc riêng trẻ sơ sinh là $\\text{Hb} < 140\\text{ g/L}$ (do Hb sơ sinh sinh lý rất cao); còn theo bảng WHO 2024, ngưỡng của trẻ $6\\text{--}23$ tháng là $< 105\\text{ g/L}$ và trẻ $5\\text{--}11$ tuổi là $< 115\\text{ g/L}$.",
+    "explanation": "Trẻ sơ sinh có lượng Hb bào thai sinh lý rất cao nên ngưỡng chẩn đoán thiếu máu riêng cho trẻ sơ sinh đủ tháng là $\\text{Hb} < 140\\text{ g/L}$; còn theo bảng WHO 2024, ngưỡng của trẻ $6\\text{--}23$ tháng là $< 105\\text{ g/L}$ và trẻ $5\\text{--}11$ tuổi là $< 115\\text{ g/L}$.",
     "optionExplanations": {
       "B": "Mốc $< 110\\text{ g/L}$ là của trẻ $24\\text{--}59$ tháng và $< 120\\text{ g/L}$ là của trẻ $12\\text{--}14$ tuổi.",
       "C": "Mốc $< 130\\text{ g/L}$ là của nam $15\\text{--}65$ tuổi, còn trẻ sơ sinh là $< 140\\text{ g/L}$.",
@@ -1652,7 +1652,7 @@
     }
   },
   {
-    "prompt": "Theo đề cương sinh lý máu, đời sống trung bình của hồng cầu người và tỷ lệ thể tích máu so với trọng lượng cơ thể lần lượt là:",
+    "prompt": "Trong sinh lý máu bình thường ở người trưởng thành, đời sống trung bình của hồng cầu ngoại vi và tỷ lệ khối lượng máu so với trọng lượng cơ thể lần lượt là:",
     "options": [
       {
         "key": "A",
@@ -1675,7 +1675,7 @@
     "explanation": "Hồng cầu trưởng thành không có nhân và ty thể nên có đời sống trung bình khoảng $120$ ngày trước khi bị loại bỏ ở hệ võng nội mô; tổng lượng máu trong cơ thể chiếm khoảng $6\\text{--}8\\%$ trọng lượng cơ thể.",
     "optionExplanations": {
       "B": "Đời sống trung bình của hồng cầu là $120$ ngày, không phải $90$ ngày.",
-      "C": "Tỷ lệ máu trong đề cương ghi rõ khoảng $6\\text{--}8\\%$, không phải $5\\text{--}7\\%$ (dễ nhầm với $5\\%$ huyết tương).",
+      "C": "Tỷ lệ khối lượng máu toàn phần chiếm khoảng $6\\text{--}8\\%$ trọng lượng cơ thể, không phải $5\\text{--}7\\%$ (dễ nhầm với $5\\%$ huyết tương).",
       "D": "Mốc $10\\text{--}12\\%$ cao hơn tỷ lệ sinh lý $6\\text{--}8\\%$ của máu."
     }
   }

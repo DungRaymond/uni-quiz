@@ -33,6 +33,13 @@ const SHARD_CHAPTERS = [
   { file: 'ch5-c.json', chapterId: 'dien-tu', expectedCount: 10 },
   { file: 'ch6-c.json', chapterId: 'quang-hoc', expectedCount: 10 },
   { file: 'ch7-c.json', chapterId: 'buc-xa', expectedCount: 10 },
+  { file: 'ch1-d.json', chapterId: 'chat-luu', expectedCount: 15 },
+  { file: 'ch2-d.json', chapterId: 'van-chuyen', expectedCount: 15 },
+  { file: 'ch3-d.json', chapterId: 'nhiet-dong', expectedCount: 15 },
+  { file: 'ch4-d.json', chapterId: 'sieu-am', expectedCount: 15 },
+  { file: 'ch5-d.json', chapterId: 'dien-tu', expectedCount: 15 },
+  { file: 'ch6-d.json', chapterId: 'quang-hoc', expectedCount: 15 },
+  { file: 'ch7-d.json', chapterId: 'buc-xa', expectedCount: 15 },
 ];
 
 const FILLER_RE =
@@ -49,6 +56,9 @@ function normalizePrompt(text) {
 }
 
 function validateRichTextFormulas(text, label) {
+  if (text.includes('\t')) {
+    throw new Error(`${label} chứa ký tự TAB (\\t) gây lỗi công thức.`);
+  }
   if (text.includes('$$')) {
     throw new Error(`${label} chứa $$ (chỉ dùng $...$ nội tuyến).`);
   }
@@ -149,8 +159,8 @@ export async function buildLyDuocHardBank() {
     }
     for (const wk of wrongKeys) {
       const wExp = String(item.optionExplanations?.[wk] ?? '').trim();
-      if (wExp.length < 25) {
-        throw new Error(`${id}.${wk} (${item.shardFile}) thiếu hoặc quá ngắn giải thích phương án sai.`);
+      if (wExp.length < 45) {
+        throw new Error(`${id}.${wk} (${item.shardFile}) thiếu hoặc quá ngắn giải thích phương án sai (< 45 ký tự).`);
       }
       if (SPOILER_RE.test(wExp)) {
         throw new Error(`${id}.${wk} (${item.shardFile}) làm lộ đáp án đúng trong optionExplanations: "${wExp}"`);
@@ -184,8 +194,8 @@ export async function buildLyDuocHardBank() {
     return fullRecord;
   });
 
-  if (bank.length !== 315) {
-    throw new Error(`Ngân hàng Lý – Dược nâng cao phải có đúng 315 câu (hiện có ${bank.length}).`);
+  if (bank.length !== 420) {
+    throw new Error(`Ngân hàng Lý – Dược nâng cao phải có đúng 420 câu (hiện có ${bank.length}).`);
   }
 
   return validateBank(bank);

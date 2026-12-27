@@ -1,0 +1,242 @@
+[
+  {
+    "prompt": "Trong siêu âm chẩn đoán, trở kháng âm của mô mềm là $Z_1 = 1{,}6\\text{ MRayl}$ và của không khí là $Z_2 \\approx 0{,}0004\\text{ MRayl}$. Hệ số phản xạ cường độ $R = \\left(\\frac{Z_2 - Z_1}{Z_2 + Z_1}\\right)^2$ tại mặt phân cách mô – không khí xấp xỉ:",
+    "options": [
+      { "key": "A", "text": "Gần bằng $1$ ($99{,}9\\%$), gần như toàn bộ sóng siêu âm bị phản xạ ngược lại." },
+      { "key": "B", "text": "Bằng $0$, toàn bộ sóng siêu âm truyền xuyên qua lớp không khí." },
+      { "key": "C", "text": "Bằng $0{,}5$ ($50\\%$)." },
+      { "key": "D", "text": "Bằng $-1$, sóng siêu âm bị triệt tiêu hoàn toàn." }
+    ],
+    "correctKey": "A",
+    "explanation": "Vì $Z_2 \\ll Z_1$, tỉ số $\\left(\\frac{0{,}0004 - 1{,}6}{0{,}0004 + 1{,}6}\\right)^2 \\approx (-0{,}9995)^2 \\approx 0{,}999$ ($99{,}9\\%$). Đây là lý do bắt buộc phải bôi gel khớp nối âm học để đuổi sạch không khí giữa đầu dò và da.",
+    "optionExplanations": {
+      "B": "Hệ số phản xạ chỉ bằng $0$ khi $Z_1 = Z_2$ (hai môi trường đồng nhất âm trở), trái ngược với chênh lệch lớn giữa mô và khí.",
+      "C": "Không thể đạt $50\\%$ khi hai trở kháng âm lệch nhau tới vài nghìn lần.",
+      "D": "Hệ số phản xạ cường độ là đại lượng bình phương nên luôn không âm ($0 \\le R \\le 1$), không thể mang dấu âm."
+    }
+  },
+  {
+    "prompt": "Hai nguồn âm độc lập đặt cạnh nhau cùng phát ra tại tai người nghe mức cường độ âm $60\\text{ dB}$ mỗi nguồn. Khi cả hai nguồn cùng phát đồng thời, tổng mức cường độ âm tăng lên xấp xỉ:",
+    "options": [
+      { "key": "A", "text": "$63\\text{ dB}$." },
+      { "key": "B", "text": "$120\\text{ dB}$." },
+      { "key": "C", "text": "$60\\text{ dB}$." },
+      { "key": "D", "text": "$70\\text{ dB}$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Cường độ âm vật lý $I$ có tính cộng ($I_{\\text{tổng}} = 2I$), nên mức cường độ âm tăng thêm $\\Delta L = 10\\log_{10}(2) \\approx 3{,}01\\text{ dB}$, cho kết quả $60 + 3 = 63\\text{ dB}$ chứ không cộng trực tiếp số $\\text{dB}$.",
+    "optionExplanations": {
+      "B": "$120\\text{ dB}$ là sai lầm cộng tuyến tính hai giá trị decibel ($60 + 60$), trong khi $\\text{dB}$ là thang logarit.",
+      "C": "Hai nguồn cùng phát làm tổng cường độ âm $I$ tăng gấp đôi nên mức cường độ âm phải tăng thêm chứ không giữ $60\\text{ dB}$.",
+      "D": "$70\\text{ dB}$ tương ứng với tổng cường độ âm tăng gấp $10$ lần ($10$ nguồn giống nhau cùng phát), không phải $2$ nguồn."
+    }
+  },
+  {
+    "prompt": "Hệ số suy giảm nửa (HVL — bề dày mô làm giảm một nửa cường độ chùm siêu âm) đối với mô mềm ở tần số $2\\text{ MHz}$ là $1{,}5\\text{ cm}$. Khi truyền qua lớp mô mềm dày $4{,}5\\text{ cm}$, cường độ chùm siêu âm còn lại bao nhiêu phần trăm so với ban đầu?",
+    "options": [
+      { "key": "A", "text": "$12{,}5\\%$ ($1/8$)." },
+      { "key": "B", "text": "$25\\%$ ($1/4$)." },
+      { "key": "C", "text": "$33{,}3\\%$ ($1/3$)." },
+      { "key": "D", "text": "$50\\%$ ($1/2$)." }
+    ],
+    "correctKey": "A",
+    "explanation": "Số lớp nửa giá trị là $n = 4{,}5 / 1{,}5 = 3$. Sau mỗi lớp HVL cường độ giảm đi $1/2$ theo hàm mũ, nên sau $3$ lớp cường độ còn lại $I / I_0 = (1/2)^3 = 1/8 = 12{,}5\\%$.",
+    "optionExplanations": {
+      "B": "$25\\%$ ($1/4$) là cường độ còn lại sau $2$ lớp nửa giá trị ($3{,}0\\text{ cm}$), chưa đủ $4{,}5\\text{ cm}$.",
+      "C": "$1/3$ là phép chia tuyến tính sai $1{,}5 / 4{,}5$, không đúng quy luật suy giảm hàm mũ của sóng âm trong mô.",
+      "D": "$50\\%$ ($1/2$) chỉ là mức còn lại sau đúng $1$ lớp nửa giá trị ($1{,}5\\text{ cm}$)."
+    }
+  },
+  {
+    "prompt": "Khi siêu âm Doppler dòng máu chảy ở độ sâu lớn mà tần số lặp xung ($PRF$) của máy đặt quá thấp so với tốc độ dòng chảy cao, hiện tượng nhiễu ảnh nào xuất hiện trên phổ và ảnh màu?",
+    "options": [
+      { "key": "A", "text": "Hiện tượng gập phổ (aliasing): đỉnh vận tốc cao bị cắt cụt và đảo ngược chiều sang phía đối diện." },
+      { "key": "B", "text": "Màn hình tự động tắt hẳn đầu dò do quá nhiệt." },
+      { "key": "C", "text": "Sóng siêu âm biến thành tia gamma đâm xuyên qua xương." },
+      { "key": "D", "text": "Vận tốc đo được tự động giảm về đúng $0\\text{ cm/s}$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo định lý lấy mẫu Nyquist, độ dịch tần Doppler tối đa đo chính xác được là $PRF/2$. Khi $\\Delta f > PRF/2$, tín hiệu bị lấy mẫu thiếu (aliasing) khiến đỉnh phổ bị cắt gập sang cực âm ngược chiều trên màn hình.",
+    "optionExplanations": {
+      "B": "Aliasing là hiện tượng xử lý tín hiệu lấy mẫu xung chứ không làm ngắt nguồn đầu dò.",
+      "C": "Tần số lặp xung thấp không thể biến đổi sóng cơ học thành bức xạ điện từ hạt nhân.",
+      "D": "Tín hiệu vẫn hiển thị giá trị gập sai chiều hoặc sai phổ chứ không biến mất về $0\\text{ cm/s}$."
+    }
+  },
+  {
+    "prompt": "Để đầu dò siêu âm phát cộng hưởng hiệu quả nhất ở bước sóng $\\lambda$ trong tinh thể áp điện, bề dày $d$ của bản tinh thể gốm áp điện thường được chế tạo bằng:",
+    "options": [
+      { "key": "A", "text": "Nửa bước sóng ($d = \\lambda / 2$)." },
+      { "key": "B", "text": "Một trăm bước sóng ($d = 100\\lambda$)." },
+      { "key": "C", "text": "Bằng không ($d = 0$)." },
+      { "key": "D", "text": "Đúng $10$ lần bước sóng ($d = 10\\lambda$)." }
+    ],
+    "correctKey": "A",
+    "explanation": "Khi bề dày tinh thể áp điện bằng một nửa bước sóng ($d = \\lambda/2$), hai mặt tự do của bản tinh thể dao động ngược pha với biên độ cực đại, tạo sóng dừng cộng hưởng cơ bản giúp hiệu suất phát và thu năng lượng cao nhất.",
+    "optionExplanations": {
+      "B": "Tinh thể quá dày ($100\\lambda$) có tần số cộng hưởng cơ bản cực thấp, không dùng cho đầu dò y sinh $\\text{MHz}$.",
+      "C": "Bề dày bằng $0$ là vô nghĩa vật lý vì không có vật liệu tinh thể để phát sinh hiệu ứng áp điện.",
+      "D": "Chế tạo ở $d = 10\\lambda$ làm suy giảm nội tại lớn và mất cộng hưởng cơ bản sắc nét tại tần số danh định."
+    }
+  },
+  {
+    "prompt": "Trong siêu âm điều trị, hiện tượng **tạo lỗ khí (cavitation)** khi sóng siêu âm cường độ cao đi qua mô chứa dịch có thể gây tác dụng nào nếu không kiểm soát liều?",
+    "options": [
+      { "key": "A", "text": "Hình thành và nổ vỡ vi bọt khí ở pha giãn áp, sinh áp suất xung kích cục bộ và gốc tự do phá hủy tế bào." },
+      { "key": "B", "text": "Làm đông đặc toàn bộ nước trong tế bào thành tinh thể băng." },
+      { "key": "C", "text": "Biến đổi mọi phân tử nước thành khí hydro bay ra khỏi da." },
+      { "key": "D", "text": "Làm giảm thân nhiệt bệnh nhân xuống dưới $20\\,^\\circ\\text{C}$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Ở pha áp suất âm của sóng siêu âm mạnh, khí hòa tan tách ra thành vi bọt; khi bọt khí sụp đổ đột ngột (cavitation bất ổn định), nhiệt độ và áp suất cục bộ tăng rất cao gây xé rách màng tế bào và tạo gốc tự do.",
+    "optionExplanations": {
+      "B": "Siêu âm truyền năng lượng cơ học và nhiệt làm ấm mô chứ không làm đóng băng nước nội bào.",
+      "C": "Tạo lỗ khí chỉ làm khí hòa tan kết tụ thành vi bọt vật lý tạm thời, không điện phân nước thành khí hydro bay qua da.",
+      "D": "Siêu âm cường độ cao tạo nhiệt cục bộ làm tăng nhiệt độ mô chứ không gây hạ thân nhiệt."
+    }
+  },
+  {
+    "prompt": "Vì sao máy siêu âm sản khoa hiển thị hai chỉ số an toàn **TI** (Thermal Index) và **MI** (Mechanical Index) trên màn hình?",
+    "options": [
+      { "key": "A", "text": "Để bác sĩ giám sát đồng thời nguy cơ tăng nhiệt mô thai nhi ($TI$) và nguy cơ tạo lỗ khí cơ học ($MI$)." },
+      { "key": "B", "text": "Để đo chiều dài xương đùi và chu vi vòng đầu của thai nhi theo đơn vị milimet." },
+      { "key": "C", "text": "Để hiển thị liều chiếu tia X tích lũy tính bằng millisievert." },
+      { "key": "D", "text": "Để đo nhịp tim của kỹ thuật viên đang cầm đầu dò." }
+    ],
+    "correctKey": "A",
+    "explanation": "Hai cơ chế sinh học chính của siêu âm là sinh nhiệt ($TI$ = tỉ số công suất âm phát trên công suất đủ làm tăng nhiệt độ mô $1\\,^\\circ\\text{C}$) và hiệu ứng cơ học tạo lỗ khí ($MI \\propto P_{\\text{âm cực đại}} / \\sqrt{f}$). Giữ $TI, MI$ thấp đảm bảo an toàn tối đa cho thai nhi.",
+    "optionExplanations": {
+      "B": "Các thông số sinh trắc học thai nhi được đo thủ công bằng con trỏ trên ảnh B-mode, không phải chỉ số an toàn TI/MI.",
+      "C": "Siêu âm không sử dụng bức xạ ion hóa tia X nên không có liều millisievert.",
+      "D": "TI và MI đánh giá tác động năng lượng chùm tia lên mô người bệnh được khảo sát, không đo nhịp tim người vận hành."
+    }
+  },
+  {
+    "prompt": "Trong thính học, đơn vị **phon** đo độ to cảm nhận (loudness level) được định nghĩa như thế nào?",
+    "options": [
+      { "key": "A", "text": "Bằng mức cường độ âm tính theo $\\text{dB}$ của một âm chuẩn tần số $1\\,000\\text{ Hz}$ gây cảm giác nghe to ngang bằng." },
+      { "key": "B", "text": "Bằng tần số dao động của màng nhĩ tính theo héc." },
+      { "key": "C", "text": "Bằng bình phương áp suất khí quyển tại tai ngoài." },
+      { "key": "D", "text": "Là đơn vị đo chiều dài ống tai ngoài của người trưởng thành." }
+    ],
+    "correctKey": "A",
+    "explanation": "Vì độ nhạy của tai người phụ thuộc mạnh vào tần số (nhạy nhất vùng $1\\text{--}4\\text{ kHz}$), đơn vị phon chuẩn hóa độ to chủ quan: một âm ở bất kỳ tần số nào có độ to bằng âm chuẩn $1\\,000\\text{ Hz}$ mức $40\\text{ dB}$ thì có mức độ to là $40\\text{ phon}$.",
+    "optionExplanations": {
+      "B": "Tần số dao động đo bằng $\\text{Hz}$ quyết định độ cao (pitch) của âm chứ không phải đơn vị phon.",
+      "C": "Áp suất khí quyển không dùng để định nghĩa thang độ to cảm nhận sinh lý phon.",
+      "D": "Phon là đơn vị thính học tâm vật lý về độ to của âm thanh, không phải đơn vị đo chiều dài giải phẫu."
+    }
+  },
+  {
+    "prompt": "Ba xương con trong tai giữa (búa, đe, bàn đạp) kết hợp với tỉ lệ diện tích màng nhĩ lớn hơn cửa sổ bầu dục khoảng $17\\text{--}20$ lần có chức năng vật lý chính là gì?",
+    "options": [
+      { "key": "A", "text": "Khuếch đại áp suất âm để khắc phục sự chênh lệch trở kháng âm rất lớn giữa không khí tai ngoài và nội dịch ốc tai." },
+      { "key": "B", "text": "Chuyển đổi sóng âm thành tia tử ngoại chiếu lên dây thần kinh thính giác." },
+      { "key": "C", "text": "Ngăn không cho bất kỳ sóng âm nào đi vào ốc tai để bảo vệ tai trong." },
+      { "key": "D", "text": "Tạo ra âm thanh siêu âm $5\\text{ MHz}$ phát ngược ra không khí." }
+    ],
+    "correctKey": "A",
+    "explanation": "Nếu sóng âm từ không khí đập thẳng vào dịch ốc tai (trở kháng âm lớn gấp hàng nghìn lần không khí), hơn $99\\%$ năng lượng sẽ phản xạ mất. Hệ đòn bẩy xương con và chênh diện tích màng nhĩ / cửa sổ bầu dục giúp khớp trở kháng, tăng áp suất lên khoảng $20\\text{--}25$ lần.",
+    "optionExplanations": {
+      "B": "Hệ tai giữa dẫn truyền cơ học thuần túy, không phát ra bức xạ điện từ tử ngoại.",
+      "C": "Tai giữa dẫn truyền và khuếch đại dao động âm vào ốc tai chứ không chặn hoàn toàn âm thanh.",
+      "D": "Tai người không phải đầu dò phát siêu âm chẩn đoán tần số $\\text{MHz}$."
+    }
+  },
+  {
+    "prompt": "Khi kiểm tra mạch máu nhỏ nông dưới da (như động mạch quay, tuyến giáp ở độ sâu $1\\text{--}3\\text{ cm}$) và mạch sâu trong ổ bụng ($12\\text{--}15\\text{ cm}$), việc lựa chọn tần số đầu dò siêu âm nào là hợp lý nhất?",
+    "options": [
+      { "key": "A", "text": "Đầu dò $10\\text{--}12\\text{ MHz}$ cho mô nông (độ phân giải cao); đầu dò $2\\text{--}3{,}5\\text{ MHz}$ cho ổ bụng sâu (độ xuyên sâu tốt)." },
+      { "key": "B", "text": "Đầu dò $2\\text{ MHz}$ cho mô nông và $15\\text{ MHz}$ cho ổ bụng sâu để nhìn rõ xương chậu." },
+      { "key": "C", "text": "Dùng một tần số $20\\text{ Hz}$ hạ âm cho cả hai trường hợp." },
+      { "key": "D", "text": "Tần số càng cao thì đâm xuyên càng sâu nên dùng $20\\text{ MHz}$ cho mọi cơ quan sâu." }
+    ],
+    "correctKey": "A",
+    "explanation": "Tần số càng cao thì bước sóng càng ngắn nên độ phân giải trục càng nét, nhưng hệ số hấp thụ trong mô tỉ lệ thuận với tần số nên suy giảm nhanh. Do đó khảo sát nông dùng tần số cao ($10\\text{--}12\\text{ MHz}$), còn sâu dùng tần số thấp ($2\\text{--}3{,}5\\text{ MHz}$).",
+    "optionExplanations": {
+      "B": "Đặt ngược quy luật: $15\\text{ MHz}$ bị mô mềm hấp thụ hết ngay ở vài $\\text{cm}$ đầu, không thể tới được ổ bụng sâu $15\\text{ cm}$.",
+      "C": "$20\\text{ Hz}$ là hạ âm có bước sóng dài hàng chục mét, không thể tạo ảnh siêu âm chi tiết.",
+      "D": "Tần số cao cho độ phân giải cao nhưng đâm xuyên nông hơn, không phải đâm xuyên sâu hơn."
+    }
+  },
+  {
+    "prompt": "Trong siêu âm xung (pulsed-wave), tốc độ truyền âm trung bình trong mô mềm là $c = 1\\,540\\text{ m/s}$. Một xung âm đi từ đầu dò tới gan và phản xạ trở về mất tổng thời gian $t = 130\\,\\mu\\text{s}$. Độ sâu của cấu trúc phản xạ là:",
+    "options": [
+      { "key": "A", "text": "$10\\text{ cm}$ ($0{,}10\\text{ m}$)." },
+      { "key": "B", "text": "$20\\text{ cm}$ ($0{,}20\\text{ m}$)." },
+      { "key": "C", "text": "$5\\text{ cm}$ ($0{,}05\\text{ m}$)." },
+      { "key": "D", "text": "$1{,}0\\text{ m}$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Quãng đường cả đi lẫn về là $2d = c \\cdot t = 1\\,540 \\times 130 \\times 10^{-6} = 0{,}2002\\text{ m}$. Do đó độ sâu của mặt phản xạ là $d = 0{,}2002 / 2 \\approx 0{,}10\\text{ m} = 10\\text{ cm}$.",
+    "optionExplanations": {
+      "B": "$20\\text{ cm}$ là tổng quãng đường cả đi và về ($c \\cdot t$), quên chia đôi cho $2$ chiều truyền.",
+      "C": "$5\\text{ cm}$ là do chia nhầm cho $4$ thay vì chia cho $2$.",
+      "D": "$1{,}0\\text{ m}$ bị sai lệch một bậc độ lớn ($10$ lần) khi đổi đơn vị microgiây sang giây."
+    }
+  },
+  {
+    "prompt": "Hiện tượng **tăng âm phía sau (posterior acoustic enhancement)** trên ảnh siêu âm thường gặp khi chùm tia đi qua cấu trúc nào?",
+    "options": [
+      { "key": "A", "text": "Cấu trúc chứa dịch đồng nhất (như nang nước, bàng quang, túi mật) có độ suy giảm âm rất thấp." },
+      { "key": "B", "text": "Viên sỏi thận canxi đặc chắc hấp thụ và phản xạ hầu hết sóng âm." },
+      { "key": "C", "text": "Xương sườn đặc có trở kháng âm cực lớn." },
+      { "key": "D", "text": "Túi khí trong lòng ruột phản xạ gần như toàn bộ chùm tia." }
+    ],
+    "correctKey": "A",
+    "explanation": "Dịch lỏng trong nang hoặc bàng quang hấp thụ sóng âm rất ít so với mô đặc xung quanh. Khi chùm tia ra khỏi nang, năng lượng còn lại mạnh hơn vùng lân cận ở cùng độ sâu nên tạo dải tăng sáng phía sau.",
+    "optionExplanations": {
+      "B": "Sỏi canxi phản xạ và hấp thụ mạnh làm phía sau sỏi bị tối đen (bóng cản âm), ngược lại với tăng âm sau.",
+      "C": "Xương đặc tạo bóng cản âm phía sau do mất hầu hết năng lượng chùm tia tại bề mặt xương.",
+      "D": "Khí trong ruột phản xạ gần như $100\\%$ năng lượng sóng tạo bóng cản âm dơ phía sau chứ không tăng sáng."
+    }
+  },
+  {
+    "prompt": "Độ phân giải dọc trục (axial resolution) của máy siêu âm được cải thiện rõ rệt nhất bằng cách nào?",
+    "options": [
+      { "key": "A", "text": "Giảm chiều dài xung không gian (SPL) bằng cách tăng tần số phát và giảm số chu kỳ trong mỗi xung." },
+      { "key": "B", "text": "Kéo dài thời gian mỗi xung lên thật dài." },
+      { "key": "C", "text": "Giảm tần số phát từ $10\\text{ MHz}$ xuống $0{,}5\\text{ MHz}$." },
+      { "key": "D", "text": "Không sử dụng lớp vật liệu giảm chấn (backing material) sau tinh thể áp điện." }
+    ],
+    "correctKey": "A",
+    "explanation": "Độ phân giải dọc trục bằng một nửa chiều dài xung không gian ($SPL/2 = n\\lambda/2$). Dùng xung ngắn (ít chu kỳ $n$, nhờ lớp giảm chấn phía sau tinh thể) và tần số cao (bước sóng $\\lambda$ ngắn) cho phép phân biệt hai điểm nằm sát nhau dọc tia.",
+    "optionExplanations": {
+      "B": "Xung càng dài thì hai xung phản xạ từ hai cấu trúc sát nhau càng dễ chồng chập lên nhau, làm mờ độ phân giải trục.",
+      "C": "Giảm tần số làm bước sóng $\\lambda$ dài ra, khiến độ phân giải dọc trục kém đi.",
+      "D": "Thiếu lớp giảm chấn khiến tinh thể rung kéo dài (hệ số $Q$ cao), làm xung phát dài ra và giảm độ phân giải trục."
+    }
+  },
+  {
+    "prompt": "Một sóng âm truyền từ không khí (vận tốc $340\\text{ m/s}$) đi vào nước (vận tốc $1\\,500\\text{ m/s}$). Đại lượng nào của sóng âm **không thay đổi** và đại lượng nào **tăng lên**?",
+    "options": [
+      { "key": "A", "text": "Tần số $f$ không đổi; bước sóng $\\lambda$ tăng lên." },
+      { "key": "B", "text": "Bước sóng $\\lambda$ không đổi; tần số $f$ giảm đi." },
+      { "key": "C", "text": "Cả tần số $f$ và bước sóng $\\lambda$ đều giảm xuống $0$." },
+      { "key": "D", "text": "Tần số $f$ tăng gấp $4{,}4$ lần; bước sóng $\\lambda$ giữ nguyên." }
+    ],
+    "correctKey": "A",
+    "explanation": "Khi sóng truyền qua ranh giới hai môi trường, tần số $f$ do nguồn phát quy định nên luôn giữ nguyên không đổi. Vì vận tốc truyền trong nước lớn hơn không khí, theo $\\lambda = v / f$, bước sóng $\\lambda$ tăng tỉ lệ thuận với vận tốc.",
+    "optionExplanations": {
+      "B": "Bước sóng $\\lambda$ luôn thay đổi theo vận tốc truyền âm của môi trường, không giữ nguyên khi đổi môi trường.",
+      "C": "Sóng âm vẫn tiếp tục truyền trong nước với vận tốc nhanh hơn chứ không bị triệt tiêu bước sóng và tần số.",
+      "D": "Tần số là bất biến qua mặt phân cách môi trường; đại lượng tăng theo vận tốc là bước sóng $\\lambda$."
+    }
+  },
+  {
+    "prompt": "Một công nhân đứng gần máy xay dược liệu ồn ào có mức cường độ âm $90\\text{ dB}$, sau đó chuyển sang phòng yên tĩnh có mức $50\\text{ dB}$. Cường độ âm vật lý $I$ ($\\text{W/m}^2$) tại phòng yên tĩnh nhỏ hơn nơi máy xay bao nhiêu lần?",
+    "options": [
+      { "key": "A", "text": "$10\\,000$ lần ($10^4$)." },
+      { "key": "B", "text": "$40$ lần." },
+      { "key": "C", "text": "$1\\,000$ lần ($10^3$)." },
+      { "key": "D", "text": "$1{,}8$ lần." }
+    ],
+    "correctKey": "A",
+    "explanation": "Hiệu mức cường độ âm là $\\Delta L = 90 - 50 = 40\\text{ dB} = 4\\text{ B}$. Theo công thức $L = 10\\log_{10}(I/I_0)$, tỉ số cường độ âm vật lý là $I_1 / I_2 = 10^{\\Delta L / 10} = 10^{40/10} = 10^4 = 10\\,000$ lần.",
+    "optionExplanations": {
+      "B": "$40$ chỉ là hiệu số đơn vị decibel ($90 - 50$), quên chuyển đổi từ thang logarit sang tỉ số cường độ lũy thừa $10$.",
+      "C": "$10^3$ ứng với chênh lệch $30\\text{ dB}$, trong khi chênh lệch thực tế của đề bài là $40\\text{ dB}$.",
+      "D": "$1{,}8$ là phép chia tuyến tính sai $90/50$, không đúng bản chất hàm logarit của mức cường độ âm."
+    }
+  }
+]

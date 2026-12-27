@@ -2,10 +2,22 @@
   {
     "prompt": "Đặc điểm nào phân biệt **bức xạ ion hóa** với bức xạ không ion hóa?",
     "options": [
-      { "key": "A", "text": "Đủ năng lượng bứt electron tạo thành các cặp ion." },
-      { "key": "B", "text": "Không thể truyền được qua môi trường chân không." },
-      { "key": "C", "text": "Chỉ gây tác dụng làm nóng nhẹ mô sinh học." },
-      { "key": "D", "text": "Chỉ xuất hiện dưới dạng dòng hạt mang điện." }
+      {
+        "key": "A",
+        "text": "Đủ năng lượng bứt electron tạo thành các cặp ion."
+      },
+      {
+        "key": "B",
+        "text": "Không thể truyền được qua môi trường chân không."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ gây tác dụng làm nóng nhẹ mô sinh học."
+      },
+      {
+        "key": "D",
+        "text": "Chỉ xuất hiện dưới dạng dòng hạt mang điện."
+      }
     ],
     "correctKey": "A",
     "explanation": "Ngưỡng năng lượng để ion hóa nguyên tử sinh học cỡ $10$–$15\\text{ eV}$. Chỉ các hạt ($\\alpha, \\beta$) và photon năng lượng cao (tia X, $\\gamma$, UV xa) mới đủ khả năng bứt electron tạo cặp ion.",
@@ -18,10 +30,22 @@
   {
     "prompt": "Thứ tự đúng về khả năng đâm xuyên trong vật chất của các tia phóng xạ $\\alpha$, $\\beta$ và $\\gamma$ là:",
     "options": [
-      { "key": "A", "text": "Tia $\\alpha$ yếu nhất, tia $\\beta$ trung bình, tia $\\gamma$ mạnh nhất." },
-      { "key": "B", "text": "Tia $\\alpha$ mạnh nhất, tia $\\beta$ trung bình, tia $\\gamma$ yếu nhất." },
-      { "key": "C", "text": "Tia $\\beta$ yếu nhất, tia $\\gamma$ trung bình, tia $\\alpha$ mạnh nhất." },
-      { "key": "D", "text": "Cả ba loại tia có khả năng đâm xuyên tương đương nhau." }
+      {
+        "key": "A",
+        "text": "Tia $\\alpha$ yếu nhất, tia $\\beta$ trung bình, tia $\\gamma$ mạnh nhất."
+      },
+      {
+        "key": "B",
+        "text": "Tia $\\alpha$ mạnh nhất, tia $\\beta$ trung bình, tia $\\gamma$ yếu nhất."
+      },
+      {
+        "key": "C",
+        "text": "Tia $\\beta$ yếu nhất, tia $\\gamma$ trung bình, tia $\\alpha$ mạnh nhất."
+      },
+      {
+        "key": "D",
+        "text": "Cả ba loại tia có khả năng đâm xuyên tương đương nhau."
+      }
     ],
     "correctKey": "A",
     "explanation": "Hạt $\\alpha$ nặng và mang điện lớn nên va chạm ion hóa dày đặc, mất hết năng lượng ngay trong vài cm không khí hoặc một tờ giấy; ngược lại tia $\\gamma$ không mang điện nên đâm xuyên rất sâu.",
@@ -34,10 +58,22 @@
   {
     "prompt": "Điểm khác nhau cơ bản nhất về nguồn gốc phát sinh giữa tia X và tia $\\gamma$ là:",
     "options": [
-      { "key": "A", "text": "Tia $\\gamma$ phát ra từ hạt nhân; tia X phát ra từ lớp vỏ electron." },
-      { "key": "B", "text": "Tia X mang điện tích dương; tia $\\gamma$ mang điện tích âm." },
-      { "key": "C", "text": "Tia X phát ra từ hạt nhân; tia $\\gamma$ phát ra từ lớp vỏ electron." },
-      { "key": "D", "text": "Tia X là sóng cơ học; tia $\\gamma$ là sóng điện từ." }
+      {
+        "key": "A",
+        "text": "Tia $\\gamma$ phát ra từ hạt nhân; tia X phát ra từ lớp vỏ electron."
+      },
+      {
+        "key": "B",
+        "text": "Tia X mang điện tích dương; tia $\\gamma$ mang điện tích âm."
+      },
+      {
+        "key": "C",
+        "text": "Tia X phát ra từ hạt nhân; tia $\\gamma$ phát ra từ lớp vỏ electron."
+      },
+      {
+        "key": "D",
+        "text": "Tia X là sóng cơ học; tia $\\gamma$ là sóng điện từ."
+      }
     ],
     "correctKey": "A",
     "explanation": "Dù có vùng năng lượng chồng lấn, quy ước vật lý phân biệt theo nguồn gốc: tia $\\gamma$ xuất phát từ chuyển dời năng lượng trong hạt nhân, còn tia X xuất phát từ lớp vỏ điện tử hoặc bức xạ hãm electron.",
@@ -50,10 +86,22 @@
   {
     "prompt": "Trong hệ SI, một nguồn phóng xạ có hoạt độ $1\\text{ Bq}$ nghĩa là:",
     "options": [
-      { "key": "A", "text": "Có $1$ hạt nhân phân rã trong $1$ giây." },
-      { "key": "B", "text": "Hấp thụ $1\\text{ J}$ năng lượng trên $1\\text{ kg}$ mô." },
-      { "key": "C", "text": "Có $3{,}7\\times 10^{10}$ hạt nhân phân rã trong $1$ giây." },
-      { "key": "D", "text": "Thời gian bán rã của nguồn bằng $1$ giây." }
+      {
+        "key": "A",
+        "text": "Có $1$ hạt nhân phân rã trong $1$ giây."
+      },
+      {
+        "key": "B",
+        "text": "Hấp thụ $1\\text{ J}$ năng lượng trên $1\\text{ kg}$ mô."
+      },
+      {
+        "key": "C",
+        "text": "Có $3{,}7\\times 10^{10}$ hạt nhân phân rã trong $1$ giây."
+      },
+      {
+        "key": "D",
+        "text": "Thời gian bán rã của nguồn bằng $1$ giây."
+      }
     ],
     "correctKey": "A",
     "explanation": "Hoạt độ phóng xạ đo số phân rã hạt nhân xảy ra trong một đơn vị thời gian: $1\\text{ Bq} = 1\\text{ phân rã/giây}$ (còn $1\\text{ Ci} = 3{,}7\\times 10^{10}\\text{ Bq}$).",
@@ -66,10 +114,22 @@
   {
     "prompt": "Mẫu $^{99\\text{m}}\\text{Tc}$ có chu kỳ bán rã $T_p = 6{,}0\\text{ giờ}$ và hoạt độ ban đầu $800\\text{ MBq}$. Sau $18{,}0\\text{ giờ}$, hoạt độ còn lại là:",
     "options": [
-      { "key": "A", "text": "$100\\text{ MBq}$." },
-      { "key": "B", "text": "$200\\text{ MBq}$." },
-      { "key": "C", "text": "$267\\text{ MBq}$." },
-      { "key": "D", "text": "$400\\text{ MBq}$." }
+      {
+        "key": "A",
+        "text": "$100\\text{ MBq}$."
+      },
+      {
+        "key": "B",
+        "text": "$200\\text{ MBq}$."
+      },
+      {
+        "key": "C",
+        "text": "$267\\text{ MBq}$."
+      },
+      {
+        "key": "D",
+        "text": "$400\\text{ MBq}$."
+      }
     ],
     "correctKey": "A",
     "explanation": "Thời gian $18{,}0\\text{ giờ}$ bằng đúng $3$ chu kỳ bán rã ($18 / 6 = 3$). Hoạt độ còn lại là $A = A_0 \\cdot 2^{-3} = 800 / 8 = 100\\text{ MBq}$.",
@@ -82,10 +142,22 @@
   {
     "prompt": "Chu kỳ bán thải hiệu dụng $T_{\\text{eff}}$ (liên hệ $\\frac{1}{T_{\\text{eff}}} = \\frac{1}{T_p} + \\frac{1}{T_b}$) luôn có tính chất nào?",
     "options": [
-      { "key": "A", "text": "Luôn nhỏ hơn cả $T_p$ lẫn $T_b$." },
-      { "key": "B", "text": "Luôn bằng tổng $T_p + T_b$." },
-      { "key": "C", "text": "Luôn bằng trung bình cộng $(T_p + T_b)/2$." },
-      { "key": "D", "text": "Luôn lớn hơn cả $T_p$ lẫn $T_b$." }
+      {
+        "key": "A",
+        "text": "Luôn nhỏ hơn cả $T_p$ lẫn $T_b$."
+      },
+      {
+        "key": "B",
+        "text": "Luôn bằng tổng $T_p + T_b$."
+      },
+      {
+        "key": "C",
+        "text": "Luôn bằng trung bình cộng $(T_p + T_b)/2$."
+      },
+      {
+        "key": "D",
+        "text": "Luôn lớn hơn cả $T_p$ lẫn $T_b$."
+      }
     ],
     "correctKey": "A",
     "explanation": "Vì phân rã vật lý và thải trừ sinh học diễn ra song song, tốc độ giảm chung nhanh hơn từng quá trình riêng lẻ, nên $T_{\\text{eff}} = \\frac{T_p T_b}{T_p + T_b} < \\min(T_p, T_b)$.",
@@ -98,10 +170,22 @@
   {
     "prompt": "Trên phim X-quang, xương hiện màu trắng sáng rõ hơn mô mềm nhờ tương tác nào chiếm ưu thế?",
     "options": [
-      { "key": "A", "text": "Hiệu ứng quang điện tăng mạnh theo nguyên tử số $Z$." },
-      { "key": "B", "text": "Hiệu ứng Doppler phản xạ sóng từ mô cứng." },
-      { "key": "C", "text": "Hiện tượng phân cực ánh sáng qua tinh thể xương." },
-      { "key": "D", "text": "Sự tán xạ ngược hoàn toàn của tia $\\alpha$ từ canxi." }
+      {
+        "key": "A",
+        "text": "Hiệu ứng quang điện tăng mạnh theo nguyên tử số $Z$."
+      },
+      {
+        "key": "B",
+        "text": "Hiệu ứng Doppler phản xạ sóng từ mô cứng."
+      },
+      {
+        "key": "C",
+        "text": "Hiện tượng phân cực ánh sáng qua tinh thể xương."
+      },
+      {
+        "key": "D",
+        "text": "Sự tán xạ ngược hoàn toàn của tia $\\alpha$ từ canxi."
+      }
     ],
     "correctKey": "A",
     "explanation": "Ở năng lượng tia X chẩn đoán ($30$–$100\\text{ keV}$), hiệu ứng quang điện phụ thuộc mạnh vào $Z^3$. Xương giàu canxi ($Z = 20$) hấp thụ tia X mạnh hơn mô mềm ($Z_{\\text{TB}} \\approx 7{,}4$), tạo tương phản rõ rệt.",
@@ -114,10 +198,22 @@
   {
     "prompt": "Cơ chế tác dụng **gián tiếp** của tia X và tia $\\gamma$ lên ADN trong mô sống diễn ra qua trung gian nào?",
     "options": [
-      { "key": "A", "text": "Phân ly nước tạo gốc tự do hoạt động mạnh (như $\\cdot\\text{OH}$)." },
-      { "key": "B", "text": "Đun sôi nước nội bào làm biến tính trực tiếp protein." },
-      { "key": "C", "text": "Làm đông cứng màng tế bào bằng cảm ứng từ trường." },
-      { "key": "D", "text": "Phá vỡ hạt nhân oxy biến đổi thành nguyên tố nitơ." }
+      {
+        "key": "A",
+        "text": "Phân ly nước tạo gốc tự do hoạt động mạnh (như $\\cdot\\text{OH}$)."
+      },
+      {
+        "key": "B",
+        "text": "Đun sôi nước nội bào làm biến tính trực tiếp protein."
+      },
+      {
+        "key": "C",
+        "text": "Làm đông cứng màng tế bào bằng cảm ứng từ trường."
+      },
+      {
+        "key": "D",
+        "text": "Phá vỡ hạt nhân oxy biến đổi thành nguyên tố nitơ."
+      }
     ],
     "correctKey": "A",
     "explanation": "Tia X và $\\gamma$ tương tác chủ yếu với phân tử nước chiếm đa số trong tế bào, bứt electron tạo các gốc tự do oxy hóa rất mạnh (đặc biệt là $\\cdot\\text{OH}$) khuếch tán đến làm đứt gãy mạch ADN.",
@@ -130,10 +226,22 @@
   {
     "prompt": "Theo **định luật Bergonié–Tribondeau**, loại tế bào nào nhạy cảm với bức xạ ion hóa CAO NHẤT?",
     "options": [
-      { "key": "A", "text": "Tế bào gốc tủy xương và biểu mô ruột (phân chia nhanh)." },
-      { "key": "B", "text": "Tế bào thần kinh trưởng thành (không còn phân chia)." },
-      { "key": "C", "text": "Tế bào cơ vân trưởng thành (biệt hóa chức năng cao)." },
-      { "key": "D", "text": "Tế bào mô sụn và xương đặc trưởng thành (phân chia chậm)." }
+      {
+        "key": "A",
+        "text": "Tế bào gốc tủy xương và biểu mô ruột (phân chia nhanh)."
+      },
+      {
+        "key": "B",
+        "text": "Tế bào thần kinh trưởng thành (không còn phân chia)."
+      },
+      {
+        "key": "C",
+        "text": "Tế bào cơ vân trưởng thành (biệt hóa chức năng cao)."
+      },
+      {
+        "key": "D",
+        "text": "Tế bào mô sụn và xương đặc trưởng thành (phân chia chậm)."
+      }
     ],
     "correctKey": "A",
     "explanation": "Định luật Bergonié–Tribondeau phát biểu: tế bào càng non, càng ít biệt hóa và tốc độ phân chia (gián phân) càng nhanh thì càng nhạy cảm phóng xạ (như tủy xương, niêm mạc ruột, tế bào sinh dục).",
@@ -146,10 +254,22 @@
   {
     "prompt": "Sự khác biệt giữa **hiệu ứng tất định** và **hiệu ứng ngẫu nhiên** của bức xạ ion hóa là:",
     "options": [
-      { "key": "A", "text": "Tất định có ngưỡng liều; ngẫu nhiên không có ngưỡng liều." },
-      { "key": "B", "text": "Tất định không có ngưỡng liều; ngẫu nhiên có ngưỡng liều." },
-      { "key": "C", "text": "Ngẫu nhiên chỉ xảy ra khi liều vượt quá mức $100\\text{ Gy}$." },
-      { "key": "D", "text": "Ung thư do bức xạ được xếp vào nhóm hiệu ứng tất định." }
+      {
+        "key": "A",
+        "text": "Tất định có ngưỡng liều; ngẫu nhiên không có ngưỡng liều."
+      },
+      {
+        "key": "B",
+        "text": "Tất định không có ngưỡng liều; ngẫu nhiên có ngưỡng liều."
+      },
+      {
+        "key": "C",
+        "text": "Ngẫu nhiên chỉ xảy ra khi liều vượt quá mức $100\\text{ Gy}$."
+      },
+      {
+        "key": "D",
+        "text": "Ung thư do bức xạ được xếp vào nhóm hiệu ứng tất định."
+      }
     ],
     "correctKey": "A",
     "explanation": "Tổn thương mô cấp tính (ban đỏ da, suy tủy) chỉ xuất hiện khi vượt ngưỡng liều nhất định (tất định). Ngược lại, đột biến ADN gây ung thư hoặc di truyền có thể khởi phát ở liều thấp không có ngưỡng tuyệt đối (ngẫu nhiên).",
@@ -162,10 +282,22 @@
   {
     "prompt": "Vì sao nguồn phát hạt $\\alpha$ ít nguy hiểm khi chiếu ngoài da lành nhưng cực độc khi hít hoặc nuốt vào trong?",
     "options": [
-      { "key": "A", "text": "Hạt $\\alpha$ bị lớp sừng da chặn lại, nhưng vào trong sẽ ion hóa trực tiếp mô sống." },
-      { "key": "B", "text": "Vì khi vào cơ thể người, hạt $\\alpha$ tự động biến đổi thành tia $\\gamma$." },
-      { "key": "C", "text": "Vì hạt $\\alpha$ chỉ bắt đầu quá trình phân rã phóng xạ khi tiếp xúc với nước." },
-      { "key": "D", "text": "Vì không khí bên ngoài da làm hạt nhân nguồn ngừng quá trình phân rã." }
+      {
+        "key": "A",
+        "text": "Hạt $\\alpha$ bị lớp sừng da chặn lại, nhưng vào trong sẽ ion hóa trực tiếp mô sống."
+      },
+      {
+        "key": "B",
+        "text": "Vì khi vào cơ thể người, hạt $\\alpha$ tự động biến đổi thành tia $\\gamma$."
+      },
+      {
+        "key": "C",
+        "text": "Vì hạt $\\alpha$ chỉ bắt đầu quá trình phân rã phóng xạ khi tiếp xúc với nước."
+      },
+      {
+        "key": "D",
+        "text": "Vì không khí bên ngoài da làm hạt nhân nguồn ngừng quá trình phân rã."
+      }
     ],
     "correctKey": "A",
     "explanation": "Hạt $\\alpha$ đi được chưa tới $0{,}1\\text{ mm}$ trong mô, nên lớp biểu bì sừng hóa bên ngoài da chặn hoàn toàn tia $\\alpha$; nhưng ở niêm mạc phổi hoặc ruột không có lớp sừng, hạt $\\alpha$ phá hủy trực tiếp tế bào sống lân cận.",
@@ -178,10 +310,22 @@
   {
     "prompt": "Đặt $3$ lớp chì có bề dày mỗi lớp bằng $1\\text{ HVL}$ (lớp giảm nửa) chắn trước chùm tia $\\gamma$ đơn sắc, cường độ ló ra còn lại:",
     "options": [
-      { "key": "A", "text": "$12{,}5\\%$ cường độ ban đầu." },
-      { "key": "B", "text": "$0\\%$ (bị chắn hết hoàn toàn)." },
-      { "key": "C", "text": "$33{,}3\\%$ cường độ ban đầu." },
-      { "key": "D", "text": "$25{,}0\\%$ cường độ ban đầu." }
+      {
+        "key": "A",
+        "text": "$12{,}5\\%$ cường độ ban đầu."
+      },
+      {
+        "key": "B",
+        "text": "$0\\%$ (bị chắn hết hoàn toàn)."
+      },
+      {
+        "key": "C",
+        "text": "$33{,}3\\%$ cường độ ban đầu."
+      },
+      {
+        "key": "D",
+        "text": "$25{,}0\\%$ cường độ ban đầu."
+      }
     ],
     "correctKey": "A",
     "explanation": "Mỗi lớp HVL làm giảm cường độ đi $2$ lần, nên qua $3$ lớp HVL cường độ giảm $2^3 = 8$ lần: $I = I_0 / 8 = 12{,}5\\%\\, I_0$.",
@@ -194,10 +338,22 @@
   {
     "prompt": "Phân biệt **liều hấp thụ ($D$)** và **liều tương đương ($H = D \\cdot w_R$)** trong an toàn bức xạ:",
     "options": [
-      { "key": "A", "text": "$D$ đo năng lượng vật lý ($\\text{Gy}$); $H$ nhân trọng số $w_R$ đo tác hại sinh học ($\\text{Sv}$)." },
-      { "key": "B", "text": "Cả $D$ và $H$ đều đo số phân rã hạt nhân mỗi giây bằng đơn vị $\\text{Bq}$." },
-      { "key": "C", "text": "$D$ phản ánh tác hại sinh học ($\\text{Sv}$); $H$ chỉ đo hoạt độ nguồn ($\\text{Gy}$)." },
-      { "key": "D", "text": "Giá trị của $\\text{Gy}$ và $\\text{Sv}$ luôn bằng nhau cho mọi loại tia kể cả hạt $\\alpha$." }
+      {
+        "key": "A",
+        "text": "$D$ đo năng lượng vật lý ($\\text{Gy}$); $H$ nhân trọng số $w_R$ đo tác hại sinh học ($\\text{Sv}$)."
+      },
+      {
+        "key": "B",
+        "text": "Cả $D$ và $H$ đều đo số phân rã hạt nhân mỗi giây bằng đơn vị $\\text{Bq}$."
+      },
+      {
+        "key": "C",
+        "text": "$D$ phản ánh tác hại sinh học ($\\text{Sv}$); $H$ chỉ đo hoạt độ nguồn ($\\text{Gy}$)."
+      },
+      {
+        "key": "D",
+        "text": "Giá trị của $\\text{Gy}$ và $\\text{Sv}$ luôn bằng nhau cho mọi loại tia kể cả hạt $\\alpha$."
+      }
     ],
     "correctKey": "A",
     "explanation": "Cùng một năng lượng hấp thụ $1\\text{ Gy}$, hạt $\\alpha$ ($w_R = 20$) gây đứt gãy ADN nặng hơn gấp $20$ lần tia $\\gamma$ ($w_R = 1$), nên cần đơn vị Sievert ($\\text{Sv}$) để quy đổi mức độ nguy hại sinh học tương đương.",
@@ -210,10 +366,22 @@
   {
     "prompt": "Cùng một liều vật lý $D = 5\\text{ mGy}$ từ hạt $\\alpha$ ($w_R = 20$) và từ tia $\\gamma$ ($w_R = 1$), liều tương đương $H$ lần lượt là:",
     "options": [
-      { "key": "A", "text": "$100\\text{ mSv}$ với hạt $\\alpha$ và $5\\text{ mSv}$ với tia $\\gamma$." },
-      { "key": "B", "text": "$5\\text{ mSv}$ với cả hạt $\\alpha$ lẫn tia $\\gamma$." },
-      { "key": "C", "text": "$5\\text{ mSv}$ với hạt $\\alpha$ và $100\\text{ mSv}$ với tia $\\gamma$." },
-      { "key": "D", "text": "$0{,}25\\text{ mSv}$ với hạt $\\alpha$ và $5\\text{ mSv}$ với tia $\\gamma$." }
+      {
+        "key": "A",
+        "text": "$100\\text{ mSv}$ với hạt $\\alpha$ và $5\\text{ mSv}$ với tia $\\gamma$."
+      },
+      {
+        "key": "B",
+        "text": "$5\\text{ mSv}$ với cả hạt $\\alpha$ lẫn tia $\\gamma$."
+      },
+      {
+        "key": "C",
+        "text": "$5\\text{ mSv}$ với hạt $\\alpha$ và $100\\text{ mSv}$ với tia $\\gamma$."
+      },
+      {
+        "key": "D",
+        "text": "$0{,}25\\text{ mSv}$ với hạt $\\alpha$ và $5\\text{ mSv}$ với tia $\\gamma$."
+      }
     ],
     "correctKey": "A",
     "explanation": "Áp dụng $H = D\\cdot w_R$: với tia $\\gamma$ ($w_R = 1$) cho $H = 5\\times 1 = 5\\text{ mSv}$; với hạt $\\alpha$ ($w_R = 20$) cho $H = 5\\times 20 = 100\\text{ mSv}$.",
@@ -226,10 +394,22 @@
   {
     "prompt": "Đại lượng nào dùng để đánh giá nguy cơ tổng thể toàn thân khi các cơ quan có độ nhạy xạ khác nhau cùng bị chiếu xạ?",
     "options": [
-      { "key": "A", "text": "Liều hiệu dụng $E = \\sum_T w_T H_T$ tính bằng $\\text{Sv}$." },
-      { "key": "B", "text": "Hoạt độ phóng xạ $A$ tính bằng $\\text{Bq}$." },
-      { "key": "C", "text": "Liều chiếu $X$ tính bằng đơn vị $\\text{Röntgen}$." },
-      { "key": "D", "text": "Thời gian bán rã vật lý $T_p$ tính bằng giây." }
+      {
+        "key": "A",
+        "text": "Liều hiệu dụng $E = \\sum_T w_T H_T$ tính bằng $\\text{Sv}$."
+      },
+      {
+        "key": "B",
+        "text": "Hoạt độ phóng xạ $A$ tính bằng $\\text{Bq}$."
+      },
+      {
+        "key": "C",
+        "text": "Liều chiếu $X$ tính bằng đơn vị $\\text{Röntgen}$."
+      },
+      {
+        "key": "D",
+        "text": "Thời gian bán rã vật lý $T_p$ tính bằng giây."
+      }
     ],
     "correctKey": "A",
     "explanation": "Liều hiệu dụng $E$ cộng có trọng số mô $w_T$ theo từng cơ quan để quy đổi rủi ro ung thư và di truyền toàn thân dù chỉ chiếu cục bộ một phần cơ thể.",
@@ -242,10 +422,22 @@
   {
     "prompt": "Theo khuyến nghị ICRP, giới hạn liều hiệu dụng hàng năm cho dân chúng so với nhân viên bức xạ (trung bình $5$ năm) là:",
     "options": [
-      { "key": "A", "text": "$1\\text{ mSv/năm}$ cho dân chúng; $20\\text{ mSv/năm}$ cho nhân viên." },
-      { "key": "B", "text": "$100\\text{ mSv/năm}$ cho dân chúng; $1\\text{ mSv/năm}$ cho nhân viên." },
-      { "key": "C", "text": "Bằng nhau ở mức $500\\text{ mSv/năm}$ cho cả hai đối tượng." },
-      { "key": "D", "text": "$50\\text{ mSv/năm}$ cho dân chúng; không giới hạn cho nhân viên." }
+      {
+        "key": "A",
+        "text": "$1\\text{ mSv/năm}$ cho dân chúng; $20\\text{ mSv/năm}$ cho nhân viên."
+      },
+      {
+        "key": "B",
+        "text": "$100\\text{ mSv/năm}$ cho dân chúng; $1\\text{ mSv/năm}$ cho nhân viên."
+      },
+      {
+        "key": "C",
+        "text": "Bằng nhau ở mức $500\\text{ mSv/năm}$ cho cả hai đối tượng."
+      },
+      {
+        "key": "D",
+        "text": "$50\\text{ mSv/năm}$ cho dân chúng; không giới hạn cho nhân viên."
+      }
     ],
     "correctKey": "A",
     "explanation": "Quy chuẩn quốc tế ICRP giới hạn liều hiệu dụng cho dân chúng là $1\\text{ mSv/năm}$, còn nhân viên làm việc trực tiếp với bức xạ được kiểm soát ở mức trung bình tối đa $20\\text{ mSv/năm}$ (không quá $50\\text{ mSv}$ trong một năm bất kỳ).",
@@ -258,10 +450,22 @@
   {
     "prompt": "Trong ngành Dược, kỹ thuật **nhiễu xạ tia X bột (PXRD)** là tiêu chuẩn vàng để kiểm tra tính chất nào của nguyên liệu thuốc rắn?",
     "options": [
-      { "key": "A", "text": "Nhận diện cấu trúc tinh thể và các dạng đa hình (polymorphs)." },
-      { "key": "B", "text": "Đo độ pH và nồng độ ion hydro trong dung dịch." },
-      { "key": "C", "text": "Đo độ nhớt biểu kiến của dung dịch tiêm truyền." },
-      { "key": "D", "text": "Đếm mật độ vi khuẩn sống trong mẫu thử vô khuẩn." }
+      {
+        "key": "A",
+        "text": "Nhận diện cấu trúc tinh thể và các dạng đa hình (polymorphs)."
+      },
+      {
+        "key": "B",
+        "text": "Đo độ pH và nồng độ ion hydro trong dung dịch."
+      },
+      {
+        "key": "C",
+        "text": "Đo độ nhớt biểu kiến của dung dịch tiêm truyền."
+      },
+      {
+        "key": "D",
+        "text": "Đếm mật độ vi khuẩn sống trong mẫu thử vô khuẩn."
+      }
     ],
     "correctKey": "A",
     "explanation": "Các dạng đa hình tinh thể khác nhau có khoảng cách mặt mạng $d$ khác nhau, tạo ra các đỉnh nhiễu xạ ở vị trí $2\\theta$ đặc trưng (theo định luật Bragg $2d\\sin\\theta = n\\lambda$), giúp kiểm soát độ tan và sinh khả dụng của thuốc.",
@@ -274,10 +478,22 @@
   {
     "prompt": "Máy PXRD ghi nhận một đỉnh nhiễu xạ bậc $1$ tại $2\\theta = 30^\\circ$ trên trục hoành. Khi thay vào định luật Bragg $2d\\sin\\theta = n\\lambda$, góc $\\theta$ bằng:",
     "options": [
-      { "key": "A", "text": "$\\theta = 15^\\circ$." },
-      { "key": "B", "text": "$\\theta = 30^\\circ$." },
-      { "key": "C", "text": "$\\theta = 60^\\circ$." },
-      { "key": "D", "text": "$\\theta = 90^\\circ$." }
+      {
+        "key": "A",
+        "text": "$\\theta = 15^\\circ$."
+      },
+      {
+        "key": "B",
+        "text": "$\\theta = 30^\\circ$."
+      },
+      {
+        "key": "C",
+        "text": "$\\theta = 60^\\circ$."
+      },
+      {
+        "key": "D",
+        "text": "$\\theta = 90^\\circ$."
+      }
     ],
     "correctKey": "A",
     "explanation": "Phổ đồ PXRD luôn vẽ trục hoành theo góc nhiễu xạ $2\\theta$ (góc giữa tia tới và tia nhiễu xạ), nên khi thay vào định luật Bragg $2d\\sin\\theta = n\\lambda$ bắt buộc phải chia đôi lấy $\\theta = 30^\\circ / 2 = 15^\\circ$.",
@@ -290,10 +506,22 @@
   {
     "prompt": "Dạng vô định hình (amorphous) của một dược chất cho hình ảnh phổ đồ PXRD như thế nào so với dạng kết tinh?",
     "options": [
-      { "key": "A", "text": "Chỉ có dải nền phồng rộng (halo), không có đỉnh nhọn." },
-      { "key": "B", "text": "Có rất nhiều đỉnh nhọn sắc nét và cao hơn dạng tinh thể." },
-      { "key": "C", "text": "Giống hệt phổ đồ của dạng tinh thể cùng thành phần hóa học." },
-      { "key": "D", "text": "Không thể đo được vì PXRD chỉ phân tích được mẫu lỏng." }
+      {
+        "key": "A",
+        "text": "Chỉ có dải nền phồng rộng (halo), không có đỉnh nhọn."
+      },
+      {
+        "key": "B",
+        "text": "Có rất nhiều đỉnh nhọn sắc nét và cao hơn dạng tinh thể."
+      },
+      {
+        "key": "C",
+        "text": "Giống hệt phổ đồ của dạng tinh thể cùng thành phần hóa học."
+      },
+      {
+        "key": "D",
+        "text": "Không thể đo được vì PXRD chỉ phân tích được mẫu lỏng."
+      }
     ],
     "correctKey": "A",
     "explanation": "Dạng tinh thể có các mặt phẳng mạng sắp xếp tuần hoàn ở khoảng cách $d$ xác định nên cho các đỉnh Bragg sắc nét; dạng vô định hình mất trật tự tuần hoàn dài hạn nên chỉ tạo dải phồng rộng (halo).",
@@ -306,15 +534,27 @@
   {
     "prompt": "Kỹ thuật **huỳnh quang tia X (XRF)** được ứng dụng trong kiểm nghiệm dược phẩm để làm gì?",
     "options": [
-      { "key": "A", "text": "Phân tích nhanh tạp chất nguyên tố kim loại không phá hủy mẫu." },
-      { "key": "B", "text": "Đo góc quay cực riêng của các dung dịch đường quang hoạt." },
-      { "key": "C", "text": "Đo độ nhớt và tính chất lưu biến của các chế phẩm thuốc mỡ." },
-      { "key": "D", "text": "Ghi hình vận tốc dòng máu chảy qua hệ thống tim mạch." }
+      {
+        "key": "A",
+        "text": "Phân tích nhanh tạp chất nguyên tố kim loại không phá hủy mẫu."
+      },
+      {
+        "key": "B",
+        "text": "Đo góc quay cực riêng của các dung dịch đường quang hoạt."
+      },
+      {
+        "key": "C",
+        "text": "Đo độ nhớt và tính chất lưu biến của các chế phẩm thuốc mỡ."
+      },
+      {
+        "key": "D",
+        "text": "Ghi hình vận tốc dòng máu chảy qua hệ thống tim mạch."
+      }
     ],
     "correctKey": "A",
     "explanation": "Khi chiếu tia X sơ cấp kích thích bật electron lớp trong, electron lớp ngoài nhảy vào lấp chỗ trống phát ra tia X đặc trưng cho từng nguyên tố (XRF), giúp định tính và định lượng nguyên tố nhanh không phá hủy mẫu.",
     "optionExplanations": {
-      "B": "Đo góc quay cực dùng phân cực kế quang học.",
+      "B": "Đo góc quay cực riêng của dung dịch quang hoạt sử dụng phân cực kế quang học, không dùng huỳnh quang tia X.",
       "C": "Đo độ nhớt phải dùng nhớt kế mao quản hoặc nhớt kế quay.",
       "D": "Chụp dòng máu chảy dùng siêu âm Doppler hoặc MRI mạch máu."
     }
@@ -322,10 +562,22 @@
   {
     "prompt": "Dược chất phóng xạ dùng trong y học hạt nhân thường gồm hai thành phần cơ bản nào?",
     "options": [
-      { "key": "A", "text": "Đồng vị phóng xạ gắn với phân tử dẫn đường tới mô đích." },
-      { "key": "B", "text": "Chỉ gồm dung môi nước cất pha tiêm và muối ăn đẳng trương." },
-      { "key": "C", "text": "Chỉ gồm các hạt nhân chì bền không mang tính phóng xạ." },
-      { "key": "D", "text": "Nguồn phát sóng siêu âm gắn kết với phân tử kháng sinh." }
+      {
+        "key": "A",
+        "text": "Đồng vị phóng xạ gắn với phân tử dẫn đường tới mô đích."
+      },
+      {
+        "key": "B",
+        "text": "Chỉ gồm dung môi nước cất pha tiêm và muối ăn đẳng trương."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ gồm các hạt nhân chì bền không mang tính phóng xạ."
+      },
+      {
+        "key": "D",
+        "text": "Nguồn phát sóng siêu âm gắn kết với phân tử kháng sinh."
+      }
     ],
     "correctKey": "A",
     "explanation": "Phân tử dẫn đường (như FDG tương tự glucose, hay phosphonat hướng xương) đưa đồng vị phóng xạ ($^{18}\\text{F}$, $^{99\\text{m}}\\text{Tc}$) tới tập trung đặc hiệu tại mô bệnh để chẩn đoán hoặc điều trị.",
@@ -338,10 +590,22 @@
   {
     "prompt": "Đồng vị $^{99\\text{m}}\\text{Tc}$ được dùng phổ biến nhất trong chẩn đoán hình ảnh **SPECT** nhờ đặc tính nào?",
     "options": [
-      { "key": "A", "text": "Phát tia $\\gamma$ thuần $140\\text{ keV}$, không phát $\\beta^-$, chu kỳ $6{,}0\\text{ giờ}$." },
-      { "key": "B", "text": "Phát tia $\\alpha$ năng lượng cực cao để tiêu hủy tế bào khối u." },
-      { "key": "C", "text": "Có chu kỳ bán rã kéo dài $1\\,000\\text{ năm}$ giúp lưu giữ lâu." },
-      { "key": "D", "text": "Phát tia $\\beta^-$ mạnh tương tự như đồng vị điều trị $^{131}\\text{I}$." }
+      {
+        "key": "A",
+        "text": "Phát tia $\\gamma$ thuần $140\\text{ keV}$, không phát $\\beta^-$, chu kỳ $6{,}0\\text{ giờ}$."
+      },
+      {
+        "key": "B",
+        "text": "Phát tia $\\alpha$ năng lượng cực cao để tiêu hủy tế bào khối u."
+      },
+      {
+        "key": "C",
+        "text": "Có chu kỳ bán rã kéo dài $1\\,000\\text{ năm}$ giúp lưu giữ lâu."
+      },
+      {
+        "key": "D",
+        "text": "Phát tia $\\beta^-$ mạnh tương tự như đồng vị điều trị $^{131}\\text{I}$."
+      }
     ],
     "correctKey": "A",
     "explanation": "Trong chẩn đoán, người ta cần tia $\\gamma$ xuyên ra khỏi cơ thể tới đầu dò SPECT và tránh các hạt $\\beta^-, \\alpha$ gây liều hấp thụ vô ích cho bệnh nhân; chu kỳ $6\\text{ giờ}$ vừa đủ thời gian chụp rồi nhanh chóng hết phóng xạ.",
@@ -354,10 +618,22 @@
   {
     "prompt": "Trong kỹ thuật **PET** dùng $^{18}\\text{F-FDG}$, đầu dò vòng của máy PET ghi nhận tín hiệu gì?",
     "options": [
-      { "key": "A", "text": "Cặp $2$ photon $\\gamma$ ($511\\text{ keV}$) bay ngược chiều $180^\\circ$ khi hủy cặp $\\beta^+$." },
-      { "key": "B", "text": "Hạt positron $\\beta^+$ bay thẳng từ khối u ra tới đầu dò ngoài máy." },
-      { "key": "C", "text": "Sóng vô tuyến cộng hưởng phát ra từ các hạt nhân hydro trong mô." },
-      { "key": "D", "text": "Chùm tia $\\alpha$ năng lượng cao thoát ra xuyên qua da bệnh nhân." }
+      {
+        "key": "A",
+        "text": "Cặp $2$ photon $\\gamma$ ($511\\text{ keV}$) bay ngược chiều $180^\\circ$ khi hủy cặp $\\beta^+$."
+      },
+      {
+        "key": "B",
+        "text": "Hạt positron $\\beta^+$ bay thẳng từ khối u ra tới đầu dò ngoài máy."
+      },
+      {
+        "key": "C",
+        "text": "Sóng vô tuyến cộng hưởng phát ra từ các hạt nhân hydro trong mô."
+      },
+      {
+        "key": "D",
+        "text": "Chùm tia $\\alpha$ năng lượng cao thoát ra xuyên qua da bệnh nhân."
+      }
     ],
     "correctKey": "A",
     "explanation": "Positron $\\beta^+$ đi được vài milimet trong mô rồi gặp electron hủy cặp tạo hai photon $\\gamma$ năng lượng $511\\text{ keV}$ bay ngược hướng $180^\\circ$ chạm vào hai detector đối diện cùng lúc (ghi nhận trùng phùng).",
@@ -370,10 +646,22 @@
   {
     "prompt": "Vì sao đồng vị $^{131}\\text{I}$ được dùng để **điều trị** cường giáp và ung thư tuyến giáp biệt hóa?",
     "options": [
-      { "key": "A", "text": "Tuyến giáp bắt iod chọn lọc và tia $\\beta^-$ tầm ngắn diệt tế bào tại chỗ." },
-      { "key": "B", "text": "Vì $^{131}\\text{I}$ chỉ phát ánh sáng nhìn thấy màu tím để đốt mô bệnh." },
-      { "key": "C", "text": "Vì $^{131}\\text{I}$ phát sóng siêu âm tần số cao làm vỡ tế bào tuyến giáp." },
-      { "key": "D", "text": "Vì $^{131}\\text{I}$ là đồng vị bền không phóng xạ và không gây độc tính." }
+      {
+        "key": "A",
+        "text": "Tuyến giáp bắt iod chọn lọc và tia $\\beta^-$ tầm ngắn diệt tế bào tại chỗ."
+      },
+      {
+        "key": "B",
+        "text": "Vì $^{131}\\text{I}$ chỉ phát ánh sáng nhìn thấy màu tím để đốt mô bệnh."
+      },
+      {
+        "key": "C",
+        "text": "Vì $^{131}\\text{I}$ phát sóng siêu âm tần số cao làm vỡ tế bào tuyến giáp."
+      },
+      {
+        "key": "D",
+        "text": "Vì $^{131}\\text{I}$ là đồng vị bền không phóng xạ và không gây độc tính."
+      }
     ],
     "correctKey": "A",
     "explanation": "Tế bào tuyến giáp hấp thu iod để tổng hợp hormon; hạt $\\beta^-$ phát ra từ $^{131}\\text{I}$ có quãng chạy chỉ vài milimet trong mô nên tiêu diệt chọn lọc mô giáp mà ít ảnh hưởng cơ quan xa.",
@@ -386,10 +674,22 @@
   {
     "prompt": "Điểm khác biệt chất lượng đặc thù nhất khi sản xuất **dược chất phóng xạ** tiêm tĩnh mạch so với thuốc tiêm thường là:",
     "options": [
-      { "key": "A", "text": "Hoạt độ giảm liên tục theo chu kỳ ngắn nên phải pha chế và dùng ngay." },
-      { "key": "B", "text": "Thuốc luôn có hạn dùng cố định kéo dài tối thiểu từ $3$ đến $5$ năm." },
-      { "key": "C", "text": "Không cần kiểm tra độ vô khuẩn vì tia phóng xạ tự tiệt trùng thuốc." },
-      { "key": "D", "text": "Có thể bảo quản trong lọ nhựa mỏng thông thường không cần che chắn." }
+      {
+        "key": "A",
+        "text": "Hoạt độ giảm liên tục theo chu kỳ ngắn nên phải pha chế và dùng ngay."
+      },
+      {
+        "key": "B",
+        "text": "Thuốc luôn có hạn dùng cố định kéo dài tối thiểu từ $3$ đến $5$ năm."
+      },
+      {
+        "key": "C",
+        "text": "Không cần kiểm tra độ vô khuẩn vì tia phóng xạ tự tiệt trùng thuốc."
+      },
+      {
+        "key": "D",
+        "text": "Có thể bảo quản trong lọ nhựa mỏng thông thường không cần che chắn."
+      }
     ],
     "correctKey": "A",
     "explanation": "Với các đồng vị chẩn đoán chu kỳ ngắn ($^{99\\text{m}}\\text{Tc}$ $6\\text{ giờ}$, $^{18}\\text{F}$ $110\\text{ phút}$), dược chất phóng xạ phải được điều chế tại chỗ hoặc giao nhanh đúng giờ tiêm, kèm kiểm tra độ tinh khiết hạt nhân và hóa phóng xạ.",
@@ -402,10 +702,22 @@
   {
     "prompt": "Ba nguyên tắc cốt lõi trong hệ thống bảo vệ an toàn bức xạ của ICRP là:",
     "options": [
-      { "key": "A", "text": "Biện minh lợi ích, Tối ưu hóa (ALARA) và Giới hạn liều." },
-      { "key": "B", "text": "Cấm hoàn toàn sử dụng tia X và đồng vị trong bệnh viện." },
-      { "key": "C", "text": "Tăng liều tối đa, giảm khoảng cách và bỏ vật liệu che chắn." },
-      { "key": "D", "text": "Chỉ bảo vệ bệnh nhân mà không cần giám sát liều nhân viên." }
+      {
+        "key": "A",
+        "text": "Biện minh lợi ích, Tối ưu hóa (ALARA) và Giới hạn liều."
+      },
+      {
+        "key": "B",
+        "text": "Cấm hoàn toàn sử dụng tia X và đồng vị trong bệnh viện."
+      },
+      {
+        "key": "C",
+        "text": "Tăng liều tối đa, giảm khoảng cách và bỏ vật liệu che chắn."
+      },
+      {
+        "key": "D",
+        "text": "Chỉ bảo vệ bệnh nhân mà không cần giám sát liều nhân viên."
+      }
     ],
     "correctKey": "A",
     "explanation": "Mọi ứng dụng bức xạ phải chứng minh lợi ích vượt trội nguy cơ (Biện minh), luôn giữ liều thấp nhất có thể hợp lý (ALARA), và không vượt ngưỡng giới hạn liều quy định cho nhân viên và dân chúng.",
@@ -418,10 +730,22 @@
   {
     "prompt": "Nguyên tắc tối ưu hóa an toàn bức xạ **ALARA** mang ý nghĩa nào?",
     "options": [
-      { "key": "A", "text": "Giữ liều chiếu xạ ở mức thấp nhất có thể đạt được hợp lý." },
-      { "key": "B", "text": "Tăng liều chiếu lên mức cao nhất có thể để ảnh thật rõ nét." },
-      { "key": "C", "text": "Chỉ cần đo liều tích lũy một lần duy nhất khi chuẩn bị nghỉ hưu." },
-      { "key": "D", "text": "Chỉ áp dụng cho nguồn hạt $\\alpha$, không áp dụng cho máy chụp tia X." }
+      {
+        "key": "A",
+        "text": "Giữ liều chiếu xạ ở mức thấp nhất có thể đạt được hợp lý."
+      },
+      {
+        "key": "B",
+        "text": "Tăng liều chiếu lên mức cao nhất có thể để ảnh thật rõ nét."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ cần đo liều tích lũy một lần duy nhất khi chuẩn bị nghỉ hưu."
+      },
+      {
+        "key": "D",
+        "text": "Chỉ áp dụng cho nguồn hạt $\\alpha$, không áp dụng cho máy chụp tia X."
+      }
     ],
     "correctKey": "A",
     "explanation": "ALARA (As Low As Reasonably Achievable) yêu cầu luôn tìm cách giảm thiểu liều chiếu xạ xuống mức thấp nhất khả thi mà vẫn đạt mục tiêu chẩn đoán, điều trị hoặc kiểm nghiệm.",
@@ -434,10 +758,22 @@
   {
     "prompt": "Nguồn điểm tia $\\gamma$ cho suất liều $90\\ \\mu\\text{Sv/giờ}$ ở khoảng cách $1{,}0\\text{ m}$. Ở khoảng cách $3{,}0\\text{ m}$, suất liều là:",
     "options": [
-      { "key": "A", "text": "$10\\ \\mu\\text{Sv/giờ}$." },
-      { "key": "B", "text": "$30\\ \\mu\\text{Sv/giờ}$." },
-      { "key": "C", "text": "$45\\ \\mu\\text{Sv/giờ}$." },
-      { "key": "D", "text": "$90\\ \\mu\\text{Sv/giờ}$." }
+      {
+        "key": "A",
+        "text": "$10\\ \\mu\\text{Sv/giờ}$."
+      },
+      {
+        "key": "B",
+        "text": "$30\\ \\mu\\text{Sv/giờ}$."
+      },
+      {
+        "key": "C",
+        "text": "$45\\ \\mu\\text{Sv/giờ}$."
+      },
+      {
+        "key": "D",
+        "text": "$90\\ \\mu\\text{Sv/giờ}$."
+      }
     ],
     "correctKey": "A",
     "explanation": "Cường độ bức xạ từ nguồn điểm giảm tỷ lệ nghịch với bình phương khoảng cách ($I \\propto 1/r^2$). Khi khoảng cách tăng $3$ lần, suất liều giảm $3^2 = 9$ lần: $90 / 9 = 10\\ \\mu\\text{Sv/giờ}$.",
@@ -450,10 +786,22 @@
   {
     "prompt": "Bộ vật liệu che chắn phù hợp nhất cho các loại bức xạ ion hóa ở mức cơ bản là:",
     "options": [
-      { "key": "A", "text": "Tia $\\alpha$: giấy; tia $\\beta$: nhựa mica/nhôm; tia $\\gamma$/X: chì/bê tông." },
-      { "key": "B", "text": "Tia $\\gamma$: một tờ giấy mỏng; tia $\\alpha$: chì dày $10\\text{ cm}$ mới chắn được." },
-      { "key": "C", "text": "Chỉ cần kính thủy tinh mỏng thông thường cho cả tia $\\gamma$ và tia X." },
-      { "key": "D", "text": "Áo vải bông thông thường chặn hoàn toàn được tia X năng lượng cao." }
+      {
+        "key": "A",
+        "text": "Tia $\\alpha$: giấy; tia $\\beta$: nhựa mica/nhôm; tia $\\gamma$/X: chì/bê tông."
+      },
+      {
+        "key": "B",
+        "text": "Tia $\\gamma$: một tờ giấy mỏng; tia $\\alpha$: chì dày $10\\text{ cm}$ mới chắn được."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ cần kính thủy tinh mỏng thông thường cho cả tia $\\gamma$ và tia X."
+      },
+      {
+        "key": "D",
+        "text": "Áo vải bông thông thường chặn hoàn toàn được tia X năng lượng cao."
+      }
     ],
     "correctKey": "A",
     "explanation": "Do độ đâm xuyên tăng dần $\\alpha < \\beta < \\gamma/\\text{X}$, tia $\\alpha$ bị chặn bởi giấy/da, tia $\\beta$ bị chặn bởi vài mm nhựa acrylic hoặc nhôm, còn tia $\\gamma$/X cần vật liệu mật độ cao nguyên tử số lớn như chì hoặc bê tông.",
@@ -466,10 +814,22 @@
   {
     "prompt": "Biện pháp nào bắt buộc tuân thủ để phòng ngừa **nhiễm xạ trong** khi pha chế dược chất phóng xạ dạng dung dịch hoặc bột?",
     "options": [
-      { "key": "A", "text": "Pha chế trong tủ hút lọc khí, đeo găng tay, cấm ăn uống." },
-      { "key": "B", "text": "Đứng cách xa $5\\text{ m}$ rồi thổi nhẹ bột phóng xạ bằng miệng." },
-      { "key": "C", "text": "Uống nhiều nước ngay tại bàn pha chế để tăng thải trừ." },
-      { "key": "D", "text": "Không cần đeo găng tay cao su nếu đã mặc áo tạp dề chì." }
+      {
+        "key": "A",
+        "text": "Pha chế trong tủ hút lọc khí, đeo găng tay, cấm ăn uống."
+      },
+      {
+        "key": "B",
+        "text": "Đứng cách xa $5\\text{ m}$ rồi thổi nhẹ bột phóng xạ bằng miệng."
+      },
+      {
+        "key": "C",
+        "text": "Uống nhiều nước ngay tại bàn pha chế để tăng thải trừ."
+      },
+      {
+        "key": "D",
+        "text": "Không cần đeo găng tay cao su nếu đã mặc áo tạp dề chì."
+      }
     ],
     "correctKey": "A",
     "explanation": "Nhiễm xạ trong xảy ra khi đồng vị phóng xạ xâm nhập vào cơ thể qua đường hô hấp, tiêu hóa hoặc qua da trầy xước; do đó cần tủ hút lọc khí, găng tay và kỷ luật vệ sinh phòng pha chế nghiêm ngặt.",

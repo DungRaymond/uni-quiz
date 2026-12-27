@@ -108,7 +108,7 @@
     "optionExplanations": {
       "B": "0,25 L/h là kết quả phép chia $V_d$ cho $1/k$ sai thứ tự, thực tế phải là phép nhân.",
       "C": "400 L/h là do nhân nhầm với 100 khi đổi đơn vị.",
-      "D": "40 L/h là giá trị của $V_d$, không phải độ thanh thải."
+      "D": "$0{,}25\\text{ L/h}$ là kết quả lấy nghịch đảo $1/(k \\cdot V_d) = 1/4{,}0$, sai vì $CL$ là tích chứ không phải nghịch đảo của $k$ và $V_d$."
     }
   },
   {

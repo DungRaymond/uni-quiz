@@ -4,7 +4,7 @@
     "options": [
       {
         "key": "A",
-        "text": "Miễn dịch bẩm sinh đáp ứng tức thì (phút–giờ) nhưng không có trí nhớ đặc hiệu; miễn dịch thích nghi cần vài ngày nhưng đặc hiệu cao và tạo trí nhớ lâu dài."
+        "text": "Bẩm sinh đáp ứng tức thì không trí nhớ đặc hiệu; thích nghi cần vài ngày, đặc hiệu cao và có trí nhớ."
       },
       {
         "key": "B",
@@ -32,7 +32,7 @@
     "options": [
       {
         "key": "A",
-        "text": "Đáp ứng tiên phát chậm hơn và ưu thế $\\text{IgM}$; đáp ứng thứ phát diễn ra nhanh, nồng độ cao hơn nhiều và ưu thế $\\text{IgG}$ ái lực cao."
+        "text": "Tiên phát chậm và ưu thế $\\text{IgM}$; thứ phát nhanh, nồng độ cao hơn hẳn và ưu thế $\\text{IgG}$ ái lực cao."
       },
       {
         "key": "B",
@@ -88,7 +88,7 @@
     "options": [
       {
         "key": "A",
-        "text": "Tế bào NK phát hiện tế bào đích bị mất hoặc giảm biểu hiện phân tử MHC lớp I trên bề mặt nên không nhận được tín hiệu ức chế."
+        "text": "Tế bào NK phát hiện tế bào đích mất hoặc giảm biểu hiện MHC lớp I nên không nhận tín hiệu ức chế."
       },
       {
         "key": "B",
@@ -116,7 +116,7 @@
     "options": [
       {
         "key": "A",
-        "text": "Vùng Fab (vùng biến đổi đầu tận amin) gắn kháng nguyên; vùng Fc (vùng hằng định đầu tận carboxyl) gắn thụ thể tế bào miễn dịch và bổ thể."
+        "text": "Vùng Fab (biến đổi) gắn kháng nguyên; vùng Fc (hằng định) gắn thụ thể thực bào và hoạt hóa bổ thể."
       },
       {
         "key": "B",
@@ -144,19 +144,19 @@
     "options": [
       {
         "key": "A",
-        "text": "$\\text{IgA}$ (dạng $\\text{IgA}$ tiết — sIgA)."
+        "text": "$\\text{IgA}$ tiết (sIgA)."
       },
       {
         "key": "B",
-        "text": "$\\text{IgE}$."
+        "text": "$\\text{IgE}$ đơn phân."
       },
       {
         "key": "C",
-        "text": "$\\text{IgM}$."
+        "text": "$\\text{IgD}$ màng B."
       },
       {
         "key": "D",
-        "text": "$\\text{IgD}$."
+        "text": "$\\text{IgM}$ huyết thanh."
       }
     ],
     "correctKey": "A",
@@ -172,11 +172,11 @@
     "options": [
       {
         "key": "A",
-        "text": "Tế bào lympho $\\text{T}_{\\text{CD4}^+}$ (T hỗ trợ), thông qua thụ thể CD4 và đồng thụ thể CCR5 hoặc CXCR4."
+        "text": "Lympho $\\text{T}_{\\text{CD4}^+}$ (qua thụ thể CD4 và đồng thụ thể CCR5/CXCR4)."
       },
       {
         "key": "B",
-        "text": "Tế bào hồng cầu trưởng thành không nhân."
+        "text": "Tế bào hồng cầu trưởng thành không có nhân tại tuần hoàn ngoại vi."
       },
       {
         "key": "C",
@@ -200,19 +200,19 @@
     "options": [
       {
         "key": "A",
-        "text": "Quá mẫn típ II (quá mẫn độc tế bào qua trung gian kháng thể $\\text{IgG}$ hoặc $\\text{IgM}$)."
+        "text": "Quá mẫn típ II (độc tế bào qua kháng thể $\\text{IgG}$ hoặc $\\text{IgM}$)."
       },
       {
         "key": "B",
-        "text": "Quá mẫn típ I (tức thì qua $\\text{IgE}$)."
+        "text": "Quá mẫn típ I (phản ứng nhanh qua $\\text{IgE}$ gắn dưỡng bào)."
       },
       {
         "key": "C",
-        "text": "Quá mẫn típ III (lắng đọng phức hợp miễn dịch)."
+        "text": "Quá mẫn típ III (lắng đọng phức hợp miễn dịch lưu hành)."
       },
       {
         "key": "D",
-        "text": "Quá mẫn típ IV (muộn qua trung gian tế bào T)."
+        "text": "Quá mẫn típ IV (quá mẫn muộn qua tế bào lympho T)."
       }
     ],
     "correctKey": "A",
@@ -228,19 +228,19 @@
     "options": [
       {
         "key": "A",
-        "text": "Quá mẫn típ III (qua trung gian phức hợp miễn dịch lưu hành lắng đọng tại mô)."
+        "text": "Quá mẫn típ III (lắng đọng phức hợp miễn dịch lưu hành tại mô)."
       },
       {
         "key": "B",
-        "text": "Quá mẫn típ I."
+        "text": "Quá mẫn típ I (phóng hạt dưỡng bào qua trung gian $\\text{IgE}$)."
       },
       {
         "key": "C",
-        "text": "Quá mẫn típ II."
+        "text": "Quá mẫn típ II (kháng thể $\\text{IgG}/\\text{IgM}$ gắn kháng nguyên tế bào)."
       },
       {
         "key": "D",
-        "text": "Quá mẫn típ IV."
+        "text": "Quá mẫn típ IV (đáp ứng tế bào lympho T không cần kháng thể)."
       }
     ],
     "correctKey": "A",
@@ -256,19 +256,19 @@
     "options": [
       {
         "key": "A",
-        "text": "Quá mẫn típ IV (quá mẫn muộn qua trung gian tế bào lympho T, không cần kháng thể)."
+        "text": "Quá mẫn típ IV (quá mẫn muộn qua tế bào lympho T, không cần kháng thể)."
       },
       {
         "key": "B",
-        "text": "Quá mẫn típ I."
+        "text": "Quá mẫn típ I (phóng thích histamin nhanh qua kháng thể $\\text{IgE}$)."
       },
       {
         "key": "C",
-        "text": "Quá mẫn típ II."
+        "text": "Quá mẫn típ II (ly giải tế bào qua kháng thể $\\text{IgG}/\\text{IgM}$)."
       },
       {
         "key": "D",
-        "text": "Quá mẫn típ III."
+        "text": "Quá mẫn típ III (viêm mạch do lắng đọng phức hợp miễn dịch)."
       }
     ],
     "correctKey": "A",
@@ -280,31 +280,31 @@
     }
   },
   {
-    "prompt": "Trong xử trí cấp cứu sốc phản vệ, tại sao phải ưu tiên dùng ADRENALINE tiêm bắp ngay lập tức thay vì chỉ tiêm thuốc kháng histamin đơn thuần?",
+    "prompt": "Vì sao bệnh nhân sốc phản vệ sau khi đã đáp ứng tốt với adrenalin ban đầu vẫn bắt buộc phải lưu lại cơ sở y tế theo dõi tối thiểu $24$ giờ?",
     "options": [
       {
         "key": "A",
-        "text": "Vì adrenaline tác động đồng thời lên $\\alpha_1$ (co mạch nâng huyết áp, giảm phù nề thanh quản), $\\beta_1$ (tăng co bóp tim) và $\\beta_2$ (giãn phế quản, ức chế dưỡng bào giải phóng tiếp histamin); kháng histamin tác dụng chậm và không cứu được tụt huyết áp hay co thắt phế quản nặng."
+        "text": "Đề phòng phản vệ hai pha tái phát triệu chứng nặng sau vài giờ mà không cần tiếp xúc lại dị nguyên."
       },
       {
         "key": "B",
-        "text": "Vì thuốc kháng histamin gây co thắt phế quản nặng thêm."
+        "text": "Vì adrenalin tiêm bắp sẽ tự chuyển hóa thành dị nguyên mới gây kích hoạt kháng thể $\\text{IgM}$ sau $12$ giờ."
       },
       {
         "key": "C",
-        "text": "Vì adrenaline chỉ có tác dụng qua đường uống sau $6$ giờ."
+        "text": "Để chờ tủy xương sản xuất lại toàn bộ lượng hồng cầu đã bị phá hủy trong cơn phản vệ cấp."
       },
       {
         "key": "D",
-        "text": "Vì sốc phản vệ không hề liên quan đến sự phóng thích histamin."
+        "text": "Vì bệnh nhân chắc chắn mất hoàn toàn hàng rào da niêm mạc trong vòng $24$ giờ sau khi tiêm adrenalin."
       }
     ],
     "correctKey": "A",
-    "explanation": "Sốc phản vệ đe dọa tử vong trong vài phút do tụt huyết áp và nghẹt thở thanh quản – phế quản. Adrenaline là thuốc đầu tay duy nhất đảo ngược toàn diện sinh lý bệnh phản vệ; kháng histamin và corticoid chỉ đóng vai trò hỗ trợ sau đó.",
+    "explanation": "Phản vệ có thể diễn biến theo dạng hai pha (biphasic anaphylaxis): sau khi pha sớm tạm lui nhờ adrenalin, các cytokine và chất trung gian mới tổng hợp ở pha muộn (sau $4\\text{--}12$ giờ) vẫn có thể gây tụt huyết áp hoặc co thắt phế quản tái phát dù không tiếp xúc lại dị nguyên, nên cần theo dõi sát tại viện.",
     "optionExplanations": {
-      "B": "Kháng histamin $\\text{H}_1$ giảm ngứa, mề đay chứ không gây co thắt phế quản, nhưng không đủ sức chặn sốc.",
-      "C": "Adrenaline cấp cứu dùng đường tiêm bắp (đùi giữa ngoài) cho tác dụng nhanh trong vài phút, không dùng đường uống.",
-      "D": "Histamin, tryptase và leukotriene từ dưỡng bào chính là các hóa chất gây bệnh sinh phản vệ."
+      "B": "Adrenalin là catecholamin nội sinh chuyển hóa nhanh qua MAO/COMT thành sản phẩm bất hoạt, không bao giờ biến thành dị nguyên kích hoạt $\\text{IgM}$.",
+      "C": "Sốc phản vệ là rối loạn phân bố mạch và co thắt phế quản qua trung gian $\\text{IgE}$ (típ I), không phải phản ứng tan máu phá hủy hồng cầu hàng loạt.",
+      "D": "Adrenalin không gây tổn thương hay mất hàng rào biểu mô da niêm mạc; ngược lại nó làm giảm phù nề niêm mạc đường thở."
     }
   },
   {
@@ -312,7 +312,7 @@
     "options": [
       {
         "key": "A",
-        "text": "Ức chế đáp ứng miễn dịch quá mức và duy trì dung nạp ngoại vi để ngăn ngừa bệnh tự miễn."
+        "text": "Ức chế đáp ứng miễn dịch quá mức và duy trì dung nạp ngoại vi, ngăn bệnh tự miễn."
       },
       {
         "key": "B",
@@ -424,11 +424,11 @@
     "options": [
       {
         "key": "A",
-        "text": "Thúc đẩy tế bào B chuyển lớp tạo $\\text{IgE}$, hoạt hóa bạch cầu ái toan chống giun sán và đóng vai trò trung tâm trong bệnh lý dị ứng/hen phế quản."
+        "text": "Giúp tế bào B chuyển lớp tạo $\\text{IgE}$, hoạt hóa bạch cầu ái toan và thúc đẩy dị ứng/hen."
       },
       {
         "key": "B",
-        "text": "Hoạt hóa đại thực bào diệt vi khuẩn nội bào (như vi khuẩn lao)."
+        "text": "Hoạt hóa đại thực bào diệt vi khuẩn nội bào (như trực khuẩn lao) qua $\\text{IFN-}\\gamma$."
       },
       {
         "key": "C",

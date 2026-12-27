@@ -1,0 +1,242 @@
+[
+  {
+    "prompt": "Cơ thể người trưởng thành là một **hệ nhiệt động mở** duy trì trạng thái ổn định động (steady state). Phát biểu nào sau đây mô tả đúng nhất sự cân bằng entropy của cơ thể sống?",
+    "options": [
+      { "key": "A", "text": "Cơ thể duy trì hoặc giảm entropy nội tại nhờ lấy năng lượng tự do từ thức ăn và thải nhiệt, chất thải có entropy cao ra môi trường." },
+      { "key": "B", "text": "Cơ thể sống tự phá vỡ Nguyên lý II nhiệt động học vì luôn có $\\Delta S_{\\text{hệ}} + \\Delta S_{\\text{môi trường}} < 0$." },
+      { "key": "C", "text": "Entropy bên trong cơ thể luôn tăng nhanh tới cực đại ngay khi cơ thể đang khỏe mạnh bình thường." },
+      { "key": "D", "text": "Cơ thể người là hệ cô lập hoàn toàn vì lớp da ngăn cản mọi trao đổi vật chất và nhiệt." }
+    ],
+    "correctKey": "A",
+    "explanation": "Hệ sống không vi phạm Nguyên lý II: dù quá trình đồng hóa tạo cấu trúc có trật tự (entropy thấp), cơ thể phải oxy hóa thức ăn và tỏa nhiệt, thải $\\text{CO}_2$, $\\text{H}_2\\text{O}$ ra ngoài khiến tổng entropy của (hệ + môi trường) vẫn tăng ($\\Delta S_{\\text{tổng}} > 0$).",
+    "optionExplanations": {
+      "B": "Không có hệ thực tế nào phá vỡ Nguyên lý II; tổng biến thiên entropy của vũ trụ (hệ và môi trường) luôn lớn hơn không.",
+      "C": "Entropy tiến tới cực đại và ngừng trao đổi năng lượng tương ứng trạng thái cân bằng nhiệt động tĩnh (chết), không phải trạng thái khỏe mạnh.",
+      "D": "Cơ thể liên tục trao đổi thức ăn, khí hô hấp, chất thải và nhiệt lượng qua da và phổi nên là hệ mở điển hình."
+    }
+  },
+  {
+    "prompt": "Theo định lý **Prigogine** về nhiệt động học không cân bằng, khi một hệ mở sinh học nằm gần trạng thái cân bằng nhiệt động và đạt đến **trạng thái dừng (stationary state)**, tốc độ sản sinh entropy nội tại $\\sigma_S$ có tính chất gì?",
+    "options": [
+      { "key": "A", "text": "Đạt giá trị cực tiểu dương (tối thiểu hóa tiêu hao năng lượng sinh entropy phù hợp với các ràng buộc ngoài)." },
+      { "key": "B", "text": "Bằng không tuyệt đối như trong chu trình Carnot lý tưởng." },
+      { "key": "C", "text": "Tăng lên vô hạn theo hàm mũ của thời gian." },
+      { "key": "D", "text": "Mang giá trị âm để dự trữ ngược nhiệt lượng từ môi trường lạnh." }
+    ],
+    "correctKey": "A",
+    "explanation": "Định lý sản sinh entropy cực tiểu của Ilya Prigogine khẳng định hệ mở ở trạng thái dừng gần cân bằng tự điều chỉnh sao cho tốc độ sinh entropy bên trong hệ đạt mức nhỏ nhất dương tương thích với điều kiện biên trao đổi với môi trường.",
+    "optionExplanations": {
+      "B": "Sản sinh entropy nội tại chỉ bằng $0$ ở trạng thái cân bằng nhiệt động tĩnh hoặc quá trình thuận nghịch lý tưởng, không phải hệ sống đang trao đổi chất.",
+      "C": "Nếu tốc độ sinh entropy tăng vô hạn thì hệ mất ổn định và không thể duy trì trạng thái dừng.",
+      "D": "Theo Nguyên lý II dạng địa phương, phần entropy tự sinh bên trong hệ không bao giờ mang giá trị âm."
+    }
+  },
+  {
+    "prompt": "Phản ứng tổng hợp glucose-6-phosphate từ glucose và phosphate vô cơ thu năng ($\\Delta G_1^\\circ = +13{,}8\\text{ kJ/mol}$) được tế bào thực hiện nhờ ghép cặp với phản ứng thủy phân ATP ($\\Delta G_2^\\circ = -30{,}5\\text{ kJ/mol}$). Biến thiên $\\Delta G^\\circ$ của phản ứng ghép cặp bằng:",
+    "options": [
+      { "key": "A", "text": "$-16{,}7\\text{ kJ/mol}$ (tự phát theo chiều tổng hợp)." },
+      { "key": "B", "text": "$+44{,}3\\text{ kJ/mol}$ (không thể xảy ra)." },
+      { "key": "C", "text": "$-44{,}3\\text{ kJ/mol}$." },
+      { "key": "D", "text": "$+16{,}7\\text{ kJ/mol}$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Vì $G$ là hàm trạng thái nên biến thiên năng lượng tự do có tính cộng đại số: $\\Delta G_{\\text{tổng}}^\\circ = \\Delta G_1^\\circ + \\Delta G_2^\\circ = +13{,}8 + (-30{,}5) = -16{,}7\\text{ kJ/mol} < 0$, giúp phản ứng tổng hợp diễn ra thuận lợi.",
+    "optionExplanations": {
+      "B": "$+44{,}3\\text{ kJ/mol}$ là phép cộng sai hai trị tuyệt đối mang dấu dương.",
+      "C": "$-44{,}3\\text{ kJ/mol}$ là nhầm dấu của $\\Delta G_1^\\circ$ thành âm trước khi cộng với $\\Delta G_2^\\circ$.",
+      "D": "$+16{,}7\\text{ kJ/mol}$ bị ngược dấu khi cộng đại số hai số trái dấu."
+    }
+  },
+  {
+    "prompt": "Trong công nghệ **đông khô (sấy thăng hoa / lyophilization)** bảo quản vắc xin và sinh phẩm, nguyên lý nhiệt động nào được áp dụng?",
+    "options": [
+      { "key": "A", "text": "Hạ áp suất buồng sấy xuống dưới điểm ba ($4{,}58\\text{ mmHg}$) để nước đá chuyển trực tiếp từ pha rắn sang pha hơi không qua pha lỏng." },
+      { "key": "B", "text": "Tăng áp suất lên $100\\text{ atm}$ và đun sôi ở $200\\,^\\circ\\text{C}$ để làm bay hơi nước nhanh." },
+      { "key": "C", "text": "Cho băng tan thành nước lỏng ở áp suất khí quyển rồi thổi gió nóng qua mẫu vắc xin." },
+      { "key": "D", "text": "Đóng băng mẫu rồi nén cơ học vắt hết tinh thể nước ra ngoài." }
+    ],
+    "correctKey": "A",
+    "explanation": "Trên giản đồ pha của nước, dưới áp suất điểm ba ($611\\text{ Pa} \\approx 4{,}58\\text{ mmHg}$), nước không tồn tại ở trạng thái lỏng ổn định; cung cấp nhẹ nhiệt ẩn thăng hoa sẽ làm băng bay hơi trực tiếp ở nhiệt độ thấp, bảo vệ nguyên vẹn cấu trúc protein vắc xin.",
+    "optionExplanations": {
+      "B": "Đun nóng ở nhiệt độ cao sẽ làm biến tính phá hủy hoàn toàn hoạt tính sinh học của vắc xin và protein.",
+      "C": "Sấy bằng nhiệt độ cao ở pha lỏng vẫn gây thủy phân và biến tính hoạt chất nhạy nhiệt.",
+      "D": "Nén cơ học không thể tách nước kết tinh ra khỏi cấu trúc vi mô mà không làm hỏng chế phẩm."
+    }
+  },
+  {
+    "prompt": "Một thuốc nhỏ mắt chứa chất tan không điện ly không bay hơi hòa tan vào nước tinh khiết. So với nước nguyên chất ở $1\\text{ atm}$, dung dịch này có đặc điểm nào?",
+    "options": [
+      { "key": "A", "text": "Nhiệt độ sôi cao hơn $100\\,^\\circ\\text{C}$ và nhiệt độ đông đặc thấp hơn $0\\,^\\circ\\text{C}$." },
+      { "key": "B", "text": "Nhiệt độ sôi thấp hơn $100\\,^\\circ\\text{C}$ và nhiệt độ đông đặc cao hơn $0\\,^\\circ\\text{C}$." },
+      { "key": "C", "text": "Áp suất hơi bão hòa cao hơn áp suất hơi của nước nguyên chất." },
+      { "key": "D", "text": "Nhiệt độ đông đặc luôn giữ đúng $0\\,^\\circ\\text{C}$ ở mọi nồng độ." }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo định luật Raoult về tính chất tập hợp của dung dịch loãng, chất tan không bay hơi làm giảm áp suất hơi bão hòa dung môi ($\\Delta P > 0$), dẫn tới tăng nhiệt độ sôi ($\\Delta T_s > 0$) và hạ nhiệt độ đông đặc ($\\Delta T_đ > 0$, dùng để tính độ đẳng trương thuốc nhỏ mắt).",
+    "optionExplanations": {
+      "B": "Cả chiều biến đổi của nhiệt độ sôi và nhiệt độ đông đặc đều bị đảo ngược so với định luật Raoult.",
+      "C": "Chất tan không bay hơi chiếm một phần bề mặt thoáng nên làm giảm chứ không tăng áp suất hơi bão hòa dung môi.",
+      "D": "Huyết tương người đẳng trương có độ hạ điểm đông là $-0{,}52\\,^\\circ\\text{C}$, không giữ nguyên tại $0\\,^\\circ\\text{C}$."
+    }
+  },
+  {
+    "prompt": "Trong thử nghiệm độ ổn định dược phẩm theo quy tắc gần đúng Van't Hoff ($Q_{10} = 2$), nếu tăng nhiệt độ bảo quản từ $25\\,^\\circ\\text{C}$ lên $45\\,^\\circ\\text{C}$ thì tốc độ phản ứng phân hủy thuốc tăng lên gấp bao nhiêu lần?",
+    "options": [
+      { "key": "A", "text": "$4$ lần." },
+      { "key": "B", "text": "$2$ lần." },
+      { "key": "C", "text": "$20$ lần." },
+      { "key": "D", "text": "$8$ lần." }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo quy tắc Van't Hoff, khi nhiệt độ tăng thêm $\\Delta T = 20\\,^\\circ\\text{C}$ (tức $2$ khoảng $10\\,^\\circ\\text{C}$), tốc độ phản ứng tăng theo hệ số $Q_{10}^{\\Delta T / 10} = 2^{20/10} = 2^2 = 4$ lần, làm hạn dùng thuốc rút ngắn còn $1/4$.",
+    "optionExplanations": {
+      "B": "$2$ lần chỉ ứng với mức tăng nhiệt độ $10\\,^\\circ\\text{C}$ (lên $35\\,^\\circ\\text{C}$), chưa đủ $20\\,^\\circ\\text{C}$ lên $45\\,^\\circ\\text{C}$.",
+      "C": "$20$ lần là lấy nhầm độ tăng nhiệt độ $\\Delta T = 20\\,^\\circ\\text{C}$ làm hệ số nhân tốc độ.",
+      "D": "$8$ lần tương ứng với $2^3$ khi tăng nhiệt độ thêm $30\\,^\\circ\\text{C}$ (lên $55\\,^\\circ\\text{C}$)."
+    }
+  },
+  {
+    "prompt": "Trong điều kiện môi trường nắng nóng $42\\,^\\circ\\text{C}$ (cao hơn thân nhiệt $37\\,^\\circ\\text{C}$), cơ thể người chỉ có thể thải nhiệt ra ngoài nhờ cơ chế vật lý duy nhất nào?",
+    "options": [
+      { "key": "A", "text": "Bay hơi mồ hôi (thu nhiệt ẩn hóa hơi của nước từ da)." },
+      { "key": "B", "text": "Truyền dẫn nhiệt trực tiếp từ da sang không khí $42\\,^\\circ\\text{C}$." },
+      { "key": "C", "text": "Bức xạ nhiệt hồng ngoại ròng ra môi trường nóng hơn." },
+      { "key": "D", "text": "Đối lưu không khí nóng làm mát bề mặt da." }
+    ],
+    "correctKey": "A",
+    "explanation": "Truyền dẫn, đối lưu và bức xạ đều chỉ đưa nhiệt từ vật nóng sang vật lạnh. Khi $T_{\\text{môi trường}} > T_{\\text{da}}$, ba cơ chế trên lại làm cơ thể nhận thêm nhiệt; chỉ có sự bay hơi mồ hôi (cần nhiệt ẩn hóa hơi $\\approx 2\\,400\\text{ kJ/kg}$) vẫn giúp cơ thể thải nhiệt.",
+    "optionExplanations": {
+      "B": "Theo Nguyên lý II, nhiệt không thể tự truyền dẫn từ da $37\\,^\\circ\\text{C}$ sang không khí nóng $42\\,^\\circ\\text{C}$.",
+      "C": "Khi môi trường xung quanh nóng hơn bề mặt da, dòng bức xạ nhiệt ròng đi từ ngoài vào cơ thể.",
+      "D": "Không khí $42\\,^\\circ\\text{C}$ thổi qua da sẽ truyền nhiệt vào cơ thể qua đối lưu nếu da không có mồ hôi bay hơi."
+    }
+  },
+  {
+    "prompt": "Thế hóa học $\\mu_i = \\left(\\frac{\\partial G}{\\partial n_i}\\right)_{T, P, n_{j \\neq i}}$ có ý nghĩa gì trong nghiên cứu phân bố thuốc giữa pha máu và mô đích?",
+    "options": [
+      { "key": "A", "text": "Là động lực nhiệt động quyết định hướng khuếch tán tự phát của thuốc: thuốc luôn dịch chuyển từ nơi có $\\mu_i$ cao sang nơi có $\\mu_i$ thấp." },
+      { "key": "B", "text": "Là khối lượng phân tử tính bằng gam trên mol của dược chất." },
+      { "key": "C", "text": "Chỉ giá trị bằng không đối với mọi chất tan trong dung dịch loãng." },
+      { "key": "D", "text": "Là đại lượng đo tốc độ quay của cánh khuấy trong máy thử độ hòa tan." }
+    ],
+    "correctKey": "A",
+    "explanation": "Ở $T, P$ không đổi, điều kiện cân bằng phân bố pha của một cấu tử $i$ là $\\mu_i(\\text{pha } 1) = \\mu_i(\\text{pha } 2)$. Nếu $\\mu_i(1) > \\mu_i(2)$, phân tử tự phát khuếch tán từ pha $1$ sang pha $2$ để làm giảm tổng năng lượng tự do Gibbs.",
+    "optionExplanations": {
+      "B": "Thế hóa học có đơn vị $\\text{J/mol}$ (năng lượng tự do mol riêng phần), không phải khối lượng mol $\\text{g/mol}$.",
+      "C": "Thế hóa học phụ thuộc vào trạng thái chuẩn và hoạt độ $a_i$ ($\\mu_i = \\mu_i^\\circ + RT\\ln a_i$), không bằng không.",
+      "D": "Thế hóa học là hàm trạng thái nhiệt động học chứ không phải thông số cơ khí của thiết bị."
+    }
+  },
+  {
+    "prompt": "Một phản ứng hóa học có $\\Delta H = -40\\text{ kJ/mol}$ và $\\Delta S = -100\\text{ J/(mol}\\cdot\\text{K)}$. Giả sử $\\Delta H$ và $\\Delta S$ không đổi theo nhiệt độ, phản ứng này tự phát ($\\Delta G < 0$) trong miền nhiệt độ nào?",
+    "options": [
+      { "key": "A", "text": "$T < 400\\text{ K}$." },
+      { "key": "B", "text": "$T > 400\\text{ K}$." },
+      { "key": "C", "text": "Tự phát ở mọi nhiệt độ từ $0\\text{ K}$ đến $\\infty$." },
+      { "key": "D", "text": "Không tự phát ở bất kỳ nhiệt độ nào." }
+    ],
+    "correctKey": "A",
+    "explanation": "Để $\\Delta G = \\Delta H - T\\Delta S < 0$ với $\\Delta H = -40\\,000\\text{ J/mol}$ và $\\Delta S = -100\\text{ J/(mol}\\cdot\\text{K)}$, ta có $-40\\,000 - T(-100) < 0 \\Leftrightarrow 100 T < 40\\,000 \\Leftrightarrow T < 400\\text{ K}$.",
+    "optionExplanations": {
+      "B": "Khi $T > 400\\text{ K}$, số hạng $-T\\Delta S$ dương lớn hơn trị tuyệt đối của $\\Delta H$ khiến $\\Delta G > 0$ (không tự phát).",
+      "C": "Phản ứng chỉ tự phát ở mọi nhiệt độ khi tỏa nhiệt ($\\Delta H < 0$) đồng thời tăng entropy ($\\Delta S > 0$).",
+      "D": "Phản ứng không tự phát ở mọi nhiệt độ chỉ xảy ra khi $\\Delta H > 0$ và $\\Delta S < 0$, khác với đề bài."
+    }
+  },
+  {
+    "prompt": "Tại sao trong phương trình năng lượng tự do Helmholtz $A = U - TS$ dùng để xét hệ kín ở $T, V$ không đổi, đại lượng $-\\Delta A$ lại biểu thị:",
+    "options": [
+      { "key": "A", "text": "Công hữu ích cực đại mà hệ có thể thực hiện trong một quá trình đẳng nhiệt thuận nghịch." },
+      { "key": "B", "text": "Tổng nhiệt lượng tỏa ra khi đốt cháy hoàn toàn hệ ở áp suất khí quyển." },
+      { "key": "C", "text": "Phần năng lượng vô ích luôn bị mất mát không thể thu hồi được." },
+      { "key": "D", "text": "Độ tăng thể tích của hệ khi giữ nguyên áp suất." }
+    ],
+    "correctKey": "A",
+    "explanation": "Từ $A = U - TS$ trong quá trình đẳng nhiệt ($dT = 0$), ta có $dA = dU - TdS = \\delta Q + \\delta W - TdS \\le \\delta W$ (vì $\\delta Q \\le TdS$). Do đó công hệ sinh ra $-\\delta W \\le -dA$, nghĩa là $-\\Delta A$ là giới hạn công cực đại ở $T, V$ không đổi.",
+    "optionExplanations": {
+      "B": "Nhiệt trao đổi ở áp suất không đổi liên quan tới biến thiên enthalpy $\\Delta H$, không phải $-\\Delta A$.",
+      "C": "Phần năng lượng gắn với sự mất trật tự không sinh công được là $T\\Delta S$, còn $\\Delta A$ là phần năng lượng tự do.",
+      "D": "Ở thể tích không đổi ($V = \\text{const}$), độ biến thiên thể tích bằng không và công giãn nở $P\\Delta V = 0$."
+    }
+  },
+  {
+    "prompt": "Khi một khối khí lý tưởng giãn nở đẳng nhiệt thuận nghịch từ thể tích $V_1$ lên $2V_1$ ở nhiệt độ $T$, biến thiên nội năng $\\Delta U$ và biến thiên entropy $\\Delta S$ của khí lần lượt như thế nào?",
+    "options": [
+      { "key": "A", "text": "$\\Delta U = 0$ và $\\Delta S = nR\\ln 2 > 0$." },
+      { "key": "B", "text": "$\\Delta U > 0$ và $\\Delta S = 0$." },
+      { "key": "C", "text": "$\\Delta U < 0$ và $\\Delta S < 0$." },
+      { "key": "D", "text": "$\\Delta U = 0$ và $\\Delta S = 0$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Nội năng của khí lý tưởng chỉ phụ thuộc nhiệt độ $T$, nên quá trình đẳng nhiệt có $\\Delta U = 0$. Khi thể tích tăng gấp đôi, các phân tử có nhiều trạng thái vị trí hơn nên entropy tăng $\\Delta S = nR\\ln(V_2/V_1) = nR\\ln 2 > 0$.",
+    "optionExplanations": {
+      "B": "Vì nhiệt độ $T$ không đổi, nội năng khí lý tưởng không đổi ($\\Delta U = 0$) và quá trình đẳng nhiệt không phải đoạn nhiệt ($\\Delta S \\neq 0$).",
+      "C": "Giãn nở làm tăng thể tích và tăng độ hỗn loạn không gian nên $\\Delta S$ phải dương chứ không âm.",
+      "D": "Entropy chỉ bằng $0$ trong quá trình đoạn nhiệt thuận nghịch, còn khi giãn nở đẳng nhiệt khí phải nhận nhiệt nên $\\Delta S > 0$."
+    }
+  },
+  {
+    "prompt": "Theo Nguyên lý I nhiệt động học áp dụng cho chuyển hóa cơ thể khi một người nâng tạ thực hiện công cơ học ra ngoài ($A > 0$) và tỏa nhiệt lượng ($Q < 0$), biến thiên nội năng $\\Delta U$ của cơ thể có dấu gì?",
+    "options": [
+      { "key": "A", "text": "$\\Delta U < 0$ (dự trữ hóa năng trong cơ thể giảm đi để bù cho cả công cơ học và nhiệt tỏa ra)." },
+      { "key": "B", "text": "$\\Delta U > 0$ (cơ thể tự sinh thêm năng lượng dự trữ khi không ăn gì)." },
+      { "key": "C", "text": "$\\Delta U = 0$ vì mọi công cơ học đều hoàn toàn bằng không." },
+      { "key": "D", "text": "Không thể xác định vì Nguyên lý I không áp dụng cho sinh vật." }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo quy ước $\\Delta U = Q - A$ (với $A > 0$ là công cơ thể sinh ra ngoài, $Q < 0$ là nhiệt tỏa ra ngoài), khi chưa nạp thêm thức ăn thì $\\Delta U < 0$, tức hóa năng dự trữ (ATP, glycogen, lipid) giảm đúng bằng tổng công sinh ra và nhiệt mất đi.",
+    "optionExplanations": {
+      "B": "Khi vừa sinh công vừa tỏa nhiệt mà không nạp năng lượng mới, nội năng dự trữ của hệ phải giảm chứ không thể tự tăng.",
+      "C": "Người nâng tạ thực hiện công cơ học dương ($A > 0$) rõ ràng, không bằng không.",
+      "D": "Sinh vật sống hoàn toàn tuân thủ định luật bảo toàn năng lượng (Nguyên lý I nhiệt động học)."
+    }
+  },
+  {
+    "prompt": "Sự khác biệt bản chất giữa hàm **Enthalpy ($H$)** và **Nội năng ($U$)** trong các phản ứng sinh hóa ở áp suất không đổi là:",
+    "options": [
+      { "key": "A", "text": "$H = U + PV$, tức là $\\Delta H$ bao gồm cả công giãn nở thể tích $P\\Delta V$ chống lại áp suất khí quyển." },
+      { "key": "B", "text": "$H$ chỉ đo năng lượng của các chất rắn còn $U$ chỉ đo năng lượng của chất khí." },
+      { "key": "C", "text": "Enthalpy luôn nhỏ hơn nội năng với một hằng số âm cố định." },
+      { "key": "D", "text": "Nội năng không phụ thuộc trạng thái đầu cuối còn enthalpy phụ thuộc đường đi." }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo định nghĩa $H = U + PV$, khi phản ứng xảy ra ở áp suất không đổi và chỉ thực hiện công giãn nở, $\\Delta H = \\Delta U + P\\Delta V = Q_p$. Đối với dung dịch lỏng ít đổi thể tích, $\\Delta H \\approx \\Delta U$, nhưng khi có sinh khí thì khác biệt $P\\Delta V = \\Delta n_{\\text{khí}}RT$ đáng kể.",
+    "optionExplanations": {
+      "B": "Cả nội năng $U$ và enthalpy $H$ đều áp dụng chung cho mọi pha rắn, lỏng và khí.",
+      "C": "Vì $P > 0$ và $V > 0$, nên $H = U + PV$ luôn lớn hơn $U$ chứ không nhỏ hơn.",
+      "D": "Cả $U$ và $H$ đều là hàm trạng thái nhiệt động học, chỉ phụ thuộc trạng thái đầu và trạng thái cuối."
+    }
+  },
+  {
+    "prompt": "Một động cơ nhiệt lý tưởng (chu trình Carnot) hoạt động giữa nguồn nóng $600\\text{ K}$ và nguồn lạnh $300\\text{ K}$. Hiệu suất nhiệt động cực đại có thể đạt được là:",
+    "options": [
+      { "key": "A", "text": "$50\\%$." },
+      { "key": "B", "text": "$100\\%$." },
+      { "key": "C", "text": "$25\\%$." },
+      { "key": "D", "text": "$75\\%$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Hiệu suất cực đại của chu trình Carnot chỉ phụ thuộc nhiệt độ tuyệt đối của hai nguồn nhiệt: $\\eta_{\\max} = 1 - \\frac{T_{\\text{lạnh}}}{T_{\\text{nóng}}} = 1 - \\frac{300}{600} = 0{,}5 = 50\\%$.",
+    "optionExplanations": {
+      "B": "Hiệu suất $100\\%$ vi phạm Nguyên lý II nhiệt động học (không thể biến hoàn toàn nhiệt thành công mà không thải nhiệt cho nguồn lạnh).",
+      "C": "$25\\%$ chỉ đúng nếu nhiệt độ nguồn lạnh bằng $450\\text{ K}$ hoặc nguồn nóng lên tới $400\\text{ K}$ ứng với nguồn lạnh $300\\text{ K}$ ($1 - 300/400$).",
+      "D": "$75\\%$ tương ứng tỉ số nhiệt độ nguồn lạnh trên nguồn nóng bằng $1/4$ (ví dụ $T_{\\text{lạnh}} = 150\\text{ K}$)."
+    }
+  },
+  {
+    "prompt": "Khi hòa tan tinh thể muối $\\text{NH}_4\\text{NO}_3$ vào nước làm túi chườm lạnh tức thì (phản ứng thu nhiệt $\\Delta H > 0$), vì sao quá trình hòa tan này vẫn tự phát xảy ra ở nhiệt độ phòng?",
+    "options": [
+      { "key": "A", "text": "Vì sự phá vỡ mạng tinh thể làm entropy tăng mạnh ($\\Delta S > 0$), khiến $T\\Delta S > \\Delta H$ và $\\Delta G < 0$." },
+      { "key": "B", "text": "Vì ở nhiệt độ phòng mọi phản ứng thu nhiệt đều tự phát không cần điều kiện entropy." },
+      { "key": "C", "text": "Vì muối $\\text{NH}_4\\text{NO}_3$ có năng lượng tự do bằng không trong mọi dung môi." },
+      { "key": "D", "text": "Vì áp suất khí quyển nén chặt ion vào nhau làm entropy giảm về không." }
+    ],
+    "correctKey": "A",
+    "explanation": "Dù $\\Delta H > 0$ bất lợi về mặt năng lượng, việc giải phóng các ion từ mạng tinh thể có trật tự thành dung dịch phân tán tự do làm $\\Delta S$ tăng lớn đến mức $T\\Delta S > \\Delta H$, kéo $\\Delta G = \\Delta H - T\\Delta S < 0$.",
+    "optionExplanations": {
+      "B": "Nếu phản ứng thu nhiệt có $\\Delta S < 0$ hoặc $T\\Delta S < \\Delta H$ thì $\\Delta G > 0$ và không thể tự phát.",
+      "C": "Không có chất tan nào có $\\Delta G$ bằng không trong mọi dung môi; tính tự phát phụ thuộc sự cân bằng $\\Delta H$ và $T\\Delta S$.",
+      "D": "Quá trình hòa tan phân tán tinh thể luôn làm tăng độ hỗn loạn không gian chứ không làm entropy giảm về không."
+    }
+  }
+]

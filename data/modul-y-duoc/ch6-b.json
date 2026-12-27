@@ -24,35 +24,35 @@
     "optionExplanations": {
       "B": "MHC lớp II trình diện kháng nguyên ngoại sinh, không phải nội sinh.",
       "C": "CD4 gắn với MHC lớp II chứ không gắn với MHC lớp I.",
-      "D": "CD8 gắn với MHC lớp I chứ không phải lớp II."
+      "D": "Thụ thể CD8 chỉ gắn tương thích với vùng hằng định của phân tử MHC lớp I trên tế bào có nhân, không gắn với MHC lớp II."
     }
   },
   {
-    "prompt": "Phản ứng quá mẫn nào do kháng thể IgE gắn trên dưỡng bào gây giải phóng histamin?",
+    "prompt": "Ngoài cơ chế ly giải tế bào qua bổ thể, quá mẫn típ II không gây hủy tế bào còn có thể rối loạn chức năng thụ thể màng (như bệnh Basedow hay nhược cơ) theo cơ chế nào?",
     "options": [
       {
         "key": "A",
-        "text": "Quá mẫn típ I (quá mẫn tức thì)."
+        "text": "Tự kháng thể IgG gắn trực tiếp lên thụ thể bề mặt tế bào làm kích thích quá mức hoặc phong bế tín hiệu."
       },
       {
         "key": "B",
-        "text": "Quá mẫn típ II (độc tế bào)."
+        "text": "Phức hợp kháng nguyên hòa tan lắng đọng tại màng đáy cầu thận gây thu hút bạch cầu trung tính."
       },
       {
         "key": "C",
-        "text": "Quá mẫn típ III (phức hợp miễn dịch)."
+        "text": "Dị nguyên bắt chéo các phân tử IgE gắn sẵn trên dưỡng bào làm phóng thích ồ ạt histamin."
       },
       {
         "key": "D",
-        "text": "Quá mẫn típ IV (muộn qua tế bào T)."
+        "text": "Tế bào lympho T CD8 giải phóng trực tiếp perforin và granzym gây chết tế bào theo chương trình."
       }
     ],
     "correctKey": "A",
-    "explanation": "Quá mẫn típ I xảy ra khi dị nguyên bắc cầu hai IgE gắn trên dưỡng bào và bạch cầu ái kiềm làm giải phóng histamin, dẫn đến mày đay, co thắt phế quản hoặc sốc phản vệ trong vài phút.",
+    "explanation": "Trong quá mẫn típ II dạng rối loạn chức năng qua kháng thể, các tự kháng thể IgG gắn trực tiếp lên thụ thể bề mặt tế bào: ở bệnh Basedow kháng thể kích thích thụ thể TSH gây cường giáp, còn ở bệnh nhược cơ kháng thể phong bế thụ thể acetylcholin nicotinic tại synap thần kinh – cơ gây yếu cơ.",
     "optionExplanations": {
-      "B": "Típ II do kháng thể IgG hoặc IgM gắn trực tiếp lên tế bào đích, như truyền nhầm nhóm máu.",
-      "C": "Típ III do lắng đọng phức hợp kháng nguyên–kháng thể, như bệnh huyết thanh.",
-      "D": "Típ IV do tế bào T, xuất hiện sau 24–72 giờ như phản ứng Mantoux."
+      "B": "Phức hợp miễn dịch hòa tan lắng đọng tại thành mạch hoặc màng đáy cầu thận gây viêm là cơ chế của quá mẫn típ III.",
+      "C": "Dị nguyên bắt chéo IgE trên dưỡng bào giải phóng histamin gây phản ứng nhanh là cơ chế đặc trưng của quá mẫn típ I.",
+      "D": "Tế bào lympho T CD8 trực tiếp gây độc tế bào không qua trung gian kháng thể là cơ chế của quá mẫn típ IV."
     }
   },
   {
@@ -88,7 +88,7 @@
     "options": [
       {
         "key": "A",
-        "text": "Hoạt hóa thành phần $\\text{C3}$ thành $\\text{C3a}$ và $\\text{C3b}$ nhờ $\\text{C3 convertase}$."
+        "text": "Hoạt hóa C3 thành C3a và C3b nhờ phức hợp enzym C3 convertase."
       },
       {
         "key": "B",

@@ -4,11 +4,11 @@
     "options": [
       {
         "key": "A",
-        "text": "Khoảng $2/3$ nằm trong dịch nội bào (ICF, $\\sim 40\\%$ trọng lượng cơ thể) và $1/3$ nằm trong dịch ngoại bào (ECF, $\\sim 20\\%$)."
+        "text": "Khoảng $2/3$ ở dịch nội bào ($\\sim 40\\%$ trọng lượng) và $1/3$ ở dịch ngoại bào ($\\sim 20\\%$)."
       },
       {
         "key": "B",
-        "text": "Khoảng $1/3$ ở nội bào và $2/3$ ở ngoại bào."
+        "text": "Khoảng $1/3$ ở dịch nội bào ($\\sim 20\\%$ trọng lượng) và $2/3$ ở dịch ngoại bào ($\\sim 40\\%$)."
       },
       {
         "key": "C",
@@ -172,7 +172,7 @@
     "options": [
       {
         "key": "A",
-        "text": "Phù tế bào não do áp suất thẩm thấu ngoại bào giảm mạnh khiến nước di chuyển ồ ạt vào trong tế bào thần kinh."
+        "text": "Phù tế bào não do áp suất thẩm thấu ngoại bào giảm làm nước tràn vào tế bào thần kinh."
       },
       {
         "key": "B",
@@ -184,7 +184,7 @@
       },
       {
         "key": "D",
-        "text": "Xương sọ tự giãn nở làm tụt huyết áp."
+        "text": "Tăng tái hấp thu nước tự do tại ống góp làm huyết áp tâm thu tăng vọt tức thì."
       }
     ],
     "correctKey": "A",
@@ -192,7 +192,7 @@
     "optionExplanations": {
       "B": "Teo nhỏ tế bào xảy ra khi truyền dịch ưu trương, hoàn toàn ngược với hạ natri máu nhược trương.",
       "C": "Hạ natri máu làm giảm áp suất thẩm thấu huyết tương dưới mức bình thường ($< 275\\text{ mOsm/L}$).",
-      "D": "Hộp sọ người trưởng thành cứng chắc không giãn nở được nên phù não cực kỳ nguy hiểm."
+      "D": "Ngộ độc nước gây ức chế ADH chứ không tăng tái hấp thu nước tự do, và biến chứng đe dọa tính mạng trực tiếp là phù não."
     }
   },
   {
@@ -200,19 +200,19 @@
     "options": [
       {
         "key": "A",
-        "text": "Tăng tính thấm thành mao mạch làm protein thoát ra mô kẽ, giảm áp lực keo huyết tương hiệu dụng và kéo nước theo ra ngoài."
+        "text": "Tăng tính thấm mao mạch làm protein thoát ra mô kẽ, giảm áp lực keo huyết tương và kéo nước ra."
       },
       {
         "key": "B",
-        "text": "Giảm áp lực thủy tĩnh mao mạch xuống âm."
+        "text": "Giảm áp lực thủy tĩnh mao mạch xuống mức âm khiến dịch kẽ bị hút mạnh vào lòng mạch."
       },
       {
         "key": "C",
-        "text": "Tăng áp lực thủy tĩnh mô kẽ đẩy nước vào mạch."
+        "text": "Tăng áp lực thủy tĩnh mô kẽ đột ngột đẩy toàn bộ dịch ngoại bào trở vào tĩnh mạch."
       },
       {
         "key": "D",
-        "text": "Giảm nồng độ chất trung gian viêm tại chỗ."
+        "text": "Giảm phóng thích histamin và bradykinin tại chỗ làm thành mạch co thắt hoàn toàn."
       }
     ],
     "correctKey": "A",
@@ -228,7 +228,7 @@
     "options": [
       {
         "key": "A",
-        "text": "Các kênh $\\text{K}^+$ phụ thuộc điện thế đóng lại chậm hơn nên dòng $\\text{K}^+$ vẫn tiếp tục thoát ra ngoài, kéo điện thế màng tiến sát về $E_K$."
+        "text": "Kênh $\\text{K}^+$ đóng chậm nên dòng $\\text{K}^+$ tiếp tục thoát ra, kéo điện thế màng tiến sát $E_K$."
       },
       {
         "key": "B",
@@ -240,7 +240,7 @@
       },
       {
         "key": "D",
-        "text": "Màng tế bào mất hoàn toàn lipid kép."
+        "text": "Kênh $\\text{Ca}^{2+}$ mở kéo dài đưa dòng dương vào tế bào khiến màng dương hơn bình thường."
       }
     ],
     "correctKey": "A",
@@ -248,7 +248,7 @@
     "optionExplanations": {
       "B": "Nếu kênh $\\text{Na}^+$ mở toang thì điện thế màng sẽ dương hóa (khử cực) chứ không âm hơn điện thế nghỉ.",
       "C": "Bơm vẫn hoạt động bình thường để khôi phục phân bố ion lâu dài.",
-      "D": "Màng phospholipid hoàn toàn nguyên vẹn trong suốt điện thế hoạt động sinh lý."
+      "D": "Dòng $\\text{Ca}^{2+}$ đi vào mang điện tích dương sẽ gây khử cực (làm màng bớt âm), trái ngược với pha ưu phân cực sau."
     }
   },
   {
@@ -256,27 +256,27 @@
     "options": [
       {
         "key": "A",
-        "text": "Kênh rò mở tương đối ổn định giúp duy trì điện thế nghỉ; kênh phụ thuộc điện thế chỉ đóng/mở khi điện thế màng thay đổi vượt ngưỡng."
+        "text": "Kênh rò mở ổn định giúp giữ điện thế nghỉ; kênh phụ thuộc điện thế đóng/mở khi màng đạt ngưỡng."
       },
       {
         "key": "B",
-        "text": "Kênh rò bắt buộc tiêu tốn $10$ phân tử ATP cho mỗi ion đi qua."
+        "text": "Kênh rò phải tiêu tốn trực tiếp ATP cho mỗi ion đi qua; kênh điện thế vận chuyển thụ động."
       },
       {
         "key": "C",
-        "text": "Kênh phụ thuộc điện thế chỉ cho nước nguyên chất đi qua."
+        "text": "Kênh rò chỉ cho phân tử nước đi qua tự do; kênh điện thế chỉ vận chuyển glucose và acid amin."
       },
       {
         "key": "D",
-        "text": "Kênh rò chỉ tồn tại trong tế bào thực vật."
+        "text": "Kênh rò chỉ hoạt động trong pha khử cực nhanh; kênh điện thế luôn mở liên tục khi tế bào nghỉ."
       }
     ],
     "correctKey": "A",
     "explanation": "Cả hai đều là kênh dẫn thụ động xuôi gradient điện hóa, nhưng kênh rò $\\text{K}^+$ luôn mở góp phần chính tạo điện thế nghỉ âm, còn kênh $\\text{Na}^+/\\text{K}^+$ phụ thuộc điện thế chịu trách nhiệm phát sinh điện thế hoạt động.",
     "optionExplanations": {
-      "B": "Kênh ion là kênh khuếch tán thụ động không thủy phân ATP (chỉ bơm mới tiêu tốn ATP).",
-      "C": "Kênh nước là aquaporin; kênh phụ thuộc điện thế đặc hiệu cho ion như $\\text{Na}^+, \\text{K}^+, \\text{Ca}^{2+}$.",
-      "D": "Mọi tế bào động vật đều có các kênh rò $\\text{K}^+$ và $\\text{Na}^+$ trên màng."
+      "B": "Cả kênh rò lẫn kênh ion phụ thuộc điện thế đều cho ion khuếch tán thụ động xuôi bậc thang điện hóa mà không tiêu tốn ATP.",
+      "C": "Các kênh rò và kênh phụ thuộc điện thế là kênh chọn lọc ion ($\\text{K}^+$, $\\text{Na}^+$, $\\text{Ca}^{2+}$), không phải kênh nước hay glucose.",
+      "D": "Kênh rò mở tương đối ổn định ngay cả lúc nghỉ, còn kênh phụ thuộc điện thế chủ yếu đóng khi nghỉ và chỉ mở khi khử cực đạt ngưỡng."
     }
   },
   {
@@ -284,27 +284,27 @@
     "options": [
       {
         "key": "A",
-        "text": "Vì albumin là đại phân tử không dễ qua thành mao mạch nên làm tăng mạnh áp lực keo huyết tương trong lòng mạch."
+        "text": "Albumin là đại phân tử khó qua thành mao mạch nên tạo áp suất keo giữ nước trong lòng mạch."
       },
       {
         "key": "B",
-        "text": "Vì $\\text{NaCl}$ không tan được trong dịch kẽ."
+        "text": "Muối $\\text{NaCl}$ không hòa tan được trong dịch kẽ nên không thể phân bố vào khoang gian bào."
       },
       {
         "key": "C",
-        "text": "Vì albumin bị hồng cầu thực bào toàn bộ ngay lập tức."
+        "text": "Albumin tự động gắn với $\\text{O}_2$ thay cho hemoglobin để tăng cung lượng tim tức thì."
       },
       {
         "key": "D",
-        "text": "Vì albumin làm đông máu toàn thân."
+        "text": "Dung dịch $\\text{NaCl } 0{,}9\\%$ ưu trương mạnh nên kéo hết nước nội bào làm vỡ hồng cầu."
       }
     ],
     "correctKey": "A",
     "explanation": "Điện giải $\\text{NaCl}$ khuếch tán tự do qua thành mao mạch nên phân bố ra toàn bộ ECF (khoảng $3/4$ ra mô kẽ, $1/4$ ở lại huyết tương); còn albumin $20\\%$ ưu keo nằm lại trong lòng mạch tạo lực kéo nước vào mạch máu.",
     "optionExplanations": {
-      "B": "Các ion $\\text{Na}^+$ và $\\text{Cl}^-$ tan hoàn toàn và di chuyển nhanh qua khe thành mao mạch vào dịch kẽ.",
-      "C": "Albumin là protein huyết tương tự nhiên không bị hồng cầu thực bào.",
-      "D": "Albumin không kích hoạt dòng thác đông máu gây huyết khối."
+      "B": "Các ion $\\text{Na}^+$ và $\\text{Cl}^-$ phân ly hoàn toàn và đi qua khe nội mô mao mạch rất dễ dàng nên phân bố rộng ra cả dịch kẽ.",
+      "C": "Albumin không gắn và vận chuyển $\\text{O}_2$ thay hemoglobin; vai trò hồi sức thể tích tuần hoàn của albumin dựa vào áp suất keo.",
+      "D": "Dung dịch $\\text{NaCl } 0{,}9\\%$ là dịch đẳng trương với huyết tương, không gây ưu trương hay kéo nước làm vỡ hồng cầu."
     }
   }
 ]

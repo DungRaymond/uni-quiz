@@ -6,10 +6,10 @@
 
 - **Tên dự án:** Uni
 - **Mục tiêu:** Xây dựng hệ thống tài liệu và ngân hàng câu hỏi trắc nghiệm / tự luận điền kết quả các môn Đại học (Khối Y – Dược và Khối Đại cương).
-- **Trạng thái hiện tại:** Webapp tại `F:\uni\webapp` (repo Git: `https://github.com/DungRaymond/uni-quiz.git`, nhánh `main`) hiện mở **5 bộ môn** (tổng **1.852 câu khả dụng**):
+- **Trạng thái hiện tại:** Webapp tại `F:\uni\webapp` (repo Git: `https://github.com/DungRaymond/uni-quiz.git`, nhánh `main`) hiện mở **5 bộ môn** (tổng **2.017 câu khả dụng**):
   - **Khối Y – Dược:**
-    - `ly-duoc` (**Lý – Dược**): **140 câu** trắc nghiệm A–D (nguồn Supabase `id=like.ly-duoc-*`, đồng bộ từ `F:\uni\lý-dược\ngan_hang_cau_hoi_ly_duoc.md` và `supabase/seed.sql`).
-    - `ly-duoc-hard` (**Lý – Dược · Nâng cao & Đánh đố**): **315 câu** (7 chương × 45 câu, bundle tĩnh tại `data/ly-duoc-hard-bank.json`).
+    - `ly-duoc` (**Lý – Dược**): **200 câu** trắc nghiệm A–D (nguồn Supabase `id=like.ly-duoc-*`, đồng bộ từ `F:\uni\lý-dược\ngan_hang_cau_hoi_ly_duoc.md` và `supabase/seed.sql`).
+    - `ly-duoc-hard` (**Lý – Dược · Nâng cao & Đánh đố**): **420 câu** (7 chương × 60 câu, bundle tĩnh tại `data/ly-duoc-hard-bank.json`).
     - `hoa-vo-co` (**Hóa vô cơ – Dược**): **628 câu nguồn / 627 câu khả dụng** (giữ nguyên câu `#20` ở trạng thái `active: false`), gồm **462 câu trắc nghiệm A–D** và **165 câu tự luận điền kết quả** (số nguyên & số thập phân), phân **7 chương** (bundle tĩnh tại `data/hoa-vo-co-bank.json`, đồng bộ với `F:\uni\hoa-vo-co-duoc-quiz.csv`).
     - `modul-y-duoc` (**Module Y Dược (YDCS1 – P1)**): **420 câu** (6 chương: `60 / 65 / 65 / 65 / 75 / 90`, bundle tĩnh tại `data/modul-y-duoc-bank.json`).
   - **Khối Đại cương:**

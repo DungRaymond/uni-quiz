@@ -1,0 +1,242 @@
+[
+  {
+    "prompt": "Một đồng vị phóng xạ dùng trong y học hạt nhân có chu kỳ bán rã vật lý $T = 6\\text{ giờ}$. Nếu ban đầu lúc $8\\text{h}00$ sáng hoạt độ là $800\\text{ MBq}$, đến $20\\text{h}00$ cùng ngày (sau $12\\text{ giờ}$) hoạt độ còn lại bằng bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "$200\\text{ MBq}$." },
+      { "key": "B", "text": "$400\\text{ MBq}$." },
+      { "key": "C", "text": "$100\\text{ MBq}$." },
+      { "key": "D", "text": "$0\\text{ MBq}$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Khoảng thời gian trôi qua là $t = 12\\text{ giờ} = 2T$. Theo định luật phân rã phóng xạ $A(t) = A_0 (1/2)^{t/T} = 800 \\times (1/2)^2 = 200\\text{ MBq}$.",
+    "optionExplanations": {
+      "B": "$400\\text{ MBq}$ là hoạt độ còn lại sau $1$ chu kỳ bán rã ($6\\text{ giờ}$, tức lúc $14\\text{h}00$).",
+      "C": "$100\\text{ MBq}$ là hoạt độ còn lại sau $3$ chu kỳ bán rã ($18\\text{ giờ}$, tức lúc $2\\text{h}00$ sáng hôm sau).",
+      "D": "Phóng xạ suy giảm theo hàm mũ tiệm cận về $0$ chứ không biến mất hoàn toàn về $0$ sau $2$ chu kỳ."
+    }
+  },
+  {
+    "prompt": "Hiệu điện thế đặt giữa anot và catot của một ống phát tia X là $U = 62\\text{ kV}$. Bước sóng ngắn nhất $\\lambda_{\\min}$ của phổ tia X hãm phát ra ($hc \\approx 1{,}24\\text{ keV}\\cdot\\text{nm}$) xấp xỉ:",
+    "options": [
+      { "key": "A", "text": "$0{,}020\\text{ nm}$ ($20\\text{ pm}$)." },
+      { "key": "B", "text": "$0{,}20\\text{ nm}$." },
+      { "key": "C", "text": "$2{,}0\\text{ nm}$." },
+      { "key": "D", "text": "$62\\text{ nm}$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Khi electron chuyển toàn bộ động năng $eU = 62\\text{ keV}$ thành một photon tia X hãm, photon có bước sóng ngắn nhất: $\\lambda_{\\min} = \\frac{hc}{eU} = \\frac{1{,}24\\text{ keV}\\cdot\\text{nm}}{62\\text{ keV}} = 0{,}020\\text{ nm}$.",
+    "optionExplanations": {
+      "B": "$0{,}20\\text{ nm}$ ứng với hiệu điện thế $6{,}2\\text{ kV}$, bị lệch $10$ lần so với $62\\text{ kV}$.",
+      "C": "$2{,}0\\text{ nm}$ nằm trong vùng tia X cực mềm (lệch $100$ lần so với phép chia $1{,}24 / 62$).",
+      "D": "$62\\text{ nm}$ nằm trong vùng tử ngoại xa và nhầm trị số điện áp $62\\text{ kV}$ thành bước sóng."
+    }
+  },
+  {
+    "prompt": "Trong máy chụp X-quang, khi giữ nguyên hiệu điện thế ống ($\\text{kVp}$) và tăng cường độ dòng đốt nóng catot ($\\text{mA}$) lên gấp đôi, chùm tia X phát ra thay đổi thế nào?",
+    "options": [
+      { "key": "A", "text": "Số lượng photon (cường độ chùm tia) tăng gấp đôi, nhưng năng lượng cực đại và độ đâm xuyên giữ nguyên." },
+      { "key": "B", "text": "Bước sóng ngắn nhất $\\lambda_{\\min}$ giảm đi một nửa." },
+      { "key": "C", "text": "Năng lượng cực đại của mỗi photon tăng gấp đôi." },
+      { "key": "D", "text": "Tia X biến thành chùm hạt alpha." }
+    ],
+    "correctKey": "A",
+    "explanation": "Dòng ống ($\\text{mA}$) kiểm soát số lượng electron bứt ra từ catot mỗi giây nên tỉ lệ thuận với số photon tia X phát ra (cường độ chùm tia), còn năng lượng cực đại và độ cứng tia chỉ phụ thuộc hiệu điện thế gia tốc $\\text{kVp}$.",
+    "optionExplanations": {
+      "B": "Bước sóng ngắn nhất $\\lambda_{\\min} = hc/(eU)$ chỉ phụ thuộc hiệu điện thế $\\text{kVp}$, không phụ thuộc dòng $\\text{mA}$.",
+      "C": "Động năng cực đại của mỗi electron khi đập vào bia là $eU$, chỉ tăng khi tăng $\\text{kVp}$.",
+      "D": "Tăng dòng catot chỉ tăng số lượng tia X phát ra, không thay đổi bản chất bức xạ điện từ."
+    }
+  },
+  {
+    "prompt": "Trên phim chụp X-quang quy ước, xương hiện màu trắng sáng (cản tia mạnh) còn mô mềm hiện màu xám tối chủ yếu do cơ chế tương tác nào chiếm ưu thế ở vùng năng lượng chẩn đoán ($30\\text{--}80\\text{ keV}$)?",
+    "options": [
+      { "key": "A", "text": "Hiệu ứng quang điện có xác suất tỉ lệ mạnh theo $Z^3$ (số hiệu nguyên tử canxi trong xương cao hơn mô mềm nhiều)." },
+      { "key": "B", "text": "Hiệu ứng tạo cặp electron–positron đòi hỏi ngưỡng $1{,}022\\text{ MeV}$." },
+      { "key": "C", "text": "Hiệu ứng Doppler làm lệch tần số tia X." },
+      { "key": "D", "text": "Xương tự phát sáng huỳnh quang xanh lục chiếu lên phim." }
+    ],
+    "correctKey": "A",
+    "explanation": "Ở mức năng lượng X-quang chẩn đoán thấp, hấp thụ quang điện tỉ lệ với $(Z/E)^3$. Xương giàu canxi ($Z = 20$) và photpho ($Z = 15$) có $Z_{\\text{hiệu dụng}}$ cao hơn hẳn mô mềm ($Z \\approx 7{,}4$), nên hấp thụ tia X mạnh tạo tương phản trắng rõ nét.",
+    "optionExplanations": {
+      "B": "Hiệu ứng tạo cặp chỉ xảy ra khi năng lượng photon vượt quá $1{,}022\\text{ MeV}$, cao hơn nhiều lần mức năng lượng X-quang chẩn đoán.",
+      "C": "Hiệu ứng Doppler không phải cơ chế tạo độ tương phản cản tia giữa xương và mô mềm.",
+      "D": "Phim X-quang đen là nơi tia X xuyên qua nhiều, còn trắng là nơi xương hấp thụ chắn tia lại."
+    }
+  },
+  {
+    "prompt": "Một tấm chì dày $0{,}5\\text{ mm}$ là một lớp nửa giá trị (HVL) đối với tia X ở một mức năng lượng nhất định. Để giảm cường độ chùm tia X xuống còn $1/16$ ($6{,}25\\%$) so với ban đầu, cần bề dày tấm chì là bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "$2{,}0\\text{ mm}$." },
+      { "key": "B", "text": "$8{,}0\\text{ mm}$." },
+      { "key": "C", "text": "$1{,}0\\text{ mm}$." },
+      { "key": "D", "text": "$4{,}0\\text{ mm}$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Vì $1/16 = (1/2)^4$, cần $n = 4$ lớp nửa giá trị (HVL). Bề dày chì cần thiết là $d = 4 \\times 0{,}5\\text{ mm} = 2{,}0\\text{ mm}$.",
+    "optionExplanations": {
+      "B": "$8{,}0\\text{ mm}$ là phép nhân tuyến tính nhầm $16 \\times 0{,}5$, không dùng quy luật lũy thừa hàm mũ $(1/2)^n$.",
+      "C": "$1{,}0\\text{ mm}$ ứng với $2$ lớp HVL, chỉ giảm được xuống còn $1/4$ ($25\\%$).",
+      "D": "$4{,}0\\text{ mm}$ ứng với $8$ lớp HVL, làm cường độ giảm xuống $1/256$."
+    }
+  },
+  {
+    "prompt": "Khi che chắn nguồn phóng xạ phát **tia beta ($\\beta^-$) năng lượng cao** (như $^{32}\\text{P}$), vì sao quy trình an toàn bức xạ khuyến cáo dùng lớp **nhựa acrylic hoặc nhôm** ở bên trong trước, rồi mới bọc chì ở ngoài (nếu cần)?",
+    "options": [
+      { "key": "A", "text": "Để làm chậm và dừng hạt $\\beta^-$ trong vật liệu nhẹ ($Z$ thấp), hạn chế sinh tia X bức xạ hãm thứ cấp mạnh như khi đập thẳng vào chì ($Z = 82$)." },
+      { "key": "B", "text": "Vì chì hoàn toàn trong suốt đối với hạt beta." },
+      { "key": "C", "text": "Vì hạt beta biến nhựa thành kim loại nặng hấp thụ nhiệt." },
+      { "key": "D", "text": "Để tăng cường độ bức xạ hãm chiếu ngược vào người thao tác." }
+    ],
+    "correctKey": "A",
+    "explanation": "Hiệu suất phát tia X hãm (Bremsstrahlung) tỉ lệ thuận với số hiệu nguyên tử $Z$ của vật liệu hãm hạt $\\beta^-$. Dùng vật liệu $Z$ thấp (nhựa acrylic, nhôm) hãm toàn bộ $\\beta^-$ trước sẽ giảm tối đa bức xạ hãm thứ cấp nguy hiểm.",
+    "optionExplanations": {
+      "B": "Chì chặn được hạt $\\beta^-$ rất nhanh, nhưng chính sự giảm tốc đột ngột trong trường hạt nhân chì ($Z=82$) lại phát ra tia X hãm đâm xuyên mạnh.",
+      "C": "Hạt $\\beta^-$ chỉ truyền năng lượng ion hóa/kích thích trong nhựa chứ không biến đổi nguyên tố hóa học của nhựa.",
+      "D": "Mục đích của lớp lót $Z$ thấp là triệt tiêu tối đa bức xạ hãm, hoàn toàn ngược lại với việc tăng cường nó."
+    }
+  },
+  {
+    "prompt": "Một nhân viên kỹ thuật đứng cách nguồn điểm tia gamma khoảng $1\\text{ m}$ nhận suất liều $180\\,\\mu\\text{Sv/giờ}$. Nếu lùi ra xa đứng ở khoảng cách $3\\text{ m}$ (không có vật chắn thêm), suất liều tại vị trí mới là bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "$20\\,\\mu\\text{Sv/giờ}$." },
+      { "key": "B", "text": "$60\\,\\mu\\text{Sv/giờ}$." },
+      { "key": "C", "text": "$540\\,\\mu\\text{Sv/giờ}$." },
+      { "key": "D", "text": "$10\\,\\mu\\text{Sv/giờ}$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo định luật nghịch đảo bình phương khoảng cách $D_1 r_1^2 = D_2 r_2^2$, khi khoảng cách tăng $3$ lần ($1\\text{ m} \\to 3\\text{ m}$), suất liều giảm $3^2 = 9$ lần: $D_2 = 180 / 9 = 20\\,\\mu\\text{Sv/giờ}$.",
+    "optionExplanations": {
+      "B": "$60\\,\\mu\\text{Sv/giờ}$ là chia cho $3$ thay vì chia cho bình phương khoảng cách $3^2 = 9$.",
+      "C": "Lùi ra xa nguồn phải làm giảm suất liều chiếu chứ không thể tăng lên $540\\,\\mu\\text{Sv/giờ}$.",
+      "D": "$10\\,\\mu\\text{Sv/giờ}$ là chia nhầm cho $18$ thay vì $9$."
+    }
+  },
+  {
+    "prompt": "So sánh đại lượng **liều tương đương ($H$)** và **liều hiệu dụng ($E$)** trong bảo vệ bức xạ:",
+    "options": [
+      { "key": "A", "text": "Liều tương đương $H = w_R D$ xét đến bản chất loại tia ($w_R$); liều hiệu dụng $E = \\sum w_T H_T$ xét thêm độ nhạy phóng xạ khác nhau của từng mô cơ quan ($w_T$)." },
+      { "key": "B", "text": "Liều tương đương chỉ đo cho không khí còn liều hiệu dụng đo bằng đơn vị Becquerel." },
+      { "key": "C", "text": "Hai đại lượng hoàn toàn đồng nhất và luôn bằng nhau với mọi cơ quan." },
+      { "key": "D", "text": "Liều hiệu dụng luôn lớn hơn liều tương đương tại cơ quan được chiếu gấp $100$ lần." }
+    ],
+    "correctKey": "A",
+    "explanation": "Cả $H$ và $E$ đều tính bằng Sievert ($\\text{Sv}$), nhưng $H$ đánh giá tác hại sinh học của loại tia lên một mô cụ thể, còn $E$ cộng có trọng số $w_T$ ($\\sum w_T = 1$) trên các cơ quan để phản ánh nguy cơ toàn thân (ví dụ khi chụp X-quang khu trú một vùng).",
+    "optionExplanations": {
+      "B": "Becquerel ($\\text{Bq}$) là đơn vị đo hoạt độ phóng xạ (số phân rã/giây), không phải đơn vị liều hiệu dụng ($\\text{Sv}$).",
+      "C": "Nếu chỉ chiếu một cơ quan có trọng số mô $w_T < 1$ (như tuyến giáp $w_T = 0{,}04$) thì $E = 0{,}04 H_T < H_T$.",
+      "D": "Vì tổng trọng số các mô bằng $1$ ($0 < w_T < 1$), liều hiệu dụng khi chiếu một cơ quan luôn nhỏ hơn liều tương đương tại cơ quan đó."
+    }
+  },
+  {
+    "prompt": "Trong **phân rã $\\beta^-$** (electron) của một hạt nhân phóng xạ (như $^{131}_{53}\\text{I} \\to ^{131}_{54}\\text{Xe} + e^- + \\bar{\\nu}_e$), số khối $A$ và số hiệu nguyên tử $Z$ của hạt nhân con biến đổi như thế nào?",
+    "options": [
+      { "key": "A", "text": "Số khối $A$ không đổi; số hiệu nguyên tử $Z$ tăng thêm $1$ đơn vị." },
+      { "key": "B", "text": "Số khối $A$ giảm đi $4$; số hiệu nguyên tử $Z$ giảm đi $2$." },
+      { "key": "C", "text": "Số khối $A$ không đổi; số hiệu nguyên tử $Z$ giảm đi $1$ đơn vị." },
+      { "key": "D", "text": "Cả $A$ và $Z$ đều giảm đi $1$ đơn vị." }
+    ],
+    "correctKey": "A",
+    "explanation": "Trong phân rã $\\beta^-$, một neutron trong hạt nhân biến thành một proton kèm phát ra một electron ($e^-$) và phản neutrino. Tổng số nucleon ($A$) bảo toàn không đổi, còn số proton ($Z$) tăng thêm $1$.",
+    "optionExplanations": {
+      "B": "Giảm $A$ đi $4$ và $Z$ đi $2$ là quy luật của phân rã $\\alpha$ (phát ra hạt nhân $^4_2\\text{He}$), không phải phân rã $\\beta^-$.",
+      "C": "Số hiệu nguyên tử $Z$ giảm đi $1$ là đặc trưng của phân rã $\\beta^+$ (positron) hoặc bắt electron, ngược với $\\beta^-$.",
+      "D": "Tổng số hạt nhân nucleon ($A$) luôn được bảo toàn trong cả phân rã $\\beta^-$ và $\\beta^+$."
+    }
+  },
+  {
+    "prompt": "Trong **hiệu ứng Compton** khi photon tia X hoặc gamma va chạm với electron tự do/liên kết yếu của mô, hiện tượng gì xảy ra với photon tán xạ?",
+    "options": [
+      { "key": "A", "text": "Photon bị lệch hướng mang theo năng lượng nhỏ hơn (bước sóng dài hơn) và truyền phần năng lượng chênh lệch cho electron." },
+      { "key": "B", "text": "Photon bị hấp thụ biến mất hoàn toàn và không có tia tán xạ nào bay ra." },
+      { "key": "C", "text": "Photon tán xạ có bước sóng ngắn hơn và năng lượng cao hơn photon tới." },
+      { "key": "D", "text": "Photon biến thành một hạt proton mang điện dương." }
+    ],
+    "correctKey": "A",
+    "explanation": "Tán xạ Compton là va chạm đàn hồi tương đối tính giữa photon và electron: photon truyền một phần động năng làm bật electron Compton (gây ion hóa mô) và bay lệch đi với bước sóng tăng thêm $\\Delta\\lambda = \\frac{h}{m_e c}(1 - \\cos\\theta)$.",
+    "optionExplanations": {
+      "B": "Hấp thụ biến mất hoàn toàn photon xảy ra ở hiệu ứng quang điện, không phải tán xạ Compton.",
+      "C": "Theo bảo toàn năng lượng, photon mất bớt năng lượng cho electron nên bước sóng sau tán xạ phải dài hơn chứ không ngắn hơn.",
+      "D": "Photon không mang điện và va chạm Compton không tạo ra hạt proton."
+    }
+  },
+  {
+    "prompt": "Vì sao trong chụp ảnh xạ hình y học hạt nhân (SPECT), người ta ưu tiên hàng đầu đồng vị $^{99m}\\text{Tc}$ (Technetium-99m) thay vì các đồng vị phát tia $\\alpha$ hay $\\beta^-$?",
+    "options": [
+      { "key": "A", "text": "Vì $^{99m}\\text{Tc}$ phát tia gamma đơn năng $140\\text{ keV}$ xuyên thoát ra ngoài cho máy ghi ảnh tốt và có $T_{1/2} = 6\\text{ h}$ đủ ngắn để giảm liều chiếu." },
+      { "key": "B", "text": "Vì $^{99m}\\text{Tc}$ có chu kỳ bán rã $1\\,000$ năm giúp tồn tại vĩnh viễn trong bệnh nhân." },
+      { "key": "C", "text": "Vì $^{99m}\\text{Tc}$ chỉ phát hạt alpha không xuyên qua được da." },
+      { "key": "D", "text": "Vì $^{99m}\\text{Tc}$ không phải chất phóng xạ mà là thuốc nhuộm huỳnh quang." }
+    ],
+    "correctKey": "A",
+    "explanation": "Đồng phân hạt nhân giả bền $^{99m}\\text{Tc}$ chuyển về trạng thái cơ bản chỉ phát tia gamma $140\\text{ keV}$ (rất tối ưu cho tinh thể NaI đầu dò gamma camera) mà không kèm phát hạt $\\beta$ gây liều hấp thụ cao tại chỗ, lại có chu kỳ bán rã vừa vặn $6\\text{ giờ}$.",
+    "optionExplanations": {
+      "B": "Đồng vị chu kỳ bán rã quá dài sẽ chiếu xạ kéo dài gây hại cho bệnh nhân; $T_{1/2} = 6\\text{ h}$ phù hợp cho một ca chụp chẩn đoán.",
+      "C": "Nếu chỉ phát hạt alpha không xuyên qua được mô cơ thể thì đầu dò đặt ngoài da không thể ghi nhận được hình ảnh.",
+      "D": "$^{99m}\\text{Tc}$ là đồng vị phóng xạ chuyển mức hạt nhân thực thụ, không phải phẩm nhuộm huỳnh quang."
+    }
+  },
+  {
+    "prompt": "Chu kỳ bán rã vật lý của một dược chất phóng xạ là $T_{vl} = 12\\text{ giờ}$, và chu kỳ bán thải sinh học khỏi cơ thể là $T_{sh} = 4\\text{ giờ}$. Chu kỳ bán rã hiệu dụng $T_{eff}$ của thuốc trong cơ thể bằng:",
+    "options": [
+      { "key": "A", "text": "$3\\text{ giờ}$." },
+      { "key": "B", "text": "$8\\text{ giờ}$." },
+      { "key": "C", "text": "$16\\text{ giờ}$." },
+      { "key": "D", "text": "$4\\text{ giờ}$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Áp dụng công thức cộng hằng số tốc độ loại bỏ $\\frac{1}{T_{eff}} = \\frac{1}{T_{vl}} + \\frac{1}{T_{sh}} = \\frac{1}{12} + \\frac{1}{4} = \\frac{1 + 3}{12} = \\frac{4}{12} = \\frac{1}{3}$, suy ra $T_{eff} = 3\\text{ giờ}$ (luôn nhỏ hơn cả $T_{vl}$ lẫn $T_{sh}$).",
+    "optionExplanations": {
+      "B": "$8\\text{ giờ}$ là trung bình cộng $(12 + 4)/2$, sai vì các quá trình giảm hoạt độ cộng nghịch đảo chu kỳ.",
+      "C": "$16\\text{ giờ}$ là phép cộng trực tiếp $12 + 4$, mâu thuẫn vì hai cơ chế cùng làm thuốc hết nhanh hơn.",
+      "D": "$4\\text{ giờ}$ là bỏ qua đóng góp phân rã vật lý của $T_{vl} = 12\\text{ giờ}$."
+    }
+  },
+  {
+    "prompt": "Trong bảng trọng số bức xạ $w_R$ dùng để tính liều tương đương $H = w_R \\cdot D$, thứ tự mức độ gây hại sinh học trên cùng một đơn vị liều hấp thụ ($1\\text{ Gy}$) là:",
+    "options": [
+      { "key": "A", "text": "Hạt $\\alpha$ ($w_R = 20$) lớn hơn nhiều so với tia X, tia $\\gamma$ và electron $\\beta$ ($w_R = 1$)." },
+      { "key": "B", "text": "Tia $\\gamma$ ($w_R = 20$) lớn hơn hạt $\\alpha$ ($w_R = 1$)." },
+      { "key": "C", "text": "Tất cả mọi loại tia $\\alpha, \\beta, \\gamma$ đều có trọng số $w_R = 1$." },
+      { "key": "D", "text": "Sóng vô tuyến có $w_R = 100$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Cùng nhận $1\\text{ Gy}$ năng lượng hấp thụ vào mô, hạt nặng tích điện $+2$ như $\\alpha$ có mật độ ion hóa dọc vết đi (LET) cực lớn làm đứt gãy kép ADN khó sửa chữa nên $w_R = 20$, trong khi tia X, $\\gamma$, $\\beta$ có $w_R = 1$.",
+    "optionExplanations": {
+      "B": "Hệ số $w_R$ giữa tia $\\gamma$ ($w_R = 1$) và hạt $\\alpha$ ($w_R = 20$) đã bị tráo ngược.",
+      "C": "Mật độ truyền năng lượng tuyến tính LET của hạt $\\alpha$ lớn hơn nhiều lần tia $\\gamma$ nên không thể có cùng $w_R = 1$.",
+      "D": "Sóng vô tuyến là bức xạ không ion hóa nên không nằm trong thang trọng số bức xạ ion hóa $w_R$."
+    }
+  },
+  {
+    "prompt": "Tác dụng **gián tiếp** của bức xạ ion hóa lên tế bào sống (chiếm khoảng $70\\%$ tổn thương sinh học của tia X và tia $\\gamma$ đối với mô giàu nước) diễn ra qua cơ chế nào?",
+    "options": [
+      { "key": "A", "text": "Bức xạ phân ly phân tử nước (radiolysis) sinh ra các gốc tự do hoạt động mạnh như $\\cdot\\text{OH}$, $\\text{H}\\cdot$ tấn công phá hủy ADN và màng tế bào." },
+      { "key": "B", "text": "Bức xạ làm nước trong tế bào đóng băng thành tinh thể nhọn." },
+      { "key": "C", "text": "Bức xạ chỉ làm nóng ấm mô lên $37{,}5\\,^\\circ\\text{C}$ như đèn hồng ngoại." },
+      { "key": "D", "text": "Electron trong tế bào ngừng chuyển động hoàn toàn." }
+    ],
+    "correctKey": "A",
+    "explanation": "Vì tế bào chứa khoảng $70\\%\\text{--}80\\%$ nước, đa số tương tác ban đầu của tia X/gamma diễn ra với phân tử $\\text{H}_2\\text{O}$ tạo cặp ion và gốc tự do $\\cdot\\text{OH}$ có tính oxy hóa cực mạnh gây đứt gãy mạch và biến đổi bazơ ADN.",
+    "optionExplanations": {
+      "B": "Bức xạ ion hóa bứt electron khỏi phân tử nước để tạo gốc tự do hóa học, không làm đóng băng nước.",
+      "C": "Tổn thương sinh học của bức xạ ion hóa bắt nguồn từ bẻ gãy liên kết hóa học, không phải tăng nhiệt nhẹ như hồng ngoại.",
+      "D": "Năng lượng cao của bức xạ kích thích và đánh bật electron khỏi phân tử chứ không làm electron đứng yên."
+    }
+  },
+  {
+    "prompt": "Theo quy luật **Bergonié–Tribondeau** trong sinh học phóng xạ, nhóm tế bào nào trong cơ thể nhạy cảm nhất với tổn thương do bức xạ ion hóa?",
+    "options": [
+      { "key": "A", "text": "Các tế bào phân chia nhanh, chưa biệt hóa cao và còn khả năng sinh sản mạnh (tủy xương, niêm mạc ruột, tế bào mầm sinh dục)." },
+      { "key": "B", "text": "Các tế bào thần kinh trưởng thành đã biệt hóa hoàn toàn và không còn phân chia." },
+      { "key": "C", "text": "Các tế bào cơ tim và tế bào xương trưởng thành." },
+      { "key": "D", "text": "Lớp sừng tế bào chết ngoài cùng của da." }
+    ],
+    "correctKey": "A",
+    "explanation": "Định luật Bergonié–Tribondeau nêu rằng độ nhạy cảm phóng xạ của mô tỉ lệ thuận với hoạt tính phân bào và tỉ lệ nghịch với mức độ biệt hóa. Do đó tủy xương tạo máu, biểu mô ruột và tuyến sinh dục là các cơ quan nhạy cảm hàng đầu.",
+    "optionExplanations": {
+      "B": "Tế bào thần kinh trưởng thành biệt hóa cao và hầu như không phân chia nên có sức đề kháng phóng xạ tương đối cao.",
+      "C": "Tế bào cơ và mô xương trưởng thành ít phân bào nên kém nhạy cảm hơn nhiều so với tủy xương và niêm mạc ruột.",
+      "D": "Lớp sừng là tế bào đã chết mất nhân nên không còn quá trình phân bào hay tổng hợp ADN để bị tổn thương di truyền."
+    }
+  }
+]

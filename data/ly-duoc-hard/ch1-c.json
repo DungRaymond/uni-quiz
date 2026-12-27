@@ -124,7 +124,7 @@
       },
       {
         "key": "C",
-        "text": "$3\\,750\\text{ Pa}$."
+        "text": "$750\\text{ Pa}$."
       },
       {
         "key": "D",
@@ -135,7 +135,7 @@
     "explanation": "Theo phương trình liên tục, $v_2 = v_1(A_1/A_2) = 0{,}5 \\times 4 = 2{,}0\\text{ m/s}$. Áp dụng Bernoulli: $p_1 - p_2 = \\tfrac{1}{2}\\rho(v_2^2 - v_1^2) = 500 \\times (4{,}0 - 0{,}25) = 500 \\times 3{,}75 = 1\\,875\\text{ Pa}$.",
     "optionExplanations": {
       "B": "$125\\text{ Pa}$ chỉ là động năng đơn vị thể tích tại đoạn rộng ($\\tfrac{1}{2}\\rho v_1^2$), chưa trừ khỏi đoạn hẹp.",
-      "C": "$3\\,750\\text{ Pa}$ bị gấp đôi kết quả đúng do quên thừa số $\\tfrac{1}{2}$ trong biểu thức động năng Bernoulli.",
+      "C": "$750\\text{ Pa}$ là kết quả tính nhầm $\\tfrac{1}{2}\\rho(v_2 - v_1) = 500 \\times 1{,}5$ khi quên bình phương $v_2^2 - v_1^2$.",
       "D": "$1\\,000\\text{ Pa}$ là phép tính nhầm lấy hiệu vận tốc thẳng mà không bình phương $v_2^2 - v_1^2$."
     }
   },

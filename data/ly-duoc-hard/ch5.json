@@ -2,15 +2,27 @@
   {
     "prompt": "Đặt một khối kim loại và một khối nhựa vào điện trường tĩnh ngoài. Khi cân bằng, điện trường bên trong hai khối khác nhau thế nào?",
     "options": [
-      { "key": "A", "text": "Trong kim loại bằng $0$; trong nhựa giảm $\\varepsilon_r$ lần." },
-      { "key": "B", "text": "Trong nhựa bằng $0$; trong kim loại rất lớn." },
-      { "key": "C", "text": "Bên trong cả hai khối đều bằng $0$." },
-      { "key": "D", "text": "Cả hai đều có dòng điện tích tự do chạy liên tục." }
+      {
+        "key": "A",
+        "text": "Trong kim loại bằng $0$; trong nhựa giảm $\\varepsilon_r$ lần."
+      },
+      {
+        "key": "B",
+        "text": "Trong nhựa bằng $0$; trong kim loại rất lớn."
+      },
+      {
+        "key": "C",
+        "text": "Bên trong cả hai khối đều bằng $0$."
+      },
+      {
+        "key": "D",
+        "text": "Cả hai đều có dòng điện tích tự do chạy liên tục."
+      }
     ],
     "correctKey": "A",
     "explanation": "Trong vật dẫn, các electron tự do dịch chuyển ra bề mặt tạo điện trường phụ triệt tiêu hoàn toàn điện trường ngoài ($E_{\\text{trong}} = 0$). Trong điện môi không có điện tích tự do mà chỉ bị phân cực nhẹ nên điện trường bên trong vẫn tồn tại (giảm $\\varepsilon_r$ lần nếu cô lập).",
     "optionExplanations": {
-      "B": "Vai trò vật dẫn và điện môi đã bị đảo ngược.",
+      "B": "Vai trò của vật dẫn (kim loại) và chất điện môi (nhựa) trong điện trường tĩnh đã bị đảo ngược hoàn toàn.",
       "C": "Điện môi không có hạt tải điện tự do di chuyển suốt khối để triệt tiêu hoàn toàn điện trường bên trong.",
       "D": "Điện môi là chất cách điện nên không dẫn dòng điện tự do như kim loại."
     }
@@ -18,10 +30,22 @@
   {
     "prompt": "Vì sao nước có hằng số điện môi lớn ($\\varepsilon_r \\approx 80$) lại hòa tan tốt các muối ion như $\\text{NaCl}$?",
     "options": [
-      { "key": "A", "text": "Làm giảm lực hút tĩnh điện giữa các ion trái dấu đi $80$ lần." },
-      { "key": "B", "text": "Làm tăng lực hút giữa $\\text{Na}^+$ và $\\text{Cl}^-$ lên $80$ lần." },
-      { "key": "C", "text": "Vì nước là dung môi không phân cực giống dầu parafin." },
-      { "key": "D", "text": "Vì nước hoàn toàn không tạo được liên kết hydro." }
+      {
+        "key": "A",
+        "text": "Làm giảm lực hút tĩnh điện giữa các ion trái dấu đi $80$ lần."
+      },
+      {
+        "key": "B",
+        "text": "Làm tăng lực hút giữa $\\text{Na}^+$ và $\\text{Cl}^-$ lên $80$ lần."
+      },
+      {
+        "key": "C",
+        "text": "Vì nước là dung môi không phân cực giống dầu parafin."
+      },
+      {
+        "key": "D",
+        "text": "Vì nước hoàn toàn không tạo được liên kết hydro."
+      }
     ],
     "correctKey": "A",
     "explanation": "Theo định luật Coulomb trong môi trường $F = \\frac{|q_1 q_2|}{4\\pi\\varepsilon_0 \\varepsilon_r r^2}$, hằng số điện môi $\\varepsilon_r$ nằm ở mẫu số nên $\\varepsilon_r = 80$ làm suy yếu lực hút giữ mạng tinh thể muối xuống $80$ lần.",
@@ -34,10 +58,22 @@
   {
     "prompt": "Về mặt điện học, màng sinh chất ngăn cách dịch nội bào và ngoại bào hoạt động tương tự linh kiện nào?",
     "options": [
-      { "key": "A", "text": "Tụ điện phẳng với lớp lipid kép làm điện môi." },
-      { "key": "B", "text": "Cuộn dây cảm ứng từ sinh từ thông." },
-      { "key": "C", "text": "Dây dẫn đồng có tính siêu dẫn." },
-      { "key": "D", "text": "Biến trở thuần không có điện dung." }
+      {
+        "key": "A",
+        "text": "Tụ điện phẳng với lớp lipid kép làm điện môi."
+      },
+      {
+        "key": "B",
+        "text": "Cuộn dây cảm ứng từ sinh từ thông."
+      },
+      {
+        "key": "C",
+        "text": "Dây dẫn đồng có tính siêu dẫn."
+      },
+      {
+        "key": "D",
+        "text": "Biến trở thuần không có điện dung."
+      }
     ],
     "correctKey": "A",
     "explanation": "Lõi kỵ nước của lớp lipid kép cách điện rất tốt (đóng vai trò lớp điện môi mỏng cỡ vài nm), ngăn cách hai môi trường dẫn điện giàu ion bên trong và bên ngoài tế bào, tạo nên điện dung màng $C_m \\approx 1\\ \\mu\\text{F/cm}^2$.",
@@ -50,10 +86,22 @@
   {
     "prompt": "Giữa khí nitơ ($\\text{N}_2$, không phân cực) và nước ($\\text{H}_2\\text{O}$), cơ chế phân cực định hướng xảy ra ở chất nào?",
     "options": [
-      { "key": "A", "text": "Ở nước, do phân tử có lưỡng cực vĩnh cửu." },
-      { "key": "B", "text": "Ở khí $\\text{N}_2$, do phân tử đối xứng." },
-      { "key": "C", "text": "Không xảy ra ở cả $\\text{N}_2$ và $\\text{H}_2\\text{O}$." },
-      { "key": "D", "text": "Chỉ xảy ra ở kim loại dẫn điện như đồng." }
+      {
+        "key": "A",
+        "text": "Ở nước, do phân tử có lưỡng cực vĩnh cửu."
+      },
+      {
+        "key": "B",
+        "text": "Ở khí $\\text{N}_2$, do phân tử đối xứng."
+      },
+      {
+        "key": "C",
+        "text": "Không xảy ra ở cả $\\text{N}_2$ và $\\text{H}_2\\text{O}$."
+      },
+      {
+        "key": "D",
+        "text": "Chỉ xảy ra ở kim loại dẫn điện như đồng."
+      }
     ],
     "correctKey": "A",
     "explanation": "Phân cực định hướng lưỡng cực chỉ có ở các điện môi phân cực có sẵn lưỡng cực vĩnh cửu (như $\\text{H}_2\\text{O}$); còn phân tử không phân cực như $\\text{N}_2$ chỉ có phân cực điện tử (lệch đám mây electron).",
@@ -66,10 +114,22 @@
   {
     "prompt": "Kỹ thuật **điện di dẫn thuốc qua da (iontophoresis)** sử dụng loại dòng điện nào?",
     "options": [
-      { "key": "A", "text": "Dòng một chiều (DC) cường độ nhỏ để đẩy ion thuốc qua da." },
-      { "key": "B", "text": "Dòng xoay chiều cao tần cỡ $1\\text{ MHz}$." },
-      { "key": "C", "text": "Dòng điện cao thế hàng chục nghìn vôn." },
-      { "key": "D", "text": "Từ trường tĩnh không có dòng điện." }
+      {
+        "key": "A",
+        "text": "Dòng một chiều (DC) cường độ nhỏ để đẩy ion thuốc qua da."
+      },
+      {
+        "key": "B",
+        "text": "Dòng xoay chiều cao tần cỡ $1\\text{ MHz}$."
+      },
+      {
+        "key": "C",
+        "text": "Dòng điện cao thế hàng chục nghìn vôn."
+      },
+      {
+        "key": "D",
+        "text": "Từ trường tĩnh không có dòng điện."
+      }
     ],
     "correctKey": "A",
     "explanation": "Vì dòng một chiều có cực dương (anode) và cực âm (cathode) cố định nên có thể dùng lực đẩy tĩnh điện cùng dấu để đưa các ion thuốc mang điện thấm qua hàng rào da vào mô đích.",
@@ -82,10 +142,22 @@
   {
     "prompt": "Vì sao dòng xoay chiều tần số thấp ($50$–$60\\text{ Hz}$) dễ gây co cứng cơ và **rung thất** ở cường độ vài chục mA?",
     "options": [
-      { "key": "A", "text": "Kích thích lặp lại sự khử cực màng tế bào thần kinh và cơ tim." },
-      { "key": "B", "text": "Làm đóng băng nhanh nước trong máu và dịch mô." },
-      { "key": "C", "text": "Có bước sóng ngắn hơn tia X nên xuyên sâu vào tim." },
-      { "key": "D", "text": "Làm điện trở của da tăng lên đến vô cực." }
+      {
+        "key": "A",
+        "text": "Kích thích lặp lại sự khử cực màng tế bào thần kinh và cơ tim."
+      },
+      {
+        "key": "B",
+        "text": "Làm đóng băng nhanh nước trong máu và dịch mô."
+      },
+      {
+        "key": "C",
+        "text": "Có bước sóng ngắn hơn tia X nên xuyên sâu vào tim."
+      },
+      {
+        "key": "D",
+        "text": "Làm điện trở của da tăng lên đến vô cực."
+      }
     ],
     "correctKey": "A",
     "explanation": "Chu kỳ của dòng $50\\text{ Hz}$ ($20\\text{ ms}$) tương đồng với thời gian đáp ứng mở kênh ion của tế bào hưng phấn, nên dòng điện kích thích liên tục gây co cứng cơ (không buông tay khỏi dây điện được) và làm rối loạn nhịp tim gây rung thất.",
@@ -98,10 +170,22 @@
   {
     "prompt": "Dao mổ điện dùng dòng xoay chiều **cao tần** ($0{,}5$–$3\\text{ MHz}$) qua cơ thể nhưng không gây giật hay rung thất vì:",
     "options": [
-      { "key": "A", "text": "Đổi chiều quá nhanh nên không kịp khử cực màng tế bào, chỉ sinh nhiệt." },
-      { "key": "B", "text": "Dòng cao tần hoàn toàn không đi qua vùng tim bệnh nhân." },
-      { "key": "C", "text": "Dao mổ điện thực chất dùng dòng một chiều cường độ rất yếu." },
-      { "key": "D", "text": "Ở tần số cao, tế bào bị mất hoàn toàn lượng nước." }
+      {
+        "key": "A",
+        "text": "Đổi chiều quá nhanh nên không kịp khử cực màng tế bào, chỉ sinh nhiệt."
+      },
+      {
+        "key": "B",
+        "text": "Dòng cao tần hoàn toàn không đi qua vùng tim bệnh nhân."
+      },
+      {
+        "key": "C",
+        "text": "Dao mổ điện thực chất dùng dòng một chiều cường độ rất yếu."
+      },
+      {
+        "key": "D",
+        "text": "Ở tần số cao, tế bào bị mất hoàn toàn lượng nước."
+      }
     ],
     "correctKey": "A",
     "explanation": "Ở tần số trên $100\\text{ kHz}$, các ion chỉ rung nhẹ tại chỗ mà không kịp tích tụ làm biến đổi điện thế màng tế bào tim/thần kinh; năng lượng tập trung ở đầu dao mảnh sinh nhiệt lượng Joule cao giúp cắt và cầm máu.",
@@ -114,10 +198,22 @@
   {
     "prompt": "Khi tay ướt chạm vào nguồn điện, nguy cơ điện giật nặng tăng cao hơn tay khô vì:",
     "options": [
-      { "key": "A", "text": "Nước làm giảm mạnh điện trở lớp sừng da, khiến dòng $I = U/R$ tăng vọt." },
-      { "key": "B", "text": "Tay ướt làm tăng hiệu điện thế lưới điện lên $10$ lần." },
-      { "key": "C", "text": "Nước làm tăng điện trở của lớp sừng da lên rất cao." },
-      { "key": "D", "text": "Nước biến dòng điện xoay chiều thành bức xạ tia X." }
+      {
+        "key": "A",
+        "text": "Nước làm giảm mạnh điện trở lớp sừng da, khiến dòng $I = U/R$ tăng vọt."
+      },
+      {
+        "key": "B",
+        "text": "Tay ướt làm tăng hiệu điện thế lưới điện lên $10$ lần."
+      },
+      {
+        "key": "C",
+        "text": "Nước làm tăng điện trở của lớp sừng da lên rất cao."
+      },
+      {
+        "key": "D",
+        "text": "Nước biến dòng điện xoay chiều thành bức xạ tia X."
+      }
     ],
     "correctKey": "A",
     "explanation": "Lớp sừng da khô có điện trở khá cao (hàng chục $\\text{k}\\Omega$), là hàng rào bảo vệ chính. Khi da ướt, điện trở giảm xuống chỉ còn khoảng vài trăm đến $1\\,000\\ \\Omega$, làm dòng $I = U/R$ vượt ngưỡng gây rung thất.",
@@ -130,10 +226,22 @@
   {
     "prompt": "Môi trường bên trong cơ thể người dẫn điện chủ yếu nhờ loại hạt tải điện nào?",
     "options": [
-      { "key": "A", "text": "Các ion ($\\text{Na}^+, \\text{K}^+, \\text{Cl}^-, \\text{Ca}^{2+}$) trong dịch cơ thể." },
-      { "key": "B", "text": "Các electron tự do như trong dây dẫn đồng." },
-      { "key": "C", "text": "Các lỗ trống như trong bán dẫn silic." },
-      { "key": "D", "text": "Các hạt nhân nguyên tử đứng yên tại chỗ." }
+      {
+        "key": "A",
+        "text": "Các ion ($\\text{Na}^+, \\text{K}^+, \\text{Cl}^-, \\text{Ca}^{2+}$) trong dịch cơ thể."
+      },
+      {
+        "key": "B",
+        "text": "Các electron tự do như trong dây dẫn đồng."
+      },
+      {
+        "key": "C",
+        "text": "Các lỗ trống như trong bán dẫn silic."
+      },
+      {
+        "key": "D",
+        "text": "Các hạt nhân nguyên tử đứng yên tại chỗ."
+      }
     ],
     "correctKey": "A",
     "explanation": "Mô sinh học chứa dung dịch điện giải, nên dẫn điện theo cơ chế điện ly (chuyển động có hướng của các cation và anion dưới tác dụng của điện trường).",
@@ -146,10 +254,22 @@
   {
     "prompt": "Theo quy ước $V_m = V_{\\text{trong}} - V_{\\text{ngoài}}$, điện thế nghỉ bình thường của tế bào thần kinh hoặc cơ khoảng:",
     "options": [
-      { "key": "A", "text": "Từ $-70\\text{ mV}$ đến $-90\\text{ mV}$ (mặt trong âm)." },
-      { "key": "B", "text": "Từ $+70\\text{ mV}$ đến $+90\\text{ mV}$ (mặt trong dương)." },
-      { "key": "C", "text": "Bằng $0\\text{ mV}$ ở mọi tế bào đang sống." },
-      { "key": "D", "text": "Khoảng $-220\\text{ V}$ do chênh lệch ion." }
+      {
+        "key": "A",
+        "text": "Từ $-70\\text{ mV}$ đến $-90\\text{ mV}$ (mặt trong âm)."
+      },
+      {
+        "key": "B",
+        "text": "Từ $+70\\text{ mV}$ đến $+90\\text{ mV}$ (mặt trong dương)."
+      },
+      {
+        "key": "C",
+        "text": "Bằng $0\\text{ mV}$ ở mọi tế bào đang sống."
+      },
+      {
+        "key": "D",
+        "text": "Khoảng $-220\\text{ V}$ do chênh lệch ion."
+      }
     ],
     "correctKey": "A",
     "explanation": "Ở trạng thái nghỉ, mặt trong màng tế bào tích điện âm hơn mặt ngoài khoảng $-70\\text{ mV}$ (ở neuron) đến $-90\\text{ mV}$ (ở tế bào cơ tim/cơ vân).",
@@ -162,10 +282,22 @@
   {
     "prompt": "Vì sao điện thế nghỉ của màng tế bào gần với điện thế cân bằng của ion $\\text{K}^+$ ($-70$ đến $-90\\text{ mV}$)?",
     "options": [
-      { "key": "A", "text": "Tính thấm của màng với $\\text{K}^+$ lớn hơn nhiều so với $\\text{Na}^+$." },
-      { "key": "B", "text": "Nồng độ $\\text{K}^+$ ngoài tế bào cao gấp $30$ lần bên trong." },
-      { "key": "C", "text": "Ở trạng thái nghỉ chỉ có kênh $\\text{Na}^+$ mở hoàn toàn." },
-      { "key": "D", "text": "Ion $\\text{K}^+$ mang điện tích âm nên kéo $V_m$ xuống âm." }
+      {
+        "key": "A",
+        "text": "Tính thấm của màng với $\\text{K}^+$ lớn hơn nhiều so với $\\text{Na}^+$."
+      },
+      {
+        "key": "B",
+        "text": "Nồng độ $\\text{K}^+$ ngoài tế bào cao gấp $30$ lần bên trong."
+      },
+      {
+        "key": "C",
+        "text": "Ở trạng thái nghỉ chỉ có kênh $\\text{Na}^+$ mở hoàn toàn."
+      },
+      {
+        "key": "D",
+        "text": "Ion $\\text{K}^+$ mang điện tích âm nên kéo $V_m$ xuống âm."
+      }
     ],
     "correctKey": "A",
     "explanation": "Theo phương trình Goldman–Hodgkin–Katz, đóng góp của mỗi ion vào điện thế nghỉ phụ thuộc vào độ thấm tương đối của nó; khi nghỉ màng có nhiều kênh rò rỉ $\\text{K}^+$ mở ($P_K \\gg P_{Na}$) nên $\\text{K}^+$ chi phối điện thế nghỉ.",
@@ -178,10 +310,22 @@
   {
     "prompt": "Ở $37\\ ^\\circ\\text{C}$, dùng công thức $E_i = \\frac{61{,}5\\text{ mV}}{z_i}\\log_{10}\\frac{[i]_o}{[i]_i}$ với $[\\text{K}^+]_o = 10\\text{ mM}$, $[\\text{K}^+]_i = 100\\text{ mM}$ ($z=+1$), $E_K$ bằng:",
     "options": [
-      { "key": "A", "text": "$-61{,}5\\text{ mV}$." },
-      { "key": "B", "text": "$+61{,}5\\text{ mV}$." },
-      { "key": "C", "text": "$-123\\text{ mV}$." },
-      { "key": "D", "text": "$0\\text{ mV}$." }
+      {
+        "key": "A",
+        "text": "$-61{,}5\\text{ mV}$."
+      },
+      {
+        "key": "B",
+        "text": "$+61{,}5\\text{ mV}$."
+      },
+      {
+        "key": "C",
+        "text": "$-123\\text{ mV}$."
+      },
+      {
+        "key": "D",
+        "text": "$0\\text{ mV}$."
+      }
     ],
     "correctKey": "A",
     "explanation": "Thay số vào công thức: $E_K = \\frac{61{,}5}{+1}\\log_{10}\\left(\\frac{10}{100}\\right) = 61{,}5 \\times \\log_{10}(0{,}1) = 61{,}5 \\times (-1) = -61{,}5\\text{ mV}$.",
@@ -194,10 +338,22 @@
   {
     "prompt": "Ở $37\\ ^\\circ\\text{C}$, với ion $\\text{Cl}^-$ ($z = -1$), $[\\text{Cl}^-]_o = 100\\text{ mM}$ và $[\\text{Cl}^-]_i = 10\\text{ mM}$, điện thế Nernst $E_{\\text{Cl}}$ bằng:",
     "options": [
-      { "key": "A", "text": "$-61{,}5\\text{ mV}$." },
-      { "key": "B", "text": "$+61{,}5\\text{ mV}$." },
-      { "key": "C", "text": "$+123\\text{ mV}$." },
-      { "key": "D", "text": "$-123\\text{ mV}$." }
+      {
+        "key": "A",
+        "text": "$-61{,}5\\text{ mV}$."
+      },
+      {
+        "key": "B",
+        "text": "$+61{,}5\\text{ mV}$."
+      },
+      {
+        "key": "C",
+        "text": "$+123\\text{ mV}$."
+      },
+      {
+        "key": "D",
+        "text": "$-123\\text{ mV}$."
+      }
     ],
     "correctKey": "A",
     "explanation": "Phải giữ đúng dấu hóa trị $z = -1$ của anion $\\text{Cl}^-$: $E_{\\text{Cl}} = \\frac{61{,}5}{-1}\\log_{10}\\left(\\frac{100}{10}\\right) = -61{,}5 \\times 1 = -61{,}5\\text{ mV}$.",
@@ -210,10 +366,22 @@
   {
     "prompt": "Khi nồng độ $\\text{K}^+$ ngoại bào tăng gấp đôi (tăng kali máu), điện thế cân bằng $E_K$ thay đổi thế nào?",
     "options": [
-      { "key": "A", "text": "Ít âm hơn (tăng khoảng $+18{,}5\\text{ mV}$, gây khử cực)." },
-      { "key": "B", "text": "Âm hơn nhiều (gây tăng phân cực màng)." },
-      { "key": "C", "text": "Không đổi vì $\\text{K}^+$ nội bào giữ nguyên." },
-      { "key": "D", "text": "Giảm mạnh xuống khoảng $-180\\text{ mV}$." }
+      {
+        "key": "A",
+        "text": "Ít âm hơn (tăng khoảng $+18{,}5\\text{ mV}$, gây khử cực)."
+      },
+      {
+        "key": "B",
+        "text": "Âm hơn nhiều (gây tăng phân cực màng)."
+      },
+      {
+        "key": "C",
+        "text": "Không đổi vì $\\text{K}^+$ nội bào giữ nguyên."
+      },
+      {
+        "key": "D",
+        "text": "Giảm mạnh xuống khoảng $-180\\text{ mV}$."
+      }
     ],
     "correctKey": "A",
     "explanation": "Khi $[\\text{K}^+]_o$ tăng, chênh lệch nồng độ $\\text{K}^+$ giữa trong và ngoài giảm bớt nên lực đẩy $\\text{K}^+$ ra yếu đi, do đó chỉ cần điện thế âm nhỏ hơn để giữ cân bằng ($E_K$ ít âm hơn $\\implies$ khử cực).",
@@ -226,10 +394,22 @@
   {
     "prompt": "Trong điện thế hoạt động của neuron, pha **khử cực** (từ $-70\\text{ mV}$ lên $+30\\text{ mV}$) xảy ra do dòng ion nào?",
     "options": [
-      { "key": "A", "text": "Kênh $\\text{Na}^+$ mở nhanh, $\\text{Na}^+$ ồ ạt vào trong tế bào." },
-      { "key": "B", "text": "Ion $\\text{K}^+$ đi từ trong ra ngoài tế bào." },
-      { "key": "C", "text": "Bơm $\\text{Na}^+/\\text{K}^+$ đẩy $3\\text{Na}^+$ ra ngoài." },
-      { "key": "D", "text": "Ion $\\text{Cl}^-$ đi từ ngoài vào trong tế bào." }
+      {
+        "key": "A",
+        "text": "Kênh $\\text{Na}^+$ mở nhanh, $\\text{Na}^+$ ồ ạt vào trong tế bào."
+      },
+      {
+        "key": "B",
+        "text": "Ion $\\text{K}^+$ đi từ trong ra ngoài tế bào."
+      },
+      {
+        "key": "C",
+        "text": "Bơm $\\text{Na}^+/\\text{K}^+$ đẩy $3\\text{Na}^+$ ra ngoài."
+      },
+      {
+        "key": "D",
+        "text": "Ion $\\text{Cl}^-$ đi từ ngoài vào trong tế bào."
+      }
     ],
     "correctKey": "A",
     "explanation": "Khi kích thích đạt ngưỡng, kênh $\\text{Na}^+$ mở ồ ạt khiến ion dương $\\text{Na}^+$ tràn từ ngoại bào vào trong tế bào làm mặt trong nhanh chóng chuyển sang dương.",
@@ -242,10 +422,22 @@
   {
     "prompt": "Yếu tố nào trực tiếp gây ra pha **tái cực nhanh** (đưa điện thế màng từ $+30\\text{ mV}$ về mức âm) ở neuron?",
     "options": [
-      { "key": "A", "text": "Kênh $\\text{Na}^+$ bất hoạt đóng lại, kênh $\\text{K}^+$ mở cho $\\text{K}^+$ ra ngoài." },
-      { "key": "B", "text": "Bơm $\\text{Na}^+/\\text{K}^+$-ATPase bơm ngay toàn bộ ion về vị trí cũ." },
-      { "key": "C", "text": "Kênh $\\text{Na}^+$ tiếp tục mở rộng hơn để đưa ion vào." },
-      { "key": "D", "text": "Màng tế bào tự vỡ ra để trung hòa nhanh điện tích." }
+      {
+        "key": "A",
+        "text": "Kênh $\\text{Na}^+$ bất hoạt đóng lại, kênh $\\text{K}^+$ mở cho $\\text{K}^+$ ra ngoài."
+      },
+      {
+        "key": "B",
+        "text": "Bơm $\\text{Na}^+/\\text{K}^+$-ATPase bơm ngay toàn bộ ion về vị trí cũ."
+      },
+      {
+        "key": "C",
+        "text": "Kênh $\\text{Na}^+$ tiếp tục mở rộng hơn để đưa ion vào."
+      },
+      {
+        "key": "D",
+        "text": "Màng tế bào tự vỡ ra để trung hòa nhanh điện tích."
+      }
     ],
     "correctKey": "A",
     "explanation": "Bẫy kinh điển: nhiều người chọn bơm $\\text{Na}^+/\\text{K}^+$ cho pha tái cực! Thực tế pha tái cực nhanh xảy ra thụ động qua kênh $\\text{K}^+$ mở cho $\\text{K}^+$ thoát ra ngoài khi kênh $\\text{Na}^+$ đã bất hoạt.",
@@ -258,10 +450,22 @@
   {
     "prompt": "Vai trò chính của bơm $\\text{Na}^+/\\text{K}^+$-ATPase (đẩy $3\\text{Na}^+$ ra, đưa $2\\text{K}^+$ vào) là gì?",
     "options": [
-      { "key": "A", "text": "Duy trì lâu dài chênh lệch nồng độ $\\text{Na}^+$ và $\\text{K}^+$ hai bên màng." },
-      { "key": "B", "text": "Trực tiếp tạo đỉnh nhọn của pha khử cực xung thần kinh." },
-      { "key": "C", "text": "Vận chuyển thụ động ion không cần năng lượng ATP." },
-      { "key": "D", "text": "Làm cân bằng nồng độ $\\text{Na}^+$ hai bên màng bằng nhau." }
+      {
+        "key": "A",
+        "text": "Duy trì lâu dài chênh lệch nồng độ $\\text{Na}^+$ và $\\text{K}^+$ hai bên màng."
+      },
+      {
+        "key": "B",
+        "text": "Trực tiếp tạo đỉnh nhọn của pha khử cực xung thần kinh."
+      },
+      {
+        "key": "C",
+        "text": "Vận chuyển thụ động ion không cần năng lượng ATP."
+      },
+      {
+        "key": "D",
+        "text": "Làm cân bằng nồng độ $\\text{Na}^+$ hai bên màng bằng nhau."
+      }
     ],
     "correctKey": "A",
     "explanation": "Nếu không có bơm $\\text{Na}^+/\\text{K}^+$, sau nhiều lần phát xung các gradien ion sẽ bị san bằng; bơm tiêu thụ ATP để giữ $\\text{K}^+$ cao trong tế bào và $\\text{Na}^+$ cao ngoài tế bào.",
@@ -274,10 +478,22 @@
   {
     "prompt": "Vì sao sợi trục thần kinh có bao **myelin** dẫn truyền xung điện nhanh hơn nhiều so với sợi không myelin?",
     "options": [
-      { "key": "A", "text": "Bao myelin cách điện buộc xung truyền nhảy cóc qua các eo Ranvier." },
-      { "key": "B", "text": "Bao myelin chứa các sợi dẫn truyền electron tự do." },
-      { "key": "C", "text": "Sợi có myelin hoàn toàn không sử dụng kênh $\\text{Na}^+$." },
-      { "key": "D", "text": "Bao myelin làm tăng điện dung màng lên $100$ lần." }
+      {
+        "key": "A",
+        "text": "Bao myelin cách điện buộc xung truyền nhảy cóc qua các eo Ranvier."
+      },
+      {
+        "key": "B",
+        "text": "Bao myelin chứa các sợi dẫn truyền electron tự do."
+      },
+      {
+        "key": "C",
+        "text": "Sợi có myelin hoàn toàn không sử dụng kênh $\\text{Na}^+$."
+      },
+      {
+        "key": "D",
+        "text": "Bao myelin làm tăng điện dung màng lên $100$ lần."
+      }
     ],
     "correctKey": "A",
     "explanation": "Lớp myelin dày hoạt động như lớp vỏ cách điện làm giảm điện dung màng và ngăn dòng ion rò qua màng giữa hai eo, nên xung điện nhảy cóc nhanh qua các eo Ranvier.",
@@ -290,15 +506,27 @@
   {
     "prompt": "Ba kỹ thuật **ECG**, **EEG** và **EMG** lần lượt ghi hoạt động điện của những cơ quan nào?",
     "options": [
-      { "key": "A", "text": "ECG: tim; EEG: não; EMG: cơ vân." },
-      { "key": "B", "text": "ECG: não; EEG: tim; EMG: phổi." },
-      { "key": "C", "text": "ECG: cơ vân; EEG: thận; EMG: tim." },
-      { "key": "D", "text": "Cả ba đều đo điện trở tĩnh của da." }
+      {
+        "key": "A",
+        "text": "ECG: tim; EEG: não; EMG: cơ vân."
+      },
+      {
+        "key": "B",
+        "text": "ECG: não; EEG: tim; EMG: phổi."
+      },
+      {
+        "key": "C",
+        "text": "ECG: cơ vân; EEG: thận; EMG: tim."
+      },
+      {
+        "key": "D",
+        "text": "Cả ba đều đo điện trở tĩnh của da."
+      }
     ],
     "correctKey": "A",
     "explanation": "ECG (điện tâm đồ) ghi hoạt động điện của tim; EEG (điện não đồ) ghi hoạt động điện của vỏ não; EMG (điện cơ đồ) ghi hoạt động điện của cơ vân.",
     "optionExplanations": {
-      "B": "Thứ tự tim và não bị tráo ngược.",
+      "B": "Thứ tự cơ quan của **ECG** (điện tâm đồ — tim) và **EEG** (điện não đồ — não) đã bị tráo ngược cho nhau.",
       "C": "Ký hiệu chữ C (Cardio) là tim, E (Encephalo) là não, M (Myo) là cơ.",
       "D": "Đây là các phép ghi biến thiên điện thế sinh học bề mặt theo thời gian, không phải đo điện trở tĩnh của da."
     }
@@ -306,10 +534,22 @@
   {
     "prompt": "Trên điện tâm đồ (ECG) bình thường, ý nghĩa của **sóng P**, **phức bộ QRS** và **sóng T** lần lượt là:",
     "options": [
-      { "key": "A", "text": "Sóng P: khử cực nhĩ; QRS: khử cực thất; sóng T: tái cực thất." },
-      { "key": "B", "text": "Sóng P: khử cực thất; QRS: tái cực nhĩ; sóng T: đóng van tim." },
-      { "key": "C", "text": "Cả ba sóng đều biểu thị hoạt động điện của hai tâm nhĩ." },
-      { "key": "D", "text": "Phức bộ QRS biểu thị giai đoạn toàn bộ tim ngừng đập." }
+      {
+        "key": "A",
+        "text": "Sóng P: khử cực nhĩ; QRS: khử cực thất; sóng T: tái cực thất."
+      },
+      {
+        "key": "B",
+        "text": "Sóng P: khử cực thất; QRS: tái cực nhĩ; sóng T: đóng van tim."
+      },
+      {
+        "key": "C",
+        "text": "Cả ba sóng đều biểu thị hoạt động điện của hai tâm nhĩ."
+      },
+      {
+        "key": "D",
+        "text": "Phức bộ QRS biểu thị giai đoạn toàn bộ tim ngừng đập."
+      }
     ],
     "correctKey": "A",
     "explanation": "Chu trình điện tim đi từ khử cực tâm nhĩ (sóng P), lan xuống khử cực khối cơ tâm thất (QRS có biên độ lớn nhất, che lấp tái cực nhĩ), và cuối cùng là tái cực tâm thất (sóng T).",
@@ -322,10 +562,22 @@
   {
     "prompt": "Kỹ thuật **điện di** phân tách các phân tử mang điện (protein, ADN) trong kiểm nghiệm dựa trên nguyên lý nào?",
     "options": [
-      { "key": "A", "text": "Phân tử mang điện dịch chuyển trong điện trường tùy dấu điện tích và kích thước." },
-      { "key": "B", "text": "Dùng sóng siêu âm đẩy các phân tử bay lên theo khối lượng." },
-      { "key": "C", "text": "Dùng từ trường tĩnh phân tách các phân tử trung hòa điện." },
-      { "key": "D", "text": "Đun nóng để các phân tử tự bay hơi theo nhiệt độ sôi." }
+      {
+        "key": "A",
+        "text": "Phân tử mang điện dịch chuyển trong điện trường tùy dấu điện tích và kích thước."
+      },
+      {
+        "key": "B",
+        "text": "Dùng sóng siêu âm đẩy các phân tử bay lên theo khối lượng."
+      },
+      {
+        "key": "C",
+        "text": "Dùng từ trường tĩnh phân tách các phân tử trung hòa điện."
+      },
+      {
+        "key": "D",
+        "text": "Đun nóng để các phân tử tự bay hơi theo nhiệt độ sôi."
+      }
     ],
     "correctKey": "A",
     "explanation": "Dưới tác dụng của điện trường $E$, tiểu phân tích điện âm chạy về cực dương (anode), tích điện dương chạy về cực âm (cathode); gel điện di tạo thêm hiệu ứng sàng theo kích thước để tách riêng các dải chất.",
@@ -338,10 +590,22 @@
   {
     "prompt": "Đặt một protein có $\\text{pI} = 5{,}0$ vào đệm $\\text{pH} = 8{,}0$ khi chạy điện di. Protein này mang điện gì và chạy về cực nào?",
     "options": [
-      { "key": "A", "text": "Mang điện âm và chạy về cực dương (Anode)." },
-      { "key": "B", "text": "Mang điện dương và chạy về cực âm (Cathode)." },
-      { "key": "C", "text": "Trung hòa điện và đứng yên tại vạch xuất phát." },
-      { "key": "D", "text": "Mang điện âm và chạy về cực âm (Cathode)." }
+      {
+        "key": "A",
+        "text": "Mang điện âm và chạy về cực dương (Anode)."
+      },
+      {
+        "key": "B",
+        "text": "Mang điện dương và chạy về cực âm (Cathode)."
+      },
+      {
+        "key": "C",
+        "text": "Trung hòa điện và đứng yên tại vạch xuất phát."
+      },
+      {
+        "key": "D",
+        "text": "Mang điện âm và chạy về cực âm (Cathode)."
+      }
     ],
     "correctKey": "A",
     "explanation": "Khi $\\text{pH} > \\text{pI}$ ($8{,}0 > 5{,}0$), môi trường kiềm hơn làm phân tử protein nhường proton và mang điện tích âm ròng, do đó bị hút về cực dương.",
@@ -354,26 +618,50 @@
   {
     "prompt": "Điều kiện bắt buộc để một hạt nhân nguyên tử cho tín hiệu cộng hưởng từ (NMR / MRI) là gì?",
     "options": [
-      { "key": "A", "text": "Hạt nhân có số spin $I \\neq 0$ (như $^1\\text{H}, ^{13}\\text{C}, ^{19}\\text{F}, ^{31}\\text{P}$)." },
-      { "key": "B", "text": "Hạt nhân có số proton và số neutron đều chẵn (như $^{12}\\text{C}, ^{16}\\text{O}$)." },
-      { "key": "C", "text": "Hạt nhân phải là đồng vị phóng xạ tự nhiên." },
-      { "key": "D", "text": "Mọi hạt nhân đều cho tín hiệu cộng hưởng mạnh như nhau." }
+      {
+        "key": "A",
+        "text": "Hạt nhân có số spin $I \\neq 0$ (như $^1\\text{H}, ^{13}\\text{C}, ^{19}\\text{F}, ^{31}\\text{P}$)."
+      },
+      {
+        "key": "B",
+        "text": "Hạt nhân có số proton và số neutron đều chẵn (như $^{12}\\text{C}, ^{16}\\text{O}$)."
+      },
+      {
+        "key": "C",
+        "text": "Hạt nhân phải là đồng vị phóng xạ tự nhiên."
+      },
+      {
+        "key": "D",
+        "text": "Mọi hạt nhân đều cho tín hiệu cộng hưởng mạnh như nhau."
+      }
     ],
     "correctKey": "A",
     "explanation": "Chỉ những hạt nhân có số proton hoặc số neutron lẻ mới có spin hạt nhân $I \\neq 0$ và có mômen từ để tương tác với từ trường ngoài; hạt nhân chẵn–chẵn như $^{12}\\text{C}, ^{16}\\text{O}$ có $I = 0$ nên không cho tín hiệu NMR.",
     "optionExplanations": {
       "B": "Các hạt nhân có $Z$ chẵn và $N$ chẵn đều có spin $I = 0$ nên hoàn toàn câm trong phổ NMR.",
       "C": "Hạt nhân dùng trong NMR và MRI (như $^1\\text{H}$ của nước trong cơ thể) là các đồng vị bền hoàn toàn không phóng xạ.",
-      "D": "Hạt nhân có $I = 0$ không có tín hiệu NMR."
+      "D": "Các hạt nhân có spin hạt nhân bằng không ($I = 0$, như $^{12}\\text{C}$, $^{16}\\text{O}$) không có mômen từ nên không cho tín hiệu NMR."
     }
   },
   {
     "prompt": "Với tần số Larmor $\\nu_0 = \\frac{\\gamma}{2\\pi} B_0$, nếu tăng cường độ từ trường tĩnh $B_0$ lên gấp đôi thì $\\nu_0$ thay đổi thế nào?",
     "options": [
-      { "key": "A", "text": "Tần số $\\nu_0$ tăng lên gấp đôi." },
-      { "key": "B", "text": "Tần số $\\nu_0$ giảm đi một nửa." },
-      { "key": "C", "text": "Tần số $\\nu_0$ hoàn toàn không đổi." },
-      { "key": "D", "text": "Tần số $\\nu_0$ tăng lên gấp $4$ lần." }
+      {
+        "key": "A",
+        "text": "Tần số $\\nu_0$ tăng lên gấp đôi."
+      },
+      {
+        "key": "B",
+        "text": "Tần số $\\nu_0$ giảm đi một nửa."
+      },
+      {
+        "key": "C",
+        "text": "Tần số $\\nu_0$ hoàn toàn không đổi."
+      },
+      {
+        "key": "D",
+        "text": "Tần số $\\nu_0$ tăng lên gấp $4$ lần."
+      }
     ],
     "correctKey": "A",
     "explanation": "Tần số tiến động Larmor tỷ lệ thuận bậc nhất với cảm ứng từ ngoài $B_0$ ($\\nu_0 \\propto B_0$), nên máy $3{,}0\\text{ T}$ có tần số cộng hưởng cao gấp đôi máy $1{,}5\\text{ T}$.",
@@ -386,10 +674,22 @@
   {
     "prompt": "Loại sóng điện từ nào được dùng trong máy NMR và MRI để kích thích các spin hạt nhân cộng hưởng?",
     "options": [
-      { "key": "A", "text": "Sóng vô tuyến (RF), bức xạ không ion hóa." },
-      { "key": "B", "text": "Tia X có năng lượng ion hóa cao." },
-      { "key": "C", "text": "Tia gamma phát ra từ nguồn phóng xạ." },
-      { "key": "D", "text": "Tia tử ngoại UVC bước sóng ngắn." }
+      {
+        "key": "A",
+        "text": "Sóng vô tuyến (RF), bức xạ không ion hóa."
+      },
+      {
+        "key": "B",
+        "text": "Tia X có năng lượng ion hóa cao."
+      },
+      {
+        "key": "C",
+        "text": "Tia gamma phát ra từ nguồn phóng xạ."
+      },
+      {
+        "key": "D",
+        "text": "Tia tử ngoại UVC bước sóng ngắn."
+      }
     ],
     "correctKey": "A",
     "explanation": "Độ chênh năng lượng giữa các trạng thái spin hạt nhân trong từ trường $B_0$ tương ứng với vùng tần số hàng chục đến hàng trăm MHz, tức vùng sóng vô tuyến (RF), hoàn toàn không gây ion hóa tế bào.",
@@ -402,10 +702,22 @@
   {
     "prompt": "Sau khi ngắt xung RF kích thích, tín hiệu thư giãn của hệ spin thu được trong máy MRI phụ thuộc chủ yếu vào yếu tố nào?",
     "options": [
-      { "key": "A", "text": "Mật độ proton và thời gian thư giãn $T_1, T_2$ của mô." },
-      { "key": "B", "text": "Độ hấp thụ bức xạ tia X của mô xương." },
-      { "key": "C", "text": "Vận tốc dòng chảy của các hạt phóng xạ $\\alpha$." },
-      { "key": "D", "text": "Áp suất khí quyển bên ngoài phòng đặt máy." }
+      {
+        "key": "A",
+        "text": "Mật độ proton và thời gian thư giãn $T_1, T_2$ của mô."
+      },
+      {
+        "key": "B",
+        "text": "Độ hấp thụ bức xạ tia X của mô xương."
+      },
+      {
+        "key": "C",
+        "text": "Vận tốc dòng chảy của các hạt phóng xạ $\\alpha$."
+      },
+      {
+        "key": "D",
+        "text": "Áp suất khí quyển bên ngoài phòng đặt máy."
+      }
     ],
     "correctKey": "A",
     "explanation": "Các mô khác nhau (dịch não tủy, chất trắng, chất xám, mô mỡ, khối u) có mật độ $^1\\text{H}$ và tốc độ thư giãn $T_1, T_2$ khác nhau rõ rệt, giúp MRI phân biệt cực tốt các cấu trúc mô mềm.",
@@ -418,10 +730,22 @@
   {
     "prompt": "Phân biệt mục đích ứng dụng chính của **NMR** (trong ngành Dược) và **MRI** (trong Y học lâm sàng):",
     "options": [
-      { "key": "A", "text": "NMR phân tích cấu trúc phân tử; MRI tạo ảnh lát cắt mô mềm." },
-      { "key": "B", "text": "NMR dùng chụp X-quang phổi; MRI dùng đo độ pH dung dịch." },
-      { "key": "C", "text": "Hai kỹ thuật giống hệt nhau và dùng chung một loại máy." },
-      { "key": "D", "text": "NMR dùng từ trường mạnh, còn MRI chỉ dùng sóng siêu âm." }
+      {
+        "key": "A",
+        "text": "NMR phân tích cấu trúc phân tử; MRI tạo ảnh lát cắt mô mềm."
+      },
+      {
+        "key": "B",
+        "text": "NMR dùng chụp X-quang phổi; MRI dùng đo độ pH dung dịch."
+      },
+      {
+        "key": "C",
+        "text": "Hai kỹ thuật giống hệt nhau và dùng chung một loại máy."
+      },
+      {
+        "key": "D",
+        "text": "NMR dùng từ trường mạnh, còn MRI chỉ dùng sóng siêu âm."
+      }
     ],
     "correctKey": "A",
     "explanation": "Cả hai đều dựa trên nguyên lý cộng hưởng từ hạt nhân: NMR phân tích các đỉnh phổ $\\delta$ (ppm) để xác định công thức cấu tạo dược chất, còn MRI mã hóa vị trí không gian 3D để dựng hình ảnh chẩn đoán mô mềm.",
@@ -434,10 +758,22 @@
   {
     "prompt": "Trên phổ $^1\\text{H}$-NMR, diện tích tích phân của một nhóm tín hiệu (mũi phổ) cho biết điều gì?",
     "options": [
-      { "key": "A", "text": "Tỷ lệ số proton $^1\\text{H}$ tương đương thuộc nhóm đó." },
-      { "key": "B", "text": "Khối lượng phân tử chính xác của cả dược chất." },
-      { "key": "C", "text": "Nhiệt độ nóng chảy của mẫu chất phân tích." },
-      { "key": "D", "text": "Độ pH của dung môi dùng để hòa tan mẫu." }
+      {
+        "key": "A",
+        "text": "Tỷ lệ số proton $^1\\text{H}$ tương đương thuộc nhóm đó."
+      },
+      {
+        "key": "B",
+        "text": "Khối lượng phân tử chính xác của cả dược chất."
+      },
+      {
+        "key": "C",
+        "text": "Nhiệt độ nóng chảy của mẫu chất phân tích."
+      },
+      {
+        "key": "D",
+        "text": "Độ pH của dung môi dùng để hòa tan mẫu."
+      }
     ],
     "correctKey": "A",
     "explanation": "Diện tích dưới mỗi nhóm tín hiệu trên phổ $^1\\text{H}$-NMR tỷ lệ thuận trực tiếp với số lượng proton tạo ra tín hiệu đó (ví dụ tỷ lệ $3:2:1$ ứng với nhóm $-\\text{CH}_3$, $-\\text{CH}_2-$, $-\\text{OH}$).",
@@ -450,10 +786,22 @@
   {
     "prompt": "Trên phổ $^1\\text{H}$-NMR của ethanol ($\\text{CH}_3\\text{CH}_2\\text{OH}$), tín hiệu nhóm $-\\text{CH}_2-$ bị chẻ thành mấy vạch theo quy tắc $(n+1)$?",
     "options": [
-      { "key": "A", "text": "$4$ vạch (quartet)." },
-      { "key": "B", "text": "$3$ vạch (triplet)." },
-      { "key": "C", "text": "$2$ vạch (doublet)." },
-      { "key": "D", "text": "$1$ vạch (singlet)." }
+      {
+        "key": "A",
+        "text": "$4$ vạch (quartet)."
+      },
+      {
+        "key": "B",
+        "text": "$3$ vạch (triplet)."
+      },
+      {
+        "key": "C",
+        "text": "$2$ vạch (doublet)."
+      },
+      {
+        "key": "D",
+        "text": "$1$ vạch (singlet)."
+      }
     ],
     "correctKey": "A",
     "explanation": "Số vạch chẻ phụ thuộc vào số proton lân cận $n$ theo quy tắc $(n+1)$. Vì $-\\text{CH}_2-$ có $n = 3$ proton lân cận ở nhóm $-\\text{CH}_3$ nên chẻ thành $3+1 = 4$ vạch.",
@@ -466,16 +814,28 @@
   {
     "prompt": "Vì sao người có máy tạo nhịp tim hoặc dị vật sắt từ trong mắt bị **chống chỉ định** chụp cộng hưởng từ (MRI)?",
     "options": [
-      { "key": "A", "text": "Từ trường mạnh làm di lệch vật sắt từ và RF gây hỏng mạch, bỏng nhiệt." },
-      { "key": "B", "text": "Máy MRI phát ra liều tia X cao làm hỏng thiết bị kim loại." },
-      { "key": "C", "text": "Kim loại phản xạ toàn bộ sóng siêu âm tạo nhiễu ảnh." },
-      { "key": "D", "text": "Kim loại bị hòa tan vào máu khi đi qua từ trường mạnh." }
+      {
+        "key": "A",
+        "text": "Từ trường mạnh làm di lệch vật sắt từ và RF gây hỏng mạch, bỏng nhiệt."
+      },
+      {
+        "key": "B",
+        "text": "Máy MRI phát ra liều tia X cao làm hỏng thiết bị kim loại."
+      },
+      {
+        "key": "C",
+        "text": "Kim loại phản xạ toàn bộ sóng siêu âm tạo nhiễu ảnh."
+      },
+      {
+        "key": "D",
+        "text": "Kim loại bị hòa tan vào máu khi đi qua từ trường mạnh."
+      }
     ],
     "correctKey": "A",
     "explanation": "Từ trường $1{,}5$–$3\\text{ T}$ hút các vật sắt từ với lực rất lớn (nguy cơ di lệch mảnh kim loại gây tổn thương mô) và sóng RF biến thiên cảm ứng dòng điện làm nóng hoặc rối loạn hoạt động máy tạo nhịp.",
     "optionExplanations": {
-      "B": "Máy MRI không phát ra tia X.",
-      "C": "Máy MRI không sử dụng sóng siêu âm.",
+      "B": "Máy MRI dùng từ trường mạnh và sóng vô tuyến không ion hóa, hoàn toàn không phát ra tia X như máy chụp CT.",
+      "C": "Máy MRI không sử dụng sóng cơ học siêu âm mà dựa trên cộng hưởng từ hạt nhân proton hydro.",
       "D": "Từ trường không làm kim loại hòa tan hóa học vào máu."
     }
   }

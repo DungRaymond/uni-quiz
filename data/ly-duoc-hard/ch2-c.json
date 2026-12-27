@@ -112,7 +112,7 @@
     }
   },
   {
-    "prompt": "Hệ số thẩm thấu Einstein–Stokes đối với phân tử hình cầu là $D = \\frac{k_B T}{6\\pi\\eta r}$. Nếu giữ nhiệt độ không đổi và đưa một dược chất vào dung môi có độ nhớt $\\eta$ cao gấp đôi, hệ số khuếch tán $D$ sẽ:",
+    "prompt": "Hệ số khuếch tán Einstein–Stokes đối với phân tử hình cầu là $D = \\frac{k_B T}{6\\pi\\eta r}$. Nếu giữ nhiệt độ không đổi và đưa một dược chất vào dung môi có độ nhớt $\\eta$ cao gấp đôi, hệ số khuếch tán $D$ sẽ:",
     "options": [
       {
         "key": "A",

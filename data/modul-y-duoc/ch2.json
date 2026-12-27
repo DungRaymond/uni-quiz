@@ -1,6 +1,6 @@
 [
   {
-    "prompt": "Theo mẫu nam trẻ khỏe mạnh nặng $70\\text{ kg}$ trong giáo trình, tổng lượng nước trong cơ thể chiếm tỷ lệ và thể tích là:",
+    "prompt": "Ở nam giới trưởng thành trẻ khỏe mạnh nặng $70\\text{ kg}$, tổng lượng nước trong cơ thể chiếm tỷ lệ và thể tích chuẩn khoảng:",
     "options": [
       {
         "key": "A",
@@ -20,11 +20,11 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Ở nam trẻ khỏe mạnh $70\\text{ kg}$, tổng lượng nước chiếm $60\\%$ trọng lượng cơ thể ($0{,}6 \\times 70 = 42\\text{ L}$), phân bố vào khoang nội bào ($40\\% = 28\\text{ L}$) và khoang ngoại bào ($20\\% = 14\\text{ L}$).",
+    "explanation": "Ở nam giới trưởng thành trẻ khỏe mạnh nặng $70\\text{ kg}$, tổng lượng nước chiếm khoảng $60\\%$ trọng lượng cơ thể ($0{,}6 \\times 70 = 42\\text{ L}$). Lượng nước này phân bố vào hai khoang chính: dịch nội bào ($40\\% = 28\\text{ L}$) và dịch ngoại bào ($20\\% = 14\\text{ L}$).",
     "optionExplanations": {
       "B": "$40\\%$ ($28\\text{ L}$) là tỷ lệ và thể tích của riêng khoang dịch nội bào.",
       "C": "$20\\%$ ($14\\text{ L}$) là tỷ lệ và thể tích của riêng khoang dịch ngoại bào.",
-      "D": "$70\\%$ ($49\\text{ L}$) không phải mốc chuẩn trong bảng phân bố dịch của giáo trình."
+      "D": "Mốc $70\\%$ ($49\\text{ L}$) cao hơn tỷ lệ chuẩn $60\\%$ ở người trưởng thành (tỷ lệ nước ~70–75% thường chỉ gặp ở trẻ sơ sinh)."
     }
   },
   {
@@ -48,7 +48,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Trong tổng lượng nước $60\\%$ ($42\\text{ L}$), dịch nội bào chiếm phần lớn nhất với $40\\%$ trọng lượng cơ thể, bằng $28\\text{ L}$.",
+    "explanation": "Trong tổng lượng nước $60\\%$ ($42\\text{ L}$) ở nam giới $70\\text{ kg}$, dịch nội bào là khoang chứa nước lớn nhất (chiếm khoảng $2/3$ tổng nước cơ thể), tương ứng $40\\%$ trọng lượng cơ thể hay $28\\text{ L}$, giàu ion $\\text{K}^+$ và $\\text{Mg}^{2+}$.",
     "optionExplanations": {
       "B": "$60\\%$ ($42\\text{ L}$) là tổng lượng nước toàn cơ thể gồm cả nội bào và ngoại bào.",
       "C": "$15\\%$ ($10{,}5\\text{ L}$) là tỷ lệ và thể tích của dịch kẽ thuộc khoang ngoại bào.",
@@ -76,7 +76,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Mốc $5\\%$ ($3{,}5\\text{ L}$) thuộc về huyết tương; tài liệu lưu ý rõ ô \"dịch ngoại bào $5\\%$\" trong hình đề là ghi nhầm vì dịch ngoại bào thực tế là $20\\%$ ($14\\text{ L}$).",
+    "explanation": "Ở người trưởng thành khỏe mạnh nặng $70\\text{ kg}$, tổng dịch ngoại bào chiếm $20\\%$ trọng lượng cơ thể ($14\\text{ L}$), gồm hai phân khoang chính là dịch kẽ chiếm $15\\%$ ($10{,}5\\text{ L}$) và huyết tương chiếm $5\\%$ ($3{,}5\\text{ L}$). Cần tránh nhầm tỷ lệ $5\\%$ của riêng huyết tương với $20\\%$ của toàn bộ dịch ngoại bào.",
     "optionExplanations": {
       "B": "Dịch ngoại bào chiếm $20\\%$ trọng lượng cơ thể ($14\\text{ L}$), gồm $15\\%$ dịch kẽ và $5\\%$ huyết tương.",
       "C": "Dịch kẽ chiếm $15\\%$ trọng lượng cơ thể ($10{,}5\\text{ L}$).",
@@ -104,7 +104,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Dịch ngoại bào chiếm $20\\%$ ($14\\text{ L}$), trong đó dịch kẽ chiếm $15\\%$ ($10{,}5\\text{ L}$) và huyết tương chiếm $5\\%$ ($3{,}5\\text{ L}$).",
+    "explanation": "Dịch ngoại bào ($20\\%$ trọng lượng cơ thể, khoảng $14\\text{ L}$ ở người $70\\text{ kg}$) được chia qua thành mao mạch thành hai phân khoang: dịch kẽ bao quanh tế bào chiếm $15\\%$ ($10{,}5\\text{ L}$) và huyết tương trong lòng mạch chiếm $5\\%$ ($3{,}5\\text{ L}$).",
     "optionExplanations": {
       "B": "$28\\text{ L}$ là dịch nội bào, không phải dịch kẽ, và tổng ngoại bào chỉ có $14\\text{ L}$.",
       "C": "Dịch nội bào nằm bên trong tế bào, không thuộc khoang dịch ngoại bào.",
@@ -132,7 +132,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Albumin là protein huyết tương tạo khoảng $80\\%$ áp suất keo huyết tương, đóng vai trò chủ chốt trong việc giữ nước ở lại lòng mạch.",
+    "explanation": "Albumin là protein huyết tương có nồng độ cao nhất (khoảng $35\\text{--}50\\text{ g/L}$), tạo nên khoảng $80\\%$ áp suất keo huyết tương. Nhờ không dễ lọt qua thành mao mạch bình thường, albumin giữ nước ở lại lòng mạch chống phù mô kẽ.",
     "optionExplanations": {
       "B": "Fibrinogen tham gia tạo lưới fibrin để đông máu, đóng góp rất nhỏ vào áp suất keo so với albumin.",
       "C": "Hemoglobin nằm trong hồng cầu để vận chuyển $\\text{O}_2$, không phải protein huyết tương tự do tạo áp suất keo.",
@@ -188,7 +188,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Dung dịch ưu trương có áp suất thẩm thấu hiệu dụng cao hơn nội bào nên kéo nước đi từ trong tế bào ra ngoài, làm tế bào bị co lại.",
+    "explanation": "Dung dịch ưu trương có áp suất thẩm thấu hiệu dụng cao hơn dịch nội bào (chứa các chất tan không qua màng tự do với nồng độ cao hơn). Theo quy luật thẩm thấu, nước di chuyển từ nơi có áp suất thẩm thấu thấp (trong hồng cầu) ra ngoài, làm hồng cầu teo nhỏ (co bào).",
     "optionExplanations": {
       "B": "Nước đi vào gây trương và có thể vỡ tế bào xảy ra khi đặt tế bào vào dung dịch nhược trương.",
       "C": "Thể tích tế bào ổn định xảy ra trong môi trường đẳng trương.",
@@ -244,7 +244,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Trương lực dung dịch được xét theo tác động lên thể tích tế bào: đẳng trương giữ thể tích ổn định, ưu trương làm tế bào co, nhược trương làm tế bào trương.",
+    "explanation": "Trương lực (tonicity) của dung dịch phản ánh tác động của các chất tan không thấm qua màng lên thể tích tế bào: dung dịch đẳng trương giữ thể tích ổn định, dung dịch ưu trương kéo nước ra làm tế bào co, còn dung dịch nhược trương đẩy nước vào làm tế bào trương phồng.",
     "optionExplanations": {
       "B": "Độ pH phản ánh tính acid–kiềm chứ không phải định nghĩa trương lực dung dịch.",
       "C": "Trương lực liên quan đến áp suất thẩm thấu của chất tan không thấm qua màng, không phải nguồn cung cấp ATP.",
@@ -356,7 +356,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Lớp lipid kép cho các chất tan trong lipid ($\\text{O}_2$, $\\text{CO}_2$, cồn, vitamin A, D, E, K) đi qua trực tiếp dễ nhất; phân tử nhỏ như nước và urê cũng qua được.",
+    "explanation": "Vì lõi màng tế bào là lớp phospholipid kép kỵ nước, các phân tử nhỏ không phân cực hoặc tan trong lipid ($\\text{O}_2$, $\\text{CO}_2$, steroid, vitamin A, D, E, K) hòa tan trực tiếp vào lớp lipid để khuếch tán qua màng nhanh nhất, không cần kênh protein.",
     "optionExplanations": {
       "B": "Các ion không thấm dễ qua lõi kỵ nước của lớp lipid kép mà chủ yếu đi nhờ protein màng.",
       "C": "Albumin và fibrinogen là đại phân tử protein, không thể khuếch tán trực tiếp qua lớp lipid kép.",
@@ -384,7 +384,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Vì lớp lipid kép cản trở các chất mang điện, các ion qua màng chủ yếu nhờ các protein màng (kênh ion, bơm hoặc chất vận chuyển).",
+    "explanation": "Các ion mang điện tích ($\\text{Na}^+$, $\\text{K}^+$, $\\text{Ca}^{2+}$, $\\text{Cl}^-$) có lớp vỏ hydrat hóa và tính phân cực mạnh nên bị lõi kỵ nước của màng lipid kép ngăn cản. Do đó, chúng phải đi qua các protein xuyên màng chuyên biệt như kênh ion, chất mang hoặc bơm.",
     "optionExplanations": {
       "B": "Lõi lipid kỵ nước hầu như không cho các ion tan trong nước đi qua trực tiếp.",
       "C": "Glycogen là chất dự trữ năng lượng trong bào tương, không phải kênh vận chuyển ion.",
@@ -412,7 +412,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Bơm $\\text{Na}^+/\\text{K}^+\\text{-ATPase}$ dùng $1\\text{ ATP}$ để bơm $3\\text{ Na}^+$ từ trong ra ngoài tế bào và đưa $2\\text{ K}^+$ từ ngoài vào trong tế bào.",
+    "explanation": "Bơm $\\text{Na}^+/\\text{K}^+\\text{-ATPase}$ là bơm vận chuyển tích cực nguyên phát sinh điện: mỗi chu kỳ thủy phân $1\\text{ ATP}$ để đẩy $3\\text{ Na}^+$ ra ngoài và đưa $2\\text{ K}^+$ vào trong (ngược bậc thang nồng độ), giúp duy trì gradient ion và góp phần giữ điện thế nghỉ âm bên trong màng.",
     "optionExplanations": {
       "B": "Tỷ lệ đúng phải là $3\\text{ Na}^+$ ra và $2\\text{ K}^+$ vào, không phải $2$ và $3$.",
       "C": "Phương án này đảo ngược chiều vận chuyển của $\\text{Na}^+$ và $\\text{K}^+$.",
@@ -452,19 +452,19 @@
     "options": [
       {
         "key": "A",
-        "text": "Giảm dần chênh lệch nồng độ $\\text{Na}^+$/$\\text{K}^+$, mất phần đóng góp $-4\\text{ mV}$ và tế bào dễ trương lên."
+        "text": "Giảm dần gradient $\\text{Na}^+$/$\\text{K}^+$, mất $-4\\text{ mV}$ sinh điện và làm điện thế nghỉ bớt âm."
       },
       {
         "key": "B",
-        "text": "Điện thế nghỉ ngay lập tức tăng âm lên mức $-150\\text{ mV}$."
+        "text": "Tăng mạnh điện thế nghỉ từ $-90\\text{ mV}$ xuống $-130\\text{ mV}$ do $\\text{K}^+$ ồ ạt vào tế bào."
       },
       {
         "key": "C",
-        "text": "Tốc độ khuếch tán $\\text{O}_2$ qua lớp lipid kép tăng gấp đôi."
+        "text": "Làm đảo cực vĩnh viễn thành $+60\\text{ mV}$ ngay lập tức mà không cần kích thích ngưỡng."
       },
       {
         "key": "D",
-        "text": "Kênh $\\text{K}^+$ đóng vĩnh viễn làm tế bào co quắt lại."
+        "text": "Hoàn toàn không làm thay đổi điện thế nghỉ vì kênh rò $\\text{K}^+$ vẫn hoạt động độc lập."
       }
     ],
     "correctKey": "A",
@@ -496,7 +496,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Khuếch tán nhanh hơn khi màng mỏng hơn và diện tích lớn hơn; do đó màng dày hơn và diện tích nhỏ hơn sẽ làm giảm tốc độ khuếch tán.",
+    "explanation": "Theo định luật khuếch tán Fick, tốc độ khuếch tán tỷ lệ thuận với diện tích bề mặt trao đổi và chênh lệch nồng độ, nhưng tỷ lệ nghịch với độ dày màng (quãng đường khuếch tán). Vì vậy khi màng dày lên (như phù phổi/xơ hóa) và diện tích giảm, tốc độ khuếch tán giảm rõ rệt.",
     "optionExplanations": {
       "B": "Chênh lệch nồng độ lớn hơn tạo động lực lớn hơn, làm tăng tốc độ khuếch tán.",
       "C": "Nhiều kênh hơn giúp tăng tổng lưu lượng chất đi qua màng.",
@@ -528,7 +528,7 @@
     "optionExplanations": {
       "B": "Phân tử lớn hơn và kém tan trong lipid (Y) gặp lực cản lớn hơn khi qua lớp lipid kép.",
       "C": "Ngoài chênh lệch nồng độ, hệ số thấm còn phụ thuộc kích thước và độ tan trong lipid của chất.",
-      "D": "Khuếch tán thụ động không đòi hỏi năng lượng ATP."
+      "D": "Khuếch tán đơn thuần hay khuếch tán được hỗ trợ đều là vận chuyển thụ động xuôi chiều gradient nên hoàn toàn không tiêu thụ ATP."
     }
   },
   {
@@ -552,35 +552,35 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Điện thế nghỉ là hiệu điện thế ổn định qua màng tế bào ở trạng thái nghỉ, trong đó mặt trong màng mang điện âm hơn so với mặt ngoài.",
+    "explanation": "Điện thế nghỉ là hiệu điện thế ổn định qua màng tế bào khi chưa bị kích thích (thường từ $-70\\text{ mV}$ đến $-90\\text{ mV}$ ở tế bào thần kinh và cơ vân), trong đó mặt trong màng tích điện âm hơn mặt ngoài do dòng rò $\\text{K}^+$ ra ngoài và hoạt động bơm $\\text{Na}^+/\\text{K}^+$.",
     "optionExplanations": {
-      "B": "Ở trạng thái nghỉ, mặt trong màng âm hơn mặt ngoài (khoảng $-90\\text{ mV}$ ở ví dụ giáo trình), không phải dương hơn.",
+      "B": "Ở trạng thái nghỉ, mặt trong màng luôn tích điện âm hơn mặt ngoài (khoảng $-70$ đến $-90\\text{ mV}$), không bao giờ dương hơn.",
       "C": "Biến đổi nhanh, thoáng qua khi kích thích đạt ngưỡng là định nghĩa của điện thế hoạt động.",
       "D": "Điện thế nghỉ duy trì liên tục khi tế bào nghỉ, không chỉ xuất hiện trong pha tái cực."
     }
   },
   {
-    "prompt": "Giáo trình nêu ba yếu tố chính tạo nên điện thế nghỉ là:",
+    "prompt": "Ba yếu tố sinh lý chính tạo nên điện thế nghỉ qua màng tế bào là:",
     "options": [
       {
         "key": "A",
-        "text": "Rò ion (chủ yếu $\\text{K}^+$ ra ngoài), bơm $\\text{Na}^+/\\text{K}^+\\text{-ATPase}$ duy trì chênh lệch nồng độ ion và các anion lớn bị giữ trong tế bào."
+        "text": "Rò ion chủ yếu $\\text{K}^+$ ra ngoài, bơm $\\text{Na}^+/\\text{K}^+\\text{-ATPase}$ và các anion lớn nội bào."
       },
       {
         "key": "B",
-        "text": "Kênh $\\text{Na}^+$ mở nhanh ồ ạt, $\\text{Ca}^{2+}$ vào tế bào và tiêu thụ glycogen."
+        "text": "Mở ồ ạt kênh $\\text{Na}^+$ vào trong, dòng $\\text{Ca}^{2+}$ chậm và khuếch tán glucose qua màng."
       },
       {
         "key": "C",
-        "text": "Áp suất keo của albumin, khuếch tán $\\text{O}_2$ và sự phân giải fibrin."
+        "text": "Chỉ có áp suất keo albumin huyết tương, khuếch tán $\\text{O}_2$ và độ pH dịch kẽ ngoại bào."
       },
       {
         "key": "D",
-        "text": "Rò $\\text{Na}^+$ ra ngoài, bơm $\\text{Ca}^{2+}$ và các cation lớn thoát tự do qua màng."
+        "text": "Chỉ do đóng kín toàn bộ kênh ion và hoạt động phân giải glycogen tại bào tương."
       }
     ],
     "correctKey": "A",
-    "explanation": "Ba yếu tố tạo điện thế nghỉ gồm: (1) rò ion chủ yếu $\\text{K}^+$ từ trong ra ngoài, (2) bơm $\\text{Na}^+/\\text{K}^+\\text{-ATPase}$ tạo và duy trì chênh lệch ion, (3) các anion lớn không qua màng bị giữ lại trong tế bào.",
+    "explanation": "Điện thế nghỉ được duy trì bởi ba cơ chế phối hợp: (1) tính thấm chọn lọc cao lúc nghỉ với $\\text{K}^+$ qua kênh rò làm $\\text{K}^+$ khuếch tán ra ngoài; (2) bơm $\\text{Na}^+/\\text{K}^+\\text{-ATPase}$ duy trì chênh lệch ion và góp thêm điện âm trực tiếp; (3) các protein và phosphat hữu cơ mang điện âm lớn không qua được màng bị giữ lại trong tế bào.",
     "optionExplanations": {
       "B": "Kênh $\\text{Na}^+$ mở nhanh ồ ạt là cơ chế pha khử cực của điện thế hoạt động, không phải điện thế nghỉ.",
       "C": "Albumin, $\\text{O}_2$ và fibrin không phải ba yếu tố tạo nên điện thế nghỉ màng tế bào.",
@@ -588,7 +588,7 @@
     }
   },
   {
-    "prompt": "Trong ví dụ ở giáo trình (câu 55), khuếch tán $\\text{Na}^+$ và $\\text{K}^+$ đóng góp khoảng bao nhiêu vào điện thế nghỉ, và bơm $\\text{Na}^+/\\text{K}^+\\text{-ATPase}$ góp trực tiếp thêm bao nhiêu?",
+    "prompt": "Ở sợi thần kinh lớn có điện thế nghỉ chuẩn $-90\\text{ mV}$, sự khuếch tán thụ động của $\\text{Na}^+$ và $\\text{K}^+$ đóng góp khoảng bao nhiêu, và bơm $\\text{Na}^+/\\text{K}^+\\text{-ATPase}$ đóng góp trực tiếp thêm bao nhiêu?",
     "options": [
       {
         "key": "A",
@@ -608,7 +608,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Theo ví dụ trong giáo trình, khuếch tán thụ động $\\text{Na}^+$ và $\\text{K}^+$ tạo khoảng $-86\\text{ mV}$, còn bơm $\\text{Na}^+/\\text{K}^+\\text{-ATPase}$ sinh điện góp trực tiếp thêm $-4\\text{ mV}$ (tổng $-90\\text{ mV}$).",
+    "explanation": "Ở sợi thần kinh có điện thế nghỉ $-90\\text{ mV}$, sự khuếch tán thụ động của $\\text{K}^+$ ra ngoài (lấn át dòng rò nhỏ $\\text{Na}^+$ vào trong) tạo ra phần lớn điện thế vào khoảng $-86\\text{ mV}$; bơm sinh điện $\\text{Na}^+/\\text{K}^+\\text{-ATPase}$ ($3\\text{ Na}^+$ ra / $2\\text{ K}^+$ vào) đóng góp trực tiếp thêm $-4\\text{ mV}$ để đạt $-90\\text{ mV}$.",
     "optionExplanations": {
       "B": "Phương án này đảo ngược phần đóng góp của khuếch tán và của bơm.",
       "C": "Giá trị $+35\\text{ mV}$ liên quan đến pha đảo cực của điện thế hoạt động, không phải điện thế nghỉ.",
@@ -664,7 +664,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Điện thế hoạt động là sự biến đổi nhanh và thoáng qua của điện thế màng tế bào hưng phấn khi nhận được kích thích có cường độ đạt ngưỡng.",
+    "explanation": "Điện thế hoạt động là sự đảo cực nhanh và thoáng qua của điện thế màng theo quy luật \"tất cả hoặc không\" khi kích thích đạt ngưỡng: kênh $\\text{Na}^+$ phụ thuộc điện thế mở nhanh gây khử cực, sau đó bất hoạt và kênh $\\text{K}^+$ mở gây tái cực.",
     "optionExplanations": {
       "B": "Hiệu điện thế khi không có kích thích là điện thế nghỉ.",
       "C": "Di chuyển nước thụ động là thẩm thấu, không phải tín hiệu điện thế hoạt động.",
@@ -684,7 +684,7 @@
       },
       {
         "key": "C",
-        "text": "Kênh $\\text{Na}^+$ bất hoạt hoàn toàn và bơm $\\text{Na}^+/\\text{K}^+$ ngừng hoạt động."
+        "text": "Kênh $\\text{Na}^+$ đóng kín hoàn toàn và kênh $\\text{Cl}^-$ mở ồ ạt đưa $\\text{Cl}^-$ từ ngoài vào tế bào."
       },
       {
         "key": "D",
@@ -695,7 +695,7 @@
     "explanation": "Khi đạt ngưỡng, kênh $\\text{Na}^+$ phụ thuộc điện thế mở rất nhanh để $\\text{Na}^+$ đi vào trong tế bào, làm điện thế màng tăng vọt (pha khử cực).",
     "optionExplanations": {
       "B": "Kênh $\\text{K}^+$ mở làm $\\text{K}^+$ đi ra ngoài là cơ chế của pha tái cực.",
-      "C": "Kênh $\\text{Na}^+$ bất hoạt xảy ra sau đỉnh điện thế hoạt động để chuyển sang pha tái cực.",
+      "C": "Nếu $\\text{Cl}^-$ đi vào trong tế bào sẽ làm mặt trong màng âm hơn (ưu phân cực), trái ngược hoàn toàn với pha khử cực.",
       "D": "Các anion lớn nội bào không có kênh để thoát ra dịch kẽ trong điện thế hoạt động."
     }
   },
@@ -840,7 +840,7 @@
     }
   },
   {
-    "prompt": "Áp dụng tỷ lệ dịch chuẩn của giáo trình ($60\\%$ tổng nước, $40\\%$ nội bào, $20\\%$ ngoại bào, $15\\%$ dịch kẽ, $5\\%$ huyết tương) cho một người nặng $50\\text{ kg}$. Thể tích dịch nội bào và huyết tương lần lượt là:",
+    "prompt": "Áp dụng phân bố dịch chuẩn theo trọng lượng cơ thể ($60\\%$ tổng nước, $40\\%$ nội bào, $20\\%$ ngoại bào, $15\\%$ dịch kẽ, $5\\%$ huyết tương) cho một người trưởng thành nặng $50\\text{ kg}$. Thể tích dịch nội bào và huyết tương lần lượt là:",
     "options": [
       {
         "key": "A",
@@ -860,7 +860,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Với người $50\\text{ kg}$: dịch nội bào chiếm $40\\% \\times 50 = 20\\text{ L}$; huyết tương chiếm $5\\% \\times 50 = 2{,}5\\text{ L}$.",
+    "explanation": "Với người nặng $50\\text{ kg}$ (tổng lượng nước $60\\% \\times 50 = 30\\text{ L}$): dịch nội bào chiếm $40\\%$ trọng lượng cơ thể nên bằng $0{,}40 \\times 50 = 20\\text{ L}$; huyết tương chiếm $5\\%$ trọng lượng cơ thể nên bằng $0{,}05 \\times 50 = 2{,}5\\text{ L}$.",
     "optionExplanations": {
       "B": "$30\\text{ L}$ ($60\\%$) là tổng lượng nước và $7{,}5\\text{ L}$ ($15\\%$) là dịch kẽ.",
       "C": "$10\\text{ L}$ ($20\\%$) là tổng dịch ngoại bào, không phải dịch nội bào.",
@@ -868,7 +868,7 @@
     }
   },
   {
-    "prompt": "Ở người khỏe mạnh có phân bố dịch theo tỷ lệ chuẩn giáo trình, huyết tương ($5\\%$) chiếm bao nhiêu phần trăm của riêng khoang dịch ngoại bào ($20\\%$)?",
+    "prompt": "Ở người trưởng thành khỏe mạnh có phân bố dịch theo tỷ lệ chuẩn ($20\\%$ trọng lượng cơ thể là dịch ngoại bào, gồm $15\\%$ dịch kẽ và $5\\%$ huyết tương), huyết tương chiếm bao nhiêu phần trăm của riêng khoang dịch ngoại bào?",
     "options": [
       {
         "key": "A",
@@ -888,7 +888,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Dịch ngoại bào chiếm $20\\%$ trọng lượng cơ thể, trong đó huyết tương chiếm $5\\%$ và dịch kẽ chiếm $15\\%$. Do đó huyết tương bằng $5 / 20 = 25\\%$ thể tích dịch ngoại bào.",
+    "explanation": "Toàn bộ khoang dịch ngoại bào chiếm $20\\%$ trọng lượng cơ thể, được chia thành dịch kẽ ($15\\%$) và huyết tương ($5\\%$). Do đó tỷ lệ huyết tương trong riêng khoang dịch ngoại bào là $5\\% / 20\\% = 1/4 = 25\\%$ (dịch kẽ chiếm $75\\%$ còn lại).",
     "optionExplanations": {
       "B": "$5\\%$ là tỷ lệ của huyết tương so với toàn bộ trọng lượng cơ thể, không phải so với riêng dịch ngoại bào.",
       "C": "$50\\%$ tương ứng $10\\%$ trọng lượng cơ thể, không đúng với mốc $5\\%$ của huyết tương.",
@@ -916,11 +916,11 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Tổng nước $60\\%$ bằng $48\\text{ L}$ suy ra trọng lượng cơ thể là $48 / 0{,}6 = 80\\text{ kg}$. Dịch kẽ chiếm $15\\% \\times 80 = 12\\text{ L}$ (hoặc lấy $48 / 4 = 12\\text{ L}$).",
+    "explanation": "Tổng lượng nước chiếm $60\\%$ trọng lượng cơ thể và bằng $48\\text{ L}$, suy ra trọng lượng cơ thể là $48 / 0{,}60 = 80\\text{ kg}$. Dịch kẽ chiếm $15\\%$ trọng lượng cơ thể, bằng $0{,}15 \\times 80 = 12\\text{ L}$ (tức bằng $1/4$ tổng lượng nước $48\\text{ L}$).",
     "optionExplanations": {
       "B": "$16\\text{ L}$ ($20\\%$) là toàn bộ dịch ngoại bào, không phải riêng dịch kẽ.",
-      "C": "$4\\text{ L}$ ($5\\%$) là thể tích huyết tương.",
-      "D": "$32\\text{ L}$ ($40\\%$) là thể tích dịch nội bào."
+      "C": "$4\\text{ L}$ ($5\\% \\times 80\\text{ kg}$) là thể tích huyết tương trong lòng mạch, không phải thể tích dịch kẽ ($15\\%$).",
+      "D": "$32\\text{ L}$ ($40\\% \\times 80\\text{ kg}$) là thể tích dịch nội bào, không phải dịch kẽ nằm ở khoang ngoại bào."
     }
   },
   {
@@ -944,7 +944,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Mỗi $1\\text{ ATP}$ giúp bơm đưa $3\\text{ Na}^+$ ra ngoài và $2\\text{ K}^+$ vào trong. Với $8\\text{ ATP}$: $8 \\times 3 = 24\\text{ Na}^+$ ra ngoài và $8 \\times 2 = 16\\text{ K}^+$ vào trong.",
+    "explanation": "Theo tỷ lệ hợp thức chuẩn của bơm $\\text{Na}^+/\\text{K}^+\\text{-ATPase}$, thủy phân $1\\text{ ATP}$ giúp đẩy $3\\text{ Na}^+$ ra ngoài và đưa $2\\text{ K}^+$ vào trong tế bào. Do đó với $8\\text{ ATP}$, bơm vận chuyển được $8 \\times 3 = 24\\text{ Na}^+$ ra ngoài và $8 \\times 2 = 16\\text{ K}^+$ vào trong.",
     "optionExplanations": {
       "B": "Phương án này đảo ngược hệ số $3$ và $2$ của $\\text{Na}^+$ và $\\text{K}^+$.",
       "C": "Phương án này đảo ngược chiều vận chuyển của hai ion.",
@@ -974,7 +974,7 @@
     "correctKey": "A",
     "explanation": "Theo đúng bảng trương lực dung dịch: đẳng trương giữ thể tích ổn định; ưu trương rút nước ra làm tế bào co; nhược trương đẩy nước vào làm tế bào trương và có thể vỡ.",
     "optionExplanations": {
-      "B": "Dung dịch (1) đẳng trương không làm tế bào co.",
+      "B": "Dung dịch (1) đẳng trương giữ thể tích hồng cầu ổn định chứ không làm co; còn dung dịch (2) ưu trương mới kéo nước ra làm hồng cầu co.",
       "C": "Dung dịch (1) không làm tế bào trương và dung dịch (3) nhược trương không làm tế bào co.",
       "D": "Phương án này hoán đổi tác dụng của dung dịch ưu trương và nhược trương."
     }
@@ -1000,9 +1000,9 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "(1) và (3) đúng. (2) sai vì ion qua màng chủ yếu nhờ protein màng; (4) sai vì diện tích lớn hơn và chênh lệch nồng độ cao hơn làm khuếch tán nhanh hơn.",
+    "explanation": "Phát biểu (1) và (3) đúng với tính thấm chọn lọc của màng sinh học. Phát biểu (2) sai vì ion tích điện bị lớp lipid kép kỵ nước đẩy nên phải qua protein màng; (4) sai vì theo định luật Fick, tăng diện tích và chênh lệch nồng độ làm khuếch tán nhanh hơn.",
     "optionExplanations": {
-      "B": "(2) sai vì lõi lipid kép cản trở các ion mang điện.",
+      "B": "Phát biểu (2) sai vì lõi lipid kép kỵ nước cản trở các ion mang điện, buộc chúng phải qua kênh hoặc chất vận chuyển protein.",
       "C": "Cả hai phát biểu (2) và (4) đều sai về cơ chế vận chuyển ion và tốc độ khuếch tán.",
       "D": "(4) sai vì các yếu tố đó làm tăng tốc độ khuếch tán chứ không làm chậm lại."
     }
@@ -1031,8 +1031,8 @@
     "explanation": "Có $3$ phát biểu đúng: (2) nêu đủ $3$ yếu tố tạo điện thế nghỉ; (3) khử cực do kênh $\\text{Na}^+$ mở nhanh cho $\\text{Na}^+$ vào; (4) tái cực do kênh $\\text{Na}^+$ bất hoạt và kênh $\\text{K}^+$ mở cho $\\text{K}^+$ ra. Phát biểu (1) sai vì lúc nghỉ mặt trong màng âm hơn mặt ngoài (khoảng $-90\\text{ mV}$).",
     "optionExplanations": {
       "B": "Phát biểu (1) sai vì mặt trong âm hơn mặt ngoài lúc nghỉ.",
-      "C": "Cả ba phát biểu (2), (3), (4) đều đúng.",
-      "D": "Có nhiều hơn $1$ phát biểu đúng."
+      "C": "Không chỉ có $2$ mà cả $3$ phát biểu (2), (3) và (4) đều đúng về cấu tạo điện thế nghỉ và cơ chế ion của điện thế hoạt động; chỉ (1) sai.",
+      "D": "Có tới $3$ phát biểu đúng là (2), (3) và (4); chỉ phát biểu (1) sai vì ở trạng thái nghỉ mặt trong màng luôn âm hơn mặt ngoài."
     }
   },
   {
@@ -1092,31 +1092,31 @@
     }
   },
   {
-    "prompt": "Trong ví dụ tr. 55 của giáo trình về điện thế nghỉ ($-90\\text{ mV}$), tỷ trọng đóng góp trực tiếp của khuếch tán $\\text{Na}^+$/$\\text{K}^+$ so với phần đóng góp trực tiếp của bơm $\\text{Na}^+/\\text{K}^+\\text{-ATPase}$ là:",
+    "prompt": "Khi nồng độ $\\text{K}^+$ dịch ngoại bào tăng cao bất thường (tăng kali máu nặng), điện thế nghỉ của tế bào cơ tim thay đổi như thế nào theo cơ chế khuếch tán ion?",
     "options": [
       {
         "key": "A",
-        "text": "Khuếch tán tạo phần áp đảo ($-86\\text{ mV}$), còn bơm góp trực tiếp phần nhỏ hơn ($-4\\text{ mV}$)."
+        "text": "Giảm chênh lệch $\\text{K}^+$ qua màng, làm giảm dòng $\\text{K}^+$ ra ngoài nên điện thế nghỉ bớt âm hơn (khử cực một phần)."
       },
       {
         "key": "B",
-        "text": "Bơm góp phần áp đảo ($-86\\text{ mV}$), còn khuếch tán góp phần nhỏ ($-4\\text{ mV}$)."
+        "text": "Tăng chênh lệch $\\text{K}^+$ ra ngoài, làm điện thế nghỉ âm sâu hơn tới mức $-120\\text{ mV}$ (ưu phân cực mạnh)."
       },
       {
         "key": "C",
-        "text": "Hai cơ chế đóng góp bằng nhau đúng $-45\\text{ mV}$ mỗi bên."
+        "text": "Không làm thay đổi điện thế nghỉ vì điện thế màng chỉ phụ thuộc hoàn toàn vào kênh $\\text{Cl}^-$."
       },
       {
         "key": "D",
-        "text": "Khuếch tán tạo $+86\\text{ mV}$ và bơm tạo $-176\\text{ mV}$."
+        "text": "Kích hoạt bơm $\\text{Na}^+/\\text{K}^+$-ATPase đẩy toàn bộ $\\text{K}^+$ từ nội bào ra ngoài để giữ điện thế $0\\text{ mV}$."
       }
     ],
     "correctKey": "A",
-    "explanation": "Trong ví dụ tr. 55, khuếch tán $\\text{Na}^+$ và $\\text{K}^+$ tạo khoảng $-86\\text{ mV}$, còn bơm $\\text{Na}^+/\\text{K}^+\\text{-ATPase}$ góp trực tiếp thêm $-4\\text{ mV}$ (bên cạnh vai trò duy trì chênh lệch ion).",
+    "explanation": "Điện thế nghỉ phụ thuộc chặt chẽ vào tỷ lệ $[\\text{K}^+]_{\\text{trong}}/[\\text{K}^+]_{\\text{ngoài}}$ (phương trình Nernst). Khi $\\text{K}^+$ ngoại bào tăng, bậc thang khuếch tán $\\text{K}^+$ từ trong ra ngoài giảm xuống, khiến $E_K$ bớt âm hơn và màng bị khử cực một phần, làm bất hoạt dần một số kênh $\\text{Na}^+$ và dễ gây loạn nhịp tim nguy hiểm.",
     "optionExplanations": {
-      "B": "Phương án này đảo ngược giá trị của khuếch tán và đóng góp trực tiếp của bơm.",
-      "C": "Đóng góp trực tiếp của hai quá trình không chia đều $-45\\text{ mV}$.",
-      "D": "Khuếch tán $\\text{K}^+$ ra ngoài tạo điện thế âm ($-86\\text{ mV}$) chứ không phải $+86\\text{ mV}$."
+      "B": "Tăng $\\text{K}^+$ ngoại bào làm giảm chứ không tăng bậc thang khuếch tán $\\text{K}^+$ ra ngoài, nên điện thế nghỉ bớt âm chứ không ưu phân cực.",
+      "C": "Kênh rò $\\text{K}^+$ chi phối phần lớn điện thế nghỉ nên biến động nồng độ $\\text{K}^+$ ngoại bào ảnh hưởng trực tiếp và mạnh mẽ lên điện thế nghỉ.",
+      "D": "Bơm $\\text{Na}^+/\\text{K}^+$-ATPase luôn đưa $\\text{K}^+$ vào trong tế bào chứ không đẩy $\\text{K}^+$ ra ngoài và không giữ điện thế ở $0\\text{ mV}$."
     }
   },
   {
@@ -1168,7 +1168,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Ở sợi thần kinh, pha tái cực diễn ra nhờ kênh $\\text{Na}^+$ bất hoạt và kênh $\\text{K}^+$ mở cho $\\text{K}^+$ đi ra. Nếu kênh $\\text{K}^+$ không mở được, $\\text{K}^+$ không thoát ra nhanh nên pha tái cực bị chậm và kéo dài.",
+    "explanation": "Ở sợi thần kinh, pha tái cực diễn ra nhờ hai sự kiện phối hợp: kênh $\\text{Na}^+$ nhanh tự bất hoạt (chặn $\\text{Na}^+$ vào thêm) và kênh $\\text{K}^+$ phụ thuộc điện thế mở chậm cho $\\text{K}^+$ thoát ra ngoài. Nếu kênh $\\text{K}^+$ bị phong bế, dòng dương thoát ra chậm hẳn nên pha tái cực kéo dài rõ rệt.",
     "optionExplanations": {
       "B": "Pha khử cực phụ thuộc kênh $\\text{Na}^+$ mở nhanh, không phụ thuộc kênh $\\text{K}^+$ mở.",
       "C": "Áp suất keo do albumin huyết tương tạo ra, không liên quan kênh $\\text{K}^+$ sợi thần kinh.",
@@ -1280,7 +1280,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Ở mẫu nam $70\\text{ kg}$: tổng nước $60\\%$ ($42\\text{ L}$), dịch nội bào $40\\%$ ($28\\text{ L}$), dịch ngoại bào $20\\%$ ($14\\text{ L}$), dịch kẽ $15\\%$ ($10{,}5\\text{ L}$), huyết tương $5\\%$ ($3{,}5\\text{ L}$).",
+    "explanation": "Ở nam giới trưởng thành khỏe mạnh nặng $70\\text{ kg}$: tổng nước chiếm $60\\%$ ($42\\text{ L}$), gồm dịch nội bào $40\\%$ ($28\\text{ L}$) và dịch ngoại bào $20\\%$ ($14\\text{ L}$); trong dịch ngoại bào có $15\\%$ dịch kẽ ($10{,}5\\text{ L}$) và $5\\%$ huyết tương ($3{,}5\\text{ L}$).",
     "optionExplanations": {
       "B": "Mốc $5\\%$ ($3{,}5\\text{ L}$) là huyết tương, còn $15\\%$ ($10{,}5\\text{ L}$) là dịch kẽ.",
       "C": "Dịch kẽ chỉ chiếm $15\\%$ ($10{,}5\\text{ L}$), còn $20\\%$ ($14\\text{ L}$) là toàn bộ dịch ngoại bào.",
@@ -1316,31 +1316,31 @@
     }
   },
   {
-    "prompt": "Theo bảng phân bố dịch của mẫu nam trẻ khỏe mạnh $70\\text{ kg}$ trong giáo trình, tỷ lệ phần trăm theo trọng lượng cơ thể của tổng lượng nước, dịch nội bào và dịch ngoại bào lần lượt là:",
+    "prompt": "So sánh tác động lên các khoang dịch cơ thể khi một người bị mất nước thuần túy (vã nhiều mồ hôi không bù nước) so với khi mất máu cấp đẳng trương:",
     "options": [
       {
         "key": "A",
-        "text": "$60\\%$ – $40\\%$ – $20\\%$."
+        "text": "Mất nước thuần túy làm tăng áp suất thẩm thấu ngoại bào nên kéo nước từ nội bào ra, khiến cả hai khoang đều giảm thể tích."
       },
       {
         "key": "B",
-        "text": "$60\\%$ – $45\\%$ – $15\\%$."
+        "text": "Mất nước thuần túy chỉ làm giảm dịch nội bào mà hoàn toàn không ảnh hưởng đến thể tích huyết tương và dịch kẽ."
       },
       {
         "key": "C",
-        "text": "$70\\%$ – $50\\%$ – $20\\%$."
+        "text": "Mất máu cấp đẳng trương làm dịch ngoại bào nhược trương mạnh nên đẩy nước ồ ạt vào làm trương phồng tế bào."
       },
       {
         "key": "D",
-        "text": "$60\\%$ – $55\\%$ – $5\\%$."
+        "text": "Cả hai tình huống đều chỉ làm thay đổi thể tích dịch kẽ mà không bao giờ tác động lên áp suất thẩm thấu."
       }
     ],
     "correctKey": "A",
-    "explanation": "Ở mẫu nam trẻ khỏe mạnh $70\\text{ kg}$, tổng lượng nước chiếm $60\\%$ ($42\\text{ L}$), gồm dịch nội bào $40\\%$ ($28\\text{ L}$) và dịch ngoại bào $20\\%$ ($14\\text{ L}$, trong đó $15\\%$ dịch kẽ và $5\\%$ huyết tương).",
+    "explanation": "Mất nước thuần túy (như vã mồ hôi hoặc đái tháo nhạt) làm dịch ngoại bào ưu trương hơn, tạo chênh lệch thẩm thấu kéo nước từ nội bào ra ngoại bào nên cả hai khoang cùng thu hẹp thể tích. Ngược lại, mất máu đẳng trương chủ yếu làm giảm thể tích ngoại bào mà không gây dịch chuyển nước thẩm thấu từ nội bào.",
     "optionExplanations": {
-      "B": "Mốc $15\\%$ là của riêng dịch kẽ, chưa cộng thêm $5\\%$ huyết tương để ra đủ $20\\%$ dịch ngoại bào.",
-      "C": "Tổng lượng nước ở nam trưởng thành trong sách là $60\\%$ và nội bào là $40\\%$, không phải $70\\%$ và $50\\%$.",
-      "D": "Bẫy đề nhầm: mốc $5\\%$ thuộc về huyết tương chứ không phải toàn bộ dịch ngoại bào ($20\\%$)."
+      "B": "Nước mất ban đầu xuất phát từ dịch ngoại bào (mồ hôi, nước tiểu) nên chắc chắn làm giảm thể tích ngoại bào trước khi cân bằng với nội bào.",
+      "C": "Mất máu là mất dịch đẳng trương nên không làm giảm áp suất thẩm thấu ngoại bào và không gây trương phồng tế bào.",
+      "D": "Mất nước thuần túy làm tăng rõ áp suất thẩm thấu dịch ngoại bào và huy động nước từ nội bào ra chứ không chỉ giới hạn ở dịch kẽ."
     }
   },
   {
@@ -1364,7 +1364,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Mỗi $1\\text{ ATP}$ bơm $3\\text{ Na}^+$ ra ngoài và $2\\text{ K}^+$ vào trong (tạo chênh ròng $1$ ion dương ra ngoài). Với $5\\text{ ATP}$: $5 \\times 3 = 15\\text{ Na}^+$ ra ngoài, $5 \\times 2 = 10\\text{ K}^+$ vào trong và chênh ròng là $15 - 10 = 5$ ion dương ra ngoài.",
+    "explanation": "Mỗi $1\\text{ ATP}$ giúp bơm $\\text{Na}^+/\\text{K}^+\\text{-ATPase}$ đẩy $3\\text{ Na}^+$ ra ngoài và đưa $2\\text{ K}^+$ vào trong, tạo chênh lệch ròng $1$ điện tích dương đi ra. Với $5\\text{ ATP}$: có $5 \\times 3 = 15\\text{ Na}^+$ ra ngoài, $5 \\times 2 = 10\\text{ K}^+$ vào trong, chênh lệch ròng là $15 - 10 = 5$ ion dương ra ngoài.",
     "optionExplanations": {
       "B": "Đảo ngược hệ số vận chuyển của bơm: đúng ra là $3\\text{ Na}^+$ ra và $2\\text{ K}^+$ vào chứ không phải $2\\text{ Na}^+$ và $3\\text{ K}^+$.",
       "C": "Bơm $\\text{Na}^+/\\text{K}^+\\text{-ATPase}$ là bơm sinh điện không đối xứng ($3:2$), không bơm tỷ lệ $1:1$.",
@@ -1372,31 +1372,31 @@
     }
   },
   {
-    "prompt": "Trong ví dụ tr. 55 của giáo trình về điện thế nghỉ, phần đóng góp của khuếch tán $\\text{Na}^+$/$\\text{K}^+$, phần đóng góp trực tiếp của bơm $\\text{Na}^+/\\text{K}^+\\text{-ATPase}$ và tổng điện thế nghỉ lần lượt bằng:",
+    "prompt": "Vì sao trong \"thời kỳ trơ tuyệt đối\" (absolute refractory period) của điện thế hoạt động, một kích thích mới dù rất mạnh cũng không thể khởi phát thêm điện thế hoạt động thứ hai?",
     "options": [
       {
         "key": "A",
-        "text": "$-86\\text{ mV}$; $-4\\text{ mV}$; $-90\\text{ mV}$."
+        "text": "Vì cổng bất hoạt của các kênh $\\text{Na}^+$ phụ thuộc điện thế đang đóng và chỉ mở lại khi màng tái cực đủ mức."
       },
       {
         "key": "B",
-        "text": "$-70\\text{ mV}$; $-20\\text{ mV}$; $-90\\text{ mV}$."
+        "text": "Vì toàn bộ ion $\\text{Na}^+$ và $\\text{K}^+$ trong tế bào đã bị tiêu hủy hoàn toàn sau một xung thần kinh."
       },
       {
         "key": "C",
-        "text": "$-80\\text{ mV}$; $-10\\text{ mV}$; $-90\\text{ mV}$."
+        "text": "Vì bơm $\\text{Na}^+/\\text{K}^+$-ATPase khóa vĩnh viễn mọi kênh ion trong suốt thời gian sợi trục nghỉ ngơi."
       },
       {
         "key": "D",
-        "text": "$-86\\text{ mV}$; $+4\\text{ mV}$; $-82\\text{ mV}$."
+        "text": "Vì màng tế bào tạm thời mất lớp phospholipid kép nên không còn khả năng tích điện qua màng."
       }
     ],
     "correctKey": "A",
-    "explanation": "Theo ví dụ tr. 55 giáo trình, khuếch tán thụ động $\\text{Na}^+$ và $\\text{K}^+$ tạo khoảng $-86\\text{ mV}$, còn bơm $\\text{Na}^+/\\text{K}^+\\text{-ATPase}$ (đưa $3\\text{ Na}^+$ ra, $2\\text{ K}^+$ vào) góp trực tiếp thêm $-4\\text{ mV}$, tổng cộng tạo điện thế nghỉ $-90\\text{ mV}$.",
+    "explanation": "Ngay sau đỉnh khử cực, cổng bất hoạt (h-gate) của kênh $\\text{Na}^+$ phụ thuộc điện thế đóng lại và không thể mở bởi bất kỳ kích thích khử cực nào cho tới khi màng tái cực về gần điện thế nghỉ. Thời kỳ trơ tuyệt đối giúp xung thần kinh lan truyền một chiều và giới hạn tần số phát xung.",
     "optionExplanations": {
-      "B": "Bơm chỉ góp trực tiếp $-4\\text{ mV}$ chứ không tới $-20\\text{ mV}$, và khuếch tán tạo $-86\\text{ mV}$ chứ không phải $-70\\text{ mV}$.",
-      "C": "Các trị số $-80\\text{ mV}$ và $-10\\text{ mV}$ không đúng với ví dụ tr. 55 trong giáo trình.",
-      "D": "Bơm đưa ròng $1$ ion dương ra ngoài mỗi chu kỳ nên làm mặt trong âm thêm ($-4\\text{ mV}$) chứ không phải $+4\\text{ mV}$."
+      "B": "Chỉ một lượng rất nhỏ ion đi qua màng trong một điện thế hoạt động; nồng độ ion nội – ngoại bào hầu như không cạn kiệt.",
+      "C": "Bơm $\\text{Na}^+/\\text{K}^+$-ATPase không khóa các kênh ion phụ thuộc điện thế; trạng thái trơ do cổng bất hoạt nội tại của kênh $\\text{Na}^+$ quyết định.",
+      "D": "Cấu trúc lớp phospholipid kép của màng tế bào vẫn nguyên vẹn trong suốt quá trình phát và dẫn truyền xung động thần kinh."
     }
   }
 ]

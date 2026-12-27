@@ -1379,7 +1379,7 @@
     "correctKey": "B",
     "explanation": "Áp dụng định luật Fick với đơn vị SI: $\\dot{n} = P A \\Delta C = (2\\times 10^{-6}) \\times 10^{-3} \\times 1 = 2\\times 10^{-9}\\text{ mol/s}$.",
     "optionExplanations": {
-      "A": "Quên nhân với hệ số thấm $P$ hoặc đổi sai lũy thừa của $10^{-6}$.",
+      "A": "Sai lầm khi cộng trừ số mũ âm: $10^{-6} \\times 10^{-3} = 10^{-9}$, còn $2\\times 10^{-5}$ bị lệch tới $10^4$ lần.",
       "C": "Sai lầm đổi đơn vị $10\\text{ cm}^2$ nhầm thành $10\\text{ m}^2$ (lệch $10^4$ lần).",
       "D": "Lệch $100$ lần do nhầm khi nhân lũy thừa của diện tích $A$ và hệ số thấm $P$."
     },
@@ -1511,7 +1511,7 @@
     "correctKey": "D",
     "explanation": "Cung lượng tim $CO = SV \\times HR = 70\\text{ mL} \\times 70\\text{/phút} = 4\\,900\\text{ mL/phút} = 4{,}9\\text{ L/phút}$.",
     "optionExplanations": {
-      "A": "Kết quả $1{,}0$ là phép chia nhầm $SV / HR$.",
+      "A": "Kết quả $1{,}0\\text{ L/phút}$ là phép chia nhầm $SV / HR$ thay vì nhân $SV \\times HR$ và đổi $\\text{mL}$ sang $\\text{L}$.",
       "B": "Kết quả $140$ là phép cộng $SV + HR$ thay vì phép nhân.",
       "C": "Sai đơn vị khi đổi từ mililit sang lít ($4\\,900\\text{ mL} = 4{,}9\\text{ L}$, không phải $49\\text{ L}$)."
     },
@@ -2601,7 +2601,7 @@
     "explanation": "Phải đổi $\\Delta S = -30\\text{ J/(mol}\\cdot\\text{K)} = -0{,}030\\text{ kJ/(mol}\\cdot\\text{K)}$ cho khớp đơn vị với $\\Delta H$. Khi đó $\\Delta G = -12 - 298\\times (-0{,}030) = -12 + 8{,}94 = -3{,}06\\text{ kJ/mol} < 0$.",
     "optionExplanations": {
       "A": "Lỗi cực kỳ phổ biến: quên đổi $\\Delta S$ từ Jun sang kilojun khi trừ cho $\\Delta H$ đang tính bằng kJ.",
-      "C": "Ngược dấu kết quả phép tính $\\Delta G$.",
+      "C": "Dấu $+3{,}06\\text{ kJ/mol}$ bị ngược dấu hoàn toàn so với phép tính đúng $\\Delta G = \\Delta H - T\\Delta S$.",
       "D": "Sai dấu khi nhân $-T\\Delta S$ với $\\Delta S$ âm (trừ cho số âm phải thành cộng)."
     },
     "active": true
@@ -2965,7 +2965,7 @@
     "optionExplanations": {
       "B": "Áp suất khí quyển trong tủ lạnh vẫn xấp xỉ $1\\text{ atm}$.",
       "C": "Làm lạnh làm chậm tốc độ phản ứng chứ không triệt tiêu hoàn toàn đến mức $k = 0$ (thuốc vẫn có hạn dùng xác định).",
-      "D": "Hằng số khí $R$ là hằng số vật lý cố định."
+      "D": "Hằng số khí lý tưởng $R = 8{,}314\\text{ J/(mol·K)}$ là hằng số vật lý cố định, không phụ thuộc nhiệt độ."
     },
     "active": true
   },
@@ -3326,7 +3326,7 @@
     "correctKey": "C",
     "explanation": "Vì công thức tính hệ số phản xạ $R = \\left(\\frac{Z_2 - Z_1}{Z_2 + Z_1}\\right)^2$ chứa bình phương hiệu trở kháng $(Z_2 - Z_1)^2$, nên giá trị $R$ hoàn toàn đối xứng khi đổi chiều truyền giữa hai môi trường.",
     "optionExplanations": {
-      "A": "Phản xạ chỉ bằng $0$ khi $Z_1 = Z_2$.",
+      "A": "Hệ số phản xạ chỉ bằng $0$ khi hai môi trường đồng nhất âm trở ($Z_1 = Z_2$), không thể bằng $0$ khi $Z_1 \\neq Z_2$.",
       "B": "Tỷ lệ năng lượng phản xạ tại mặt phân cách là như nhau theo cả hai chiều truyền.",
       "D": "Đổi chỗ $Z_1$ và $Z_2$ chỉ làm đổi dấu bên trong ngoặc đơn trước khi bình phương nên bình phương không đổi."
     },
@@ -3493,7 +3493,7 @@
     "optionExplanations": {
       "B": "Màu xanh/đỏ trên màn hình Doppler màu là quy ước hiển thị chiều dòng chảy lại gần hay ra xa đầu dò, không phải màu thật của mạch máu.",
       "C": "Vận tốc âm trong máu ($\\sim 1\\,570\\text{ m/s}$) do tính chất môi trường quyết định, còn dịch tần Doppler tỷ lệ với vận tốc dòng máu $v$.",
-      "D": "Máu không tạo từ trường bẻ cong sóng cơ học."
+      "D": "Dòng máu không tạo từ trường bẻ cong sóng cơ học siêu âm; hiệu ứng Doppler xuất phát từ chuyển động tương đối."
     },
     "active": true
   },
@@ -3557,7 +3557,7 @@
     "correctKey": "A",
     "explanation": "Doppler chỉ đo được thành phần vận tốc dọc theo trục chùm tia ($v\\cos\\theta$). Khi $\\theta = 90^\\circ$, $\\cos 90^\\circ = 0$ nên $\\Delta f = 0$ (vì vậy khi làm siêu âm Doppler luôn phải đặt đầu dò nghiêng góc $< 60^\\circ$).",
     "optionExplanations": {
-      "B": "Góc đặt đầu dò không làm đầu dò phát sáng.",
+      "B": "Góc đặt đầu dò siêu âm chỉ quyết định thành phần dịch tần Doppler, không thể làm đầu dò tự phát sáng.",
       "C": "Đặt vuông góc $90^\\circ$ lại là góc tệ nhất làm mất hoàn toàn tín hiệu dịch tần Doppler (trái ngược với siêu âm B-mode muốn vuông góc để thấy rõ thành mạch).",
       "D": "Dịch tần đạt cực đại khi chùm tia song song dòng chảy ($\\theta = 0^\\circ$), không phải $90^\\circ$."
     },
@@ -3822,7 +3822,7 @@
     "explanation": "Sóng siêu âm công suất lớn tạo các bọt khí li ti ở pha giãn và làm chúng nổ sập dữ dội ở pha nén (cavitation), giải phóng năng lượng cơ học cục bộ rất mạnh để chiết xuất, đồng hóa và làm sạch.",
     "optionExplanations": {
       "A": "Hiệu ứng Doppler dùng đo vận tốc dòng chảy, không phải cơ chế đồng hóa hay chiết xuất dược liệu.",
-      "B": "Siêu âm không liên quan đến tia X.",
+      "B": "Siêu âm là sóng cơ học đàn hồi truyền trong vật chất, hoàn toàn không liên quan đến bức xạ ion hóa tia X.",
       "C": "Siêu âm làm ấm dung môi lên theo thời gian chứ không làm đóng băng."
     },
     "active": true
@@ -3987,7 +3987,7 @@
     "explanation": "Trong vật dẫn, các electron tự do dịch chuyển ra bề mặt tạo điện trường phụ triệt tiêu hoàn toàn điện trường ngoài ($E_{\\text{trong}} = 0$). Trong điện môi không có điện tích tự do mà chỉ bị phân cực nhẹ nên điện trường bên trong vẫn tồn tại (giảm $\\varepsilon_r$ lần nếu cô lập).",
     "optionExplanations": {
       "A": "Điện môi là chất cách điện nên không dẫn dòng điện tự do như kim loại.",
-      "B": "Vai trò vật dẫn và điện môi đã bị đảo ngược.",
+      "B": "Vai trò của vật dẫn (kim loại) và chất điện môi (nhựa) trong điện trường tĩnh đã bị đảo ngược hoàn toàn.",
       "D": "Điện môi không có hạt tải điện tự do di chuyển suốt khối để triệt tiêu hoàn toàn điện trường bên trong."
     },
     "active": true
@@ -4582,7 +4582,7 @@
     "optionExplanations": {
       "A": "Ký hiệu chữ C (Cardio) là tim, E (Encephalo) là não, M (Myo) là cơ.",
       "B": "Đây là các phép ghi biến thiên điện thế sinh học bề mặt theo thời gian, không phải đo điện trở tĩnh của da.",
-      "D": "Thứ tự tim và não bị tráo ngược."
+      "D": "Thứ tự cơ quan của **ECG** (điện tâm đồ — tim) và **EEG** (điện não đồ — não) đã bị tráo ngược cho nhau."
     },
     "active": true
   },
@@ -4713,7 +4713,7 @@
     "explanation": "Chỉ những hạt nhân có số proton hoặc số neutron lẻ mới có spin hạt nhân $I \\neq 0$ và có mômen từ để tương tác với từ trường ngoài; hạt nhân chẵn–chẵn như $^{12}\\text{C}, ^{16}\\text{O}$ có $I = 0$ nên không cho tín hiệu NMR.",
     "optionExplanations": {
       "B": "Hạt nhân dùng trong NMR và MRI (như $^1\\text{H}$ của nước trong cơ thể) là các đồng vị bền hoàn toàn không phóng xạ.",
-      "C": "Hạt nhân có $I = 0$ không có tín hiệu NMR.",
+      "C": "Các hạt nhân có spin hạt nhân bằng không ($I = 0$, như $^{12}\\text{C}$, $^{16}\\text{O}$) không có mômen từ nên không cho tín hiệu NMR.",
       "D": "Các hạt nhân có $Z$ chẵn và $N$ chẵn đều có spin $I = 0$ nên hoàn toàn câm trong phổ NMR."
     },
     "active": true
@@ -4943,9 +4943,9 @@
     "correctKey": "D",
     "explanation": "Từ trường $1{,}5$–$3\\text{ T}$ hút các vật sắt từ với lực rất lớn (nguy cơ di lệch mảnh kim loại gây tổn thương mô) và sóng RF biến thiên cảm ứng dòng điện làm nóng hoặc rối loạn hoạt động máy tạo nhịp.",
     "optionExplanations": {
-      "A": "Máy MRI không sử dụng sóng siêu âm.",
+      "A": "Máy MRI không sử dụng sóng cơ học siêu âm mà dựa trên cộng hưởng từ hạt nhân proton hydro.",
       "B": "Từ trường không làm kim loại hòa tan hóa học vào máu.",
-      "C": "Máy MRI không phát ra tia X."
+      "C": "Máy MRI dùng từ trường mạnh và sóng vô tuyến không ion hóa, hoàn toàn không phát ra tia X như máy chụp CT."
     },
     "active": true
   },
@@ -6594,7 +6594,7 @@
     "explanation": "Khi chiếu tia X sơ cấp kích thích bật electron lớp trong, electron lớp ngoài nhảy vào lấp chỗ trống phát ra tia X đặc trưng cho từng nguyên tố (XRF), giúp định tính và định lượng nguyên tố nhanh không phá hủy mẫu.",
     "optionExplanations": {
       "A": "Đo độ nhớt phải dùng nhớt kế mao quản hoặc nhớt kế quay.",
-      "B": "Đo góc quay cực dùng phân cực kế quang học.",
+      "B": "Đo góc quay cực riêng của dung dịch quang hoạt sử dụng phân cực kế quang học, không dùng huỳnh quang tia X.",
       "D": "Chụp dòng máu chảy dùng siêu âm Doppler hoặc MRI mạch máu."
     },
     "active": true
@@ -7221,7 +7221,7 @@
     "explanation": "Độ thanh thải $CL = kV_d = 0{,}10\\,\\text{h}^{-1} \\times 40\\text{ L} = 4{,}0\\text{ L/h}$, tức mỗi giờ cơ thể làm sạch thuốc khỏi $4$ lít huyết tương.",
     "optionExplanations": {
       "B": "400 L/h là do nhân nhầm với 100 khi đổi đơn vị.",
-      "C": "40 L/h là giá trị của $V_d$, không phải độ thanh thải.",
+      "C": "$0{,}25\\text{ L/h}$ là kết quả lấy nghịch đảo $1/(k \\cdot V_d) = 1/4{,}0$, sai vì $CL$ là tích chứ không phải nghịch đảo của $k$ và $V_d$.",
       "D": "0,25 L/h là kết quả phép chia $V_d$ cho $1/k$ sai thứ tự, thực tế phải là phép nhân."
     },
     "active": true
@@ -7338,7 +7338,7 @@
       },
       {
         "key": "B",
-        "text": "$\\Delta G = +25\\text{ kJ/mol}$, không tự phát."
+        "text": "$\\Delta G = -14\\,990\\text{ kJ/mol}$, tự phát."
       },
       {
         "key": "C",
@@ -7352,7 +7352,7 @@
     "correctKey": "A",
     "explanation": "$\\Delta G = \\Delta H - T\\Delta S = 10 - 300 \\times 0{,}050 = 10 - 15 = -5\\text{ kJ/mol}$. $\\Delta G < 0$ nên quá trình tự phát, nhờ yếu tố entropy bù đắp phần enthalpy dương.",
     "optionExplanations": {
-      "B": "+25 kJ/mol là do cộng $\\Delta H$ với $T\\Delta S$ thay vì trừ.",
+      "B": "$-14\\,990\\text{ kJ/mol}$ là do quên đổi $50\\text{ J/(mol·K)}$ thành $0{,}050\\text{ kJ/(mol·K)}$ nên lấy nhầm $10 - 300 \\times 50$.",
       "C": "Dấu $+5$ xuất hiện khi trừ ngược thứ tự $T\\Delta S - \\Delta H$.",
       "D": "−14,9 kJ/mol là do quên đổi $50\\text{ J}$ thành $0{,}050\\text{ kJ}$ khi tính."
     },
@@ -7419,8 +7419,8 @@
     "explanation": "Áp dụng công thức nhiệt lượng thu vào $Q = mc\\Delta T = 100 \\times 4{,}18 \\times (30 - 20) = 4\\,180\\text{ J}$, tương đương khoảng $4{,}18\\text{ kJ}$ (nhiệt lượng tỉ lệ thuận với khối lượng và độ tăng nhiệt độ).",
     "optionExplanations": {
       "A": "12 540 J ứng với độ tăng nhiệt độ $30\\text{ K}$ chứ không phải $10\\text{ K}$.",
-      "B": "41 800 J là do nhân dư một thừa số 10.",
-      "C": "418 J là do chia nhầm $\\Delta T$ cho 10."
+      "B": "$41\\,800\\text{ J}$ bị nhân dư một thừa số $10$ khi đổi khối lượng $100\\text{ g}$ hoặc tính $\\Delta T = 10\\text{ K}$.",
+      "C": "$418\\text{ J}$ là do tính nhầm độ tăng nhiệt độ $\\Delta T$ bằng $1\\text{ K}$ thay vì $30 - 20 = 10\\text{ K}$."
     },
     "active": true
   },
@@ -7649,7 +7649,7 @@
     "correctKey": "C",
     "explanation": "$f$ tỉ lệ thuận với $B_0$ nên $B_0$ tăng gấp đôi thì $f$ tăng gấp đôi (từ khoảng $64\\text{ MHz}$ lên khoảng $128\\text{ MHz}$).",
     "optionExplanations": {
-      "A": "Tăng gấp bốn là do nhầm với quan hệ bậc hai.",
+      "A": "Tần số cộng hưởng Larmor $f = \\gamma B_0$ phụ thuộc tuyến tính bậc nhất vào $B_0$, không phải bậc hai.",
       "B": "Hệ số $\\gamma$ không đổi nên $f$ phải đổi theo $B_0$.",
       "D": "Giảm một nửa sẽ trái với quan hệ tỉ lệ thuận giữa $f$ và $B_0$."
     },
@@ -7683,8 +7683,8 @@
     "explanation": "$Q = CV = 1\\times10^{-6}\\text{ F} \\times 0{,}070\\text{ V} = 7{,}0\\times10^{-8}\\text{ C} = 70\\text{ nC}$ trên mỗi $\\text{cm}^2$.",
     "optionExplanations": {
       "A": "0,7 nC là do chia $V$ cho 100 khi đổi đơn vị mV.",
-      "B": "70 μC là do nhân sai thừa số $10^3$.",
-      "D": "7 pC bé hơn kết quả đúng $10^4$ lần."
+      "B": "$70\\,\\mu\\text{C}$ là do quên đổi $70\\text{ mV}$ sang $\\text{V}$, làm kết quả bị phóng đại gấp $10^3$ lần.",
+      "D": "$7\\text{ pC}$ nhỏ hơn giá trị thực tế tới $10^4$ lần ($70\\text{ nC} = 70\\,000\\text{ pC}$) do nhầm lũy thừa khi đổi $\\mu\\text{F}$ và $\\text{mV}$."
     },
     "active": true
   },
@@ -7848,7 +7848,7 @@
     "explanation": "$\\alpha = [\\alpha]\\,l\\,c = 66{,}5 \\times 2 \\times 0{,}10 = +13{,}3^\\circ$. Dấu dương cho biết chất làm quay mặt phẳng phân cực sang phải.",
     "optionExplanations": {
       "B": "1,33° là do nhầm nồng độ $0{,}01\\text{ g/mL}$.",
-      "C": "133° là do nhầm nồng độ $1{,}0\\text{ g/mL}$.",
+      "C": "$+133^\\circ$ là kết quả tính nhầm nồng độ $c = 1{,}0\\text{ g/mL}$ thay vì $0{,}10\\text{ g/mL}$ trong đề bài.",
       "D": "Dấu âm ứng với chất quay trái, trong khi saccarose có $[\\alpha]$ dương."
     },
     "active": true
@@ -7946,9 +7946,9 @@
     "correctKey": "C",
     "explanation": "Khoảng thời gian $24\\text{ h}$ bằng đúng $24/6 = 4$ chu kỳ bán rã vật lý liên tiếp. Theo quy luật hàm mũ $A = A_0(1/2)^{t/T}$, hoạt độ còn lại bằng $(1/2)^4 = 1/16 \\approx 6{,}25\\%$.",
     "optionExplanations": {
-      "A": "1/8 là sau 3 chu kỳ bán rã, tức 18 giờ.",
-      "B": "1/4 là sau 2 chu kỳ bán rã, tức 12 giờ.",
-      "D": "1/2 chỉ là sau đúng 1 chu kỳ bán rã (6 giờ)."
+      "A": "$1/8$ ($12{,}5\\%$) là hoạt độ còn lại sau $3$ chu kỳ bán rã ($18\\text{ h}$), chưa đủ $24\\text{ h}$.",
+      "B": "$1/4$ ($25\\%$) là hoạt độ còn lại sau $2$ chu kỳ bán rã ($12\\text{ h}$), chưa đủ thời gian $24\\text{ h}$.",
+      "D": "$1/2$ ($50\\%$) chỉ là hoạt độ còn lại sau đúng $1$ chu kỳ bán rã ($6\\text{ h}$), không phải $24\\text{ h}$."
     },
     "active": true
   },
@@ -8014,7 +8014,7 @@
     "optionExplanations": {
       "A": "20 Sv là do quên nhân với liều $0{,}10\\text{ Gy}$.",
       "C": "0,10 Sv chỉ đúng với $w_R = 1$ (tia γ hoặc X).",
-      "D": "0,005 Sv là do chia $D$ cho $w_R$."
+      "D": "$0{,}005\\text{ Sv}$ là kết quả chia nhầm liều hấp thụ $D$ cho trọng số $w_R$ ($0{,}10 / 20$) thay vì nhân."
     },
     "active": true
   },
@@ -8078,7 +8078,7 @@
     "correctKey": "D",
     "explanation": "Khối lượng nghỉ electron và positron tương đương $511\\text{ keV}$ mỗi hạt. Hủy cặp tạo 2 photon gamma $511\\text{ keV}$ ngược chiều để bảo toàn động lượng, và máy PET xác định đường thẳng chứa nguồn.",
     "optionExplanations": {
-      "A": "Hủy cặp electron–positron không tạo neutron.",
+      "A": "Phản ứng hủy cặp electron–positron chuyển toàn bộ khối lượng thành hai photon gamma, không sinh hạt neutron.",
       "B": "Một photon duy nhất không bảo toàn động lượng của hệ gần như đứng yên.",
       "C": "Phản ứng hủy cặp chỉ tạo photon, không tạo hạt α."
     },
@@ -8229,7 +8229,7 @@
       },
       {
         "key": "B",
-        "text": "$3\\,750\\text{ Pa}$."
+        "text": "$750\\text{ Pa}$."
       },
       {
         "key": "C",
@@ -8243,7 +8243,7 @@
     "correctKey": "A",
     "explanation": "Theo phương trình liên tục, $v_2 = v_1(A_1/A_2) = 0{,}5 \\times 4 = 2{,}0\\text{ m/s}$. Áp dụng Bernoulli: $p_1 - p_2 = \\tfrac{1}{2}\\rho(v_2^2 - v_1^2) = 500 \\times (4{,}0 - 0{,}25) = 500 \\times 3{,}75 = 1\\,875\\text{ Pa}$.",
     "optionExplanations": {
-      "B": "$3\\,750\\text{ Pa}$ bị gấp đôi kết quả đúng do quên thừa số $\\tfrac{1}{2}$ trong biểu thức động năng Bernoulli.",
+      "B": "$750\\text{ Pa}$ là kết quả tính nhầm $\\tfrac{1}{2}\\rho(v_2 - v_1) = 500 \\times 1{,}5$ khi quên bình phương $v_2^2 - v_1^2$.",
       "C": "$1\\,000\\text{ Pa}$ là phép tính nhầm lấy hiệu vận tốc thẳng mà không bình phương $v_2^2 - v_1^2$.",
       "D": "$125\\text{ Pa}$ chỉ là động năng đơn vị thể tích tại đoạn rộng ($\\tfrac{1}{2}\\rho v_1^2$), chưa trừ khỏi đoạn hẹp."
     },
@@ -8551,7 +8551,7 @@
     "sourceNumber": 260,
     "chapterId": "van-chuyen",
     "chapterName": "Chương 2: Vận chuyển vật chất và dược động học",
-    "prompt": "Hệ số thẩm thấu Einstein–Stokes đối với phân tử hình cầu là $D = \\frac{k_B T}{6\\pi\\eta r}$. Nếu giữ nhiệt độ không đổi và đưa một dược chất vào dung môi có độ nhớt $\\eta$ cao gấp đôi, hệ số khuếch tán $D$ sẽ:",
+    "prompt": "Hệ số khuếch tán Einstein–Stokes đối với phân tử hình cầu là $D = \\frac{k_B T}{6\\pi\\eta r}$. Nếu giữ nhiệt độ không đổi và đưa một dược chất vào dung môi có độ nhớt $\\eta$ cao gấp đôi, hệ số khuếch tán $D$ sẽ:",
     "options": [
       {
         "key": "A",
@@ -8559,7 +8559,7 @@
       },
       {
         "key": "B",
-        "text": "Giảm còn một nửa."
+        "text": "Tăng gấp đôi."
       },
       {
         "key": "C",
@@ -8567,15 +8567,15 @@
       },
       {
         "key": "D",
-        "text": "Tăng gấp đôi."
+        "text": "Giảm còn một nửa."
       }
     ],
-    "correctKey": "B",
+    "correctKey": "D",
     "explanation": "Trong phương trình Stokes–Einstein, $D$ tỉ lệ nghịch bậc nhất với độ nhớt môi trường $\\eta$. Khi $\\eta$ tăng gấp đôi (mà $T$ và $r$ giữ nguyên), tốc độ khuếch tán nhiệt giảm còn $D/2$.",
     "optionExplanations": {
       "A": "Hệ số khuếch tán phụ thuộc trực tiếp vào độ nhớt của dung môi chứ không phải hằng số.",
-      "C": "Hệ số $D$ phụ thuộc $1/\\eta$ bậc một chứ không phải $1/\\eta^2$.",
-      "D": "Môi trường đặc nhớt hơn cản trở chuyển động Brown của phân tử nên không thể làm $D$ tăng."
+      "B": "Môi trường đặc nhớt hơn cản trở chuyển động Brown của phân tử nên không thể làm $D$ tăng.",
+      "C": "Hệ số $D$ phụ thuộc $1/\\eta$ bậc một chứ không phải $1/\\eta^2$."
     },
     "active": true
   },
@@ -9135,7 +9135,7 @@
     "explanation": "Hiệu mức âm $\\Delta L = 80 - 50 = 30\\text{ dB}$. Vì $\\Delta L = 10\\log_{10}(I_2/I_1) = 30 \\Rightarrow \\log_{10}(I_2/I_1) = 3 \\Rightarrow I_2/I_1 = 10^3 = 1\\,000$ lần.",
     "optionExplanations": {
       "B": "$100$ lần chỉ ứng với mức chênh $\\Delta L = 20\\text{ dB}$, không phải $30\\text{ dB}$.",
-      "C": "$1{,}6$ lần là phép chia sai $80/50$.",
+      "C": "$1{,}6$ lần là phép chia tuyến tính sai $80/50$, bỏ qua bản chất thang logarit của đơn vị decibel.",
       "D": "$30$ lần nhầm lấy hiệu dB trực tiếp làm tỉ số cường độ, bỏ qua tính chất logarit."
     },
     "active": true
@@ -9640,11 +9640,11 @@
     "sourceNumber": 293,
     "chapterId": "dien-tu",
     "chapterName": "Chương 5: Điện và từ trong y - dược học",
-    "prompt": "Trên biểu đồ điện sinh học, khi đặt hai điện cực lên một sợi thần kinh bị kích thích đúng giữa thân sợi, hai pha ngược dấu của điện thế hoạt động hai pha xuất hiện vì:",
+    "prompt": "Trên biểu đồ điện sinh học, khi đặt hai điện cực lên một sợi thần kinh bị kích thích tại một đầu sợi (phía ngoài hai điện cực), hai pha ngược dấu của điện thế hoạt động hai pha xuất hiện vì:",
     "options": [
       {
         "key": "A",
-        "text": "Dòng ion chạy ngược lại từ điện cực trở vào pin máy đo."
+        "text": "Sóng khử cực lần lượt đi qua dưới điện cực thứ nhất rồi đi qua dưới điện cực thứ hai nối vào hai đầu vào vi sai của máy đo."
       },
       {
         "key": "B",
@@ -9656,15 +9656,15 @@
       },
       {
         "key": "D",
-        "text": "Sóng khử cực lần lượt đi qua dưới điện cực thứ nhất rồi đi qua dưới điện cực thứ hai nối vào hai đầu vào vi sai của máy đo."
+        "text": "Dòng ion chạy ngược lại từ điện cực trở vào pin máy đo."
       }
     ],
-    "correctKey": "D",
+    "correctKey": "A",
     "explanation": "Khi vùng khử cực (mặt ngoài âm) qua điện cực 1 tạo độ lệch theo một chiều; khi vùng đó phục hồi và tới điện cực 2 thì cực tính giữa hai điện cực đảo ngược tạo đỉnh ngược chiều — đó là điện thế hoạt động hai pha.",
     "optionExplanations": {
-      "A": "Máy ghi điện sinh học có trở kháng vào cực lớn để không bơm dòng trở lại mô.",
       "B": "Nhiễu $50\\text{ Hz}$ là sóng hình sin đều đặn từ lưới điện, khác với đáp ứng kích thích hai pha.",
-      "C": "Sợi thần kinh hoàn toàn nguyên vẹn; chỉ khi hỏng một đầu mới thu được điện thế một pha."
+      "C": "Sợi thần kinh hoàn toàn nguyên vẹn; chỉ khi hỏng một đầu mới thu được điện thế một pha.",
+      "D": "Máy ghi điện sinh học có trở kháng vào cực lớn để không bơm dòng trở lại mô."
     },
     "active": true
   },
@@ -9726,11 +9726,11 @@
       }
     ],
     "correctKey": "D",
-    "explanation": "Ngoài sự dịch chuyển vật lý có lớp vỏ hydrat cản trở, ion $\\text{H}^+$ ($\text{H}_3\\text{O}^+$) dẫn điện bằng cách chuyền liên kết hydro liên tiếp qua các phân tử nước (cơ chế Grotthuss), khiến độ dẫn mol cực hạn của $\\text{H}^+$ lớn vượt trội.",
+    "explanation": "Ngoài sự dịch chuyển vật lý có lớp vỏ hydrat cản trở, ion $\\text{H}^+$ ($\\text{H}_3\\text{O}^+$) dẫn điện bằng cách chuyền liên kết hydro liên tiếp qua các phân tử nước (cơ chế Grotthuss), khiến độ dẫn mol cực hạn của $\\text{H}^+$ lớn vượt trội.",
     "optionExplanations": {
       "A": "Khối lượng của $\\text{Na}^+$ ($23$) lớn gấp $23$ lần $\\text{H}^+$ ($1$), không nhỏ hơn.",
       "B": "Dung dịch axit dẫn điện bằng ion chứ không giải phóng electron tự do như kim loại.",
-      "C": "$\text{NaCl}$ là chất điện ly mạnh hoàn toàn trong nước, không phải không điện ly."
+      "C": "$\\text{NaCl}$ là chất điện ly mạnh hoàn toàn trong nước, không phải không điện ly."
     },
     "active": true
   },
@@ -9894,7 +9894,7 @@
     "explanation": "$E = \\frac{6{,}626\\times 10^{-34} \\times 3\\times 10^8}{5\\times 10^{-7}} = 3{,}98 \\times 10^{-19}\\text{ J}$. Chia cho $1{,}6\\times 10^{-19}\\text{ J/eV}$ thu được khoảng $2{,}48\\text{ eV}$, đúng vùng năng lượng nhìn thấy.",
     "optionExplanations": {
       "A": "$10^{-12}\\text{ J}$ tương ứng photon tia gamma năng lượng rất cao ($\\sim 6\\text{ MeV}$).",
-      "B": "$10^{-25}\\text{ J}$ là do đổi nhầm $\\text{nm}$ sang $\\text{mm}$ (sai $6$ bậc độ lớn).",
+      "B": "$10^{-25}\\text{ J}$ là do đổi nhầm $500\\text{ nm}$ thành $500\\text{ mm} = 0{,}5\\text{ m}$, làm kết quả sai lệch $6$ bậc độ lớn.",
       "C": "$250\\text{ eV}$ tương ứng bức xạ tử ngoại cực xa/tia X mềm ($\\lambda \\approx 5\\text{ nm}$)."
     },
     "active": true
@@ -10089,7 +10089,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Áp dụng trung bình điều hòa: $\\frac{1}{T_{eff}} = \\frac{1}{8} + \\frac{1}{24} = \\frac{3 + 1}{24} = \\frac{4}{24} = \\frac{1}{6} \\Rightarrow T_{eff} = 6$ ngày (ngắn hơn cả $T_{vl}$ lẫn $T_{sh}$).",
+    "explanation": "Cộng hằng số tốc độ phân rã và thải trừ (cộng nghịch đảo chu kỳ): $\\frac{1}{T_{eff}} = \\frac{1}{8} + \\frac{1}{24} = \\frac{3 + 1}{24} = \\frac{4}{24} = \\frac{1}{6} \\Rightarrow T_{eff} = 6$ ngày (ngắn hơn cả $T_{vl}$ lẫn $T_{sh}$).",
     "optionExplanations": {
       "B": "$32$ ngày là phép cộng trực tiếp, mâu thuẫn vì hai cơ chế cùng làm giảm nhanh hoạt độ.",
       "C": "$12$ ngày là phép tính nhầm chia đôi $24$, bỏ qua tốc độ phân rã nhanh của $8$ ngày.",
@@ -10209,7 +10209,7 @@
       },
       {
         "key": "B",
-        "text": "$1\\,480\\text{ MBq}$ (gấp $4$ lần)."
+        "text": "$740\\text{ MBq}$ ($20\\text{ mCi}$, gấp đôi liều dùng)."
       },
       {
         "key": "C",
@@ -10391,6 +10391,3471 @@
       "B": "$20\\text{ ngày}$ ứng với $2$ chu kỳ bán rã, khi đó hoạt độ vẫn còn $200\\text{ Bq}$.",
       "C": "$40\\text{ ngày}$ ứng với $4$ chu kỳ bán rã, hoạt độ giảm xuống chỉ còn $50\\text{ Bq}$.",
       "D": "$80\\text{ ngày}$ là kết quả nhầm tỉ lệ tuyến tính sai ($800/100 \\times 10$)."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-316",
+    "sourceNumber": 316,
+    "chapterId": "chat-luu",
+    "chapterName": "Chương 1: Cơ học chất lưu trong ngành dược",
+    "prompt": "Trong dòng chảy tầng ổn định của chất lỏng nhớt qua ống trụ tròn bán kính $R$, chiều dài $l$, biểu thức nào cho đúng phân bố vận tốc $v(r)$ tại khoảng cách $r$ tính từ trục ống?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$v(r) = \\frac{\\Delta p}{2\\eta l}(R - r)$."
+      },
+      {
+        "key": "B",
+        "text": "$v(r) = \\frac{\\Delta p}{4\\eta l}(R^2 - r^2)$."
+      },
+      {
+        "key": "C",
+        "text": "$v(r) = \\frac{\\Delta p \\cdot R^2}{2\\eta l}(R^2 - r^2)$."
+      },
+      {
+        "key": "D",
+        "text": "$v(r) = \\frac{\\Delta p}{8\\eta l}(R^2 + r^2)$."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Tích phân phương trình cân bằng lực nhớt $\\frac{dv}{dr} = -\\frac{\\Delta p}{2\\eta l}r$ với điều kiện biên $v(R) = 0$ cho phân bố parabol $v(r) = \\frac{\\Delta p}{4\\eta l}(R^2 - r^2)$, có thứ nguyên đúng là $\\text{m/s}$.",
+    "optionExplanations": {
+      "A": "Biểu thức bậc nhất theo $(R - r)$ mô tả dòng chảy tuyến tính giữa hai bản phẳng hẹp, không phải biên dạng parabol trong ống trụ tròn.",
+      "C": "Thừa số $R^2$ ở tử số làm thứ nguyên biểu thức trở thành $\\text{m}^3/\\text{s}$ (lưu lượng) thay vì vận tốc $\\text{m/s}$, đồng thời mẫu số thiếu hệ số $2$ từ tích phân.",
+      "D": "Dấu cộng $(R^2 + r^2)$ làm vận tốc sát thành ống ($r = R$) khác $0$ và lớn hơn tại tâm, trái với điều kiện không trượt trên thành ống."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-317",
+    "sourceNumber": 317,
+    "chapterId": "chat-luu",
+    "chapterName": "Chương 1: Cơ học chất lưu trong ngành dược",
+    "prompt": "Trong ống trụ tròn có dòng chảy tầng Poiseuille, tỉ số giữa vận tốc cực đại tại trục ống ($v_{\\max}$) và vận tốc trung bình trên toàn tiết diện ($\\bar{v}$) bằng bao nhiêu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$v_{\\max} / \\bar{v} = 4$."
+      },
+      {
+        "key": "B",
+        "text": "$v_{\\max} / \\bar{v} = 2$."
+      },
+      {
+        "key": "C",
+        "text": "$v_{\\max} / \\bar{v} = 1/2$."
+      },
+      {
+        "key": "D",
+        "text": "$v_{\\max} / \\bar{v} = 1$."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Từ phân bố parabol $v(r) = \\frac{\\Delta p}{4\\eta l}(R^2 - r^2)$, vận tốc tại trục là $v_{\\max} = \\frac{\\Delta p R^2}{4\\eta l}$, còn vận tốc trung bình từ lưu lượng $Q/(\\pi R^2)$ là $\\bar{v} = \\frac{\\Delta p R^2}{8\\eta l}$, suy ra $v_{\\max} = 2\\bar{v}$.",
+    "optionExplanations": {
+      "A": "Hệ số $4$ xuất hiện ở mẫu số của $v_{\\max}$ chứ không phải tỉ số giữa vận tốc cực đại tại trục và vận tốc trung bình.",
+      "C": "Vận tốc tại trục ống luôn là giá trị lớn nhất trên tiết diện, nên tỉ số $v_{\\max}/\\bar{v}$ không thể nhỏ hơn $1$.",
+      "D": "Tỉ số bằng $1$ chỉ đúng khi dòng chảy có biên dạng vận tốc phẳng đồng đều trên toàn tiết diện (chất lỏng lý tưởng không nhớt)."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-318",
+    "sourceNumber": 318,
+    "chapterId": "chat-luu",
+    "chapterName": "Chương 1: Cơ học chất lưu trong ngành dược",
+    "prompt": "Hai đoạn mạch máu giống hệt nhau có sức cản thủy lực mỗi đoạn là $R_0$ được mắc **song song** với nhau. Sức cản tương đương $R_{\\text{td}}$ của hệ hai mạch song song này bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$2 R_0$."
+      },
+      {
+        "key": "B",
+        "text": "$R_0 / 2$."
+      },
+      {
+        "key": "C",
+        "text": "$R_0 / 4$."
+      },
+      {
+        "key": "D",
+        "text": "$R_0$."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Tương tự điện trở mắc song song, tổng nghịch đảo sức cản bằng $\\frac{1}{R_{\\text{td}}} = \\frac{1}{R_0} + \\frac{1}{R_0} = \\frac{2}{R_0}$, nên $R_{\\text{td}} = R_0/2$. Đây là lý do giường mao mạch gồm hàng triệu mạch song song lại có tổng sức cản nhỏ hơn hệ tiểu động mạch.",
+    "optionExplanations": {
+      "A": "$2 R_0$ là sức cản tương đương khi hai đoạn mạch mắc nối tiếp nhau chứ không phải mắc song song.",
+      "C": "$R_0 / 4$ chỉ đúng khi có $4$ mạch giống nhau mắc song song, không phải $2$ mạch.",
+      "D": "Mở thêm nhánh song song làm tăng tổng tiết diện thoát dòng nên sức cản chung phải giảm đi chứ không giữ nguyên $R_0$."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-319",
+    "sourceNumber": 319,
+    "chapterId": "chat-luu",
+    "chapterName": "Chương 1: Cơ học chất lưu trong ngành dược",
+    "prompt": "Một mao mạch bán kính $r$ nối tiếp với một đoạn tiểu động mạch bán kính $2r$ (cùng chiều dài $l$ và độ nhớt $\\eta$). So với đoạn tiểu động mạch, sức cản thủy lực của mao mạch lớn hơn gấp bao nhiêu lần?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$2$ lần."
+      },
+      {
+        "key": "B",
+        "text": "$4$ lần."
+      },
+      {
+        "key": "C",
+        "text": "$8$ lần."
+      },
+      {
+        "key": "D",
+        "text": "$16$ lần."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Theo công thức sức cản thủy lực Poiseuille $R = \\frac{8\\eta l}{\\pi r^4}$, $R$ tỉ lệ nghịch với lũy thừa bậc $4$ của bán kính. Khi bán kính giảm $2$ lần (từ $2r$ xuống $r$), sức cản tăng $2^4 = 16$ lần.",
+    "optionExplanations": {
+      "A": "$2$ lần là nhầm quan hệ tỉ lệ nghịch bậc nhất với đường kính ống.",
+      "B": "$4$ lần chỉ phản ánh tỉ lệ nghịch với diện tích tiết diện $\\pi r^2$, chưa tính tới ma sát nhớt giữa các lớp chất lỏng.",
+      "C": "$8$ lần là nhầm lũy thừa bậc $3$ của bán kính thay vì bậc $4$ trong định luật Hagen–Poiseuille."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-320",
+    "sourceNumber": 320,
+    "chapterId": "chat-luu",
+    "chapterName": "Chương 1: Cơ học chất lưu trong ngành dược",
+    "prompt": "Một gel bôi da thuộc hệ **giả dẻo có tính thixotropy** (lưu biến thuận nghịch theo thời gian). Đặc điểm có lợi nhất của tính chất này khi sử dụng là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Độ nhớt của gel hoàn toàn bất biến theo tốc độ cắt và nhiệt độ bảo quản."
+      },
+      {
+        "key": "B",
+        "text": "Gel càng khuấy mạnh càng đông cứng lại ngay lập tức để tạo lớp màng chắn ánh sáng."
+      },
+      {
+        "key": "C",
+        "text": "Gel tự bay hơi hoàn toàn ngay khi tiếp xúc với không khí ở nhiệt độ phòng."
+      },
+      {
+        "key": "D",
+        "text": "Khi bóp tuýp và xoa mạnh gel loãng ra dễ dàn đều, sau khi ngừng lực cắt gel đặc lại dần giúp bám giữ trên da."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Hệ giả dẻo (shear-thinning) giảm độ nhớt khi chịu lực cắt giúp dễ lấy thuốc khỏi tuýp và thoa mỏng; tính thixotropy giúp cấu trúc mạng lưới phục hồi chậm theo thời gian sau khi ngừng xoa để thuốc không chảy trôi khỏi vùng da điều trị.",
+    "optionExplanations": {
+      "A": "Độ nhớt bất biến theo tốc độ cắt là đặc trưng của chất lỏng Newton đơn giản, không phải gel polymer dược dụng.",
+      "B": "Hiện tượng càng khuấy mạnh càng đặc cứng là tính trương nở (dilatant), gây khó khăn khi bóp tuýp và thoa thuốc lên da.",
+      "C": "Tính thixotropy là biến đổi lưu biến thuận nghịch cấu trúc nội tại theo lực cắt và thời gian, không liên quan đến sự bay hơi."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-321",
+    "sourceNumber": 321,
+    "chapterId": "chat-luu",
+    "chapterName": "Chương 1: Cơ học chất lưu trong ngành dược",
+    "prompt": "Trong máy ly tâm phân tách tiểu phân hỗn dịch, gia tốc trọng trường $g$ trong công thức Stokes được thay bằng gia tốc ly tâm $\\omega^2 R$. Nếu tăng tốc độ quay $\\omega$ lên gấp $3$ lần thì vận tốc lắng của hạt tăng bao nhiêu lần?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$3$ lần."
+      },
+      {
+        "key": "B",
+        "text": "$9$ lần."
+      },
+      {
+        "key": "C",
+        "text": "$6$ lần."
+      },
+      {
+        "key": "D",
+        "text": "$27$ lần."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Vận tốc lắng trong trường ly tâm là $v = \\frac{2r^2(\\rho_p - \\rho_m)\\omega^2 R}{9\\eta}$, tỉ lệ thuận với bình phương vận tốc góc $\\omega^2$. Do đó khi tăng $\\omega$ lên $3$ lần thì vận tốc lắng tăng $3^2 = 9$ lần.",
+    "optionExplanations": {
+      "A": "Gia tốc hướng tâm phụ thuộc bình phương vận tốc góc $\\omega^2$ chứ không tỉ lệ bậc nhất với $\\omega$.",
+      "C": "$6$ lần là nhầm phép nhân $2 \\times 3$ thay vì lũy thừa $3^2 = 9$.",
+      "D": "$27$ lần là nhầm lũy thừa bậc $3$ của $\\omega$, trong khi gia tốc ly tâm chỉ chứa $\\omega^2$."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-322",
+    "sourceNumber": 322,
+    "chapterId": "chat-luu",
+    "chapterName": "Chương 1: Cơ học chất lưu trong ngành dược",
+    "prompt": "Một túi phình động mạch (aneurysm) làm bán kính lòng mạch tại đoạn phình tăng gấp đôi so với bình thường, trong khi huyết áp $P$ vẫn giữ nguyên. Theo định luật Laplace cho thành trụ ($T = P \\cdot r$), sức căng thành mạch $T$ tại vị trí phình thay đổi thế nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Giảm đi $4$ lần do diện tích thiết diện tăng $4$ lần."
+      },
+      {
+        "key": "B",
+        "text": "Giảm một nửa vì máu có không gian rộng hơn để chảy chậm lại."
+      },
+      {
+        "key": "C",
+        "text": "Tăng gấp đôi, khiến thành mạch càng mỏng yếu và có nguy cơ vỡ cao hơn."
+      },
+      {
+        "key": "D",
+        "text": "Không đổi vì huyết áp $P$ trong lòng mạch không thay đổi."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Theo định luật Laplace cho ống trụ thành mỏng, lực căng thành mạch $T = P \\cdot r$. Khi đoạn mạch phình to làm $r$ tăng $2$ lần ở cùng áp suất $P$, lực căng kéo dãn thành mạch tăng $2$ lần, tạo vòng xoắn bệnh lý dễ dẫn tới vỡ túi phình.",
+    "optionExplanations": {
+      "A": "Không có tỉ lệ nghịch $1/r^2$ trong biểu thức sức căng thành mạch Laplace.",
+      "B": "Giãn rộng làm tăng bán kính $r$ nên lực căng $T = P \\cdot r$ tăng lên chứ không giảm đi.",
+      "D": "Sức căng thành mạch phụ thuộc tích $P \\cdot r$, nên dù $P$ không đổi thì việc tăng $r$ vẫn làm $T$ tăng tương ứng."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-323",
+    "sourceNumber": 323,
+    "chapterId": "chat-luu",
+    "chapterName": "Chương 1: Cơ học chất lưu trong ngành dược",
+    "prompt": "Khi đo huyết áp động mạch cánh tay bằng băng quấn ở tư thế đứng, vì sao quy ước phải đặt băng quấn ngang mức tim (tâm nhĩ phải)?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vì tim nằm ở vị trí có nhiệt độ cao nhất nên làm giảm độ nhớt máu về không."
+      },
+      {
+        "key": "B",
+        "text": "Vì tại ngang mức tim không còn lực ma sát nhớt của thành động mạch."
+      },
+      {
+        "key": "C",
+        "text": "Để loại bỏ sai số áp suất thủy tĩnh $\\rho g h$ của cột máu giữa tim và vị trí đặt băng quấn."
+      },
+      {
+        "key": "D",
+        "text": "Để làm cho vận tốc dòng máu ở tay bằng đúng vận tốc ở động mạch chủ."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Theo phương trình thủy tĩnh $P = P_{\\text{tim}} + \\rho g h$, nếu đặt băng quấn thấp hơn tim $h$ thì áp suất đo được tăng thêm $\\rho g h$, còn cao hơn tim thì giảm đi $\\rho g h$. Đặt ngang tim ($h = 0$) giúp loại bỏ sai số thủy tĩnh này.",
+    "optionExplanations": {
+      "A": "Thân nhiệt lõi đồng đều không làm độ nhớt máu bằng không; nguyên nhân đặt ngang tim là cân bằng áp suất cột dịch.",
+      "B": "Ma sát nhớt tồn tại ở mọi mạch máu có dòng chảy, không biến mất ở độ cao ngang tim.",
+      "D": "Đặt băng quấn ngang tim không làm thay đổi tiết diện hay vận tốc dòng máu trong động mạch cánh tay."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-324",
+    "sourceNumber": 324,
+    "chapterId": "chat-luu",
+    "chapterName": "Chương 1: Cơ học chất lưu trong ngành dược",
+    "prompt": "Bình hút chân không dùng hiệu ứng Venturi (ống thắt hẹp có vòi nước chảy xiết đi qua) hút được khí từ bình nối bên hông dựa trên nguyên lý nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tại đoạn thắt hẹp, vận tốc nước tăng vọt làm áp suất tĩnh giảm xuống thấp hơn áp suất khí quyển."
+      },
+      {
+        "key": "B",
+        "text": "Tại đoạn thắt hẹp, nước ngừng chảy hoàn toàn để nhường chỗ cho khí đi qua."
+      },
+      {
+        "key": "C",
+        "text": "Sức căng bề mặt của nước đẩy ngược không khí vào nhánh phụ."
+      },
+      {
+        "key": "D",
+        "text": "Dòng nước chảy xiết làm nhiệt độ khí giảm xuống $0\\text{ K}$ nên khí tự ngưng tụ."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo phương trình liên tục và định luật Bernoulli, ở chỗ thắt hẹp tiết diện nhỏ làm vận tốc dòng nước tăng mạnh và áp suất động tăng cao, kéo theo áp suất tĩnh giảm xuống thấp hơn áp suất bình nối, tạo lực hút khí vào dòng nước.",
+    "optionExplanations": {
+      "B": "Tại chỗ hẹp, nước không ngừng chảy mà phải tăng tốc để bảo toàn lưu lượng thể tích.",
+      "C": "Sức căng bề mặt không tạo dòng hút liên tục như chênh lệch áp suất Bernoulli.",
+      "D": "Bơm hút Venturi hoạt động ở nhiệt độ thường dựa trên chênh lệch áp suất thủy động, không hóa lỏng khí ở $0\\text{ K}$."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-325",
+    "sourceNumber": 325,
+    "chapterId": "chat-luu",
+    "chapterName": "Chương 1: Cơ học chất lưu trong ngành dược",
+    "prompt": "Khi nhỏ một giọt nước lên mặt kính sạch (thấm ướt tốt, góc tiếp xúc $\\theta < 90^\\circ$) và một giọt nước lên lá sen phủ sáp (không thấm ướt, $\\theta > 90^\\circ$), hiện tượng nào xảy ra?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Trên cả hai bề mặt giọt nước đều bốc hơi tức thì trong một giây."
+      },
+      {
+        "key": "B",
+        "text": "Trên kính giọt nước dàn trải rộng; trên lá sen giọt nước co tròn thành hạt lăn dễ dàng."
+      },
+      {
+        "key": "C",
+        "text": "Trên kính giọt nước co tròn thành hình cầu; trên lá sen giọt nước thấm phẳng hoàn toàn."
+      },
+      {
+        "key": "D",
+        "text": "Nước có khối lượng riêng lớn hơn kính nên chìm xuyên qua tấm kính."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Khi lực bám dính giữa nước và thủy tinh lớn hơn lực kết dính nội phân tử nước ($\\theta < 90^\\circ$), giọt nước trải rộng làm ướt bề mặt. Ngược lại, trên bề mặt kỵ nước như sáp lá sen ($\\theta > 90^\\circ$), lực kết dính thắng thế khiến giọt nước vo tròn giảm diện tích tiếp xúc.",
+    "optionExplanations": {
+      "A": "Góc tiếp xúc quyết định hình dạng giọt lỏng cân bằng trên bề mặt chứ không gây bay hơi tức thì.",
+      "C": "Mô tả bị đảo ngược hoàn toàn giữa bề mặt ưa nước (thủy tinh sạch) và bề mặt kỵ nước (lá sen).",
+      "D": "Thủy tinh là chất rắn kết cấu chặt, giọt nước chỉ nằm trên bề mặt chứ không thể chìm xuyên qua."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-326",
+    "sourceNumber": 326,
+    "chapterId": "chat-luu",
+    "chapterName": "Chương 1: Cơ học chất lưu trong ngành dược",
+    "prompt": "Một mao quản thủy tinh bán kính $r$ nhúng thẳng đứng vào hai chất lỏng có cùng khối lượng riêng $\\rho$ và cùng sức căng bề mặt $\\sigma$, nhưng góc tiếp xúc lần lượt là $\\theta_1 = 0^\\circ$ và $\\theta_2 = 60^\\circ$. Tỉ số độ cao cột dâng $h_1 / h_2$ bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\sqrt{3}$."
+      },
+      {
+        "key": "B",
+        "text": "$2$."
+      },
+      {
+        "key": "C",
+        "text": "$0{,}5$."
+      },
+      {
+        "key": "D",
+        "text": "$1$."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Theo công thức Jurin $h = \\frac{2\\sigma\\cos\\theta}{\\rho g r}$, khi $\\sigma, \\rho, g, r$ giống nhau thì $h$ tỉ lệ thuận với $\\cos\\theta$. Vì $\\cos 0^\\circ = 1$ và $\\cos 60^\\circ = 0{,}5$, suy ra $h_1 / h_2 = 1 / 0{,}5 = 2$.",
+    "optionExplanations": {
+      "A": "$\\sqrt{3}$ liên quan tới $\\tan 60^\\circ$ hoặc góc $30^\\circ$, không phải tỉ số $\\cos 0^\\circ / \\cos 60^\\circ$.",
+      "C": "$0{,}5$ là tỉ số đảo ngược $h_2 / h_1$ chứ không phải $h_1 / h_2$.",
+      "D": "Tỉ số chỉ bằng $1$ khi hai chất lỏng có cùng góc tiếp xúc, không thể bằng nhau khi $\\cos 0^\\circ \\neq \\cos 60^\\circ$."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-327",
+    "sourceNumber": 327,
+    "chapterId": "chat-luu",
+    "chapterName": "Chương 1: Cơ học chất lưu trong ngành dược",
+    "prompt": "Áp suất phụ bên trong một bong bóng xà phòng bán kính $r$ trôi trong không khí có hai mặt cong (mặt ngoài và mặt trong) với sức căng bề mặt $\\sigma$ là bao nhiêu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\Delta p = \\frac{\\sigma}{r}$."
+      },
+      {
+        "key": "B",
+        "text": "$\\Delta p = \\frac{8\\sigma}{r}$."
+      },
+      {
+        "key": "C",
+        "text": "$\\Delta p = \\frac{4\\sigma}{r}$."
+      },
+      {
+        "key": "D",
+        "text": "$\\Delta p = \\frac{2\\sigma}{r}$."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Bong bóng xà phòng là màng chất lỏng mỏng có $2$ mặt thoáng hình cầu (trong và ngoài) tiếp xúc không khí. Mỗi mặt đóng góp áp suất phụ Laplace $2\\sigma/r$, nên tổng độ chênh áp suất bên trong so với bên ngoài là $\\Delta p = \\frac{4\\sigma}{r}$.",
+    "optionExplanations": {
+      "A": "$\\sigma/r$ là công thức của mặt trụ dài có một bán kính cong bằng vô cực, không phải hình cầu hai mặt.",
+      "B": "Không có hệ số $8$ vì bong bóng xà phòng chỉ có $2$ bề mặt tiếp xúc không khí, mỗi mặt đóng góp $2\\sigma/r$.",
+      "D": "$2\\sigma/r$ chỉ áp dụng cho giọt lỏng đặc hoặc bọt khí chìm trong lòng chất lỏng (chỉ có $1$ mặt thoáng)."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-328",
+    "sourceNumber": 328,
+    "chapterId": "chat-luu",
+    "chapterName": "Chương 1: Cơ học chất lưu trong ngành dược",
+    "prompt": "Một chất lỏng có độ nhớt động lực $\\eta = 1{,}2 \\times 10^{-3}\\text{ Pa}\\cdot\\text{s}$ và khối lượng riêng $\\rho = 1\\,200\\text{ kg/m}^3$. Độ nhớt động học $\\nu = \\eta / \\rho$ của chất lỏng này bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$1{,}0 \\times 10^{-3}\\text{ m}^2/\\text{s}$."
+      },
+      {
+        "key": "B",
+        "text": "$1{,}0 \\times 10^{6}\\text{ m}^2/\\text{s}$."
+      },
+      {
+        "key": "C",
+        "text": "$1{,}0 \\times 10^{-6}\\text{ m}^2/\\text{s}$."
+      },
+      {
+        "key": "D",
+        "text": "$1{,}44\\text{ m}^2/\\text{s}$."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Độ nhớt động học $\\nu = \\frac{\\eta}{\\rho} = \\frac{1{,}2 \\times 10^{-3}}{1\\,200} = 1{,}0 \\times 10^{-6}\\text{ m}^2/\\text{s}$ ($1\\text{ cSt}$). Đại lượng này xuất hiện trực tiếp trong công thức tính số Reynolds $Re = v d / \\nu$.",
+    "optionExplanations": {
+      "A": "Lệch $10^3$ lần do quên chia cho phần $10^3$ của khối lượng riêng $1\\,200\\text{ kg/m}^3$.",
+      "B": "$10^6$ là giá trị nghịch đảo $\\rho / \\eta$ chứ không phải $\\eta / \\rho$.",
+      "D": "$1{,}44$ là kết quả nhân $\\eta \\times \\rho$ thay vì chia $\\eta / \\rho$."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-329",
+    "sourceNumber": 329,
+    "chapterId": "chat-luu",
+    "chapterName": "Chương 1: Cơ học chất lưu trong ngành dược",
+    "prompt": "Một ống dẫn khí đặt nghiêng với hai đầu ở độ cao $z_1 = 0\\text{ m}$ và $z_2 = 2\\text{ m}$ có chất lỏng chảy qua ($\\rho = 1\\,000\\text{ kg/m}^3, g = 10\\text{ m/s}^2$) với cùng tiết diện ($v_1 = v_2$). Chênh lệch áp suất tĩnh $p_1 - p_2$ bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$10\\text{ kPa}$."
+      },
+      {
+        "key": "B",
+        "text": "$20\\text{ kPa}$."
+      },
+      {
+        "key": "C",
+        "text": "$2\\text{ kPa}$."
+      },
+      {
+        "key": "D",
+        "text": "$0\\text{ Pa}$."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Theo phương trình Bernoulli đầy đủ $p_1 + \\frac{1}{2}\\rho v_1^2 + \\rho g z_1 = p_2 + \\frac{1}{2}\\rho v_2^2 + \\rho g z_2$, vì $v_1 = v_2$ nên hai số hạng động năng triệt tiêu, còn lại $p_1 - p_2 = \\rho g (z_2 - z_1) = 1\\,000 \\times 10 \\times 2 = 20\\,000\\text{ Pa} = 20\\text{ kPa}$.",
+    "optionExplanations": {
+      "A": "$10\\text{ kPa}$ chỉ ứng với độ chênh cao $1\\text{ m}$, quên nhân với độ cao $z_2 = 2\\text{ m}$.",
+      "C": "$2\\text{ kPa}$ bị thiếu gia tốc trọng trường $g = 10\\text{ m/s}^2$ trong phép tính $\\rho g \\Delta z$.",
+      "D": "Áp suất tĩnh chỉ bằng nhau ($p_1 = p_2$) khi ống nằm ngang ($z_1 = z_2$) và cùng tiết diện."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-330",
+    "sourceNumber": 330,
+    "chapterId": "chat-luu",
+    "chapterName": "Chương 1: Cơ học chất lưu trong ngành dược",
+    "prompt": "Khi thêm tá dược làm tăng độ nhớt $\\eta$ của một dung dịch tiêm truyền lên gấp đôi nhưng vẫn giữ nguyên áp suất bơm và kích thước kim tiêm, lưu lượng truyền $Q$ qua kim sẽ thay đổi thế nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Không thay đổi."
+      },
+      {
+        "key": "B",
+        "text": "Giảm đi $16$ lần."
+      },
+      {
+        "key": "C",
+        "text": "Giảm đi một nửa."
+      },
+      {
+        "key": "D",
+        "text": "Tăng gấp đôi."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Theo định luật Poiseuille $Q = \\frac{\\pi r^4 \\Delta p}{8\\eta l}$, lưu lượng $Q$ tỉ lệ nghịch bậc nhất với độ nhớt $\\eta$. Khi $\\eta$ tăng gấp đôi và $\\Delta p, r, l$ giữ nguyên, lưu lượng chảy qua kim giảm còn một nửa.",
+    "optionExplanations": {
+      "A": "Lưu lượng dòng chảy thực luôn chịu chi phối bởi độ nhớt $\\eta$, không thể giữ nguyên khi $\\eta$ tăng gấp đôi.",
+      "B": "Lũy thừa bậc $4$ (hệ số $16$) là phụ thuộc theo bán kính kim $r$, còn độ nhớt $\\eta$ chỉ là bậc $1$.",
+      "D": "Chất lỏng càng nhớt thì lực cản nội ma sát càng lớn nên tốc độ chảy qua kim phải giảm chứ không thể tăng."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-331",
+    "sourceNumber": 331,
+    "chapterId": "van-chuyen",
+    "chapterName": "Chương 2: Vận chuyển vật chất và dược động học",
+    "prompt": "Theo định luật khuếch tán Fick, thông lượng chất tan qua màng lipid phụ thuộc hệ số phân bố dầu/nước $K$ theo công thức $J = \\frac{K \\cdot D \\cdot \\Delta C}{h}$. Hai thuốc có cùng $D, \\Delta C, h$ nhưng thuốc X có $K_X = 10$ và thuốc Y có $K_Y = 0{,}5$. Tỉ số tốc độ thấm $J_X / J_Y$ bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$0{,}05$ lần."
+      },
+      {
+        "key": "B",
+        "text": "$5$ lần."
+      },
+      {
+        "key": "C",
+        "text": "$20$ lần."
+      },
+      {
+        "key": "D",
+        "text": "$10$ lần."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Thông lượng khuếch tán qua màng sinh học $J$ tỉ lệ thuận với hệ số phân bố dầu/nước $K$. Do đó $J_X / J_Y = K_X / K_Y = 10 / 0{,}5 = 20$ lần (với điều kiện thuốc vẫn tan đủ trong pha nước ngoại bào).",
+    "optionExplanations": {
+      "A": "$0{,}05$ lần là tỉ số đảo ngược $J_Y / J_X$ chứ không phải $J_X / J_Y$.",
+      "B": "$5$ lần là kết quả phép nhân nhầm $10 \\times 0{,}5$ thay vì lập tỉ số chia $10 / 0{,}5$.",
+      "D": "$10$ lần là quên chia cho hệ số phân bố $K_Y = 0{,}5$ của thuốc Y (nhầm $K_Y = 1$)."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-332",
+    "sourceNumber": 332,
+    "chapterId": "van-chuyen",
+    "chapterName": "Chương 2: Vận chuyển vật chất và dược động học",
+    "prompt": "Hai dung dịch đặt ở hai bên màng hồng cầu đều có áp suất thẩm thấu toàn phần bằng $300\\text{ mOsm/L}$ (đẳng thẩm thấu với huyết tương): dung dịch 1 là $\\text{NaCl } 0{,}9\\%$, dung dịch 2 là urê $1{,}8\\%$. Hiện tượng xảy ra với hồng cầu là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Trong urê $1{,}8\\%$ hồng cầu teo nhăn; trong $\\text{NaCl } 0{,}9\\%$ hồng cầu vỡ."
+      },
+      {
+        "key": "B",
+        "text": "Trong cả hai dung dịch hồng cầu đều giữ nguyên thể tích như nhau."
+      },
+      {
+        "key": "C",
+        "text": "Trong $\\text{NaCl } 0{,}9\\%$ hồng cầu giữ nguyên thể tích; trong urê $1{,}8\\%$ hồng cầu trương phồng và vỡ."
+      },
+      {
+        "key": "D",
+        "text": "Trong cả hai dung dịch hồng cầu đều bị teo nhăn ngay lập tức."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Trương lực (tonicity) chỉ tính các chất tan không thấm qua màng. $\\text{Na}^+$ và $\\text{Cl}^-$ không tự do thấm qua màng hồng cầu nên $\\text{NaCl } 0{,}9\\%$ là đẳng trương; còn urê thấm nhanh vào nội bào kéo theo nước đi vào làm hồng cầu trương vỡ (dung dịch nhược trương dù đẳng thẩm thấu).",
+    "optionExplanations": {
+      "A": "Mô tả đã bị đảo ngược hoàn toàn giữa dung dịch $\\text{NaCl } 0{,}9\\%$ đẳng trương và urê thấm qua màng.",
+      "B": "Đẳng thẩm thấu không đồng nghĩa với đẳng trương nếu chất tan có thể thấm tự do qua màng tế bào.",
+      "D": "Không dung dịch nào trong hai dung dịch trên có chất tan không thấm cao hơn $300\\text{ mOsm/L}$ để làm tế bào teo nhăn."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-333",
+    "sourceNumber": 333,
+    "chapterId": "van-chuyen",
+    "chapterName": "Chương 2: Vận chuyển vật chất và dược động học",
+    "prompt": "Một bệnh nhân bị giảm albumin máu nặng (hội chứng thận hư) khiến áp suất keo huyết tương giảm từ $25\\text{ mmHg}$ xuống $10\\text{ mmHg}$. Theo phương trình Starling tại mao mạch, rối loạn nào xảy ra?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hồng cầu tự động di chuyển ra ngoài mô kẽ thay thế albumin."
+      },
+      {
+        "key": "B",
+        "text": "Nước bị hút ồ ạt từ mô kẽ vào lòng mạch gây teo mô ngoại vi."
+      },
+      {
+        "key": "C",
+        "text": "Áp suất keo không ảnh hưởng tới cân bằng dịch qua thành mao mạch."
+      },
+      {
+        "key": "D",
+        "text": "Lực giữ nước trong lòng mạch suy yếu, dịch thoát ra mô kẽ nhiều gây phù toàn thân."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Áp suất keo huyết tương ($\\pi_c$) do albumin tạo ra là lực chính kéo dịch tái hấp thu vào lòng mao mạch. Khi $\\pi_c$ giảm mạnh từ $25$ xuống $10\\text{ mmHg}$, áp suất lọc hữu hiệu dương tăng lên làm dịch thoát ra khoảng gian bào gây phù.",
+    "optionExplanations": {
+      "A": "Thành mao mạch lành không cho hồng cầu thoát ra mô kẽ khi chỉ giảm nồng độ albumin.",
+      "B": "Giảm áp suất keo làm giảm lực hút nước vào mạch chứ không tăng hút nước từ mô kẽ.",
+      "C": "Áp suất keo là một trong bốn thông số trực tiếp của phương trình Starling điều hòa trao đổi dịch mao mạch."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-334",
+    "sourceNumber": 334,
+    "chapterId": "van-chuyen",
+    "chapterName": "Chương 2: Vận chuyển vật chất và dược động học",
+    "prompt": "Một axit yếu có $pK_a = 4{,}0$ (như aspirin hoặc thuốc nhóm axit yếu) khi đi vào dạ dày có $pH = 2{,}0$ và ruột non có $pH = 6{,}0$. Tỉ lệ dạng không ion hóa (dễ thấm qua màng lipid) sẽ cao hơn ở đâu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ở ruột non ($pH = 6{,}0$), vì môi trường gần trung tính làm axit yếu ngừng phân ly hoàn toàn."
+      },
+      {
+        "key": "B",
+        "text": "Không tồn tại dạng không ion hóa ở bất kỳ giá trị $pH$ nào."
+      },
+      {
+        "key": "C",
+        "text": "Bằng nhau ở cả dạ dày và ruột non vì $pK_a$ không thay đổi."
+      },
+      {
+        "key": "D",
+        "text": "Ở dạ dày ($pH = 2{,}0$), vì $pH < pK_a$ làm cân bằng chuyển về dạng phân tử không phân ly."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Theo phương trình Henderson–Hasselbalch $\\log\\frac{[A^-]}{[HA]} = pH - pK_a$: tại dạ dày ($pH = 2 < pK_a = 4$), tỉ số $[A^-]/[HA] = 10^{-2}$, tức khoảng $99\\%$ thuốc ở dạng phân tử $HA$ không ion hóa dễ thấm qua màng lipid (dù diện tích hấp thu của ruột vẫn lớn hơn nhiều).",
+    "optionExplanations": {
+      "A": "Tại ruột non ($pH = 6 > pK_a = 4$), tỉ số $[A^-]/[HA] = 10^2$, tức $99\\%$ thuốc bị ion hóa thành dạng $A^-$ khó qua màng.",
+      "B": "Dạng phân tử không ion hóa luôn tồn tại và chiếm ưu thế khi $pH$ môi trường thấp hơn $pK_a$ đối với axit yếu.",
+      "C": "Tuy $pK_a$ là hằng số của thuốc, nhưng tỉ lệ ion hóa phụ thuộc hiệu số $(pH - pK_a)$ của môi trường."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-335",
+    "sourceNumber": 335,
+    "chapterId": "van-chuyen",
+    "chapterName": "Chương 2: Vận chuyển vật chất và dược động học",
+    "prompt": "Một thuốc có cơ chế vận chuyển chủ động qua màng ruột tuân theo động học Michaelis–Menten $v = \\frac{V_{\\max} \\cdot C}{K_m + C}$. Khi tăng nồng độ thuốc $C$ lên rất lớn ($C \\gg K_m$), tốc độ hấp thu $v$ sẽ:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Giảm đột ngột về $0$ ngay khi $C$ vượt quá $K_m$."
+      },
+      {
+        "key": "B",
+        "text": "Tiến tới bão hòa bằng $V_{\\max}$ (bậc $0$) do toàn bộ protein mang đã gắn kín cơ chất."
+      },
+      {
+        "key": "C",
+        "text": "Đổi chiều thành bơm ngược thuốc từ máu ra lòng ruột."
+      },
+      {
+        "key": "D",
+        "text": "Tăng tuyến tính vô hạn tỉ lệ thuận với nồng độ $C$."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Khác với khuếch tán thụ động tăng tuyến tính theo $\\Delta C$, vận chuyển qua trung gian chất mang có số lượng protein vận chuyển hữu hạn. Khi $C \\gg K_m$, mẫu số $K_m + C \\approx C$ nên $v \\approx V_{\\max}$ không tăng thêm được nữa.",
+    "optionExplanations": {
+      "A": "Khi $C > K_m$ tốc độ vận chuyển tiếp tục tiến gần $V_{\\max}$ chứ không giảm về $0$.",
+      "C": "Nồng độ cao làm bão hòa chất mang theo chiều thuận chứ không làm đảo ngược hướng hoạt động của bơm.",
+      "D": "Tăng tuyến tính không giới hạn chỉ đúng cho khuếch tán thụ động đơn thuần, không có chất mang bão hòa."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-336",
+    "sourceNumber": 336,
+    "chapterId": "van-chuyen",
+    "chapterName": "Chương 2: Vận chuyển vật chất và dược động học",
+    "prompt": "Trong hệ thống thẩm tách máu (thận nhân tạo), vì sao người ta cho dịch thẩm tách chảy **ngược chiều** với dòng máu qua màng bán thấm?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vì màng thẩm tách chỉ cho phép phân tử đi qua khi hai dòng chảy ngược nhau."
+      },
+      {
+        "key": "B",
+        "text": "Duy trì độ chênh nồng độ $\\Delta C$ ổn định dọc toàn bộ chiều dài màng lọc, tối ưu hóa hiệu suất đào thải urê."
+      },
+      {
+        "key": "C",
+        "text": "Để đẩy ngược các tế bào hồng cầu từ máu sang bình chứa dịch thẩm tách."
+      },
+      {
+        "key": "D",
+        "text": "Làm cho áp suất thẩm thấu của máu tăng vọt lên gấp $10$ lần."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Theo định luật Fick, tốc độ khuếch tán tỉ lệ thuận với $\\Delta C$. Dòng chảy ngược chiều giữ cho máu đã giảm dần urê ở đầu ra vẫn gặp dịch thẩm tách tươi mới nồng độ urê bằng $0$, tránh cân bằng sớm giữa hai ngăn như dòng chảy cùng chiều.",
+    "optionExplanations": {
+      "A": "Tính thấm của màng phụ thuộc kích thước lỗ lọc và chênh nồng độ, không phụ thuộc chiều bơm về mặt cơ học.",
+      "C": "Màng thẩm tách có lỗ lọc nhỏ ngăn không cho tế bào máu và protein đi qua, chỉ cho nước và chất tan nhỏ khuếch tán.",
+      "D": "Mục đích của dịch thẩm tách là cân bằng điện giải sinh lý và loại chất thải, không phải làm tăng vọt áp suất thẩm thấu máu."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-337",
+    "sourceNumber": 337,
+    "chapterId": "van-chuyen",
+    "chapterName": "Chương 2: Vận chuyển vật chất và dược động học",
+    "prompt": "Theo cân bằng Gibbs–Donnan qua màng bán thấm ngăn cách huyết tương (chứa protein tích điện âm không thấm qua màng) và dịch kẽ, sự phân bố các ion $\\text{Na}^+$ và $\\text{Cl}^-$ ở trạng thái cân bằng có đặc điểm nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Protein mang điện âm tự do khuếch tán cân bằng sang phía dịch kẽ."
+      },
+      {
+        "key": "B",
+        "text": "Nồng độ $\\text{Na}^+$ và $\\text{Cl}^-$ hoàn toàn bằng nhau ở hai bên màng tại mọi thời điểm."
+      },
+      {
+        "key": "C",
+        "text": "Tích số $[\\text{Na}^+]_1 \\cdot [\\text{Cl}^-]_1$ luôn lớn hơn $[\\text{Na}^+]_2 \\cdot [\\text{Cl}^-]_2$."
+      },
+      {
+        "key": "D",
+        "text": "Tổng nồng độ ion tự do và áp suất thẩm thấu bên ngăn chứa protein cao hơn nhẹ so với dịch kẽ."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Để đảm bảo trung hòa điện tích ở hai bên màng khi có đại phân tử anion protein không thấm, ngăn huyết tương giữ lại nhiều cation $\\text{Na}^+$ hơn $\\text{Cl}^-$, làm tổng số hạt $([\\text{Na}^+] + [\\text{Cl}^-])$ và áp suất keo tổng hợp bên huyết tương cao hơn dịch kẽ.",
+    "optionExplanations": {
+      "A": "Điều kiện hình thành cân bằng Donnan là đại phân tử tích điện không thể thấm qua màng bán thấm.",
+      "B": "Sự có mặt của anion không thấm làm phân bố ion khuếch tán hai bên màng trở nên bất đối xứng chứ không bằng nhau.",
+      "C": "Tại cân bằng Donnan, tích nồng độ cặp ion đối dấu ở hai bên màng phải bằng nhau ($[\\text{Na}^+]_1[\\text{Cl}^-]_1 = [\\text{Na}^+]_2[\\text{Cl}^-]_2$)."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-338",
+    "sourceNumber": 338,
+    "chapterId": "van-chuyen",
+    "chapterName": "Chương 2: Vận chuyển vật chất và dược động học",
+    "prompt": "Nếu hòa tan $1\\text{ mmol}$ $\\text{CaCl}_2$ (giả sử phân ly hoàn toàn thành $1\\text{ Ca}^{2+}$ và $2\\text{ Cl}^-$) vào $1\\text{ L}$ nước ở $37\\,^\\circ\\text{C}$, độ thẩm thấu của dung dịch bằng bao nhiêu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$2\\text{ mOsm/L}$."
+      },
+      {
+        "key": "B",
+        "text": "$4\\text{ mOsm/L}$."
+      },
+      {
+        "key": "C",
+        "text": "$3\\text{ mOsm/L}$."
+      },
+      {
+        "key": "D",
+        "text": "$1\\text{ mOsm/L}$."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Áp suất thẩm thấu Van't Hoff phụ thuộc vào tổng số tiểu phân hoạt động trong dung dịch ($\\text{Osm} = i \\cdot C_M$). Mỗi đơn vị $\\text{CaCl}_2$ phân ly hoàn toàn tạo $i = 3$ ion ($1\\text{ Ca}^{2+} + 2\\text{ Cl}^-$), nên $1\\text{ mmol/L}$ cho $3 \\times 1 = 3\\text{ mOsm/L}$.",
+    "optionExplanations": {
+      "A": "$2\\text{ mOsm/L}$ ứng với chất điện ly tạo $2$ ion như $\\text{NaCl}$, còn $\\text{CaCl}_2$ phân ly thành $3$ ion.",
+      "B": "Mỗi phân tử $\\text{CaCl}_2$ chỉ có $1$ ion canxi và $2$ ion clorua (tổng $3$ ion), không tạo ra $4$ ion.",
+      "D": "$1\\text{ mOsm/L}$ chỉ đúng cho chất không điện ly (như glucose hoặc urê có hệ số Van't Hoff $i = 1$)."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-339",
+    "sourceNumber": 339,
+    "chapterId": "van-chuyen",
+    "chapterName": "Chương 2: Vận chuyển vật chất và dược động học",
+    "prompt": "Để cải thiện tốc độ hòa tan $\\frac{dM}{dt} = \\frac{DA}{h}(C_s - C)$ của một dược chất ít tan theo phương trình Noyes–Whitney, biện pháp nào sau đây hiệu quả nhất?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tăng nồng độ chất tan sẵn có $C$ tiến sát giá trị bão hòa $C_s$."
+      },
+      {
+        "key": "B",
+        "text": "Làm tăng bề dày lớp khuếch tán tĩnh $h$ bằng cách ngừng khuấy."
+      },
+      {
+        "key": "C",
+        "text": "Nén chặt bột dược chất thành khối lớn để giảm diện tích $A$."
+      },
+      {
+        "key": "D",
+        "text": "Nghiền siêu mịn dược chất để tăng mạnh diện tích bề mặt tiếp xúc $A$."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Trong phương trình Noyes–Whitney, $\\frac{dM}{dt}$ tỉ lệ thuận với diện tích tiếp xúc $A$ và độ chênh $(C_s - C)$, tỉ lệ nghịch với bề dày lớp khuếch tán $h$. Nghiền siêu mịn làm tăng vọt $A$ giúp thuốc hòa tan nhanh hơn rõ rệt.",
+    "optionExplanations": {
+      "A": "Khi $C$ tiến sát $C_s$, hiệu số động lực $(C_s - C)$ tiến về $0$ khiến tốc độ hòa tan ngừng lại.",
+      "B": "Ngừng khuấy làm lớp khuếch tán $h$ dày lên, nằm ở mẫu số nên càng làm chậm quá trình hòa tan.",
+      "C": "Giảm diện tích bề mặt tiếp xúc $A$ sẽ làm giảm trực tiếp tốc độ hòa tan theo công thức Noyes–Whitney."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-340",
+    "sourceNumber": 340,
+    "chapterId": "van-chuyen",
+    "chapterName": "Chương 2: Vận chuyển vật chất và dược động học",
+    "prompt": "Độ thanh thải thận của một chất chỉ được lọc tự do qua cầu thận mà **không** bị tái hấp thu và **không** bị bài tiết thêm ở ống thận (như inulin) có giá trị bằng đại lượng nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mức lọc cầu thận ($GFR$)."
+      },
+      {
+        "key": "B",
+        "text": "Gấp đôi lưu lượng máu qua thận."
+      },
+      {
+        "key": "C",
+        "text": "Bằng $0$."
+      },
+      {
+        "key": "D",
+        "text": "Thể tích toàn bộ dịch nội bào."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Vì inulin lọc tự do qua màng đáy cầu thận và đi thẳng ra nước tiểu mà không thay đổi lượng ở ống thận, lượng thải trừ trong nước tiểu $U \\cdot V$ đúng bằng lượng lọc $GFR \\cdot P$, suy ra $CL = \\frac{U \\cdot V}{P} = GFR$.",
+    "optionExplanations": {
+      "B": "Độ thanh thải lọc đơn thuần chỉ lọc một phần huyết tương qua cầu thận (khoảng $20\\%$ lưu lượng huyết tương thận), không thể gấp đôi lưu lượng máu.",
+      "C": "Độ thanh thải bằng $0$ chỉ xảy ra với chất được tái hấp thu hoàn toàn $100\\%$ ở ống thận (như glucose ở người khỏe) hoặc không lọc được.",
+      "D": "Thể tích dịch nội bào là thông số phân bố thể tích, không phải tốc độ lọc làm sạch huyết tương (mL/phút)."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-341",
+    "sourceNumber": 341,
+    "chapterId": "van-chuyen",
+    "chapterName": "Chương 2: Vận chuyển vật chất và dược động học",
+    "prompt": "Khi truyền nhanh $1\\text{ lít}$ dung dịch $\\text{NaCl } 0{,}9\\%$ (đẳng trương) vào tĩnh mạch một người trưởng thành bình thường, thể tích các khoang dịch thay đổi ra sao?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ làm tăng thể tích dịch ngoại bào (huyết tương và dịch kẽ), thể tích dịch nội bào hầu như không đổi."
+      },
+      {
+        "key": "B",
+        "text": "Ở lại $100\\%$ trong lòng mạch mà không hề trao đổi với dịch kẽ."
+      },
+      {
+        "key": "C",
+        "text": "Kéo nước từ nội bào ra ngoài làm toàn bộ tế bào bị teo nhăn."
+      },
+      {
+        "key": "D",
+        "text": "Phân bố toàn bộ vào bên trong tế bào làm tế bào trương to."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Vì $\\text{NaCl } 0{,}9\\%$ đẳng trương nên không tạo chênh lệch áp suất thẩm thấu qua màng tế bào (dịch nội bào không thay đổi thể tích). Tuy nhiên $\\text{Na}^+$ và $\\text{Cl}^-$ đi tự do qua khe mao mạch nên $1\\text{ L}$ dịch chia cho cả huyết tương và dịch mô kẽ (khoảng $1/4$ ở huyết tương, $3/4$ ở dịch kẽ).",
+    "optionExplanations": {
+      "B": "Nước và điện giải nhỏ tự do đi qua thành mao mạch vào dịch mô kẽ, chỉ các đại phân tử keo mới giữ lại lâu trong lòng mạch.",
+      "C": "Kéo nước từ nội bào ra ngoài chỉ xảy ra khi truyền dung dịch ưu trương, không phải dung dịch đẳng trương.",
+      "D": "Dịch truyền đẳng trương không gây chênh lệch thẩm thấu nên không đẩy nước ồ ạt vào nội bào."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-342",
+    "sourceNumber": 342,
+    "chapterId": "van-chuyen",
+    "chapterName": "Chương 2: Vận chuyển vật chất và dược động học",
+    "prompt": "Ở trạng thái nghỉ bình thường, nồng độ $\\text{Na}^+$ ngoài tế bào cao gấp khoảng $10$ lần trong tế bào, còn nồng độ $\\text{K}^+$ trong tế bào cao gấp khoảng $30$ lần ngoài tế bào. Cơ chế nào duy trì sự chênh lệch này?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Khuếch tán thụ động đơn thuần qua lớp kép lipid không cần năng lượng."
+      },
+      {
+        "key": "B",
+        "text": "Áp suất thủy tĩnh của cột máu đẩy liên tục $\\text{K}^+$ vào nhân tế bào."
+      },
+      {
+        "key": "C",
+        "text": "Bơm $\\text{Na}^+/\\text{K}^+$-ATPase vận chuyển chủ động nguyên phát tiêu thụ ATP đẩy $3\\,\\text{Na}^+$ ra và đưa $2\\,\\text{K}^+$ vào."
+      },
+      {
+        "key": "D",
+        "text": "Lực hút trọng trường kéo ion $\\text{Na}^+$ ra phía ngoài màng."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Khuếch tán tự phát luôn có xu hướng san bằng nồng độ. Để duy trì gradien dốc ngược chiều cho $\\text{Na}^+$ và $\\text{K}^+$, tế bào phải vận hành liên tục bơm $\\text{Na}^+/\\text{K}^+$-ATPase dùng năng lượng thủy phân ATP.",
+    "optionExplanations": {
+      "A": "Khuếch tán thụ động chỉ làm giảm chứ không thể tạo và duy trì chênh lệch nồng độ ngược chiều gradien.",
+      "B": "Áp suất thủy tĩnh không có khả năng bơm chọn lọc riêng ion $\\text{K}^+$ vào nội bào ngược gradien.",
+      "D": "Trọng lực tác dụng lên từng ion là cực kỳ nhỏ so với nhiệt động khuếch tán và lực điện hóa."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-343",
+    "sourceNumber": 343,
+    "chapterId": "van-chuyen",
+    "chapterName": "Chương 2: Vận chuyển vật chất và dược động học",
+    "prompt": "Trong cơ chế đồng vận chuyển (vận chuyển chủ động thứ phát) hấp thu glucose tại niêm mạc ruột non nhờ chất mang $\\text{SGLT1}$, nguồn động lực trực tiếp kéo glucose vào tế bào ngược gradien nồng độ là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Thủy phân trực tiếp một phân tử ATP ngay trên protein $\\text{SGLT1}$."
+      },
+      {
+        "key": "B",
+        "text": "Gradien điện hóa của ion $\\text{Na}^+$ đi xuôi chiều từ lòng ruột vào trong tế bào."
+      },
+      {
+        "key": "C",
+        "text": "Từ trường sinh học của thành ruột đẩy phân tử glucose."
+      },
+      {
+        "key": "D",
+        "text": "Sự khuếch tán ngược chiều của phân tử nước ra ngoài lòng ruột."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "$\\text{SGLT1}$ là chất đồng vận chuyển không có hoạt tính ATPase; nó ghép cặp sự trượt xuôi chiều gradien rất dốc của $\\text{Na}^+$ (do bơm $\\text{Na}^+/\\text{K}^+$-ATPase ở màng đáy duy trì) để kéo glucose đi cùng vào tế bào.",
+    "optionExplanations": {
+      "A": "Thủy phân ATP trực tiếp tại chất mang là vận chuyển chủ động nguyên phát, còn đồng vận chuyển dùng năng lượng gián tiếp từ gradien $\\text{Na}^+$.",
+      "C": "Glucose là phân tử trung hòa điện tích và quá trình vận chuyển qua màng không dựa vào từ trường.",
+      "D": "Nước đi theo áp suất thẩm thấu của chất tan đã hấp thu chứ không phải động lực đẩy glucose ngược gradien."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-344",
+    "sourceNumber": 344,
+    "chapterId": "van-chuyen",
+    "chapterName": "Chương 2: Vận chuyển vật chất và dược động học",
+    "prompt": "Khi một chất khí như $\\text{O}_2$ hòa tan vào huyết tương theo định luật Henry ($C = k_H \\cdot P$), nếu phân áp $\\text{O}_2$ trong phế nang tăng gấp $3$ lần (khi thở oxy cao áp) ở nhiệt độ không đổi thì lượng $\\text{O}_2$ hòa tan vật lý trong huyết tương:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Không đổi vì độ tan chỉ phụ thuộc hemoglobin."
+      },
+      {
+        "key": "B",
+        "text": "Giảm đi $3$ lần."
+      },
+      {
+        "key": "C",
+        "text": "Tăng gấp $3$ lần."
+      },
+      {
+        "key": "D",
+        "text": "Tăng gấp $9$ lần."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Theo định luật Henry, nồng độ khí hòa tan vật lý trong chất lỏng tỉ lệ thuận bậc nhất với phân áp riêng phần của khí đó trên bề mặt chất lỏng ở nhiệt độ không đổi. Tăng phân áp $3$ lần làm lượng oxy hòa tan tăng $3$ lần.",
+    "optionExplanations": {
+      "A": "Hemoglobin gắn oxy theo đường cong bão hòa, còn lượng oxy hòa tan vật lý trong huyết tương tuân tuyến tính theo định luật Henry.",
+      "B": "Tăng áp suất khí luôn đẩy thêm phân tử khí vào pha lỏng chứ không làm giảm độ tan.",
+      "D": "Định luật Henry biểu diễn quan hệ bậc nhất ($P^1$) chứ không phải bậc hai ($P^2$)."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-345",
+    "sourceNumber": 345,
+    "chapterId": "van-chuyen",
+    "chapterName": "Chương 2: Vận chuyển vật chất và dược động học",
+    "prompt": "Màng lọc cầu thận bình thường ngăn không cho albumin (mang điện tích âm ở $pH$ sinh lý) đi qua vào nước tiểu, dù đường kính phân tử albumin chỉ nhỉnh hơn lỗ lọc một chút. Rào cản bổ sung quan trọng đó là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Lực đẩy tĩnh điện từ các phân tử tích điện âm (heparan sulfate) trên màng đáy cầu thận."
+      },
+      {
+        "key": "B",
+        "text": "Nhiệt độ cầu thận cao hơn $60\\,^\\circ\\text{C}$ làm đông kết albumin."
+      },
+      {
+        "key": "C",
+        "text": "Bơm chủ động đẩy albumin từ bao Bowman ngược vào tiểu động mạch đi."
+      },
+      {
+        "key": "D",
+        "text": "Độ nhớt của nước tiểu đầu cao hơn độ nhớt máu gấp $100$ lần."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Ngoài hàng rào kích thước, màng đáy cầu thận giàu proteoglycan tích điện âm tạo hàng rào điện tích đẩy các đại phân tử mang điện âm như albumin. Khi mất điện tích âm màng đáy (như bệnh cầu thận thay đổi tối thiểu), tiểu đạm xuất hiện ồ ạt.",
+    "optionExplanations": {
+      "B": "Nhiệt độ tại thận giữ ổn định khoảng $37\\,^\\circ\\text{C}$, không làm biến tính đông kết protein huyết tương.",
+      "C": "Cầu thận lọc thụ động theo chênh áp thủy tĩnh; ống lượn gần chỉ tái hấp thu một lượng rất nhỏ protein lọt qua chứ không có bơm tại bao Bowman.",
+      "D": "Nước tiểu đầu là dịch siêu lọc loãng không chứa protein nên độ nhớt thấp hơn máu chứ không cao hơn."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-346",
+    "sourceNumber": 346,
+    "chapterId": "nhiet-dong",
+    "chapterName": "Chương 3: Nhiệt động lực học trong ngành dược",
+    "prompt": "Cơ thể người trưởng thành là một **hệ nhiệt động mở** duy trì trạng thái ổn định động (steady state). Phát biểu nào sau đây mô tả đúng nhất sự cân bằng entropy của cơ thể sống?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cơ thể người là hệ cô lập hoàn toàn vì lớp da ngăn cản mọi trao đổi vật chất và nhiệt."
+      },
+      {
+        "key": "B",
+        "text": "Cơ thể duy trì hoặc giảm entropy nội tại nhờ lấy năng lượng tự do từ thức ăn và thải nhiệt, chất thải có entropy cao ra môi trường."
+      },
+      {
+        "key": "C",
+        "text": "Cơ thể sống tự phá vỡ Nguyên lý II nhiệt động học vì luôn có $\\Delta S_{\\text{hệ}} + \\Delta S_{\\text{môi trường}} < 0$."
+      },
+      {
+        "key": "D",
+        "text": "Entropy bên trong cơ thể luôn tăng nhanh tới cực đại ngay khi cơ thể đang khỏe mạnh bình thường."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Hệ sống không vi phạm Nguyên lý II: dù quá trình đồng hóa tạo cấu trúc có trật tự (entropy thấp), cơ thể phải oxy hóa thức ăn và tỏa nhiệt, thải $\\text{CO}_2$, $\\text{H}_2\\text{O}$ ra ngoài khiến tổng entropy của (hệ + môi trường) vẫn tăng ($\\Delta S_{\\text{tổng}} > 0$).",
+    "optionExplanations": {
+      "A": "Cơ thể liên tục trao đổi thức ăn, khí hô hấp, chất thải và nhiệt lượng qua da và phổi nên là hệ mở điển hình.",
+      "C": "Không có hệ thực tế nào phá vỡ Nguyên lý II; tổng biến thiên entropy của vũ trụ (hệ và môi trường) luôn lớn hơn không.",
+      "D": "Entropy tiến tới cực đại và ngừng trao đổi năng lượng tương ứng trạng thái cân bằng nhiệt động tĩnh (chết), không phải trạng thái khỏe mạnh."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-347",
+    "sourceNumber": 347,
+    "chapterId": "nhiet-dong",
+    "chapterName": "Chương 3: Nhiệt động lực học trong ngành dược",
+    "prompt": "Theo định lý **Prigogine** về nhiệt động học không cân bằng, khi một hệ mở sinh học nằm gần trạng thái cân bằng nhiệt động và đạt đến **trạng thái dừng (stationary state)**, tốc độ sản sinh entropy nội tại $\\sigma_S$ có tính chất gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đạt giá trị cực tiểu dương (tối thiểu hóa tiêu hao năng lượng sinh entropy phù hợp với các ràng buộc ngoài)."
+      },
+      {
+        "key": "B",
+        "text": "Tăng lên vô hạn theo hàm mũ của thời gian."
+      },
+      {
+        "key": "C",
+        "text": "Mang giá trị âm để dự trữ ngược nhiệt lượng từ môi trường lạnh."
+      },
+      {
+        "key": "D",
+        "text": "Bằng không tuyệt đối như trong chu trình Carnot lý tưởng."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Định lý sản sinh entropy cực tiểu của Ilya Prigogine khẳng định hệ mở ở trạng thái dừng gần cân bằng tự điều chỉnh sao cho tốc độ sinh entropy bên trong hệ đạt mức nhỏ nhất dương tương thích với điều kiện biên trao đổi với môi trường.",
+    "optionExplanations": {
+      "B": "Nếu tốc độ sinh entropy tăng vô hạn thì hệ mất ổn định và không thể duy trì trạng thái dừng.",
+      "C": "Theo Nguyên lý II dạng địa phương, phần entropy tự sinh bên trong hệ không bao giờ mang giá trị âm.",
+      "D": "Sản sinh entropy nội tại chỉ bằng $0$ ở trạng thái cân bằng nhiệt động tĩnh hoặc quá trình thuận nghịch lý tưởng, không phải hệ sống đang trao đổi chất."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-348",
+    "sourceNumber": 348,
+    "chapterId": "nhiet-dong",
+    "chapterName": "Chương 3: Nhiệt động lực học trong ngành dược",
+    "prompt": "Phản ứng tổng hợp glucose-6-phosphate từ glucose và phosphate vô cơ thu năng ($\\Delta G_1^\\circ = +13{,}8\\text{ kJ/mol}$) được tế bào thực hiện nhờ ghép cặp với phản ứng thủy phân ATP ($\\Delta G_2^\\circ = -30{,}5\\text{ kJ/mol}$). Biến thiên $\\Delta G^\\circ$ của phản ứng ghép cặp bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$-44{,}3\\text{ kJ/mol}$."
+      },
+      {
+        "key": "B",
+        "text": "$+44{,}3\\text{ kJ/mol}$ (không thể xảy ra)."
+      },
+      {
+        "key": "C",
+        "text": "$+16{,}7\\text{ kJ/mol}$."
+      },
+      {
+        "key": "D",
+        "text": "$-16{,}7\\text{ kJ/mol}$ (tự phát theo chiều tổng hợp)."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Vì $G$ là hàm trạng thái nên biến thiên năng lượng tự do có tính cộng đại số: $\\Delta G_{\\text{tổng}}^\\circ = \\Delta G_1^\\circ + \\Delta G_2^\\circ = +13{,}8 + (-30{,}5) = -16{,}7\\text{ kJ/mol} < 0$, giúp phản ứng tổng hợp diễn ra thuận lợi.",
+    "optionExplanations": {
+      "A": "$-44{,}3\\text{ kJ/mol}$ là nhầm dấu của $\\Delta G_1^\\circ$ thành âm trước khi cộng với $\\Delta G_2^\\circ$.",
+      "B": "$+44{,}3\\text{ kJ/mol}$ là phép cộng sai hai trị tuyệt đối mang dấu dương.",
+      "C": "$+16{,}7\\text{ kJ/mol}$ bị ngược dấu khi cộng đại số hai số trái dấu."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-349",
+    "sourceNumber": 349,
+    "chapterId": "nhiet-dong",
+    "chapterName": "Chương 3: Nhiệt động lực học trong ngành dược",
+    "prompt": "Trong công nghệ **đông khô (sấy thăng hoa / lyophilization)** bảo quản vắc xin và sinh phẩm, nguyên lý nhiệt động nào được áp dụng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cho băng tan thành nước lỏng ở áp suất khí quyển rồi thổi gió nóng qua mẫu vắc xin."
+      },
+      {
+        "key": "B",
+        "text": "Tăng áp suất lên $100\\text{ atm}$ và đun sôi ở $200\\,^\\circ\\text{C}$ để làm bay hơi nước nhanh."
+      },
+      {
+        "key": "C",
+        "text": "Hạ áp suất buồng sấy xuống dưới điểm ba ($4{,}58\\text{ mmHg}$) để nước đá chuyển trực tiếp từ pha rắn sang pha hơi không qua pha lỏng."
+      },
+      {
+        "key": "D",
+        "text": "Đóng băng mẫu rồi nén cơ học vắt hết tinh thể nước ra ngoài."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Trên giản đồ pha của nước, dưới áp suất điểm ba ($611\\text{ Pa} \\approx 4{,}58\\text{ mmHg}$), nước không tồn tại ở trạng thái lỏng ổn định; cung cấp nhẹ nhiệt ẩn thăng hoa sẽ làm băng bay hơi trực tiếp ở nhiệt độ thấp, bảo vệ nguyên vẹn cấu trúc protein vắc xin.",
+    "optionExplanations": {
+      "A": "Sấy bằng nhiệt độ cao ở pha lỏng vẫn gây thủy phân và biến tính hoạt chất nhạy nhiệt.",
+      "B": "Đun nóng ở nhiệt độ cao sẽ làm biến tính phá hủy hoàn toàn hoạt tính sinh học của vắc xin và protein.",
+      "D": "Nén cơ học không thể tách nước kết tinh ra khỏi cấu trúc vi mô mà không làm hỏng chế phẩm."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-350",
+    "sourceNumber": 350,
+    "chapterId": "nhiet-dong",
+    "chapterName": "Chương 3: Nhiệt động lực học trong ngành dược",
+    "prompt": "Một thuốc nhỏ mắt chứa chất tan không điện ly không bay hơi hòa tan vào nước tinh khiết. So với nước nguyên chất ở $1\\text{ atm}$, dung dịch này có đặc điểm nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nhiệt độ sôi thấp hơn $100\\,^\\circ\\text{C}$ và nhiệt độ đông đặc cao hơn $0\\,^\\circ\\text{C}$."
+      },
+      {
+        "key": "B",
+        "text": "Áp suất hơi bão hòa cao hơn áp suất hơi của nước nguyên chất."
+      },
+      {
+        "key": "C",
+        "text": "Nhiệt độ đông đặc luôn giữ đúng $0\\,^\\circ\\text{C}$ ở mọi nồng độ."
+      },
+      {
+        "key": "D",
+        "text": "Nhiệt độ sôi cao hơn $100\\,^\\circ\\text{C}$ và nhiệt độ đông đặc thấp hơn $0\\,^\\circ\\text{C}$."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Theo định luật Raoult về tính chất tập hợp của dung dịch loãng, chất tan không bay hơi làm giảm áp suất hơi bão hòa dung môi ($\\Delta P > 0$), dẫn tới tăng nhiệt độ sôi ($\\Delta T_s > 0$) và hạ nhiệt độ đông đặc ($\\Delta T_đ > 0$, dùng để tính độ đẳng trương thuốc nhỏ mắt).",
+    "optionExplanations": {
+      "A": "Cả chiều biến đổi của nhiệt độ sôi và nhiệt độ đông đặc đều bị đảo ngược so với định luật Raoult.",
+      "B": "Chất tan không bay hơi chiếm một phần bề mặt thoáng nên làm giảm chứ không tăng áp suất hơi bão hòa dung môi.",
+      "C": "Huyết tương người đẳng trương có độ hạ điểm đông là $-0{,}52\\,^\\circ\\text{C}$, không giữ nguyên tại $0\\,^\\circ\\text{C}$."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-351",
+    "sourceNumber": 351,
+    "chapterId": "nhiet-dong",
+    "chapterName": "Chương 3: Nhiệt động lực học trong ngành dược",
+    "prompt": "Trong thử nghiệm độ ổn định dược phẩm theo quy tắc gần đúng Van't Hoff ($Q_{10} = 2$), nếu tăng nhiệt độ bảo quản từ $25\\,^\\circ\\text{C}$ lên $45\\,^\\circ\\text{C}$ thì tốc độ phản ứng phân hủy thuốc tăng lên gấp bao nhiêu lần?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$20$ lần."
+      },
+      {
+        "key": "B",
+        "text": "$2$ lần."
+      },
+      {
+        "key": "C",
+        "text": "$8$ lần."
+      },
+      {
+        "key": "D",
+        "text": "$4$ lần."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Theo quy tắc Van't Hoff, khi nhiệt độ tăng thêm $\\Delta T = 20\\,^\\circ\\text{C}$ (tức $2$ khoảng $10\\,^\\circ\\text{C}$), tốc độ phản ứng tăng theo hệ số $Q_{10}^{\\Delta T / 10} = 2^{20/10} = 2^2 = 4$ lần, làm hạn dùng thuốc rút ngắn còn $1/4$.",
+    "optionExplanations": {
+      "A": "$20$ lần là lấy nhầm độ tăng nhiệt độ $\\Delta T = 20\\,^\\circ\\text{C}$ làm hệ số nhân tốc độ.",
+      "B": "$2$ lần chỉ ứng với mức tăng nhiệt độ $10\\,^\\circ\\text{C}$ (lên $35\\,^\\circ\\text{C}$), chưa đủ $20\\,^\\circ\\text{C}$ lên $45\\,^\\circ\\text{C}$.",
+      "C": "$8$ lần tương ứng với $2^3$ khi tăng nhiệt độ thêm $30\\,^\\circ\\text{C}$ (lên $55\\,^\\circ\\text{C}$)."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-352",
+    "sourceNumber": 352,
+    "chapterId": "nhiet-dong",
+    "chapterName": "Chương 3: Nhiệt động lực học trong ngành dược",
+    "prompt": "Trong điều kiện môi trường nắng nóng $42\\,^\\circ\\text{C}$ (cao hơn thân nhiệt $37\\,^\\circ\\text{C}$), cơ thể người chỉ có thể thải nhiệt ra ngoài nhờ cơ chế vật lý duy nhất nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đối lưu không khí nóng làm mát bề mặt da."
+      },
+      {
+        "key": "B",
+        "text": "Bức xạ nhiệt hồng ngoại ròng ra môi trường nóng hơn."
+      },
+      {
+        "key": "C",
+        "text": "Bay hơi mồ hôi (thu nhiệt ẩn hóa hơi của nước từ da)."
+      },
+      {
+        "key": "D",
+        "text": "Truyền dẫn nhiệt trực tiếp từ da sang không khí $42\\,^\\circ\\text{C}$."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Truyền dẫn, đối lưu và bức xạ đều chỉ đưa nhiệt từ vật nóng sang vật lạnh. Khi $T_{\\text{môi trường}} > T_{\\text{da}}$, ba cơ chế trên lại làm cơ thể nhận thêm nhiệt; chỉ có sự bay hơi mồ hôi (cần nhiệt ẩn hóa hơi $\\approx 2\\,400\\text{ kJ/kg}$) vẫn giúp cơ thể thải nhiệt.",
+    "optionExplanations": {
+      "A": "Không khí $42\\,^\\circ\\text{C}$ thổi qua da sẽ truyền nhiệt vào cơ thể qua đối lưu nếu da không có mồ hôi bay hơi.",
+      "B": "Khi môi trường xung quanh nóng hơn bề mặt da, dòng bức xạ nhiệt ròng đi từ ngoài vào cơ thể.",
+      "D": "Theo Nguyên lý II, nhiệt không thể tự truyền dẫn từ da $37\\,^\\circ\\text{C}$ sang không khí nóng $42\\,^\\circ\\text{C}$."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-353",
+    "sourceNumber": 353,
+    "chapterId": "nhiet-dong",
+    "chapterName": "Chương 3: Nhiệt động lực học trong ngành dược",
+    "prompt": "Thế hóa học $\\mu_i = \\left(\\frac{\\partial G}{\\partial n_i}\\right)_{T, P, n_{j \\neq i}}$ có ý nghĩa gì trong nghiên cứu phân bố thuốc giữa pha máu và mô đích?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ giá trị bằng không đối với mọi chất tan trong dung dịch loãng."
+      },
+      {
+        "key": "B",
+        "text": "Là đại lượng đo tốc độ quay của cánh khuấy trong máy thử độ hòa tan."
+      },
+      {
+        "key": "C",
+        "text": "Là khối lượng phân tử tính bằng gam trên mol của dược chất."
+      },
+      {
+        "key": "D",
+        "text": "Là động lực nhiệt động quyết định hướng khuếch tán tự phát của thuốc: thuốc luôn dịch chuyển từ nơi có $\\mu_i$ cao sang nơi có $\\mu_i$ thấp."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Ở $T, P$ không đổi, điều kiện cân bằng phân bố pha của một cấu tử $i$ là $\\mu_i(\\text{pha } 1) = \\mu_i(\\text{pha } 2)$. Nếu $\\mu_i(1) > \\mu_i(2)$, phân tử tự phát khuếch tán từ pha $1$ sang pha $2$ để làm giảm tổng năng lượng tự do Gibbs.",
+    "optionExplanations": {
+      "A": "Thế hóa học phụ thuộc vào trạng thái chuẩn và hoạt độ $a_i$ ($\\mu_i = \\mu_i^\\circ + RT\\ln a_i$), không bằng không.",
+      "B": "Thế hóa học là hàm trạng thái nhiệt động học chứ không phải thông số cơ khí của thiết bị.",
+      "C": "Thế hóa học có đơn vị $\\text{J/mol}$ (năng lượng tự do mol riêng phần), không phải khối lượng mol $\\text{g/mol}$."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-354",
+    "sourceNumber": 354,
+    "chapterId": "nhiet-dong",
+    "chapterName": "Chương 3: Nhiệt động lực học trong ngành dược",
+    "prompt": "Một phản ứng hóa học có $\\Delta H = -40\\text{ kJ/mol}$ và $\\Delta S = -100\\text{ J/(mol}\\cdot\\text{K)}$. Giả sử $\\Delta H$ và $\\Delta S$ không đổi theo nhiệt độ, phản ứng này tự phát ($\\Delta G < 0$) trong miền nhiệt độ nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Không tự phát ở bất kỳ nhiệt độ nào."
+      },
+      {
+        "key": "B",
+        "text": "Tự phát ở mọi nhiệt độ từ $0\\text{ K}$ đến $\\infty$."
+      },
+      {
+        "key": "C",
+        "text": "$T > 400\\text{ K}$."
+      },
+      {
+        "key": "D",
+        "text": "$T < 400\\text{ K}$."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Để $\\Delta G = \\Delta H - T\\Delta S < 0$ với $\\Delta H = -40\\,000\\text{ J/mol}$ và $\\Delta S = -100\\text{ J/(mol}\\cdot\\text{K)}$, ta có $-40\\,000 - T(-100) < 0 \\Leftrightarrow 100 T < 40\\,000 \\Leftrightarrow T < 400\\text{ K}$.",
+    "optionExplanations": {
+      "A": "Phản ứng không tự phát ở mọi nhiệt độ chỉ xảy ra khi $\\Delta H > 0$ và $\\Delta S < 0$, khác với đề bài.",
+      "B": "Phản ứng chỉ tự phát ở mọi nhiệt độ khi tỏa nhiệt ($\\Delta H < 0$) đồng thời tăng entropy ($\\Delta S > 0$).",
+      "C": "Khi $T > 400\\text{ K}$, số hạng $-T\\Delta S$ dương lớn hơn trị tuyệt đối của $\\Delta H$ khiến $\\Delta G > 0$ (không tự phát)."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-355",
+    "sourceNumber": 355,
+    "chapterId": "nhiet-dong",
+    "chapterName": "Chương 3: Nhiệt động lực học trong ngành dược",
+    "prompt": "Tại sao trong phương trình năng lượng tự do Helmholtz $A = U - TS$ dùng để xét hệ kín ở $T, V$ không đổi, đại lượng $-\\Delta A$ lại biểu thị:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Công hữu ích cực đại mà hệ có thể thực hiện trong một quá trình đẳng nhiệt thuận nghịch."
+      },
+      {
+        "key": "B",
+        "text": "Tổng nhiệt lượng tỏa ra khi đốt cháy hoàn toàn hệ ở áp suất khí quyển."
+      },
+      {
+        "key": "C",
+        "text": "Phần năng lượng vô ích luôn bị mất mát không thể thu hồi được."
+      },
+      {
+        "key": "D",
+        "text": "Độ tăng thể tích của hệ khi giữ nguyên áp suất."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Từ $A = U - TS$ trong quá trình đẳng nhiệt ($dT = 0$), ta có $dA = dU - TdS = \\delta Q + \\delta W - TdS \\le \\delta W$ (vì $\\delta Q \\le TdS$). Do đó công hệ sinh ra $-\\delta W \\le -dA$, nghĩa là $-\\Delta A$ là giới hạn công cực đại ở $T, V$ không đổi.",
+    "optionExplanations": {
+      "B": "Nhiệt trao đổi ở áp suất không đổi liên quan tới biến thiên enthalpy $\\Delta H$, không phải $-\\Delta A$.",
+      "C": "Phần năng lượng gắn với sự mất trật tự không sinh công được là $T\\Delta S$, còn $\\Delta A$ là phần năng lượng tự do.",
+      "D": "Ở thể tích không đổi ($V = \\text{const}$), độ biến thiên thể tích bằng không và công giãn nở $P\\Delta V = 0$."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-356",
+    "sourceNumber": 356,
+    "chapterId": "nhiet-dong",
+    "chapterName": "Chương 3: Nhiệt động lực học trong ngành dược",
+    "prompt": "Khi một khối khí lý tưởng giãn nở đẳng nhiệt thuận nghịch từ thể tích $V_1$ lên $2V_1$ ở nhiệt độ $T$, biến thiên nội năng $\\Delta U$ và biến thiên entropy $\\Delta S$ của khí lần lượt như thế nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\Delta U > 0$ và $\\Delta S = 0$."
+      },
+      {
+        "key": "B",
+        "text": "$\\Delta U = 0$ và $\\Delta S = nR\\ln 2 > 0$."
+      },
+      {
+        "key": "C",
+        "text": "$\\Delta U = 0$ và $\\Delta S = 0$."
+      },
+      {
+        "key": "D",
+        "text": "$\\Delta U < 0$ và $\\Delta S < 0$."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Nội năng của khí lý tưởng chỉ phụ thuộc nhiệt độ $T$, nên quá trình đẳng nhiệt có $\\Delta U = 0$. Khi thể tích tăng gấp đôi, các phân tử có nhiều trạng thái vị trí hơn nên entropy tăng $\\Delta S = nR\\ln(V_2/V_1) = nR\\ln 2 > 0$.",
+    "optionExplanations": {
+      "A": "Vì nhiệt độ $T$ không đổi, nội năng khí lý tưởng không đổi ($\\Delta U = 0$) và quá trình đẳng nhiệt không phải đoạn nhiệt ($\\Delta S \\neq 0$).",
+      "C": "Entropy chỉ bằng $0$ trong quá trình đoạn nhiệt thuận nghịch, còn khi giãn nở đẳng nhiệt khí phải nhận nhiệt nên $\\Delta S > 0$.",
+      "D": "Giãn nở làm tăng thể tích và tăng độ hỗn loạn không gian nên $\\Delta S$ phải dương chứ không âm."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-357",
+    "sourceNumber": 357,
+    "chapterId": "nhiet-dong",
+    "chapterName": "Chương 3: Nhiệt động lực học trong ngành dược",
+    "prompt": "Theo Nguyên lý I nhiệt động học áp dụng cho chuyển hóa cơ thể khi một người nâng tạ thực hiện công cơ học ra ngoài ($A > 0$) và tỏa nhiệt lượng ($Q < 0$), biến thiên nội năng $\\Delta U$ của cơ thể có dấu gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\Delta U > 0$ (cơ thể tự sinh thêm năng lượng dự trữ khi không ăn gì)."
+      },
+      {
+        "key": "B",
+        "text": "Không thể xác định vì Nguyên lý I không áp dụng cho sinh vật."
+      },
+      {
+        "key": "C",
+        "text": "$\\Delta U = 0$ vì mọi công cơ học đều hoàn toàn bằng không."
+      },
+      {
+        "key": "D",
+        "text": "$\\Delta U < 0$ (dự trữ hóa năng trong cơ thể giảm đi để bù cho cả công cơ học và nhiệt tỏa ra)."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Theo quy ước $\\Delta U = Q - A$ (với $A > 0$ là công cơ thể sinh ra ngoài, $Q < 0$ là nhiệt tỏa ra ngoài), khi chưa nạp thêm thức ăn thì $\\Delta U < 0$, tức hóa năng dự trữ (ATP, glycogen, lipid) giảm đúng bằng tổng công sinh ra và nhiệt mất đi.",
+    "optionExplanations": {
+      "A": "Khi vừa sinh công vừa tỏa nhiệt mà không nạp năng lượng mới, nội năng dự trữ của hệ phải giảm chứ không thể tự tăng.",
+      "B": "Sinh vật sống hoàn toàn tuân thủ định luật bảo toàn năng lượng (Nguyên lý I nhiệt động học).",
+      "C": "Người nâng tạ thực hiện công cơ học dương ($A > 0$) rõ ràng, không bằng không."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-358",
+    "sourceNumber": 358,
+    "chapterId": "nhiet-dong",
+    "chapterName": "Chương 3: Nhiệt động lực học trong ngành dược",
+    "prompt": "Sự khác biệt bản chất giữa hàm **Enthalpy ($H$)** và **Nội năng ($U$)** trong các phản ứng sinh hóa ở áp suất không đổi là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Enthalpy luôn nhỏ hơn nội năng với một hằng số âm cố định."
+      },
+      {
+        "key": "B",
+        "text": "$H = U + PV$, tức là $\\Delta H$ bao gồm cả công giãn nở thể tích $P\\Delta V$ chống lại áp suất khí quyển."
+      },
+      {
+        "key": "C",
+        "text": "Nội năng không phụ thuộc trạng thái đầu cuối còn enthalpy phụ thuộc đường đi."
+      },
+      {
+        "key": "D",
+        "text": "$H$ chỉ đo năng lượng của các chất rắn còn $U$ chỉ đo năng lượng của chất khí."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Theo định nghĩa $H = U + PV$, khi phản ứng xảy ra ở áp suất không đổi và chỉ thực hiện công giãn nở, $\\Delta H = \\Delta U + P\\Delta V = Q_p$. Đối với dung dịch lỏng ít đổi thể tích, $\\Delta H \\approx \\Delta U$, nhưng khi có sinh khí thì khác biệt $P\\Delta V = \\Delta n_{\\text{khí}}RT$ đáng kể.",
+    "optionExplanations": {
+      "A": "Vì $P > 0$ và $V > 0$, nên $H = U + PV$ luôn lớn hơn $U$ chứ không nhỏ hơn.",
+      "C": "Cả $U$ và $H$ đều là hàm trạng thái nhiệt động học, chỉ phụ thuộc trạng thái đầu và trạng thái cuối.",
+      "D": "Cả nội năng $U$ và enthalpy $H$ đều áp dụng chung cho mọi pha rắn, lỏng và khí."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-359",
+    "sourceNumber": 359,
+    "chapterId": "nhiet-dong",
+    "chapterName": "Chương 3: Nhiệt động lực học trong ngành dược",
+    "prompt": "Một động cơ nhiệt lý tưởng (chu trình Carnot) hoạt động giữa nguồn nóng $600\\text{ K}$ và nguồn lạnh $300\\text{ K}$. Hiệu suất nhiệt động cực đại có thể đạt được là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$75\\%$."
+      },
+      {
+        "key": "B",
+        "text": "$25\\%$."
+      },
+      {
+        "key": "C",
+        "text": "$100\\%$."
+      },
+      {
+        "key": "D",
+        "text": "$50\\%$."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Hiệu suất cực đại của chu trình Carnot chỉ phụ thuộc nhiệt độ tuyệt đối của hai nguồn nhiệt: $\\eta_{\\max} = 1 - \\frac{T_{\\text{lạnh}}}{T_{\\text{nóng}}} = 1 - \\frac{300}{600} = 0{,}5 = 50\\%$.",
+    "optionExplanations": {
+      "A": "$75\\%$ tương ứng tỉ số nhiệt độ nguồn lạnh trên nguồn nóng bằng $1/4$ (ví dụ $T_{\\text{lạnh}} = 150\\text{ K}$).",
+      "B": "$25\\%$ chỉ đúng nếu nhiệt độ nguồn lạnh bằng $450\\text{ K}$ hoặc nguồn nóng lên tới $400\\text{ K}$ ứng với nguồn lạnh $300\\text{ K}$ ($1 - 300/400$).",
+      "C": "Hiệu suất $100\\%$ vi phạm Nguyên lý II nhiệt động học (không thể biến hoàn toàn nhiệt thành công mà không thải nhiệt cho nguồn lạnh)."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-360",
+    "sourceNumber": 360,
+    "chapterId": "nhiet-dong",
+    "chapterName": "Chương 3: Nhiệt động lực học trong ngành dược",
+    "prompt": "Khi hòa tan tinh thể muối $\\text{NH}_4\\text{NO}_3$ vào nước làm túi chườm lạnh tức thì (phản ứng thu nhiệt $\\Delta H > 0$), vì sao quá trình hòa tan này vẫn tự phát xảy ra ở nhiệt độ phòng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vì sự phá vỡ mạng tinh thể làm entropy tăng mạnh ($\\Delta S > 0$), khiến $T\\Delta S > \\Delta H$ và $\\Delta G < 0$."
+      },
+      {
+        "key": "B",
+        "text": "Vì muối $\\text{NH}_4\\text{NO}_3$ có năng lượng tự do bằng không trong mọi dung môi."
+      },
+      {
+        "key": "C",
+        "text": "Vì ở nhiệt độ phòng mọi phản ứng thu nhiệt đều tự phát không cần điều kiện entropy."
+      },
+      {
+        "key": "D",
+        "text": "Vì áp suất khí quyển nén chặt ion vào nhau làm entropy giảm về không."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Dù $\\Delta H > 0$ bất lợi về mặt năng lượng, việc giải phóng các ion từ mạng tinh thể có trật tự thành dung dịch phân tán tự do làm $\\Delta S$ tăng lớn đến mức $T\\Delta S > \\Delta H$, kéo $\\Delta G = \\Delta H - T\\Delta S < 0$.",
+    "optionExplanations": {
+      "B": "Không có chất tan nào có $\\Delta G$ bằng không trong mọi dung môi; tính tự phát phụ thuộc sự cân bằng $\\Delta H$ và $T\\Delta S$.",
+      "C": "Nếu phản ứng thu nhiệt có $\\Delta S < 0$ hoặc $T\\Delta S < \\Delta H$ thì $\\Delta G > 0$ và không thể tự phát.",
+      "D": "Quá trình hòa tan phân tán tinh thể luôn làm tăng độ hỗn loạn không gian chứ không làm entropy giảm về không."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-361",
+    "sourceNumber": 361,
+    "chapterId": "sieu-am",
+    "chapterName": "Chương 4: Siêu âm trong y dược học",
+    "prompt": "Trong siêu âm chẩn đoán, trở kháng âm của mô mềm là $Z_1 = 1{,}6\\text{ MRayl}$ và của không khí là $Z_2 \\approx 0{,}0004\\text{ MRayl}$. Hệ số phản xạ cường độ $R = \\left(\\frac{Z_2 - Z_1}{Z_2 + Z_1}\\right)^2$ tại mặt phân cách mô – không khí xấp xỉ:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bằng $0$, toàn bộ sóng siêu âm truyền xuyên qua lớp không khí."
+      },
+      {
+        "key": "B",
+        "text": "Bằng $0{,}5$ ($50\\%$)."
+      },
+      {
+        "key": "C",
+        "text": "Gần bằng $1$ ($99{,}9\\%$), gần như toàn bộ sóng siêu âm bị phản xạ ngược lại."
+      },
+      {
+        "key": "D",
+        "text": "Bằng $-1$, sóng siêu âm bị triệt tiêu hoàn toàn."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Vì $Z_2 \\ll Z_1$, tỉ số $\\left(\\frac{0{,}0004 - 1{,}6}{0{,}0004 + 1{,}6}\\right)^2 \\approx (-0{,}9995)^2 \\approx 0{,}999$ ($99{,}9\\%$). Đây là lý do bắt buộc phải bôi gel khớp nối âm học để đuổi sạch không khí giữa đầu dò và da.",
+    "optionExplanations": {
+      "A": "Hệ số phản xạ chỉ bằng $0$ khi $Z_1 = Z_2$ (hai môi trường đồng nhất âm trở), trái ngược với chênh lệch lớn giữa mô và khí.",
+      "B": "Không thể đạt $50\\%$ khi hai trở kháng âm lệch nhau tới vài nghìn lần.",
+      "D": "Hệ số phản xạ cường độ là đại lượng bình phương nên luôn không âm ($0 \\le R \\le 1$), không thể mang dấu âm."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-362",
+    "sourceNumber": 362,
+    "chapterId": "sieu-am",
+    "chapterName": "Chương 4: Siêu âm trong y dược học",
+    "prompt": "Hai nguồn âm độc lập đặt cạnh nhau cùng phát ra tại tai người nghe mức cường độ âm $60\\text{ dB}$ mỗi nguồn. Khi cả hai nguồn cùng phát đồng thời, tổng mức cường độ âm tăng lên xấp xỉ:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$63\\text{ dB}$."
+      },
+      {
+        "key": "B",
+        "text": "$60\\text{ dB}$."
+      },
+      {
+        "key": "C",
+        "text": "$120\\text{ dB}$."
+      },
+      {
+        "key": "D",
+        "text": "$70\\text{ dB}$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Cường độ âm vật lý $I$ có tính cộng ($I_{\\text{tổng}} = 2I$), nên mức cường độ âm tăng thêm $\\Delta L = 10\\log_{10}(2) \\approx 3{,}01\\text{ dB}$, cho kết quả $60 + 3 = 63\\text{ dB}$ chứ không cộng trực tiếp số $\\text{dB}$.",
+    "optionExplanations": {
+      "B": "Hai nguồn cùng phát làm tổng cường độ âm $I$ tăng gấp đôi nên mức cường độ âm phải tăng thêm chứ không giữ $60\\text{ dB}$.",
+      "C": "$120\\text{ dB}$ là sai lầm cộng tuyến tính hai giá trị decibel ($60 + 60$), trong khi $\\text{dB}$ là thang logarit.",
+      "D": "$70\\text{ dB}$ tương ứng với tổng cường độ âm tăng gấp $10$ lần ($10$ nguồn giống nhau cùng phát), không phải $2$ nguồn."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-363",
+    "sourceNumber": 363,
+    "chapterId": "sieu-am",
+    "chapterName": "Chương 4: Siêu âm trong y dược học",
+    "prompt": "Hệ số suy giảm nửa (HVL — bề dày mô làm giảm một nửa cường độ chùm siêu âm) đối với mô mềm ở tần số $2\\text{ MHz}$ là $1{,}5\\text{ cm}$. Khi truyền qua lớp mô mềm dày $4{,}5\\text{ cm}$, cường độ chùm siêu âm còn lại bao nhiêu phần trăm so với ban đầu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$12{,}5\\%$ ($1/8$)."
+      },
+      {
+        "key": "B",
+        "text": "$50\\%$ ($1/2$)."
+      },
+      {
+        "key": "C",
+        "text": "$33{,}3\\%$ ($1/3$)."
+      },
+      {
+        "key": "D",
+        "text": "$25\\%$ ($1/4$)."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Số lớp nửa giá trị là $n = 4{,}5 / 1{,}5 = 3$. Sau mỗi lớp HVL cường độ giảm đi $1/2$ theo hàm mũ, nên sau $3$ lớp cường độ còn lại $I / I_0 = (1/2)^3 = 1/8 = 12{,}5\\%$.",
+    "optionExplanations": {
+      "B": "$50\\%$ ($1/2$) chỉ là mức còn lại sau đúng $1$ lớp nửa giá trị ($1{,}5\\text{ cm}$).",
+      "C": "$1/3$ là phép chia tuyến tính sai $1{,}5 / 4{,}5$, không đúng quy luật suy giảm hàm mũ của sóng âm trong mô.",
+      "D": "$25\\%$ ($1/4$) là cường độ còn lại sau $2$ lớp nửa giá trị ($3{,}0\\text{ cm}$), chưa đủ $4{,}5\\text{ cm}$."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-364",
+    "sourceNumber": 364,
+    "chapterId": "sieu-am",
+    "chapterName": "Chương 4: Siêu âm trong y dược học",
+    "prompt": "Khi siêu âm Doppler dòng máu chảy ở độ sâu lớn mà tần số lặp xung ($PRF$) của máy đặt quá thấp so với tốc độ dòng chảy cao, hiện tượng nhiễu ảnh nào xuất hiện trên phổ và ảnh màu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hiện tượng gập phổ (aliasing): đỉnh vận tốc cao bị cắt cụt và đảo ngược chiều sang phía đối diện."
+      },
+      {
+        "key": "B",
+        "text": "Vận tốc đo được tự động giảm về đúng $0\\text{ cm/s}$."
+      },
+      {
+        "key": "C",
+        "text": "Màn hình tự động tắt hẳn đầu dò do quá nhiệt."
+      },
+      {
+        "key": "D",
+        "text": "Sóng siêu âm biến thành tia gamma đâm xuyên qua xương."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo định lý lấy mẫu Nyquist, độ dịch tần Doppler tối đa đo chính xác được là $PRF/2$. Khi $\\Delta f > PRF/2$, tín hiệu bị lấy mẫu thiếu (aliasing) khiến đỉnh phổ bị cắt gập sang cực âm ngược chiều trên màn hình.",
+    "optionExplanations": {
+      "B": "Tín hiệu vẫn hiển thị giá trị gập sai chiều hoặc sai phổ chứ không biến mất về $0\\text{ cm/s}$.",
+      "C": "Aliasing là hiện tượng xử lý tín hiệu lấy mẫu xung chứ không làm ngắt nguồn đầu dò.",
+      "D": "Tần số lặp xung thấp không thể biến đổi sóng cơ học thành bức xạ điện từ hạt nhân."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-365",
+    "sourceNumber": 365,
+    "chapterId": "sieu-am",
+    "chapterName": "Chương 4: Siêu âm trong y dược học",
+    "prompt": "Để đầu dò siêu âm phát cộng hưởng hiệu quả nhất ở bước sóng $\\lambda$ trong tinh thể áp điện, bề dày $d$ của bản tinh thể gốm áp điện thường được chế tạo bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đúng $10$ lần bước sóng ($d = 10\\lambda$)."
+      },
+      {
+        "key": "B",
+        "text": "Một trăm bước sóng ($d = 100\\lambda$)."
+      },
+      {
+        "key": "C",
+        "text": "Bằng không ($d = 0$)."
+      },
+      {
+        "key": "D",
+        "text": "Nửa bước sóng ($d = \\lambda / 2$)."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Khi bề dày tinh thể áp điện bằng một nửa bước sóng ($d = \\lambda/2$), hai mặt tự do của bản tinh thể dao động ngược pha với biên độ cực đại, tạo sóng dừng cộng hưởng cơ bản giúp hiệu suất phát và thu năng lượng cao nhất.",
+    "optionExplanations": {
+      "A": "Chế tạo ở $d = 10\\lambda$ làm suy giảm nội tại lớn và mất cộng hưởng cơ bản sắc nét tại tần số danh định.",
+      "B": "Tinh thể quá dày ($100\\lambda$) có tần số cộng hưởng cơ bản cực thấp, không dùng cho đầu dò y sinh $\\text{MHz}$.",
+      "C": "Bề dày bằng $0$ là vô nghĩa vật lý vì không có vật liệu tinh thể để phát sinh hiệu ứng áp điện."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-366",
+    "sourceNumber": 366,
+    "chapterId": "sieu-am",
+    "chapterName": "Chương 4: Siêu âm trong y dược học",
+    "prompt": "Trong siêu âm điều trị, hiện tượng **tạo lỗ khí (cavitation)** khi sóng siêu âm cường độ cao đi qua mô chứa dịch có thể gây tác dụng nào nếu không kiểm soát liều?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Làm đông đặc toàn bộ nước trong tế bào thành tinh thể băng."
+      },
+      {
+        "key": "B",
+        "text": "Hình thành và nổ vỡ vi bọt khí ở pha giãn áp, sinh áp suất xung kích cục bộ và gốc tự do phá hủy tế bào."
+      },
+      {
+        "key": "C",
+        "text": "Làm giảm thân nhiệt bệnh nhân xuống dưới $20\\,^\\circ\\text{C}$."
+      },
+      {
+        "key": "D",
+        "text": "Biến đổi mọi phân tử nước thành khí hydro bay ra khỏi da."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Ở pha áp suất âm của sóng siêu âm mạnh, khí hòa tan tách ra thành vi bọt; khi bọt khí sụp đổ đột ngột (cavitation bất ổn định), nhiệt độ và áp suất cục bộ tăng rất cao gây xé rách màng tế bào và tạo gốc tự do.",
+    "optionExplanations": {
+      "A": "Siêu âm truyền năng lượng cơ học và nhiệt làm ấm mô chứ không làm đóng băng nước nội bào.",
+      "C": "Siêu âm cường độ cao tạo nhiệt cục bộ làm tăng nhiệt độ mô chứ không gây hạ thân nhiệt.",
+      "D": "Tạo lỗ khí chỉ làm khí hòa tan kết tụ thành vi bọt vật lý tạm thời, không điện phân nước thành khí hydro bay qua da."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-367",
+    "sourceNumber": 367,
+    "chapterId": "sieu-am",
+    "chapterName": "Chương 4: Siêu âm trong y dược học",
+    "prompt": "Vì sao máy siêu âm sản khoa hiển thị hai chỉ số an toàn **TI** (Thermal Index) và **MI** (Mechanical Index) trên màn hình?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Để hiển thị liều chiếu tia X tích lũy tính bằng millisievert."
+      },
+      {
+        "key": "B",
+        "text": "Để đo chiều dài xương đùi và chu vi vòng đầu của thai nhi theo đơn vị milimet."
+      },
+      {
+        "key": "C",
+        "text": "Để bác sĩ giám sát đồng thời nguy cơ tăng nhiệt mô thai nhi ($TI$) và nguy cơ tạo lỗ khí cơ học ($MI$)."
+      },
+      {
+        "key": "D",
+        "text": "Để đo nhịp tim của kỹ thuật viên đang cầm đầu dò."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Hai cơ chế sinh học chính của siêu âm là sinh nhiệt ($TI$ = tỉ số công suất âm phát trên công suất đủ làm tăng nhiệt độ mô $1\\,^\\circ\\text{C}$) và hiệu ứng cơ học tạo lỗ khí ($MI \\propto P_{\\text{âm cực đại}} / \\sqrt{f}$). Giữ $TI, MI$ thấp đảm bảo an toàn tối đa cho thai nhi.",
+    "optionExplanations": {
+      "A": "Siêu âm không sử dụng bức xạ ion hóa tia X nên không có liều millisievert.",
+      "B": "Các thông số sinh trắc học thai nhi được đo thủ công bằng con trỏ trên ảnh B-mode, không phải chỉ số an toàn TI/MI.",
+      "D": "TI và MI đánh giá tác động năng lượng chùm tia lên mô người bệnh được khảo sát, không đo nhịp tim người vận hành."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-368",
+    "sourceNumber": 368,
+    "chapterId": "sieu-am",
+    "chapterName": "Chương 4: Siêu âm trong y dược học",
+    "prompt": "Trong thính học, đơn vị **phon** đo độ to cảm nhận (loudness level) được định nghĩa như thế nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bằng bình phương áp suất khí quyển tại tai ngoài."
+      },
+      {
+        "key": "B",
+        "text": "Bằng mức cường độ âm tính theo $\\text{dB}$ của một âm chuẩn tần số $1\\,000\\text{ Hz}$ gây cảm giác nghe to ngang bằng."
+      },
+      {
+        "key": "C",
+        "text": "Bằng tần số dao động của màng nhĩ tính theo héc."
+      },
+      {
+        "key": "D",
+        "text": "Là đơn vị đo chiều dài ống tai ngoài của người trưởng thành."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Vì độ nhạy của tai người phụ thuộc mạnh vào tần số (nhạy nhất vùng $1\\text{--}4\\text{ kHz}$), đơn vị phon chuẩn hóa độ to chủ quan: một âm ở bất kỳ tần số nào có độ to bằng âm chuẩn $1\\,000\\text{ Hz}$ mức $40\\text{ dB}$ thì có mức độ to là $40\\text{ phon}$.",
+    "optionExplanations": {
+      "A": "Áp suất khí quyển không dùng để định nghĩa thang độ to cảm nhận sinh lý phon.",
+      "C": "Tần số dao động đo bằng $\\text{Hz}$ quyết định độ cao (pitch) của âm chứ không phải đơn vị phon.",
+      "D": "Phon là đơn vị thính học tâm vật lý về độ to của âm thanh, không phải đơn vị đo chiều dài giải phẫu."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-369",
+    "sourceNumber": 369,
+    "chapterId": "sieu-am",
+    "chapterName": "Chương 4: Siêu âm trong y dược học",
+    "prompt": "Ba xương con trong tai giữa (búa, đe, bàn đạp) kết hợp với tỉ lệ diện tích màng nhĩ lớn hơn cửa sổ bầu dục khoảng $17\\text{--}20$ lần có chức năng vật lý chính là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chuyển đổi sóng âm thành tia tử ngoại chiếu lên dây thần kinh thính giác."
+      },
+      {
+        "key": "B",
+        "text": "Khuếch đại áp suất âm để khắc phục sự chênh lệch trở kháng âm rất lớn giữa không khí tai ngoài và nội dịch ốc tai."
+      },
+      {
+        "key": "C",
+        "text": "Tạo ra âm thanh siêu âm $5\\text{ MHz}$ phát ngược ra không khí."
+      },
+      {
+        "key": "D",
+        "text": "Ngăn không cho bất kỳ sóng âm nào đi vào ốc tai để bảo vệ tai trong."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Nếu sóng âm từ không khí đập thẳng vào dịch ốc tai (trở kháng âm lớn gấp hàng nghìn lần không khí), hơn $99\\%$ năng lượng sẽ phản xạ mất. Hệ đòn bẩy xương con và chênh diện tích màng nhĩ / cửa sổ bầu dục giúp khớp trở kháng, tăng áp suất lên khoảng $20\\text{--}25$ lần.",
+    "optionExplanations": {
+      "A": "Hệ tai giữa dẫn truyền cơ học thuần túy, không phát ra bức xạ điện từ tử ngoại.",
+      "C": "Tai người không phải đầu dò phát siêu âm chẩn đoán tần số $\\text{MHz}$.",
+      "D": "Tai giữa dẫn truyền và khuếch đại dao động âm vào ốc tai chứ không chặn hoàn toàn âm thanh."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-370",
+    "sourceNumber": 370,
+    "chapterId": "sieu-am",
+    "chapterName": "Chương 4: Siêu âm trong y dược học",
+    "prompt": "Khi kiểm tra mạch máu nhỏ nông dưới da (như động mạch quay, tuyến giáp ở độ sâu $1\\text{--}3\\text{ cm}$) và mạch sâu trong ổ bụng ($12\\text{--}15\\text{ cm}$), việc lựa chọn tần số đầu dò siêu âm nào là hợp lý nhất?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dùng một tần số $20\\text{ Hz}$ hạ âm cho cả hai trường hợp."
+      },
+      {
+        "key": "B",
+        "text": "Đầu dò $2\\text{ MHz}$ cho mô nông và $15\\text{ MHz}$ cho ổ bụng sâu để nhìn rõ xương chậu."
+      },
+      {
+        "key": "C",
+        "text": "Tần số càng cao thì đâm xuyên càng sâu nên dùng $20\\text{ MHz}$ cho mọi cơ quan sâu."
+      },
+      {
+        "key": "D",
+        "text": "Đầu dò $10\\text{--}12\\text{ MHz}$ cho mô nông (độ phân giải cao); đầu dò $2\\text{--}3{,}5\\text{ MHz}$ cho ổ bụng sâu (độ xuyên sâu tốt)."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Tần số càng cao thì bước sóng càng ngắn nên độ phân giải trục càng nét, nhưng hệ số hấp thụ trong mô tỉ lệ thuận với tần số nên suy giảm nhanh. Do đó khảo sát nông dùng tần số cao ($10\\text{--}12\\text{ MHz}$), còn sâu dùng tần số thấp ($2\\text{--}3{,}5\\text{ MHz}$).",
+    "optionExplanations": {
+      "A": "$20\\text{ Hz}$ là hạ âm có bước sóng dài hàng chục mét, không thể tạo ảnh siêu âm chi tiết.",
+      "B": "Đặt ngược quy luật: $15\\text{ MHz}$ bị mô mềm hấp thụ hết ngay ở vài $\\text{cm}$ đầu, không thể tới được ổ bụng sâu $15\\text{ cm}$.",
+      "C": "Tần số cao cho độ phân giải cao nhưng đâm xuyên nông hơn, không phải đâm xuyên sâu hơn."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-371",
+    "sourceNumber": 371,
+    "chapterId": "sieu-am",
+    "chapterName": "Chương 4: Siêu âm trong y dược học",
+    "prompt": "Trong siêu âm xung (pulsed-wave), tốc độ truyền âm trung bình trong mô mềm là $c = 1\\,540\\text{ m/s}$. Một xung âm đi từ đầu dò tới gan và phản xạ trở về mất tổng thời gian $t = 130\\,\\mu\\text{s}$. Độ sâu của cấu trúc phản xạ là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$20\\text{ cm}$ ($0{,}20\\text{ m}$)."
+      },
+      {
+        "key": "B",
+        "text": "$5\\text{ cm}$ ($0{,}05\\text{ m}$)."
+      },
+      {
+        "key": "C",
+        "text": "$10\\text{ cm}$ ($0{,}10\\text{ m}$)."
+      },
+      {
+        "key": "D",
+        "text": "$1{,}0\\text{ m}$."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Quãng đường cả đi lẫn về là $2d = c \\cdot t = 1\\,540 \\times 130 \\times 10^{-6} = 0{,}2002\\text{ m}$. Do đó độ sâu của mặt phản xạ là $d = 0{,}2002 / 2 \\approx 0{,}10\\text{ m} = 10\\text{ cm}$.",
+    "optionExplanations": {
+      "A": "$20\\text{ cm}$ là tổng quãng đường cả đi và về ($c \\cdot t$), quên chia đôi cho $2$ chiều truyền.",
+      "B": "$5\\text{ cm}$ là do chia nhầm cho $4$ thay vì chia cho $2$.",
+      "D": "$1{,}0\\text{ m}$ bị sai lệch một bậc độ lớn ($10$ lần) khi đổi đơn vị microgiây sang giây."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-372",
+    "sourceNumber": 372,
+    "chapterId": "sieu-am",
+    "chapterName": "Chương 4: Siêu âm trong y dược học",
+    "prompt": "Hiện tượng **tăng âm phía sau (posterior acoustic enhancement)** trên ảnh siêu âm thường gặp khi chùm tia đi qua cấu trúc nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cấu trúc chứa dịch đồng nhất (như nang nước, bàng quang, túi mật) có độ suy giảm âm rất thấp."
+      },
+      {
+        "key": "B",
+        "text": "Túi khí trong lòng ruột phản xạ gần như toàn bộ chùm tia."
+      },
+      {
+        "key": "C",
+        "text": "Xương sườn đặc có trở kháng âm cực lớn."
+      },
+      {
+        "key": "D",
+        "text": "Viên sỏi thận canxi đặc chắc hấp thụ và phản xạ hầu hết sóng âm."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Dịch lỏng trong nang hoặc bàng quang hấp thụ sóng âm rất ít so với mô đặc xung quanh. Khi chùm tia ra khỏi nang, năng lượng còn lại mạnh hơn vùng lân cận ở cùng độ sâu nên tạo dải tăng sáng phía sau.",
+    "optionExplanations": {
+      "B": "Khí trong ruột phản xạ gần như $100\\%$ năng lượng sóng tạo bóng cản âm dơ phía sau chứ không tăng sáng.",
+      "C": "Xương đặc tạo bóng cản âm phía sau do mất hầu hết năng lượng chùm tia tại bề mặt xương.",
+      "D": "Sỏi canxi phản xạ và hấp thụ mạnh làm phía sau sỏi bị tối đen (bóng cản âm), ngược lại với tăng âm sau."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-373",
+    "sourceNumber": 373,
+    "chapterId": "sieu-am",
+    "chapterName": "Chương 4: Siêu âm trong y dược học",
+    "prompt": "Độ phân giải dọc trục (axial resolution) của máy siêu âm được cải thiện rõ rệt nhất bằng cách nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Giảm chiều dài xung không gian (SPL) bằng cách tăng tần số phát và giảm số chu kỳ trong mỗi xung."
+      },
+      {
+        "key": "B",
+        "text": "Giảm tần số phát từ $10\\text{ MHz}$ xuống $0{,}5\\text{ MHz}$."
+      },
+      {
+        "key": "C",
+        "text": "Kéo dài thời gian mỗi xung lên thật dài."
+      },
+      {
+        "key": "D",
+        "text": "Không sử dụng lớp vật liệu giảm chấn (backing material) sau tinh thể áp điện."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Độ phân giải dọc trục bằng một nửa chiều dài xung không gian ($SPL/2 = n\\lambda/2$). Dùng xung ngắn (ít chu kỳ $n$, nhờ lớp giảm chấn phía sau tinh thể) và tần số cao (bước sóng $\\lambda$ ngắn) cho phép phân biệt hai điểm nằm sát nhau dọc tia.",
+    "optionExplanations": {
+      "B": "Giảm tần số làm bước sóng $\\lambda$ dài ra, khiến độ phân giải dọc trục kém đi.",
+      "C": "Xung càng dài thì hai xung phản xạ từ hai cấu trúc sát nhau càng dễ chồng chập lên nhau, làm mờ độ phân giải trục.",
+      "D": "Thiếu lớp giảm chấn khiến tinh thể rung kéo dài (hệ số $Q$ cao), làm xung phát dài ra và giảm độ phân giải trục."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-374",
+    "sourceNumber": 374,
+    "chapterId": "sieu-am",
+    "chapterName": "Chương 4: Siêu âm trong y dược học",
+    "prompt": "Một sóng âm truyền từ không khí (vận tốc $340\\text{ m/s}$) đi vào nước (vận tốc $1\\,500\\text{ m/s}$). Đại lượng nào của sóng âm **không thay đổi** và đại lượng nào **tăng lên**?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tần số $f$ không đổi; bước sóng $\\lambda$ tăng lên."
+      },
+      {
+        "key": "B",
+        "text": "Cả tần số $f$ và bước sóng $\\lambda$ đều giảm xuống $0$."
+      },
+      {
+        "key": "C",
+        "text": "Tần số $f$ tăng gấp $4{,}4$ lần; bước sóng $\\lambda$ giữ nguyên."
+      },
+      {
+        "key": "D",
+        "text": "Bước sóng $\\lambda$ không đổi; tần số $f$ giảm đi."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Khi sóng truyền qua ranh giới hai môi trường, tần số $f$ do nguồn phát quy định nên luôn giữ nguyên không đổi. Vì vận tốc truyền trong nước lớn hơn không khí, theo $\\lambda = v / f$, bước sóng $\\lambda$ tăng tỉ lệ thuận với vận tốc.",
+    "optionExplanations": {
+      "B": "Sóng âm vẫn tiếp tục truyền trong nước với vận tốc nhanh hơn chứ không bị triệt tiêu bước sóng và tần số.",
+      "C": "Tần số là bất biến qua mặt phân cách môi trường; đại lượng tăng theo vận tốc là bước sóng $\\lambda$.",
+      "D": "Bước sóng $\\lambda$ luôn thay đổi theo vận tốc truyền âm của môi trường, không giữ nguyên khi đổi môi trường."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-375",
+    "sourceNumber": 375,
+    "chapterId": "sieu-am",
+    "chapterName": "Chương 4: Siêu âm trong y dược học",
+    "prompt": "Một công nhân đứng gần máy xay dược liệu ồn ào có mức cường độ âm $90\\text{ dB}$, sau đó chuyển sang phòng yên tĩnh có mức $50\\text{ dB}$. Cường độ âm vật lý $I$ ($\\text{W/m}^2$) tại phòng yên tĩnh nhỏ hơn nơi máy xay bao nhiêu lần?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$1{,}8$ lần."
+      },
+      {
+        "key": "B",
+        "text": "$1\\,000$ lần ($10^3$)."
+      },
+      {
+        "key": "C",
+        "text": "$40$ lần."
+      },
+      {
+        "key": "D",
+        "text": "$10\\,000$ lần ($10^4$)."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Hiệu mức cường độ âm là $\\Delta L = 90 - 50 = 40\\text{ dB} = 4\\text{ B}$. Theo công thức $L = 10\\log_{10}(I/I_0)$, tỉ số cường độ âm vật lý là $I_1 / I_2 = 10^{\\Delta L / 10} = 10^{40/10} = 10^4 = 10\\,000$ lần.",
+    "optionExplanations": {
+      "A": "$1{,}8$ là phép chia tuyến tính sai $90/50$, không đúng bản chất hàm logarit của mức cường độ âm.",
+      "B": "$10^3$ ứng với chênh lệch $30\\text{ dB}$, trong khi chênh lệch thực tế của đề bài là $40\\text{ dB}$.",
+      "C": "$40$ chỉ là hiệu số đơn vị decibel ($90 - 50$), quên chuyển đổi từ thang logarit sang tỉ số cường độ lũy thừa $10$."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-376",
+    "sourceNumber": 376,
+    "chapterId": "dien-tu",
+    "chapterName": "Chương 5: Điện và từ trong y - dược học",
+    "prompt": "Theo phương trình Nernst ở $37\\,^\\circ\\text{C}$, với tỉ số nồng độ kali $[\\text{K}^+]_{\\text{trong}} / [\\text{K}^+]_{\\text{ngoài}} = 30$, thế cân bằng điện hóa $E_{\\text{K}}$ của ion $\\text{K}^+$ (hóa trị $+1$) nằm trong khoảng nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Khoảng $+61{,}5\\text{ mV}$."
+      },
+      {
+        "key": "B",
+        "text": "Bằng $0\\text{ mV}$."
+      },
+      {
+        "key": "C",
+        "text": "Khoảng $+90\\text{ mV}$ (mặt trong màng dương)."
+      },
+      {
+        "key": "D",
+        "text": "Khoảng $-90\\text{ mV}$ (mặt trong màng âm so với mặt ngoài)."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Áp dụng công thức Nernst ở $37\\,^\\circ\\text{C}$ cho cation hóa trị $+1$: $E_{\\text{K}} = -61{,}5\\log_{10}\\left(\\frac{[\\text{K}^+]_{\\text{trong}}}{[\\text{K}^+]_{\\text{ngoài}}}\\right) = -61{,}5 \\times \\log_{10}(30) \\approx -61{,}5 \\times 1{,}477 \\approx -90{,}8\\text{ mV}$.",
+    "optionExplanations": {
+      "A": "$+61{,}5\\text{ mV}$ gần với thế cân bằng của $\\text{Na}^+$ (khi ngoài cao gấp $10$ lần trong), không phải của $\\text{K}^+$.",
+      "B": "Thế cân bằng chỉ bằng $0\\text{ mV}$ khi nồng độ ion hai bên màng hoàn toàn bằng nhau.",
+      "C": "Dấu dương bị ngược cực tính điện thế vì $\\text{K}^+$ khuếch tán ra ngoài mang theo điện tích dương, để lại mặt trong màng âm."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-377",
+    "sourceNumber": 377,
+    "chapterId": "dien-tu",
+    "chapterName": "Chương 5: Điện và từ trong y - dược học",
+    "prompt": "Phương trình **Goldman–Hodgkin–Katz (GHK)** xác định điện thế nghỉ màng tế bào thực tế (khoảng $-70\\text{ mV}$) khác với thế cân bằng $E_{\\text{K}} \\approx -90\\text{ mV}$ ở điểm nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tính đồng thời đóng góp của nhiều ion ($\\text{K}^+, \\text{Na}^+, \\text{Cl}^-$) có trọng số theo độ thấm màng $P_i$ của từng ion."
+      },
+      {
+        "key": "B",
+        "text": "Chỉ phụ thuộc duy nhất vào nồng độ ion $\\text{Ca}^{2+}$ mà bỏ qua $\\text{K}^+$ và $\\text{Na}^+$."
+      },
+      {
+        "key": "C",
+        "text": "Bỏ qua hoàn toàn vai trò nhiệt độ tuyệt đối $T$ của cơ thể."
+      },
+      {
+        "key": "D",
+        "text": "Cho thấy độ thấm của $\\text{Na}^+$ lúc nghỉ lớn gấp $100$ lần độ thấm của $\\text{K}^+$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Lúc nghỉ, màng tế bào thấm $\\text{K}^+$ rất mạnh nhưng vẫn có độ rò rỉ nhỏ đối với $\\text{Na}^+$ ($P_{\\text{K}} : P_{\\text{Na}} \\approx 1 : 0{,}04$). Dòng $\\text{Na}^+$ rò rỉ đi vào kéo điện thế nghỉ từ $-90\\text{ mV}$ lên khoảng $-70\\text{ mV}$ theo phương trình GHK.",
+    "optionExplanations": {
+      "B": "Điện thế nghỉ chủ yếu do $\\text{K}^+$, $\\text{Na}^+$ và $\\text{Cl}^-$ quyết định chứ không bỏ qua kali và natri.",
+      "C": "Thừa số $RT/F$ trong phương trình GHK phụ thuộc trực tiếp vào nhiệt độ tuyệt đối $T$.",
+      "D": "Lúc nghỉ $P_{\\text{K}}$ lớn hơn $P_{\\text{Na}}$ nhiều lần; chỉ ở pha khử cực điện thế hoạt động thì $P_{\\text{Na}}$ mới tăng vọt."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-378",
+    "sourceNumber": 378,
+    "chapterId": "dien-tu",
+    "chapterName": "Chương 5: Điện và từ trong y - dược học",
+    "prompt": "Một bệnh nhân bị **tăng kali máu nặng** ($[\\text{K}^+]_{\\text{ngoài}}$ tăng cao bất thường). Theo phương trình Nernst và điện sinh lý tim, tác động ban đầu lên điện thế nghỉ màng cơ tim là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Điện thế nghỉ trở nên cực kỳ âm hơn (tăng phân cực xuống $-150\\text{ mV}$)."
+      },
+      {
+        "key": "B",
+        "text": "Điện thế nghỉ không hề bị ảnh hưởng bởi nồng độ $\\text{K}^+$ ngoại bào."
+      },
+      {
+        "key": "C",
+        "text": "Bơm $\\text{Na}^+/\\text{K}^+$ đảo chiều bơm $\\text{K}^+$ thành $\\text{Ca}^{2+}$."
+      },
+      {
+        "key": "D",
+        "text": "Điện thế nghỉ trở nên ít âm hơn (khử cực một phần), làm bất hoạt kênh $\\text{Na}^+$ nhanh và dễ gây loạn nhịp hoặc ngừng tim."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Khi $[\\text{K}^+]_{\\text{ngoài}}$ tăng, tỉ số $[\\text{K}^+]_{\\text{trong}}/[\\text{K}^+]_{\\text{ngoài}}$ giảm làm $E_{\\text{K}}$ bớt âm hơn (ví dụ từ $-90\\text{ mV}$ lên $-60\\text{ mV}$). Khử cực kéo dài làm đóng cổng bất hoạt của kênh $\\text{Na}^+$, giảm tính kích thích và dẫn truyền tim.",
+    "optionExplanations": {
+      "A": "Tăng phân cực (điện thế âm hơn) xảy ra khi hạ $\\text{K}^+$ máu nhẹ, còn tăng $\\text{K}^+$ máu làm màng bớt âm.",
+      "B": "Màng lúc nghỉ nhạy nhất với $\\text{K}^+$ nên thay đổi nhỏ của $[\\text{K}^+]_{\\text{ngoài}}$ làm dịch chuyển rõ rệt điện thế nghỉ.",
+      "C": "Bơm $\\text{Na}^+/\\text{K}^+$-ATPase chỉ vận chuyển đặc hiệu ion natri và kali, không thể hoán đổi thành canxi."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-379",
+    "sourceNumber": 379,
+    "chapterId": "dien-tu",
+    "chapterName": "Chương 5: Điện và từ trong y - dược học",
+    "prompt": "Bao **myelin** quấn quanh sợi trục thần kinh làm tăng điện trở màng $R_m$ và giảm điện dung màng $C_m$. Điều này giúp xung thần kinh dẫn truyền nhanh hơn nhờ cơ chế nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Biến đổi xung điện thành sóng siêu âm chạy trong lõi sợi trục."
+      },
+      {
+        "key": "B",
+        "text": "Làm cho sợi trục trở thành siêu dẫn có điện trở dọc trục bằng không."
+      },
+      {
+        "key": "C",
+        "text": "Tăng hằng số chiều dài $\\lambda = \\sqrt{R_m / R_i}$ và giảm dòng rò qua màng, cho phép xung nhảy cóc giữa các eo Ranvier."
+      },
+      {
+        "key": "D",
+        "text": "Triệt tiêu hoàn toàn các kênh $\\text{Na}^+$ tại các eo Ranvier."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Lớp myelin cách điện dày làm tăng mạnh $R_m$ và giảm $C_m$, giúp dòng điện tại chỗ lan xa dọc bào tương ($\\lambda$ lớn) mà không rò ra ngoài và nạp điện nhanh ở eo Ranvier kế tiếp (nơi tập trung dày đặc kênh $\\text{Na}^+$), tạo dẫn truyền nhảy cóc.",
+    "optionExplanations": {
+      "A": "Dẫn truyền thần kinh là quá trình điện hóa màng tế bào chứ không phải sóng cơ học siêu âm.",
+      "B": "Bào tương sợi trục vẫn là dung dịch điện giải có điện trở nội $R_i$ hữu hạn, không phải vật liệu siêu dẫn.",
+      "D": "Các eo Ranvier không có myelin chính là nơi tập trung mật độ kênh $\\text{Na}^+$ rất cao để tái tạo điện thế hoạt động."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-380",
+    "sourceNumber": 380,
+    "chapterId": "dien-tu",
+    "chapterName": "Chương 5: Điện và từ trong y - dược học",
+    "prompt": "Khi đo **trở kháng sinh học (bioimpedance)** cơ thể bằng dòng xoay chiều tần số thấp ($1\\text{ kHz}$) so với tần số cao ($500\\text{ kHz}$), đường đi của dòng điện khác nhau thế nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ở tần số thấp dòng chủ yếu đi qua dịch ngoại bào vì màng tế bào cản như tụ điện; ở tần số cao dòng xuyên qua cả dịch nội bào."
+      },
+      {
+        "key": "B",
+        "text": "Ở tần số thấp dòng đi xuyên qua nhân tế bào còn ở tần số cao chỉ đi trên bề mặt da."
+      },
+      {
+        "key": "C",
+        "text": "Ở tần số cao dòng điện bị chặn hoàn toàn bởi lớp màng lipid."
+      },
+      {
+        "key": "D",
+        "text": "Tổng trở mô hoàn toàn không phụ thuộc vào tần số dòng xoay chiều."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo mô hình mạch tương đương Cole–Cole, màng tế bào hoạt động như tụ điện có dung kháng $X_C = \\frac{1}{2\\pi f C_m}$. Ở tần số thấp $X_C$ rất lớn nên dòng đi vòng qua dịch ngoại bào; ở tần số cao $X_C$ nhỏ nên dòng đi xuyên qua cả nội bào.",
+    "optionExplanations": {
+      "B": "Dung kháng màng tế bào giảm theo tần số $1/f$, nên tần số thấp mới là tần số bị màng chắn lại không vào được nội bào.",
+      "C": "Ngược lại, tụ điện màng tế bào dẫn dòng cao tần rất tốt vì $X_C \\to 0$ khi $f$ lớn.",
+      "D": "Mô sinh học vừa có điện trở dịch vừa có điện dung màng tế bào nên tổng trở giảm rõ rệt khi tần số tăng."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-381",
+    "sourceNumber": 381,
+    "chapterId": "dien-tu",
+    "chapterName": "Chương 5: Điện và từ trong y - dược học",
+    "prompt": "Trong **dao mổ điện cao tần** (tần số $300\\text{ kHz}$ – $3\\text{ MHz}$), vì sao dòng điện cường độ lớn có thể cắt đốt mô mà **không** gây điện giật co giật cơ hay rung thất cho bệnh nhân?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Điện trở của tim tăng lên vô cực ở tần số cao."
+      },
+      {
+        "key": "B",
+        "text": "Dòng cao tần làm đông băng toàn bộ mô nên cơ không co được."
+      },
+      {
+        "key": "C",
+        "text": "Chu kỳ đảo chiều của dòng cao tần quá ngắn (cỡ microgiây), không đủ thời gian làm khử cực màng tế bào thần kinh – cơ."
+      },
+      {
+        "key": "D",
+        "text": "Dòng cao tần không mang điện tích nên không tương tác với tế bào sống."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Tế bào thần kinh và cơ cần thời gian kích thích tối thiểu (cỡ mili giây) để mở kênh ion tạo điện thế hoạt động. Dòng cao tần đổi chiều hàng trăm nghìn lần mỗi giây nên chỉ tạo dao động nhiệt (hiệu ứng Joule) cắt đốt mô mà không kích thích cơ tim.",
+    "optionExplanations": {
+      "A": "Ở tần số cao, tổng trở của mô tim thực chất giảm xuống nhờ điện dung màng chứ không tăng lên vô cực.",
+      "B": "Dao mổ điện tạo nhiệt độ cao làm bốc hơi nước tế bào tức thời (cắt) hoặc đông protein (cầm máu), không làm đông băng.",
+      "D": "Dòng cao tần vẫn là dòng chuyển động dao động của các ion trong mô sinh học và tỏa nhiệt Joule rất mạnh."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-382",
+    "sourceNumber": 382,
+    "chapterId": "dien-tu",
+    "chapterName": "Chương 5: Điện và từ trong y - dược học",
+    "prompt": "Khi có dòng điện xoay chiều $50\\text{ Hz}$ đi qua cơ thể người, ngưỡng cường độ dòng điện qua lồng ngực từ khoảng $50\\text{--}100\\text{ mA}$ có thể gây tử vong tức thì chủ yếu do cơ chế nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Làm giảm nhiệt độ tim xuống $0\\,^\\circ\\text{C}$."
+      },
+      {
+        "key": "B",
+        "text": "Biến toàn bộ nước trong máu thành khí oxy tinh khiết."
+      },
+      {
+        "key": "C",
+        "text": "Làm tan chảy hoàn toàn xương sườn trong lồng ngực."
+      },
+      {
+        "key": "D",
+        "text": "Gây rung thất (rối loạn nhịp tim mất khả năng bơm máu) và co cứng cơ hô hấp."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Tần số $50\\text{--}60\\text{ Hz}$ nằm đúng trong vùng nhạy cảm kích thích nhất của cơ tim và cơ vân. Dòng $50\\text{--}100\\text{ mA}$ qua tim phá vỡ đồng bộ khử cực gây rung thất dẫn tới ngừng tuần hoàn trong vài phút.",
+    "optionExplanations": {
+      "A": "Dòng điện chạy qua điện trở mô luôn tỏa nhiệt (hoặc kích thích cơ tim) chứ không làm lạnh tim.",
+      "B": "Dòng xoay chiều $50\\text{ Hz}$ không điện phân máu thành khí oxy tinh khiết như bình điện phân một chiều.",
+      "C": "Ở cường độ vài chục miliampe, tác dụng nhiệt Joule không đủ làm nóng chảy xương; nguy hiểm chính là rối loạn kích thích điện sinh học."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-383",
+    "sourceNumber": 383,
+    "chapterId": "dien-tu",
+    "chapterName": "Chương 5: Điện và từ trong y - dược học",
+    "prompt": "Trong định luật điện di các phân tử thuốc mang điện dưới dòng một chiều, vận tốc di chuyển $v$ của ion tỉ lệ thuận với cường độ điện trường $E$ và điện tích $q$, tỉ lệ nghịch với bán kính ion $r$ và độ nhớt $\\eta$. Hệ thức đúng là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$v = \\frac{q E}{6\\pi\\eta r}$."
+      },
+      {
+        "key": "B",
+        "text": "$v = \\frac{6\\pi\\eta r}{q E}$."
+      },
+      {
+        "key": "C",
+        "text": "$v = \\frac{q r^2}{\\eta E}$."
+      },
+      {
+        "key": "D",
+        "text": "$v = 6\\pi\\eta r q E$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Khi ion đạt vận tốc giới hạn ổn định, lực điện trường $F_{\\text{điện}} = qE$ cân bằng với lực cản nhớt Stokes $F_{\\text{cản}} = 6\\pi\\eta r v$, suy ra $v = \\frac{q E}{6\\pi\\eta r}$. Các ion nhỏ, điện tích lớn di chuyển nhanh hơn.",
+    "optionExplanations": {
+      "B": "Biểu thức bị lộn ngược hoàn toàn: sẽ cho kết quả ion đi nhanh hơn khi tắt điện trường ($E \\to 0$), vô lý.",
+      "C": "Cường độ điện trường $E$ là lực đẩy phải nằm ở tử số và $r$ là lực cản bậc một nằm ở mẫu số.",
+      "D": "Độ nhớt $\\eta$ và bán kính $r$ cản trở chuyển động nên phải nằm ở mẫu số chứ không thể nằm ở tử số."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-384",
+    "sourceNumber": 384,
+    "chapterId": "dien-tu",
+    "chapterName": "Chương 5: Điện và từ trong y - dược học",
+    "prompt": "Trong chụp cộng hưởng từ (MRI), vì sao trên ảnh **T1-weighted** thì mô mỡ có tín hiệu sáng trắng còn dịch não tủy (CSF) có màu tối đen?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mô mỡ phản xạ sóng siêu âm mạnh hơn nước."
+      },
+      {
+        "key": "B",
+        "text": "Mô mỡ có thời gian hồi phục dọc $T_1$ rất ngắn (hồi phục nhanh nên tín hiệu mạnh), còn nước tự do trong CSF có $T_1$ rất dài."
+      },
+      {
+        "key": "C",
+        "text": "Mô mỡ chứa nhiều tia X hơn dịch não tủy."
+      },
+      {
+        "key": "D",
+        "text": "Dịch não tủy không chứa nguyên tử hydro nào."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Trên chuỗi xung nhấn mạnh $T_1$ (TR ngắn), mô có thời gian hồi phục dọc $T_1$ ngắn (như mỡ) kịp hồi phục từ hóa dọc trước xung kích thích tiếp theo nên cho tín hiệu sáng; nước tự do có $T_1$ dài hồi phục chậm nên có tín hiệu tối.",
+    "optionExplanations": {
+      "A": "Ảnh MRI dựa trên tín hiệu cộng hưởng từ vô tuyến, không dùng sóng siêu âm.",
+      "C": "MRI hoàn toàn không sử dụng tia X; độ sáng tối phản ánh thời gian hồi phục từ hóa hạt nhân proton.",
+      "D": "Dịch não tủy chủ yếu là nước ($\\text{H}_2\\text{O}$) nên chứa mật độ proton hydro rất cao, chỉ khác ở thời gian $T_1$ dài."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-385",
+    "sourceNumber": 385,
+    "chapterId": "dien-tu",
+    "chapterName": "Chương 5: Điện và từ trong y - dược học",
+    "prompt": "Cặp bản tụ điện sinh học của màng tế bào (hai lớp dịch dẫn điện ngăn bởi lớp kép lipid dày $d \\approx 5\\text{ nm}$, hằng số điện môi $\\varepsilon_r \\approx 3$) có điện dung riêng khoảng $1\\,\\mu\\text{F/cm}^2$. Nếu bề dày $d$ giảm đi một nửa thì điện dung $C$ của màng sẽ:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tăng gấp đôi."
+      },
+      {
+        "key": "B",
+        "text": "Không thay đổi."
+      },
+      {
+        "key": "C",
+        "text": "Giảm đi một nửa."
+      },
+      {
+        "key": "D",
+        "text": "Giảm đi $4$ lần."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo công thức tụ điện phẳng $C = \\frac{\\varepsilon_0 \\varepsilon_r S}{d}$, điện dung $C$ tỉ lệ nghịch với bề dày lớp điện môi $d$. Khi $d$ giảm đi một nửa, hai lớp điện tích trái dấu nằm gần nhau hơn nên $C$ tăng gấp đôi.",
+    "optionExplanations": {
+      "B": "Thay đổi bề dày lớp cách điện lipid làm thay đổi trực tiếp khả năng tích điện của màng.",
+      "C": "Điện dung tỉ lệ nghịch chứ không tỉ lệ thuận với khoảng cách giữa hai bản tụ $d$.",
+      "D": "Bề dày $d$ nằm ở bậc nhất trong công thức tụ điện phẳng, không có lũy thừa bậc hai."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-386",
+    "sourceNumber": 386,
+    "chapterId": "dien-tu",
+    "chapterName": "Chương 5: Điện và từ trong y - dược học",
+    "prompt": "Khác với sóng **điện thế hoạt động** (tuân theo quy luật tất cả hoặc không), **điện thế sau synap kích thích (EPSP)** hoặc điện thế thụ thể có đặc điểm nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Lan truyền dọc sợi trục dài hàng mét mà không hề suy giảm biên độ."
+      },
+      {
+        "key": "B",
+        "text": "Luôn có giai đoạn trơ tuyệt đối khiến không thể cộng gộp hai xung liên tiếp."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ xuất hiện khi cắt đứt hoàn toàn sợi trục thần kinh."
+      },
+      {
+        "key": "D",
+        "text": "Có biên độ biến thiên theo cường độ kích thích (điện thế bậc thang), có thể cộng gộp không gian/thời gian và suy giảm theo khoảng cách."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Điện thế tại synap và thụ thể là điện thế cục bộ (graded potential): càng nhiều chất dẫn truyền gắn vào thụ thể thì biên độ càng lớn, lan truyền thụ động suy giảm theo hàm mũ khoảng cách và có thể cộng hưởng đạt ngưỡng kích hoạt điện thế hoạt động tại gò sợi trục.",
+    "optionExplanations": {
+      "A": "Lan truyền không suy giảm biên độ là đặc trưng của điện thế hoạt động tái tạo dọc sợi trục, không phải điện thế cục bộ.",
+      "B": "Điện thế cục bộ không có giai đoạn trơ tuyệt đối nên mới cộng gộp được theo thời gian và không gian.",
+      "C": "EPSP là cơ chế truyền tin sinh lý bình thường tại mọi synap hóa học còn nguyên vẹn."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-387",
+    "sourceNumber": 387,
+    "chapterId": "dien-tu",
+    "chapterName": "Chương 5: Điện và từ trong y - dược học",
+    "prompt": "Khi đặt một **máy đo điện tâm đồ (ECG)** chuẩn để ghi chuyển đạo $D_I$ (đo hiệu điện thế giữa tay trái $L$ và tay phải $R$: $U_I = V_L - V_R$), nếu véc tơ khử cực tim hướng từ phải sang trái thì trên điện tâm đồ ghi được:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sóng dương ($U_I > 0$, đỉnh hướng lên trên)."
+      },
+      {
+        "key": "B",
+        "text": "Đường thẳng đẳng điện bằng $0$ ở mọi lúc."
+      },
+      {
+        "key": "C",
+        "text": "Sóng âm sâu ($U_I < 0$, đỉnh chúc xuống dưới)."
+      },
+      {
+        "key": "D",
+        "text": "Tần số sóng tăng lên gấp đôi tần số tim."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo quy ước lưỡng cực tim (tam giác Einthoven), chuyển đạo $D_I$ có cực dương đặt ở tay trái ($L$) và cực âm ở tay phải ($R$). Khi sóng khử cực hướng về cực dương (từ phải sang trái), máy ghi được sóng dương hướng lên.",
+    "optionExplanations": {
+      "B": "Đường đẳng điện chỉ xuất hiện trong các khoảng không có dòng khử cực hoặc khi véc tơ vuông góc với trục chuyển đạo.",
+      "C": "Sóng âm chỉ ghi được khi véc tơ khử cực hướng ra xa cực dương của chuyển đạo (như ở chuyển đạo $aVR$).",
+      "D": "Hướng của véc tơ quyết định biên độ và dấu của sóng trên chuyển đạo, không làm thay đổi tần số phát nhịp của tim."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-388",
+    "sourceNumber": 388,
+    "chapterId": "dien-tu",
+    "chapterName": "Chương 5: Điện và từ trong y - dược học",
+    "prompt": "Vai trò của **thuốc tương phản từ chứa Gadolinium ($\\text{Gd}^{3+}$)** tiêm tĩnh mạch trong chụp MRI là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hấp thụ hoàn toàn tia X giống thuốc cản quang chứa iod."
+      },
+      {
+        "key": "B",
+        "text": "Phá hủy toàn bộ từ trường của máy MRI xung quanh khối u."
+      },
+      {
+        "key": "C",
+        "text": "Phát ra tia gamma để đầu dò PET đếm trực tiếp."
+      },
+      {
+        "key": "D",
+        "text": "Ion thuận từ $\\text{Gd}^{3+}$ có nhiều electron độc thân làm rút ngắn mạnh thời gian hồi phục $T_1$ của proton lân cận, làm sáng rõ vùng tổn thương trên ảnh $T_1$."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Gadolinium ($\\text{Gd}^{3+}$) có $7$ electron độc thân mang tính thuận từ rất mạnh, tạo từ trường vi mô dao động giúp các proton nước xung quanh giải phóng năng lượng nhanh hơn, rút ngắn $T_1$ và tăng sáng mạnh tại mô tăng sinh mạch hoặc phá vỡ hàng rào máu não.",
+    "optionExplanations": {
+      "A": "Thuốc cản quang hấp thụ tia X (Iod, Bari) dùng cho X-quang/CT, khác với chất tương phản từ MRI.",
+      "B": "Gadolinium tạo tương tác lưỡng cực cục bộ rút ngắn thời gian hồi phục $T_1$, không triệt tiêu từ trường chính $B_0$.",
+      "C": "Gadolinium trong MRI là đồng vị bền không phóng xạ, không phát ra tia gamma như thuốc phóng xạ PET/SPECT."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-389",
+    "sourceNumber": 389,
+    "chapterId": "dien-tu",
+    "chapterName": "Chương 5: Điện và từ trong y - dược học",
+    "prompt": "Theo quy luật **tất cả hoặc không (all-or-none)** của điện thế hoạt động trên một sợi thần kinh đơn lẻ, điều gì xảy ra nếu ta tăng cường độ kích thích lên gấp $3$ lần giá trị ngưỡng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Biên độ điện thế hoạt động tăng lên gấp $3$ lần (từ $+30\\text{ mV}$ lên $+90\\text{ mV}$)."
+      },
+      {
+        "key": "B",
+        "text": "Biên độ của mỗi xung điện thế hoạt động không đổi, nhưng tần số phát xung (số xung trong một giây) có thể tăng lên."
+      },
+      {
+        "key": "C",
+        "text": "Sợi thần kinh ngừng phát xung hoàn toàn khi kích thích vượt ngưỡng."
+      },
+      {
+        "key": "D",
+        "text": "Vận tốc truyền xung trên sợi trục tăng lên gấp $3$ lần."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Khi kích thích đạt ngưỡng, điện thế hoạt động đạt biên độ cực đại cố định (khoảng $+30\\text{ mV}$ do thế cân bằng $\\text{Na}^+$ giới hạn). Hệ thần kinh mã hóa cường độ kích thích mạnh hơn bằng cách tăng tần số phát xung chứ không tăng biên độ từng xung.",
+    "optionExplanations": {
+      "A": "Biên độ xung bị khống chế bởi nồng độ ion $\\text{Na}^+$ và đóng kênh nhanh, không tỉ lệ với cường độ kích thích.",
+      "C": "Kích thích vượt ngưỡng tiếp tục tạo xung bình thường trong giai đoạn ngoài thời kỳ trơ tuyệt đối.",
+      "D": "Vận tốc dẫn truyền phụ thuộc đường kính sợi trục và bao myelin chứ không phụ thuộc cường độ dòng kích thích."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-390",
+    "sourceNumber": 390,
+    "chapterId": "dien-tu",
+    "chapterName": "Chương 5: Điện và từ trong y - dược học",
+    "prompt": "Trong điều trị vật lý trị liệu bằng **điện di ion thuốc**, nếu hoạt chất thuốc tồn tại ở dạng cation dương (ví dụ $\\text{Ca}^{2+}$ hoặc alcaloid proton hóa $\\text{BH}^+$), ta phải đặt dung dịch thuốc ở điện cực nào của nguồn một chiều?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Không cần quan tâm dấu điện tích của thuốc và điện cực."
+      },
+      {
+        "key": "B",
+        "text": "Dùng dòng xoay chiều $50\\text{ Hz}$ để thuốc đi vào nhanh hơn."
+      },
+      {
+        "key": "C",
+        "text": "Đặt ở cực dương (anot) để lực đẩy tĩnh điện đẩy cation thuốc đi sâu vào mô da."
+      },
+      {
+        "key": "D",
+        "text": "Đặt ở cực âm (catot) để đẩy cation thuốc vào cơ thể."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Theo nguyên tắc lực tĩnh điện cùng dấu đẩy nhau, muốn đưa cation mang điện dương thấm qua da vào mô, phải đặt miếng đệm tẩm thuốc tại cực dương (anot) nối với cực dương nguồn một chiều để đẩy ion dương hướng về cực âm phía đối diện.",
+    "optionExplanations": {
+      "A": "Đặt nhầm cực sẽ làm ion thuốc chạy ngược ra ngoài bông tẩm thay vì thấm vào vùng điều trị.",
+      "B": "Dòng xoay chiều đảo chiều liên tục mỗi $10\\text{ ms}$ nên không tạo dòng dịch chuyển ion một hướng vào mô và còn gây điện giật.",
+      "D": "Nếu đặt cation dương ở cực âm, cực âm sẽ hút giữ cation lại chứ không đẩy thuốc đi vào mô."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-391",
+    "sourceNumber": 391,
+    "chapterId": "quang-hoc",
+    "chapterName": "Chương 6: Quang học và các phương pháp phân tích phổ",
+    "prompt": "Đo độ hấp thụ quang của dung dịch vitamin B12 ở bước sóng $361\\text{ nm}$ cho giá trị $A = 1{,}00$. Độ truyền qua $T = 10^{-A}$ của dung dịch bằng bao nhiêu phần trăm?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$10\\%$."
+      },
+      {
+        "key": "B",
+        "text": "$90\\%$."
+      },
+      {
+        "key": "C",
+        "text": "$0\\%$."
+      },
+      {
+        "key": "D",
+        "text": "$1\\%$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo định nghĩa độ hấp thụ quang $A = -\\log_{10}(T)$, với $A = 1{,}00$ ta có $T = 10^{-1} = 0{,}10 = 10\\%$, tức $10\\%$ cường độ ánh sáng tới truyền qua được cuvet mẫu.",
+    "optionExplanations": {
+      "B": "$90\\%$ là phần ánh sáng bị hấp thụ ($1 - T = 90\\%$), không phải độ truyền qua $T$.",
+      "C": "Chỉ khi $A \\to \\infty$ thì độ truyền qua mới tiến về $0\\%$.",
+      "D": "$1\\%$ tương ứng độ hấp thụ quang $A = 2{,}00$ ($10^{-2}$), không phải $A = 1{,}00$."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-392",
+    "sourceNumber": 392,
+    "chapterId": "quang-hoc",
+    "chapterName": "Chương 6: Quang học và các phương pháp phân tích phổ",
+    "prompt": "Một dung dịch hỗn hợp chứa hai hoạt chất độc lập X và Y không phản ứng với nhau. Tại bước sóng $\\lambda$, độ hấp thụ riêng của X là $0{,}35$ và của Y là $0{,}45$ trong cùng cuvet. Theo tính cộng tính của định luật Beer–Lambert, độ hấp thụ tổng $A_{\\text{tổng}}$ bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$0{,}10$ (hiệu số $A_Y - A_X$)."
+      },
+      {
+        "key": "B",
+        "text": "$0{,}80$ (tổng đại số $A_X + A_Y$)."
+      },
+      {
+        "key": "C",
+        "text": "$0{,}1575$ (tích $A_X \\cdot A_Y$)."
+      },
+      {
+        "key": "D",
+        "text": "$0{,}40$ (trung bình cộng)."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Độ hấp thụ quang $A$ có tính chất cộng tính tuyến tính đối với các cấu tử hấp thụ độc lập ở cùng bước sóng: $A_{\\text{tổng}} = A_X + A_Y = 0{,}35 + 0{,}45 = 0{,}80$ (trong khi độ truyền qua $T$ nhân với nhau $T_X \\cdot T_Y$).",
+    "optionExplanations": {
+      "A": "Các cấu tử hấp thụ cộng thêm sự suy giảm ánh sáng chứ không triệt tiêu nhau bằng phép trừ.",
+      "C": "Tích $T_X \\cdot T_Y$ áp dụng cho độ truyền qua $T$, còn độ hấp thụ $A = -\\log T$ phải cộng đại số với nhau.",
+      "D": "Hai chất cùng nằm trong một cuvet đều tham gia hấp thụ photon nên độ hấp thụ cộng gộp chứ không lấy trung bình."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-393",
+    "sourceNumber": 393,
+    "chapterId": "quang-hoc",
+    "chapterName": "Chương 6: Quang học và các phương pháp phân tích phổ",
+    "prompt": "Một hỗn hợp **racemic** gồm $50\\%$ đồng phân tả triền ($-$) và $50\\%$ đồng phân hữu triền ($+$) của cùng một dược chất quang hoạt đặt trong ống phân cực kế. Góc quay cực đo được $\\alpha$ của dung dịch này sẽ bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$0^\\circ$ (mất tính quang hoạt do bù trừ ngoại phân tử)."
+      },
+      {
+        "key": "B",
+        "text": "Gấp đôi góc quay cực của đồng phân hữu triền ($+$)."
+      },
+      {
+        "key": "C",
+        "text": "Bằng $+90^\\circ$ cố định đối với mọi chất."
+      },
+      {
+        "key": "D",
+        "text": "Ánh sáng bị tắt hoàn toàn không đi qua được ống mẫu."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Hai đồng phân đối quang có độ lớn góc quay cực riêng bằng nhau nhưng ngược dấu ($+[\\alpha]$ và $-[\\alpha]$). Khi pha tỉ lệ mol $1:1$ (hỗn hợp racemic), tác dụng quay mặt phẳng phân cực triệt tiêu lẫn nhau hoàn toàn nên $\\alpha = 0^\\circ$.",
+    "optionExplanations": {
+      "B": "Hai đồng phân quay ngược chiều nhau nên triệt tiêu chứ không cộng gấp đôi.",
+      "C": "Không có giá trị $+90^\\circ$ cố định; hỗn hợp racemic luôn cho góc quay tổng bằng $0^\\circ$.",
+      "D": "Hỗn hợp racemic vẫn trong suốt cho ánh sáng phân cực phẳng đi qua bình thường mà không bị xoay hướng."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-394",
+    "sourceNumber": 394,
+    "chapterId": "quang-hoc",
+    "chapterName": "Chương 6: Quang học và các phương pháp phân tích phổ",
+    "prompt": "Theo công thức giới hạn phân giải Abbe của kính hiển vi $d = \\frac{0{,}61\\lambda}{n \\sin\\alpha}$, khi chuyển từ soi khô bằng không khí ($n = 1{,}0$) sang nhỏ dầu soi kính ($n = 1{,}5$) với cùng vật kính ($\\sin\\alpha$ và $\\lambda$ giữ nguyên), khoảng cách nhỏ nhất $d$ phân biệt được hai điểm:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Giảm đi $1{,}5$ lần (kính nhìn nét hơn, phân biệt được chi tiết nhỏ hơn)."
+      },
+      {
+        "key": "B",
+        "text": "Tăng lên $1{,}5$ lần (ảnh bị mờ đi)."
+      },
+      {
+        "key": "C",
+        "text": "Giảm về đúng $0\\text{ nm}$."
+      },
+      {
+        "key": "D",
+        "text": "Không đổi vì bước sóng nguồn sáng giữ nguyên."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Chiết suất $n$ của môi trường giữa tiêu bản và vật kính nằm ở mẫu số của $d = \\frac{0{,}61\\lambda}{n\\sin\\alpha}$. Dùng dầu soi có $n = 1{,}5$ làm tăng khẩu độ số $\\text{NA} = n\\sin\\alpha$ lên $1{,}5$ lần, giảm giới hạn phân giải $d$ xuống $1{,}5$ lần.",
+    "optionExplanations": {
+      "B": "Giảm giá trị $d$ đồng nghĩa phân biệt được hai điểm ở gần nhau hơn (độ nét cao hơn), không phải làm mờ.",
+      "C": "Giới hạn nhiễu xạ ánh sáng vẫn tồn tại với giá trị hữu hạn khác không.",
+      "D": "Dù bước sóng chân không không đổi, chiết suất $n$ tăng làm bước sóng trong môi trường dầu ngắn lại, tăng độ phân giải."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-395",
+    "sourceNumber": 395,
+    "chapterId": "quang-hoc",
+    "chapterName": "Chương 6: Quang học và các phương pháp phân tích phổ",
+    "prompt": "Một người bị cận thị có điểm cực viễn cách mắt $50\\text{ cm}$ ($0{,}50\\text{ m}$). Để nhìn rõ vật ở vô cực mà không cần điều tiết, người này cần đeo kính sát mắt có độ tụ bao nhiêu điốp?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$-2{,}0\\text{ dp}$ (thấu kính phân kỳ)."
+      },
+      {
+        "key": "B",
+        "text": "$+50\\text{ dp}$."
+      },
+      {
+        "key": "C",
+        "text": "$+2{,}0\\text{ dp}$ (thấu kính hội tụ)."
+      },
+      {
+        "key": "D",
+        "text": "$-0{,}5\\text{ dp}$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Kính đeo sát mắt phải tạo ảnh ảo của vật ở vô cực nằm đúng tại điểm cực viễn ($f = -OC_v = -0{,}50\\text{ m}$). Do đó độ tụ cần thiết là $D = \\frac{1}{f} = \\frac{1}{-0{,}50} = -2{,}0\\text{ dp}$.",
+    "optionExplanations": {
+      "B": "$+50\\text{ dp}$ là lấy trực tiếp số $\\text{cm}$ không đổi sang mét và đặt sai dấu hội tụ.",
+      "C": "$+2{,}0\\text{ dp}$ là thấu kính hội tụ dùng cho mắt viễn thị hoặc lão thị, làm mắt cận thị càng nhìn mờ vật ở xa.",
+      "D": "$-0{,}5\\text{ dp}$ là nhầm lấy trực tiếp khoảng cách $0{,}50\\text{ m}$ làm độ tụ thay vì lấy nghịch đảo $1 / (-0{,}50)$."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-396",
+    "sourceNumber": 396,
+    "chapterId": "quang-hoc",
+    "chapterName": "Chương 6: Quang học và các phương pháp phân tích phổ",
+    "prompt": "Trong hiện tượng **huỳnh quang (fluorescence)** dùng trong xét nghiệm miễn dịch huỳnh quang, vì sao bước sóng ánh sáng phát xạ luôn **dài hơn** bước sóng ánh sáng kích thích (dịch chuyển Stokes)?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vì phân tử huỳnh quang tự sinh thêm năng lượng hạt nhân cộng vào photon."
+      },
+      {
+        "key": "B",
+        "text": "Do một phần năng lượng kích thích bị mất dưới dạng dao động nhiệt (hồi phục không bức xạ) trước khi electron phát photon trở về mức cơ bản."
+      },
+      {
+        "key": "C",
+        "text": "Vì photon phát xạ chuyển động với vận tốc nhanh hơn ánh sáng."
+      },
+      {
+        "key": "D",
+        "text": "Vì bước sóng dài hơn mang năng lượng lớn hơn bước sóng ngắn."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Sau khi hấp thụ photon kích thích năng lượng $E_{\\text{kt}}$, phân tử mất bớt một phần năng lượng qua va chạm dao động nhiệt về mức rung thấp nhất của trạng thái kích thích, rồi mới phát ra photon có năng lượng nhỏ hơn $E_{\\text{px}} < E_{\\text{kt}}$, tức $\\lambda_{\\text{px}} > \\lambda_{\\text{kt}}$.",
+    "optionExplanations": {
+      "A": "Nếu có thêm năng lượng thì photon phát ra phải có bước sóng ngắn hơn (năng lượng cao hơn), trái với dịch chuyển Stokes.",
+      "C": "Tốc độ ánh sáng trong cùng môi trường đồng nhất không tăng vượt giới hạn vật lý.",
+      "D": "Theo hệ thức Planck $E = hc/\\lambda$, bước sóng càng dài thì năng lượng photon càng nhỏ chứ không lớn hơn."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-397",
+    "sourceNumber": 397,
+    "chapterId": "quang-hoc",
+    "chapterName": "Chương 6: Quang học và các phương pháp phân tích phổ",
+    "prompt": "Để tạo ra chùm tia **Laser** dựa trên hiện tượng phát xạ cảm ứng (stimulated emission), điều kiện bắt buộc nào phải được thiết lập trong môi trường hoạt chất?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Loại bỏ hoàn toàn hai gương phản xạ ở hai đầu buồng cộng hưởng."
+      },
+      {
+        "key": "B",
+        "text": "Làm lạnh môi trường hoạt chất xuống $0\\text{ K}$ để mọi electron đứng yên ở mức cơ bản."
+      },
+      {
+        "key": "C",
+        "text": "Trạng thái nghịch đảo mật độ (số nguyên tử ở mức năng lượng kích thích cao nhiều hơn ở mức thấp)."
+      },
+      {
+        "key": "D",
+        "text": "Dùng nguồn sáng trắng liên tục thay cho nguồn bơm năng lượng."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Ở cân bằng nhiệt bình thường, số nguyên tử ở mức thấp luôn nhiều hơn mức cao nên hấp thụ thắng phát xạ. Cần cung cấp năng lượng (bơm quang/điện) tạo nghịch đảo mật độ để phát xạ cảm ứng vượt trội, khuếch đại chùm tia đồng pha đơn sắc trong buồng cộng hưởng.",
+    "optionExplanations": {
+      "A": "Buồng cộng hưởng gồm hai gương song song cực kỳ cần thiết để phản hồi nhiều lượt khuếch đại photon.",
+      "B": "Ở $0\\text{ K}$ toàn bộ nguyên tử nằm ở trạng thái cơ bản, không có electron kích thích để phát xạ cảm ứng.",
+      "D": "Môi trường hoạt chất laser cần bơm năng lượng đạt ngưỡng nghịch đảo mật độ, không tự phát laser từ nguồn trắng yếu."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-398",
+    "sourceNumber": 398,
+    "chapterId": "quang-hoc",
+    "chapterName": "Chương 6: Quang học và các phương pháp phân tích phổ",
+    "prompt": "Trong **liệu pháp quang động học (PDT)** điều trị ung thư da, cơ chế tiêu diệt tế bào khối u dựa trên sự phối hợp nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chất nhạy sáng tự phát ra tia gamma tiêu diệt tế bào mà không cần ánh sáng."
+      },
+      {
+        "key": "B",
+        "text": "Chất nhạy sáng tích tụ tại u hấp thụ ánh sáng laser bước sóng phù hợp và truyền năng lượng cho oxy tạo oxy đơn bội độc tế bào."
+      },
+      {
+        "key": "C",
+        "text": "Ánh sáng nhìn thấy biến đổi oxy thành chì kim loại lắng đọng trong tế bào."
+      },
+      {
+        "key": "D",
+        "text": "Tia laser đốt cháy trực tiếp toàn bộ cơ thể lên $100\\,^\\circ\\text{C}$."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "PDT dùng thuốc nhạy sáng (photosensitizer) tập trung chọn lọc ở mô u; khi chiếu ánh sáng laser bước sóng đặc hiệu (thường vùng đỏ xuyên sâu), chất này chuyển năng lượng cho oxy mô sinh ra oxy đơn bội ($^1\\text{O}_2$) và gốc tự do phá hủy màng tế bào u.",
+    "optionExplanations": {
+      "A": "Chất nhạy sáng chỉ hoạt hóa khi có ánh sáng chiếu đúng bước sóng hấp thụ, không tự phóng xạ tia gamma.",
+      "C": "Phản ứng quang hóa chỉ tạo các dạng oxy phản ứng mạnh (ROS), không biến đổi nguyên tố thành kim loại nặng.",
+      "D": "PDT sử dụng công suất ánh sáng không gây bỏng nhiệt toàn thân mà hoạt hóa phản ứng quang hóa chọn lọc."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-399",
+    "sourceNumber": 399,
+    "chapterId": "quang-hoc",
+    "chapterName": "Chương 6: Quang học và các phương pháp phân tích phổ",
+    "prompt": "Ống nội soi y khoa truyền ánh sáng và hình ảnh dọc theo bó **sợi quang học** uốn cong mà gần như không thất thoát ánh sáng ra ngoài nhờ hiện tượng vật lý nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hiện tượng tán sắc ánh sáng thành cầu vồng bảy màu."
+      },
+      {
+        "key": "B",
+        "text": "Hiệu ứng Doppler làm ánh sáng bẻ cong theo lực hấp dẫn."
+      },
+      {
+        "key": "C",
+        "text": "Phản xạ toàn phần tại ranh giới giữa lõi thủy tinh chiết suất cao ($n_1$) và lớp vỏ bọc chiết suất thấp hơn ($n_2 < n_1$)."
+      },
+      {
+        "key": "D",
+        "text": "Khúc xạ thẳng xuyên qua lớp vỏ ngoài ra môi trường không khí."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Khi ánh sáng truyền từ lõi có chiết suất lớn $n_1$ tới mặt phân cách với vỏ bọc có chiết suất nhỏ hơn $n_2$ dưới góc tới lớn hơn góc giới hạn ($\\sin i_{\\text{gh}} = n_2/n_1$), toàn bộ chùm tia phản xạ ngược vào lõi (phản xạ toàn phần), dẫn sáng dọc theo dây uốn cong.",
+    "optionExplanations": {
+      "A": "Tán sắc là sự tách các bước sóng khi khúc xạ, không phải cơ chế giữ tia sáng bên trong sợi quang.",
+      "B": "Hiệu ứng Doppler là sự dịch tần số theo chuyển động nguồn/máy thu, không dẫn hướng chùm sáng trong sợi thủy tinh.",
+      "D": "Nếu ánh sáng khúc xạ ra ngoài lớp vỏ thì tín hiệu sẽ bị thất thoát mất hoàn toàn dọc đường truyền."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-400",
+    "sourceNumber": 400,
+    "chapterId": "quang-hoc",
+    "chapterName": "Chương 6: Quang học và các phương pháp phân tích phổ",
+    "prompt": "Khi kiểm nghiệm dung dịch bằng máy quang phổ UV-Vis, vì sao ở bước sóng tử ngoại sâu ($\\lambda < 320\\text{ nm}$) phải dùng cuvet **thạch anh** thay cho cuvet thủy tinh thường hoặc nhựa?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vì cuvet thạch anh có màu đen chặn mọi ánh sáng đi qua."
+      },
+      {
+        "key": "B",
+        "text": "Vì thủy tinh thường và nhựa hấp thụ mạnh tia tử ngoại, làm sai lệch hoàn toàn phép đo nền và mẫu."
+      },
+      {
+        "key": "C",
+        "text": "Vì thạch anh làm tăng nồng độ dung dịch thuốc lên gấp đôi."
+      },
+      {
+        "key": "D",
+        "text": "Vì thủy tinh thường bị tan chảy ngay khi gặp tia tử ngoại."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Thủy tinh thông thường và nhựa hấp thụ rất mạnh bức xạ bước sóng dưới $320\\text{--}340\\text{ nm}$, khiến ánh sáng tử ngoại không xuyên qua được dung dịch. Thạch anh tinh khiết trong suốt từ khoảng $190\\text{ nm}$ nên bắt buộc dùng cho vùng UV.",
+    "optionExplanations": {
+      "A": "Cuvet thạch anh hoàn toàn trong suốt đối với cả ánh sáng tử ngoại và ánh sáng khả kiến.",
+      "C": "Vật liệu thành cuvet không làm thay đổi nồng độ mol của mẫu dung dịch bên trong.",
+      "D": "Thủy tinh không bị nóng chảy dưới đèn UV máy quang phổ; nhược điểm của nó chỉ là hấp thụ quang học ở vùng UV."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-401",
+    "sourceNumber": 401,
+    "chapterId": "quang-hoc",
+    "chapterName": "Chương 6: Quang học và các phương pháp phân tích phổ",
+    "prompt": "Một người viễn thị chỉ nhìn rõ vật gần nhất cách mắt $100\\text{ cm}$ ($1{,}0\\text{ m}$). Để đọc sách đặt cách mắt $25\\text{ cm}$ ($0{,}25\\text{ m}$) như mắt bình thường, người này cần đeo kính sát mắt có độ tụ bao nhiêu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$-3{,}0\\text{ dp}$."
+      },
+      {
+        "key": "B",
+        "text": "$+1{,}0\\text{ dp}$."
+      },
+      {
+        "key": "C",
+        "text": "$+4{,}0\\text{ dp}$."
+      },
+      {
+        "key": "D",
+        "text": "$+3{,}0\\text{ dp}$."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Vật đặt ở $d = 0{,}25\\text{ m}$ qua kính phải tạo ảnh ảo nằm ở điểm cực cận $d' = -1{,}0\\text{ m}$. Áp dụng công thức thấu kính: $D = \\frac{1}{f} = \\frac{1}{d} + \\frac{1}{d'} = \\frac{1}{0{,}25} + \\frac{1}{-1{,}0} = 4 - 1 = +3{,}0\\text{ dp}$.",
+    "optionExplanations": {
+      "A": "$-3{,}0\\text{ dp}$ là kính phân kỳ dùng cho người cận thị, làm người viễn thị càng không nhìn rõ vật ở gần.",
+      "B": "$+1{,}0\\text{ dp}$ là nhầm độ tụ bằng $1 / OC_c$ thay vì kết hợp cả vị trí đọc sách $0{,}25\\text{ m}$.",
+      "C": "$+4{,}0\\text{ dp}$ là bỏ quên số hạng ảnh ảo $1/d' = -1{,}0$ (chỉ phù hợp khi điểm cực cận ở vô cực)."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-402",
+    "sourceNumber": 402,
+    "chapterId": "quang-hoc",
+    "chapterName": "Chương 6: Quang học và các phương pháp phân tích phổ",
+    "prompt": "Ánh sáng đơn sắc có bước sóng $\\lambda = 600\\text{ nm}$ đi từ không khí ($n = 1$) vào thủy tinh có chiết suất $n = 1{,}5$. Bước sóng của ánh sáng này bên trong thủy tinh bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$200\\text{ nm}$."
+      },
+      {
+        "key": "B",
+        "text": "$900\\text{ nm}$."
+      },
+      {
+        "key": "C",
+        "text": "$400\\text{ nm}$."
+      },
+      {
+        "key": "D",
+        "text": "$600\\text{ nm}$."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Khi đi vào môi trường chiết suất $n$, tần số $f$ giữ nguyên còn vận tốc ánh sáng giảm còn $c/n$, nên bước sóng giảm tương ứng $\\lambda' = \\frac{\\lambda}{n} = \\frac{600}{1{,}5} = 400\\text{ nm}$.",
+    "optionExplanations": {
+      "A": "$200\\text{ nm}$ ứng với chiết suất $n = 3{,}0$ chứ không phải $n = 1{,}5$.",
+      "B": "$900\\text{ nm}$ là phép nhân nhầm $600 \\times 1{,}5$ thay vì chia $600 / 1{,}5$.",
+      "D": "Bước sóng chỉ giữ nguyên $600\\text{ nm}$ trong chân không hoặc môi trường có chiết suất $n = 1$."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-403",
+    "sourceNumber": 403,
+    "chapterId": "quang-hoc",
+    "chapterName": "Chương 6: Quang học và các phương pháp phân tích phổ",
+    "prompt": "Trong cơ chế thị giác của mắt người, sự điều tiết của thủy tinh thể để chuyển từ nhìn vật ở xa sang nhìn vật ở gần diễn ra như thế nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cơ vòng thể mi co lại làm dây chằng Zinn chùng xuống, thủy tinh thể phồng lên (tăng độ cong, giảm tiêu cự)."
+      },
+      {
+        "key": "B",
+        "text": "Đồng tử giãn to tối đa để triệt tiêu độ tụ của giác mạc."
+      },
+      {
+        "key": "C",
+        "text": "Thủy tinh thể dẹt phẳng ra hết mức để tăng tiêu cự."
+      },
+      {
+        "key": "D",
+        "text": "Nhãn cầu tự kéo dài gấp đôi kích thước theo chiều trước sau."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Khi nhìn gần, cơ thể mi co làm vòng treo chùng lại, nhờ tính đàn hồi tự nhiên thủy tinh thể phồng tròn hơn, bán kính cong giảm khiến độ tụ tăng lên (tiêu cự ngắn lại) để ảnh vật gần vẫn hội tụ đúng trên võng mạc.",
+    "optionExplanations": {
+      "B": "Khi nhìn gần, đồng tử thường co nhẹ (phản xạ nhìn gần) để tăng độ sâu trường ảnh chứ không làm mất độ tụ giác mạc.",
+      "C": "Thủy tinh thể dẹt phẳng ra xảy ra khi mắt thư giãn nhìn vật ở vô cực (không điều tiết).",
+      "D": "Nhãn cầu có kích thước giải phẫu ổn định, không tự kéo dài ra khi nhìn gần."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-404",
+    "sourceNumber": 404,
+    "chapterId": "quang-hoc",
+    "chapterName": "Chương 6: Quang học và các phương pháp phân tích phổ",
+    "prompt": "Một nguồn sáng điểm đẳng hướng đặt thẳng đứng phía trên tâm mặt bàn làm việc ở độ cao $h = 1{,}0\\text{ m}$ tạo độ rọi $E_1 = 800\\text{ lx}$. Nếu nâng đèn lên độ cao $h' = 2{,}0\\text{ m}$ (gấp đôi khoảng cách), độ rọi $E_2$ tại điểm đó bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$200\\text{ lx}$."
+      },
+      {
+        "key": "B",
+        "text": "$100\\text{ lx}$."
+      },
+      {
+        "key": "C",
+        "text": "$1\\,600\\text{ lx}$."
+      },
+      {
+        "key": "D",
+        "text": "$400\\text{ lx}$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo định luật nghịch đảo bình phương khoảng cách đối với độ rọi chiếu thẳng góc ($E = I/r^2$), khi khoảng cách tăng gấp $2$ lần thì độ rọi giảm $2^2 = 4$ lần: $E_2 = 800 / 4 = 200\\text{ lx}$.",
+    "optionExplanations": {
+      "B": "$100\\text{ lx}$ là giảm $8$ lần, không đúng với quy luật diện tích mặt cầu tăng theo $r^2$.",
+      "C": "Đưa nguồn sáng ra xa phải làm ánh sáng yếu đi chứ không làm độ rọi tăng gấp đôi.",
+      "D": "$400\\text{ lx}$ là giảm $2$ lần (nhầm tỉ lệ nghịch $1/r$ bậc một thay vì $1/r^2$)."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-405",
+    "sourceNumber": 405,
+    "chapterId": "quang-hoc",
+    "chapterName": "Chương 6: Quang học và các phương pháp phân tích phổ",
+    "prompt": "Kỹ thuật đo **hấp thụ nguyên tử (AAS)** trong kiểm nghiệm hàm lượng kim loại nặng (chì, thủy ngân) trong dược liệu hoạt động dựa trên nguyên tắc nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đo góc quay cực của dung dịch muối chì dưới ánh sáng tự nhiên."
+      },
+      {
+        "key": "B",
+        "text": "Các nguyên tử tự do ở trạng thái khí hấp thụ chọn lọc bức xạ có bước sóng cộng hưởng đặc trưng đúng bằng phổ phát xạ của nguyên tố đó."
+      },
+      {
+        "key": "C",
+        "text": "Đo sự thay đổi độ nhớt của dung dịch khi chiếu tia hồng ngoại."
+      },
+      {
+        "key": "D",
+        "text": "Đếm số hạt alpha phát ra tự nhiên từ nguyên tử chì bền."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Trong AAS, mẫu được nguyên tử hóa trong ngọn lửa hoặc lò graphite; đèn catot rỗng phát ra vạch phổ đặc trưng của nguyên tố cần tìm đi qua đám hơi nguyên tử tự do, và độ hấp thụ vạch cộng hưởng tỉ lệ tuyến tính với nồng độ kim loại.",
+    "optionExplanations": {
+      "A": "Các ion kim loại nặng vô cơ không có tính quang hoạt để đo bằng phân cực kế.",
+      "C": "Độ nhớt không phải tín hiệu quang phổ nguyên tử chọn lọc định lượng vết kim loại nặng.",
+      "D": "Chì bền không phóng xạ hạt alpha, và AAS là kỹ thuật quang phổ hấp thụ điện tử lớp vỏ."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-406",
+    "sourceNumber": 406,
+    "chapterId": "buc-xa",
+    "chapterName": "Chương 7: Bức xạ ion hóa trong y dược học",
+    "prompt": "Một đồng vị phóng xạ dùng trong y học hạt nhân có chu kỳ bán rã vật lý $T = 6\\text{ giờ}$. Nếu ban đầu lúc $8\\text{h}00$ sáng hoạt độ là $800\\text{ MBq}$, đến $20\\text{h}00$ cùng ngày (sau $12\\text{ giờ}$) hoạt độ còn lại bằng bao nhiêu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$0\\text{ MBq}$."
+      },
+      {
+        "key": "B",
+        "text": "$100\\text{ MBq}$."
+      },
+      {
+        "key": "C",
+        "text": "$400\\text{ MBq}$."
+      },
+      {
+        "key": "D",
+        "text": "$200\\text{ MBq}$."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Khoảng thời gian trôi qua là $t = 12\\text{ giờ} = 2T$. Theo định luật phân rã phóng xạ $A(t) = A_0 (1/2)^{t/T} = 800 \\times (1/2)^2 = 200\\text{ MBq}$.",
+    "optionExplanations": {
+      "A": "Phóng xạ suy giảm theo hàm mũ tiệm cận về $0$ chứ không biến mất hoàn toàn về $0$ sau $2$ chu kỳ.",
+      "B": "$100\\text{ MBq}$ là hoạt độ còn lại sau $3$ chu kỳ bán rã ($18\\text{ giờ}$, tức lúc $2\\text{h}00$ sáng hôm sau).",
+      "C": "$400\\text{ MBq}$ là hoạt độ còn lại sau $1$ chu kỳ bán rã ($6\\text{ giờ}$, tức lúc $14\\text{h}00$)."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-407",
+    "sourceNumber": 407,
+    "chapterId": "buc-xa",
+    "chapterName": "Chương 7: Bức xạ ion hóa trong y dược học",
+    "prompt": "Hiệu điện thế đặt giữa anot và catot của một ống phát tia X là $U = 62\\text{ kV}$. Bước sóng ngắn nhất $\\lambda_{\\min}$ của phổ tia X hãm phát ra ($hc \\approx 1{,}24\\text{ keV}\\cdot\\text{nm}$) xấp xỉ:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$0{,}020\\text{ nm}$ ($20\\text{ pm}$)."
+      },
+      {
+        "key": "B",
+        "text": "$2{,}0\\text{ nm}$."
+      },
+      {
+        "key": "C",
+        "text": "$62\\text{ nm}$."
+      },
+      {
+        "key": "D",
+        "text": "$0{,}20\\text{ nm}$."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Khi electron chuyển toàn bộ động năng $eU = 62\\text{ keV}$ thành một photon tia X hãm, photon có bước sóng ngắn nhất: $\\lambda_{\\min} = \\frac{hc}{eU} = \\frac{1{,}24\\text{ keV}\\cdot\\text{nm}}{62\\text{ keV}} = 0{,}020\\text{ nm}$.",
+    "optionExplanations": {
+      "B": "$2{,}0\\text{ nm}$ nằm trong vùng tia X cực mềm (lệch $100$ lần so với phép chia $1{,}24 / 62$).",
+      "C": "$62\\text{ nm}$ nằm trong vùng tử ngoại xa và nhầm trị số điện áp $62\\text{ kV}$ thành bước sóng.",
+      "D": "$0{,}20\\text{ nm}$ ứng với hiệu điện thế $6{,}2\\text{ kV}$, bị lệch $10$ lần so với $62\\text{ kV}$."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-408",
+    "sourceNumber": 408,
+    "chapterId": "buc-xa",
+    "chapterName": "Chương 7: Bức xạ ion hóa trong y dược học",
+    "prompt": "Trong máy chụp X-quang, khi giữ nguyên hiệu điện thế ống ($\\text{kVp}$) và tăng cường độ dòng đốt nóng catot ($\\text{mA}$) lên gấp đôi, chùm tia X phát ra thay đổi thế nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Năng lượng cực đại của mỗi photon tăng gấp đôi."
+      },
+      {
+        "key": "B",
+        "text": "Bước sóng ngắn nhất $\\lambda_{\\min}$ giảm đi một nửa."
+      },
+      {
+        "key": "C",
+        "text": "Số lượng photon (cường độ chùm tia) tăng gấp đôi, nhưng năng lượng cực đại và độ đâm xuyên giữ nguyên."
+      },
+      {
+        "key": "D",
+        "text": "Tia X biến thành chùm hạt alpha."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Dòng ống ($\\text{mA}$) kiểm soát số lượng electron bứt ra từ catot mỗi giây nên tỉ lệ thuận với số photon tia X phát ra (cường độ chùm tia), còn năng lượng cực đại và độ cứng tia chỉ phụ thuộc hiệu điện thế gia tốc $\\text{kVp}$.",
+    "optionExplanations": {
+      "A": "Động năng cực đại của mỗi electron khi đập vào bia là $eU$, chỉ tăng khi tăng $\\text{kVp}$.",
+      "B": "Bước sóng ngắn nhất $\\lambda_{\\min} = hc/(eU)$ chỉ phụ thuộc hiệu điện thế $\\text{kVp}$, không phụ thuộc dòng $\\text{mA}$.",
+      "D": "Tăng dòng catot chỉ tăng số lượng tia X phát ra, không thay đổi bản chất bức xạ điện từ."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-409",
+    "sourceNumber": 409,
+    "chapterId": "buc-xa",
+    "chapterName": "Chương 7: Bức xạ ion hóa trong y dược học",
+    "prompt": "Trên phim chụp X-quang quy ước, xương hiện màu trắng sáng (cản tia mạnh) còn mô mềm hiện màu xám tối chủ yếu do cơ chế tương tác nào chiếm ưu thế ở vùng năng lượng chẩn đoán ($30\\text{--}80\\text{ keV}$)?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hiệu ứng quang điện có xác suất tỉ lệ mạnh theo $Z^3$ (số hiệu nguyên tử canxi trong xương cao hơn mô mềm nhiều)."
+      },
+      {
+        "key": "B",
+        "text": "Hiệu ứng tạo cặp electron–positron đòi hỏi ngưỡng $1{,}022\\text{ MeV}$."
+      },
+      {
+        "key": "C",
+        "text": "Xương tự phát sáng huỳnh quang xanh lục chiếu lên phim."
+      },
+      {
+        "key": "D",
+        "text": "Hiệu ứng Doppler làm lệch tần số tia X."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Ở mức năng lượng X-quang chẩn đoán thấp, hấp thụ quang điện tỉ lệ với $(Z/E)^3$. Xương giàu canxi ($Z = 20$) và photpho ($Z = 15$) có $Z_{\\text{hiệu dụng}}$ cao hơn hẳn mô mềm ($Z \\approx 7{,}4$), nên hấp thụ tia X mạnh tạo tương phản trắng rõ nét.",
+    "optionExplanations": {
+      "B": "Hiệu ứng tạo cặp chỉ xảy ra khi năng lượng photon vượt quá $1{,}022\\text{ MeV}$, cao hơn nhiều lần mức năng lượng X-quang chẩn đoán.",
+      "C": "Phim X-quang đen là nơi tia X xuyên qua nhiều, còn trắng là nơi xương hấp thụ chắn tia lại.",
+      "D": "Hiệu ứng Doppler không phải cơ chế tạo độ tương phản cản tia giữa xương và mô mềm."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-410",
+    "sourceNumber": 410,
+    "chapterId": "buc-xa",
+    "chapterName": "Chương 7: Bức xạ ion hóa trong y dược học",
+    "prompt": "Một tấm chì dày $0{,}5\\text{ mm}$ là một lớp nửa giá trị (HVL) đối với tia X ở một mức năng lượng nhất định. Để giảm cường độ chùm tia X xuống còn $1/16$ ($6{,}25\\%$) so với ban đầu, cần bề dày tấm chì là bao nhiêu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$4{,}0\\text{ mm}$."
+      },
+      {
+        "key": "B",
+        "text": "$2{,}0\\text{ mm}$."
+      },
+      {
+        "key": "C",
+        "text": "$1{,}0\\text{ mm}$."
+      },
+      {
+        "key": "D",
+        "text": "$8{,}0\\text{ mm}$."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Vì $1/16 = (1/2)^4$, cần $n = 4$ lớp nửa giá trị (HVL). Bề dày chì cần thiết là $d = 4 \\times 0{,}5\\text{ mm} = 2{,}0\\text{ mm}$.",
+    "optionExplanations": {
+      "A": "$4{,}0\\text{ mm}$ ứng với $8$ lớp HVL, làm cường độ giảm xuống $1/256$.",
+      "C": "$1{,}0\\text{ mm}$ ứng với $2$ lớp HVL, chỉ giảm được xuống còn $1/4$ ($25\\%$).",
+      "D": "$8{,}0\\text{ mm}$ là phép nhân tuyến tính nhầm $16 \\times 0{,}5$, không dùng quy luật lũy thừa hàm mũ $(1/2)^n$."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-411",
+    "sourceNumber": 411,
+    "chapterId": "buc-xa",
+    "chapterName": "Chương 7: Bức xạ ion hóa trong y dược học",
+    "prompt": "Khi che chắn nguồn phóng xạ phát **tia beta ($\\beta^-$) năng lượng cao** (như $^{32}\\text{P}$), vì sao quy trình an toàn bức xạ khuyến cáo dùng lớp **nhựa acrylic hoặc nhôm** ở bên trong trước, rồi mới bọc chì ở ngoài (nếu cần)?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Để tăng cường độ bức xạ hãm chiếu ngược vào người thao tác."
+      },
+      {
+        "key": "B",
+        "text": "Để làm chậm và dừng hạt $\\beta^-$ trong vật liệu nhẹ ($Z$ thấp), hạn chế sinh tia X bức xạ hãm thứ cấp mạnh như khi đập thẳng vào chì ($Z = 82$)."
+      },
+      {
+        "key": "C",
+        "text": "Vì hạt beta biến nhựa thành kim loại nặng hấp thụ nhiệt."
+      },
+      {
+        "key": "D",
+        "text": "Vì chì hoàn toàn trong suốt đối với hạt beta."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Hiệu suất phát tia X hãm (Bremsstrahlung) tỉ lệ thuận với số hiệu nguyên tử $Z$ của vật liệu hãm hạt $\\beta^-$. Dùng vật liệu $Z$ thấp (nhựa acrylic, nhôm) hãm toàn bộ $\\beta^-$ trước sẽ giảm tối đa bức xạ hãm thứ cấp nguy hiểm.",
+    "optionExplanations": {
+      "A": "Mục đích của lớp lót $Z$ thấp là triệt tiêu tối đa bức xạ hãm, hoàn toàn ngược lại với việc tăng cường nó.",
+      "C": "Hạt $\\beta^-$ chỉ truyền năng lượng ion hóa/kích thích trong nhựa chứ không biến đổi nguyên tố hóa học của nhựa.",
+      "D": "Chì chặn được hạt $\\beta^-$ rất nhanh, nhưng chính sự giảm tốc đột ngột trong trường hạt nhân chì ($Z=82$) lại phát ra tia X hãm đâm xuyên mạnh."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-412",
+    "sourceNumber": 412,
+    "chapterId": "buc-xa",
+    "chapterName": "Chương 7: Bức xạ ion hóa trong y dược học",
+    "prompt": "Một nhân viên kỹ thuật đứng cách nguồn điểm tia gamma khoảng $1\\text{ m}$ nhận suất liều $180\\,\\mu\\text{Sv/giờ}$. Nếu lùi ra xa đứng ở khoảng cách $3\\text{ m}$ (không có vật chắn thêm), suất liều tại vị trí mới là bao nhiêu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$10\\,\\mu\\text{Sv/giờ}$."
+      },
+      {
+        "key": "B",
+        "text": "$20\\,\\mu\\text{Sv/giờ}$."
+      },
+      {
+        "key": "C",
+        "text": "$540\\,\\mu\\text{Sv/giờ}$."
+      },
+      {
+        "key": "D",
+        "text": "$60\\,\\mu\\text{Sv/giờ}$."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Theo định luật nghịch đảo bình phương khoảng cách $D_1 r_1^2 = D_2 r_2^2$, khi khoảng cách tăng $3$ lần ($1\\text{ m} \\to 3\\text{ m}$), suất liều giảm $3^2 = 9$ lần: $D_2 = 180 / 9 = 20\\,\\mu\\text{Sv/giờ}$.",
+    "optionExplanations": {
+      "A": "$10\\,\\mu\\text{Sv/giờ}$ là chia nhầm cho $18$ thay vì $9$.",
+      "C": "Lùi ra xa nguồn phải làm giảm suất liều chiếu chứ không thể tăng lên $540\\,\\mu\\text{Sv/giờ}$.",
+      "D": "$60\\,\\mu\\text{Sv/giờ}$ là chia cho $3$ thay vì chia cho bình phương khoảng cách $3^2 = 9$."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-413",
+    "sourceNumber": 413,
+    "chapterId": "buc-xa",
+    "chapterName": "Chương 7: Bức xạ ion hóa trong y dược học",
+    "prompt": "So sánh đại lượng **liều tương đương ($H$)** và **liều hiệu dụng ($E$)** trong bảo vệ bức xạ:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Liều tương đương $H = w_R D$ xét đến bản chất loại tia ($w_R$); liều hiệu dụng $E = \\sum w_T H_T$ xét thêm độ nhạy phóng xạ khác nhau của từng mô cơ quan ($w_T$)."
+      },
+      {
+        "key": "B",
+        "text": "Liều tương đương chỉ đo cho không khí còn liều hiệu dụng đo bằng đơn vị Becquerel."
+      },
+      {
+        "key": "C",
+        "text": "Hai đại lượng hoàn toàn đồng nhất và luôn bằng nhau với mọi cơ quan."
+      },
+      {
+        "key": "D",
+        "text": "Liều hiệu dụng luôn lớn hơn liều tương đương tại cơ quan được chiếu gấp $100$ lần."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Cả $H$ và $E$ đều tính bằng Sievert ($\\text{Sv}$), nhưng $H$ đánh giá tác hại sinh học của loại tia lên một mô cụ thể, còn $E$ cộng có trọng số $w_T$ ($\\sum w_T = 1$) trên các cơ quan để phản ánh nguy cơ toàn thân (ví dụ khi chụp X-quang khu trú một vùng).",
+    "optionExplanations": {
+      "B": "Becquerel ($\\text{Bq}$) là đơn vị đo hoạt độ phóng xạ (số phân rã/giây), không phải đơn vị liều hiệu dụng ($\\text{Sv}$).",
+      "C": "Nếu chỉ chiếu một cơ quan có trọng số mô $w_T < 1$ (như tuyến giáp $w_T = 0{,}04$) thì $E = 0{,}04 H_T < H_T$.",
+      "D": "Vì tổng trọng số các mô bằng $1$ ($0 < w_T < 1$), liều hiệu dụng khi chiếu một cơ quan luôn nhỏ hơn liều tương đương tại cơ quan đó."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-414",
+    "sourceNumber": 414,
+    "chapterId": "buc-xa",
+    "chapterName": "Chương 7: Bức xạ ion hóa trong y dược học",
+    "prompt": "Trong **phân rã $\\beta^-$** (electron) của một hạt nhân phóng xạ (như $^{131}_{53}\\text{I} \\to ^{131}_{54}\\text{Xe} + e^- + \\bar{\\nu}_e$), số khối $A$ và số hiệu nguyên tử $Z$ của hạt nhân con biến đổi như thế nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cả $A$ và $Z$ đều giảm đi $1$ đơn vị."
+      },
+      {
+        "key": "B",
+        "text": "Số khối $A$ giảm đi $4$; số hiệu nguyên tử $Z$ giảm đi $2$."
+      },
+      {
+        "key": "C",
+        "text": "Số khối $A$ không đổi; số hiệu nguyên tử $Z$ giảm đi $1$ đơn vị."
+      },
+      {
+        "key": "D",
+        "text": "Số khối $A$ không đổi; số hiệu nguyên tử $Z$ tăng thêm $1$ đơn vị."
+      }
+    ],
+    "correctKey": "D",
+    "explanation": "Trong phân rã $\\beta^-$, một neutron trong hạt nhân biến thành một proton kèm phát ra một electron ($e^-$) và phản neutrino. Tổng số nucleon ($A$) bảo toàn không đổi, còn số proton ($Z$) tăng thêm $1$.",
+    "optionExplanations": {
+      "A": "Tổng số hạt nhân nucleon ($A$) luôn được bảo toàn trong cả phân rã $\\beta^-$ và $\\beta^+$.",
+      "B": "Giảm $A$ đi $4$ và $Z$ đi $2$ là quy luật của phân rã $\\alpha$ (phát ra hạt nhân $^4_2\\text{He}$), không phải phân rã $\\beta^-$.",
+      "C": "Số hiệu nguyên tử $Z$ giảm đi $1$ là đặc trưng của phân rã $\\beta^+$ (positron) hoặc bắt electron, ngược với $\\beta^-$."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-415",
+    "sourceNumber": 415,
+    "chapterId": "buc-xa",
+    "chapterName": "Chương 7: Bức xạ ion hóa trong y dược học",
+    "prompt": "Trong **hiệu ứng Compton** khi photon tia X hoặc gamma va chạm với electron tự do/liên kết yếu của mô, hiện tượng gì xảy ra với photon tán xạ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Photon bị hấp thụ biến mất hoàn toàn và không có tia tán xạ nào bay ra."
+      },
+      {
+        "key": "B",
+        "text": "Photon bị lệch hướng mang theo năng lượng nhỏ hơn (bước sóng dài hơn) và truyền phần năng lượng chênh lệch cho electron."
+      },
+      {
+        "key": "C",
+        "text": "Photon biến thành một hạt proton mang điện dương."
+      },
+      {
+        "key": "D",
+        "text": "Photon tán xạ có bước sóng ngắn hơn và năng lượng cao hơn photon tới."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Tán xạ Compton là va chạm đàn hồi tương đối tính giữa photon và electron: photon truyền một phần động năng làm bật electron Compton (gây ion hóa mô) và bay lệch đi với bước sóng tăng thêm $\\Delta\\lambda = \\frac{h}{m_e c}(1 - \\cos\\theta)$.",
+    "optionExplanations": {
+      "A": "Hấp thụ biến mất hoàn toàn photon xảy ra ở hiệu ứng quang điện, không phải tán xạ Compton.",
+      "C": "Photon không mang điện và va chạm Compton không tạo ra hạt proton.",
+      "D": "Theo bảo toàn năng lượng, photon mất bớt năng lượng cho electron nên bước sóng sau tán xạ phải dài hơn chứ không ngắn hơn."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-416",
+    "sourceNumber": 416,
+    "chapterId": "buc-xa",
+    "chapterName": "Chương 7: Bức xạ ion hóa trong y dược học",
+    "prompt": "Vì sao trong chụp ảnh xạ hình y học hạt nhân (SPECT), người ta ưu tiên hàng đầu đồng vị $^{99m}\\text{Tc}$ (Technetium-99m) thay vì các đồng vị phát tia $\\alpha$ hay $\\beta^-$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vì $^{99m}\\text{Tc}$ có chu kỳ bán rã $1\\,000$ năm giúp tồn tại vĩnh viễn trong bệnh nhân."
+      },
+      {
+        "key": "B",
+        "text": "Vì $^{99m}\\text{Tc}$ không phải chất phóng xạ mà là thuốc nhuộm huỳnh quang."
+      },
+      {
+        "key": "C",
+        "text": "Vì $^{99m}\\text{Tc}$ phát tia gamma đơn năng $140\\text{ keV}$ xuyên thoát ra ngoài cho máy ghi ảnh tốt và có $T_{1/2} = 6\\text{ h}$ đủ ngắn để giảm liều chiếu."
+      },
+      {
+        "key": "D",
+        "text": "Vì $^{99m}\\text{Tc}$ chỉ phát hạt alpha không xuyên qua được da."
+      }
+    ],
+    "correctKey": "C",
+    "explanation": "Đồng phân hạt nhân giả bền $^{99m}\\text{Tc}$ chuyển về trạng thái cơ bản chỉ phát tia gamma $140\\text{ keV}$ (rất tối ưu cho tinh thể NaI đầu dò gamma camera) mà không kèm phát hạt $\\beta$ gây liều hấp thụ cao tại chỗ, lại có chu kỳ bán rã vừa vặn $6\\text{ giờ}$.",
+    "optionExplanations": {
+      "A": "Đồng vị chu kỳ bán rã quá dài sẽ chiếu xạ kéo dài gây hại cho bệnh nhân; $T_{1/2} = 6\\text{ h}$ phù hợp cho một ca chụp chẩn đoán.",
+      "B": "$^{99m}\\text{Tc}$ là đồng vị phóng xạ chuyển mức hạt nhân thực thụ, không phải phẩm nhuộm huỳnh quang.",
+      "D": "Nếu chỉ phát hạt alpha không xuyên qua được mô cơ thể thì đầu dò đặt ngoài da không thể ghi nhận được hình ảnh."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-417",
+    "sourceNumber": 417,
+    "chapterId": "buc-xa",
+    "chapterName": "Chương 7: Bức xạ ion hóa trong y dược học",
+    "prompt": "Chu kỳ bán rã vật lý của một dược chất phóng xạ là $T_{vl} = 12\\text{ giờ}$, và chu kỳ bán thải sinh học khỏi cơ thể là $T_{sh} = 4\\text{ giờ}$. Chu kỳ bán rã hiệu dụng $T_{eff}$ của thuốc trong cơ thể bằng:",
+    "options": [
+      {
+        "key": "A",
+        "text": "$8\\text{ giờ}$."
+      },
+      {
+        "key": "B",
+        "text": "$3\\text{ giờ}$."
+      },
+      {
+        "key": "C",
+        "text": "$4\\text{ giờ}$."
+      },
+      {
+        "key": "D",
+        "text": "$16\\text{ giờ}$."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Áp dụng công thức cộng hằng số tốc độ loại bỏ $\\frac{1}{T_{eff}} = \\frac{1}{T_{vl}} + \\frac{1}{T_{sh}} = \\frac{1}{12} + \\frac{1}{4} = \\frac{1 + 3}{12} = \\frac{4}{12} = \\frac{1}{3}$, suy ra $T_{eff} = 3\\text{ giờ}$ (luôn nhỏ hơn cả $T_{vl}$ lẫn $T_{sh}$).",
+    "optionExplanations": {
+      "A": "$8\\text{ giờ}$ là trung bình cộng $(12 + 4)/2$, sai vì các quá trình giảm hoạt độ cộng nghịch đảo chu kỳ.",
+      "C": "$4\\text{ giờ}$ là bỏ qua đóng góp phân rã vật lý của $T_{vl} = 12\\text{ giờ}$.",
+      "D": "$16\\text{ giờ}$ là phép cộng trực tiếp $12 + 4$, mâu thuẫn vì hai cơ chế cùng làm thuốc hết nhanh hơn."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-418",
+    "sourceNumber": 418,
+    "chapterId": "buc-xa",
+    "chapterName": "Chương 7: Bức xạ ion hóa trong y dược học",
+    "prompt": "Trong bảng trọng số bức xạ $w_R$ dùng để tính liều tương đương $H = w_R \\cdot D$, thứ tự mức độ gây hại sinh học trên cùng một đơn vị liều hấp thụ ($1\\text{ Gy}$) là:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tia $\\gamma$ ($w_R = 20$) lớn hơn hạt $\\alpha$ ($w_R = 1$)."
+      },
+      {
+        "key": "B",
+        "text": "Hạt $\\alpha$ ($w_R = 20$) lớn hơn nhiều so với tia X, tia $\\gamma$ và electron $\\beta$ ($w_R = 1$)."
+      },
+      {
+        "key": "C",
+        "text": "Sóng vô tuyến có $w_R = 100$."
+      },
+      {
+        "key": "D",
+        "text": "Tất cả mọi loại tia $\\alpha, \\beta, \\gamma$ đều có trọng số $w_R = 1$."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Cùng nhận $1\\text{ Gy}$ năng lượng hấp thụ vào mô, hạt nặng tích điện $+2$ như $\\alpha$ có mật độ ion hóa dọc vết đi (LET) cực lớn làm đứt gãy kép ADN khó sửa chữa nên $w_R = 20$, trong khi tia X, $\\gamma$, $\\beta$ có $w_R = 1$.",
+    "optionExplanations": {
+      "A": "Hệ số $w_R$ giữa tia $\\gamma$ ($w_R = 1$) và hạt $\\alpha$ ($w_R = 20$) đã bị tráo ngược.",
+      "C": "Sóng vô tuyến là bức xạ không ion hóa nên không nằm trong thang trọng số bức xạ ion hóa $w_R$.",
+      "D": "Mật độ truyền năng lượng tuyến tính LET của hạt $\\alpha$ lớn hơn nhiều lần tia $\\gamma$ nên không thể có cùng $w_R = 1$."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-419",
+    "sourceNumber": 419,
+    "chapterId": "buc-xa",
+    "chapterName": "Chương 7: Bức xạ ion hóa trong y dược học",
+    "prompt": "Tác dụng **gián tiếp** của bức xạ ion hóa lên tế bào sống (chiếm khoảng $70\\%$ tổn thương sinh học của tia X và tia $\\gamma$ đối với mô giàu nước) diễn ra qua cơ chế nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bức xạ chỉ làm nóng ấm mô lên $37{,}5\\,^\\circ\\text{C}$ như đèn hồng ngoại."
+      },
+      {
+        "key": "B",
+        "text": "Bức xạ phân ly phân tử nước (radiolysis) sinh ra các gốc tự do hoạt động mạnh như $\\cdot\\text{OH}$, $\\text{H}\\cdot$ tấn công phá hủy ADN và màng tế bào."
+      },
+      {
+        "key": "C",
+        "text": "Bức xạ làm nước trong tế bào đóng băng thành tinh thể nhọn."
+      },
+      {
+        "key": "D",
+        "text": "Electron trong tế bào ngừng chuyển động hoàn toàn."
+      }
+    ],
+    "correctKey": "B",
+    "explanation": "Vì tế bào chứa khoảng $70\\%\\text{--}80\\%$ nước, đa số tương tác ban đầu của tia X/gamma diễn ra với phân tử $\\text{H}_2\\text{O}$ tạo cặp ion và gốc tự do $\\cdot\\text{OH}$ có tính oxy hóa cực mạnh gây đứt gãy mạch và biến đổi bazơ ADN.",
+    "optionExplanations": {
+      "A": "Tổn thương sinh học của bức xạ ion hóa bắt nguồn từ bẻ gãy liên kết hóa học, không phải tăng nhiệt nhẹ như hồng ngoại.",
+      "C": "Bức xạ ion hóa bứt electron khỏi phân tử nước để tạo gốc tự do hóa học, không làm đóng băng nước.",
+      "D": "Năng lượng cao của bức xạ kích thích và đánh bật electron khỏi phân tử chứ không làm electron đứng yên."
+    },
+    "active": true
+  },
+  {
+    "id": "ly-duoc-h-420",
+    "sourceNumber": 420,
+    "chapterId": "buc-xa",
+    "chapterName": "Chương 7: Bức xạ ion hóa trong y dược học",
+    "prompt": "Theo quy luật **Bergonié–Tribondeau** trong sinh học phóng xạ, nhóm tế bào nào trong cơ thể nhạy cảm nhất với tổn thương do bức xạ ion hóa?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Các tế bào phân chia nhanh, chưa biệt hóa cao và còn khả năng sinh sản mạnh (tủy xương, niêm mạc ruột, tế bào mầm sinh dục)."
+      },
+      {
+        "key": "B",
+        "text": "Các tế bào thần kinh trưởng thành đã biệt hóa hoàn toàn và không còn phân chia."
+      },
+      {
+        "key": "C",
+        "text": "Các tế bào cơ tim và tế bào xương trưởng thành."
+      },
+      {
+        "key": "D",
+        "text": "Lớp sừng tế bào chết ngoài cùng của da."
+      }
+    ],
+    "correctKey": "A",
+    "explanation": "Định luật Bergonié–Tribondeau nêu rằng độ nhạy cảm phóng xạ của mô tỉ lệ thuận với hoạt tính phân bào và tỉ lệ nghịch với mức độ biệt hóa. Do đó tủy xương tạo máu, biểu mô ruột và tuyến sinh dục là các cơ quan nhạy cảm hàng đầu.",
+    "optionExplanations": {
+      "B": "Tế bào thần kinh trưởng thành biệt hóa cao và hầu như không phân chia nên có sức đề kháng phóng xạ tương đối cao.",
+      "C": "Tế bào cơ và mô xương trưởng thành ít phân bào nên kém nhạy cảm hơn nhiều so với tủy xương và niêm mạc ruột.",
+      "D": "Lớp sừng là tế bào đã chết mất nhân nên không còn quá trình phân bào hay tổng hợp ADN để bị tổn thương di truyền."
     },
     "active": true
   }

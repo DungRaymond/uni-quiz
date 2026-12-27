@@ -2,11 +2,11 @@
 
 Next.js `16.4.6` (App Router) + React `19.3.1` + TypeScript `5.9`. CSS thuần, KaTeX hiển thị công thức toán/hóa nội tuyến.
 
-## 5 bộ môn đang hoạt động (1.852 câu khả dụng)
+## 5 bộ môn đang hoạt động (2.017 câu khả dụng)
 
 - **Khối Y – Dược:**
-  - **Lý – Dược** (`ly-duoc`): **140 câu** trắc nghiệm A–D (nguồn Supabase `id=like.ly-duoc-*`).
-  - **Lý – Dược · Nâng cao & Đánh đố** (`ly-duoc-hard`): **315 câu** (7 chương × 45 câu, JSON tĩnh).
+  - **Lý – Dược** (`ly-duoc`): **200 câu** trắc nghiệm A–D (nguồn Supabase `id=like.ly-duoc-*`).
+  - **Lý – Dược · Nâng cao & Đánh đố** (`ly-duoc-hard`): **420 câu** (7 chương × 60 câu, JSON tĩnh).
   - **Hóa vô cơ – Dược** (`hoa-vo-co`): **628 câu nguồn / 627 câu khả dụng** (loại trừ câu `#20`), gồm **462 câu trắc nghiệm A–D** + **165 câu tự luận điền kết quả** (số nguyên & số thập phân), chia **7 chương** (JSON tĩnh).
   - **Module Y Dược (YDCS1 – P1)** (`modul-y-duoc`): **420 câu** (6 chương, JSON tĩnh).
 - **Khối Đại cương:**
@@ -54,22 +54,22 @@ npm.cmd run test:smoke
 Kiểm tra / tái tạo từng ngân hàng câu hỏi:
 
 ```powershell
-npm.cmd run check:questions       # Lý – Dược (140 câu -> supabase/seed.sql)
-npm.cmd run check:ly-duoc-hard    # Lý – Dược nâng cao (315 câu)
+npm.cmd run check:questions       # Lý – Dược (200 câu -> supabase/seed.sql)
+npm.cmd run check:ly-duoc-hard    # Lý – Dược nâng cao (420 câu)
 npm.cmd run check:modul-y-duoc    # Module Y Dược (420 câu)
 npm.cmd run check:pldc-hard       # PLDC nâng cao (600 câu)
 python scripts/import-hoa-vo-co.py --check   # Hóa vô cơ (627/628 câu khả dụng)
 ```
 
-Bộ test hiện có **42 unit test** (`tests/*.test.mjs`) và **production smoke test** (`tests/smoke.mjs`, chạy với mock Supabase riêng `tests/supabase-mock.mjs` và kiểm tra toàn bộ công thức KaTeX lẫn rò rỉ client bundle).
+Bộ test hiện có **51 unit test** (`tests/*.test.mjs`) và **production smoke test** (`tests/smoke.mjs`, chạy với mock Supabase riêng `tests/supabase-mock.mjs` và kiểm tra toàn bộ công thức KaTeX lẫn rò rỉ client bundle).
 
 ## Supabase
 
 - Migration nằm tại `supabase/migrations/` (`001_quiz_schema.sql` và `002_import_question_bank.sql`).
 - Hai bảng `public.questions` và `public.question_answer_keys` bật RLS, chặn hoàn toàn `anon` và `authenticated`; chỉ Next.js server dùng `SUPABASE_SERVICE_ROLE_KEY`.
-- `npm.cmd run sync:supabase` upsert bộ `ly-duoc` (140 câu) qua RPC `import_question_bank` và đối chiếu từng trường.
+- `npm.cmd run sync:supabase` upsert bộ `ly-duoc` (200 câu) qua RPC `import_question_bank` và đối chiếu từng trường.
 - `supabase/seed-pldc-chat.sql` chứa seed SQL gốc cho 320 câu `pldc-chat`; chạy thêm `supabase/seed-pldc-chat-coverage.sql` để nạp 30 câu bổ sung về các khoảng trống chương 4–6 và phòng, chống tham nhũng.
-- Trạng thái live hiện tại (`rjlcdoysrroxgyzqufno.supabase.co`): đã đồng bộ đủ **490 câu** (`140 ly-duoc` + `350 pldc-chat`), xác minh qua `npm.cmd run check:supabase`.
+- Trạng thái live hiện tại (`rjlcdoysrroxgyzqufno.supabase.co`): đã đồng bộ đủ **550 câu** (`200 ly-duoc` + `350 pldc-chat`), xác minh qua `npm.cmd run check:supabase`.
 
 ## Deploy Vercel
 

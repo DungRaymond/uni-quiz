@@ -4,19 +4,19 @@
     "options": [
       {
         "key": "A",
-        "text": "Giảm áp lực keo huyết tương do mất albumin qua nước tiểu, làm nước thoát khỏi mao mạch ra khoảng kẽ."
+        "text": "Giảm áp lực keo huyết tương do mất albumin qua nước tiểu, kéo nước thoát khỏi mao mạch."
       },
       {
         "key": "B",
-        "text": "Tăng áp lực thủy tĩnh mao mạch do suy tim."
+        "text": "Tăng áp lực thủy tĩnh mao mạch toàn thân do ứ trệ tuần hoàn tĩnh mạch trong suy tim."
       },
       {
         "key": "C",
-        "text": "Tắc nghẽn mạch bạch huyết dẫn lưu dịch kẽ."
+        "text": "Tắc nghẽn hệ mạch bạch huyết tại mô kẽ làm cản trở dẫn lưu protein và dịch thừa."
       },
       {
         "key": "D",
-        "text": "Tăng tính thấm thành mạch do phản ứng viêm cấp."
+        "text": "Tăng tính thấm thành mao mạch do giải phóng histamin và bradykinin trong phản ứng viêm."
       }
     ],
     "correctKey": "A",
@@ -28,31 +28,31 @@
     }
   },
   {
-    "prompt": "Mỗi chu kỳ hoạt động của bơm $\\text{Na}^+/\\text{K}^+$-ATPase vận chuyển các ion như thế nào qua màng tế bào?",
+    "prompt": "Cơ chế đồng vận chuyển $\\text{Na}^+$-glucose (SGLT1) tại tế bào biểu mô ruột non — cơ sở sinh lý của dung dịch bù nước điện giải đường uống (Oresol) — thuộc hình thức vận chuyển nào?",
     "options": [
       {
         "key": "A",
-        "text": "Bơm 3 ion $\\text{Na}^+$ ra ngoài và 2 ion $\\text{K}^+$ vào trong, tiêu tốn ATP."
+        "text": "Vận chuyển tích cực thứ phát nhờ bậc thang nồng độ $\\text{Na}^+$ do bơm $\\text{Na}^+/\\text{K}^+$-ATPase duy trì."
       },
       {
         "key": "B",
-        "text": "Bơm 2 ion $\\text{Na}^+$ ra ngoài và 3 ion $\\text{K}^+$ vào trong, tiêu tốn ATP."
+        "text": "Khuếch tán đơn thuần trực tiếp qua lớp lipid kép của màng tế bào mà không cần protein mang."
       },
       {
         "key": "C",
-        "text": "Bơm 3 ion $\\text{Na}^+$ vào trong và 2 ion $\\text{K}^+$ ra ngoài, không tiêu tốn ATP."
+        "text": "Nhập bào qua trung gian thụ thể cần sự bao bọc của túi màng clathrin."
       },
       {
         "key": "D",
-        "text": "Bơm 1 ion $\\text{Na}^+$ ra ngoài và 1 ion $\\text{K}^+$ vào trong theo gradient nồng độ."
+        "text": "Vận chuyển tích cực nguyên phát sử dụng trực tiếp ATP thủy phân ngay trên phân tử chất mang SGLT1."
       }
     ],
     "correctKey": "A",
-    "explanation": "Bơm $\\text{Na}^+/\\text{K}^+$-ATPase là vận chuyển tích cực nguyên phát, mỗi chu kỳ thủy phân 1 ATP để đưa 3 $\\text{Na}^+$ ra và 2 $\\text{K}^+$ vào. Tỉ lệ này tạo ra điện tích dương dư ngoài bào, góp phần duy trì điện thế nghỉ.",
+    "explanation": "SGLT1 không tự thủy phân ATP mà khai thác năng lượng từ dòng $\\text{Na}^+$ đi xuôi bậc thang nồng độ từ lòng ruột vào tế bào (bậc thang này được bơm $\\text{Na}^+/\\text{K}^+$-ATPase ở màng đáy bên tiêu thụ ATP duy trì liên tục), qua đó kéo glucose và nước hấp thu kèm theo ngay cả khi đang tiêu chảy.",
     "optionExplanations": {
-      "B": "Tỉ lệ 2 ra và 3 vào bị đảo ngược so với thực tế nên không tạo được chênh lệch điện thế phù hợp.",
-      "C": "Chiều bơm bị đảo ngược; $\\text{Na}^+$ luôn được bơm ra ngoài và vận chuyển tích cực cần năng lượng ATP.",
-      "D": "Tỉ lệ 1:1 không đúng với cơ chế của bơm, vận chuyển ngược gradient bắt buộc tiêu tốn năng lượng."
+      "B": "Cả $\\text{Na}^+$ tích điện và glucose phân cực lớn đều không thể khuếch tán đơn thuần qua lớp lipid kép mà phải nhờ protein SGLT1.",
+      "C": "Nhập bào chỉ dùng cho đại phân tử hoặc hạt lớn, không phải cơ chế hấp thu $\\text{Na}^+$ và glucose ở diềm bàn chải ruột non.",
+      "D": "Bản thân SGLT1 không có hoạt tính ATPase; ATP chỉ được sử dụng gián tiếp ở bơm $\\text{Na}^+/\\text{K}^+$-ATPase màng đáy bên."
     }
   },
   {

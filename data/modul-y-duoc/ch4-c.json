@@ -4,7 +4,7 @@
     "options": [
       {
         "key": "A",
-        "text": "Nghỉ ngơi hoàn toàn (tỉnh táo), nhịn ăn sau $12\\text{--}14$ giờ, nhiệt độ phòng dễ chịu ($22\\text{--}25^\\circ\\text{C}$) và không căng thẳng tâm lý."
+        "text": "Nghỉ ngơi tỉnh táo, nhịn ăn $12\\text{--}14$ giờ, nhiệt độ phòng dễ chịu ($22\\text{--}25^\\circ\\text{C}$), không căng thẳng."
       },
       {
         "key": "B",
@@ -60,7 +60,7 @@
     "options": [
       {
         "key": "A",
-        "text": "Thúc đẩy đồng hóa và hạ đường huyết: tăng thu nhận glucose (GLUT4 ở cơ, mỡ), tăng tổng hợp glycogen, lipid và protein."
+        "text": "Thúc đẩy đồng hóa và hạ đường huyết: tăng thu nhận glucose (GLUT4) và tăng tạo glycogen, protein."
       },
       {
         "key": "B",
@@ -88,11 +88,11 @@
     "options": [
       {
         "key": "A",
-        "text": "Khi đường huyết vượt ngưỡng tái hấp thu thận ($\\sim 180\\text{ mg/dL}$ hay $10\\text{ mmol/L}$), glucose thoát ra nước tiểu gây lợi niệu thẩm thấu kéo theo nước."
+        "text": "Đường huyết vượt ngưỡng thận ($\\sim 10\\text{ mmol/L}$) làm glucose thoát ra nước tiểu gây lợi niệu thẩm thấu."
       },
       {
         "key": "B",
-        "text": "Insulin dư thừa phá hủy hoàn toàn ống lượn gần của thận."
+        "text": "Nồng độ insulin cao quá mức làm phá hủy trực tiếp các tế bào biểu mô ống lượn gần của thận."
       },
       {
         "key": "C",
@@ -106,7 +106,7 @@
     "correctKey": "A",
     "explanation": "Khả năng tái hấp thu glucose tối đa ở ống thận ($T_m$) có giới hạn. Khi glucose huyết vượt ngưỡng thận, lượng đường dư nằm lại trong dịch lọc giữ nước bằng áp suất thẩm thấu (lợi niệu thẩm thấu), gây mất nước kích thích trung tâm khát.",
     "optionExplanations": {
-      "B": "Ở đái tháo đường, vấn đề là thiếu hoặc đề kháng insulin chứ không phải dư insulin phá hủy ống thận.",
+      "B": "Đái tháo đường típ 1 thiếu insulin chứ không thừa, và đa niệu xuất phát từ lợi niệu thẩm thấu do glucose niệu chứ không do phá hủy ống lượn gần.",
       "C": "Lợi niệu trong đái tháo đường không kiểm soát chủ yếu do áp suất thẩm thấu của glucose niệu, không do mất ADH nguyên phát.",
       "D": "Mất nước làm tăng áp suất thẩm thấu máu, KÍCH THÍCH mạnh trung tâm khát chứ không làm mất cảm giác khát."
     }
@@ -116,7 +116,7 @@
     "options": [
       {
         "key": "A",
-        "text": "Thiếu insulin làm glucose không vào được tế bào cơ và mô mỡ (tế bào \"đói\" năng lượng giữa biển đường), buộc cơ thể phân giải mỡ và protein để tạo năng lượng."
+        "text": "Thiếu insulin làm glucose không vào được cơ, mỡ (\"đói giữa biển đường\"), buộc phân giải mỡ và protein."
       },
       {
         "key": "B",
@@ -124,19 +124,19 @@
       },
       {
         "key": "C",
-        "text": "Insulin dư thừa biến glucose thành nước tiểu ngay trong dạ dày."
+        "text": "Hormon tuyến tụy chuyển hóa trực tiếp glucose thành acid lactic ngay trong lòng dạ dày trước khi hấp thu."
       },
       {
         "key": "D",
-        "text": "Cơ thể bị ngừng hoạt động của mọi enzym tiêu hóa."
+        "text": "Tế bào niêm mạc ruột mất toàn bộ men tiêu hóa nên không thể thủy phân tinh bột và chất đạm."
       }
     ],
     "correctKey": "A",
     "explanation": "Không có insulin, cơ vân và mô mỡ thiếu năng lượng dù glucose trong máu rất cao; vùng dưới đồi nhận tín hiệu đói gây ăn nhiều, đồng thời tăng dị hóa lipid và protein gây sụt cân nhanh và tạo thể ceton.",
     "optionExplanations": {
       "B": "Hấp thu glucose tại ruột non (qua SGLT1) vẫn hoạt động bình thường và không phụ thuộc insulin.",
-      "C": "Thức ăn không chuyển trực tiếp thành nước tiểu trong dạ dày.",
-      "D": "Các enzym tiêu hóa ngoại tiết của tụy và ruột vẫn hoạt động bình thường trong đái tháo đường típ 1."
+      "C": "Glucose vẫn được hấp thu bình thường qua ruột vào máu (làm đường huyết tăng rất cao), không hề bị biến đổi tại dạ dày.",
+      "D": "Các enzym tiêu hóa ở ruột hoạt động bình thường; bất thường chính là thiếu insulin khiến tế bào cơ và mô mỡ không sử dụng được glucose máu."
     }
   },
   {
@@ -144,7 +144,7 @@
     "options": [
       {
         "key": "A",
-        "text": "Đường huyết và áp lực thẩm thấu máu tăng rất cao kèm mất nước nặng, nhưng ít hoặc không có nhiễm toan ceton do vẫn còn lượng insulin nội sinh tối thiểu ức chế phân giải mỡ."
+        "text": "Đường huyết và áp lực thẩm thấu tăng rất cao, mất nước nặng, ít nhiễm toan ceton do còn ít insulin nội sinh."
       },
       {
         "key": "B",
@@ -172,7 +172,7 @@
     "options": [
       {
         "key": "A",
-        "text": "Huy động năng lượng dự trữ (phân giải glycogen, tân tạo đường, phân giải mỡ) để duy trì đường huyết ổn định nuôi não."
+        "text": "Huy động năng lượng dự trữ (phân giải glycogen, mỡ, tân tạo đường) giữ đường huyết nuôi não."
       },
       {
         "key": "B",
@@ -196,31 +196,31 @@
     }
   },
   {
-    "prompt": "Theo tiêu chuẩn chẩn đoán đái tháo đường hiện hành (ADA/Bộ Y tế), ngưỡng glucose huyết tương lúc đói (nhịn ăn ít nhất $8$ giờ) từ mức nào trở lên gợi ý chẩn đoán xác định?",
+    "prompt": "Theo phân loại hiện hành của ADA, ngưỡng glucose huyết tương lúc đói (nhịn ăn ít nhất $8$ giờ) nào xác định tình trạng \"tiền đái tháo đường\" (rối loạn đường huyết đói — IFG)?",
     "options": [
       {
         "key": "A",
-        "text": "$\\ge 7{,}0\\text{ mmol/L}$ (tương đương $\\ge 126\\text{ mg/dL}$)."
+        "text": "$5{,}6\\text{--}6{,}9\\text{ mmol/L}$ ($100\\text{--}125\\text{ mg/dL}$)."
       },
       {
         "key": "B",
-        "text": "$\\ge 5{,}6\\text{ mmol/L}$ ($100\\text{ mg/dL}$)."
+        "text": "$3{,}9\\text{--}5{,}5\\text{ mmol/L}$ ($70\\text{--}99\\text{ mg/dL}$)."
       },
       {
         "key": "C",
-        "text": "$\\ge 4{,}0\\text{ mmol/L}$ ($72\\text{ mg/dL}$)."
+        "text": "$7{,}0\\text{--}11{,}0\\text{ mmol/L}$ ($126\\text{--}199\\text{ mg/dL}$)."
       },
       {
         "key": "D",
-        "text": "$\\ge 15{,}0\\text{ mmol/L}$ ($270\\text{ mg/dL}$)."
+        "text": "$\\ge 11{,}1\\text{ mmol/L}$ ($\\ge 200\\text{ mg/dL}$)."
       }
     ],
     "correctKey": "A",
-    "explanation": "Tiêu chuẩn chẩn đoán đái tháo đường (lặp lại xét nghiệm nếu không có triệu chứng điển hình): đường huyết đói $\\ge 7{,}0\\text{ mmol/L}$ ($126\\text{ mg/dL}$), hoặc sau $2$ giờ nghiệm pháp dung nạp glucose $\\ge 11{,}1\\text{ mmol/L}$, hoặc $\\text{HbA1c} \\ge 6{,}5\\%$.",
+    "explanation": "Tiền đái tháo đường (rối loạn đường huyết đói) được chẩn đoán khi glucose huyết tương lúc đói nằm trong khoảng $5{,}6\\text{--}6{,}9\\text{ mmol/L}$ (hoặc 2h-OGTT $7{,}8\\text{--}11{,}0\\text{ mmol/L}$, hay $\\text{HbA1c } 5{,}7\\text{--}6{,}4\\%$). Giai đoạn này phản ánh tình trạng kháng insulin ngoại vi bắt đầu vượt quá khả năng bù trừ của tế bào $\\beta$ tụy.",
     "optionExplanations": {
-      "B": "Ngưỡng $5{,}6\\text{--}6{,}9\\text{ mmol/L}$ là rối loạn đường huyết đói (tiền đái tháo đường), chưa đủ chẩn đoán xác định.",
-      "C": "$4{,}0\\text{ mmol/L}$ là mức đường huyết đói hoàn toàn bình thường ở người khỏe mạnh.",
-      "D": "Mốc $15{,}0\\text{ mmol/L}$ đã cao vượt xa ngưỡng chẩn đoán $7{,}0\\text{ mmol/L}$."
+      "B": "Khoảng $3{,}9\\text{--}5{,}5\\text{ mmol/L}$ là mức glucose huyết tương lúc đói bình thường, chưa có rối loạn dung nạp đường.",
+      "C": "Mức glucose huyết tương lúc đói từ $7{,}0\\text{ mmol/L}$ trở lên đã vượt ngưỡng chẩn đoán đái tháo đường thực sự chứ không còn là tiền đái tháo đường.",
+      "D": "Ngưỡng $\\ge 11{,}1\\text{ mmol/L}$ là tiêu chuẩn chẩn đoán đái tháo đường cho mẫu 2h-OGTT hoặc đường huyết bất kỳ kèm triệu chứng điển hình."
     }
   },
   {
@@ -256,27 +256,27 @@
     "options": [
       {
         "key": "A",
-        "text": "Vì đời sống hồng cầu bị rút ngắn nhiều so với mức bình thường $120$ ngày nên thời gian hemoglobin tiếp xúc với glucose máu ít hơn."
+        "text": "Đời sống hồng cầu bị rút ngắn nhiều so với mức $120$ ngày nên thời gian hemoglobin tiếp xúc glucose ít hơn."
       },
       {
         "key": "B",
-        "text": "Vì glucose không còn hòa tan được trong huyết tương."
+        "text": "Thiếu máu tan máu làm tăng tổng hợp albumin huyết tương khiến glucose không còn gắn lên protein máu."
       },
       {
         "key": "C",
-        "text": "Vì hồng cầu mới không chứa hemoglobin."
+        "text": "Tăng bilirubin gián tiếp trong máu ức chế hoàn toàn sự tái hấp thu glucose ở ống lượn gần của thận."
       },
       {
         "key": "D",
-        "text": "Vì xét nghiệm $\\text{HbA1c}$ chỉ đo nồng độ cholesterol."
+        "text": "Thiếu sắt phối hợp luôn làm hồng cầu mới sinh bị rút ngắn đời sống xuống dưới $10$ ngày ngay lập tức."
       }
     ],
     "correctKey": "A",
     "explanation": "Mức glycat hóa hemoglobin tỉ lệ với cả nồng độ glucose lẫn thời gian tiếp xúc (tuổi thọ hồng cầu). Khi hồng cầu vỡ sớm, $\\text{HbA1c}$ giảm giả tạo dù đường huyết thực tế vẫn cao.",
     "optionExplanations": {
-      "B": "Glucose vẫn tan hoàn toàn trong huyết tương ở người bị tan máu.",
-      "C": "Hồng cầu trưởng thành chứa đầy hemoglobin để vận chuyển oxy; chính thời gian sống ngắn làm giảm $\\text{HbA1c}$.",
-      "D": "$\\text{HbA1c}$ đo phần trăm hemoglobin bị gắn đường, hoàn toàn không liên quan cholesterol."
+      "B": "Tan máu không làm tăng albumin để ngăn đường gắn hemoglobin; nguyên nhân cốt lõi làm $\\text{HbA1c}$ thấp giả tạo là tuổi thọ hồng cầu ngắn lại.",
+      "C": "Bilirubin tăng trong tan máu không ức chế tái hấp thu glucose ở ống thận và không trực tiếp làm sai lệch tỷ lệ đường hóa hemoglobin.",
+      "D": "Ngược lại với tan máu, thiếu máu thiếu sắt thường kéo dài tuổi thọ trung bình của hồng cầu già nên có xu hướng làm $\\text{HbA1c}$ tăng giả tạo."
     }
   },
   {

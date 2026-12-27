@@ -72,7 +72,7 @@ test('persists questions and explanations on this device for self-study', () => 
   const disk = storage();
   writeCache(disk, bank);
   const cache = readCache(disk);
-  assert.equal(cache.questions.length, 140);
+  assert.equal(cache.questions.length, 200);
   assert.ok(cache.questions.every((q) => q.correctKey && q.explanation));
 });
 test('rejects corrupt cache and tolerates blocked storage', () => {

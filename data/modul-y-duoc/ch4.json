@@ -28,7 +28,7 @@
     }
   },
   {
-    "prompt": "Trong khẩu phần ăn thông thường theo sách giáo khoa, chất nào chiếm tỷ lệ cung cấp năng lượng cao nhất và khoảng bao nhiêu phần trăm?",
+    "prompt": "Trong khẩu phần ăn thông thường cân đối giàu tinh bột của người trưởng thành, chất dinh dưỡng nào chiếm tỷ lệ cung cấp năng lượng cao nhất và khoảng bao nhiêu phần trăm?",
     "options": [
       {
         "key": "A",
@@ -48,7 +48,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Theo sách giáo khoa, glucid là nguồn cung cấp năng lượng chính và chiếm tỷ lệ cao nhất trong khẩu phần ăn thông thường, khoảng $70\\%$ tổng năng lượng khẩu phần.",
+    "explanation": "Trong khẩu phần ăn thông thường, glucid là nguồn cung cấp năng lượng chính, dễ hấp thu và đốt cháy nhanh cho mọi mô (đặc biệt là não và hồng cầu), chiếm tỷ lệ cao nhất khoảng $70\\%$ tổng năng lượng khẩu phần (phần còn lại do lipid và protid đảm nhiệm).",
     "optionExplanations": {
       "B": "Lipid không chiếm tới $70\\%$ năng lượng khẩu phần chuẩn theo sách.",
       "C": "Protid chủ yếu cung cấp acid amin tạo hình và chỉ đóng góp phần nhỏ năng lượng hơn glucid rất nhiều.",
@@ -76,7 +76,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Glucid lưu hành và vận chuyển trong máu chủ yếu dưới dạng glucose, còn khi dư thừa được dự trữ dưới dạng glycogen tại gan và cơ.",
+    "explanation": "Glucid lưu hành và vận chuyển trong máu chủ yếu dưới dạng glucose (đường huyết); khi dư thừa sau ăn, glucose được trùng hợp thành glycogen dự trữ tại gan (khoảng $70\\text{--}100\\text{ g}$, giúp điều hòa đường huyết cho toàn thân nhờ có enzym glucose-6-phosphatase) và tại cơ (chỉ dùng tại chỗ khi vận cơ).",
     "optionExplanations": {
       "B": "Glycogen là dạng dự trữ trong tế bào gan và cơ, không phải dạng vận chuyển chủ yếu trong máu.",
       "C": "Saccharose và tinh bột là carbohydrate thực vật, không phải dạng vận chuyển và dự trữ nội sinh của người.",
@@ -140,7 +140,7 @@
     }
   },
   {
-    "prompt": "Các biến chứng mạn tính thường gặp của bệnh đái tháo đường được nêu trong đề cương gồm:",
+    "prompt": "Các biến chứng mạn tính thường gặp của bệnh đái tháo đường gồm:",
     "options": [
       {
         "key": "A",
@@ -188,7 +188,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Theo bảng ngưỡng chẩn đoán đái tháo đường ở người không mang thai của ADA 2026, glucose huyết tương lúc đói (nhịn ăn ít nhất $8$ giờ) đạt ngưỡng chẩn đoán khi $\\ge 7{,}0\\text{ mmol/L}$.",
+    "explanation": "Theo bảng ngưỡng chẩn đoán đái tháo đường ở người không mang thai của ADA 2026, glucose huyết tương lúc đói (sau nhịn ăn ít nhất $8$ giờ) đạt ngưỡng chẩn đoán khi $\\ge 7{,}0\\text{ mmol/L}$ ($\\ge 126\\text{ mg/dL}$), mốc tương ứng với điểm bắt đầu tăng rõ nguy cơ biến chứng vi mạch võng mạc.",
     "optionExplanations": {
       "B": "$6{,}5$ là ngưỡng phần trăm ($\\ge 6{,}5\\%$) của xét nghiệm HbA1c chuẩn hóa, không phải ngưỡng mmol/L của đường huyết đói.",
       "C": "$\\ge 11{,}1\\text{ mmol/L}$ là ngưỡng của nghiệm pháp dung nạp glucose $2$ giờ hoặc glucose huyết tương bất kỳ kèm triệu chứng điển hình.",
@@ -272,7 +272,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Theo quy tắc ADA 2026, khi tăng đường huyết chưa rõ ràng (không có triệu chứng điển hình hoặc cơn tăng đường huyết cấp), cần hai kết quả đạt ngưỡng để xác nhận chẩn đoán.",
+    "explanation": "Theo quy tắc ADA 2026, khi tăng đường huyết chưa kèm triệu chứng kinh điển (ăn nhiều, uống nhiều, tiểu nhiều, gầy sút) hoặc cơn tăng đường huyết cấp, cần hai kết quả xét nghiệm đạt ngưỡng bất thường (cùng một mẫu hoặc hai thời điểm khác nhau) để loại trừ sai số phòng xét nghiệm hay dao động nhất thời.",
     "optionExplanations": {
       "B": "Một kết quả đơn độc chỉ đủ chẩn đoán ngay khi có glucose huyết tương bất kỳ $\\ge 11{,}1\\text{ mmol/L}$ kèm triệu chứng điển hình hoặc cơn tăng đường huyết cấp.",
       "C": "Ngưỡng glucose lúc đói là $\\ge 7{,}0\\text{ mmol/L}$ chứ không phải $11{,}1\\text{ mmol/L}$.",
@@ -336,7 +336,7 @@
     }
   },
   {
-    "prompt": "Ba nhóm tiêu hao năng lượng lớn của cơ thể theo giáo trình là:",
+    "prompt": "Ba nhóm tiêu hao năng lượng lớn của cơ thể người là:",
     "options": [
       {
         "key": "A",
@@ -412,11 +412,11 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Trong nhóm duy trì cơ thể, chuyển hóa cơ sở (CHCS) tiêu hao nhiều nhất; các khoản còn lại gồm vận cơ, điều nhiệt và tiêu hóa (SDA).",
+    "explanation": "Trong nhóm duy trì cơ thể, chuyển hóa cơ sở (CHCS) chiếm tỷ trọng lớn nhất để nuôi tim, não, gan, thận và duy trì điện thế màng; các khoản còn lại trong nhóm này gồm vận cơ tối thiểu hằng ngày, điều nhiệt và tiêu hóa thức ăn (SDA).",
     "optionExplanations": {
       "B": "Sinh sản và phát triển là hai nhóm riêng biệt bên ngoài nhóm duy trì cơ thể, còn tiêu hóa không tiêu hao nhiều nhất.",
       "C": "Chuyển hóa cơ sở mới là khoản tiêu hao lớn nhất trong nhóm duy trì cơ thể.",
-      "D": "Các khoản còn lại của nhóm duy trì cơ thể theo giáo trình là vận cơ, điều nhiệt và tiêu hóa."
+      "D": "Các khoản còn lại của nhóm duy trì cơ thể ngoài chuyển hóa cơ sở gồm vận cơ tối thiểu, điều nhiệt và tiêu hóa (SDA)."
     }
   },
   {
@@ -424,11 +424,11 @@
     "options": [
       {
         "key": "A",
-        "text": "Mức tiêu hao năng lượng tối thiểu để duy trì các chức năng sống như hô hấp, tuần hoàn và hoạt động tế bào khi cơ thể ở điều kiện cơ sở."
+        "text": "Năng lượng tối thiểu duy trì sống (hô hấp, tuần hoàn, bài tiết) trong điều kiện cơ sở."
       },
       {
         "key": "B",
-        "text": "Tổng năng lượng tiêu hao khi cơ thể vận động thể lực tối đa trong môi trường lạnh."
+        "text": "Tổng năng lượng tiêu hao khi chạy bộ cường độ cao dưới trời nắng nóng $40^\\circ\\text{C}$."
       },
       {
         "key": "C",
@@ -480,11 +480,11 @@
     "options": [
       {
         "key": "A",
-        "text": "Vi phạm cả điều kiện không tiêu hóa (do SDA sau ăn) lẫn điều kiện không phải tăng điều nhiệt (phòng lạnh)."
+        "text": "Vi phạm cả điều kiện không tiêu hóa (SDA sau ăn) lẫn không điều nhiệt (lạnh $10^\\circ\\text{C}$)."
       },
       {
         "key": "B",
-        "text": "Chỉ vi phạm điều kiện không vận cơ vì người này đang thức."
+        "text": "Chỉ vi phạm thời gian nhịn ăn, còn nhiệt độ $10^\\circ\\text{C}$ vẫn thuộc vùng trung hòa nhiệt."
       },
       {
         "key": "C",
@@ -554,7 +554,7 @@
     "correctKey": "A",
     "explanation": "Trong các trạng thái sinh lý, CHCS giảm khi ngủ (nhịp tim, nhịp thở và trương lực cơ đều hạ thấp); ngược lại CHCS tăng khi mang thai và tăng nhẹ ở nửa sau chu kỳ kinh nguyệt.",
     "optionExplanations": {
-      "B": "Mang thai làm tăng chuyển hóa cơ sở.",
+      "B": "Mang thai làm tăng chuyển hóa cơ sở rõ rệt (nhất là nửa sau thai kỳ) do nuôi thai nhi, nhau thai và tăng hoạt động tim phổi của mẹ.",
       "C": "Nửa sau chu kỳ kinh nguyệt làm tăng nhẹ chuyển hóa cơ sở.",
       "D": "Sốt là yếu tố bệnh lý làm tăng mạnh chuyển hóa cơ sở."
     }
@@ -580,15 +580,15 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Theo giáo trình, CHCS tăng trong bệnh cường giáp (tăng hormon giáp kích thích chuyển hóa) hoặc sốt (nhiệt độ cao tăng tốc phản ứng), và giảm trong suy giáp hoặc suy dinh dưỡng protein–năng lượng (thiếu cơ chất và giảm khối nạc).",
+    "explanation": "Chuyển hóa cơ sở (CHCS) tăng trong cường giáp (hormon giáp kích thích tiêu thụ $\\text{O}_2$ và sinh nhiệt ở ty thể) hoặc sốt (tăng tốc độ phản ứng sinh hóa), và giảm trong suy giáp hoặc suy dinh dưỡng protein–năng lượng (giảm khối cơ nạc và thích nghi tiết kiệm năng lượng).",
     "optionExplanations": {
       "B": "Phương án này đảo ngược hoàn toàn ảnh hưởng của cường giáp/sốt và suy giáp/suy dinh dưỡng.",
-      "C": "Mang thai làm tăng CHCS chứ không làm giảm.",
-      "D": "Ngủ làm giảm CHCS, còn sốt làm tăng CHCS."
+      "C": "Suy thận mạn không làm tăng CHCS điển hình như cường giáp/sốt, còn mang thai lại làm tăng CHCS rõ rệt chứ không làm giảm.",
+      "D": "Khi ngủ sâu, trương lực cơ và hoạt động giao cảm giảm nên CHCS giảm; ngược lại, sốt cao kéo dài làm tăng mạnh tốc độ chuyển hóa cơ sở."
     }
   },
   {
-    "prompt": "Theo giáo trình, khi thân nhiệt tăng thêm $1^\\circ\\text{C}$ (trong sốt), chuyển hóa cơ sở (CHCS) tăng trung bình bao nhiêu phần trăm?",
+    "prompt": "Theo quy luật sinh lý khi sốt, mỗi khi thân nhiệt tăng thêm $1^\\circ\\text{C}$, chuyển hóa cơ sở (CHCS) tăng trung bình khoảng bao nhiêu phần trăm?",
     "options": [
       {
         "key": "A",
@@ -608,15 +608,15 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Theo quy luật trong giáo trình, thân nhiệt tăng thêm $1^\\circ\\text{C}$ làm tốc độ các phản ứng chuyển hóa tăng lên, khiến chuyển hóa cơ sở (CHCS) tăng trung bình $10\\%$.",
+    "explanation": "Khi thân nhiệt tăng lên $1^\\circ\\text{C}$, tốc độ các phản ứng sinh hóa tế bào gia tăng theo quy luật nhiệt động học, khiến chuyển hóa cơ sở (CHCS) tăng trung bình khoảng $10\\%$ (dao động $10\\text{--}13\\%$).",
     "optionExplanations": {
-      "B": "Mức $1\\%$ là quá thấp so với quy luật $+10\\%$ mỗi $1^\\circ\\text{C}$ trong giáo trình.",
+      "B": "Mức $1\\%$ quá nhỏ so với quy luật sinh lý tăng trung bình khoảng $+10\\%$ CHCS cho mỗi $1^\\circ\\text{C}$ thân nhiệt tăng thêm.",
       "C": "$30\\%$ là giá trị SDA của protid, không phải mức tăng CHCS trên mỗi $1^\\circ\\text{C}$ thân nhiệt.",
       "D": "Tăng thân nhiệt làm tăng tốc độ phản ứng chuyển hóa nên CHCS tăng rõ rệt."
     }
   },
   {
-    "prompt": "Một bệnh nhân có CHCS bình thường là $1\\,500\\text{ kcal/ngày}$ ở $37^\\circ\\text{C}$. Nếu bệnh nhân sốt lên $39^\\circ\\text{C}$, ước tính theo giáo trình mức CHCS lúc này vào khoảng:",
+    "prompt": "Một bệnh nhân có CHCS bình thường là $1\\,500\\text{ kcal/ngày}$ ở $37^\\circ\\text{C}$. Áp dụng quy luật tăng trung bình $+10\\%$ mỗi $1^\\circ\\text{C}$ khi sốt, nếu bệnh nhân sốt lên $39^\\circ\\text{C}$ thì mức CHCS ước tính vào khoảng:",
     "options": [
       {
         "key": "A",
@@ -636,7 +636,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Thân nhiệt tăng $39 - 37 = 2^\\circ\\text{C}$, mỗi $1^\\circ\\text{C}$ làm CHCS tăng trung bình $10\\%$, nên tăng $20\\%$: $1\\,500 \\times 1{,}2 = 1\\,800\\text{ kcal/ngày}$.",
+    "explanation": "Thân nhiệt tăng $\\Delta t = 39 - 37 = 2^\\circ\\text{C}$. Với mức tăng trung bình $10\\%$ cho mỗi $1^\\circ\\text{C}$, CHCS tăng thêm $2 \\times 10\\% = 20\\%$, tương ứng $1\\,500 \\times 1{,}20 = 1\\,800\\text{ kcal/ngày}$.",
     "optionExplanations": {
       "B": "$1\\,530\\text{ kcal/ngày}$ tương ứng mức tăng chỉ $2\\%$ ($1\\%$ mỗi độ), sai với mốc $10\\%$/độ.",
       "C": "$1\\,650\\text{ kcal/ngày}$ chỉ mới tăng $10\\%$ (ứng với tăng $1^\\circ\\text{C}$ chứ không phải $2^\\circ\\text{C}$).",
@@ -672,7 +672,7 @@
     }
   },
   {
-    "prompt": "Theo cách tính và trị số trong giáo trình (tr. 80), giá trị SDA của protid, lipid, glucid và bữa ăn hỗn hợp lần lượt là:",
+    "prompt": "Giá trị tác dụng động lực đặc hiệu (SDA — mức tăng tiêu hao năng lượng sau ăn) của protid, lipid, glucid và bữa ăn hỗn hợp lần lượt là:",
     "options": [
       {
         "key": "A",
@@ -692,7 +692,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Theo giáo trình (tr. 80), protid có SDA cao nhất ($30\\%$) do chi phí khử amin và tổng hợp urê lớn, tiếp đến là lipid ($14\\%$), thấp nhất là glucid ($6\\%$), còn bữa ăn hỗn hợp trung bình là $10\\%$.",
+    "explanation": "Protid có giá trị SDA cao nhất ($30\\%$) do chi phí ATP lớn cho quá trình khử amin, tổng hợp urê và chuyển hóa acid amin tại gan; tiếp đến là lipid ($14\\%$), thấp nhất là glucid ($6\\%$), còn bữa ăn hỗn hợp thông thường có SDA trung bình khoảng $10\\%$.",
     "optionExplanations": {
       "B": "Phương án này đảo ngược trị số SDA của protid ($30\\%$) và glucid ($6\\%$).",
       "C": "Các con số $14\\%$, $30\\%$, $10\\%$, $6\\%$ bị gán sai nhóm chất.",
@@ -720,7 +720,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Ở mức tế bào (tr. 84), ADP đóng vai trò tín hiệu điều hòa ngược: khi tế bào tiêu thụ ATP tạo nhiều ADP, nồng độ ADP tăng kích thích ty thể tăng tạo ATP; khi nhu cầu giảm và ADP giảm thì tốc độ tạo ATP giảm theo.",
+    "explanation": "Ở mức tế bào, $\\text{ADP}$ đóng vai trò tín hiệu điều hòa ngược hô hấp ty thể: khi tế bào tiêu thụ $\\text{ATP}$ tạo nhiều $\\text{ADP}$, nồng độ $\\text{ADP}$ tăng kích thích phosphoryl hóa oxy hóa tăng tổng hợp $\\text{ATP}$; khi $\\text{ADP}$ giảm thấp thì tốc độ tạo $\\text{ATP}$ chậm lại.",
     "optionExplanations": {
       "B": "Glycogen là chất dự trữ glucose, không đóng vai trò tín hiệu điều hòa ngược trực tiếp như ADP.",
       "C": "Albumin nằm ngoài tế bào trong huyết tương, không đi vào ty thể điều hòa tạo ATP.",
@@ -748,7 +748,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Theo cơ chế điều hòa ngược bởi ADP ở mức tế bào (tr. 84), ADP tăng sẽ thúc đẩy quá trình tạo ATP để bù đắp năng lượng tiêu hao.",
+    "explanation": "Theo cơ chế kiểm soát hô hấp tế bào bởi $\\text{ADP}$, sự gia tăng nồng độ $\\text{ADP}$ nội bào là tín hiệu trực tiếp thúc đẩy chuỗi chuyền điện tử và $\\text{ATP}$ synthase tăng tạo $\\text{ATP}$ nhằm kịp thời bù đắp lượng năng lượng vừa tiêu hao.",
     "optionExplanations": {
       "B": "Tăng ADP là tín hiệu thiếu năng lượng nên kích thích tạo ATP chứ không ức chế.",
       "C": "Khi đang hoạt động mạnh cần ATP, tế bào tăng phân giải chất sinh năng lượng chứ không ưu tiên tích trữ triglycerid.",
@@ -840,7 +840,7 @@
     }
   },
   {
-    "prompt": "Một người trưởng thành khỏe mạnh có khẩu phần ăn cung cấp $2\\,200\\text{ kcal/ngày}$. Theo tỷ lệ năng lượng của glucid trong khẩu phần sách giáo khoa (khoảng $70\\%$), lượng năng lượng do glucid cung cấp ước tính là:",
+    "prompt": "Một người trưởng thành khỏe mạnh có khẩu phần ăn cung cấp $2\\,200\\text{ kcal/ngày}$ với tỷ lệ glucid chuẩn chiếm khoảng $70\\%$ tổng năng lượng. Lượng năng lượng do glucid cung cấp ước tính là:",
     "options": [
       {
         "key": "A",
@@ -860,7 +860,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Theo sách giáo khoa, glucid chiếm khoảng $70\\%$ tổng năng lượng khẩu phần: $2\\,200 \\times 70\\% = 1\\,540\\text{ kcal/ngày}$.",
+    "explanation": "Với tỷ lệ cung cấp năng lượng của glucid trong khẩu phần cân đối truyền thống là $70\\%$, năng lượng từ glucid bằng $2\\,200 \\times 70\\% = 1\\,540\\text{ kcal/ngày}$ (tương đương khoảng $385\\text{ g}$ glucid, vì $1\\text{ g}$ glucid sinh khoảng $4\\text{ kcal}$).",
     "optionExplanations": {
       "B": "$660\\text{ kcal}$ ứng với $30\\%$ khẩu phần (phần còn lại của lipid và protid, không phải glucid).",
       "C": "$220\\text{ kcal}$ chỉ bằng $10\\%$ (dễ nhầm với SDA bữa ăn hỗn hợp).",
@@ -868,7 +868,7 @@
     }
   },
   {
-    "prompt": "So sánh giá trị tác dụng động lực đặc hiệu (SDA) theo giáo trình: ăn một bữa thuần protid cung cấp $500\\text{ kcal}$ sẽ làm tăng tiêu hao năng lượng sau ăn nhiều hơn bao nhiêu lần so với bữa thuần glucid cùng $500\\text{ kcal}$?",
+    "prompt": "So sánh giá trị tác dụng động lực đặc hiệu (SDA): ăn một bữa thuần protid cung cấp $500\\text{ kcal}$ làm tăng tiêu hao năng lượng sau ăn nhiều gấp bao nhiêu lần so với bữa thuần glucid cùng $500\\text{ kcal}$?",
     "options": [
       {
         "key": "A",
@@ -888,7 +888,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "SDA của protid là $30\\%$ ($500 \\times 30\\% = 150\\text{ kcal}$), còn SDA của glucid là $6\\%$ ($500 \\times 6\\% = 30\\text{ kcal}$). Như vậy protid làm tăng tiêu hao sau ăn gấp $30 / 6 = 5$ lần glucid.",
+    "explanation": "SDA của protid là $30\\%$ ($500 \\times 30\\% = 150\\text{ kcal}$ tiêu hao thêm cho đồng hóa và tạo urê), trong khi SDA của glucid chỉ là $6\\%$ ($500 \\times 6\\% = 30\\text{ kcal}$). Như vậy bữa thuần protid làm tăng tiêu hao sau ăn gấp $150 / 30 = 5$ lần so với glucid.",
     "optionExplanations": {
       "B": "Tỷ lệ đúng là $30\\% / 6\\% = 5$ lần chứ không phải $2$ lần.",
       "C": "Không chia $30\\%$ cho $10\\%$ (SDA bữa hỗn hợp) mà phải chia cho $6\\%$ (SDA glucid).",
@@ -896,7 +896,7 @@
     }
   },
   {
-    "prompt": "Một bệnh nhân cường giáp hoặc đang sốt cao $39{,}5^\\circ\\text{C}$ (nền bình thường $37^\\circ\\text{C}$ với $\\text{CHCS} = 1\\,600\\text{ kcal/ngày}$). Theo quy tắc trung bình $+10\\%$ mỗi $1^\\circ\\text{C}$ tăng thân nhiệt trong giáo trình, CHCS ở $39{,}5^\\circ\\text{C}$ ước tính bằng:",
+    "prompt": "Một bệnh nhân đang sốt cao $39{,}5^\\circ\\text{C}$ (thân nhiệt nền bình thường $37^\\circ\\text{C}$ với $\\text{CHCS} = 1\\,600\\text{ kcal/ngày}$). Áp dụng quy tắc tăng trung bình $+10\\%$ mỗi $1^\\circ\\text{C}$ tăng thân nhiệt khi sốt, mức CHCS ở $39{,}5^\\circ\\text{C}$ ước tính bằng:",
     "options": [
       {
         "key": "A",
@@ -916,7 +916,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Thân nhiệt tăng $39{,}5 - 37 = 2{,}5^\\circ\\text{C}$, tương ứng CHCS tăng $2{,}5 \\times 10\\% = 25\\%$. Vậy $\\text{CHCS} = 1\\,600 \\times 1{,}25 = 2\\,000\\text{ kcal/ngày}$.",
+    "explanation": "Thân nhiệt tăng $\\Delta t = 39{,}5 - 37 = 2{,}5^\\circ\\text{C}$. Theo quy luật tăng tốc phản ứng chuyển hóa khi sốt ($+10\\%$ mỗi $1^\\circ\\text{C}$), CHCS tăng thêm $2{,}5 \\times 10\\% = 25\\%$, do đó $\\text{CHCS} = 1\\,600 \\times 1{,}25 = 2\\,000\\text{ kcal/ngày}$.",
     "optionExplanations": {
       "B": "$1\\,760\\text{ kcal/ngày}$ chỉ mới cộng $10\\%$ (ứng với tăng $1^\\circ\\text{C}$).",
       "C": "$1\\,920\\text{ kcal/ngày}$ ứng với tăng $20\\%$ ($2^\\circ\\text{C}$), thiếu mất $0{,}5^\\circ\\text{C}$.",
@@ -924,7 +924,7 @@
     }
   },
   {
-    "prompt": "Một người đang sốt $38^\\circ\\text{C}$ (cao hơn mức chuẩn $37^\\circ\\text{C}$ đúng $1^\\circ\\text{C}$) đo được CHCS là $1\\,650\\text{ kcal/ngày}$. Theo quy luật $+10\\%/1^\\circ\\text{C}$ trong giáo trình, mức CHCS bình thường của người này khi hết sốt ($37^\\circ\\text{C}$) ước tính là:",
+    "prompt": "Một người đang sốt $38^\\circ\\text{C}$ (cao hơn mức chuẩn $37^\\circ\\text{C}$ đúng $1^\\circ\\text{C}$) đo được CHCS là $1\\,650\\text{ kcal/ngày}$. Theo quy luật tăng trung bình $+10\\%/1^\\circ\\text{C}$ khi sốt, mức CHCS bình thường của người này khi hết sốt ($37^\\circ\\text{C}$) ước tính là:",
     "options": [
       {
         "key": "A",
@@ -944,7 +944,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Ở $38^\\circ\\text{C}$, CHCS đã tăng $10\\%$ so với nền bình thường ($\\text{CHCS}_{38} = 1{,}1 \\times \\text{CHCS}_{37}$). Do đó $\\text{CHCS}_{37} = 1\\,650 / 1{,}1 = 1\\,500\\text{ kcal/ngày}$.",
+    "explanation": "Ở $38^\\circ\\text{C}$ (tăng $1^\\circ\\text{C}$ so với $37^\\circ\\text{C}$), CHCS đã tăng thêm $10\\%$ so với nền bình thường ($\\text{CHCS}_{38} = 1{,}10 \\times \\text{CHCS}_{37}$). Suy ra mức CHCS khi hết sốt là $\\text{CHCS}_{37} = 1\\,650 / 1{,}10 = 1\\,500\\text{ kcal/ngày}$.",
     "optionExplanations": {
       "B": "$1\\,485$ là do lấy $1\\,650 \\times 0{,}9$, nhầm giữa trừ $10\\%$ của $1\\,650$ với chia cho $1{,}1$.",
       "C": "$1\\,815$ là do tiếp tục nhân thêm $1{,}1$ thay vì chia ngược để tìm giá trị nền.",
@@ -972,7 +972,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Bảng ADA 2026 quy định: đường huyết đói $\\ge 7{,}0\\text{ mmol/L}$; $2$ giờ sau uống $75\\text{ g}$ glucose $\\ge 11{,}1\\text{ mmol/L}$; HbA1c chuẩn hóa $\\ge 6{,}5\\%$; đường huyết bất kỳ kèm triệu chứng điển hình/cơn cấp $\\ge 11{,}1\\text{ mmol/L}$.",
+    "explanation": "Bảng ADA 2026 quy định bốn tiêu chuẩn chẩn đoán đái tháo đường: glucose đói $\\ge 7{,}0\\text{ mmol/L}$ và $2\\text{h}$-OGTT $\\ge 11{,}1\\text{ mmol/L}$ (đo trực tiếp bất dung nạp glucose); $\\text{HbA1c} \\ge 6{,}5\\%$ (phản ánh đường huyết trung bình $2\\text{--}3$ tháng); và đường huyết bất kỳ $\\ge 11{,}1\\text{ mmol/L}$ kèm triệu chứng kinh điển hoặc cơn tăng đường huyết cấp.",
     "optionExplanations": {
       "B": "Phương án này đảo ngược hai con số $7{,}0$ (đói) và $6{,}5\\%$ (HbA1c).",
       "C": "Ngưỡng sau uống $75\\text{ g}$ glucose là $\\ge 11{,}1\\text{ mmol/L}$, không phải $\\ge 7{,}0\\text{ mmol/L}$.",
@@ -1028,7 +1028,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Phát biểu (1) và (4) đúng theo giáo trình. Phát biểu (2) sai vì trong nhóm duy trì cơ thể, chuyển hóa cơ sở (CHCS) mới là khoản tiêu hao nhiều nhất chứ không phải tiêu hóa (SDA); (3) sai vì khi đo CHCS người đo phải nằm nghỉ thư giãn và vẫn tỉnh táo (không ngủ, vì ngủ làm CHCS giảm thấp hơn mức cơ sở).",
+    "explanation": "Phát biểu (1) và (4) đúng với sinh lý chuyển hóa năng lượng. Phát biểu (2) sai vì trong nhóm duy trì cơ thể, chuyển hóa cơ sở (CHCS) chiếm tỷ trọng lớn nhất chứ không phải tiêu hóa (SDA); (3) sai vì người đo CHCS phải nằm nghỉ thư giãn nhưng vẫn tỉnh táo (ngủ làm giảm CHCS thấp hơn mức cơ sở).",
     "optionExplanations": {
       "B": "Phát biểu (2) sai vì CHCS mới là khoản tiêu hao nhiều nhất trong duy trì cơ thể.",
       "C": "Cả hai phát biểu (2) và (3) đều sai về khoản tiêu hao CHCS và điều kiện tỉnh táo.",
@@ -1056,11 +1056,11 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Có $3$ phát biểu đúng là (1), (3) và (4). Phát biểu (2) sai vì theo quy luật tuổi và giới, CHCS ở nữ thấp hơn so với nam cùng độ tuổi.",
+    "explanation": "Có $3$ phát biểu đúng là (1), (3) và (4) về vai trò chính của glucid, ảnh hưởng tăng CHCS của sốt/cường giáp và điều hòa ngược bởi ADP. Phát biểu (2) sai vì theo quy luật tuổi và giới, CHCS ở nữ giới thấp hơn nam giới cùng độ tuổi do tỷ lệ khối cơ nạc thấp hơn.",
     "optionExplanations": {
       "B": "Phát biểu (2) sai vì nữ có CHCS thấp hơn nam cùng tuổi.",
-      "C": "Cả ba phát biểu (1), (3), (4) đều đúng.",
-      "D": "Có nhiều hơn $1$ phát biểu đúng."
+      "C": "Không chỉ có $2$ mà cả $3$ phát biểu (1), (3) và (4) đều đúng về nguồn năng lượng glucid, sốt/cường giáp và điều hòa ADP; chỉ (2) sai.",
+      "D": "Có tới $3$ phát biểu đúng là (1), (3) và (4); chỉ phát biểu (2) sai vì nữ giới có CHCS trung bình thấp hơn nam giới cùng độ tuổi."
     }
   },
   {
@@ -1068,11 +1068,11 @@
     "options": [
       {
         "key": "A",
-        "text": "Để cơ thể không phải tiêu hao thêm năng lượng cho điều nhiệt (sinh nhiệt chống lạnh hoặc thải nhiệt chống nóng)."
+        "text": "Để cơ thể không phải tiêu hao thêm năng lượng điều nhiệt (chống lạnh hoặc chống nóng)."
       },
       {
         "key": "B",
-        "text": "Để làm tăng tối đa tác dụng động lực đặc hiệu của bữa ăn trước đó."
+        "text": "Vì ở nhiệt độ phòng quá lạnh hoặc quá nóng, tim sẽ ngừng co bóp ngay lập tức."
       },
       {
         "key": "C",
@@ -1116,11 +1116,11 @@
     "optionExplanations": {
       "B": "Chỉ khi ngủ CHCS mới giảm, còn làm việc trí óc căng thẳng làm tăng tiêu hao năng lượng.",
       "C": "Hoạt động trí óc căng thẳng vẫn ảnh hưởng đến kết quả đo nên bị cấm trong điều kiện cơ sở.",
-      "D": "Không bao giờ CHCS giảm về $0$ ở người sống."
+      "D": "Khi còn sống CHCS không bao giờ về $0$, và tế bào não không oxy hóa trực tiếp triglycerid dự trữ (khi nhịn đói kéo dài não dùng thể ceton cùng glucose)."
     }
   },
   {
-    "prompt": "Sắp xếp các nhóm chất dinh dưỡng sau theo thứ tự giá trị SDA GIẢM DẦN theo giáo trình:",
+    "prompt": "Sắp xếp các nhóm chất dinh dưỡng sau theo thứ tự giá trị tác dụng động lực đặc hiệu (SDA) GIẢM DẦN:",
     "options": [
       {
         "key": "A",
@@ -1140,7 +1140,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Theo trị số trong giáo trình (tr. 80), mức tăng tiêu hao năng lượng sau ăn (SDA) giảm dần theo thứ tự: protid ($30\\%$) $>$ lipid ($14\\%$) $>$ bữa ăn hỗn hợp ($10\\%$) $>$ glucid ($6\\%$).",
+    "explanation": "Mức tăng tiêu hao năng lượng sau ăn (SDA) giảm dần theo thứ tự: protid ($30\\%$) $>$ lipid ($14\\%$) $>$ bữa ăn hỗn hợp ($10\\%$) $>$ glucid ($6\\%$), phản ánh chi phí ATP cho quá trình xử lý chuyển hóa của từng nhóm chất tại gan và mô.",
     "optionExplanations": {
       "B": "Glucid có SDA thấp nhất ($6\\%$) chứ không phải cao nhất ($30\\%$).",
       "C": "Protid mới có SDA cao nhất ($30\\%$), còn lipid là $14\\%$.",
@@ -1168,7 +1168,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Theo cơ chế điều hòa ngược bởi ADP ở mức tế bào (tr. 84): khi ATP dồi dào và ADP giảm xuống thấp, tín hiệu kích thích giảm đi nên tế bào giảm tạo ATP để tránh sản xuất dư thừa lãng phí.",
+    "explanation": "Theo cơ chế điều hòa ngược bởi $\\text{ADP}$ ở mức tế bào: khi $\\text{ATP}$ nội bào dồi dào và $\\text{ADP}$ giảm xuống thấp, ty thể thiếu cơ chất $\\text{ADP}$ cho quá trình phosphoryl hóa nên tự động giảm tốc độ tạo $\\text{ATP}$, tránh sản xuất dư thừa lãng phí.",
     "optionExplanations": {
       "B": "Khi ATP đã đủ và ADP giảm thì tốc độ tạo ATP phải giảm xuống chứ không tăng cực đại.",
       "C": "ADP giảm là tín hiệu điều hòa sinh lý bình thường, không làm vỡ màng tế bào.",
@@ -1226,9 +1226,9 @@
     "correctKey": "A",
     "explanation": "Phát biểu này SAI vì đái tháo đường là nhóm bệnh tăng glucose máu mạn tính (không phải hạ đường huyết), phát sinh do giảm tiết insulin, giảm tác dụng insulin hoặc cả hai. Bốn biểu hiện kinh điển gồm ăn nhiều, uống nhiều, tiểu nhiều, gầy sút và dễ dẫn tới biến chứng võng mạc, thận, thần kinh, loét bàn chân, mạch máu.",
     "optionExplanations": {
-      "B": "Đây là bộ bốn triệu chứng kinh điển đúng của đái tháo đường.",
-      "C": "Đây là cơ chế bệnh sinh đúng của đái tháo đường.",
-      "D": "Đây là danh sách đúng các biến chứng mạn thường gặp theo tài liệu."
+      "B": "Bốn biểu hiện ăn nhiều, uống nhiều, tiểu nhiều và gầy sút nhiều là hội chứng lâm sàng kinh điển của tăng đường huyết rõ, nên không phải phát biểu sai.",
+      "C": "Đái tháo đường phát sinh từ thiếu hụt tiết insulin (tuyệt đối hoặc tương đối), đề kháng insulin ngoại vi hoặc phối hợp cả hai cơ chế.",
+      "D": "Tăng đường huyết mạn gây tổn thương vi mạch (võng mạc, thận, thần kinh) và mạch máu lớn (xơ vữa mạch vành, mạch não, loét bàn chân)."
     }
   },
   {
@@ -1256,7 +1256,7 @@
     "optionExplanations": {
       "B": "Cường giáp làm tăng CHCS, ngược lại với suy dinh dưỡng protein–năng lượng.",
       "C": "Mức tăng trung bình $10\\%$ là ứng với mỗi $1^\\circ\\text{C}$ tăng thân nhiệt khi sốt.",
-      "D": "Suy dinh dưỡng protein–năng lượng là một trong hai nguyên nhân bệnh lý làm giảm CHCS nêu rõ trong giáo trình."
+      "D": "Suy dinh dưỡng protein–năng lượng kéo dài làm teo khối cơ nạc và kích hoạt cơ chế tiết kiệm năng lượng, là nguyên nhân bệnh lý làm giảm CHCS."
     }
   },
   {
@@ -1284,7 +1284,7 @@
     "optionExplanations": {
       "B": "CHCS là khoản tiêu hao lớn nhất trong nhóm duy trì cơ thể.",
       "C": "Vận cơ và điều nhiệt thuộc các khoản còn lại của nhóm duy trì cơ thể.",
-      "D": "Tiêu hóa (SDA) thuộc nhóm duy trì cơ thể."
+      "D": "Tiêu hao cho tiêu hóa và hấp thu thức ăn (SDA) là một thành phần thuộc nhóm duy trì cơ thể bên cạnh CHCS, vận cơ tối thiểu và điều nhiệt."
     }
   },
   {
@@ -1316,31 +1316,31 @@
     }
   },
   {
-    "prompt": "Theo cách tính và trị số trong giáo trình (tr. 80), giá trị tác dụng động lực đặc hiệu (SDA) của ba chất dinh dưỡng thuần khiết protid, lipid và glucid lần lượt là:",
+    "prompt": "Với giá trị sinh năng lượng sinh lý của các chất dinh dưỡng ($1\\text{ g}$ glucid $\\approx 4\\text{ kcal}$, $1\\text{ g}$ protid $\\approx 4\\text{ kcal}$, $1\\text{ g}$ lipid $\\approx 9\\text{ kcal}$), một bữa ăn gồm $100\\text{ g}$ glucid, $25\\text{ g}$ protid và $20\\text{ g}$ lipid cung cấp tổng cộng bao nhiêu năng lượng?",
     "options": [
       {
         "key": "A",
-        "text": "$30\\%$ – $14\\%$ – $6\\%$."
+        "text": "$680\\text{ kcal}$."
       },
       {
         "key": "B",
-        "text": "$30\\%$ – $10\\%$ – $6\\%$."
+        "text": "$580\\text{ kcal}$."
       },
       {
         "key": "C",
-        "text": "$25\\%$ – $15\\%$ – $10\\%$."
+        "text": "$755\\text{ kcal}$."
       },
       {
         "key": "D",
-        "text": "$14\\%$ – $30\\%$ – $6\\%$."
+        "text": "$1\\,305\\text{ kcal}$."
       }
     ],
     "correctKey": "A",
-    "explanation": "Theo giáo trình (tr. 80), mức tăng tiêu hao năng lượng sau ăn (SDA) cao nhất ở protid ($30\\%$) do chi phí chuyển hóa acid amin lớn, tiếp đến là lipid ($14\\%$) và thấp nhất là glucid ($6\\%$), còn bữa ăn hỗn hợp là $10\\%$.",
+    "explanation": "Tính năng lượng từng thành phần theo hệ số sinh năng lượng sinh lý (hệ số Atwater): glucid cho $100 \\times 4 = 400\\text{ kcal}$, protid cho $25 \\times 4 = 100\\text{ kcal}$ và lipid cho $20 \\times 9 = 180\\text{ kcal}$. Tổng năng lượng của bữa ăn bằng $400 + 100 + 180 = 680\\text{ kcal}$.",
     "optionExplanations": {
-      "B": "Mốc $10\\%$ là SDA của bữa ăn hỗn hợp, không phải của riêng lipid ($14\\%$).",
-      "C": "Các con số $25\\%$, $15\\%$, $10\\%$ không phải trị số chuẩn trong giáo trình.",
-      "D": "Đảo ngược trị số giữa protid ($30\\%$) và lipid ($14\\%$)."
+      "B": "$580\\text{ kcal}$ là kết quả sai do nhân nhầm lipid với hệ số $4\\text{ kcal/g}$ ($20 \\times 4 = 80$) thay vì $9\\text{ kcal/g}$.",
+      "C": "$755\\text{ kcal}$ là kết quả sai do nhầm lẫn hệ số năng lượng của protid lên $7\\text{ kcal/g}$ hoặc cộng sai phép nhân.",
+      "D": "$1\\,305\\text{ kcal}$ là kết quả sai do áp dụng nhầm hệ số $9\\text{ kcal/g}$ cho cả glucid, protid và lipid ($145 \\times 9$)."
     }
   },
   {
@@ -1364,7 +1364,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Trong khẩu phần $2\\,000\\text{ kcal/ngày}$, glucid chiếm $70\\%$ nên cung cấp $2\\,000 \\times 70\\% = 1\\,400\\text{ kcal}$. Bữa ăn hỗn hợp $1\\,000\\text{ kcal}$ có $\\text{SDA} = 10\\%$ làm tiêu hao năng lượng tăng thêm $1\\,000 \\times 10\\% = 100\\text{ kcal}$.",
+    "explanation": "Trong khẩu phần ăn chuẩn $2\\,000\\text{ kcal/ngày}$, glucid chiếm tỷ lệ $70\\%$ nên cung cấp $2\\,000 \\times 70\\% = 1\\,400\\text{ kcal}$. Đối với bữa ăn hỗn hợp $1\\,000\\text{ kcal}$, tác dụng động lực đặc hiệu ($\\text{SDA} = 10\\%$) làm tiêu hao năng lượng sau ăn tăng thêm $1\\,000 \\times 10\\% = 100\\text{ kcal}$.",
     "optionExplanations": {
       "B": "$1\\,200\\text{ kcal}$ ứng với tỷ lệ $60\\%$, không phải mốc $70\\%$ của glucid trong sách.",
       "C": "$60\\text{ kcal}$ ($6\\%$) là tính nhầm theo SDA của bữa thuần glucid thay vì bữa hỗn hợp ($10\\%$).",
@@ -1392,7 +1392,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Thân nhiệt tăng $39 - 37 = 2^\\circ\\text{C}$, theo giáo trình mỗi $1^\\circ\\text{C}$ làm CHCS tăng trung bình $10\\%$, nên tăng $20\\%$. Mức CHCS mới bằng $1\\,600 \\times 1{,}20 = 1\\,920\\text{ kcal/ngày}$.",
+    "explanation": "Thân nhiệt tăng $\\Delta t = 39 - 37 = 2^\\circ\\text{C}$. Theo quy luật mỗi $1^\\circ\\text{C}$ tăng thân nhiệt khi sốt làm CHCS tăng trung bình $10\\%$, tổng mức tăng là $20\\%$. Do đó mức CHCS mới bằng $1\\,600 \\times 1{,}20 = 1\\,920\\text{ kcal/ngày}$.",
     "optionExplanations": {
       "B": "Mức tăng $10\\%$ ($1\\,760\\text{ kcal/ngày}$) chỉ tương ứng với tăng $1^\\circ\\text{C}$ (sốt $38^\\circ\\text{C}$), không phải $39^\\circ\\text{C}$.",
       "C": "Tính sai phép nhân $1\\,600 \\times 1{,}20 = 1\\,920$, không phải $1\\,800$.",

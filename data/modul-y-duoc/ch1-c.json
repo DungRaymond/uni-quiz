@@ -4,19 +4,19 @@
     "options": [
       {
         "key": "A",
-        "text": "Cung lượng tim giảm kích hoạt hệ thần kinh giao cảm và hệ renin–angiotensin–aldosterone (RAAS), gây co mạch và giữ muối nước làm tăng gánh nặng cho tim."
+        "text": "Cung lượng tim giảm hoạt hóa giao cảm và hệ RAAS, gây co mạch, giữ muối nước làm tăng gánh tim."
       },
       {
         "key": "B",
-        "text": "Tăng co bóp tim tự động đưa thể tích tuần hoàn về mức bình thường vĩnh viễn."
+        "text": "Tăng co bóp cơ tim tự động đưa thể tích tuần hoàn trở về mức bình thường hoàn toàn và ổn định."
       },
       {
         "key": "C",
-        "text": "Giảm sức cản ngoại vi làm tim ngừng tiêu thụ oxy."
+        "text": "Giảm sức cản ngoại vi toàn thân làm cơ tim giảm hẳn nhu cầu tiêu thụ oxy và ngừng tái cấu trúc."
       },
       {
         "key": "D",
-        "text": "Ức chế hoàn toàn tiết aldosterone tại vỏ thượng thận."
+        "text": "Ức chế bài tiết aldosterone tại vỏ thượng thận, làm tăng thải natri và nước qua ống thận."
       }
     ],
     "correctKey": "A",
@@ -312,19 +312,19 @@
     "options": [
       {
         "key": "A",
-        "text": "Đẩy nhanh quá trình tạo cục máu đông bịt kín vết rách mạch máu kịp thời để ngăn mất máu."
+        "text": "Thúc đẩy tạo cục máu đông bịt kín vết rách mạch máu kịp thời để ngăn mất máu."
       },
       {
         "key": "B",
-        "text": "Làm loãng máu toàn thân để huyết áp tụt nhanh."
+        "text": "Giúp mạch máu tự giãn nở rộng ra để tăng lưu lượng máu qua vết rách."
       },
       {
         "key": "C",
-        "text": "Đảm bảo mạch máu không bao giờ lành lại."
+        "text": "Phá hủy toàn bộ tế bào hồng cầu quanh vùng tổn thương để giảm độ nhớt máu."
       },
       {
         "key": "D",
-        "text": "Ngừng hoàn toàn mọi hoạt động của tiểu cầu."
+        "text": "Ức chế kết tập tiểu cầu và làm tiêu hủy nhanh mạng lưới sợi fibrin vừa hình thành."
       }
     ],
     "correctKey": "A",
@@ -332,7 +332,7 @@
     "optionExplanations": {
       "B": "Đông máu nhằm cầm máu bảo vệ thể tích tuần hoàn chứ không làm loãng máu hay tụt huyết áp.",
       "C": "Cục máu đông là bước đầu thiết yếu để biểu mô và thành mạch tái tạo lành vết thương.",
-      "D": "Tiểu cầu là yếu tố khởi phát và khuếch đại chính của dòng thác đông máu."
+      "D": "Phản ứng tăng đông bảo vệ nhằm tạo cục máu đông bền vững bịt kín chỗ rách, trái ngược với việc ức chế tiểu cầu hay tiêu sợi fibrin."
     }
   },
   {
@@ -424,11 +424,11 @@
     "options": [
       {
         "key": "A",
-        "text": "Loại bỏ yếu tố kích khởi/điều kiện thuận lợi (nhiễm trùng) ở người có cơ địa nền nhạy cảm."
+        "text": "Loại bỏ tác nhân kích khởi (nhiễm trùng) ở người có cơ địa nền nhạy cảm."
       },
       {
         "key": "B",
-        "text": "Tạo thêm vòng xoắn bệnh lý cấp tính."
+        "text": "Điều trị khỏi hoàn toàn rối loạn chuyển hóa insulin của bệnh đái tháo đường."
       },
       {
         "key": "C",

@@ -1,0 +1,242 @@
+[
+  {
+    "prompt": "Trong dòng chảy tầng ổn định của chất lỏng nhớt qua ống trụ tròn bán kính $R$, chiều dài $l$, biểu thức nào cho đúng phân bố vận tốc $v(r)$ tại khoảng cách $r$ tính từ trục ống?",
+    "options": [
+      { "key": "A", "text": "$v(r) = \\frac{\\Delta p}{4\\eta l}(R^2 - r^2)$." },
+      { "key": "B", "text": "$v(r) = \\frac{\\Delta p \\cdot R^2}{2\\eta l}(R^2 - r^2)$." },
+      { "key": "C", "text": "$v(r) = \\frac{\\Delta p}{2\\eta l}(R - r)$." },
+      { "key": "D", "text": "$v(r) = \\frac{\\Delta p}{8\\eta l}(R^2 + r^2)$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Tích phân phương trình cân bằng lực nhớt $\\frac{dv}{dr} = -\\frac{\\Delta p}{2\\eta l}r$ với điều kiện biên $v(R) = 0$ cho phân bố parabol $v(r) = \\frac{\\Delta p}{4\\eta l}(R^2 - r^2)$, có thứ nguyên đúng là $\\text{m/s}$.",
+    "optionExplanations": {
+      "B": "Thừa số $R^2$ ở tử số làm thứ nguyên biểu thức trở thành $\\text{m}^3/\\text{s}$ (lưu lượng) thay vì vận tốc $\\text{m/s}$, đồng thời mẫu số thiếu hệ số $2$ từ tích phân.",
+      "C": "Biểu thức bậc nhất theo $(R - r)$ mô tả dòng chảy tuyến tính giữa hai bản phẳng hẹp, không phải biên dạng parabol trong ống trụ tròn.",
+      "D": "Dấu cộng $(R^2 + r^2)$ làm vận tốc sát thành ống ($r = R$) khác $0$ và lớn hơn tại tâm, trái với điều kiện không trượt trên thành ống."
+    }
+  },
+  {
+    "prompt": "Trong ống trụ tròn có dòng chảy tầng Poiseuille, tỉ số giữa vận tốc cực đại tại trục ống ($v_{\\max}$) và vận tốc trung bình trên toàn tiết diện ($\\bar{v}$) bằng bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "$v_{\\max} / \\bar{v} = 2$." },
+      { "key": "B", "text": "$v_{\\max} / \\bar{v} = 1$." },
+      { "key": "C", "text": "$v_{\\max} / \\bar{v} = 4$." },
+      { "key": "D", "text": "$v_{\\max} / \\bar{v} = 1/2$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Từ phân bố parabol $v(r) = \\frac{\\Delta p}{4\\eta l}(R^2 - r^2)$, vận tốc tại trục là $v_{\\max} = \\frac{\\Delta p R^2}{4\\eta l}$, còn vận tốc trung bình từ lưu lượng $Q/(\\pi R^2)$ là $\\bar{v} = \\frac{\\Delta p R^2}{8\\eta l}$, suy ra $v_{\\max} = 2\\bar{v}$.",
+    "optionExplanations": {
+      "B": "Tỉ số bằng $1$ chỉ đúng khi dòng chảy có biên dạng vận tốc phẳng đồng đều trên toàn tiết diện (chất lỏng lý tưởng không nhớt).",
+      "C": "Hệ số $4$ xuất hiện ở mẫu số của $v_{\\max}$ chứ không phải tỉ số giữa vận tốc cực đại tại trục và vận tốc trung bình.",
+      "D": "Vận tốc tại trục ống luôn là giá trị lớn nhất trên tiết diện, nên tỉ số $v_{\\max}/\\bar{v}$ không thể nhỏ hơn $1$."
+    }
+  },
+  {
+    "prompt": "Hai đoạn mạch máu giống hệt nhau có sức cản thủy lực mỗi đoạn là $R_0$ được mắc **song song** với nhau. Sức cản tương đương $R_{\\text{td}}$ của hệ hai mạch song song này bằng:",
+    "options": [
+      { "key": "A", "text": "$R_0 / 2$." },
+      { "key": "B", "text": "$2 R_0$." },
+      { "key": "C", "text": "$R_0 / 4$." },
+      { "key": "D", "text": "$R_0$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Tương tự điện trở mắc song song, tổng nghịch đảo sức cản bằng $\\frac{1}{R_{\\text{td}}} = \\frac{1}{R_0} + \\frac{1}{R_0} = \\frac{2}{R_0}$, nên $R_{\\text{td}} = R_0/2$. Đây là lý do giường mao mạch gồm hàng triệu mạch song song lại có tổng sức cản nhỏ hơn hệ tiểu động mạch.",
+    "optionExplanations": {
+      "B": "$2 R_0$ là sức cản tương đương khi hai đoạn mạch mắc nối tiếp nhau chứ không phải mắc song song.",
+      "C": "$R_0 / 4$ chỉ đúng khi có $4$ mạch giống nhau mắc song song, không phải $2$ mạch.",
+      "D": "Mở thêm nhánh song song làm tăng tổng tiết diện thoát dòng nên sức cản chung phải giảm đi chứ không giữ nguyên $R_0$."
+    }
+  },
+  {
+    "prompt": "Một mao mạch bán kính $r$ nối tiếp với một đoạn tiểu động mạch bán kính $2r$ (cùng chiều dài $l$ và độ nhớt $\\eta$). So với đoạn tiểu động mạch, sức cản thủy lực của mao mạch lớn hơn gấp bao nhiêu lần?",
+    "options": [
+      { "key": "A", "text": "$16$ lần." },
+      { "key": "B", "text": "$4$ lần." },
+      { "key": "C", "text": "$8$ lần." },
+      { "key": "D", "text": "$2$ lần." }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo công thức sức cản thủy lực Poiseuille $R = \\frac{8\\eta l}{\\pi r^4}$, $R$ tỉ lệ nghịch với lũy thừa bậc $4$ của bán kính. Khi bán kính giảm $2$ lần (từ $2r$ xuống $r$), sức cản tăng $2^4 = 16$ lần.",
+    "optionExplanations": {
+      "B": "$4$ lần chỉ phản ánh tỉ lệ nghịch với diện tích tiết diện $\\pi r^2$, chưa tính tới ma sát nhớt giữa các lớp chất lỏng.",
+      "C": "$8$ lần là nhầm lũy thừa bậc $3$ của bán kính thay vì bậc $4$ trong định luật Hagen–Poiseuille.",
+      "D": "$2$ lần là nhầm quan hệ tỉ lệ nghịch bậc nhất với đường kính ống."
+    }
+  },
+  {
+    "prompt": "Một gel bôi da thuộc hệ **giả dẻo có tính thixotropy** (lưu biến thuận nghịch theo thời gian). Đặc điểm có lợi nhất của tính chất này khi sử dụng là gì?",
+    "options": [
+      { "key": "A", "text": "Khi bóp tuýp và xoa mạnh gel loãng ra dễ dàn đều, sau khi ngừng lực cắt gel đặc lại dần giúp bám giữ trên da." },
+      { "key": "B", "text": "Gel càng khuấy mạnh càng đông cứng lại ngay lập tức để tạo lớp màng chắn ánh sáng." },
+      { "key": "C", "text": "Độ nhớt của gel hoàn toàn bất biến theo tốc độ cắt và nhiệt độ bảo quản." },
+      { "key": "D", "text": "Gel tự bay hơi hoàn toàn ngay khi tiếp xúc với không khí ở nhiệt độ phòng." }
+    ],
+    "correctKey": "A",
+    "explanation": "Hệ giả dẻo (shear-thinning) giảm độ nhớt khi chịu lực cắt giúp dễ lấy thuốc khỏi tuýp và thoa mỏng; tính thixotropy giúp cấu trúc mạng lưới phục hồi chậm theo thời gian sau khi ngừng xoa để thuốc không chảy trôi khỏi vùng da điều trị.",
+    "optionExplanations": {
+      "B": "Hiện tượng càng khuấy mạnh càng đặc cứng là tính trương nở (dilatant), gây khó khăn khi bóp tuýp và thoa thuốc lên da.",
+      "C": "Độ nhớt bất biến theo tốc độ cắt là đặc trưng của chất lỏng Newton đơn giản, không phải gel polymer dược dụng.",
+      "D": "Tính thixotropy là biến đổi lưu biến thuận nghịch cấu trúc nội tại theo lực cắt và thời gian, không liên quan đến sự bay hơi."
+    }
+  },
+  {
+    "prompt": "Trong máy ly tâm phân tách tiểu phân hỗn dịch, gia tốc trọng trường $g$ trong công thức Stokes được thay bằng gia tốc ly tâm $\\omega^2 R$. Nếu tăng tốc độ quay $\\omega$ lên gấp $3$ lần thì vận tốc lắng của hạt tăng bao nhiêu lần?",
+    "options": [
+      { "key": "A", "text": "$9$ lần." },
+      { "key": "B", "text": "$3$ lần." },
+      { "key": "C", "text": "$6$ lần." },
+      { "key": "D", "text": "$27$ lần." }
+    ],
+    "correctKey": "A",
+    "explanation": "Vận tốc lắng trong trường ly tâm là $v = \\frac{2r^2(\\rho_p - \\rho_m)\\omega^2 R}{9\\eta}$, tỉ lệ thuận với bình phương vận tốc góc $\\omega^2$. Do đó khi tăng $\\omega$ lên $3$ lần thì vận tốc lắng tăng $3^2 = 9$ lần.",
+    "optionExplanations": {
+      "B": "Gia tốc hướng tâm phụ thuộc bình phương vận tốc góc $\\omega^2$ chứ không tỉ lệ bậc nhất với $\\omega$.",
+      "C": "$6$ lần là nhầm phép nhân $2 \\times 3$ thay vì lũy thừa $3^2 = 9$.",
+      "D": "$27$ lần là nhầm lũy thừa bậc $3$ của $\\omega$, trong khi gia tốc ly tâm chỉ chứa $\\omega^2$."
+    }
+  },
+  {
+    "prompt": "Một túi phình động mạch (aneurysm) làm bán kính lòng mạch tại đoạn phình tăng gấp đôi so với bình thường, trong khi huyết áp $P$ vẫn giữ nguyên. Theo định luật Laplace cho thành trụ ($T = P \\cdot r$), sức căng thành mạch $T$ tại vị trí phình thay đổi thế nào?",
+    "options": [
+      { "key": "A", "text": "Tăng gấp đôi, khiến thành mạch càng mỏng yếu và có nguy cơ vỡ cao hơn." },
+      { "key": "B", "text": "Giảm một nửa vì máu có không gian rộng hơn để chảy chậm lại." },
+      { "key": "C", "text": "Không đổi vì huyết áp $P$ trong lòng mạch không thay đổi." },
+      { "key": "D", "text": "Giảm đi $4$ lần do diện tích thiết diện tăng $4$ lần." }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo định luật Laplace cho ống trụ thành mỏng, lực căng thành mạch $T = P \\cdot r$. Khi đoạn mạch phình to làm $r$ tăng $2$ lần ở cùng áp suất $P$, lực căng kéo dãn thành mạch tăng $2$ lần, tạo vòng xoắn bệnh lý dễ dẫn tới vỡ túi phình.",
+    "optionExplanations": {
+      "B": "Giãn rộng làm tăng bán kính $r$ nên lực căng $T = P \\cdot r$ tăng lên chứ không giảm đi.",
+      "C": "Sức căng thành mạch phụ thuộc tích $P \\cdot r$, nên dù $P$ không đổi thì việc tăng $r$ vẫn làm $T$ tăng tương ứng.",
+      "D": "Không có tỉ lệ nghịch $1/r^2$ trong biểu thức sức căng thành mạch Laplace."
+    }
+  },
+  {
+    "prompt": "Khi đo huyết áp động mạch cánh tay bằng băng quấn ở tư thế đứng, vì sao quy ước phải đặt băng quấn ngang mức tim (tâm nhĩ phải)?",
+    "options": [
+      { "key": "A", "text": "Để loại bỏ sai số áp suất thủy tĩnh $\\rho g h$ của cột máu giữa tim và vị trí đặt băng quấn." },
+      { "key": "B", "text": "Vì tim nằm ở vị trí có nhiệt độ cao nhất nên làm giảm độ nhớt máu về không." },
+      { "key": "C", "text": "Vì tại ngang mức tim không còn lực ma sát nhớt của thành động mạch." },
+      { "key": "D", "text": "Để làm cho vận tốc dòng máu ở tay bằng đúng vận tốc ở động mạch chủ." }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo phương trình thủy tĩnh $P = P_{\\text{tim}} + \\rho g h$, nếu đặt băng quấn thấp hơn tim $h$ thì áp suất đo được tăng thêm $\\rho g h$, còn cao hơn tim thì giảm đi $\\rho g h$. Đặt ngang tim ($h = 0$) giúp loại bỏ sai số thủy tĩnh này.",
+    "optionExplanations": {
+      "B": "Thân nhiệt lõi đồng đều không làm độ nhớt máu bằng không; nguyên nhân đặt ngang tim là cân bằng áp suất cột dịch.",
+      "C": "Ma sát nhớt tồn tại ở mọi mạch máu có dòng chảy, không biến mất ở độ cao ngang tim.",
+      "D": "Đặt băng quấn ngang tim không làm thay đổi tiết diện hay vận tốc dòng máu trong động mạch cánh tay."
+    }
+  },
+  {
+    "prompt": "Bình hút chân không dùng hiệu ứng Venturi (ống thắt hẹp có vòi nước chảy xiết đi qua) hút được khí từ bình nối bên hông dựa trên nguyên lý nào?",
+    "options": [
+      { "key": "A", "text": "Tại đoạn thắt hẹp, vận tốc nước tăng vọt làm áp suất tĩnh giảm xuống thấp hơn áp suất khí quyển." },
+      { "key": "B", "text": "Tại đoạn thắt hẹp, nước ngừng chảy hoàn toàn để nhường chỗ cho khí đi qua." },
+      { "key": "C", "text": "Dòng nước chảy xiết làm nhiệt độ khí giảm xuống $0\\text{ K}$ nên khí tự ngưng tụ." },
+      { "key": "D", "text": "Sức căng bề mặt của nước đẩy ngược không khí vào nhánh phụ." }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo phương trình liên tục và định luật Bernoulli, ở chỗ thắt hẹp tiết diện nhỏ làm vận tốc dòng nước tăng mạnh và áp suất động tăng cao, kéo theo áp suất tĩnh giảm xuống thấp hơn áp suất bình nối, tạo lực hút khí vào dòng nước.",
+    "optionExplanations": {
+      "B": "Tại chỗ hẹp, nước không ngừng chảy mà phải tăng tốc để bảo toàn lưu lượng thể tích.",
+      "C": "Bơm hút Venturi hoạt động ở nhiệt độ thường dựa trên chênh lệch áp suất thủy động, không hóa lỏng khí ở $0\\text{ K}$.",
+      "D": "Sức căng bề mặt không tạo dòng hút liên tục như chênh lệch áp suất Bernoulli."
+    }
+  },
+  {
+    "prompt": "Khi nhỏ một giọt nước lên mặt kính sạch (thấm ướt tốt, góc tiếp xúc $\\theta < 90^\\circ$) và một giọt nước lên lá sen phủ sáp (không thấm ướt, $\\theta > 90^\\circ$), hiện tượng nào xảy ra?",
+    "options": [
+      { "key": "A", "text": "Trên kính giọt nước dàn trải rộng; trên lá sen giọt nước co tròn thành hạt lăn dễ dàng." },
+      { "key": "B", "text": "Trên kính giọt nước co tròn thành hình cầu; trên lá sen giọt nước thấm phẳng hoàn toàn." },
+      { "key": "C", "text": "Trên cả hai bề mặt giọt nước đều bốc hơi tức thì trong một giây." },
+      { "key": "D", "text": "Nước có khối lượng riêng lớn hơn kính nên chìm xuyên qua tấm kính." }
+    ],
+    "correctKey": "A",
+    "explanation": "Khi lực bám dính giữa nước và thủy tinh lớn hơn lực kết dính nội phân tử nước ($\\theta < 90^\\circ$), giọt nước trải rộng làm ướt bề mặt. Ngược lại, trên bề mặt kỵ nước như sáp lá sen ($\\theta > 90^\\circ$), lực kết dính thắng thế khiến giọt nước vo tròn giảm diện tích tiếp xúc.",
+    "optionExplanations": {
+      "B": "Mô tả bị đảo ngược hoàn toàn giữa bề mặt ưa nước (thủy tinh sạch) và bề mặt kỵ nước (lá sen).",
+      "C": "Góc tiếp xúc quyết định hình dạng giọt lỏng cân bằng trên bề mặt chứ không gây bay hơi tức thì.",
+      "D": "Thủy tinh là chất rắn kết cấu chặt, giọt nước chỉ nằm trên bề mặt chứ không thể chìm xuyên qua."
+    }
+  },
+  {
+    "prompt": "Một mao quản thủy tinh bán kính $r$ nhúng thẳng đứng vào hai chất lỏng có cùng khối lượng riêng $\\rho$ và cùng sức căng bề mặt $\\sigma$, nhưng góc tiếp xúc lần lượt là $\\theta_1 = 0^\\circ$ và $\\theta_2 = 60^\\circ$. Tỉ số độ cao cột dâng $h_1 / h_2$ bằng:",
+    "options": [
+      { "key": "A", "text": "$2$." },
+      { "key": "B", "text": "$1$." },
+      { "key": "C", "text": "$\\sqrt{3}$." },
+      { "key": "D", "text": "$0{,}5$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo công thức Jurin $h = \\frac{2\\sigma\\cos\\theta}{\\rho g r}$, khi $\\sigma, \\rho, g, r$ giống nhau thì $h$ tỉ lệ thuận với $\\cos\\theta$. Vì $\\cos 0^\\circ = 1$ và $\\cos 60^\\circ = 0{,}5$, suy ra $h_1 / h_2 = 1 / 0{,}5 = 2$.",
+    "optionExplanations": {
+      "B": "Tỉ số chỉ bằng $1$ khi hai chất lỏng có cùng góc tiếp xúc, không thể bằng nhau khi $\\cos 0^\\circ \\neq \\cos 60^\\circ$.",
+      "C": "$\\sqrt{3}$ liên quan tới $\\tan 60^\\circ$ hoặc góc $30^\\circ$, không phải tỉ số $\\cos 0^\\circ / \\cos 60^\\circ$.",
+      "D": "$0{,}5$ là tỉ số đảo ngược $h_2 / h_1$ chứ không phải $h_1 / h_2$."
+    }
+  },
+  {
+    "prompt": "Áp suất phụ bên trong một bong bóng xà phòng bán kính $r$ trôi trong không khí có hai mặt cong (mặt ngoài và mặt trong) với sức căng bề mặt $\\sigma$ là bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "$\\Delta p = \\frac{4\\sigma}{r}$." },
+      { "key": "B", "text": "$\\Delta p = \\frac{2\\sigma}{r}$." },
+      { "key": "C", "text": "$\\Delta p = \\frac{\\sigma}{r}$." },
+      { "key": "D", "text": "$\\Delta p = \\frac{8\\sigma}{r}$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Bong bóng xà phòng là màng chất lỏng mỏng có $2$ mặt thoáng hình cầu (trong và ngoài) tiếp xúc không khí. Mỗi mặt đóng góp áp suất phụ Laplace $2\\sigma/r$, nên tổng độ chênh áp suất bên trong so với bên ngoài là $\\Delta p = \\frac{4\\sigma}{r}$.",
+    "optionExplanations": {
+      "B": "$2\\sigma/r$ chỉ áp dụng cho giọt lỏng đặc hoặc bọt khí chìm trong lòng chất lỏng (chỉ có $1$ mặt thoáng).",
+      "C": "$\\sigma/r$ là công thức của mặt trụ dài có một bán kính cong bằng vô cực, không phải hình cầu hai mặt.",
+      "D": "Không có hệ số $8$ vì bong bóng xà phòng chỉ có $2$ bề mặt tiếp xúc không khí, mỗi mặt đóng góp $2\\sigma/r$."
+    }
+  },
+  {
+    "prompt": "Một chất lỏng có độ nhớt động lực $\\eta = 1{,}2 \\times 10^{-3}\\text{ Pa}\\cdot\\text{s}$ và khối lượng riêng $\\rho = 1\\,200\\text{ kg/m}^3$. Độ nhớt động học $\\nu = \\eta / \\rho$ của chất lỏng này bằng:",
+    "options": [
+      { "key": "A", "text": "$1{,}0 \\times 10^{-6}\\text{ m}^2/\\text{s}$." },
+      { "key": "B", "text": "$1{,}44\\text{ m}^2/\\text{s}$." },
+      { "key": "C", "text": "$1{,}0 \\times 10^{-3}\\text{ m}^2/\\text{s}$." },
+      { "key": "D", "text": "$1{,}0 \\times 10^{6}\\text{ m}^2/\\text{s}$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Độ nhớt động học $\\nu = \\frac{\\eta}{\\rho} = \\frac{1{,}2 \\times 10^{-3}}{1\\,200} = 1{,}0 \\times 10^{-6}\\text{ m}^2/\\text{s}$ ($1\\text{ cSt}$). Đại lượng này xuất hiện trực tiếp trong công thức tính số Reynolds $Re = v d / \\nu$.",
+    "optionExplanations": {
+      "B": "$1{,}44$ là kết quả nhân $\\eta \\times \\rho$ thay vì chia $\\eta / \\rho$.",
+      "C": "Lệch $10^3$ lần do quên chia cho phần $10^3$ của khối lượng riêng $1\\,200\\text{ kg/m}^3$.",
+      "D": "$10^6$ là giá trị nghịch đảo $\\rho / \\eta$ chứ không phải $\\eta / \\rho$."
+    }
+  },
+  {
+    "prompt": "Một ống dẫn khí đặt nghiêng với hai đầu ở độ cao $z_1 = 0\\text{ m}$ và $z_2 = 2\\text{ m}$ có chất lỏng chảy qua ($\\rho = 1\\,000\\text{ kg/m}^3, g = 10\\text{ m/s}^2$) với cùng tiết diện ($v_1 = v_2$). Chênh lệch áp suất tĩnh $p_1 - p_2$ bằng:",
+    "options": [
+      { "key": "A", "text": "$20\\text{ kPa}$." },
+      { "key": "B", "text": "$0\\text{ Pa}$." },
+      { "key": "C", "text": "$2\\text{ kPa}$." },
+      { "key": "D", "text": "$10\\text{ kPa}$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo phương trình Bernoulli đầy đủ $p_1 + \\frac{1}{2}\\rho v_1^2 + \\rho g z_1 = p_2 + \\frac{1}{2}\\rho v_2^2 + \\rho g z_2$, vì $v_1 = v_2$ nên hai số hạng động năng triệt tiêu, còn lại $p_1 - p_2 = \\rho g (z_2 - z_1) = 1\\,000 \\times 10 \\times 2 = 20\\,000\\text{ Pa} = 20\\text{ kPa}$.",
+    "optionExplanations": {
+      "B": "Áp suất tĩnh chỉ bằng nhau ($p_1 = p_2$) khi ống nằm ngang ($z_1 = z_2$) và cùng tiết diện.",
+      "C": "$2\\text{ kPa}$ bị thiếu gia tốc trọng trường $g = 10\\text{ m/s}^2$ trong phép tính $\\rho g \\Delta z$.",
+      "D": "$10\\text{ kPa}$ chỉ ứng với độ chênh cao $1\\text{ m}$, quên nhân với độ cao $z_2 = 2\\text{ m}$."
+    }
+  },
+  {
+    "prompt": "Khi thêm tá dược làm tăng độ nhớt $\\eta$ của một dung dịch tiêm truyền lên gấp đôi nhưng vẫn giữ nguyên áp suất bơm và kích thước kim tiêm, lưu lượng truyền $Q$ qua kim sẽ thay đổi thế nào?",
+    "options": [
+      { "key": "A", "text": "Giảm đi một nửa." },
+      { "key": "B", "text": "Tăng gấp đôi." },
+      { "key": "C", "text": "Giảm đi $16$ lần." },
+      { "key": "D", "text": "Không thay đổi." }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo định luật Poiseuille $Q = \\frac{\\pi r^4 \\Delta p}{8\\eta l}$, lưu lượng $Q$ tỉ lệ nghịch bậc nhất với độ nhớt $\\eta$. Khi $\\eta$ tăng gấp đôi và $\\Delta p, r, l$ giữ nguyên, lưu lượng chảy qua kim giảm còn một nửa.",
+    "optionExplanations": {
+      "B": "Chất lỏng càng nhớt thì lực cản nội ma sát càng lớn nên tốc độ chảy qua kim phải giảm chứ không thể tăng.",
+      "C": "Lũy thừa bậc $4$ (hệ số $16$) là phụ thuộc theo bán kính kim $r$, còn độ nhớt $\\eta$ chỉ là bậc $1$.",
+      "D": "Lưu lượng dòng chảy thực luôn chịu chi phối bởi độ nhớt $\\eta$, không thể giữ nguyên khi $\\eta$ tăng gấp đôi."
+    }
+  }
+]

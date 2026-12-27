@@ -22,9 +22,9 @@
     "correctKey": "A",
     "explanation": "Khoảng thời gian $24\\text{ h}$ bằng đúng $24/6 = 4$ chu kỳ bán rã vật lý liên tiếp. Theo quy luật hàm mũ $A = A_0(1/2)^{t/T}$, hoạt độ còn lại bằng $(1/2)^4 = 1/16 \\approx 6{,}25\\%$.",
     "optionExplanations": {
-      "B": "1/4 là sau 2 chu kỳ bán rã, tức 12 giờ.",
-      "C": "1/8 là sau 3 chu kỳ bán rã, tức 18 giờ.",
-      "D": "1/2 chỉ là sau đúng 1 chu kỳ bán rã (6 giờ)."
+      "B": "$1/4$ ($25\\%$) là hoạt độ còn lại sau $2$ chu kỳ bán rã ($12\\text{ h}$), chưa đủ thời gian $24\\text{ h}$.",
+      "C": "$1/8$ ($12{,}5\\%$) là hoạt độ còn lại sau $3$ chu kỳ bán rã ($18\\text{ h}$), chưa đủ $24\\text{ h}$.",
+      "D": "$1/2$ ($50\\%$) chỉ là hoạt độ còn lại sau đúng $1$ chu kỳ bán rã ($6\\text{ h}$), không phải $24\\text{ h}$."
     }
   },
   {
@@ -52,7 +52,8 @@
     "optionExplanations": {
       "B": "6 h chỉ đúng khi một trong hai cơ chế không có tác dụng.",
       "C": "12 h là do cộng chu kỳ thay vì cộng hằng số tốc độ.",
-      "D": "1,5 h là do nhầm với tích chia $1/(6 \\times 4)$."
+      "D": "1,5 h là do nhầm với tích chia $1/(6 \\times 4)$.",
+      "A": "$1{,}5\\text{ h}$ là do chia nhầm $6\\text{ h}$ cho $4$ (chia đôi thêm một lần nữa) thay vì giải $1/T_{eff} = 1/6 + 1/6 = 1/3$."
     }
   },
   {
@@ -79,7 +80,7 @@
     "explanation": "$H = w_R \\cdot D = 20 \\times 0{,}10 = 2{,}0\\text{ Sv}$. Tia $\\alpha$ gây tổn thương sinh học lớn hơn tia $\\gamma$ cùng liều hấp thụ khoảng 20 lần.",
     "optionExplanations": {
       "B": "0,10 Sv chỉ đúng với $w_R = 1$ (tia γ hoặc X).",
-      "C": "0,005 Sv là do chia $D$ cho $w_R$.",
+      "C": "$0{,}005\\text{ Sv}$ là kết quả chia nhầm liều hấp thụ $D$ cho trọng số $w_R$ ($0{,}10 / 20$) thay vì nhân.",
       "D": "20 Sv là do quên nhân với liều $0{,}10\\text{ Gy}$."
     }
   },
@@ -135,7 +136,7 @@
     "explanation": "Khối lượng nghỉ electron và positron tương đương $511\\text{ keV}$ mỗi hạt. Hủy cặp tạo 2 photon gamma $511\\text{ keV}$ ngược chiều để bảo toàn động lượng, và máy PET xác định đường thẳng chứa nguồn.",
     "optionExplanations": {
       "B": "Một photon duy nhất không bảo toàn động lượng của hệ gần như đứng yên.",
-      "C": "Hủy cặp electron–positron không tạo neutron.",
+      "C": "Phản ứng hủy cặp electron–positron chuyển toàn bộ khối lượng thành hai photon gamma, không sinh hạt neutron.",
       "D": "Phản ứng hủy cặp chỉ tạo photon, không tạo hạt α."
     }
   }

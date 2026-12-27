@@ -4,7 +4,7 @@
     "options": [
       {
         "key": "A",
-        "text": "Giảm mạnh hoặc mất haptoglobin huyết thanh kèm hemoglobin tự do tăng cao trong máu và nước tiểu (hemoglobin niệu)."
+        "text": "Giảm mạnh haptoglobin huyết thanh kèm hemoglobin tự do tăng cao trong máu và nước tiểu."
       },
       {
         "key": "B",
@@ -60,7 +60,7 @@
     "options": [
       {
         "key": "A",
-        "text": "Tủy xương đang đáp ứng tái tạo tích cực (thường gặp trong mất máu cấp hoặc tan máu) chứ không bị suy tủy."
+        "text": "Tủy xương đang tăng sinh tái tạo hồng cầu tích cực (như sau mất máu cấp hoặc tan máu)."
       },
       {
         "key": "B",
@@ -116,19 +116,19 @@
     "options": [
       {
         "key": "A",
-        "text": "Kháng thể hệ ABO là kháng thể tự nhiên chủ yếu lớp $\\text{IgM}$ (không qua nhau thai); kháng thể chống D (hệ Rh) là kháng thể miễn dịch chủ yếu lớp $\\text{IgG}$ (qua được nhau thai)."
+        "text": "Kháng thể ABO là kháng thể tự nhiên lớp $\\text{IgM}$; kháng thể chống D (Rh) là IgG qua nhau thai."
       },
       {
         "key": "B",
-        "text": "Kháng thể hệ ABO chủ yếu lớp $\\text{IgE}$ và gây hen phế quản."
+        "text": "Kháng thể hệ ABO chủ yếu thuộc lớp $\\text{IgE}$ gắn dưỡng bào và gây hen phế quản dị ứng."
       },
       {
         "key": "C",
-        "text": "Người mang nhóm máu Rh âm luôn có sẵn kháng thể anti-D tự nhiên ngay từ khi sinh ra."
+        "text": "Người mang nhóm máu Rh âm luôn có sẵn kháng thể anti-D tự nhiên ngay từ khi mới sinh ra."
       },
       {
         "key": "D",
-        "text": "Kháng thể lớp $\\text{IgM}$ dễ dàng đi qua hàng rào nhau thai gây tan máu sơ sinh."
+        "text": "Kháng thể lớp $\\text{IgM}$ kích thước lớn vẫn dễ dàng qua nhau thai gây tan máu nặng ở thai nhi."
       }
     ],
     "correctKey": "A",
@@ -144,7 +144,7 @@
     "options": [
       {
         "key": "A",
-        "text": "Nhóm máu O Rh âm (không có kháng nguyên A, B hay D trên màng hồng cầu)."
+        "text": "Nhóm máu O Rh âm."
       },
       {
         "key": "B",
@@ -160,7 +160,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Trên màng hồng cầu O Rh âm không có kháng nguyên A, B hay D nên không bị các kháng thể anti-A, anti-B hoặc anti-D trong huyết tương người nhận ngưng kết trong tình huống cấp cứu (vẫn ưu tiên truyền cùng nhóm khi có thể).",
+    "explanation": "Theo nguyên tắc truyền khối hồng cầu (ít huyết tương), nhóm máu O $\\text{Rh}^-$ không mang kháng nguyên A, B hay D trên bề mặt màng hồng cầu nên tránh được phản ứng ngưng kết với kháng thể người nhận (anti-A, anti-B hoặc anti-D) trong tình huống cấp cứu tối khẩn cấp.",
     "optionExplanations": {
       "B": "Nhóm AB Rh dương mang cả ba kháng nguyên A, B, D nên chỉ là người NHẬN phổ thông, không phải người cho.",
       "C": "Nhóm A Rh dương có kháng nguyên A và D sẽ bị ngưng kết bởi anti-A và anti-D.",
@@ -172,19 +172,19 @@
     "options": [
       {
         "key": "A",
-        "text": "Yếu tố von Willebrand (vWF) gắn với thụ thể GPIb trên màng tiểu cầu."
+        "text": "Yếu tố von Willebrand (vWF) gắn vào thụ thể GPIb tiểu cầu."
       },
       {
         "key": "B",
-        "text": "Insulin gắn với thụ thể GLUT4."
+        "text": "Fibrinogen gắn vào thụ thể GPIIb/IIIa giữa các tiểu cầu."
       },
       {
         "key": "C",
-        "text": "Hemoglobin gắn với khí $\\text{CO}_2$."
+        "text": "Thrombin (yếu tố IIa) cắt fibrinogen thành các sợi fibrin."
       },
       {
         "key": "D",
-        "text": "Kháng thể $\\text{IgE}$ gắn với dưỡng bào."
+        "text": "Plasmin phân hủy cục máu đông fibrin sau khi lành vết thương."
       }
     ],
     "correctKey": "A",
@@ -228,11 +228,11 @@
     "options": [
       {
         "key": "A",
-        "text": "PT / INR (thời gian prothrombin / tỉ số bình thường hóa quốc tế)."
+        "text": "PT / INR (thời gian prothrombin)."
       },
       {
         "key": "B",
-        "text": "Tốc độ máu lắng (VS)."
+        "text": "Nồng độ fibrinogen huyết tương."
       },
       {
         "key": "C",
@@ -240,14 +240,14 @@
       },
       {
         "key": "D",
-        "text": "Định lượng bilirubin toàn phần."
+        "text": "Nồng độ bilirubin toàn phần máu."
       }
     ],
     "correctKey": "A",
     "explanation": "Warfarin ức chế sớm yếu tố VII có chu kỳ bán hủy ngắn nhất trong con đường ngoại sinh, do đó phản ánh rõ rệt nhất qua thời gian prothrombin (PT) và chỉ số chuẩn hóa INR (thường giữ mục tiêu $2{,}0\\text{--}3{,}0$).",
     "optionExplanations": {
       "B": "Tốc độ máu lắng phản ánh tình trạng viêm hoặc tăng protein huyết tương không đặc hiệu.",
-      "C": "Creatinin đánh giá chức năng lọc cầu thận.",
+      "C": "Nồng độ creatinin huyết thanh dùng để đánh giá chức năng lọc cầu thận, không phản ánh mức độ ức chế đông máu ngoại sinh của warfarin.",
       "D": "Bilirubin đánh giá chức năng gan mật và mức độ tan máu."
     }
   },
@@ -256,19 +256,19 @@
     "options": [
       {
         "key": "A",
-        "text": "Yếu tố X hoạt hóa (Xa), sau đó chuyển prothrombin (II) thành thrombin (IIa)."
+        "text": "Yếu tố X hoạt hóa (Xa), sau đó chuyển prothrombin thành thrombin."
       },
       {
         "key": "B",
-        "text": "Yếu tố XIII (ổn định sợi fibrin)."
+        "text": "Yếu tố XII hoạt hóa (XIIa) trực tiếp làm co thắt thành mao mạch."
       },
       {
         "key": "C",
-        "text": "Yếu tố XII (tiếp xúc ban đầu)."
+        "text": "Yếu tố VIII hoạt hóa (VIIIa) làm tan hoàn toàn mạng lưới sợi fibrin."
       },
       {
         "key": "D",
-        "text": "Yếu tố VIII (đồng yếu tố nội sinh)."
+        "text": "Plasminogen hoạt hóa thành plasmin để ngăn kết tập tiểu cầu sớm."
       }
     ],
     "correctKey": "A",

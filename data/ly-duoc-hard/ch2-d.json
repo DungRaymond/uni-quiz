@@ -1,0 +1,242 @@
+[
+  {
+    "prompt": "Theo định luật khuếch tán Fick, thông lượng chất tan qua màng lipid phụ thuộc hệ số phân bố dầu/nước $K$ theo công thức $J = \\frac{K \\cdot D \\cdot \\Delta C}{h}$. Hai thuốc có cùng $D, \\Delta C, h$ nhưng thuốc X có $K_X = 10$ và thuốc Y có $K_Y = 0{,}5$. Tỉ số tốc độ thấm $J_X / J_Y$ bằng:",
+    "options": [
+      { "key": "A", "text": "$20$ lần." },
+      { "key": "B", "text": "$5$ lần." },
+      { "key": "C", "text": "$10$ lần." },
+      { "key": "D", "text": "$0{,}05$ lần." }
+    ],
+    "correctKey": "A",
+    "explanation": "Thông lượng khuếch tán qua màng sinh học $J$ tỉ lệ thuận với hệ số phân bố dầu/nước $K$. Do đó $J_X / J_Y = K_X / K_Y = 10 / 0{,}5 = 20$ lần (với điều kiện thuốc vẫn tan đủ trong pha nước ngoại bào).",
+    "optionExplanations": {
+      "B": "$5$ lần là kết quả phép nhân nhầm $10 \\times 0{,}5$ thay vì lập tỉ số chia $10 / 0{,}5$.",
+      "C": "$10$ lần là quên chia cho hệ số phân bố $K_Y = 0{,}5$ của thuốc Y (nhầm $K_Y = 1$).",
+      "D": "$0{,}05$ lần là tỉ số đảo ngược $J_Y / J_X$ chứ không phải $J_X / J_Y$."
+    }
+  },
+  {
+    "prompt": "Hai dung dịch đặt ở hai bên màng hồng cầu đều có áp suất thẩm thấu toàn phần bằng $300\\text{ mOsm/L}$ (đẳng thẩm thấu với huyết tương): dung dịch 1 là $\\text{NaCl } 0{,}9\\%$, dung dịch 2 là urê $1{,}8\\%$. Hiện tượng xảy ra với hồng cầu là gì?",
+    "options": [
+      { "key": "A", "text": "Trong $\\text{NaCl } 0{,}9\\%$ hồng cầu giữ nguyên thể tích; trong urê $1{,}8\\%$ hồng cầu trương phồng và vỡ." },
+      { "key": "B", "text": "Trong cả hai dung dịch hồng cầu đều giữ nguyên thể tích như nhau." },
+      { "key": "C", "text": "Trong urê $1{,}8\\%$ hồng cầu teo nhăn; trong $\\text{NaCl } 0{,}9\\%$ hồng cầu vỡ." },
+      { "key": "D", "text": "Trong cả hai dung dịch hồng cầu đều bị teo nhăn ngay lập tức." }
+    ],
+    "correctKey": "A",
+    "explanation": "Trương lực (tonicity) chỉ tính các chất tan không thấm qua màng. $\\text{Na}^+$ và $\\text{Cl}^-$ không tự do thấm qua màng hồng cầu nên $\\text{NaCl } 0{,}9\\%$ là đẳng trương; còn urê thấm nhanh vào nội bào kéo theo nước đi vào làm hồng cầu trương vỡ (dung dịch nhược trương dù đẳng thẩm thấu).",
+    "optionExplanations": {
+      "B": "Đẳng thẩm thấu không đồng nghĩa với đẳng trương nếu chất tan có thể thấm tự do qua màng tế bào.",
+      "C": "Mô tả đã bị đảo ngược hoàn toàn giữa dung dịch $\\text{NaCl } 0{,}9\\%$ đẳng trương và urê thấm qua màng.",
+      "D": "Không dung dịch nào trong hai dung dịch trên có chất tan không thấm cao hơn $300\\text{ mOsm/L}$ để làm tế bào teo nhăn."
+    }
+  },
+  {
+    "prompt": "Một bệnh nhân bị giảm albumin máu nặng (hội chứng thận hư) khiến áp suất keo huyết tương giảm từ $25\\text{ mmHg}$ xuống $10\\text{ mmHg}$. Theo phương trình Starling tại mao mạch, rối loạn nào xảy ra?",
+    "options": [
+      { "key": "A", "text": "Lực giữ nước trong lòng mạch suy yếu, dịch thoát ra mô kẽ nhiều gây phù toàn thân." },
+      { "key": "B", "text": "Nước bị hút ồ ạt từ mô kẽ vào lòng mạch gây teo mô ngoại vi." },
+      { "key": "C", "text": "Áp suất keo không ảnh hưởng tới cân bằng dịch qua thành mao mạch." },
+      { "key": "D", "text": "Hồng cầu tự động di chuyển ra ngoài mô kẽ thay thế albumin." }
+    ],
+    "correctKey": "A",
+    "explanation": "Áp suất keo huyết tương ($\\pi_c$) do albumin tạo ra là lực chính kéo dịch tái hấp thu vào lòng mao mạch. Khi $\\pi_c$ giảm mạnh từ $25$ xuống $10\\text{ mmHg}$, áp suất lọc hữu hiệu dương tăng lên làm dịch thoát ra khoảng gian bào gây phù.",
+    "optionExplanations": {
+      "B": "Giảm áp suất keo làm giảm lực hút nước vào mạch chứ không tăng hút nước từ mô kẽ.",
+      "C": "Áp suất keo là một trong bốn thông số trực tiếp của phương trình Starling điều hòa trao đổi dịch mao mạch.",
+      "D": "Thành mao mạch lành không cho hồng cầu thoát ra mô kẽ khi chỉ giảm nồng độ albumin."
+    }
+  },
+  {
+    "prompt": "Một axit yếu có $pK_a = 4{,}0$ (như aspirin hoặc thuốc nhóm axit yếu) khi đi vào dạ dày có $pH = 2{,}0$ và ruột non có $pH = 6{,}0$. Tỉ lệ dạng không ion hóa (dễ thấm qua màng lipid) sẽ cao hơn ở đâu?",
+    "options": [
+      { "key": "A", "text": "Ở dạ dày ($pH = 2{,}0$), vì $pH < pK_a$ làm cân bằng chuyển về dạng phân tử không phân ly." },
+      { "key": "B", "text": "Ở ruột non ($pH = 6{,}0$), vì môi trường gần trung tính làm axit yếu ngừng phân ly hoàn toàn." },
+      { "key": "C", "text": "Bằng nhau ở cả dạ dày và ruột non vì $pK_a$ không thay đổi." },
+      { "key": "D", "text": "Không tồn tại dạng không ion hóa ở bất kỳ giá trị $pH$ nào." }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo phương trình Henderson–Hasselbalch $\\log\\frac{[A^-]}{[HA]} = pH - pK_a$: tại dạ dày ($pH = 2 < pK_a = 4$), tỉ số $[A^-]/[HA] = 10^{-2}$, tức khoảng $99\\%$ thuốc ở dạng phân tử $HA$ không ion hóa dễ thấm qua màng lipid (dù diện tích hấp thu của ruột vẫn lớn hơn nhiều).",
+    "optionExplanations": {
+      "B": "Tại ruột non ($pH = 6 > pK_a = 4$), tỉ số $[A^-]/[HA] = 10^2$, tức $99\\%$ thuốc bị ion hóa thành dạng $A^-$ khó qua màng.",
+      "C": "Tuy $pK_a$ là hằng số của thuốc, nhưng tỉ lệ ion hóa phụ thuộc hiệu số $(pH - pK_a)$ của môi trường.",
+      "D": "Dạng phân tử không ion hóa luôn tồn tại và chiếm ưu thế khi $pH$ môi trường thấp hơn $pK_a$ đối với axit yếu."
+    }
+  },
+  {
+    "prompt": "Một thuốc có cơ chế vận chuyển chủ động qua màng ruột tuân theo động học Michaelis–Menten $v = \\frac{V_{\\max} \\cdot C}{K_m + C}$. Khi tăng nồng độ thuốc $C$ lên rất lớn ($C \\gg K_m$), tốc độ hấp thu $v$ sẽ:",
+    "options": [
+      { "key": "A", "text": "Tiến tới bão hòa bằng $V_{\\max}$ (bậc $0$) do toàn bộ protein mang đã gắn kín cơ chất." },
+      { "key": "B", "text": "Tăng tuyến tính vô hạn tỉ lệ thuận với nồng độ $C$." },
+      { "key": "C", "text": "Giảm đột ngột về $0$ ngay khi $C$ vượt quá $K_m$." },
+      { "key": "D", "text": "Đổi chiều thành bơm ngược thuốc từ máu ra lòng ruột." }
+    ],
+    "correctKey": "A",
+    "explanation": "Khác với khuếch tán thụ động tăng tuyến tính theo $\\Delta C$, vận chuyển qua trung gian chất mang có số lượng protein vận chuyển hữu hạn. Khi $C \\gg K_m$, mẫu số $K_m + C \\approx C$ nên $v \\approx V_{\\max}$ không tăng thêm được nữa.",
+    "optionExplanations": {
+      "B": "Tăng tuyến tính không giới hạn chỉ đúng cho khuếch tán thụ động đơn thuần, không có chất mang bão hòa.",
+      "C": "Khi $C > K_m$ tốc độ vận chuyển tiếp tục tiến gần $V_{\\max}$ chứ không giảm về $0$.",
+      "D": "Nồng độ cao làm bão hòa chất mang theo chiều thuận chứ không làm đảo ngược hướng hoạt động của bơm."
+    }
+  },
+  {
+    "prompt": "Trong hệ thống thẩm tách máu (thận nhân tạo), vì sao người ta cho dịch thẩm tách chảy **ngược chiều** với dòng máu qua màng bán thấm?",
+    "options": [
+      { "key": "A", "text": "Duy trì độ chênh nồng độ $\\Delta C$ ổn định dọc toàn bộ chiều dài màng lọc, tối ưu hóa hiệu suất đào thải urê." },
+      { "key": "B", "text": "Để đẩy ngược các tế bào hồng cầu từ máu sang bình chứa dịch thẩm tách." },
+      { "key": "C", "text": "Làm cho áp suất thẩm thấu của máu tăng vọt lên gấp $10$ lần." },
+      { "key": "D", "text": "Vì màng thẩm tách chỉ cho phép phân tử đi qua khi hai dòng chảy ngược nhau." }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo định luật Fick, tốc độ khuếch tán tỉ lệ thuận với $\\Delta C$. Dòng chảy ngược chiều giữ cho máu đã giảm dần urê ở đầu ra vẫn gặp dịch thẩm tách tươi mới nồng độ urê bằng $0$, tránh cân bằng sớm giữa hai ngăn như dòng chảy cùng chiều.",
+    "optionExplanations": {
+      "B": "Màng thẩm tách có lỗ lọc nhỏ ngăn không cho tế bào máu và protein đi qua, chỉ cho nước và chất tan nhỏ khuếch tán.",
+      "C": "Mục đích của dịch thẩm tách là cân bằng điện giải sinh lý và loại chất thải, không phải làm tăng vọt áp suất thẩm thấu máu.",
+      "D": "Tính thấm của màng phụ thuộc kích thước lỗ lọc và chênh nồng độ, không phụ thuộc chiều bơm về mặt cơ học."
+    }
+  },
+  {
+    "prompt": "Theo cân bằng Gibbs–Donnan qua màng bán thấm ngăn cách huyết tương (chứa protein tích điện âm không thấm qua màng) và dịch kẽ, sự phân bố các ion $\\text{Na}^+$ và $\\text{Cl}^-$ ở trạng thái cân bằng có đặc điểm nào?",
+    "options": [
+      { "key": "A", "text": "Tổng nồng độ ion tự do và áp suất thẩm thấu bên ngăn chứa protein cao hơn nhẹ so với dịch kẽ." },
+      { "key": "B", "text": "Nồng độ $\\text{Na}^+$ và $\\text{Cl}^-$ hoàn toàn bằng nhau ở hai bên màng tại mọi thời điểm." },
+      { "key": "C", "text": "Tích số $[\\text{Na}^+]_1 \\cdot [\\text{Cl}^-]_1$ luôn lớn hơn $[\\text{Na}^+]_2 \\cdot [\\text{Cl}^-]_2$." },
+      { "key": "D", "text": "Protein mang điện âm tự do khuếch tán cân bằng sang phía dịch kẽ." }
+    ],
+    "correctKey": "A",
+    "explanation": "Để đảm bảo trung hòa điện tích ở hai bên màng khi có đại phân tử anion protein không thấm, ngăn huyết tương giữ lại nhiều cation $\\text{Na}^+$ hơn $\\text{Cl}^-$, làm tổng số hạt $([\\text{Na}^+] + [\\text{Cl}^-])$ và áp suất keo tổng hợp bên huyết tương cao hơn dịch kẽ.",
+    "optionExplanations": {
+      "B": "Sự có mặt của anion không thấm làm phân bố ion khuếch tán hai bên màng trở nên bất đối xứng chứ không bằng nhau.",
+      "C": "Tại cân bằng Donnan, tích nồng độ cặp ion đối dấu ở hai bên màng phải bằng nhau ($[\\text{Na}^+]_1[\\text{Cl}^-]_1 = [\\text{Na}^+]_2[\\text{Cl}^-]_2$).",
+      "D": "Điều kiện hình thành cân bằng Donnan là đại phân tử tích điện không thể thấm qua màng bán thấm."
+    }
+  },
+  {
+    "prompt": "Nếu hòa tan $1\\text{ mmol}$ $\\text{CaCl}_2$ (giả sử phân ly hoàn toàn thành $1\\text{ Ca}^{2+}$ và $2\\text{ Cl}^-$) vào $1\\text{ L}$ nước ở $37\\,^\\circ\\text{C}$, độ thẩm thấu của dung dịch bằng bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "$3\\text{ mOsm/L}$." },
+      { "key": "B", "text": "$1\\text{ mOsm/L}$." },
+      { "key": "C", "text": "$2\\text{ mOsm/L}$." },
+      { "key": "D", "text": "$4\\text{ mOsm/L}$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Áp suất thẩm thấu Van't Hoff phụ thuộc vào tổng số tiểu phân hoạt động trong dung dịch ($\\text{Osm} = i \\cdot C_M$). Mỗi đơn vị $\\text{CaCl}_2$ phân ly hoàn toàn tạo $i = 3$ ion ($1\\text{ Ca}^{2+} + 2\\text{ Cl}^-$), nên $1\\text{ mmol/L}$ cho $3 \\times 1 = 3\\text{ mOsm/L}$.",
+    "optionExplanations": {
+      "B": "$1\\text{ mOsm/L}$ chỉ đúng cho chất không điện ly (như glucose hoặc urê có hệ số Van't Hoff $i = 1$).",
+      "C": "$2\\text{ mOsm/L}$ ứng với chất điện ly tạo $2$ ion như $\\text{NaCl}$, còn $\\text{CaCl}_2$ phân ly thành $3$ ion.",
+      "D": "Mỗi phân tử $\\text{CaCl}_2$ chỉ có $1$ ion canxi và $2$ ion clorua (tổng $3$ ion), không tạo ra $4$ ion."
+    }
+  },
+  {
+    "prompt": "Để cải thiện tốc độ hòa tan $\\frac{dM}{dt} = \\frac{DA}{h}(C_s - C)$ của một dược chất ít tan theo phương trình Noyes–Whitney, biện pháp nào sau đây hiệu quả nhất?",
+    "options": [
+      { "key": "A", "text": "Nghiền siêu mịn dược chất để tăng mạnh diện tích bề mặt tiếp xúc $A$." },
+      { "key": "B", "text": "Nén chặt bột dược chất thành khối lớn để giảm diện tích $A$." },
+      { "key": "C", "text": "Làm tăng bề dày lớp khuếch tán tĩnh $h$ bằng cách ngừng khuấy." },
+      { "key": "D", "text": "Tăng nồng độ chất tan sẵn có $C$ tiến sát giá trị bão hòa $C_s$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Trong phương trình Noyes–Whitney, $\\frac{dM}{dt}$ tỉ lệ thuận với diện tích tiếp xúc $A$ và độ chênh $(C_s - C)$, tỉ lệ nghịch với bề dày lớp khuếch tán $h$. Nghiền siêu mịn làm tăng vọt $A$ giúp thuốc hòa tan nhanh hơn rõ rệt.",
+    "optionExplanations": {
+      "B": "Giảm diện tích bề mặt tiếp xúc $A$ sẽ làm giảm trực tiếp tốc độ hòa tan theo công thức Noyes–Whitney.",
+      "C": "Ngừng khuấy làm lớp khuếch tán $h$ dày lên, nằm ở mẫu số nên càng làm chậm quá trình hòa tan.",
+      "D": "Khi $C$ tiến sát $C_s$, hiệu số động lực $(C_s - C)$ tiến về $0$ khiến tốc độ hòa tan ngừng lại."
+    }
+  },
+  {
+    "prompt": "Độ thanh thải thận của một chất chỉ được lọc tự do qua cầu thận mà **không** bị tái hấp thu và **không** bị bài tiết thêm ở ống thận (như inulin) có giá trị bằng đại lượng nào?",
+    "options": [
+      { "key": "A", "text": "Mức lọc cầu thận ($GFR$)." },
+      { "key": "B", "text": "Bằng $0$." },
+      { "key": "C", "text": "Gấp đôi lưu lượng máu qua thận." },
+      { "key": "D", "text": "Thể tích toàn bộ dịch nội bào." }
+    ],
+    "correctKey": "A",
+    "explanation": "Vì inulin lọc tự do qua màng đáy cầu thận và đi thẳng ra nước tiểu mà không thay đổi lượng ở ống thận, lượng thải trừ trong nước tiểu $U \\cdot V$ đúng bằng lượng lọc $GFR \\cdot P$, suy ra $CL = \\frac{U \\cdot V}{P} = GFR$.",
+    "optionExplanations": {
+      "B": "Độ thanh thải bằng $0$ chỉ xảy ra với chất được tái hấp thu hoàn toàn $100\\%$ ở ống thận (như glucose ở người khỏe) hoặc không lọc được.",
+      "C": "Độ thanh thải lọc đơn thuần chỉ lọc một phần huyết tương qua cầu thận (khoảng $20\\%$ lưu lượng huyết tương thận), không thể gấp đôi lưu lượng máu.",
+      "D": "Thể tích dịch nội bào là thông số phân bố thể tích, không phải tốc độ lọc làm sạch huyết tương (mL/phút)."
+    }
+  },
+  {
+    "prompt": "Khi truyền nhanh $1\\text{ lít}$ dung dịch $\\text{NaCl } 0{,}9\\%$ (đẳng trương) vào tĩnh mạch một người trưởng thành bình thường, thể tích các khoang dịch thay đổi ra sao?",
+    "options": [
+      { "key": "A", "text": "Chỉ làm tăng thể tích dịch ngoại bào (huyết tương và dịch kẽ), thể tích dịch nội bào hầu như không đổi." },
+      { "key": "B", "text": "Phân bố toàn bộ vào bên trong tế bào làm tế bào trương to." },
+      { "key": "C", "text": "Kéo nước từ nội bào ra ngoài làm toàn bộ tế bào bị teo nhăn." },
+      { "key": "D", "text": "Ở lại $100\\%$ trong lòng mạch mà không hề trao đổi với dịch kẽ." }
+    ],
+    "correctKey": "A",
+    "explanation": "Vì $\\text{NaCl } 0{,}9\\%$ đẳng trương nên không tạo chênh lệch áp suất thẩm thấu qua màng tế bào (dịch nội bào không thay đổi thể tích). Tuy nhiên $\\text{Na}^+$ và $\\text{Cl}^-$ đi tự do qua khe mao mạch nên $1\\text{ L}$ dịch chia cho cả huyết tương và dịch mô kẽ (khoảng $1/4$ ở huyết tương, $3/4$ ở dịch kẽ).",
+    "optionExplanations": {
+      "B": "Dịch truyền đẳng trương không gây chênh lệch thẩm thấu nên không đẩy nước ồ ạt vào nội bào.",
+      "C": "Kéo nước từ nội bào ra ngoài chỉ xảy ra khi truyền dung dịch ưu trương, không phải dung dịch đẳng trương.",
+      "D": "Nước và điện giải nhỏ tự do đi qua thành mao mạch vào dịch mô kẽ, chỉ các đại phân tử keo mới giữ lại lâu trong lòng mạch."
+    }
+  },
+  {
+    "prompt": "Ở trạng thái nghỉ bình thường, nồng độ $\\text{Na}^+$ ngoài tế bào cao gấp khoảng $10$ lần trong tế bào, còn nồng độ $\\text{K}^+$ trong tế bào cao gấp khoảng $30$ lần ngoài tế bào. Cơ chế nào duy trì sự chênh lệch này?",
+    "options": [
+      { "key": "A", "text": "Bơm $\\text{Na}^+/\\text{K}^+$-ATPase vận chuyển chủ động nguyên phát tiêu thụ ATP đẩy $3\\,\\text{Na}^+$ ra và đưa $2\\,\\text{K}^+$ vào." },
+      { "key": "B", "text": "Khuếch tán thụ động đơn thuần qua lớp kép lipid không cần năng lượng." },
+      { "key": "C", "text": "Lực hút trọng trường kéo ion $\\text{Na}^+$ ra phía ngoài màng." },
+      { "key": "D", "text": "Áp suất thủy tĩnh của cột máu đẩy liên tục $\\text{K}^+$ vào nhân tế bào." }
+    ],
+    "correctKey": "A",
+    "explanation": "Khuếch tán tự phát luôn có xu hướng san bằng nồng độ. Để duy trì gradien dốc ngược chiều cho $\\text{Na}^+$ và $\\text{K}^+$, tế bào phải vận hành liên tục bơm $\\text{Na}^+/\\text{K}^+$-ATPase dùng năng lượng thủy phân ATP.",
+    "optionExplanations": {
+      "B": "Khuếch tán thụ động chỉ làm giảm chứ không thể tạo và duy trì chênh lệch nồng độ ngược chiều gradien.",
+      "C": "Trọng lực tác dụng lên từng ion là cực kỳ nhỏ so với nhiệt động khuếch tán và lực điện hóa.",
+      "D": "Áp suất thủy tĩnh không có khả năng bơm chọn lọc riêng ion $\\text{K}^+$ vào nội bào ngược gradien."
+    }
+  },
+  {
+    "prompt": "Trong cơ chế đồng vận chuyển (vận chuyển chủ động thứ phát) hấp thu glucose tại niêm mạc ruột non nhờ chất mang $\\text{SGLT1}$, nguồn động lực trực tiếp kéo glucose vào tế bào ngược gradien nồng độ là gì?",
+    "options": [
+      { "key": "A", "text": "Gradien điện hóa của ion $\\text{Na}^+$ đi xuôi chiều từ lòng ruột vào trong tế bào." },
+      { "key": "B", "text": "Thủy phân trực tiếp một phân tử ATP ngay trên protein $\\text{SGLT1}$." },
+      { "key": "C", "text": "Sự khuếch tán ngược chiều của phân tử nước ra ngoài lòng ruột." },
+      { "key": "D", "text": "Từ trường sinh học của thành ruột đẩy phân tử glucose." }
+    ],
+    "correctKey": "A",
+    "explanation": "$\\text{SGLT1}$ là chất đồng vận chuyển không có hoạt tính ATPase; nó ghép cặp sự trượt xuôi chiều gradien rất dốc của $\\text{Na}^+$ (do bơm $\\text{Na}^+/\\text{K}^+$-ATPase ở màng đáy duy trì) để kéo glucose đi cùng vào tế bào.",
+    "optionExplanations": {
+      "B": "Thủy phân ATP trực tiếp tại chất mang là vận chuyển chủ động nguyên phát, còn đồng vận chuyển dùng năng lượng gián tiếp từ gradien $\\text{Na}^+$.",
+      "C": "Nước đi theo áp suất thẩm thấu của chất tan đã hấp thu chứ không phải động lực đẩy glucose ngược gradien.",
+      "D": "Glucose là phân tử trung hòa điện tích và quá trình vận chuyển qua màng không dựa vào từ trường."
+    }
+  },
+  {
+    "prompt": "Khi một chất khí như $\\text{O}_2$ hòa tan vào huyết tương theo định luật Henry ($C = k_H \\cdot P$), nếu phân áp $\\text{O}_2$ trong phế nang tăng gấp $3$ lần (khi thở oxy cao áp) ở nhiệt độ không đổi thì lượng $\\text{O}_2$ hòa tan vật lý trong huyết tương:",
+    "options": [
+      { "key": "A", "text": "Tăng gấp $3$ lần." },
+      { "key": "B", "text": "Không đổi vì độ tan chỉ phụ thuộc hemoglobin." },
+      { "key": "C", "text": "Giảm đi $3$ lần." },
+      { "key": "D", "text": "Tăng gấp $9$ lần." }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo định luật Henry, nồng độ khí hòa tan vật lý trong chất lỏng tỉ lệ thuận bậc nhất với phân áp riêng phần của khí đó trên bề mặt chất lỏng ở nhiệt độ không đổi. Tăng phân áp $3$ lần làm lượng oxy hòa tan tăng $3$ lần.",
+    "optionExplanations": {
+      "B": "Hemoglobin gắn oxy theo đường cong bão hòa, còn lượng oxy hòa tan vật lý trong huyết tương tuân tuyến tính theo định luật Henry.",
+      "C": "Tăng áp suất khí luôn đẩy thêm phân tử khí vào pha lỏng chứ không làm giảm độ tan.",
+      "D": "Định luật Henry biểu diễn quan hệ bậc nhất ($P^1$) chứ không phải bậc hai ($P^2$)."
+    }
+  },
+  {
+    "prompt": "Màng lọc cầu thận bình thường ngăn không cho albumin (mang điện tích âm ở $pH$ sinh lý) đi qua vào nước tiểu, dù đường kính phân tử albumin chỉ nhỉnh hơn lỗ lọc một chút. Rào cản bổ sung quan trọng đó là gì?",
+    "options": [
+      { "key": "A", "text": "Lực đẩy tĩnh điện từ các phân tử tích điện âm (heparan sulfate) trên màng đáy cầu thận." },
+      { "key": "B", "text": "Độ nhớt của nước tiểu đầu cao hơn độ nhớt máu gấp $100$ lần." },
+      { "key": "C", "text": "Nhiệt độ cầu thận cao hơn $60\\,^\\circ\\text{C}$ làm đông kết albumin." },
+      { "key": "D", "text": "Bơm chủ động đẩy albumin từ bao Bowman ngược vào tiểu động mạch đi." }
+    ],
+    "correctKey": "A",
+    "explanation": "Ngoài hàng rào kích thước, màng đáy cầu thận giàu proteoglycan tích điện âm tạo hàng rào điện tích đẩy các đại phân tử mang điện âm như albumin. Khi mất điện tích âm màng đáy (như bệnh cầu thận thay đổi tối thiểu), tiểu đạm xuất hiện ồ ạt.",
+    "optionExplanations": {
+      "B": "Nước tiểu đầu là dịch siêu lọc loãng không chứa protein nên độ nhớt thấp hơn máu chứ không cao hơn.",
+      "C": "Nhiệt độ tại thận giữ ổn định khoảng $37\\,^\\circ\\text{C}$, không làm biến tính đông kết protein huyết tương.",
+      "D": "Cầu thận lọc thụ động theo chênh áp thủy tĩnh; ống lượn gần chỉ tái hấp thu một lượng rất nhỏ protein lọt qua chứ không có bơm tại bao Bowman."
+    }
+  }
+]

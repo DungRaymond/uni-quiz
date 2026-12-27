@@ -4,7 +4,7 @@ import { readFile } from 'node:fs/promises';
 import { parseQuestions, createSeed, source } from '../scripts/import-questions.mjs';
 import { ABBR_RE, buildPldcHardBank, pldcHardOutputPath } from '../scripts/build-pldc-hard.mjs';
 import { buildLyDuocHardBank, lyDuocHardOutputPath } from '../scripts/build-ly-duoc-hard.mjs';
-import { buildModulYDuocBank, modulYDuocOutputPath } from '../scripts/build-modul-y-duoc.mjs';
+import { buildModulYDuocBank, modulYDuocOutputPath, MODUL_META_RE } from '../scripts/build-modul-y-duoc.mjs';
 import { additions as pldcCoverageAdditions } from '../scripts/extra/pldc-coverage-additions.mjs';
 import { LY_DUOC_HARD_CHAPTERS, MODUL_Y_DUOC_CHAPTERS, PLDC_HARD_CHAPTERS } from '../lib/subjects.mjs';
 import { validateBank, sampleQuestions, publicQuestion, bankVersion, signAttempt, verifyAttempt, signBankVersion, verifyCachedAttempt, gradeQuestions, TOKEN_TTL } from '../lib/quiz-core.mjs';
@@ -14,14 +14,17 @@ const bank = parseQuestions(markdown);
 const secret = 'test-secret-at-least-thirty-two-characters';
 
 test('parses actual bank, preserves formulas and activates every source question', () => {
-  assert.equal(bank.length, 140);
-  assert.equal(bank.filter((question) => question.active).length, 140);
+  assert.equal(bank.length, 200);
+  assert.equal(bank.filter((question) => question.active).length, 200);
   assert.equal(bank.find((question) => question.sourceNumber === 62).active, true);
   assert.equal(bank.find((question) => question.sourceNumber === 23).active, true);
   assert.equal(bank[0].correctKey, 'C');
   assert.ok(bank[3].options[3].text.includes('\\Delta U'));
   assert.ok(bank[70].explanation.includes('Na⁺'));
   assert.ok(bank.every((question) => question.options.length === 4 && question.explanation));
+  const keyCounts = { A: 0, B: 0, C: 0, D: 0 };
+  for (const q of bank) keyCounts[q.correctKey]++;
+  assert.ok(Object.values(keyCounts).every((n) => n >= 35 && n <= 65), `Unbalanced ly-duoc keys: ${JSON.stringify(keyCounts)}`);
 });
 test('rejects missing answers, duplicate ids and missing options', () => {
   assert.throws(() => parseQuestions(markdown.replace('*(Đáp án đúng)*', '')), /đúng một đáp án/);
@@ -159,15 +162,15 @@ test('PLDC hard bank JSON has 600 tricky questions (120/chapter), balanced keys,
   assert.equal(sampleQuestions(hardJson).length, 40);
 });
 
-test('Ly Duoc hard bank JSON has 315 tricky intro-level questions (45/chapter), balanced keys, valid KaTeX and non-spoiler explanations', async () => {
+test('Ly Duoc hard bank JSON has 420 tricky intro-level questions (60/chapter), balanced keys, valid KaTeX and non-spoiler explanations', async () => {
   const ldHardJson = JSON.parse(await readFile(lyDuocHardOutputPath, 'utf8'));
-  assert.equal(ldHardJson.length, 315);
+  assert.equal(ldHardJson.length, 420);
   assert.equal(validateBank(ldHardJson), ldHardJson);
   assert.deepEqual(ldHardJson, await buildLyDuocHardBank());
 
   for (const chapter of LY_DUOC_HARD_CHAPTERS) {
     const count = ldHardJson.filter((q) => q.chapterId === chapter.id).length;
-    assert.equal(count, 45, `Expected 45 questions for ${chapter.id}, got ${count}`);
+    assert.equal(count, 60, `Expected 60 questions for ${chapter.id}, got ${count}`);
   }
 
   const keyCounts = { A: 0, B: 0, C: 0, D: 0 };
@@ -175,17 +178,23 @@ test('Ly Duoc hard bank JSON has 315 tricky intro-level questions (45/chapter), 
     keyCounts[q.correctKey]++;
     assert.equal(q.options.length, 4);
     assert.ok(q.explanation.length >= 110);
+    assert.equal(JSON.stringify(q).includes('\t'), false, `Literal TAB in ${q.id}`);
     assert.ok(q.optionExplanations);
     for (const opt of q.options) {
       if (opt.key !== q.correctKey) {
         const wrongExp = q.optionExplanations[opt.key];
-        assert.ok(wrongExp && wrongExp.length >= 25, `Missing wrong explanation for ${q.id}.${opt.key}`);
+        assert.ok(wrongExp && wrongExp.length >= 45, `Missing or terse wrong explanation for ${q.id}.${opt.key}`);
         assert.equal(/đáp án đúng là|phương án đúng là|chọn đáp án [A-E]/i.test(wrongExp), false);
       }
     }
   }
-  assert.ok(Object.values(keyCounts).every((n) => n >= 55 && n <= 105), `Unbalanced keys: ${JSON.stringify(keyCounts)}`);
+  assert.ok(Object.values(keyCounts).every((n) => n >= 80 && n <= 130), `Unbalanced keys: ${JSON.stringify(keyCounts)}`);
   assert.equal(sampleQuestions(ldHardJson).length, 40);
+
+  const byId = new Map(ldHardJson.map((q) => [q.id, q]));
+  assert.equal(byId.get('ly-duoc-h-310').options.some((o) => o.text.includes('20\\text{ mCi}')), true);
+  assert.match(byId.get('ly-duoc-h-260').prompt, /Hệ số khuếch tán Einstein–Stokes/);
+  assert.equal(byId.get('ly-duoc-h-306').explanation.includes('trung bình điều hòa'), false);
 });
 
 test('Modul Y Duoc bank JSON has 420 valid 4-option MCQs across 6 chapters, balanced keys, valid KaTeX and non-spoiler explanations', async () => {
@@ -209,18 +218,39 @@ test('Modul Y Duoc bank JSON has 420 valid 4-option MCQs across 6 chapters, bala
   for (const q of choiceQuestions) {
     keyCounts[q.correctKey]++;
     assert.equal(q.options.length, 4);
-    assert.ok(q.explanation.length >= 120);
+    assert.ok(q.explanation.length >= 135);
+    assert.equal(JSON.stringify(q).includes('\t'), false, `Literal TAB in ${q.id}`);
     assert.ok(q.optionExplanations);
+    const correctLen = q.options.find((o) => o.key === q.correctKey).text.length;
+    const maxWrongLen = Math.max(...q.options.filter((o) => o.key !== q.correctKey).map((o) => o.text.length));
+    assert.equal(
+      correctLen / maxWrongLen > 1.85 && correctLen - maxWrongLen > 38,
+      false,
+      `Option length giveaway in ${q.id}: ${correctLen} vs ${maxWrongLen}`,
+    );
+    const seenWrongExps = new Set();
     for (const opt of q.options) {
       if (opt.key !== q.correctKey) {
         const wrongExp = q.optionExplanations[opt.key];
-        assert.ok(wrongExp && wrongExp.length >= 25, `Missing wrong explanation for ${q.id}.${opt.key}`);
+        assert.ok(wrongExp && wrongExp.length >= 48, `Missing or terse wrong explanation for ${q.id}.${opt.key}`);
+        assert.equal(seenWrongExps.has(wrongExp), false, `Duplicate wrong explanation in ${q.id}.${opt.key}`);
+        seenWrongExps.add(wrongExp);
         assert.equal(/đáp án đúng là|phương án đúng là|chọn đáp án [A-E]/i.test(wrongExp), false);
       }
+    }
+    for (const text of [q.prompt, ...q.options.map((o) => o.text), q.explanation, ...Object.values(q.optionExplanations)]) {
+      assert.equal(MODUL_META_RE.test(text), false, `Meta reference in ${q.id}: ${text}`);
     }
   }
   assert.ok(Object.values(keyCounts).every((n) => n >= 80 && n <= 130), `Unbalanced keys: ${JSON.stringify(keyCounts)}`);
   assert.equal(sampleQuestions(yduocJson).length, 40);
+
+  const byId = new Map(yduocJson.map((q) => [q.id, q]));
+  assert.equal(byId.get('ydcs1-138').prompt.includes('nguyên nhân gây sốt'), false);
+  assert.equal(byId.get('ydcs1-173').prompt.includes('cường giáp'), false);
+  assert.equal(byId.get('ydcs1-212').prompt.includes('đều có nhóm máu A'), false);
+  assert.equal(byId.get('ydcs1-230').explanation.includes('\\text{OO}'), true);
+  assert.equal(byId.get('ydcs1-313').explanation.includes('\\alpha_1') && byId.get('ydcs1-313').explanation.includes('\\beta_2'), true);
 });
 
 test('curated PLDC chat seed and coverage (350 questions) pass strict quality, explanation, and abbreviation invariants', async () => {

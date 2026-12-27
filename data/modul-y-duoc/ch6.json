@@ -4,11 +4,11 @@
     "options": [
       {
         "key": "A",
-        "text": "Miễn dịch là khả năng cơ thể nhận diện và đáp ứng chống tác nhân gây hại; kháng nguyên là chất được kháng thể hoặc thụ thể lympho nhận diện đặc hiệu."
+        "text": "Miễn dịch là khả năng nhận diện và bảo vệ; kháng nguyên là chất gắn đặc hiệu kháng thể/lympho."
       },
       {
         "key": "B",
-        "text": "Miễn dịch là sự tăng thân nhiệt khi sốt; kháng nguyên là mọi loại vitamin tan trong lipid."
+        "text": "Miễn dịch chỉ là phản ứng dị ứng có hại; kháng nguyên là enzym tiêu hóa thức ăn tại ruột."
       },
       {
         "key": "C",
@@ -20,7 +20,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Miễn dịch là khả năng nhận diện và đáp ứng để bảo vệ cơ thể trước tác nhân gây hại; kháng nguyên là chất được kháng thể hoặc thụ thể của tế bào lympho nhận diện đặc hiệu.",
+    "explanation": "Miễn dịch là khả năng của cơ thể nhận diện vật lạ và khởi phát đáp ứng loại bỏ nhằm bảo vệ toàn vẹn nội môi; kháng nguyên (antigen) là phân tử có khả năng gắn đặc hiệu với kháng thể hoặc thụ thể tế bào lympho (TCR/BCR) để kích hoạt hay làm đích cho đáp ứng miễn dịch thích nghi.",
     "optionExplanations": {
       "B": "Sốt là một đáp ứng điều nhiệt, không phải toàn bộ định nghĩa của miễn dịch; vitamin tan trong lipid không phải định nghĩa kháng nguyên.",
       "C": "Đông máu là cơ chế cầm máu và ion điện giải không phải kháng nguyên.",
@@ -48,7 +48,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Hàng rào đầu tiên của miễn dịch tự nhiên (bẩm sinh) gồm biểu mô da và niêm mạc cùng với chất nhầy, lông chuyển và các dịch tiết bảo vệ bề mặt.",
+    "explanation": "Hàng rào đầu tiên của miễn dịch bẩm sinh gồm biểu mô da và niêm mạc nguyên vẹn kết hợp cơ chế làm sạch cơ học (chất nhầy, hệ thống lông chuyển đường hô hấp) và các yếu tố hóa học tại chỗ (pH acid dạ dày, lysozyme nước mắt/nước bọt, defensin) giúp ngăn chặn vi sinh vật ngay cửa ngõ xâm nhập.",
     "optionExplanations": {
       "B": "Tương bào, IgG và tế bào B nhớ thuộc miễn dịch thích ứng (đặc hiệu) dịch thể.",
       "C": "Lympho T CD8 thuộc miễn dịch thích ứng qua trung gian tế bào.",
@@ -160,7 +160,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Lympho T CD4 (T hỗ trợ) điều phối đáp ứng miễn dịch và hỗ trợ B, T CD8; còn lympho T CD8 (T độc) trực tiếp tiêu diệt tế bào nhiễm virus và một số tế bào u.",
+    "explanation": "Lympho $\\text{T CD4}$ (nhận diện kháng nguyên trình diện trên phân tử MHC lớp II) tiết các cytokine điều phối miễn dịch, hỗ trợ lympho B chuyển lớp tạo kháng thể và hoạt hóa $\\text{T CD8}$; còn lympho $\\text{T CD8}$ (nhận diện MHC lớp I) trực tiếp giải phóng perforin, granzym tiêu diệt tế bào nhiễm virus và tế bào u.",
     "optionExplanations": {
       "B": "Tế bào tiết kháng thể là tương bào và chở bicarbonat là chức năng của huyết tương.",
       "C": "Phương án này đảo ngược chức năng của T CD4 và T CD8.",
@@ -188,7 +188,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Tương bào (biệt hóa từ lympho B) là tế bào tiết kháng thể; trong huyết thanh người, IgG là lớp kháng thể nhiều nhất, chiếm khoảng $75\\%$ tổng lượng globulin miễn dịch.",
+    "explanation": "Tương bào biệt hóa từ lympho B hoạt hóa là nhà máy sản xuất kháng thể dịch thể; trong huyết thanh người trưởng thành, $\\text{IgG}$ chiếm khoảng $75\\%$ tổng lượng globulin miễn dịch, có thời gian bán hủy dài nhất, opsonin hóa mạnh và là lớp kháng thể duy nhất đi qua được nhau thai bảo vệ trẻ sơ sinh.",
     "optionExplanations": {
       "B": "T CD8 không tiết kháng thể và IgE chỉ chiếm tỷ lệ rất nhỏ trong huyết thanh (chủ yếu liên quan quá mẫn typ I).",
       "C": "Dưỡng bào giải phóng histamin khi dị ứng, còn IgM không chiếm tới $75\\%$ tổng globulin miễn dịch huyết thanh.",
@@ -216,11 +216,11 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Đường cổ điển của bổ thể khởi động khi có phức hợp kháng nguyên–kháng thể; trong các kháng thể, IgM hoạt hóa đường cổ điển hiệu quả nhất, bên cạnh một số phân lớp IgG.",
+    "explanation": "Con đường cổ điển của bổ thể được khởi động khi phân tử $\\text{C1q}$ gắn vào vùng Fc của kháng thể đang tạo phức hợp miễn dịch với kháng nguyên. Nhờ cấu trúc ngũ phân (pentamer) mang nhiều vị trí gắn $\\text{C1q}$ trên một phân tử, $\\text{IgM}$ hoạt hóa đường cổ điển hiệu quả nhất, tiếp đến là một số phân lớp $\\text{IgG}$.",
     "optionExplanations": {
       "B": "Nhận diện đường trên bề mặt vi sinh vật là con đường lectin, và IgE không hoạt hóa đường cổ điển.",
       "C": "Tự thủy phân C3 ở mức thấp là điểm khởi đầu của con đường thay thế.",
-      "D": "Albumin không khởi động hệ thống bổ thể."
+      "D": "Albumin huyết tương chỉ tạo áp suất keo và không khởi động bổ thể; đồng thời $\\text{IgD}$ chủ yếu làm thụ thể trên tế bào B chứ không hoạt hóa đường cổ điển (IgM mạnh nhất)."
     }
   },
   {
@@ -256,11 +256,11 @@
     "options": [
       {
         "key": "A",
-        "text": "Đường lectin nhận diện đường trên bề mặt vi sinh vật; đường thay thế khởi đầu từ sự tự thủy phân C3 ở mức thấp và khuếch đại trên bề mặt vi sinh vật."
+        "text": "Lectin nhận diện đường trên vi sinh vật; thay thế khởi đầu từ tự thủy phân C3 mức thấp."
       },
       {
         "key": "B",
-        "text": "Đường lectin cần phức hợp kháng nguyên–IgM; đường thay thế nhận diện sợi fibrin."
+        "text": "Lectin phụ thuộc phức hợp IgM; thay thế chỉ hoạt hóa sau khi có kháng thể IgE gắn dưỡng bào."
       },
       {
         "key": "C",
@@ -272,7 +272,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Đường lectin nhận diện các phân tử đường đặc trưng trên bề mặt vi sinh vật, còn đường thay thế bắt đầu từ sự tự thủy phân C3 tự phát ở mức thấp và được khuếch đại trên bề mặt vi sinh vật.",
+    "explanation": "Ngoài con đường cổ điển phụ thuộc phức hợp kháng nguyên–kháng thể, con đường lectin dùng MBL (mannose-binding lectin) nhận diện trực tiếp gốc đường trên vách vi sinh vật, còn con đường thay thế khởi phát từ sự tự thủy phân $\\text{C3}$ tự phát mức thấp rồi khuếch đại mạnh trên bề mặt vi sinh vật thiếu protein điều hòa bảo vệ.",
     "optionExplanations": {
       "B": "Phức hợp kháng nguyên–IgM khởi động con đường cổ điển, không phải lectin.",
       "C": "Phương án này gán nhầm tự thủy phân C3 sang lectin và gán nhầm IgE vào đường thay thế.",
@@ -328,7 +328,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "C3a và C5a là các yếu tố thúc đẩy viêm (trong đó C5a còn hóa hướng động thu hút bạch cầu), còn C5b–C9 lắp ráp tạo lỗ trên màng gây ly giải tế bào đích.",
+    "explanation": "Trong dòng thác bổ thể, các mảnh hòa tan $\\text{C3a}$ và $\\text{C5a}$ là độc tố phản vệ kích thích dưỡng bào phóng thích histamin thúc đẩy viêm (trong đó $\\text{C5a}$ còn hóa hướng động mạnh thu hút bạch cầu tới ổ viêm), còn phức hợp tấn công màng $\\text{C5b--C9}$ (MAC) chèn vào màng lipid tạo lỗ thủng gây ly giải tế bào đích.",
     "optionExplanations": {
       "B": "Đánh dấu vi sinh vật là vai trò của C3b, còn tạo lỗ ly giải là của C5b–C9.",
       "C": "C5a thu hút bạch cầu đến ổ viêm chứ không ức chế bạch cầu.",
@@ -386,7 +386,7 @@
     "correctKey": "A",
     "explanation": "Quá mẫn typ I xảy ra nhanh thông qua IgE gắn trên dưỡng bào; khi dị nguyên bắt cầu IgE, dưỡng bào phóng thích histamin và các chất trung gian gây triệu chứng dị ứng tức thì.",
     "optionExplanations": {
-      "B": "Đây là cơ chế của quá mẫn typ II.",
+      "B": "Kháng thể $\\text{IgG}$ hoặc $\\text{IgM}$ gắn kháng nguyên trên bề mặt tế bào gây ly giải hồng cầu là cơ chế của quá mẫn típ II, không phải típ I qua trung gian $\\text{IgE}$.",
       "C": "Lắng đọng phức hợp miễn dịch hòa tan là cơ chế của quá mẫn typ III.",
       "D": "Phản ứng muộn qua lympho T là cơ chế của quá mẫn typ IV."
     }
@@ -412,7 +412,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Hen dị ứng, mày đay dị ứng tức thì và sốc phản vệ đều là các ví dụ điển hình của quá mẫn typ I với vai trò kháng thể chính là IgE.",
+    "explanation": "Hen dị ứng, mày đay dị ứng cấp và sốc phản vệ đều thuộc quá mẫn típ I (phản ứng nhanh): khi tái tiếp xúc, dị nguyên bắt chéo các phân tử $\\text{IgE}$ gắn sẵn trên thụ thể $\\text{Fc}\\varepsilon\\text{RI}$ của dưỡng bào và bạch cầu ái kiềm, gây phóng thích nhanh histamin, leukotrien và prostaglandin.",
     "optionExplanations": {
       "B": "IgM chủ yếu tham gia quá mẫn typ II, typ III và hoạt hóa bổ thể đường cổ điển.",
       "C": "IgA tiết bảo vệ bề mặt niêm mạc (như qua sữa mẹ), không phải kháng thể gây phản ứng typ I.",
@@ -420,15 +420,15 @@
     }
   },
   {
-    "prompt": "Quá mẫn typ II xảy ra theo cơ chế nào và ví dụ kinh điển trong đề cương là gì?",
+    "prompt": "Quá mẫn typ II xảy ra theo cơ chế nào và ví dụ lâm sàng kinh điển là gì?",
     "options": [
       {
         "key": "A",
-        "text": "IgG hoặc IgM gắn vào kháng nguyên có sẵn trên bề mặt tế bào hoặc trong mô gây tổn thương/thay đổi chức năng; ví dụ truyền nhầm nhóm ABO gây tan máu."
+        "text": "IgG/IgM gắn kháng nguyên trên bề mặt tế bào hoặc mô gây tổn thương; ví dụ truyền nhầm nhóm ABO."
       },
       {
         "key": "B",
-        "text": "Dị nguyên gắn IgE trên dưỡng bào giải phóng histamin; ví dụ hen dị ứng."
+        "text": "Dị nguyên gắn IgE trên dưỡng bào gây phóng thích histamin tức thì; ví dụ cơn hen dị ứng."
       },
       {
         "key": "C",
@@ -442,7 +442,7 @@
     "correctKey": "A",
     "explanation": "Quá mẫn typ II do IgG hoặc IgM gắn trực tiếp vào kháng nguyên trên bề mặt tế bào/mô. Ví dụ kinh điển là truyền nhầm nhóm máu ABO: kháng thể người nhận gắn hồng cầu người cho, hoạt hóa bổ thể gây tan máu.",
     "optionExplanations": {
-      "B": "Đây là cơ chế và ví dụ của quá mẫn typ I.",
+      "B": "Dị nguyên bắt chéo $\\text{IgE}$ trên dưỡng bào giải phóng histamin (như hen dị ứng) là cơ chế đặc trưng của quá mẫn típ I, không phải típ II.",
       "C": "Lắng đọng phức hợp miễn dịch hòa tan là typ III, còn viêm da tiếp xúc là ví dụ của typ IV.",
       "D": "Lympho T gây phản ứng muộn là typ IV, còn sốc phản vệ tức thì là typ I."
     }
@@ -508,11 +508,11 @@
     "options": [
       {
         "key": "A",
-        "text": "Typ IV do lympho T gây ra và thường xuất hiện muộn, còn typ I, II, III đều thông qua kháng thể."
+        "text": "Typ IV do lympho T gây phản ứng muộn; typ I, II, III đều qua kháng thể."
       },
       {
         "key": "B",
-        "text": "Typ IV do IgE gây ra, còn typ I do lympho T CD8."
+        "text": "Typ IV do IgE trên dưỡng bào gây ra; còn typ I do lympho T CD8."
       },
       {
         "key": "C",
@@ -620,23 +620,23 @@
     "options": [
       {
         "key": "A",
-        "text": "Một hay nhiều thành phần miễn dịch bị thiếu hoặc hoạt động kém, khiến cơ thể dễ nhiễm trùng nặng, tái diễn hoặc nhiễm trùng cơ hội."
+        "text": "Một hay nhiều thành phần miễn dịch thiếu hoặc suy yếu, làm dễ nhiễm trùng nặng, tái diễn."
       },
       {
         "key": "B",
-        "text": "Phản ứng miễn dịch tăng quá mức với phấn hoa gây mày đay tức thì."
+        "text": "Phản ứng miễn dịch quá mức với phấn hoa gây mày đay, ngứa và phù mạch tức thì."
       },
       {
         "key": "C",
-        "text": "Tăng nồng độ IgG huyết thanh lên trên $95\\%$ tổng globulin."
+        "text": "Tăng vọt nồng độ IgG huyết thanh lên trên $95\\%$ tổng lượng globulin miễn dịch."
       },
       {
         "key": "D",
-        "text": "Tình trạng giảm số lượng hồng cầu gây da niêm nhợt."
+        "text": "Giảm số lượng hồng cầu và hemoglobin ngoại vi gây da niêm mạc nhợt nhạt."
       }
     ],
     "correctKey": "A",
-    "explanation": "Suy giảm miễn dịch là khi một hay nhiều thành phần của hệ miễn dịch bị thiếu hoặc hoạt động kém, dẫn tới hậu quả đặc trưng là dễ mắc nhiễm trùng nặng, tái diễn hoặc nhiễm trùng cơ hội.",
+    "explanation": "Suy giảm miễn dịch xảy ra khi một hoặc nhiều mắt xích bảo vệ (hàng rào da niêm, thực bào, bổ thể, kháng thể hay tế bào T) bị khiếm khuyết bẩm sinh hoặc mắc phải. Hậu quả lâm sàng đặc trưng nhất là dễ mắc nhiễm trùng nặng, dai dẳng, tái phát nhiều lần hoặc nhiễm các tác nhân cơ hội.",
     "optionExplanations": {
       "B": "Đáp ứng quá mức gây mày đay là quá mẫn typ I, không phải suy giảm miễn dịch.",
       "C": "Tăng IgG không phải định nghĩa của suy giảm miễn dịch.",
@@ -648,23 +648,23 @@
     "options": [
       {
         "key": "A",
-        "text": "Bẩm sinh thường do bất thường di truyền (hay biểu hiện từ nhỏ, đôi khi phát hiện muộn); mắc phải do các nguyên nhân như nhiễm HIV, suy dinh dưỡng hoặc thuốc ức chế miễn dịch."
+        "text": "Bẩm sinh thường do bất thường gen; mắc phải do HIV, suy dinh dưỡng hoặc thuốc ức chế miễn dịch."
       },
       {
         "key": "B",
-        "text": "Bẩm sinh luôn do nhiễm HIV từ mẹ; mắc phải chỉ do đột biến gen lặn."
+        "text": "Bẩm sinh luôn do lây nhiễm HIV từ mẹ; mắc phải chỉ do đột biến gen lặn trên nhiễm sắc thể."
       },
       {
         "key": "C",
-        "text": "Bẩm sinh chỉ gặp ở người trên $60$ tuổi; mắc phải chỉ gặp ở trẻ sơ sinh."
+        "text": "Bẩm sinh chỉ khởi phát ở người trên $60$ tuổi; mắc phải chỉ gặp duy nhất ở trẻ sơ sinh."
       },
       {
         "key": "D",
-        "text": "Bẩm sinh không bao giờ gây nhiễm trùng; mắc phải chỉ gây dị ứng."
+        "text": "Bẩm sinh không bao giờ gây nhiễm trùng tái diễn; mắc phải chỉ gây các bệnh dị ứng nhẹ."
       }
     ],
     "correctKey": "A",
-    "explanation": "Suy giảm miễn dịch nguyên phát (bẩm sinh) thường do bất thường di truyền, hay biểu hiện sớm từ nhỏ nhưng đôi khi phát hiện muộn; thứ phát (mắc phải) xuất hiện do yếu tố bên ngoài như HIV, suy dinh dưỡng, thuốc ức chế miễn dịch.",
+    "explanation": "Suy giảm miễn dịch nguyên phát (bẩm sinh) bắt nguồn từ đột biến gen ảnh hưởng tới phát triển hay chức năng miễn dịch (thường bộc lộ từ nhỏ, đôi khi muộn hơn); còn suy giảm miễn dịch thứ phát (mắc phải) xuất hiện sau sinh do tác nhân ngoài như nhiễm HIV, suy dinh dưỡng nặng, hóa trị hay thuốc ức chế miễn dịch.",
     "optionExplanations": {
       "B": "Nhiễm HIV là nguyên nhân mắc phải (thứ phát), còn bất thường di truyền là nguyên nhân bẩm sinh (nguyên phát).",
       "C": "Suy giảm miễn dịch bẩm sinh hay biểu hiện từ nhỏ, không phải chỉ gặp ở người trên $60$ tuổi.",
@@ -676,7 +676,7 @@
     "options": [
       {
         "key": "A",
-        "text": "HIV nhiễm và làm mất dần lympho T CD4 $\\rightarrow$ giảm điều phối miễn dịch và hỗ trợ lympho B, T CD8 $\\rightarrow$ suy yếu cả miễn dịch dịch thể lẫn miễn dịch tế bào $\\rightarrow$ tăng nguy cơ nhiễm trùng cơ hội."
+        "text": "HIV làm mất dần T CD4 $\\rightarrow$ giảm hỗ trợ B và T CD8 $\\rightarrow$ suy yếu cả dịch thể lẫn tế bào $\\rightarrow$ nhiễm trùng cơ hội."
       },
       {
         "key": "B",
@@ -688,7 +688,7 @@
       },
       {
         "key": "D",
-        "text": "HIV chỉ bất hoạt bổ thể C5b–C9 trong huyết tương mà không ảnh hưởng lympho B hay T CD8."
+        "text": "HIV chỉ bất hoạt bổ thể C5b–C9 trong huyết tương mà không ảnh hưởng đến số lượng lympho B hay T CD8."
       }
     ],
     "correctKey": "A",
@@ -696,7 +696,7 @@
     "optionExplanations": {
       "B": "Đích tấn công chính của HIV là lympho T CD4 chứ không phải phá hủy hồng cầu trưởng thành.",
       "C": "HIV làm mất dần chứ không làm tăng sinh lympho T CD4.",
-      "D": "HIV làm suy sụp cả hai nhánh miễn dịch thích ứng (dịch thể và tế bào) do mất tế bào điều phối T CD4."
+      "D": "HIV không gây bệnh bằng cách trực tiếp bất hoạt $\\text{C5b--C9}$; virus tấn công tế bào $\\text{T CD4}$, làm mất tín hiệu điều phối cho cả lympho B và $\\text{T CD8}$."
     }
   },
   {
@@ -704,7 +704,7 @@
     "options": [
       {
         "key": "A",
-        "text": "Vì T CD4 giữ vai trò hỗ trợ và điều phối hoạt động của cả lympho B (miễn dịch dịch thể) lẫn T CD8 (miễn dịch tế bào)."
+        "text": "Vì T CD4 điều phối và hỗ trợ cả lympho B (dịch thể) lẫn lympho T CD8 (tế bào)."
       },
       {
         "key": "B",
@@ -716,7 +716,7 @@
       },
       {
         "key": "D",
-        "text": "Vì khi mất T CD4 thì da và niêm mạc biến mất hoàn toàn."
+        "text": "Vì khi giảm T CD4 thì hồng cầu không còn khả năng gắn $\\text{O}_2$ tại phổi."
       }
     ],
     "correctKey": "A",
@@ -724,7 +724,7 @@
     "optionExplanations": {
       "B": "Tế bào tiết kháng thể IgG là tương bào (biệt hóa từ lympho B), không phải T CD4.",
       "C": "Kháng nguyên ABO nằm trên hồng cầu và mô theo di truyền, không do T CD4 sản xuất.",
-      "D": "Mất T CD4 không làm biến mất cấu trúc da niêm mạc."
+      "D": "Suy giảm $\\text{T CD4}$ không làm mất khả năng gắn $\\text{O}_2$ của hemoglobin trong hồng cầu mà làm sụp đổ phối hợp đáp ứng miễn dịch thích nghi."
     }
   },
   {
@@ -788,11 +788,11 @@
     "options": [
       {
         "key": "A",
-        "text": "Dị nguyên gắn với IgE trên dưỡng bào $\\rightarrow$ giải phóng histamin và các chất trung gian (quá mẫn typ I)."
+        "text": "Dị nguyên gắn IgE trên dưỡng bào gây phóng thích histamin, làm giãn mạch và co thắt phế quản."
       },
       {
         "key": "B",
-        "text": "IgM gắn trực tiếp lên hồng cầu gây tan máu (quá mẫn typ II)."
+        "text": "Phức hợp miễn dịch IgG lắng đọng ở thành mạch nhỏ gây hoạt hóa bổ thể và hoại tử mô."
       },
       {
         "key": "C",
@@ -816,19 +816,19 @@
     "options": [
       {
         "key": "A",
-        "text": "Cả ba con đường cổ điển, lectin và thay thế đều hội tụ tại bước hoạt hóa C3, tạo ra C3b đánh dấu vi sinh vật và C5b–C9 ly giải tế bào đích."
+        "text": "Cả ba đường cổ điển, lectin, thay thế đều hội tụ tại C3, tạo C3b opsonin hóa và C5b–C9 ly giải."
       },
       {
         "key": "B",
-        "text": "Trong đường cổ điển, IgE là kháng thể hoạt hóa bổ thể hiệu quả nhất."
+        "text": "Trong con đường cổ điển, kháng thể đơn phân IgE là tác nhân hoạt hóa bổ thể hiệu quả nhất."
       },
       {
         "key": "C",
-        "text": "C5a có tác dụng ức chế bạch cầu di chuyển tới ổ viêm."
+        "text": "Mảnh bổ thể C5a có tác dụng ức chế bạch cầu trung tính di chuyển tới ổ viêm cấp tính."
       },
       {
         "key": "D",
-        "text": "C3b chỉ tồn tại trong nhân của tế bào lympho T."
+        "text": "Mảnh C3b chỉ tồn tại cố định trong nhân tế bào lympho T và không bao giờ gắn lên vi khuẩn."
       }
     ],
     "correctKey": "A",
@@ -840,7 +840,7 @@
     }
   },
   {
-    "prompt": "Xét một người trưởng thành có tổng lượng globulin miễn dịch trong huyết thanh là $12\\text{ g/L}$. Theo tỷ lệ trung bình ghi trong đề cương ($\\approx 75\\%$), nồng độ kháng thể IgG trong huyết thanh ước tính khoảng:",
+    "prompt": "Xét một người trưởng thành có tổng lượng globulin miễn dịch trong huyết thanh là $12\\text{ g/L}$. Biết $\\text{IgG}$ chiếm tỷ lệ trung bình khoảng $75\\%$ tổng lượng globulin miễn dịch, nồng độ $\\text{IgG}$ trong huyết thanh ước tính khoảng:",
     "options": [
       {
         "key": "A",
@@ -860,7 +860,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "IgG là kháng thể nhiều nhất trong huyết thanh, chiếm khoảng $75\\%$ tổng lượng globulin miễn dịch: $12 \\times 75\\% = 9{,}0\\text{ g/L}$.",
+    "explanation": "Trong huyết thanh người trưởng thành, $\\text{IgG}$ là lớp kháng thể chiếm ưu thế tuyệt đối (khoảng $75\\%$ tổng số globulin miễn dịch, cao hơn nhiều so với $\\text{IgA}$ và $\\text{IgM}$). Với tổng lượng $12\\text{ g/L}$, nồng độ $\\text{IgG}$ ước tính bằng $12 \\times 75\\% = 9{,}0\\text{ g/L}$.",
     "optionExplanations": {
       "B": "$3{,}0\\text{ g/L}$ ứng với $25\\%$ còn lại (các lớp kháng thể khác như IgA, IgM, IgD, IgE gộp lại).",
       "C": "$6{,}0\\text{ g/L}$ ứng với $50\\%$, thấp hơn tỷ lệ khoảng $75\\%$ của IgG.",
@@ -872,7 +872,7 @@
     "options": [
       {
         "key": "A",
-        "text": "Đánh dấu vi sinh vật để thực bào – Thúc đẩy viêm và thu hút bạch cầu – Tạo lỗ trên màng làm ly giải tế bào đích."
+        "text": "Đánh dấu vi sinh vật – Thúc đẩy viêm, hút bạch cầu – Tạo lỗ ly giải tế bào đích."
       },
       {
         "key": "B",
@@ -888,10 +888,10 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Chức năng chính trong hệ bổ thể: C3b đánh dấu vi sinh vật giúp dễ thực bào; C3a và C5a thúc đẩy viêm (C5a còn thu hút bạch cầu); C5b–C9 tạo lỗ màng làm ly giải tế bào đích.",
+    "explanation": "Hệ bổ thể bảo vệ cơ thể qua ba nhóm chức năng chính: mảnh $\\text{C3b}$ bám phủ bề mặt vi sinh vật (opsonin hóa) giúp đại thực bào bắt giữ nhanh; $\\text{C3a}$ và đặc biệt $\\text{C5a}$ kích thích viêm và hóa hướng động bạch cầu; còn phức hợp $\\text{C5b--C9}$ đục lỗ màng làm ly giải tế bào đích.",
     "optionExplanations": {
       "B": "Phương án này đảo lộn chức năng của C3b và C5b–C9, đồng thời C5a thu hút chứ không ức chế bạch cầu.",
-      "C": "C3b đánh dấu vi sinh vật chứ không phải C5b–C9.",
+      "C": "Phương án này đảo ngược chức năng hai vị trí cuối: $\\text{C5a}$ thúc đẩy viêm/thu hút bạch cầu, còn $\\text{C5b--C9}$ tạo lỗ màng chứ không đánh dấu vi sinh vật (vai trò của $\\text{C3b}$).",
       "D": "C3b, C5a và C5b–C9 là sản phẩm sau hoạt hóa bổ thể chứ không phải yếu tố bất hoạt IgM."
     }
   },
@@ -916,7 +916,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Tiêm vắc xin giúp cơ thể tự tạo đáp ứng và tế bào nhớ (chủ động nhân tạo); nhận IgA qua sữa mẹ là thụ động tự nhiên; tiêm huyết thanh chứa kháng thể là thụ động nhân tạo.",
+    "explanation": "Tiêm vắc xin đưa kháng nguyên đã làm suy yếu/bất hoạt để cơ thể tự sinh đáp ứng và tế bào nhớ nên là miễn dịch chủ động nhân tạo; trẻ bú mẹ nhận $\\text{IgA}$ có sẵn qua sữa mẹ là thụ động tự nhiên; tiêm huyết thanh chứa kháng thể tinh chế là thụ động nhân tạo (tác dụng nhanh nhưng ngắn).",
     "optionExplanations": {
       "B": "Tiêm vắc xin là chủ động chứ không phải thụ động, còn tiêm huyết thanh là thụ động chứ không phải chủ động.",
       "C": "Tiêm vắc xin là can thiệp y tế (nhân tạo) chứ không phải chủ động tự nhiên.",
@@ -948,7 +948,7 @@
     "optionExplanations": {
       "B": "Hen dị ứng qua IgE là typ I, truyền nhầm ABO là typ II.",
       "C": "Truyền nhầm ABO là typ II (kháng thể gắn lên hồng cầu), không phải typ III.",
-      "D": "Phương án này đảo ngược typ I và typ IV."
+      "D": "Phương án này đảo ngược vị trí của típ I (qua trung gian $\\text{IgE}$) và típ IV (qua trung gian tế bào lympho T)."
     }
   },
   {
@@ -972,11 +972,11 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Các phát biểu (1), (2) và (4) đúng. Phát biểu (3) sai vì T CD4 hỗ trợ, điều phối đáp ứng, còn T CD8 mới là tế bào tiêu diệt tế bào nhiễm virus và một số tế bào u.",
+    "explanation": "Các phát biểu (1), (2) và (4) đúng với hệ thống miễn dịch thích nghi và cơ chế điều phối $\\text{T CD4}$. Phát biểu (3) sai vì $\\text{T CD4}$ giữ vai trò tế bào hỗ trợ tiết cytokine điều phối, còn $\\text{T CD8}$ (T độc) mới trực tiếp tiêu diệt tế bào nhiễm virus và một số tế bào u.",
     "optionExplanations": {
       "B": "Phát biểu (3) đảo ngược chức năng của T CD4 và T CD8.",
       "C": "Phát biểu (3) sai vì T CD4 hỗ trợ, điều phối đáp ứng còn T CD8 mới diệt tế bào đích.",
-      "D": "Phát biểu (3) sai và bỏ sót (2), (4)."
+      "D": "Phát biểu (3) sai vì đảo ngược vai trò giữa $\\text{T CD4}$ và $\\text{T CD8}$, đồng thời phương án này bỏ sót hai phát biểu đúng là (2) và (4)."
     }
   },
   {
@@ -1000,11 +1000,11 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Có $3$ phát biểu đúng là (1), (2) và (4). Phát biểu (3) sai vì đường lectin nhận diện đường trên bề mặt vi sinh vật, còn tự thủy phân C3 mức thấp là khởi đầu của đường thay thế.",
+    "explanation": "Có $3$ phát biểu đúng: (1) ba con đường cổ điển, lectin và thay thế hội tụ tại $\\text{C3}$; (2) $\\text{IgM}$ hoạt hóa đường cổ điển mạnh nhất; (4) $\\text{C3b}$ opsonin hóa vi sinh vật. Phát biểu (3) sai vì tự thủy phân $\\text{C3}$ tự phát mức thấp là khởi đầu của đường thay thế, không phải đường lectin.",
     "optionExplanations": {
       "B": "Phát biểu (3) nhầm cơ chế của đường thay thế sang đường lectin.",
-      "C": "Cả ba phát biểu (1), (2) và (4) đều đúng.",
-      "D": "Có nhiều hơn $1$ phát biểu đúng."
+      "C": "Không chỉ có $2$ mà cả $3$ phát biểu (1), (2) và (4) đều đúng về sự hội tụ tại $\\text{C3}$, vai trò $\\text{IgM}$ và $\\text{C3b}$; chỉ (3) sai.",
+      "D": "Có tới $3$ phát biểu đúng là (1), (2) và (4); chỉ phát biểu (3) sai vì tự thủy phân $\\text{C3}$ mức thấp thuộc con đường thay thế."
     }
   },
   {
@@ -1028,11 +1028,11 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Các phát biểu (1), (2) và (3) đúng. Phát biểu (4) sai vì mất T CD4 làm giảm khả năng hỗ trợ cả lympho B lẫn T CD8, dẫn tới suy yếu cả miễn dịch dịch thể lẫn miễn dịch tế bào.",
+    "explanation": "Các phát biểu (1), (2) và (3) đúng về tính chất bẩm sinh/mắc phải và đích tấn công $\\text{T CD4}$ của HIV. Phát biểu (4) sai vì $\\text{T CD4}$ hỗ trợ cho cả tế bào B tạo kháng thể và $\\text{T CD8}$ diệt tế bào đích, nên mất $\\text{T CD4}$ làm suy sụp cả hai nhánh miễn dịch.",
     "optionExplanations": {
       "B": "Phát biểu (4) sai vì HIV làm suy yếu cả hai nhánh miễn dịch.",
       "C": "Phát biểu (4) sai vì HIV làm suy yếu cả miễn dịch dịch thể lẫn miễn dịch tế bào.",
-      "D": "Phát biểu (4) sai và bỏ sót (2), (3)."
+      "D": "Phát biểu (4) sai vì mất $\\text{T CD4}$ làm suy yếu cả miễn dịch dịch thể lẫn miễn dịch tế bào, đồng thời phương án này bỏ sót các ý đúng (2) và (3)."
     }
   },
   {
@@ -1040,7 +1040,7 @@
     "options": [
       {
         "key": "A",
-        "text": "Vì da, niêm mạc cùng chất nhầy, lông chuyển và các dịch tiết là hàng rào đầu tiên của miễn dịch tự nhiên ngăn tác nhân xâm nhập."
+        "text": "Da, niêm mạc cùng chất nhầy, lông chuyển và dịch tiết là hàng rào đầu tiên ngăn xâm nhập."
       },
       {
         "key": "B",
@@ -1068,19 +1068,19 @@
     "options": [
       {
         "key": "A",
-        "text": "Typ II là kháng thể (IgG/IgM) gắn vào kháng nguyên có sẵn trên bề mặt tế bào hoặc trong mô; typ III là kháng nguyên hòa tan kết hợp kháng thể tạo phức hợp lắng đọng ở mô."
+        "text": "Typ II là kháng thể gắn kháng nguyên sẵn trên tế bào/mô; typ III là phức hợp miễn dịch lắng đọng mô."
       },
       {
         "key": "B",
-        "text": "Typ II qua trung gian IgE trên dưỡng bào; typ III qua trung gian lympho T."
+        "text": "Typ II qua trung gian IgE trên dưỡng bào; typ III qua trung gian tế bào lympho T độc."
       },
       {
         "key": "C",
-        "text": "Typ II chỉ gây dị ứng phấn hoa; typ III chỉ gây viêm da tiếp xúc."
+        "text": "Typ II chỉ gây dị ứng phấn hoa theo mùa; typ III chỉ gây viêm da tiếp xúc dị ứng muộn."
       },
       {
         "key": "D",
-        "text": "Typ II không bao giờ hoạt hóa bổ thể; typ III chỉ xảy ra ở người thiếu IgG."
+        "text": "Typ II không bao giờ hoạt hóa bổ thể; typ III chỉ xảy ra ở người suy giảm bẩm sinh IgG."
       }
     ],
     "correctKey": "A",
@@ -1096,26 +1096,26 @@
     "options": [
       {
         "key": "A",
-        "text": "Vì tiêm vắc xin là miễn dịch chủ động nhân tạo, kích thích cơ thể tự tạo đáp ứng miễn dịch và tế bào nhớ; còn tiêm huyết thanh là thụ động nhân tạo chỉ dùng kháng thể có sẵn nên tác dụng nhanh nhưng ngắn."
+        "text": "Vắc xin kích thích cơ thể tự tạo đáp ứng và tế bào nhớ; huyết thanh chỉ đưa kháng thể có sẵn ngắn hạn."
       },
       {
         "key": "B",
-        "text": "Vì vắc xin cung cấp trực tiếp IgA tiết của sữa mẹ tồn tại vĩnh viễn."
+        "text": "Vắc xin truyền trực tiếp kháng thể IgA tiết từ sữa mẹ tồn tại suốt đời trong máu."
       },
       {
         "key": "C",
-        "text": "Vì huyết thanh chứa kháng thể làm bất hoạt hoàn toàn tủy xương."
+        "text": "Huyết thanh chứa kháng thể làm ức chế phản ứng tạo tế bào nhớ nếu không tiêm kèm dị nguyên."
       },
       {
         "key": "D",
-        "text": "Vì vắc xin ức chế lympho B và chỉ kích hoạt dưỡng bào."
+        "text": "Vắc xin ức chế hoàn toàn lympho B nhưng làm tăng sinh dưỡng bào tiết histamin bảo vệ."
       }
     ],
     "correctKey": "A",
     "explanation": "Miễn dịch chủ động nhân tạo (vắc xin) huấn luyện hệ miễn dịch tự tạo đáp ứng và tế bào nhớ nên bảo vệ bền vững, còn miễn dịch thụ động nhân tạo (huyết thanh kháng thể) có tác dụng ngay nhưng hết hiệu lực khi kháng thể bị thoái giáng.",
     "optionExplanations": {
       "B": "IgA tiết qua sữa mẹ là miễn dịch thụ động tự nhiên, không phải cơ chế của vắc xin.",
-      "C": "Huyết thanh kháng thể không làm bất hoạt tủy xương.",
+      "C": "Huyết thanh chỉ cung cấp kháng thể thụ động có thời gian bán hủy ngắn (vài tuần) nên bảo vệ ngắn hạn, không có khả năng kích thích tạo trí nhớ miễn dịch.",
       "D": "Vắc xin kích hoạt lympho B, T tạo tế bào nhớ chứ không kích hoạt dưỡng bào gây dị ứng."
     }
   },
@@ -1170,9 +1170,9 @@
     "correctKey": "A",
     "explanation": "Phát biểu này SAI vì sốc phản vệ qua IgE là phản ứng nhanh thuộc quá mẫn typ I, còn viêm da tiếp xúc dị ứng xuất hiện sau vài ngày ($48\\text{--}72$ giờ) qua trung gian lympho T thuộc quá mẫn typ IV. Các thông tin về tương bào, tuyến ức và C5b–C9 đều đúng.",
     "optionExplanations": {
-      "B": "Đây là kiến thức chính xác về nguồn gốc tương bào.",
-      "C": "Đây là kiến thức chính xác về nơi trưởng thành lympho T.",
-      "D": "Đây là chức năng chính xác của phức hợp tấn công màng C5b–C9."
+      "B": "Tương bào là giai đoạn biệt hóa cuối của tế bào lympho B sau khi nhận diện kháng nguyên và được $\\text{T CD4}$ hỗ trợ để tiết lượng lớn kháng thể.",
+      "C": "Tuyến ức (thymus) là cơ quan lympho trung ương nơi tiền thân lympho T từ tủy xương đến trưởng thành và trải qua chọn lọc dương/âm.",
+      "D": "Phức hợp tấn công màng $\\text{C5b--C9}$ cắm xuyên lớp lipid kép tạo lỗ thấm nước và ion làm ly giải tế bào đích hoặc vi khuẩn."
     }
   },
   {
@@ -1208,11 +1208,11 @@
     "options": [
       {
         "key": "A",
-        "text": "Giảm điều phối đáp ứng miễn dịch và hỗ trợ lympho B, T CD8, làm suy yếu cả miễn dịch dịch thể lẫn miễn dịch tế bào."
+        "text": "Giảm hỗ trợ lympho B và T CD8, làm suy yếu cả miễn dịch dịch thể lẫn miễn dịch tế bào."
       },
       {
         "key": "B",
-        "text": "Tủy xương đỏ chuyển hết sang sản xuất dưỡng bào và IgE."
+        "text": "Tủy xương đỏ giảm tạo hồng cầu nhưng tăng sinh quá mức dưỡng bào và kháng thể IgE."
       },
       {
         "key": "C",
@@ -1224,7 +1224,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Theo sơ đồ cơ chế HIV trong đề cương: HIV nhiễm và làm mất dần T CD4 $\\rightarrow$ giảm hỗ trợ lympho B, T CD8 $\\rightarrow$ suy yếu cả miễn dịch dịch thể lẫn miễn dịch tế bào $\\rightarrow$ tăng nguy cơ nhiễm trùng cơ hội.",
+    "explanation": "Theo cơ chế bệnh sinh nhiễm HIV: virus gắn thụ thể CD4 và đồng thụ thể để xâm nhập, làm mất dần lympho $\\text{T CD4}$ $\\rightarrow$ giảm tín hiệu hỗ trợ cho lympho B và $\\text{T CD8}$ $\\rightarrow$ suy yếu cả miễn dịch dịch thể lẫn miễn dịch tế bào $\\rightarrow$ tăng nguy cơ nhiễm trùng cơ hội.",
     "optionExplanations": {
       "B": "HIV không làm tủy xương chuyển hết sang tạo dưỡng bào.",
       "C": "HIV làm suy giảm miễn dịch chứ không gây quá mẫn typ III do tăng IgG lên $95\\%$.",
@@ -1264,7 +1264,7 @@
     "options": [
       {
         "key": "A",
-        "text": "Tế bào nhớ (như tế bào B nhớ) giúp tạo đáp ứng miễn dịch đặc hiệu nhanh và hiệu quả."
+        "text": "Tế bào nhớ giúp tạo đáp ứng miễn dịch đặc hiệu nhanh và mạnh hơn khi tái nhiễm."
       },
       {
         "key": "B",
@@ -1276,7 +1276,7 @@
       },
       {
         "key": "D",
-        "text": "Sự chuyển hóa glycogen thành triglycerid ở mô mỡ."
+        "text": "Sự hoạt hóa tức thì của phức hợp tấn công màng C5b–C9 mà không cần kháng thể."
       }
     ],
     "correctKey": "A",
@@ -1284,7 +1284,7 @@
     "optionExplanations": {
       "B": "Anti-A và anti-B là kháng thể tự nhiên hệ nhóm máu ABO, không phải sản phẩm trí nhớ của vắc xin.",
       "C": "Mẫu tiểu cầu nằm ở tủy xương tạo tiểu cầu cầm máu, không phải tế bào nhớ miễn dịch.",
-      "D": "Chuyển hóa năng lượng không tạo trí nhớ miễn dịch."
+      "D": "Trí nhớ miễn dịch đặc hiệu do các dòng lympho B nhớ và T nhớ đảm nhiệm, không phải do phức hợp bổ thể $\\text{C5b--C9}$ không đặc hiệu."
     }
   },
   {
@@ -1320,11 +1320,11 @@
     "options": [
       {
         "key": "A",
-        "text": "Quá mẫn typ II do kháng thể sẵn có (IgM/IgG) gắn lên kháng nguyên hồng cầu người cho và hoạt hóa bổ thể."
+        "text": "Quá mẫn typ II do kháng thể sẵn có (IgM/IgG) gắn hồng cầu người cho, hoạt hóa bổ thể."
       },
       {
         "key": "B",
-        "text": "Quá mẫn typ IV qua trung gian lympho T CD8."
+        "text": "Quá mẫn typ IV qua trung gian tế bào lympho T CD8 trực tiếp gây độc."
       },
       {
         "key": "C",
@@ -1336,7 +1336,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Truyền nhầm nhóm ABO là ví dụ kinh điển của quá mẫn typ II: kháng thể anti-A/anti-B có sẵn của người nhận gắn lên kháng nguyên trên hồng cầu người cho, hoạt hóa bổ thể và gây tan máu.",
+    "explanation": "Truyền nhầm nhóm máu ABO là ví dụ kinh điển của quá mẫn típ II (độc tế bào qua kháng thể): kháng thể tự nhiên anti-A hoặc anti-B (IgM/IgG) có sẵn trong huyết tương người nhận gắn lên kháng nguyên bề mặt hồng cầu người cho, hoạt hóa mạnh dòng thác bổ thể tới $\\text{C5b--C9}$ gây tan máu nội mạch cấp.",
     "optionExplanations": {
       "B": "Quá mẫn typ IV là phản ứng muộn qua lympho T (như viêm da tiếp xúc sau vài ngày).",
       "C": "Tan máu cấp do bất đồng nhóm máu là đáp ứng miễn dịch gây tổn thương (quá mẫn), không phải suy giảm miễn dịch.",
@@ -1344,7 +1344,7 @@
     }
   },
   {
-    "prompt": "Theo đề cương miễn dịch, tỷ lệ của IgG trong tổng lượng globulin miễn dịch huyết thanh, tổng số con đường hoạt hóa bổ thể và tổng số typ quá mẫn lần lượt là:",
+    "prompt": "Trong hệ thống miễn dịch người trưởng thành, tỷ lệ của $\\text{IgG}$ trong tổng lượng globulin miễn dịch huyết thanh, số con đường hoạt hóa bổ thể và số typ quá mẫn theo Gell–Coombs lần lượt là:",
     "options": [
       {
         "key": "A",
@@ -1404,7 +1404,7 @@
     "options": [
       {
         "key": "A",
-        "text": "Vì lần đầu cơ thể mới trình diện dị nguyên, tạo IgE và gắn IgE lên thụ thể $\\text{Fc}\\varepsilon\\text{RI}$ của dưỡng bào, bạch cầu ái kiềm; chưa có bước dị nguyên bắt chéo IgE gây phóng hạt."
+        "text": "Lần đầu mới tạo IgE gắn lên thụ thể $\\text{Fc}\\varepsilon\\text{RI}$ dưỡng bào; chưa có dị nguyên bắt chéo gây phóng hạt."
       },
       {
         "key": "B",
@@ -1600,7 +1600,7 @@
     "options": [
       {
         "key": "A",
-        "text": "Pha sớm xảy ra sau vài phút do histamin, leukotrien, prostaglandin; pha muộn xảy ra sau vài giờ do cytokine thu hút eosinophil và tế bào viêm khác, kéo dài có thể gây tổn thương mô."
+        "text": "Pha sớm sau vài phút (histamin, leukotrien); pha muộn sau vài giờ (cytokine thu hút eosinophil gây tổn thương)."
       },
       {
         "key": "B",
@@ -1628,7 +1628,7 @@
     "options": [
       {
         "key": "A",
-        "text": "Pha muộn của quá mẫn typ I: các cytokine thu hút eosinophil và các tế bào viêm khác đến phế quản gây viêm kéo dài và có thể làm tổn thương mô."
+        "text": "Pha muộn: cytokine thu hút eosinophil và tế bào viêm tới mô, dễ gây tổn thương kéo dài."
       },
       {
         "key": "B",
@@ -1656,7 +1656,7 @@
     "options": [
       {
         "key": "A",
-        "text": "Bạch cầu ái kiềm (cùng dưỡng bào) mang thụ thể $\\text{Fc}\\varepsilon\\text{RI}$ gắn IgE từ pha mẫn cảm và phóng hạt ở pha sớm; eosinophil được cytokine thu hút tới ở pha muộn duy trì viêm và có thể gây tổn thương mô."
+        "text": "Bạch cầu ái kiềm mang thụ thể $\\text{Fc}\\varepsilon\\text{RI}$ gắn IgE và phóng hạt giải phóng histamin, leukotrien."
       },
       {
         "key": "B",
@@ -1712,11 +1712,11 @@
     "options": [
       {
         "key": "A",
-        "text": "Vì adrenalin tác động nhanh đồng thời lên nhiều cơ chế nguy hiểm: co mạch (giảm tụt huyết áp và phù đường thở), giãn phế quản (giảm co thắt, khó thở) và hỗ trợ tim (tăng lực và nhịp co bóp)."
+        "text": "Adrenalin tác động nhanh đồng thời: co mạch nâng huyết áp, giãn phế quản và tăng co bóp tim."
       },
       {
         "key": "B",
-        "text": "Vì adrenalin phá hủy toàn bộ tế bào lympho B để ngừng sản xuất IgE trong vòng $1$ phút."
+        "text": "Vì adrenalin ức chế hoàn toàn tế bào lympho B ngừng tiết IgE chỉ trong vài giây."
       },
       {
         "key": "C",
@@ -1724,15 +1724,15 @@
       },
       {
         "key": "D",
-        "text": "Vì kháng histamin gây đông máu tức thì còn adrenalin làm tiêu sợi fibrin."
+        "text": "Vì kháng histamin gây co mạch vành nặng còn adrenalin làm tăng thấm thành mạch."
       }
     ],
     "correctKey": "A",
     "explanation": "Phản vệ đe dọa tính mạng nhanh qua tụt huyết áp, phù đường thở, co thắt phế quản và suy tuần hoàn; adrenalin đảo ngược nhanh cả ba nguy cơ nhờ tác dụng co mạch, giãn phế quản và hỗ trợ tim, điều mà kháng histamin đơn thuần không làm kịp.",
     "optionExplanations": {
-      "B": "Adrenalin không phá hủy tế bào B và không tác động bằng cách ngừng tổng hợp IgE cấp thời.",
+      "B": "Adrenalin không ức chế tế bào B sản xuất IgE mà đối kháng trực tiếp lên thụ thể mạch máu, phế quản và tim để cứu sống bệnh nhân.",
       "C": "Adrenalin gây co mạch (giảm tụt huyết áp và phù đường thở) chứ không gây giãn mạch.",
-      "D": "Adrenalin không phải thuốc tiêu sợi fibrin và cơ chế ưu tiên nằm ở tác dụng tim mạch – hô hấp."
+      "D": "Kháng histamin không gây co mạch vành và adrenalin làm giảm tính thấm thành mạch qua co mạch $\\alpha_1$ chứ không làm tăng thấm."
     }
   },
   {
@@ -1756,7 +1756,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Theo đúng thứ tự: (1) co mạch giúp giảm tụt huyết áp và giảm phù đường thở; (2) giãn phế quản giúp giảm co thắt, giảm khó thở; (3) hỗ trợ tim giúp tăng lực co bóp và tăng nhịp tim.",
+    "explanation": "Adrenalin giải quyết đồng thời ba trụ cột sinh lý bệnh của sốc phản vệ nhờ tác động lên các thụ thể adrenergic: (1) kích thích thụ thể $\\alpha_1$ gây co tiểu động mạch ngoại vi giúp nâng huyết áp và giảm phù nề thanh quản, đường thở; (2) kích thích $\\beta_2$ làm tăng cAMP gây giãn cơ trơn phế quản (giảm khó thở) và ổn định màng dưỡng bào; (3) kích thích $\\beta_1$ tăng lực co bóp và tần số tim nhằm phục hồi cung lượng tim.",
     "optionExplanations": {
       "B": "Adrenalin nâng huyết áp, giảm co thắt phế quản và tăng lực/nhịp co bóp tim, trái ngược với mô tả này.",
       "C": "Phương án này đảo thứ tự tác dụng và gán sai cơ chế bất hoạt $\\text{Fc}\\varepsilon\\text{RI}$ cho hỗ trợ tim.",
@@ -1796,7 +1796,7 @@
     "options": [
       {
         "key": "A",
-        "text": "Vì tiêm tĩnh mạch có nguy cơ gây rối loạn nhịp tim, trong khi tiêm bắp mặt ngoài giữa đùi vừa hấp thu nhanh vừa an toàn hơn."
+        "text": "Tiêm tĩnh mạch dễ gây loạn nhịp tim nguy hiểm; tiêm bắp đùi hấp thu nhanh và an toàn hơn."
       },
       {
         "key": "B",
@@ -1804,7 +1804,7 @@
       },
       {
         "key": "C",
-        "text": "Vì tiêm tĩnh mạch làm adrenalin chuyển hóa thành histamin gây sốc nặng hơn."
+        "text": "Vì tiêm tĩnh mạch làm adrenalin bị hồng cầu phá hủy hoàn toàn trước khi đến tim."
       },
       {
         "key": "D",
@@ -1815,7 +1815,7 @@
     "explanation": "Tiêm bắp vào mặt ngoài giữa đùi hấp thu nhanh và an toàn; ngược lại tiêm tĩnh mạch làm nồng độ thuốc tăng đột ngột, dễ gây rối loạn nhịp tim nên chỉ dành cho nhân viên y tế khi có theo dõi.",
     "optionExplanations": {
       "B": "Tiêm tĩnh mạch đưa thuốc trực tiếp vào tuần hoàn chứ không phải không vào được.",
-      "C": "Adrenalin không chuyển hóa thành histamin.",
+      "C": "Adrenalin tiêm tĩnh mạch không bị hồng cầu phá hủy mà đạt đỉnh nồng độ quá cao đột ngột gây cơn tăng huyết áp và loạn nhịp thất nguy hiểm.",
       "D": "Rối loạn nhịp tim là nguy cơ dược lý của adrenalin đường tĩnh mạch, không phải tan máu typ II."
     }
   },
@@ -1824,7 +1824,7 @@
     "options": [
       {
         "key": "A",
-        "text": "Vẫn phải gọi cấp cứu ngay và đưa đến cơ sở y tế theo dõi vì adrenalin không thay thế việc đến cơ sở y tế (và phản ứng pha muộn có thể tiếp diễn)."
+        "text": "Phải gọi cấp cứu và theo dõi tại cơ sở y tế vì adrenalin ngắn hạn và nguy cơ phản vệ hai pha."
       },
       {
         "key": "B",
@@ -1871,8 +1871,8 @@
     "explanation": "Có $3$ phát biểu đúng là (1), (2) và (4). Phát biểu (3) sai vì đã đảo ngược pha sớm (vài phút, histamin/leukotrien/prostaglandin) và pha muộn (vài giờ, cytokine thu hút eosinophil và tế bào viêm).",
     "optionExplanations": {
       "B": "Phát biểu (3) đảo ngược thời gian và cơ chế của pha sớm với pha muộn.",
-      "C": "Cả ba phát biểu (1), (2) và (4) đều đúng.",
-      "D": "Có nhiều hơn $1$ phát biểu đúng."
+      "C": "Không chỉ có $2$ mà cả $3$ phát biểu (1), (2) và (4) đều đúng về IL-4/IL-13, $\\text{Fc}\\varepsilon\\text{RI}$ và bắt chéo IgE; chỉ (3) sai.",
+      "D": "Có tới $3$ phát biểu đúng là (1), (2) và (4); chỉ phát biểu (3) sai vì đảo ngược thời điểm và tế bào trung tâm của pha sớm với pha muộn."
     }
   },
   {
@@ -1899,8 +1899,8 @@
     "explanation": "Các phát biểu (1), (2) và (3) đúng. Phát biểu (4) sai vì adrenalin không thay thế việc đến cơ sở y tế; luôn phải gọi cấp cứu ngay và đưa người bệnh tới cơ sở y tế theo dõi.",
     "optionExplanations": {
       "B": "Phát biểu (4) sai vì bắt buộc phải gọi cấp cứu và đến cơ sở y tế.",
-      "C": "Phát biểu (4) sai và bỏ sót (2), (3).",
-      "D": "Phát biểu (4) sai và bỏ sót (1), (3)."
+      "C": "Phát biểu (4) sai vì truyền nhầm ABO vẫn gây phản ứng tán huyết cấp ngay lần đầu do có sẵn anti-A/anti-B tự nhiên, đồng thời bỏ sót (2), (3).",
+      "D": "Phát biểu (4) sai vì kháng thể anti-A/anti-B sẵn có gây tan máu ngay khi truyền nhầm ABO, đồng thời phương án này bỏ sót các ý đúng (1), (3)."
     }
   },
   {
@@ -1926,9 +1926,9 @@
     "correctKey": "A",
     "explanation": "Phát biểu này SAI vì trong quá mẫn typ I, thụ thể $\\text{Fc}\\varepsilon\\text{RI}$ gắn với IgE (không phải IgM) trên dưỡng bào và bạch cầu ái kiềm (không phải eosinophil) để phóng hạt pha sớm. Eosinophil chỉ được cytokine thu hút tới ở pha muộn sau vài giờ.",
     "optionExplanations": {
-      "B": "Đây là mô tả đúng toàn diện về các chất trung gian và tác dụng pha sớm của typ I.",
-      "C": "Đây là mô tả đúng về cơ chế và ví dụ của quá mẫn typ II.",
-      "D": "Đây là mô tả đúng về thời gian khởi phát $48\\text{--}72$ giờ và cơ chế qua lympho T của typ IV."
+      "B": "Ở quá mẫn típ I, chất trung gian pha sớm (histamin, leukotrien, prostaglandin) gây giãn mạch, phù nề, ngứa và co thắt phế quản cấp.",
+      "C": "Ở quá mẫn típ II, IgG hoặc IgM gắn trực tiếp lên kháng nguyên trên bề mặt tế bào hoặc mô đích để hoạt hóa bổ thể hay gây độc tế bào.",
+      "D": "Ở quá mẫn típ IV, đáp ứng qua tế bào lympho T cần thời gian huy động và hoạt hóa nên biểu hiện muộn sau $48\\text{--}72$ giờ tiếp xúc lại."
     }
   },
   {

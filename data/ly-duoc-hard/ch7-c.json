@@ -20,7 +20,7 @@
       }
     ],
     "correctKey": "A",
-    "explanation": "Áp dụng trung bình điều hòa: $\\frac{1}{T_{eff}} = \\frac{1}{8} + \\frac{1}{24} = \\frac{3 + 1}{24} = \\frac{4}{24} = \\frac{1}{6} \\Rightarrow T_{eff} = 6$ ngày (ngắn hơn cả $T_{vl}$ lẫn $T_{sh}$).",
+    "explanation": "Cộng hằng số tốc độ phân rã và thải trừ (cộng nghịch đảo chu kỳ): $\\frac{1}{T_{eff}} = \\frac{1}{8} + \\frac{1}{24} = \\frac{3 + 1}{24} = \\frac{4}{24} = \\frac{1}{6} \\Rightarrow T_{eff} = 6$ ngày (ngắn hơn cả $T_{vl}$ lẫn $T_{sh}$).",
     "optionExplanations": {
       "B": "$16$ ngày là trung bình cộng hai chu kỳ, sai bản chất vì phải cộng hằng số tốc độ phân rã và thải trừ.",
       "C": "$32$ ngày là phép cộng trực tiếp, mâu thuẫn vì hai cơ chế cùng làm giảm nhanh hoạt độ.",
@@ -128,7 +128,7 @@
       },
       {
         "key": "D",
-        "text": "$1\\,480\\text{ MBq}$ (gấp $4$ lần)."
+        "text": "$740\\text{ MBq}$ ($20\\text{ mCi}$, gấp đôi liều dùng)."
       }
     ],
     "correctKey": "A",

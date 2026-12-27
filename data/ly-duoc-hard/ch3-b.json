@@ -72,7 +72,7 @@
       },
       {
         "key": "D",
-        "text": "$\\Delta G = +25\\text{ kJ/mol}$, không tự phát."
+        "text": "$\\Delta G = -14\\,990\\text{ kJ/mol}$, tự phát."
       }
     ],
     "correctKey": "A",
@@ -80,7 +80,7 @@
     "optionExplanations": {
       "B": "Dấu $+5$ xuất hiện khi trừ ngược thứ tự $T\\Delta S - \\Delta H$.",
       "C": "−14,9 kJ/mol là do quên đổi $50\\text{ J}$ thành $0{,}050\\text{ kJ}$ khi tính.",
-      "D": "+25 kJ/mol là do cộng $\\Delta H$ với $T\\Delta S$ thay vì trừ."
+      "D": "$-14\\,990\\text{ kJ/mol}$ là do quên đổi $50\\text{ J/(mol·K)}$ thành $0{,}050\\text{ kJ/(mol·K)}$ nên lấy nhầm $10 - 300 \\times 50$."
     }
   },
   {
@@ -134,8 +134,8 @@
     "correctKey": "A",
     "explanation": "Áp dụng công thức nhiệt lượng thu vào $Q = mc\\Delta T = 100 \\times 4{,}18 \\times (30 - 20) = 4\\,180\\text{ J}$, tương đương khoảng $4{,}18\\text{ kJ}$ (nhiệt lượng tỉ lệ thuận với khối lượng và độ tăng nhiệt độ).",
     "optionExplanations": {
-      "B": "418 J là do chia nhầm $\\Delta T$ cho 10.",
-      "C": "41 800 J là do nhân dư một thừa số 10.",
+      "B": "$418\\text{ J}$ là do tính nhầm độ tăng nhiệt độ $\\Delta T$ bằng $1\\text{ K}$ thay vì $30 - 20 = 10\\text{ K}$.",
+      "C": "$41\\,800\\text{ J}$ bị nhân dư một thừa số $10$ khi đổi khối lượng $100\\text{ g}$ hoặc tính $\\Delta T = 10\\text{ K}$.",
       "D": "12 540 J ứng với độ tăng nhiệt độ $30\\text{ K}$ chứ không phải $10\\text{ K}$."
     }
   }

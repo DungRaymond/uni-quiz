@@ -1,0 +1,242 @@
+[
+  {
+    "prompt": "Đo độ hấp thụ quang của dung dịch vitamin B12 ở bước sóng $361\\text{ nm}$ cho giá trị $A = 1{,}00$. Độ truyền qua $T = 10^{-A}$ của dung dịch bằng bao nhiêu phần trăm?",
+    "options": [
+      { "key": "A", "text": "$10\\%$." },
+      { "key": "B", "text": "$90\\%$." },
+      { "key": "C", "text": "$1\\%$." },
+      { "key": "D", "text": "$0\\%$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo định nghĩa độ hấp thụ quang $A = -\\log_{10}(T)$, với $A = 1{,}00$ ta có $T = 10^{-1} = 0{,}10 = 10\\%$, tức $10\\%$ cường độ ánh sáng tới truyền qua được cuvet mẫu.",
+    "optionExplanations": {
+      "B": "$90\\%$ là phần ánh sáng bị hấp thụ ($1 - T = 90\\%$), không phải độ truyền qua $T$.",
+      "C": "$1\\%$ tương ứng độ hấp thụ quang $A = 2{,}00$ ($10^{-2}$), không phải $A = 1{,}00$.",
+      "D": "Chỉ khi $A \\to \\infty$ thì độ truyền qua mới tiến về $0\\%$."
+    }
+  },
+  {
+    "prompt": "Một dung dịch hỗn hợp chứa hai hoạt chất độc lập X và Y không phản ứng với nhau. Tại bước sóng $\\lambda$, độ hấp thụ riêng của X là $0{,}35$ và của Y là $0{,}45$ trong cùng cuvet. Theo tính cộng tính của định luật Beer–Lambert, độ hấp thụ tổng $A_{\\text{tổng}}$ bằng:",
+    "options": [
+      { "key": "A", "text": "$0{,}80$ (tổng đại số $A_X + A_Y$)." },
+      { "key": "B", "text": "$0{,}1575$ (tích $A_X \\cdot A_Y$)." },
+      { "key": "C", "text": "$0{,}40$ (trung bình cộng)." },
+      { "key": "D", "text": "$0{,}10$ (hiệu số $A_Y - A_X$)." }
+    ],
+    "correctKey": "A",
+    "explanation": "Độ hấp thụ quang $A$ có tính chất cộng tính tuyến tính đối với các cấu tử hấp thụ độc lập ở cùng bước sóng: $A_{\\text{tổng}} = A_X + A_Y = 0{,}35 + 0{,}45 = 0{,}80$ (trong khi độ truyền qua $T$ nhân với nhau $T_X \\cdot T_Y$).",
+    "optionExplanations": {
+      "B": "Tích $T_X \\cdot T_Y$ áp dụng cho độ truyền qua $T$, còn độ hấp thụ $A = -\\log T$ phải cộng đại số với nhau.",
+      "C": "Hai chất cùng nằm trong một cuvet đều tham gia hấp thụ photon nên độ hấp thụ cộng gộp chứ không lấy trung bình.",
+      "D": "Các cấu tử hấp thụ cộng thêm sự suy giảm ánh sáng chứ không triệt tiêu nhau bằng phép trừ."
+    }
+  },
+  {
+    "prompt": "Một hỗn hợp **racemic** gồm $50\\%$ đồng phân tả triền ($-$) và $50\\%$ đồng phân hữu triền ($+$) của cùng một dược chất quang hoạt đặt trong ống phân cực kế. Góc quay cực đo được $\\alpha$ của dung dịch này sẽ bằng:",
+    "options": [
+      { "key": "A", "text": "$0^\\circ$ (mất tính quang hoạt do bù trừ ngoại phân tử)." },
+      { "key": "B", "text": "Gấp đôi góc quay cực của đồng phân hữu triền ($+$)." },
+      { "key": "C", "text": "Bằng $+90^\\circ$ cố định đối với mọi chất." },
+      { "key": "D", "text": "Ánh sáng bị tắt hoàn toàn không đi qua được ống mẫu." }
+    ],
+    "correctKey": "A",
+    "explanation": "Hai đồng phân đối quang có độ lớn góc quay cực riêng bằng nhau nhưng ngược dấu ($+[\\alpha]$ và $-[\\alpha]$). Khi pha tỉ lệ mol $1:1$ (hỗn hợp racemic), tác dụng quay mặt phẳng phân cực triệt tiêu lẫn nhau hoàn toàn nên $\\alpha = 0^\\circ$.",
+    "optionExplanations": {
+      "B": "Hai đồng phân quay ngược chiều nhau nên triệt tiêu chứ không cộng gấp đôi.",
+      "C": "Không có giá trị $+90^\\circ$ cố định; hỗn hợp racemic luôn cho góc quay tổng bằng $0^\\circ$.",
+      "D": "Hỗn hợp racemic vẫn trong suốt cho ánh sáng phân cực phẳng đi qua bình thường mà không bị xoay hướng."
+    }
+  },
+  {
+    "prompt": "Theo công thức giới hạn phân giải Abbe của kính hiển vi $d = \\frac{0{,}61\\lambda}{n \\sin\\alpha}$, khi chuyển từ soi khô bằng không khí ($n = 1{,}0$) sang nhỏ dầu soi kính ($n = 1{,}5$) với cùng vật kính ($\\sin\\alpha$ và $\\lambda$ giữ nguyên), khoảng cách nhỏ nhất $d$ phân biệt được hai điểm:",
+    "options": [
+      { "key": "A", "text": "Giảm đi $1{,}5$ lần (kính nhìn nét hơn, phân biệt được chi tiết nhỏ hơn)." },
+      { "key": "B", "text": "Tăng lên $1{,}5$ lần (ảnh bị mờ đi)." },
+      { "key": "C", "text": "Không đổi vì bước sóng nguồn sáng giữ nguyên." },
+      { "key": "D", "text": "Giảm về đúng $0\\text{ nm}$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Chiết suất $n$ của môi trường giữa tiêu bản và vật kính nằm ở mẫu số của $d = \\frac{0{,}61\\lambda}{n\\sin\\alpha}$. Dùng dầu soi có $n = 1{,}5$ làm tăng khẩu độ số $\\text{NA} = n\\sin\\alpha$ lên $1{,}5$ lần, giảm giới hạn phân giải $d$ xuống $1{,}5$ lần.",
+    "optionExplanations": {
+      "B": "Giảm giá trị $d$ đồng nghĩa phân biệt được hai điểm ở gần nhau hơn (độ nét cao hơn), không phải làm mờ.",
+      "C": "Dù bước sóng chân không không đổi, chiết suất $n$ tăng làm bước sóng trong môi trường dầu ngắn lại, tăng độ phân giải.",
+      "D": "Giới hạn nhiễu xạ ánh sáng vẫn tồn tại với giá trị hữu hạn khác không."
+    }
+  },
+  {
+    "prompt": "Một người bị cận thị có điểm cực viễn cách mắt $50\\text{ cm}$ ($0{,}50\\text{ m}$). Để nhìn rõ vật ở vô cực mà không cần điều tiết, người này cần đeo kính sát mắt có độ tụ bao nhiêu điốp?",
+    "options": [
+      { "key": "A", "text": "$-2{,}0\\text{ dp}$ (thấu kính phân kỳ)." },
+      { "key": "B", "text": "$+2{,}0\\text{ dp}$ (thấu kính hội tụ)." },
+      { "key": "C", "text": "$-0{,}5\\text{ dp}$." },
+      { "key": "D", "text": "$+50\\text{ dp}$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Kính đeo sát mắt phải tạo ảnh ảo của vật ở vô cực nằm đúng tại điểm cực viễn ($f = -OC_v = -0{,}50\\text{ m}$). Do đó độ tụ cần thiết là $D = \\frac{1}{f} = \\frac{1}{-0{,}50} = -2{,}0\\text{ dp}$.",
+    "optionExplanations": {
+      "B": "$+2{,}0\\text{ dp}$ là thấu kính hội tụ dùng cho mắt viễn thị hoặc lão thị, làm mắt cận thị càng nhìn mờ vật ở xa.",
+      "C": "$-0{,}5\\text{ dp}$ là nhầm lấy trực tiếp khoảng cách $0{,}50\\text{ m}$ làm độ tụ thay vì lấy nghịch đảo $1 / (-0{,}50)$.",
+      "D": "$+50\\text{ dp}$ là lấy trực tiếp số $\\text{cm}$ không đổi sang mét và đặt sai dấu hội tụ."
+    }
+  },
+  {
+    "prompt": "Trong hiện tượng **huỳnh quang (fluorescence)** dùng trong xét nghiệm miễn dịch huỳnh quang, vì sao bước sóng ánh sáng phát xạ luôn **dài hơn** bước sóng ánh sáng kích thích (dịch chuyển Stokes)?",
+    "options": [
+      { "key": "A", "text": "Do một phần năng lượng kích thích bị mất dưới dạng dao động nhiệt (hồi phục không bức xạ) trước khi electron phát photon trở về mức cơ bản." },
+      { "key": "B", "text": "Vì phân tử huỳnh quang tự sinh thêm năng lượng hạt nhân cộng vào photon." },
+      { "key": "C", "text": "Vì photon phát xạ chuyển động với vận tốc nhanh hơn ánh sáng." },
+      { "key": "D", "text": "Vì bước sóng dài hơn mang năng lượng lớn hơn bước sóng ngắn." }
+    ],
+    "correctKey": "A",
+    "explanation": "Sau khi hấp thụ photon kích thích năng lượng $E_{\\text{kt}}$, phân tử mất bớt một phần năng lượng qua va chạm dao động nhiệt về mức rung thấp nhất của trạng thái kích thích, rồi mới phát ra photon có năng lượng nhỏ hơn $E_{\\text{px}} < E_{\\text{kt}}$, tức $\\lambda_{\\text{px}} > \\lambda_{\\text{kt}}$.",
+    "optionExplanations": {
+      "B": "Nếu có thêm năng lượng thì photon phát ra phải có bước sóng ngắn hơn (năng lượng cao hơn), trái với dịch chuyển Stokes.",
+      "C": "Tốc độ ánh sáng trong cùng môi trường đồng nhất không tăng vượt giới hạn vật lý.",
+      "D": "Theo hệ thức Planck $E = hc/\\lambda$, bước sóng càng dài thì năng lượng photon càng nhỏ chứ không lớn hơn."
+    }
+  },
+  {
+    "prompt": "Để tạo ra chùm tia **Laser** dựa trên hiện tượng phát xạ cảm ứng (stimulated emission), điều kiện bắt buộc nào phải được thiết lập trong môi trường hoạt chất?",
+    "options": [
+      { "key": "A", "text": "Trạng thái nghịch đảo mật độ (số nguyên tử ở mức năng lượng kích thích cao nhiều hơn ở mức thấp)." },
+      { "key": "B", "text": "Làm lạnh môi trường hoạt chất xuống $0\\text{ K}$ để mọi electron đứng yên ở mức cơ bản." },
+      { "key": "C", "text": "Loại bỏ hoàn toàn hai gương phản xạ ở hai đầu buồng cộng hưởng." },
+      { "key": "D", "text": "Dùng nguồn sáng trắng liên tục thay cho nguồn bơm năng lượng." }
+    ],
+    "correctKey": "A",
+    "explanation": "Ở cân bằng nhiệt bình thường, số nguyên tử ở mức thấp luôn nhiều hơn mức cao nên hấp thụ thắng phát xạ. Cần cung cấp năng lượng (bơm quang/điện) tạo nghịch đảo mật độ để phát xạ cảm ứng vượt trội, khuếch đại chùm tia đồng pha đơn sắc trong buồng cộng hưởng.",
+    "optionExplanations": {
+      "B": "Ở $0\\text{ K}$ toàn bộ nguyên tử nằm ở trạng thái cơ bản, không có electron kích thích để phát xạ cảm ứng.",
+      "C": "Buồng cộng hưởng gồm hai gương song song cực kỳ cần thiết để phản hồi nhiều lượt khuếch đại photon.",
+      "D": "Môi trường hoạt chất laser cần bơm năng lượng đạt ngưỡng nghịch đảo mật độ, không tự phát laser từ nguồn trắng yếu."
+    }
+  },
+  {
+    "prompt": "Trong **liệu pháp quang động học (PDT)** điều trị ung thư da, cơ chế tiêu diệt tế bào khối u dựa trên sự phối hợp nào?",
+    "options": [
+      { "key": "A", "text": "Chất nhạy sáng tích tụ tại u hấp thụ ánh sáng laser bước sóng phù hợp và truyền năng lượng cho oxy tạo oxy đơn bội độc tế bào." },
+      { "key": "B", "text": "Tia laser đốt cháy trực tiếp toàn bộ cơ thể lên $100\\,^\\circ\\text{C}$." },
+      { "key": "C", "text": "Chất nhạy sáng tự phát ra tia gamma tiêu diệt tế bào mà không cần ánh sáng." },
+      { "key": "D", "text": "Ánh sáng nhìn thấy biến đổi oxy thành chì kim loại lắng đọng trong tế bào." }
+    ],
+    "correctKey": "A",
+    "explanation": "PDT dùng thuốc nhạy sáng (photosensitizer) tập trung chọn lọc ở mô u; khi chiếu ánh sáng laser bước sóng đặc hiệu (thường vùng đỏ xuyên sâu), chất này chuyển năng lượng cho oxy mô sinh ra oxy đơn bội ($^1\\text{O}_2$) và gốc tự do phá hủy màng tế bào u.",
+    "optionExplanations": {
+      "B": "PDT sử dụng công suất ánh sáng không gây bỏng nhiệt toàn thân mà hoạt hóa phản ứng quang hóa chọn lọc.",
+      "C": "Chất nhạy sáng chỉ hoạt hóa khi có ánh sáng chiếu đúng bước sóng hấp thụ, không tự phóng xạ tia gamma.",
+      "D": "Phản ứng quang hóa chỉ tạo các dạng oxy phản ứng mạnh (ROS), không biến đổi nguyên tố thành kim loại nặng."
+    }
+  },
+  {
+    "prompt": "Ống nội soi y khoa truyền ánh sáng và hình ảnh dọc theo bó **sợi quang học** uốn cong mà gần như không thất thoát ánh sáng ra ngoài nhờ hiện tượng vật lý nào?",
+    "options": [
+      { "key": "A", "text": "Phản xạ toàn phần tại ranh giới giữa lõi thủy tinh chiết suất cao ($n_1$) và lớp vỏ bọc chiết suất thấp hơn ($n_2 < n_1$)." },
+      { "key": "B", "text": "Khúc xạ thẳng xuyên qua lớp vỏ ngoài ra môi trường không khí." },
+      { "key": "C", "text": "Hiện tượng tán sắc ánh sáng thành cầu vồng bảy màu." },
+      { "key": "D", "text": "Hiệu ứng Doppler làm ánh sáng bẻ cong theo lực hấp dẫn." }
+    ],
+    "correctKey": "A",
+    "explanation": "Khi ánh sáng truyền từ lõi có chiết suất lớn $n_1$ tới mặt phân cách với vỏ bọc có chiết suất nhỏ hơn $n_2$ dưới góc tới lớn hơn góc giới hạn ($\\sin i_{\\text{gh}} = n_2/n_1$), toàn bộ chùm tia phản xạ ngược vào lõi (phản xạ toàn phần), dẫn sáng dọc theo dây uốn cong.",
+    "optionExplanations": {
+      "B": "Nếu ánh sáng khúc xạ ra ngoài lớp vỏ thì tín hiệu sẽ bị thất thoát mất hoàn toàn dọc đường truyền.",
+      "C": "Tán sắc là sự tách các bước sóng khi khúc xạ, không phải cơ chế giữ tia sáng bên trong sợi quang.",
+      "D": "Hiệu ứng Doppler là sự dịch tần số theo chuyển động nguồn/máy thu, không dẫn hướng chùm sáng trong sợi thủy tinh."
+    }
+  },
+  {
+    "prompt": "Khi kiểm nghiệm dung dịch bằng máy quang phổ UV-Vis, vì sao ở bước sóng tử ngoại sâu ($\\lambda < 320\\text{ nm}$) phải dùng cuvet **thạch anh** thay cho cuvet thủy tinh thường hoặc nhựa?",
+    "options": [
+      { "key": "A", "text": "Vì thủy tinh thường và nhựa hấp thụ mạnh tia tử ngoại, làm sai lệch hoàn toàn phép đo nền và mẫu." },
+      { "key": "B", "text": "Vì cuvet thạch anh có màu đen chặn mọi ánh sáng đi qua." },
+      { "key": "C", "text": "Vì thạch anh làm tăng nồng độ dung dịch thuốc lên gấp đôi." },
+      { "key": "D", "text": "Vì thủy tinh thường bị tan chảy ngay khi gặp tia tử ngoại." }
+    ],
+    "correctKey": "A",
+    "explanation": "Thủy tinh thông thường và nhựa hấp thụ rất mạnh bức xạ bước sóng dưới $320\\text{--}340\\text{ nm}$, khiến ánh sáng tử ngoại không xuyên qua được dung dịch. Thạch anh tinh khiết trong suốt từ khoảng $190\\text{ nm}$ nên bắt buộc dùng cho vùng UV.",
+    "optionExplanations": {
+      "B": "Cuvet thạch anh hoàn toàn trong suốt đối với cả ánh sáng tử ngoại và ánh sáng khả kiến.",
+      "C": "Vật liệu thành cuvet không làm thay đổi nồng độ mol của mẫu dung dịch bên trong.",
+      "D": "Thủy tinh không bị nóng chảy dưới đèn UV máy quang phổ; nhược điểm của nó chỉ là hấp thụ quang học ở vùng UV."
+    }
+  },
+  {
+    "prompt": "Một người viễn thị chỉ nhìn rõ vật gần nhất cách mắt $100\\text{ cm}$ ($1{,}0\\text{ m}$). Để đọc sách đặt cách mắt $25\\text{ cm}$ ($0{,}25\\text{ m}$) như mắt bình thường, người này cần đeo kính sát mắt có độ tụ bao nhiêu?",
+    "options": [
+      { "key": "A", "text": "$+3{,}0\\text{ dp}$." },
+      { "key": "B", "text": "$-3{,}0\\text{ dp}$." },
+      { "key": "C", "text": "$+4{,}0\\text{ dp}$." },
+      { "key": "D", "text": "$+1{,}0\\text{ dp}$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Vật đặt ở $d = 0{,}25\\text{ m}$ qua kính phải tạo ảnh ảo nằm ở điểm cực cận $d' = -1{,}0\\text{ m}$. Áp dụng công thức thấu kính: $D = \\frac{1}{f} = \\frac{1}{d} + \\frac{1}{d'} = \\frac{1}{0{,}25} + \\frac{1}{-1{,}0} = 4 - 1 = +3{,}0\\text{ dp}$.",
+    "optionExplanations": {
+      "B": "$-3{,}0\\text{ dp}$ là kính phân kỳ dùng cho người cận thị, làm người viễn thị càng không nhìn rõ vật ở gần.",
+      "C": "$+4{,}0\\text{ dp}$ là bỏ quên số hạng ảnh ảo $1/d' = -1{,}0$ (chỉ phù hợp khi điểm cực cận ở vô cực).",
+      "D": "$+1{,}0\\text{ dp}$ là nhầm độ tụ bằng $1 / OC_c$ thay vì kết hợp cả vị trí đọc sách $0{,}25\\text{ m}$."
+    }
+  },
+  {
+    "prompt": "Ánh sáng đơn sắc có bước sóng $\\lambda = 600\\text{ nm}$ đi từ không khí ($n = 1$) vào thủy tinh có chiết suất $n = 1{,}5$. Bước sóng của ánh sáng này bên trong thủy tinh bằng:",
+    "options": [
+      { "key": "A", "text": "$400\\text{ nm}$." },
+      { "key": "B", "text": "$900\\text{ nm}$." },
+      { "key": "C", "text": "$600\\text{ nm}$." },
+      { "key": "D", "text": "$200\\text{ nm}$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Khi đi vào môi trường chiết suất $n$, tần số $f$ giữ nguyên còn vận tốc ánh sáng giảm còn $c/n$, nên bước sóng giảm tương ứng $\\lambda' = \\frac{\\lambda}{n} = \\frac{600}{1{,}5} = 400\\text{ nm}$.",
+    "optionExplanations": {
+      "B": "$900\\text{ nm}$ là phép nhân nhầm $600 \\times 1{,}5$ thay vì chia $600 / 1{,}5$.",
+      "C": "Bước sóng chỉ giữ nguyên $600\\text{ nm}$ trong chân không hoặc môi trường có chiết suất $n = 1$.",
+      "D": "$200\\text{ nm}$ ứng với chiết suất $n = 3{,}0$ chứ không phải $n = 1{,}5$."
+    }
+  },
+  {
+    "prompt": "Trong cơ chế thị giác của mắt người, sự điều tiết của thủy tinh thể để chuyển từ nhìn vật ở xa sang nhìn vật ở gần diễn ra như thế nào?",
+    "options": [
+      { "key": "A", "text": "Cơ vòng thể mi co lại làm dây chằng Zinn chùng xuống, thủy tinh thể phồng lên (tăng độ cong, giảm tiêu cự)." },
+      { "key": "B", "text": "Thủy tinh thể dẹt phẳng ra hết mức để tăng tiêu cự." },
+      { "key": "C", "text": "Nhãn cầu tự kéo dài gấp đôi kích thước theo chiều trước sau." },
+      { "key": "D", "text": "Đồng tử giãn to tối đa để triệt tiêu độ tụ của giác mạc." }
+    ],
+    "correctKey": "A",
+    "explanation": "Khi nhìn gần, cơ thể mi co làm vòng treo chùng lại, nhờ tính đàn hồi tự nhiên thủy tinh thể phồng tròn hơn, bán kính cong giảm khiến độ tụ tăng lên (tiêu cự ngắn lại) để ảnh vật gần vẫn hội tụ đúng trên võng mạc.",
+    "optionExplanations": {
+      "B": "Thủy tinh thể dẹt phẳng ra xảy ra khi mắt thư giãn nhìn vật ở vô cực (không điều tiết).",
+      "C": "Nhãn cầu có kích thước giải phẫu ổn định, không tự kéo dài ra khi nhìn gần.",
+      "D": "Khi nhìn gần, đồng tử thường co nhẹ (phản xạ nhìn gần) để tăng độ sâu trường ảnh chứ không làm mất độ tụ giác mạc."
+    }
+  },
+  {
+    "prompt": "Một nguồn sáng điểm đẳng hướng đặt thẳng đứng phía trên tâm mặt bàn làm việc ở độ cao $h = 1{,}0\\text{ m}$ tạo độ rọi $E_1 = 800\\text{ lx}$. Nếu nâng đèn lên độ cao $h' = 2{,}0\\text{ m}$ (gấp đôi khoảng cách), độ rọi $E_2$ tại điểm đó bằng:",
+    "options": [
+      { "key": "A", "text": "$200\\text{ lx}$." },
+      { "key": "B", "text": "$400\\text{ lx}$." },
+      { "key": "C", "text": "$100\\text{ lx}$." },
+      { "key": "D", "text": "$1\\,600\\text{ lx}$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo định luật nghịch đảo bình phương khoảng cách đối với độ rọi chiếu thẳng góc ($E = I/r^2$), khi khoảng cách tăng gấp $2$ lần thì độ rọi giảm $2^2 = 4$ lần: $E_2 = 800 / 4 = 200\\text{ lx}$.",
+    "optionExplanations": {
+      "B": "$400\\text{ lx}$ là giảm $2$ lần (nhầm tỉ lệ nghịch $1/r$ bậc một thay vì $1/r^2$).",
+      "C": "$100\\text{ lx}$ là giảm $8$ lần, không đúng với quy luật diện tích mặt cầu tăng theo $r^2$.",
+      "D": "Đưa nguồn sáng ra xa phải làm ánh sáng yếu đi chứ không làm độ rọi tăng gấp đôi."
+    }
+  },
+  {
+    "prompt": "Kỹ thuật đo **hấp thụ nguyên tử (AAS)** trong kiểm nghiệm hàm lượng kim loại nặng (chì, thủy ngân) trong dược liệu hoạt động dựa trên nguyên tắc nào?",
+    "options": [
+      { "key": "A", "text": "Các nguyên tử tự do ở trạng thái khí hấp thụ chọn lọc bức xạ có bước sóng cộng hưởng đặc trưng đúng bằng phổ phát xạ của nguyên tố đó." },
+      { "key": "B", "text": "Đo góc quay cực của dung dịch muối chì dưới ánh sáng tự nhiên." },
+      { "key": "C", "text": "Đo sự thay đổi độ nhớt của dung dịch khi chiếu tia hồng ngoại." },
+      { "key": "D", "text": "Đếm số hạt alpha phát ra tự nhiên từ nguyên tử chì bền." }
+    ],
+    "correctKey": "A",
+    "explanation": "Trong AAS, mẫu được nguyên tử hóa trong ngọn lửa hoặc lò graphite; đèn catot rỗng phát ra vạch phổ đặc trưng của nguyên tố cần tìm đi qua đám hơi nguyên tử tự do, và độ hấp thụ vạch cộng hưởng tỉ lệ tuyến tính với nồng độ kim loại.",
+    "optionExplanations": {
+      "B": "Các ion kim loại nặng vô cơ không có tính quang hoạt để đo bằng phân cực kế.",
+      "C": "Độ nhớt không phải tín hiệu quang phổ nguyên tử chọn lọc định lượng vết kim loại nặng.",
+      "D": "Chì bền không phóng xạ hạt alpha, và AAS là kỹ thuật quang phổ hấp thụ điện tử lớp vỏ."
+    }
+  }
+]

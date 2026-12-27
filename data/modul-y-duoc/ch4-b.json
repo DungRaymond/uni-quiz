@@ -88,19 +88,19 @@
     "options": [
       {
         "key": "A",
-        "text": "Thiếu insulin làm tăng phân giải mỡ, gan tạo nhiều thể ceton (acid acetoacetic, beta-hydroxybutyric) gây toan chuyển hóa."
+        "text": "Thiếu insulin làm tăng phân giải mỡ, gan tạo quá nhiều thể ceton gây toan chuyển hóa."
       },
       {
         "key": "B",
-        "text": "Thừa insulin gây hạ đường huyết nặng."
+        "text": "Thừa insulin ngoại sinh gây hạ đường huyết nặng và tăng tổng hợp glycogen tại gan."
       },
       {
         "key": "C",
-        "text": "Giảm tạo thể ceton do tăng hấp thu glucose."
+        "text": "Giảm tổng hợp thể ceton ở gan do tăng thu nhận và oxy hóa glucose tại mô mỡ."
       },
       {
         "key": "D",
-        "text": "Ứ đọng $\\text{CO}_2$ do suy hô hấp."
+        "text": "Ứ đọng khí $\\text{CO}_2$ trong máu động mạch do suy giảm thông khí phế nang đơn thuần."
       }
     ],
     "correctKey": "A",

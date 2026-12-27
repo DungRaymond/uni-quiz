@@ -32,7 +32,7 @@
     "options": [
       {
         "key": "A",
-        "text": "Corticosteroid ức chế phospholipase $\\text{A}_2$ nên giảm tạo cả prostaglandin lẫn leukotriene, còn NSAID chỉ ức chế cyclooxygenase."
+        "text": "Corticosteroid ức chế phospholipase $\\text{A}_2$ nên giảm cả prostaglandin lẫn leukotrien."
       },
       {
         "key": "B",
@@ -60,7 +60,7 @@
     "options": [
       {
         "key": "A",
-        "text": "Chất gây sốt nội sinh ($\\text{IL-1}$, $\\text{IL-6}$, $\\text{TNF-}\\alpha$) kích thích tăng tổng hợp $\\text{PGE}_2$ ở vùng dưới đồi, nâng điểm đặt nhiệt lên cao hơn."
+        "text": "Chất gây sốt nội sinh ($\\text{IL-1}$, $\\text{IL-6}$, $\\text{TNF-}\\alpha$) tăng tạo $\\text{PGE}_2$ dưới đồi, nâng điểm đặt nhiệt."
       },
       {
         "key": "B",
@@ -88,11 +88,11 @@
     "options": [
       {
         "key": "A",
-        "text": "Say nóng không do nâng điểm đặt nhiệt qua $\\text{PGE}_2$, nên thuốc hạ sốt không có đích tác dụng."
+        "text": "Say nóng không nâng điểm đặt nhiệt qua $\\text{PGE}_2$ nên thuốc hạ sốt không có đích tác dụng."
       },
       {
         "key": "B",
-        "text": "Paracetamol chỉ có tác dụng ở người trên 60 tuổi."
+        "text": "Paracetamol chỉ phát huy hiệu quả hạ thân nhiệt ở nhóm người cao tuổi trên $60$ tuổi."
       },
       {
         "key": "C",
@@ -106,7 +106,7 @@
     "correctKey": "A",
     "explanation": "Paracetamol ức chế tổng hợp $\\text{PGE}_2$ ở vùng dưới đồi nên chỉ hạ sốt khi điểm đặt nhiệt bị nâng cao. Ở say nóng, điểm đặt nhiệt không đổi mà cơ thể không thải đủ nhiệt, nên cần làm mát vật lý.",
     "optionExplanations": {
-      "B": "Tác dụng hạ sốt của paracetamol không phụ thuộc nhóm tuổi theo cách này.",
+      "B": "Paracetamol ức chế tổng hợp $\\text{PGE}_2$ tại hệ thần kinh trung ương ở mọi lứa tuổi nếu đúng cơ chế sốt, không giới hạn trên $60$ tuổi.",
       "C": "Paracetamol không làm tăng sinh nhiệt ở mô mỡ, mà tác động chủ yếu lên $\\text{PGE}_2$ trung ương.",
       "D": "Say nóng là rối loạn thải nhiệt do môi trường chứ không phải nhiễm virus."
     }

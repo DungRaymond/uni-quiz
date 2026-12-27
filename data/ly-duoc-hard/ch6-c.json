@@ -134,7 +134,7 @@
     "correctKey": "A",
     "explanation": "$E = \\frac{6{,}626\\times 10^{-34} \\times 3\\times 10^8}{5\\times 10^{-7}} = 3{,}98 \\times 10^{-19}\\text{ J}$. Chia cho $1{,}6\\times 10^{-19}\\text{ J/eV}$ thu được khoảng $2{,}48\\text{ eV}$, đúng vùng năng lượng nhìn thấy.",
     "optionExplanations": {
-      "B": "$10^{-25}\\text{ J}$ là do đổi nhầm $\\text{nm}$ sang $\\text{mm}$ (sai $6$ bậc độ lớn).",
+      "B": "$10^{-25}\\text{ J}$ là do đổi nhầm $500\\text{ nm}$ thành $500\\text{ mm} = 0{,}5\\text{ m}$, làm kết quả sai lệch $6$ bậc độ lớn.",
       "C": "$10^{-12}\\text{ J}$ tương ứng photon tia gamma năng lượng rất cao ($\\sim 6\\text{ MeV}$).",
       "D": "$250\\text{ eV}$ tương ứng bức xạ tử ngoại cực xa/tia X mềm ($\\lambda \\approx 5\\text{ nm}$)."
     }

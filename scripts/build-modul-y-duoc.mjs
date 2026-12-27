@@ -36,6 +36,8 @@ const FILLER_RE =
   /^(?:tất cả (?:các )?(?:đáp án|phương án|ý|câu)(?: trên)?(?: đều (?:đúng|sai))?|cả\s+[A-D]\s*(?:,|và)\s*[A-D]|cả\s+(?:ba|3|bốn|4)\s+(?:đáp án|phương án)|không có (?:đáp án|phương án) nào đúng)\.?$/i;
 
 const SPOILER_RE = /đáp án đúng là|phương án đúng là|chọn đáp án [A-E]/i;
+export const MODUL_META_RE =
+  /giáo trình|sách giáo khoa|đề cương|tài liệu|bài giảng|\bslide\b|hình đề|bẫy đề|câu\s+55|\btr\.\s*\d+|\btrang\s+\d+|được đề cập|được liệt kê/i;
 const HTML_TAG_RE = /<\/?(?:br|sub|sup|p|div|span|strong|em|ol|ul|li|h[1-6]|table|details|summary)\b/i;
 
 function normalizePrompt(text) {
@@ -46,6 +48,12 @@ function normalizePrompt(text) {
 }
 
 function validateRichTextFormulas(text, label) {
+  if (text.includes('\t')) {
+    throw new Error(`${label} chứa ký tự TAB (\\t) nguyên bản — kiểm tra lỗi escape LaTeX.`);
+  }
+  if (MODUL_META_RE.test(text)) {
+    throw new Error(`${label} chứa tham chiếu meta giáo trình/trang/đề cương: "${text}"`);
+  }
   if (text.includes('`')) {
     throw new Error(`${label} chứa dấu backtick (\`) không tương thích RichText: "${text}"`);
   }
@@ -120,8 +128,8 @@ export async function buildModulYDuocBank() {
     seenPrompts.set(norm, `${id} (${item.shardFile})`);
 
     const explanation = String(item.explanation ?? '').trim();
-    if (explanation.length < 120) {
-      throw new Error(`${id} (${item.shardFile}) có giải thích quá ngắn (< 120 ký tự).`);
+    if (explanation.length < 135) {
+      throw new Error(`${id} (${item.shardFile}) có giải thích quá ngắn (< 135 ký tự).`);
     }
 
     if (item.inputFields !== undefined) {
@@ -159,11 +167,23 @@ export async function buildModulYDuocBank() {
     if (wrongKeys.length !== 3) {
       throw new Error(`${id} (${item.shardFile}) có correctKey không hợp lệ: ${item.correctKey}`);
     }
+    const correctOptLen = String(item.options.find((o) => o.key === item.correctKey)?.text ?? '').trim().length;
+    const maxWrongOptLen = Math.max(
+      ...item.options.filter((o) => o.key !== item.correctKey).map((o) => String(o.text ?? '').trim().length),
+    );
+    if (correctOptLen / maxWrongOptLen > 1.85 && correctOptLen - maxWrongOptLen > 38) {
+      throw new Error(`${id} (${item.shardFile}) có phương án đúng dài vượt trội (${correctOptLen} vs ${maxWrongOptLen}).`);
+    }
+    const seenWrongExps = new Set();
     for (const wk of wrongKeys) {
       const wExp = String(item.optionExplanations?.[wk] ?? '').trim();
-      if (wExp.length < 25) {
-        throw new Error(`${id}.${wk} (${item.shardFile}) thiếu hoặc quá ngắn giải thích phương án sai.`);
+      if (wExp.length < 48) {
+        throw new Error(`${id}.${wk} (${item.shardFile}) thiếu hoặc quá ngắn giải thích phương án sai (< 48 ký tự).`);
       }
+      if (seenWrongExps.has(wExp)) {
+        throw new Error(`${id}.${wk} (${item.shardFile}) có giải thích phương án sai bị trùng lặp.`);
+      }
+      seenWrongExps.add(wExp);
       if (SPOILER_RE.test(wExp)) {
         throw new Error(`${id}.${wk} (${item.shardFile}) làm lộ đáp án đúng trong optionExplanations: "${wExp}"`);
       }

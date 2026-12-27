@@ -78,7 +78,7 @@
     "correctKey": "A",
     "explanation": "$\\alpha = [\\alpha]\\,l\\,c = 66{,}5 \\times 2 \\times 0{,}10 = +13{,}3^\\circ$. Dấu dương cho biết chất làm quay mặt phẳng phân cực sang phải.",
     "optionExplanations": {
-      "B": "133° là do nhầm nồng độ $1{,}0\\text{ g/mL}$.",
+      "B": "$+133^\\circ$ là kết quả tính nhầm nồng độ $c = 1{,}0\\text{ g/mL}$ thay vì $0{,}10\\text{ g/mL}$ trong đề bài.",
       "C": "1,33° là do nhầm nồng độ $0{,}01\\text{ g/mL}$.",
       "D": "Dấu âm ứng với chất quay trái, trong khi saccarose có $[\\alpha]$ dương."
     }

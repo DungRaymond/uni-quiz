@@ -52,7 +52,7 @@
     "optionExplanations": {
       "B": "Giảm một nửa sẽ trái với quan hệ tỉ lệ thuận giữa $f$ và $B_0$.",
       "C": "Hệ số $\\gamma$ không đổi nên $f$ phải đổi theo $B_0$.",
-      "D": "Tăng gấp bốn là do nhầm với quan hệ bậc hai."
+      "D": "Tần số cộng hưởng Larmor $f = \\gamma B_0$ phụ thuộc tuyến tính bậc nhất vào $B_0$, không phải bậc hai."
     }
   },
   {
@@ -78,9 +78,10 @@
     "correctKey": "A",
     "explanation": "$Q = CV = 1\\times10^{-6}\\text{ F} \\times 0{,}070\\text{ V} = 7{,}0\\times10^{-8}\\text{ C} = 70\\text{ nC}$ trên mỗi $\\text{cm}^2$.",
     "optionExplanations": {
-      "B": "70 μC là do nhân sai thừa số $10^3$.",
+      "B": "$70\\,\\mu\\text{C}$ là do quên đổi $70\\text{ mV}$ sang $\\text{V}$, làm kết quả bị phóng đại gấp $10^3$ lần.",
       "C": "0,7 nC là do chia $V$ cho 100 khi đổi đơn vị mV.",
-      "D": "7 pC bé hơn kết quả đúng $10^4$ lần."
+      "D": "$7\\text{ pC}$ nhỏ hơn giá trị thực tế tới $10^4$ lần ($70\\text{ nC} = 70\\,000\\text{ pC}$) do nhầm lũy thừa khi đổi $\\mu\\text{F}$ và $\\text{mV}$.",
+      "A": "$0{,}7\\text{ nC}$ bị lệch thừa số $10^2$ khi quy đổi từ đơn vị $\\text{mV}$ sang $\\text{V}$ ($70\\text{ mV} = 0{,}070\\text{ V}$)."
     }
   },
   {

@@ -32,19 +32,19 @@
     "options": [
       {
         "key": "A",
-        "text": "Vitamin $\\text{B}_{12}$ hoặc acid folic (kể cả thiếu yếu tố nội dạ dày)."
+        "text": "Thiếu vitamin $\\text{B}_{12}$ hoặc acid folic (bao gồm thiếu yếu tố nội dạ dày)."
       },
       {
         "key": "B",
-        "text": "Sắt trong chế độ ăn."
+        "text": "Thiếu sắt dự trữ do khẩu phần ăn nghèo sắt hoặc mất máu rỉ rả mạn tính."
       },
       {
         "key": "C",
-        "text": "Vitamin $\\text{K}$."
+        "text": "Thiếu vitamin $\\text{K}$ làm giảm hoạt hóa các yếu tố đông máu phụ thuộc gan."
       },
       {
         "key": "D",
-        "text": "Erythropoietin do bệnh gan mạn."
+        "text": "Thiếu erythropoietin nội sinh thứ phát do suy giảm chức năng thận mạn tính."
       }
     ],
     "correctKey": "A",
@@ -52,7 +52,7 @@
     "optionExplanations": {
       "B": "Thiếu sắt gây thiếu máu hồng cầu nhỏ nhược sắc, không phải hồng cầu to.",
       "C": "Vitamin $\\text{K}$ liên quan đến yếu tố đông máu, không gây thiếu máu hồng cầu to.",
-      "D": "Thiếu erythropoietin gây thiếu máu bình sắc bình cầu do giảm sản xuất, không gây hồng cầu to."
+      "D": "Erythropoietin (chủ yếu do thận tiết ra, ~90%) khi bị thiếu hụt sẽ gây thiếu máu bình sắc bình cầu do giảm sinh hồng cầu, không gây hồng cầu to."
     }
   },
   {
@@ -107,7 +107,7 @@
     "explanation": "Máu thai Rh dương có thể vào tuần hoàn mẹ khi sinh và kích thích tạo kháng thể anti-D loại IgG, có thể qua nhau thai gây tan máu ở thai sau. Tiêm anti-D ngay sau sinh sẽ trung hòa hồng cầu thai trước khi mẹ nhạy cảm.",
     "optionExplanations": {
       "B": "Truyền máu Rh dương sẽ gây nhạy cảm làm tạo kháng thể.",
-      "C": "Corticoid không ngăn được sự nhạy cảm Rh.",
+      "C": "Corticoid ức chế viêm nhưng không thể loại bỏ nhanh hồng cầu $\\text{Rh}^+$ của thai khỏi tuần hoàn mẹ để ngăn lympho B sinh kháng thể anti-D.",
       "D": "Kháng thể anti-D miễn dịch thuộc lớp IgG nên có qua nhau thai."
     }
   }

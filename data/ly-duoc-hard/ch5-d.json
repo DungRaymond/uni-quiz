@@ -1,0 +1,242 @@
+[
+  {
+    "prompt": "Theo phương trình Nernst ở $37\\,^\\circ\\text{C}$, với tỉ số nồng độ kali $[\\text{K}^+]_{\\text{trong}} / [\\text{K}^+]_{\\text{ngoài}} = 30$, thế cân bằng điện hóa $E_{\\text{K}}$ của ion $\\text{K}^+$ (hóa trị $+1$) nằm trong khoảng nào?",
+    "options": [
+      { "key": "A", "text": "Khoảng $-90\\text{ mV}$ (mặt trong màng âm so với mặt ngoài)." },
+      { "key": "B", "text": "Khoảng $+90\\text{ mV}$ (mặt trong màng dương)." },
+      { "key": "C", "text": "Bằng $0\\text{ mV}$." },
+      { "key": "D", "text": "Khoảng $+61{,}5\\text{ mV}$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Áp dụng công thức Nernst ở $37\\,^\\circ\\text{C}$ cho cation hóa trị $+1$: $E_{\\text{K}} = -61{,}5\\log_{10}\\left(\\frac{[\\text{K}^+]_{\\text{trong}}}{[\\text{K}^+]_{\\text{ngoài}}}\\right) = -61{,}5 \\times \\log_{10}(30) \\approx -61{,}5 \\times 1{,}477 \\approx -90{,}8\\text{ mV}$.",
+    "optionExplanations": {
+      "B": "Dấu dương bị ngược cực tính điện thế vì $\\text{K}^+$ khuếch tán ra ngoài mang theo điện tích dương, để lại mặt trong màng âm.",
+      "C": "Thế cân bằng chỉ bằng $0\\text{ mV}$ khi nồng độ ion hai bên màng hoàn toàn bằng nhau.",
+      "D": "$+61{,}5\\text{ mV}$ gần với thế cân bằng của $\\text{Na}^+$ (khi ngoài cao gấp $10$ lần trong), không phải của $\\text{K}^+$."
+    }
+  },
+  {
+    "prompt": "Phương trình **Goldman–Hodgkin–Katz (GHK)** xác định điện thế nghỉ màng tế bào thực tế (khoảng $-70\\text{ mV}$) khác với thế cân bằng $E_{\\text{K}} \\approx -90\\text{ mV}$ ở điểm nào?",
+    "options": [
+      { "key": "A", "text": "Tính đồng thời đóng góp của nhiều ion ($\\text{K}^+, \\text{Na}^+, \\text{Cl}^-$) có trọng số theo độ thấm màng $P_i$ của từng ion." },
+      { "key": "B", "text": "Chỉ phụ thuộc duy nhất vào nồng độ ion $\\text{Ca}^{2+}$ mà bỏ qua $\\text{K}^+$ và $\\text{Na}^+$." },
+      { "key": "C", "text": "Cho thấy độ thấm của $\\text{Na}^+$ lúc nghỉ lớn gấp $100$ lần độ thấm của $\\text{K}^+$." },
+      { "key": "D", "text": "Bỏ qua hoàn toàn vai trò nhiệt độ tuyệt đối $T$ của cơ thể." }
+    ],
+    "correctKey": "A",
+    "explanation": "Lúc nghỉ, màng tế bào thấm $\\text{K}^+$ rất mạnh nhưng vẫn có độ rò rỉ nhỏ đối với $\\text{Na}^+$ ($P_{\\text{K}} : P_{\\text{Na}} \\approx 1 : 0{,}04$). Dòng $\\text{Na}^+$ rò rỉ đi vào kéo điện thế nghỉ từ $-90\\text{ mV}$ lên khoảng $-70\\text{ mV}$ theo phương trình GHK.",
+    "optionExplanations": {
+      "B": "Điện thế nghỉ chủ yếu do $\\text{K}^+$, $\\text{Na}^+$ và $\\text{Cl}^-$ quyết định chứ không bỏ qua kali và natri.",
+      "C": "Lúc nghỉ $P_{\\text{K}}$ lớn hơn $P_{\\text{Na}}$ nhiều lần; chỉ ở pha khử cực điện thế hoạt động thì $P_{\\text{Na}}$ mới tăng vọt.",
+      "D": "Thừa số $RT/F$ trong phương trình GHK phụ thuộc trực tiếp vào nhiệt độ tuyệt đối $T$."
+    }
+  },
+  {
+    "prompt": "Một bệnh nhân bị **tăng kali máu nặng** ($[\\text{K}^+]_{\\text{ngoài}}$ tăng cao bất thường). Theo phương trình Nernst và điện sinh lý tim, tác động ban đầu lên điện thế nghỉ màng cơ tim là gì?",
+    "options": [
+      { "key": "A", "text": "Điện thế nghỉ trở nên ít âm hơn (khử cực một phần), làm bất hoạt kênh $\\text{Na}^+$ nhanh và dễ gây loạn nhịp hoặc ngừng tim." },
+      { "key": "B", "text": "Điện thế nghỉ trở nên cực kỳ âm hơn (tăng phân cực xuống $-150\\text{ mV}$)." },
+      { "key": "C", "text": "Điện thế nghỉ không hề bị ảnh hưởng bởi nồng độ $\\text{K}^+$ ngoại bào." },
+      { "key": "D", "text": "Bơm $\\text{Na}^+/\\text{K}^+$ đảo chiều bơm $\\text{K}^+$ thành $\\text{Ca}^{2+}$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Khi $[\\text{K}^+]_{\\text{ngoài}}$ tăng, tỉ số $[\\text{K}^+]_{\\text{trong}}/[\\text{K}^+]_{\\text{ngoài}}$ giảm làm $E_{\\text{K}}$ bớt âm hơn (ví dụ từ $-90\\text{ mV}$ lên $-60\\text{ mV}$). Khử cực kéo dài làm đóng cổng bất hoạt của kênh $\\text{Na}^+$, giảm tính kích thích và dẫn truyền tim.",
+    "optionExplanations": {
+      "B": "Tăng phân cực (điện thế âm hơn) xảy ra khi hạ $\\text{K}^+$ máu nhẹ, còn tăng $\\text{K}^+$ máu làm màng bớt âm.",
+      "C": "Màng lúc nghỉ nhạy nhất với $\\text{K}^+$ nên thay đổi nhỏ của $[\\text{K}^+]_{\\text{ngoài}}$ làm dịch chuyển rõ rệt điện thế nghỉ.",
+      "D": "Bơm $\\text{Na}^+/\\text{K}^+$-ATPase chỉ vận chuyển đặc hiệu ion natri và kali, không thể hoán đổi thành canxi."
+    }
+  },
+  {
+    "prompt": "Bao **myelin** quấn quanh sợi trục thần kinh làm tăng điện trở màng $R_m$ và giảm điện dung màng $C_m$. Điều này giúp xung thần kinh dẫn truyền nhanh hơn nhờ cơ chế nào?",
+    "options": [
+      { "key": "A", "text": "Tăng hằng số chiều dài $\\lambda = \\sqrt{R_m / R_i}$ và giảm dòng rò qua màng, cho phép xung nhảy cóc giữa các eo Ranvier." },
+      { "key": "B", "text": "Làm cho sợi trục trở thành siêu dẫn có điện trở dọc trục bằng không." },
+      { "key": "C", "text": "Triệt tiêu hoàn toàn các kênh $\\text{Na}^+$ tại các eo Ranvier." },
+      { "key": "D", "text": "Biến đổi xung điện thành sóng siêu âm chạy trong lõi sợi trục." }
+    ],
+    "correctKey": "A",
+    "explanation": "Lớp myelin cách điện dày làm tăng mạnh $R_m$ và giảm $C_m$, giúp dòng điện tại chỗ lan xa dọc bào tương ($\\lambda$ lớn) mà không rò ra ngoài và nạp điện nhanh ở eo Ranvier kế tiếp (nơi tập trung dày đặc kênh $\\text{Na}^+$), tạo dẫn truyền nhảy cóc.",
+    "optionExplanations": {
+      "B": "Bào tương sợi trục vẫn là dung dịch điện giải có điện trở nội $R_i$ hữu hạn, không phải vật liệu siêu dẫn.",
+      "C": "Các eo Ranvier không có myelin chính là nơi tập trung mật độ kênh $\\text{Na}^+$ rất cao để tái tạo điện thế hoạt động.",
+      "D": "Dẫn truyền thần kinh là quá trình điện hóa màng tế bào chứ không phải sóng cơ học siêu âm."
+    }
+  },
+  {
+    "prompt": "Khi đo **trở kháng sinh học (bioimpedance)** cơ thể bằng dòng xoay chiều tần số thấp ($1\\text{ kHz}$) so với tần số cao ($500\\text{ kHz}$), đường đi của dòng điện khác nhau thế nào?",
+    "options": [
+      { "key": "A", "text": "Ở tần số thấp dòng chủ yếu đi qua dịch ngoại bào vì màng tế bào cản như tụ điện; ở tần số cao dòng xuyên qua cả dịch nội bào." },
+      { "key": "B", "text": "Ở tần số thấp dòng đi xuyên qua nhân tế bào còn ở tần số cao chỉ đi trên bề mặt da." },
+      { "key": "C", "text": "Tổng trở mô hoàn toàn không phụ thuộc vào tần số dòng xoay chiều." },
+      { "key": "D", "text": "Ở tần số cao dòng điện bị chặn hoàn toàn bởi lớp màng lipid." }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo mô hình mạch tương đương Cole–Cole, màng tế bào hoạt động như tụ điện có dung kháng $X_C = \\frac{1}{2\\pi f C_m}$. Ở tần số thấp $X_C$ rất lớn nên dòng đi vòng qua dịch ngoại bào; ở tần số cao $X_C$ nhỏ nên dòng đi xuyên qua cả nội bào.",
+    "optionExplanations": {
+      "B": "Dung kháng màng tế bào giảm theo tần số $1/f$, nên tần số thấp mới là tần số bị màng chắn lại không vào được nội bào.",
+      "C": "Mô sinh học vừa có điện trở dịch vừa có điện dung màng tế bào nên tổng trở giảm rõ rệt khi tần số tăng.",
+      "D": "Ngược lại, tụ điện màng tế bào dẫn dòng cao tần rất tốt vì $X_C \\to 0$ khi $f$ lớn."
+    }
+  },
+  {
+    "prompt": "Trong **dao mổ điện cao tần** (tần số $300\\text{ kHz}$ – $3\\text{ MHz}$), vì sao dòng điện cường độ lớn có thể cắt đốt mô mà **không** gây điện giật co giật cơ hay rung thất cho bệnh nhân?",
+    "options": [
+      { "key": "A", "text": "Chu kỳ đảo chiều của dòng cao tần quá ngắn (cỡ microgiây), không đủ thời gian làm khử cực màng tế bào thần kinh – cơ." },
+      { "key": "B", "text": "Dòng cao tần không mang điện tích nên không tương tác với tế bào sống." },
+      { "key": "C", "text": "Dòng cao tần làm đông băng toàn bộ mô nên cơ không co được." },
+      { "key": "D", "text": "Điện trở của tim tăng lên vô cực ở tần số cao." }
+    ],
+    "correctKey": "A",
+    "explanation": "Tế bào thần kinh và cơ cần thời gian kích thích tối thiểu (cỡ mili giây) để mở kênh ion tạo điện thế hoạt động. Dòng cao tần đổi chiều hàng trăm nghìn lần mỗi giây nên chỉ tạo dao động nhiệt (hiệu ứng Joule) cắt đốt mô mà không kích thích cơ tim.",
+    "optionExplanations": {
+      "B": "Dòng cao tần vẫn là dòng chuyển động dao động của các ion trong mô sinh học và tỏa nhiệt Joule rất mạnh.",
+      "C": "Dao mổ điện tạo nhiệt độ cao làm bốc hơi nước tế bào tức thời (cắt) hoặc đông protein (cầm máu), không làm đông băng.",
+      "D": "Ở tần số cao, tổng trở của mô tim thực chất giảm xuống nhờ điện dung màng chứ không tăng lên vô cực."
+    }
+  },
+  {
+    "prompt": "Khi có dòng điện xoay chiều $50\\text{ Hz}$ đi qua cơ thể người, ngưỡng cường độ dòng điện qua lồng ngực từ khoảng $50\\text{--}100\\text{ mA}$ có thể gây tử vong tức thì chủ yếu do cơ chế nào?",
+    "options": [
+      { "key": "A", "text": "Gây rung thất (rối loạn nhịp tim mất khả năng bơm máu) và co cứng cơ hô hấp." },
+      { "key": "B", "text": "Làm tan chảy hoàn toàn xương sườn trong lồng ngực." },
+      { "key": "C", "text": "Biến toàn bộ nước trong máu thành khí oxy tinh khiết." },
+      { "key": "D", "text": "Làm giảm nhiệt độ tim xuống $0\\,^\\circ\\text{C}$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Tần số $50\\text{--}60\\text{ Hz}$ nằm đúng trong vùng nhạy cảm kích thích nhất của cơ tim và cơ vân. Dòng $50\\text{--}100\\text{ mA}$ qua tim phá vỡ đồng bộ khử cực gây rung thất dẫn tới ngừng tuần hoàn trong vài phút.",
+    "optionExplanations": {
+      "B": "Ở cường độ vài chục miliampe, tác dụng nhiệt Joule không đủ làm nóng chảy xương; nguy hiểm chính là rối loạn kích thích điện sinh học.",
+      "C": "Dòng xoay chiều $50\\text{ Hz}$ không điện phân máu thành khí oxy tinh khiết như bình điện phân một chiều.",
+      "D": "Dòng điện chạy qua điện trở mô luôn tỏa nhiệt (hoặc kích thích cơ tim) chứ không làm lạnh tim."
+    }
+  },
+  {
+    "prompt": "Trong định luật điện di các phân tử thuốc mang điện dưới dòng một chiều, vận tốc di chuyển $v$ của ion tỉ lệ thuận với cường độ điện trường $E$ và điện tích $q$, tỉ lệ nghịch với bán kính ion $r$ và độ nhớt $\\eta$. Hệ thức đúng là:",
+    "options": [
+      { "key": "A", "text": "$v = \\frac{q E}{6\\pi\\eta r}$." },
+      { "key": "B", "text": "$v = 6\\pi\\eta r q E$." },
+      { "key": "C", "text": "$v = \\frac{6\\pi\\eta r}{q E}$." },
+      { "key": "D", "text": "$v = \\frac{q r^2}{\\eta E}$." }
+    ],
+    "correctKey": "A",
+    "explanation": "Khi ion đạt vận tốc giới hạn ổn định, lực điện trường $F_{\\text{điện}} = qE$ cân bằng với lực cản nhớt Stokes $F_{\\text{cản}} = 6\\pi\\eta r v$, suy ra $v = \\frac{q E}{6\\pi\\eta r}$. Các ion nhỏ, điện tích lớn di chuyển nhanh hơn.",
+    "optionExplanations": {
+      "B": "Độ nhớt $\\eta$ và bán kính $r$ cản trở chuyển động nên phải nằm ở mẫu số chứ không thể nằm ở tử số.",
+      "C": "Biểu thức bị lộn ngược hoàn toàn: sẽ cho kết quả ion đi nhanh hơn khi tắt điện trường ($E \\to 0$), vô lý.",
+      "D": "Cường độ điện trường $E$ là lực đẩy phải nằm ở tử số và $r$ là lực cản bậc một nằm ở mẫu số."
+    }
+  },
+  {
+    "prompt": "Trong chụp cộng hưởng từ (MRI), vì sao trên ảnh **T1-weighted** thì mô mỡ có tín hiệu sáng trắng còn dịch não tủy (CSF) có màu tối đen?",
+    "options": [
+      { "key": "A", "text": "Mô mỡ có thời gian hồi phục dọc $T_1$ rất ngắn (hồi phục nhanh nên tín hiệu mạnh), còn nước tự do trong CSF có $T_1$ rất dài." },
+      { "key": "B", "text": "Mô mỡ chứa nhiều tia X hơn dịch não tủy." },
+      { "key": "C", "text": "Dịch não tủy không chứa nguyên tử hydro nào." },
+      { "key": "D", "text": "Mô mỡ phản xạ sóng siêu âm mạnh hơn nước." }
+    ],
+    "correctKey": "A",
+    "explanation": "Trên chuỗi xung nhấn mạnh $T_1$ (TR ngắn), mô có thời gian hồi phục dọc $T_1$ ngắn (như mỡ) kịp hồi phục từ hóa dọc trước xung kích thích tiếp theo nên cho tín hiệu sáng; nước tự do có $T_1$ dài hồi phục chậm nên có tín hiệu tối.",
+    "optionExplanations": {
+      "B": "MRI hoàn toàn không sử dụng tia X; độ sáng tối phản ánh thời gian hồi phục từ hóa hạt nhân proton.",
+      "C": "Dịch não tủy chủ yếu là nước ($\\text{H}_2\\text{O}$) nên chứa mật độ proton hydro rất cao, chỉ khác ở thời gian $T_1$ dài.",
+      "D": "Ảnh MRI dựa trên tín hiệu cộng hưởng từ vô tuyến, không dùng sóng siêu âm."
+    }
+  },
+  {
+    "prompt": "Cặp bản tụ điện sinh học của màng tế bào (hai lớp dịch dẫn điện ngăn bởi lớp kép lipid dày $d \\approx 5\\text{ nm}$, hằng số điện môi $\\varepsilon_r \\approx 3$) có điện dung riêng khoảng $1\\,\\mu\\text{F/cm}^2$. Nếu bề dày $d$ giảm đi một nửa thì điện dung $C$ của màng sẽ:",
+    "options": [
+      { "key": "A", "text": "Tăng gấp đôi." },
+      { "key": "B", "text": "Giảm đi một nửa." },
+      { "key": "C", "text": "Giảm đi $4$ lần." },
+      { "key": "D", "text": "Không thay đổi." }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo công thức tụ điện phẳng $C = \\frac{\\varepsilon_0 \\varepsilon_r S}{d}$, điện dung $C$ tỉ lệ nghịch với bề dày lớp điện môi $d$. Khi $d$ giảm đi một nửa, hai lớp điện tích trái dấu nằm gần nhau hơn nên $C$ tăng gấp đôi.",
+    "optionExplanations": {
+      "B": "Điện dung tỉ lệ nghịch chứ không tỉ lệ thuận với khoảng cách giữa hai bản tụ $d$.",
+      "C": "Bề dày $d$ nằm ở bậc nhất trong công thức tụ điện phẳng, không có lũy thừa bậc hai.",
+      "D": "Thay đổi bề dày lớp cách điện lipid làm thay đổi trực tiếp khả năng tích điện của màng."
+    }
+  },
+  {
+    "prompt": "Khác với sóng **điện thế hoạt động** (tuân theo quy luật tất cả hoặc không), **điện thế sau synap kích thích (EPSP)** hoặc điện thế thụ thể có đặc điểm nào?",
+    "options": [
+      { "key": "A", "text": "Có biên độ biến thiên theo cường độ kích thích (điện thế bậc thang), có thể cộng gộp không gian/thời gian và suy giảm theo khoảng cách." },
+      { "key": "B", "text": "Lan truyền dọc sợi trục dài hàng mét mà không hề suy giảm biên độ." },
+      { "key": "C", "text": "Luôn có giai đoạn trơ tuyệt đối khiến không thể cộng gộp hai xung liên tiếp." },
+      { "key": "D", "text": "Chỉ xuất hiện khi cắt đứt hoàn toàn sợi trục thần kinh." }
+    ],
+    "correctKey": "A",
+    "explanation": "Điện thế tại synap và thụ thể là điện thế cục bộ (graded potential): càng nhiều chất dẫn truyền gắn vào thụ thể thì biên độ càng lớn, lan truyền thụ động suy giảm theo hàm mũ khoảng cách và có thể cộng hưởng đạt ngưỡng kích hoạt điện thế hoạt động tại gò sợi trục.",
+    "optionExplanations": {
+      "B": "Lan truyền không suy giảm biên độ là đặc trưng của điện thế hoạt động tái tạo dọc sợi trục, không phải điện thế cục bộ.",
+      "C": "Điện thế cục bộ không có giai đoạn trơ tuyệt đối nên mới cộng gộp được theo thời gian và không gian.",
+      "D": "EPSP là cơ chế truyền tin sinh lý bình thường tại mọi synap hóa học còn nguyên vẹn."
+    }
+  },
+  {
+    "prompt": "Khi đặt một **máy đo điện tâm đồ (ECG)** chuẩn để ghi chuyển đạo $D_I$ (đo hiệu điện thế giữa tay trái $L$ và tay phải $R$: $U_I = V_L - V_R$), nếu véc tơ khử cực tim hướng từ phải sang trái thì trên điện tâm đồ ghi được:",
+    "options": [
+      { "key": "A", "text": "Sóng dương ($U_I > 0$, đỉnh hướng lên trên)." },
+      { "key": "B", "text": "Sóng âm sâu ($U_I < 0$, đỉnh chúc xuống dưới)." },
+      { "key": "C", "text": "Đường thẳng đẳng điện bằng $0$ ở mọi lúc." },
+      { "key": "D", "text": "Tần số sóng tăng lên gấp đôi tần số tim." }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo quy ước lưỡng cực tim (tam giác Einthoven), chuyển đạo $D_I$ có cực dương đặt ở tay trái ($L$) và cực âm ở tay phải ($R$). Khi sóng khử cực hướng về cực dương (từ phải sang trái), máy ghi được sóng dương hướng lên.",
+    "optionExplanations": {
+      "B": "Sóng âm chỉ ghi được khi véc tơ khử cực hướng ra xa cực dương của chuyển đạo (như ở chuyển đạo $aVR$).",
+      "C": "Đường đẳng điện chỉ xuất hiện trong các khoảng không có dòng khử cực hoặc khi véc tơ vuông góc với trục chuyển đạo.",
+      "D": "Hướng của véc tơ quyết định biên độ và dấu của sóng trên chuyển đạo, không làm thay đổi tần số phát nhịp của tim."
+    }
+  },
+  {
+    "prompt": "Vai trò của **thuốc tương phản từ chứa Gadolinium ($\\text{Gd}^{3+}$)** tiêm tĩnh mạch trong chụp MRI là gì?",
+    "options": [
+      { "key": "A", "text": "Ion thuận từ $\\text{Gd}^{3+}$ có nhiều electron độc thân làm rút ngắn mạnh thời gian hồi phục $T_1$ của proton lân cận, làm sáng rõ vùng tổn thương trên ảnh $T_1$." },
+      { "key": "B", "text": "Phát ra tia gamma để đầu dò PET đếm trực tiếp." },
+      { "key": "C", "text": "Hấp thụ hoàn toàn tia X giống thuốc cản quang chứa iod." },
+      { "key": "D", "text": "Phá hủy toàn bộ từ trường của máy MRI xung quanh khối u." }
+    ],
+    "correctKey": "A",
+    "explanation": "Gadolinium ($\\text{Gd}^{3+}$) có $7$ electron độc thân mang tính thuận từ rất mạnh, tạo từ trường vi mô dao động giúp các proton nước xung quanh giải phóng năng lượng nhanh hơn, rút ngắn $T_1$ và tăng sáng mạnh tại mô tăng sinh mạch hoặc phá vỡ hàng rào máu não.",
+    "optionExplanations": {
+      "B": "Gadolinium trong MRI là đồng vị bền không phóng xạ, không phát ra tia gamma như thuốc phóng xạ PET/SPECT.",
+      "C": "Thuốc cản quang hấp thụ tia X (Iod, Bari) dùng cho X-quang/CT, khác với chất tương phản từ MRI.",
+      "D": "Gadolinium tạo tương tác lưỡng cực cục bộ rút ngắn thời gian hồi phục $T_1$, không triệt tiêu từ trường chính $B_0$."
+    }
+  },
+  {
+    "prompt": "Theo quy luật **tất cả hoặc không (all-or-none)** của điện thế hoạt động trên một sợi thần kinh đơn lẻ, điều gì xảy ra nếu ta tăng cường độ kích thích lên gấp $3$ lần giá trị ngưỡng?",
+    "options": [
+      { "key": "A", "text": "Biên độ của mỗi xung điện thế hoạt động không đổi, nhưng tần số phát xung (số xung trong một giây) có thể tăng lên." },
+      { "key": "B", "text": "Biên độ điện thế hoạt động tăng lên gấp $3$ lần (từ $+30\\text{ mV}$ lên $+90\\text{ mV}$)." },
+      { "key": "C", "text": "Sợi thần kinh ngừng phát xung hoàn toàn khi kích thích vượt ngưỡng." },
+      { "key": "D", "text": "Vận tốc truyền xung trên sợi trục tăng lên gấp $3$ lần." }
+    ],
+    "correctKey": "A",
+    "explanation": "Khi kích thích đạt ngưỡng, điện thế hoạt động đạt biên độ cực đại cố định (khoảng $+30\\text{ mV}$ do thế cân bằng $\\text{Na}^+$ giới hạn). Hệ thần kinh mã hóa cường độ kích thích mạnh hơn bằng cách tăng tần số phát xung chứ không tăng biên độ từng xung.",
+    "optionExplanations": {
+      "B": "Biên độ xung bị khống chế bởi nồng độ ion $\\text{Na}^+$ và đóng kênh nhanh, không tỉ lệ với cường độ kích thích.",
+      "C": "Kích thích vượt ngưỡng tiếp tục tạo xung bình thường trong giai đoạn ngoài thời kỳ trơ tuyệt đối.",
+      "D": "Vận tốc dẫn truyền phụ thuộc đường kính sợi trục và bao myelin chứ không phụ thuộc cường độ dòng kích thích."
+    }
+  },
+  {
+    "prompt": "Trong điều trị vật lý trị liệu bằng **điện di ion thuốc**, nếu hoạt chất thuốc tồn tại ở dạng cation dương (ví dụ $\\text{Ca}^{2+}$ hoặc alcaloid proton hóa $\\text{BH}^+$), ta phải đặt dung dịch thuốc ở điện cực nào của nguồn một chiều?",
+    "options": [
+      { "key": "A", "text": "Đặt ở cực dương (anot) để lực đẩy tĩnh điện đẩy cation thuốc đi sâu vào mô da." },
+      { "key": "B", "text": "Đặt ở cực âm (catot) để đẩy cation thuốc vào cơ thể." },
+      { "key": "C", "text": "Dùng dòng xoay chiều $50\\text{ Hz}$ để thuốc đi vào nhanh hơn." },
+      { "key": "D", "text": "Không cần quan tâm dấu điện tích của thuốc và điện cực." }
+    ],
+    "correctKey": "A",
+    "explanation": "Theo nguyên tắc lực tĩnh điện cùng dấu đẩy nhau, muốn đưa cation mang điện dương thấm qua da vào mô, phải đặt miếng đệm tẩm thuốc tại cực dương (anot) nối với cực dương nguồn một chiều để đẩy ion dương hướng về cực âm phía đối diện.",
+    "optionExplanations": {
+      "B": "Nếu đặt cation dương ở cực âm, cực âm sẽ hút giữ cation lại chứ không đẩy thuốc đi vào mô.",
+      "C": "Dòng xoay chiều đảo chiều liên tục mỗi $10\\text{ ms}$ nên không tạo dòng dịch chuyển ion một hướng vào mô và còn gây điện giật.",
+      "D": "Đặt nhầm cực sẽ làm ion thuốc chạy ngược ra ngoài bông tẩm thay vì thấm vào vùng điều trị."
+    }
+  }
+]
